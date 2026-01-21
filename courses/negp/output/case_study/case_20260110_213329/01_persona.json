@@ -1,0 +1,187 @@
+{
+  "case_id": "negp_cas_20260110_213403",
+  "generated_at": "2026-01-10T21:34:03.299512",
+  "model": "claude-sonnet-4-20250514",
+  "model_short": "Sonnet 4",
+  "theme": {
+    "name": "fiscalite_comptes_enregistres",
+    "description": "Planification fiscale, REER, CELI, REEE, RAP",
+    "chapters": [
+      4,
+      5,
+      6
+    ]
+  },
+  "client_type": "pre_retiree",
+  "persona": {
+    "persona": {
+      "primary_client": {
+        "first_name": "Marie-Claude",
+        "last_name": "Bélanger",
+        "age": 58,
+        "occupation": "Directrice des ressources humaines",
+        "employer": "Caisse Desjardins du Centre de Montréal",
+        "annual_income": 145000,
+        "employment_benefits": {
+          "pension_plan": "Régime à prestations déterminées avec rachat d'années de service possible",
+          "stock_options": "Parts privilégiées Desjardins acquises sur 15 ans",
+          "group_insurance": "Assurance vie 3x salaire, assurance invalidité 70% salaire, soins dentaires"
+        }
+      },
+      "spouse": {
+        "first_name": "François",
+        "last_name": "Bélanger",
+        "age": 61,
+        "occupation": "Consultant en génie civil (travailleur autonome)",
+        "annual_income": 95000
+      },
+      "children": [
+        {
+          "name": "Amélie",
+          "age": 28,
+          "situation": "Médecin résidente à Québec, célibataire"
+        },
+        {
+          "name": "Samuel",
+          "age": 25,
+          "situation": "Ingénieur junior chez Hydro-Québec, vit en appartement"
+        }
+      ],
+      "marital_status": "Mariés depuis 32 ans",
+      "province": "Québec",
+      "residence": {
+        "type": "Maison unifamiliale à Brossard",
+        "ownership": "Propriété conjointe",
+        "value": 750000,
+        "mortgage_balance": 125000
+      }
+    },
+    "financial_history": {
+      "wealth_origin": "Épargne systématique pendant 30 ans de carrière, héritage des parents de François (185 000$), vente d'un duplex de revenus en 2022",
+      "recent_events": [
+        "Héritage de 185 000$ du père de François décédé en janvier 2024",
+        "François envisage de réduire ses contrats à partir de 2025",
+        "Remboursement accéléré de l'hypothèque depuis 3 ans",
+        "Samuel souhaite acheter sa première propriété et demande de l'aide"
+      ],
+      "advisor_relationship": {
+        "duration_years": 12,
+        "context": "Relation établie suite à une recommandation d'un collègue de la Caisse"
+      }
+    },
+    "objectives": {
+      "short_term": [
+        {
+          "description": "Décider quoi faire avec l'héritage de 185 000$ reçu en janvier",
+          "target_amount": 185000,
+          "timeline": "6 prochains mois"
+        },
+        {
+          "description": "Aider Samuel avec sa mise de fonds via le RAP ou don",
+          "target_amount": 50000,
+          "timeline": "Automne 2024"
+        }
+      ],
+      "medium_term": [
+        {
+          "description": "Maximiser l'épargne-retraite avant le départ de Marie-Claude à 62 ans",
+          "target_amount": 200000,
+          "timeline": "4 prochaines années"
+        },
+        {
+          "description": "Éliminer complètement l'hypothèque avant la retraite",
+          "target_amount": 125000,
+          "timeline": "3 ans"
+        }
+      ],
+      "long_term": [
+        {
+          "description": "Générer 100 000$ de revenus annuels à la retraite combinés",
+          "target_amount": 1800000,
+          "timeline": "Retraite à 62 ans (Marie-Claude) et 65 ans (François)"
+        },
+        {
+          "description": "Conserver la résidence familiale et avoir un chalet modeste",
+          "target_amount": 400000,
+          "timeline": "Dans 5-7 ans"
+        }
+      ]
+    },
+    "concerns": [
+      {
+        "topic": "Optimisation fiscale de l'héritage",
+        "description": "Comment utiliser au mieux les 185 000$ hérités sans créer un fardeau fiscal?",
+        "related_chapters": [
+          4
+        ]
+      },
+      {
+        "topic": "Stratégie hypothécaire vs épargne-retraite",
+        "description": "Vaut-il mieux rembourser l'hypothèque rapidement ou maximiser les REER?",
+        "related_chapters": [
+          4,
+          5
+        ]
+      },
+      {
+        "topic": "Impact du RAP de Samuel sur leur planification",
+        "description": "Si Samuel utilise le RAP, quelles sont les implications familiales et successorales?",
+        "related_chapters": [
+          5,
+          6
+        ]
+      }
+    ],
+    "risk_profile": {
+      "risk_tolerance": "Modérément conservatrice avec François plus audacieux",
+      "risk_tolerance_score": 6,
+      "knowledge_level": "Intermédiaire - comprend les concepts de base mais cherche validation",
+      "involvement_level": "Très impliquée - révise mensuellement ses placements et lit l'actualité financière",
+      "emotional_reactions": "Anxieuse lors des corrections de marché mais disciplinée dans son épargne systématique"
+    },
+    "advisor_recommendations_context": [
+      {
+        "recommendation_topic": "Restructuration du portefeuille avec l'héritage",
+        "context": "L'héritage déséquilibre leur répartition d'actifs actuelle",
+        "related_chapters": [
+          4
+        ]
+      },
+      {
+        "recommendation_topic": "Stratégie de transition vers la retraite",
+        "context": "François veut réduire ses revenus graduellement, impact sur les flux de trésorerie",
+        "related_chapters": [
+          4
+        ]
+      },
+      {
+        "recommendation_topic": "Planification familiale intégrée",
+        "context": "Aide aux enfants tout en préservant leur sécurité financière",
+        "related_chapters": [
+          5,
+          6
+        ]
+      }
+    ],
+    "narrative_hooks": [
+      "Héritage inattendu qui force une révision complète de la stratégie",
+      "François envisage une semi-retraite anticipée avec baisse de revenus",
+      "Samuel demande de l'aide pour sa première propriété via le RAP",
+      "Tension entre le désir d'être libres de dettes et l'optimisation fiscale",
+      "Marie-Claude hésite entre racheter des années de service ou maximiser ses REER",
+      "Couple uni mais avec des philosophies d'investissement légèrement différentes"
+    ]
+  },
+  "cost": {
+    "model": "claude-sonnet-4-20250514",
+    "input": "$0.0331",
+    "output": "$0.0266",
+    "embeddings": "$0.0000",
+    "total": "$0.0598"
+  },
+  "usage": {
+    "input_tokens": 11050,
+    "output_tokens": 1775,
+    "embedding_tokens": 0
+  }
+}

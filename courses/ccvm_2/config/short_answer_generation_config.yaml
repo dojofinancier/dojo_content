@@ -1,0 +1,77 @@
+# Short Answer Question Generation Configuration
+
+# Generation settings
+generation:
+  # Number of questions to generate per module
+  default_count: 10
+  
+  # Batch size for API calls (questions per call)
+  batch_size: 5
+  
+  # OpenAI model to use
+  model: "gpt-5-mini"
+  
+  # Temperature for generation (0.0-2.0)
+  temperature: 0.7
+  
+  # Supabase settings
+  supabase:
+    # Number of chunks to retrieve per question (semantic search)
+    chunks_per_question: 5
+    
+    # Similarity threshold for chunk retrieval (0.0-1.0)
+    similarity_threshold: 0.7
+
+# Text processing
+text_processing:
+  # Chunk size for long documents (characters)
+  chunk_size: 6000
+  
+  # Overlap between chunks (characters)
+  chunk_overlap: 200
+  
+  # Minimum text length required (characters)
+  min_text_length: 300
+
+# Question format
+question_format:
+  # ActivityType (always SHORT_ANSWER)
+  activity_type: "SHORT_ANSWER"
+  
+  # Module format
+  module_format: "Module {num}"
+  
+  # Question text length limits
+  question_min_length: 20
+  question_max_length: 500  # Short answer format
+  
+  # Answer text length limits (short answers)
+  answer_min_length: 1
+  answer_max_length: 200
+  
+  # Maximum number of acceptable answers
+  max_answers: 3
+
+# Retry settings
+retry:
+  # Maximum retry attempts for failed questions
+  max_attempts: 5
+  
+  # Retry delay in seconds (exponential backoff base)
+  retry_delay_base: 2
+
+# API settings
+api:
+  # Timeout in seconds
+  timeout: 60
+  
+  # Maximum retries for API calls
+  max_api_retries: 3
+
+# Output settings
+output:
+  # Default output formats
+  formats: ["csv", "json"]
+  
+  # Save rejected questions
+  save_rejected: true

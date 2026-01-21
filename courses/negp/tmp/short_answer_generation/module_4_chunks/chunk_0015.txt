@@ -1,0 +1,87 @@
+r d’aujourd’hui. Ce type d’apports représente des versements de début de période. Tout comme dans le
+cas des versements de fin de période, il y a cinq versements égaux. Par ailleurs, la valeur capitalisée du portefeuille
+est la valeur à la fin de la cinquième année.
+Pour résoudre ce problème, vous devez d’abord régler la calculatrice au mode BGN. Ensuite, les étapes de
+résolution du problème sont les mêmes que lorsque les versements étaient effectués à la fin de l’année :
+1. Saisissez 5, puis appuyez sur N pour obtenir 5
+2. Saisissez 8, puis appuyez sur I/Y pour obtenir 8
+3. Saisissez 0, puis appuyez sur PV pour obtenir 0
+4. Saisissez −15 000, puis appuyez sur PMT pour obtenir −15 000
+5. Appuyez sur COMP FV pour obtenir 95 038,94
+© CSI
+
+--- Page 31 ---
+CHAPITRE 4 ÉVALUER LA SITUATION FINANCIÈRE ACTUELLE DU CLIENT 4 • 31
+LE SAVIEZ-VOUS?
+Règle no 5 des calculs relatifs à la valeur temporelle de l’argent : La valeur capitalisée de versements de
+début de période sera toujours supérieure à celle de versements de fin de période.
+Il existe une relation simple entre la valeur capitalisée des versements de début de période et celle des versements
+de fin de période : La valeur capitalisée de versements de début de période correspond à la valeur capitalisée de
+versements de fin de période multipliée par (1 + i).
+Dans l’exemple précédent, 95 038,94 $ correspond à 87 999,01 $ × 1,08. La valeur initiale du portefeuille de
+l’épargnant était de 0 $. Toutefois, cette valeur pourrait ne pas être de zéro. Si le calcul de la valeur capitalisée était
+fait à la main, il faudrait calculer deux montants : la valeur capitalisée de la valeur initiale et la valeur capitalisée des
+versements annuels. Grâce aux fonctions de valeur temporelle de l’argent de la calculatrice financière, il est facile de
+résoudre ce problème au moyen d’un seul calcul, en réglant PV comme la valeur initiale du portefeuille.
+EXEMPLE
+Stéphane, un de vos clients, a un portefeuille d’une valeur de 100 000 $. Il veut savoir quelle en serait la valeur à
+la fin d’une période de cinq ans s’il versait 15 000 $ par an à compter de maintenant. Pour répondre à sa question,
+vous devez mettre votre calculatrice en mode BGN, puis calculer la valeur capitalisée, comme suit :
+1. Saisissez 5, puis appuyez sur N pour obtenir 5
+2. Saisissez 8, puis appuyez sur I/Y pour obtenir 8
+3. Saisissez −100 000, puis appuyez sur PV pour obtenir −100 000
+4. Saisissez −15 000, puis appuyez sur PMT pour obtenir −15 000
+5. Appuyez sur COMP FV pour obtenir 241 971,7432
+Donc, à la fin des cinq ans, la valeur du portefeuille de Stéphane serait de 241 971,74 $.
+VALEUR ACTUALISÉE D’UN VERSEMENT UNIQUE
+Jusqu’à présent, nous nous sommes concentrés sur le calcul de la valeur capitalisée. Toutefois, à titre de conseiller,
+vous pouvez être appelé à calculer la valeur actualisée à partir d’une valeur capitalisée connue. Pour calculer la
+valeur actualisée d’un versement unique effectué à une date future, vous devez reformuler l’équation A.1 de sorte à
+trouver la valeur de PV, comme il est indiqué à l’équation A.4.
+Équation A.4 – Valeur actualisée d’un versement unique
+FV = PV ´(1+ i)n
+FV
+PV =
+(1+ i)n
+Toutes les variables ont les mêmes valeurs que dans l’équation A.1.
+LE SAVIEZ-VOUS?
+Selon le calcul effectué, la variable i utilisée dans le calcul de la valeur actualisée s’appelle taux
+d’actualisation, taux exigé ou taux de rendement interne.
+© CSI
+
+--- Page 32 ---
+4 • 32 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 1
+EXEMPLE
+Un placement promet de verser 1 480,24 $ à la fin d’une période de 10 ans. Si le taux d’actualisation de
+placements présentant un niveau de risque similaire est de 4 %, composé une fois l’an, quelle est la valeur
+actualisée du placement? Autrement dit, combien un épargnant doit-il investir pour dégager un rendement
+annuel de 4 %, soit un taux proportionnel au risque couru? Vous pouvez faire les calculs nécessaires à l’aide de
+l’équation A.4 ou recourir aux fonctions de valeur temporelle de l’argent d’une calculatrice financière, comme
+suit :
+1. Saisissez 10, puis appuyez sur N pour obtenir 10
+2. Saisissez 4, puis appuyez sur I/Y pour obtenir 4
+3. Saisissez 0, puis appuyez sur PMT pour obtenir 0
+4. Saisissez 1 480,24, puis appuyez sur FV pour obtenir 1 480,24
+5. Appuyez sur COMP PV pour obtenir −999,997 ou 1 000,00
+Penchons-nous maintenant sur un problème plus complexe, dans lequel on propose à votre client 5 000 $
+aujourd’hui ou 7 000 $ garantis dans cinq ans. Actuellement, un placement garanti de cinq ans peut
+rapporter 8 % l’an. Votre client n’a pas immédiatement besoin de cet argent. Lequel de ces deux placements
+recommanderiez-vous au client?
+Vous pouvez répondre à cette question de deux façons. La première méthode consiste à calculer la valeur
+actualisée de 7 000 $ et à la comparer à 5 000 $. La deuxième méthode consiste à calculer la valeur capitalisée
+de 5 000 $ et à la comparer à 7 000 $. Quelle que soit la méthode choisie, vous arriverez à la même solution et,
+dans les deux cas, le client devrait choisir le montant le plus élevé.
+Pour comparer des valeurs actualisées, déterminez, à l’aide des fonctions de valeur temporelle de l’argent de
+votre calculatrice financière, la valeur actualisée de 7 000 $ à recevoir dans cinq ans selon un taux d’actualisation
+de 8 %. Voici le calcul :
+1. Saisissez 5, puis appuyez sur N pour obtenir 5
+2. Saisissez 8, puis appuyez sur I/Y pour obtenir 8
+3. Saisissez 0, puis appuyez sur PMT pour obtenir 0
+4. Saisissez 7 000, puis appuyez sur FV pour obtenir 7 000
+5. Appuyez sur COMP PV pour arriver à −4 764,08
+Étant donné que le montant de 7 000 $ actualisé à un taux annuel de 8 % est inférieur à 5 000 $, vous devez
+conseiller à votre client d’accepter immédiatement les 5 000 $.
+Vous arriverez au même résultat en comparant les valeurs capitalisées à l’aide des fonctions de valeur temporelle
+de l’argent de votre calculatrice financière, comme suit :
+1. Saisissez 5, puis appuyez sur N pour obtenir 5
+2. Saisissez 8, puis

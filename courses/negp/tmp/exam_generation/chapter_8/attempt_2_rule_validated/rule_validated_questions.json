@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre Miller demande \u00e0 son conseiller d'expliquer la diff\u00e9rence entre une d\u00e9duction fiscale et un cr\u00e9dit d'imp\u00f4t. Quelle affirmation distingue le mieux ces deux m\u00e9canismes fiscaux?",
+      "options": {
+        "A": "Une d\u00e9duction fiscale s'applique apr\u00e8s le calcul de l'imp\u00f4t pour r\u00e9duire la facture finale, tandis qu'un cr\u00e9dit d'imp\u00f4t r\u00e9duit le revenu imposable avant le calcul.",
+        "B": "Une d\u00e9duction fiscale et un cr\u00e9dit d'imp\u00f4t r\u00e9duisent tous deux le revenu imposable, mais la d\u00e9duction s'applique avant et le cr\u00e9dit apr\u00e8s les autres ajustements.",
+        "C": "Une d\u00e9duction fiscale offre un avantage fixe ind\u00e9pendant du revenu, tandis qu'un cr\u00e9dit d'imp\u00f4t varie selon le taux marginal d'imposition du contribuable.",
+        "D": "Une d\u00e9duction fiscale r\u00e9duit le revenu imposable avant le calcul de l'imp\u00f4t, tandis qu'un cr\u00e9dit d'imp\u00f4t r\u00e9duit directement le montant d'imp\u00f4t \u00e0 payer apr\u00e8s le calcul."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Une d\u00e9duction fiscale r\u00e9duit d'abord le revenu imposable (la base de calcul), ce qui signifie que l'\u00e9conomie d'imp\u00f4t d\u00e9pend du taux marginal du contribuable. Un cr\u00e9dit d'imp\u00f4t s'applique apr\u00e8s que l'imp\u00f4t ait \u00e9t\u00e9 calcul\u00e9 et r\u00e9duit directement le montant \u00e0 payer, dollar pour dollar. Par exemple, une d\u00e9duction de 1000$ pour quelqu'un impos\u00e9 \u00e0 40% \u00e9conomise 400$, tandis qu'un cr\u00e9dit de 1000$ \u00e9conomise toujours 1000$.",
+      "concept_tested": "Distinction entre d\u00e9duction fiscale et cr\u00e9dit d'imp\u00f4t",
+      "difficulty_notes": "Cette distinction fondamentale est souvent confondue par les clients. La compr\u00e9hension de l'impact diff\u00e9rentiel selon le taux marginal ajoute de la complexit\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce distracteur inverse les d\u00e9finitions de d\u00e9duction et cr\u00e9dit d'imp\u00f4t, une confusion fr\u00e9quente chez les contribuables qui m\u00e9langent l'ordre d'application de ces m\u00e9canismes."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ce distracteur reconna\u00eet correctement une s\u00e9quence d'application, mais commet l'erreur d'affirmer que les deux m\u00e9canismes affectent le revenu imposable plut\u00f4t que de distinguer revenu imposable et imp\u00f4t \u00e0 payer."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Ce distracteur inverse correctement les caract\u00e9ristiques d'avantage variable et fixe, mais les attribue aux mauvais m\u00e9canismes, ce qui peut tromper ceux qui connaissent partiellement la relation avec le taux marginal."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:19:42.172645",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:42.234907",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 1,
+  "timestamp": "2026-01-09T12:19:42.234907"
+}

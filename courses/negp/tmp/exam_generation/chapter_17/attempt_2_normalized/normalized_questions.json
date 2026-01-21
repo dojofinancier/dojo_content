@@ -1,0 +1,166 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en placement utilise une plateforme qui génère automatiquement des recommandations de portefeuille basées sur le profil de risque du client, sans intervention humaine directe dans le processus de sélection des titres. Quel type de service cette plateforme représente-t-elle?",
+      "options": {
+        "A": "Un service de gestion discrétionnaire",
+        "B": "Un système de négociation automatisée",
+        "C": "Un service de robot-conseiller",
+        "D": "Un service de courtage en ligne"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les robots-conseillers sont des plateformes technologiques qui utilisent des algorithmes pour automatiser le processus de conseil en placement et la gestion de portefeuille. Contrairement à la gestion discrétionnaire traditionnelle où un gestionnaire humain prend les décisions, les robots-conseillers génèrent automatiquement des recommandations personnalisées basées sur le profil de risque et les objectifs du client, sans intervention humaine directe dans la sélection des titres. Cette automatisation distingue les robots-conseillers des autres services financiers numériques.",
+      "concept_tested": "Services de robots-conseillers et technologie financière (fintech)",
+      "difficulty_notes": "Le candidat doit distinguer les robots-conseillers des autres formes de technologie financière comme l'intelligence artificielle générale ou les outils d'analyse de données.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'automatisation algorithmique avec la gestion discrétionnaire, car les deux impliquent des décisions de placement prises sans consultation préalable du client pour chaque transaction, mais la gestion discrétionnaire requiert une intervention humaine directe."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait associer la plateforme numérique à un simple courtage en ligne, ne reconnaissant que l'aspect technologique sans identifier la composante d'automatisation des recommandations par algorithmes qui caractérise les robots-conseillers."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'automatisation des recommandations de portefeuille avec les systèmes de négociation automatisée (algorithmic trading), qui exécutent automatiquement des ordres boursiers selon des paramètres prédéfinis, mais ne fournissent pas de recommandations basées sur le profil client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:37:15.104569",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:37:15.589743",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Sophie, une investisseuse de 45 ans, souhaite investir dans un FNB qui sélectionne ses titres en fonction de facteurs comme la volatilité, le momentum et la valeur plutôt que simplement répliquer un indice pondéré par la capitalisation boursière. Quel type de FNB correspond à cette approche?",
+      "options": {
+        "A": "Un FNB à gestion active",
+        "B": "Un FNB à bêta intelligent",
+        "C": "Un FNB pondéré équitablement",
+        "D": "Un FNB indiciel traditionnel"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les FNB à bêta intelligent (smart beta) utilisent des règles systématiques basées sur des facteurs boursiers spécifiques comme la volatilité, le momentum, la valeur ou la qualité pour sélectionner et pondérer les titres. Contrairement aux FNB indiciels traditionnels qui répliquent passivement un indice pondéré par la capitalisation boursière, les FNB à bêta intelligent cherchent à capturer des primes de risque spécifiques tout en maintenant une approche règles-based. Cette stratégie factorielle systématique se situe entre la gestion indicielle passive et la gestion active discrétionnaire.",
+      "concept_tested": "FNB à bêta intelligent et facteurs boursiers",
+      "difficulty_notes": "La difficulté réside dans la distinction entre les FNB indiciels traditionnels, les FNB gérés activement et les FNB à bêta intelligent qui représentent une approche hybride.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait confondre les deux types de FNB, sachant que les FNB indiciels sont les plus courants et qu'ils suivent également des indices boursiers, sans distinguer la méthode de pondération utilisée"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait penser qu'utiliser des facteurs pour sélectionner des titres équivaut à une gestion active, car il y a une sélection qui va au-delà de la simple réplication d'indice, sans reconnaître que le bêta intelligent suit des règles systématiques"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait associer l'utilisation de facteurs alternatifs à une pondération équitable des titres, pensant qu'éviter la capitalisation boursière signifie donner un poids égal à chaque titre"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:37:15.081617",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:37:15.594774",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Marc envisage d'intégrer des critères d'investissement responsable dans son portefeuille. Quels sont les trois piliers principaux qu'il devrait considérer dans cette approche?",
+      "options": {
+        "A": "La rentabilité, la liquidité et la solvabilité financière",
+        "B": "La diversification, l'horizon temporel et la tolérance au risque",
+        "C": "Les actions, les obligations et les produits alternatifs",
+        "D": "Les questions environnementales, sociales et de gouvernance (ESG)"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. L'investissement responsable repose sur les trois piliers ESG : l'environnement (changements climatiques, gestion des ressources), le social (droits humains, conditions de travail, relations communautaires) et la gouvernance (éthique, rémunération des dirigeants, structure du conseil). Ces critères permettent d'évaluer les pratiques durables des entreprises au-delà des seuls indicateurs financiers. L'intégration ESG vise à identifier les risques et opportunités non financiers qui peuvent influencer la performance à long terme.",
+      "concept_tested": "Investissement responsable et critères ESG",
+      "difficulty_notes": "Le candidat doit connaître les trois composantes ESG et comprendre qu'elles forment un cadre intégré pour l'investissement responsable, au-delà de simples exclusions sectorielles.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les critères ESG de l'investissement responsable avec les critères traditionnels d'analyse financière fondamentale, qui sont effectivement importants mais ne constituent pas les piliers de l'approche responsable"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Ces trois éléments sont effectivement des piliers essentiels de la planification de portefeuille et de la politique de placement, mais ils relèvent de la gestion traditionnelle plutôt que de l'approche d'investissement responsable spécifique"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les piliers conceptuels de l'investissement responsable avec les catégories d'actifs principales d'un portefeuille, bien que ces classes d'actifs soient importantes pour la construction de portefeuille"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:37:15.524431",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:37:15.594774",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 3,
+  "timestamp": "2026-01-09T12:37:15.594774",
+  "normalization_stats": {
+    "length_balanced": 3,
+    "distribution_balanced": false
+  }
+}

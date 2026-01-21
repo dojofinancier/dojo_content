@@ -1,0 +1,83 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine rencontre un nouveau client qui mentionne avoir accès à de nombreuses informations financières en ligne et souhaite comprendre ce que le conseiller peut lui apporter de plus. Quelle approche caractérise le mieux le rôle du conseiller en gestion de patrimoine dans le contexte actuel?",
+      "options": {
+        "A": "Une méthode holistique de gestion de patrimoine combinée à l'accès à des spécialistes pour répondre aux besoins complexes du client",
+        "B": "Une sélection de titres supérieure basée sur l'analyse technique et fondamentale pour générer des rendements optimaux",
+        "C": "Un service de gestion discrétionnaire automatisée permettant d'ajuster le portefeuille selon les conditions du marché",
+        "D": "La fourniture d'informations financières en temps réel et l'exécution rapide d'ordres pour maximiser les opportunités de marché"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Dans le contexte actuel où l'information financière est largement accessible en ligne, la valeur ajoutée du conseiller en gestion de patrimoine réside dans son approche holistique qui considère l'ensemble de la situation financière du client (fiscalité, succession, assurance, retraite, placements). Le conseiller offre également l'accès à un réseau de spécialistes (avocats fiscalistes, comptables, planificateurs successoraux) pour répondre aux besoins complexes que les informations génériques en ligne ne peuvent adresser. Cette combinaison d'expertise globale et spécialisée dépasse largement la simple fourniture d'informations ou la sélection de titres.",
+      "concept_tested": "Rôle et valeur ajoutée du conseiller en gestion de patrimoine",
+      "difficulty_notes": "La question teste la compréhension de l'évolution du rôle du conseiller face à la démocratisation de l'information financière.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser que l'avantage principal du conseiller est l'accès rapide aux marchés et aux données, confondant le rôle du conseiller avec celui d'un courtier en ligne ou d'une plateforme de négociation"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que la valeur ajoutée réside principalement dans la capacité du conseiller à choisir les meilleurs placements, ne retenant qu'un aspect traditionnel du rôle sans considérer l'approche globale moderne"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre le rôle personnalisé du conseiller avec les services de robo-conseillers, pensant que l'automatisation et la réactivité aux marchés constituent la principale différenciation"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:27:26.235761",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:27:46.684565",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question évalue efficacement la compréhension du rôle moderne du conseiller en gestion de patrimoine face à l'accessibilité croissante de l'information financière en ligne. Il s'agit d'un concept fondamental et pertinent pour la finance réglementaire canadienne.\n\nPoints forts:\n- La question teste l'application et l'analyse (niveau cognitif supérieur) plutôt que la simple mémorisation. Elle demande au candidat de comprendre la valeur ajoutée du conseiller au-delà de ce qui est accessible en ligne.\n- Le scénario est réaliste et professionnel : une situation courante où un nouveau client remet en question la valeur ajoutée du conseiller.\n- La bonne réponse (A) est clairement correcte et bien fondée. Elle capture l'essence de la gestion de patrimoine holistique et du rôle de coordonnateur du conseiller.\n- Les distracteurs sont de bonne qualité et reflètent des erreurs conceptuelles courantes :\n  * Option B suggère que la sélection de titres supérieure est la valeur principale (erreur fréquente).\n  * Option C présente l'automatisation comme différenciatrice (pertinent mais partiel).\n  * Option D confond accès aux informations et exécution rapide avec la valeur du conseil (directement contredite par la prémisse).\n- L'explication est complète, pédagogique et justifie clairement pourquoi A est supérieur aux autres réponses.\n- Le français est correct, la terminologie est appropriée (approche holistique, réseau de spécialistes, etc.).\n- Aucune référence indue au matériel source détectée.\n\nPoints à améliorer légèrement:\n- L'option A est légèrement plus longue que les autres (environ 23 mots contre 15-18 pour B, C, D). Bien que la différence ne soit pas drastique, elle pourrait être streamlinée sans perdre de contenu essentiel. Exemple: \"Une approche holistique combinée à l'accès à des spécialistes pour répondre aux besoins complexes du client\".\n- L'explication pourrait brièvement (1-2 phrases) expliquer pourquoi les distracteurs sont insuffisants, bien que l'explication actuelle soit déjà solide.\n- La question suppose une bonne compréhension de ce que signifie \"gestion de patrimoine holistique\". Les candidats moins expérimentés pourraient hésiter entre A et C, bien que cette ambiguïté soit minimale et appropriée pour un examen de niveau professionnel.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.87,
+          "_token_usage": {
+            "input_tokens": 2874,
+            "output_tokens": 1107
+          }
+        },
+        "timestamp": "2026-01-09T11:27:58.100061",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 1,
+  "timestamp": "2026-01-09T11:28:04.774186",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

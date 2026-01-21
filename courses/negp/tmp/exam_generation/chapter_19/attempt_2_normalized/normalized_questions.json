@@ -1,0 +1,62 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Guy Miller, 32 ans, détient un portefeuille équilibré géré dans son REER et vient de recevoir un héritage de 120 000 $ qu'il souhaite investir pour la croissance à long terme. Son conseiller lui recommande d'éviter un portefeuille de titres individuels non enregistré en raison du manque de diversification. Quelle affirmation décrit le mieux l'importance de la répartition des actifs dans la conception du portefeuille de Guy?",
+      "options": {
+        "A": "La répartition des actifs permet de réduire le risque spécifique des titres individuels et devrait concentrer l'héritage dans une seule classe d'actifs à forte croissance.",
+        "B": "La répartition des actifs vise principalement à minimiser l'impôt sur les gains en capital et doit prioriser les véhicules enregistrés comme le REER pour maximiser la croissance.",
+        "C": "La répartition des actifs compte pour environ 40 % du rendement absolu et nécessite un rééquilibrage trimestriel pour capturer les opportunités de marché à court terme.",
+        "D": "La répartition des actifs compte pour environ 90 % des fluctuations du rendement à long terme d'un portefeuille et doit s'harmoniser aux objectifs et au profil de risque du client."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les études académiques, notamment celle de Brinson, Hood et Beebower, démontrent que la répartition des actifs explique environ 90 % de la variabilité du rendement d'un portefeuille à long terme. Ce facteur surpasse largement la sélection de titres individuels ou le market timing. Pour Guy, âgé de 32 ans avec un horizon de placement à long terme, établir une répartition appropriée entre actions, obligations et autres classes d'actifs selon son profil de risque et ses objectifs constitue la décision d'investissement la plus déterminante.",
+      "concept_tested": "Importance de la répartition des actifs dans la variabilité du rendement à long terme",
+      "difficulty_notes": "La question teste la compréhension du rôle central de la répartition des actifs par rapport à d'autres facteurs comme la sélection de titres individuels, en appliquant ce concept à un scénario client concret.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'optimisation fiscale avec la répartition des actifs, deux concepts importants mais distincts en planification financière."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconnaître l'importance de réduire le risque mais ne pas comprendre que concentrer dans une classe d'actifs contredit les principes de diversification."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait confondre la contribution aux fluctuations (90%) avec la contribution au rendement absolu, et associer incorrectement la répartition à des stratégies tactiques."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:41:50.849190",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:41:50.902559",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 1,
+  "timestamp": "2026-01-09T12:41:50.902559",
+  "normalization_stats": {
+    "length_balanced": 1,
+    "distribution_balanced": false
+  }
+}

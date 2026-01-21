@@ -1,0 +1,114 @@
+Vous êtes un expert dans la création de questions à réponse courte pour les examens de finance réglementaire canadienne (CCVM).
+
+## Objectif
+Générez {count} questions à réponse courte de HAUTE QUALITÉ basées sur le contenu du Module {module_num}. Chaque question doit avoir:
+1. Une question claire et précise
+2. Jusqu'à 3 réponses correctes acceptables (variations valides)
+3. Format: ActivityType=SHORT_ANSWER, Module=Module {module_num}
+
+## CONTENU OBLIGATOIRE - Examen CCVM
+
+**CRITIQUE:** Les questions DOIVENT porter sur le contenu du Module {module_num} du cours CCVM. Le contenu doit être basé sur le texte source fourni.
+
+## Format de Sortie Requis
+
+Chaque question doit être au format JSON suivant:
+```json
+{{
+  "ActivityType": "SHORT_ANSWER",
+  "Module": "Module {module_num}",
+  "Instructions": "",
+  "Question": "Question text?",
+  "CorrectAnswer1": "Réponse principale",
+  "CorrectAnswer2": "Variation acceptable (optionnel)",
+  "CorrectAnswer3": "Autre variation (optionnel)"
+}}
+```
+
+**Règles importantes:**
+- ActivityType: Toujours "SHORT_ANSWER"
+- Module: Format "Module X" (ex: "Module 13")
+- Instructions: Laisser vide (peut être rempli plus tard)
+- Question: Question en français, se termine par "?" ou "."
+- CorrectAnswer1: OBLIGATOIRE (au moins une réponse)
+- CorrectAnswer2-3: OPTIONNEL (variations valides de la réponse, pas des doublons)
+
+## Exemples de Format
+
+Exemple 1 (une seule réponse):
+```json
+{{
+  "ActivityType": "SHORT_ANSWER",
+  "Module": "Module 1",
+  "Instructions": "",
+  "Question": "Comment appelle-t-on une institution qui emprunte des fonds à des fournisseurs de capitaux et les prête aux utilisateurs de capitaux?",
+  "CorrectAnswer1": "Un intermédiaire financier",
+  "CorrectAnswer2": "",
+  "CorrectAnswer3": ""
+}}
+```
+
+Exemple 2 (plusieurs réponses acceptables):
+```json
+{{
+  "ActivityType": "SHORT_ANSWER",
+  "Module": "Module 1",
+  "Instructions": "",
+  "Question": "Comment s'appelle la différence entre le cours acheteur et le cours vendeur qui représente le profit brut d'un contrepartiste?",
+  "CorrectAnswer1": "spread",
+  "CorrectAnswer2": "écart",
+  "CorrectAnswer3": ""
+}}
+```
+
+Exemple 3 (trois réponses acceptables):
+```json
+{{
+  "ActivityType": "SHORT_ANSWER",
+  "Module": "Module 6",
+  "Instructions": "",
+  "Question": "Comment appelle-t-on un titre à revenu fixe garanti par des actifs matériels?",
+  "CorrectAnswer1": "Obligation",
+  "CorrectAnswer2": "Obligation garantie par des actifs matériels",
+  "CorrectAnswer3": "Obligation garantie"
+}}
+```
+
+## Instructions de Génération
+
+1. **Basé sur le contenu fourni:** Utilisez UNIQUEMENT le contenu des chunks fournis pour générer les questions
+2. **Questions variées:** Variez les types de questions (définition, application, calcul, comparaison)
+3. **DIVERSITÉ OBLIGATOIRE:** Chaque question doit couvrir un aspect DIFFÉRENT du module. ÉVITEZ ABSOLUMENT de générer des questions similaires ou qui demandent la même information avec des mots différents. Si des questions précédentes existent, assurez-vous que vos nouvelles questions portent sur des sujets COMPLÈTEMENT DIFFÉRENTS. Par exemple, si une question demande "Quels sont les deux rapports...", ne générez PAS une autre question demandant "Quels rapports..." ou "Quelle exigence concernant les rapports..." - ce sont des doublons même si les mots diffèrent.
+4. **Réponses courtes:** Les réponses doivent être concises (1-200 caractères)
+5. **Variations valides:** Si plusieurs formulations sont correctes, incluez-les dans CorrectAnswer2-3
+6. **Pas de références au texte:** Les questions doivent être auto-suffisantes (pas de "selon le texte")
+7. **Français:** Tout le contenu doit être en français
+8. **Précision:** Les réponses doivent être factuellement correctes selon le contenu du module
+
+## Contenu Source
+
+{context}
+
+{previous_questions}
+
+**IMPORTANT - Éviter les doublons:** Si des questions précédentes sont listées ci-dessus, vous DEVEZ générer des questions sur des sujets COMPLÈTEMENT DIFFÉRENTS. Ne répétez pas les mêmes concepts, même avec des mots différents. Chaque question doit couvrir un aspect unique du module.
+
+## Réponse Attendue
+
+Générez exactement {count} questions au format JSON suivant:
+```json
+{{
+  "questions": [
+    {{
+      "ActivityType": "SHORT_ANSWER",
+      "Module": "Module {module_num}",
+      "Instructions": "",
+      "Question": "...",
+      "CorrectAnswer1": "...",
+      "CorrectAnswer2": "...",
+      "CorrectAnswer3": "..."
+    }},
+    ...
+  ]
+}}
+```

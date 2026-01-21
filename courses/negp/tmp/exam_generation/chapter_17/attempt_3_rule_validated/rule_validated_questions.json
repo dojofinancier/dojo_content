@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en placement explique \u00e0 son client les caract\u00e9ristiques des FNB \u00e0 b\u00eata intelligent par rapport aux FNB indiciels traditionnels. Quelle affirmation d\u00e9crit le mieux la distinction entre ces deux types de produits?",
+      "options": {
+        "A": "Les FNB \u00e0 b\u00eata intelligent offrent une gestion active discr\u00e9tionnaire o\u00f9 le gestionnaire s\u00e9lectionne les titres selon son jugement, alors que les FNB indiciels traditionnels suivent une approche passive sans intervention humaine dans la s\u00e9lection.",
+        "B": "Les FNB \u00e0 b\u00eata intelligent d\u00e9tiennent exclusivement des produits d\u00e9riv\u00e9s pour r\u00e9pliquer la performance d'un indice, tandis que les FNB indiciels traditionnels investissent directement dans les titres sous-jacents de l'indice de r\u00e9f\u00e9rence.",
+        "C": "Les FNB \u00e0 b\u00eata intelligent g\u00e9n\u00e8rent automatiquement des rendements sup\u00e9rieurs gr\u00e2ce \u00e0 leur r\u00e9\u00e9quilibrage fr\u00e9quent, contrairement aux FNB indiciels traditionnels qui maintiennent une allocation statique sans ajustements p\u00e9riodiques.",
+        "D": "Les FNB \u00e0 b\u00eata intelligent utilisent des facteurs boursiers sp\u00e9cifiques pour s\u00e9lectionner et pond\u00e9rer les titres, contrairement aux FNB indiciels traditionnels qui r\u00e9pliquent passivement un indice pond\u00e9r\u00e9 selon la capitalisation boursi\u00e8re."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les FNB \u00e0 b\u00eata intelligent (smart beta) utilisent des approches syst\u00e9matiques bas\u00e9es sur des facteurs boursiers sp\u00e9cifiques comme la valeur, le momentum, la qualit\u00e9 ou la faible volatilit\u00e9 pour s\u00e9lectionner et pond\u00e9rer les titres. En revanche, les FNB indiciels traditionnels r\u00e9pliquent passivement un indice de r\u00e9f\u00e9rence en respectant sa pond\u00e9ration par capitalisation boursi\u00e8re, sans crit\u00e8res de s\u00e9lection additionnels. Cette distinction fondamentale positionne les FNB \u00e0 b\u00eata intelligent entre la gestion passive pure et la gestion active discr\u00e9tionnaire.",
+      "concept_tested": "Distinction entre FNB \u00e0 b\u00eata intelligent et FNB indiciels traditionnels",
+      "difficulty_notes": "La difficult\u00e9 r\u00e9side dans la compr\u00e9hension nuanc\u00e9e entre deux approches de gestion passive qui diff\u00e8rent par leur m\u00e9thodologie de construction de portefeuille, et non par leur objectif de suivre un indice.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les FNB \u00e0 b\u00eata intelligent avec les FNB activement g\u00e9r\u00e9s, car les deux s'\u00e9cartent de la simple r\u00e9plication indicielle, sans comprendre que le b\u00eata intelligent reste une approche syst\u00e9matique bas\u00e9e sur des r\u00e8gles."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer l'innovation des FNB \u00e0 b\u00eata intelligent \u00e0 l'utilisation de produits d\u00e9riv\u00e9s, confondant la strat\u00e9gie de construction du portefeuille avec les m\u00e9thodes de r\u00e9plication synth\u00e9tique utilis\u00e9es par certains FNB."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le r\u00e9\u00e9quilibrage syst\u00e9matique des FNB \u00e0 b\u00eata intelligent garantit une surperformance, sans comprendre que ces produits visent \u00e0 capturer des primes de risque sp\u00e9cifiques sans promesse de rendements sup\u00e9rieurs garantis."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:37:55.915852",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:37:55.960779",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 1,
+  "timestamp": "2026-01-09T12:37:55.960779"
+}

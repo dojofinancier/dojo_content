@@ -1,0 +1,90 @@
+21,14413612
+10. Saisissez 100, puis appuyez sur = pour obtenir 2 114,413612
+Étapes de calcul à l’aide des fonctions de valeur temporelle de l’argent de la calculatrice :
+1. Saisissez 540, puis appuyez sur N pour obtenir 540 (ou 12 × 45)
+2. Saisissez 0,566666667, puis appuyez sur I/Y pour obtenir 0,566666667 (ou 6,8 % ÷ 12)
+3. Saisissez −100, puis appuyez sur PV pour obtenir −100
+4. Saisissez 0, puis appuyez sur PMT pour obtenir 0
+5. Appuyez sur COMP FV pour obtenir 2 114,413611
+Donc, à la fin des 45 ans, la valeur du portefeuille de l’épargnant no 1 serait de 2 114,41 $.
+CALCUL DU TAUX D’INTÉRÊT EFFECTIF
+Comme le montrent les exemples précédents, le taux d’intérêt annuel indiqué peut être différent du taux d’intérêt
+annuel effectif, qui est le taux d’intérêt effectivement gagné. La différence entre ces deux taux peut être considérable.
+Par exemple, le taux d’intérêt annuel effectif imputé au solde de certaines cartes de crédit est habituellement beaucoup
+plus élevé que le taux d’intérêt annuel indiqué, du fait que ce dernier taux (déjà élevé) est composé quotidiennement.
+LE SAVIEZ-VOUS?
+Le taux d’intérêt annuel indiqué est parfois appelé « taux annuel du coût d’emprunt (TAC) ». Il s’ensuit
+que le taux d’intérêt annuel effectif est parfois appelé TAE.
+© CSI
+
+--- Page 29 ---
+CHAPITRE 4 ÉVALUER LA SITUATION FINANCIÈRE ACTUELLE DU CLIENT 4 • 29
+L’équation A.3 sert à calculer le taux d’intérêt annuel effectif. Cette formule est la meilleure mesure à utiliser pour
+comparer les taux d’intérêt de divers placements ou prêts.
+Équation A.3 – Taux d’intérêt annuel effectif
+TAE = é1+(taux annuel indiqué f)ùn´f -1
+êë úû
+Où n et f ont le même sens que celui dans l’équation A.2.
+EXEMPLE
+Trois banques offrent des comptes d’épargne assortis des taux d’intérêt suivants :
+Banque no 1 : 9,75 %, composé quotidiennement
+Banque no 2 : 10,0 %, composé trimestriellement
+Banque no 3 : 10,25 %, composé annuellement
+Pour savoir quelle banque offre le meilleur rendement annuel sur un compte d’épargne, vous devez calculer le
+taux d’intérêt annuel effectif sur chaque compte, comme suit :
+Banque no 1 : (1 + 0,0975/365)1 × 365 − 1 = 10,24 %
+Banque no 2 : (1 + 0,10/4)1 × 4 − 1 = 10,38 %
+Banque no 3 : (1 + 0,1025/1)1 × 1 − 1 = 10,25 %
+Ainsi, le compte d’épargne assorti d’un taux annuel de 10 %, composé chaque trimestre, offre le taux d’intérêt
+annuel effectif le plus élevé et donc le meilleur rendement annuel. Vous pouvez aussi résoudre ces problèmes au
+moyen d’une calculatrice financière dotée de la fonction EFF. Dans les étapes ci-dessous, nous supposons que la
+fonction EFF est une fonction de deuxième niveau :
+Banque no 1
+1. Saisissez 365, puis appuyez sur (x,y) pour obtenir 0,00
+2. Saisissez 9,75, puis appuyez sur 2ndF EFF pour obtenir 10,24
+Banque no 2
+1. Saisissez 4, puis appuyez sur (x,y) pour obtenir 0,00
+2. Saisissez 10, puis appuyez sur 2ndF EFF pour obtenir 10,38
+Banque no 3
+1. Saisissez 1, puis appuyez sur (x,y) pour obtenir 0,00
+2. Saisissez 10,25, puis appuyez sur 2ndF EFF pour obtenir 10,25
+Cet exemple illustre deux choses : La première, c’est que le taux le plus élevé indiqué pour un placement n’est pas
+nécessairement le meilleur. La deuxième, c’est que la fréquence de capitalisation de l’intérêt peut entraîner une
+différence considérable entre le taux indiqué et le taux effectif.
+LE SAVIEZ-VOUS?
+Règle no 4 des calculs relatifs à la valeur temporelle de l’argent : Lorsque l’intérêt est composé une fois
+l’an, le taux annuel effectif est égal au taux annuel indiqué. Quand le taux est composé plusieurs fois par
+an, le taux effectif est toujours plus élevé que le taux annuel indiqué.
+© CSI
+
+--- Page 30 ---
+4 • 30 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 1
+VALEUR CAPITALISÉE DE VERSEMENTS PÉRIODIQUES
+À titre de conseiller, vous êtes souvent appelé à calculer la valeur future d’une série de versements périodiques. Un
+client peut par exemple vous demander de calculer la valeur de son portefeuille dans cinq ans s’il y verse 15 000 $
+par an au cours de cette période.
+Dans les calculs relatifs à la valeur temporelle de l’argent, le terme versements périodiques s’entend de toute série de
+versements réguliers. Par définition, ces flux sont des versements effectués pendant une période déterminée et ne
+varient pas d’un versement à l’autre.
+Il existe divers types de versements périodiques, selon le moment où ils sont effectués.
+Versement de fin de Comme leur nom l’indique, les versements de fin de période sont effectués à la fin de
+période chaque période.
+Versement de début de Les versements de début de période sont bien évidemment effectués au début de chaque
+période période.
+Versement différé On parle de versements différés lorsque les versements ne sont pas faits dès la première
+période.
+Vous pouvez utiliser une formule pour calculer la valeur capitalisée de ces versements; toutefois, il vaut mieux le
+faire au moyen des fonctions de valeur temporelle de l’argent d’une calculatrice. Les étapes à suivre pour établir la
+valeur capitalisée d’un portefeuille figurent dans l’exemple suivant :
+EXEMPLE
+Jamal, un de vos clients, prévoit ajouter à son portefeuille 15 000 $ à la fin de chacune des cinq prochaines années.
+Ce type d’apports représente des versements de fin de période. Le portefeuille de Jamal, d’une valeur initiale de 0 $,
+dégage un rendement annuel de 8 %. La valeur du portefeuille à la fin de la cinquième année est calculée ainsi :
+1. Saisissez 5, puis appuyez sur N pour obtenir 5
+2. Saisissez 8, puis appuyez sur I/Y pour obtenir 8
+3. Saisissez 0, puis appuyez sur PV pour obtenir 0
+4. Saisissez −15 000, puis appuyez sur PMT pour obtenir −15 000
+5. Appuyez sur COMP FV pour obtenir 87 999,01
+Calculez maintenant la valeur du portefeuille si Jamal effectue ses versements au début de chaque année à
+compter d’aujourd’hui. Ce type d’apports représente des versements de début de période. Tout comme dans le
+cas des versements de fin de période, il y a cinq versements égaux. Par ailleurs, la valeur capital

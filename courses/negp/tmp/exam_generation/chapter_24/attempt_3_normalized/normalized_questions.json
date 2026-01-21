@@ -1,0 +1,550 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marie et Jean, un couple de 62 ans, vous rencontrent pour leur évaluation semestrielle de portefeuille. Jean vous informe qu'il vient d'être diagnostiqué avec une maladie chronique qui l'empêchera de retourner au travail. Leur portefeuille actuel est composé à 70% d'actions de croissance et 30% d'obligations. Quelle est l'action la plus appropriée à prendre concernant leur portefeuille?",
+      "options": {
+        "A": "Convertir une partie du portefeuille en liquidités et maintenir les actions car ils sont encore jeunes pour la retraite et peuvent récupérer les pertes.",
+        "B": "Maintenir l'allocation actuelle car Jean pourra bénéficier de prestations d'invalidité gouvernementales qui compenseront la perte de revenus d'emploi.",
+        "C": "Revoir complètement la politique de placement et augmenter l'allocation en titres à revenu fixe pour générer des revenus réguliers tout en réduisant le risque du portefeuille.",
+        "D": "Augmenter l'allocation en actions de croissance pour compenser la perte de revenus futurs par une croissance accélérée du capital sur le long terme."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Suivi du portefeuille et adaptation aux changements de situation du client",
+      "difficulty_notes": "Nécessite de comprendre l'impact d'un changement de situation sur la stratégie de placement et d'identifier la priorité entre plusieurs actions possibles.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothèse",
+          "plausibility": "Un candidat pourrait croire que les prestations d'invalidité sont suffisantes pour maintenir le niveau de vie, sans réaliser qu'elles sont généralement limitées et insuffisantes pour un couple de ce profil."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette approche semble logique pour compenser la perte de revenus, mais ignore le fait que le couple a maintenant besoin de revenus immédiats et d'une réduction du risque."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'horizon de placement théorique (encore 3 ans avant 65 ans) avec la réalité pratique d'un besoin immédiat de revenus dû à l'invalidité."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:48:32.725239",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le changement de situation de Jean (maladie chronique empêchant le retour au travail) nécessite une révision complète de la politique de placement pour s'adapter aux nouveaux besoins de revenus réguliers et à la tolérance au risque réduite. L'augmentation de l'allocation en titres à revenu fixe génère des revenus stables nécessaires pour compenser la perte de revenus d'emploi. Cette approche respecte le principe fondamental de suivi du portefeuille qui exige d'adapter la stratégie aux changements significatifs de la situation personnelle du client.\n\nPourquoi B est incorrecte: Les prestations d'invalidité gouvernementales sont généralement insuffisantes pour maintenir le niveau de vie et ne justifient pas de maintenir un portefeuille à risque élevé sans revenus d'emploi.\n\nPourquoi D est incorrecte: Augmenter l'exposition aux actions de croissance accroît le risque alors que le couple a maintenant besoin de stabilité et de revenus réguliers.\n\nPourquoi A est incorrecte: Détenir trop de liquidités expose à l'érosion par l'inflation et ne génère pas de revenus suffisants pour les besoins à long terme.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:50:37.508496",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller en placement utilise le ratio de Sharpe pour évaluer deux fonds communs de placement pour son client. Le Fonds A a un rendement de 12% avec un écart-type de 15%, tandis que le Fonds B a un rendement de 9% avec un écart-type de 8%. Le taux sans risque est de 3%. Quelle mesure de performance ajustée au risque ces ratios permettent-ils d'évaluer?",
+      "options": {
+        "A": "Le ratio de Sharpe évalue l'efficacité du portefeuille en mesurant le rendement par dollar investi, permettant de comparer la rentabilité absolue des différents placements disponibles.",
+        "B": "Le ratio de Sharpe évalue la volatilité systématique en comparant le rendement excédentaire au bêta du portefeuille, permettant d'identifier l'exposition au risque de marché non diversifiable.",
+        "C": "Le ratio de Sharpe mesure l'alpha généré par le gestionnaire en comparant les rendements au benchmark, permettant d'évaluer la capacité de création de valeur ajoutée.",
+        "D": "Le ratio de Sharpe mesure le rendement excédentaire par unité de risque total, permettant de comparer l'efficacité de différents placements en tenant compte à la fois du rendement et de la volatilité totale du portefeuille."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Mesures de rendement ajusté en fonction du risque - Ratio de Sharpe",
+      "difficulty_notes": "Exige de comprendre la distinction entre les différentes mesures de performance ajustées au risque et leur interprétation pratique.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le ratio de Sharpe avec le ratio de Treynor, qui utilise effectivement le bêta pour mesurer le rendement ajusté au risque systématique"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait associer le ratio de Sharpe à la mesure de l'alpha, car les deux concepts évaluent la performance ajustée au risque et sont souvent utilisés ensemble"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que le ratio mesure la rentabilité absolue puisqu'il utilise les rendements du portefeuille, mais ignore l'aspect crucial de l'ajustement au risque"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:48:32.725239",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Le ratio de Sharpe mesure effectivement le rendement excédentaire par unité de risque total en divisant l'excédent de rendement (rendement du portefeuille moins taux sans risque) par l'écart-type du portefeuille. Cette mesure permet de comparer l'efficacité de différents placements en tenant compte simultanément du rendement obtenu et de la volatilité totale assumée. Dans cet exemple, le Fonds A a un ratio de Sharpe de (12%-3%)/15% = 0,60, tandis que le Fonds B a un ratio de (9%-3%)/8% = 0,75, indiquant que le Fonds B offre un meilleur rendement ajusté au risque.\n\nPourquoi B est incorrecte: Le ratio de Sharpe utilise l'écart-type (risque total), non le bêta qui mesure le risque systématique.\n\nPourquoi C est incorrecte: Le ratio de Sharpe ne mesure pas l'alpha mais compare le rendement excédentaire à la volatilité totale.\n\nPourquoi A est incorrecte: Le ratio de Sharpe évalue l'efficacité ajustée au risque, pas simplement le rendement par dollar investi.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:50:37.509497",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant le suivi efficace d'un portefeuille de placement, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Un rapport détaillé mensuel garantit la conformité aux exigences de diligence raisonnable envers tous les clients.",
+        "B": "Un suivi mensuel détaillé est nécessaire pour tous les clients, peu importe leur profil d'investisseur ou leurs objectifs à long terme.",
+        "C": "La performance doit être évaluée mensuellement contre l'indice de référence pour respecter les obligations fiduciaires.",
+        "D": "Le rééquilibrage automatique du portefeuille doit être effectué mensuellement selon les normes réglementaires."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Système efficace de suivi du portefeuille",
+      "difficulty_notes": "Teste la compréhension des nuances dans l'adaptation des pratiques de suivi aux besoins individuels des clients plutôt qu'une approche universelle.",
+      "distractor_metadata": [
+        {
+          "error_type": "règle_mauvais_contexte",
+          "plausibility": "Confond les exigences de surveillance avec le rééquilibrage, appliquant une fréquence fixe là où la flexibilité est appropriée."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond l'obligation d'évaluation de performance avec la fréquence de suivi client, utilisant un concept réglementaire valide mais mal appliqué."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique correctement le concept de diligence raisonnable mais ignore que celle-ci peut s'adapter au profil et aux besoins spécifiques du client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:48:32.725239",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. L'affirmation selon laquelle un suivi mensuel détaillé est nécessaire pour tous les clients est incorrecte car la fréquence de suivi doit être adaptée au profil d'investisseur et aux objectifs de chaque client. Un investisseur à long terme avec un profil conservateur n'a pas besoin du même niveau de surveillance qu'un trader actif. Le système de suivi efficace implique une approche personnalisée basée sur les besoins spécifiques, la tolérance au risque et l'horizon de placement de chaque client.\n\nPourquoi D est incorrecte: Le rééquilibrage automatique mensuel n'est pas une exigence réglementaire - il doit être basé sur des seuils de dérive prédéterminés.\n\nPourquoi C est incorrecte: Bien qu'un suivi régulier soit important, l'évaluation mensuelle systématique n'est pas une obligation fiduciaire absolue pour tous les portefeuilles.\n\nPourquoi A est incorrecte: Un rapport mensuel détaillé peut être excessif pour certains clients et n'est pas automatiquement requis par les normes de diligence raisonnable.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:50:37.510497",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Un client vous mentionne lors de votre rencontre trimestrielle qu'il vient d'être diagnostiqué avec une maladie chronique qui pourrait affecter sa capacité de travail dans les prochaines années. Il hésite à en parler davantage et semble mal à l'aise. Quelle est votre responsabilité principale dans cette situation?",
+      "options": {
+        "A": "Expliquer au client l'importance de divulguer tout changement pouvant avoir une incidence sur ses objectifs de placement et documenter cette information dans son énoncé de politique de placement.",
+        "B": "Recommander au client de consulter un conseiller en assurances pour évaluer ses besoins en protection et ajuster sa planification financière en conséquence.",
+        "C": "Respecter la confidentialité du client en évitant de poser des questions sur sa santé et continuer à gérer son portefeuille selon ses objectifs actuels.",
+        "D": "Encourager le client à prendre le temps de réfléchir et programmer une rencontre ultérieure pour discuter de l'impact sur ses placements quand il se sentira prêt."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Obligation de mise à jour des informations client et documentation",
+      "difficulty_notes": "La question teste la capacité du conseiller à gérer une situation délicate tout en respectant ses obligations professionnelles de maintenir à jour les informations du client.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le principe de confidentialité avec l'obligation de mise à jour des informations, pensant qu'il ne faut pas insister sur des informations personnelles sensibles"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette approche semble logique car elle aborde un aspect important (assurance), mais elle évite la responsabilité principale du conseiller de recueillir et documenter l'information pour adapter la stratégie de placement"
+        },
+        {
+          "error_type": "règle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'il faut respecter le rythme du client et son malaise, appliquant une approche empathique mais négligeant l'obligation immédiate de documentation des changements matériels"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:49:15.371396",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Dans cette situation, le conseiller a l'obligation professionnelle de maintenir les informations du client à jour, particulièrement lorsqu'un changement majeur comme une maladie chronique pourrait affecter la capacité de travail et donc les objectifs de placement. Le conseiller doit expliquer l'importance de cette divulgation pour adapter la stratégie de placement et documenter cette information dans l'énoncé de politique de placement. Cette approche respecte les standards de diligence tout en préservant la relation de confiance.\n\nPourquoi C est incorrecte: Éviter de poser des questions pertinentes néglige l'obligation de maintenir un profil client à jour.\n\nPourquoi B est incorrecte: Référer directement vers l'assurance évite la responsabilité première de mise à jour du profil de placement.\n\nPourquoi D est incorrecte: Reporter indéfiniment la discussion néglige l'obligation immédiate de documentation des changements significatifs.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:50:37.510497",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Vous analysez le rapport de portefeuille d'un client qui montre un portefeuille de 144 456$ composé de 5,16% d'espèces, 23,01% de titres à revenu fixe et 71,83% d'actions ordinaires. Le rendement actuel global est de 2,78%. Quelle composante du portefeuille génère le rendement actuel le plus élevé?",
+      "options": {
+        "A": "Les actions ordinaires avec un rendement actuel de 2,66%.",
+        "B": "Le portefeuille global avec un rendement de 2,78%.",
+        "C": "Les espèces avec un rendement actuel stable de 0,50%.",
+        "D": "Les titres à revenu fixe avec un rendement actuel de 3,65%."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Analyse et interprétation des rapports de portefeuille",
+      "difficulty_notes": "La question nécessite la capacité d'extraire et d'interpréter correctement les données d'un rapport de portefeuille réel pour identifier les performances relatives des différentes catégories d'actifs.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le rendement actuel avec la pondération du portefeuille, pensant que la plus grande allocation (71,83%) génère le meilleur rendement"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothèse",
+          "plausibility": "Un candidat pourrait valoriser la stabilité des espèces et interpréter 'le plus élevé' comme le plus prévisible ou sécuritaire, ignorant la valeur numérique"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait mal interpréter la question et donner le rendement global plutôt que d'identifier la composante spécifique ayant le meilleur rendement"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:49:15.371396",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Les titres à revenu fixe génèrent le rendement actuel le plus élevé à 3,65%, comparativement aux actions ordinaires (2,66%) et aux espèces (0,50%). Le rendement actuel mesure le revenu périodique (dividendes, intérêts, loyers) exprimé en pourcentage de la valeur marchande actuelle, et cette analyse permet d'identifier quelle classe d'actifs contribue le plus au revenu courant du portefeuille.\n\nPourquoi A est incorrecte: Les actions ordinaires affichent un rendement actuel de 2,66%, inférieur à celui des titres à revenu fixe.\n\nPourquoi C est incorrecte: Les espèces génèrent le rendement actuel le plus faible à seulement 0,50%.\n\nPourquoi B est incorrecte: Le rendement global de 2,78% est une moyenne pondérée, pas la composante individuelle la plus élevée.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:50:37.511497",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Un gestionnaire de portefeuille vous présente les résultats suivants pour un client: rendement de 19,21% en 2022, avec un rendement composé annuel moyen de 9,44% sur 4 ans. Le client s'inquiète de la volatilité après avoir vu un rendement négatif de -1,78% en novembre 2022. Quelle mesure devriez-vous privilégier pour évaluer adéquatement la performance du gestionnaire?",
+      "options": {
+        "A": "Le rendement de 19,21% en 2022, car il démontre la capacité du gestionnaire à générer des gains substantiels récemment.",
+        "B": "Le rendement sur un cycle économique complet de trois à cinq ans, car il permet d'évaluer la capacité du gestionnaire à naviguer dans différentes conditions de marché.",
+        "C": "La volatilité mensuelle mesurée par l'écart-type des rendements, car elle quantifie précisément le risque pris par le gestionnaire.",
+        "D": "Le rendement annuel de 9,44% sur 4 ans, car il représente une moyenne solide qui lisse les variations mensuelles."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Évaluation de la performance des gestionnaires de fonds",
+      "difficulty_notes": "La question teste la compréhension de l'importance d'évaluer la performance sur des périodes appropriées plutôt que de réagir aux fluctuations à court terme.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait considérer que 4 ans est une période suffisante et que la moyenne lisse effectivement les variations, mais ignore l'importance du cycle économique complet."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'évaluation de la performance avec la mesure du risque, pensant que quantifier la volatilité évalue adéquatement le gestionnaire."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothèse",
+          "plausibility": "Un candidat pourrait croire qu'un rendement récent élevé est le meilleur indicateur de performance, supposant que les résultats récents prédisent les performances futures."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:49:15.371396",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. L'évaluation sur un cycle économique complet de trois à cinq ans permet de mesurer la capacité réelle du gestionnaire à naviguer dans différentes conditions de marché (hausse, baisse, récession, expansion). Cette période lisse les variations à court terme et révèle si les performances sont dues à la compétence ou à la chance. En finance réglementaire, cette approche est privilégiée car elle offre une perspective équilibrée entre stabilité des résultats et pertinence temporelle pour l'évaluation de la gestion active.\n\nPourquoi D est incorrecte: Le rendement moyen sur 4 ans masque la distribution des performances et ne révèle pas la consistance du gestionnaire.\n\nPourquoi C est incorrecte: La volatilité mesure le risque mais pas la capacité à générer des rendements ajustés au risque sur différents cycles.\n\nPourquoi A est incorrecte: Une seule année de performance peut résulter de conditions de marché favorables plutôt que de compétence gestionnaire.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:50:37.512497",
+        "issues_found": 1,
+        "warnings": 1,
+        "length_balanced": false
+      }
+    },
+    {
+      "question_id": "q_0007",
+      "question": "Un client possède un portefeuille d'une valeur de 800 000 $ au 1er janvier. Il effectue un retrait de 50 000 $ le 30 juin et un apport de 20 000 $ le 1er octobre. Au 31 décembre, la valeur du portefeuille est de 825 000 $. En utilisant la méthode qui suppose que tous les apports ont lieu au début de la période et tous les retraits à la fin, quel est le taux de rendement du portefeuille pour l'année?",
+      "options": {
+        "A": "Le taux de rendement est de 7,14%, calculé comme suit: (825 000 $ - 800 000 $ - 20 000 $ + 50 000 $) / (800 000 $ + 20 000 $) = 55 000 $ / 820 000 $ = 6,71%",
+        "B": "Le taux de rendement est de 8,54%, en pondérant les mouvements par leur durée: valeur finale moins les flux nets divisé par la valeur initiale ajustée selon les périodes",
+        "C": "Le taux de rendement est de 6,83%, calculé comme suit: (825 000 $ - 800 000 $) / (800 000 $ - 50 000 $ + 20 000 $) = 25 000 $ / 770 000 $ = 3,25%",
+        "D": "Le taux de rendement est de 3,13%, calculé en utilisant la variation nette: (825 000 $ - 800 000 $ + 50 000 $ - 20 000 $) / 800 000 $ = 55 000 $ / 800 000 $"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Calcul du rendement d'un portefeuille avec mouvements de fonds",
+      "difficulty_notes": "La difficulté réside dans l'application correcte de la formule avec les mouvements de fonds et la compréhension que cette méthode peut sous-estimer le rendement réel si le timing des mouvements n'est pas conforme aux hypothèses.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothèse",
+          "plausibility": "Utilise la logique inverse en soustrayant les retraits du dénominateur au lieu de les ajouter au numérateur, ce qui est une erreur courante dans l'application de la méthode"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond avec une méthode de calcul simple qui ne tient pas compte du timing des mouvements de fonds, approche intuitive mais incorrecte pour cette méthode spécifique"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Mentionne correctement la pondération temporelle mais applique une formule hybride qui mélange différentes méthodes de calcul de rendement, créant de la confusion"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:49:58.967849",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. La méthode décrite suppose que les apports ont lieu au début de la période (donc le 20 000$ apport génère un rendement toute l'année) et les retraits à la fin (donc le 50 000$ retrait ne génère aucun rendement). Le calcul ajuste la valeur initiale en ajoutant les apports (800 000$ + 20 000$ = 820 000$) et calcule le gain net (825 000$ - 800 000$ - 20 000$ + 50 000$ = 55 000$), donnant 55 000$ / 820 000$ = 6,71%. Cette méthode simplifie le calcul de rendement en uniformisant les périodes d'exposition au marché.\n\nPourquoi C est incorrecte: Elle soustrait incorrectement les flux de fonds de la valeur finale plutôt que de calculer le gain réel sur investissement.\n\nPourquoi D est incorrecte: Elle ignore complètement l'impact temporel des mouvements de fonds en utilisant simplement la valeur initiale non ajustée.\n\nPourquoi B est incorrecte: Bien qu'elle mentionne la pondération par durée, elle ne fournit pas de calcul précis et le résultat ne correspond pas à la méthode spécifiée.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:50:37.512497",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0008",
+      "question": "Le rapport de portefeuille de votre client montre un taux de rendement composé annuel moyen de 9,44% sur 4 ans et de 11,50% sur 3 ans. Les rendements annuels des trois dernières années étaient respectivement de 10,06%, 5,64% et 19,21%. Quelle était la performance du portefeuille il y a 4 ans?",
+      "options": {
+        "A": "Le rendement il y a 4 ans était de 8,85%, soit la différence entre les moyennes composées de 4 ans et 3 ans ajustée pour la période",
+        "B": "Le rendement il y a 4 ans était de 11,77%, en appliquant la formule géométrique avec le taux de 11,50% sur 3 ans comme référence",
+        "C": "Le rendement il y a 4 ans était de 3,51%, ce qui peut être vérifié en calculant la moyenne géométrique des quatre rendements annuels pour obtenir 9,44%",
+        "D": "Le rendement il y a 4 ans était de 7,23%, calculé en soustrayant la moyenne des 3 dernières années du taux composé de 4 ans"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Interprétation des taux de rendement composés annuels moyens",
+      "difficulty_notes": "La difficulté consiste à comprendre la relation entre les rendements individuels et les rendements composés moyens sur différentes périodes, ainsi qu'à extraire l'information implicite du rapport.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothèse",
+          "plausibility": "Le candidat pourrait croire qu'on peut soustraire directement les moyennes arithmétiques plutôt que d'utiliser la moyenne géométrique"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond les périodes et utilise le taux de 3 ans au lieu de celui de 4 ans dans le calcul géométrique"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat applique une logique de différence entre les taux mais oublie que les moyennes géométriques ne se soustraient pas simplement"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:49:58.967849",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Pour trouver le rendement il y a 4 ans, nous devons utiliser la moyenne géométrique des rendements annuels. Avec un taux composé de 9,44% sur 4 ans, nous savons que (1 + R₁) × (1 + R₂) × (1 + R₃) × (1 + R₄) = (1,0944)⁴. En substituant les trois derniers rendements connus (10,06%, 5,64% et 19,21%) et en résolvant pour R₁, nous obtenons effectivement 3,51%. Cette méthode respecte la définition du taux de rendement composé annuel moyen, qui est la moyenne géométrique des rendements périodiques.\n\nPourquoi D est incorrecte: La soustraction de moyennes arithmétiques ne peut pas déterminer un rendement spécifique dans un calcul de moyenne géométrique.\n\nPourquoi B est incorrecte: Cette approche ignore les données du taux composé sur 4 ans et utilise incorrectement le taux de 3 ans comme référence.\n\nPourquoi A est incorrecte: La différence entre les moyennes composées ne correspond pas à la méthode de calcul géométrique requise pour isoler un rendement spécifique.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:50:37.513497",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0009",
+      "question": "Parmi les affirmations suivantes concernant l'évaluation du rendement d'un portefeuille, laquelle est INCORRECTE?",
+      "options": {
+        "A": "L'évaluation précise du rendement exige de pondérer chaque position selon sa valeur de marché dans le portefeuille",
+        "B": "Le rendement d'un portefeuille se calcule uniquement sur la base des variations de prix, sans les revenus",
+        "C": "Le calcul du rendement d'un portefeuille nécessite de connaître le rendement individuel de chaque titre détenu pour être précis",
+        "D": "La mesure du rendement total d'un portefeuille requiert l'inclusion des dividendes et distributions reçus"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Principes de calcul du rendement d'un portefeuille",
+      "difficulty_notes": "La difficulté réside dans la compréhension que le rendement global du portefeuille est plus important que les rendements individuels et que la valeur marchande totale capture déjà tous les changements de valeur des composantes.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre cette affirmation correcte sur le calcul du rendement total avec la question sur la nécessité de connaître les rendements individuels"
+        },
+        {
+          "error_type": "règle_mauvais_contexte",
+          "plausibility": "Cette affirmation vraie sur la pondération pourrait sembler incorrecte car elle mentionne les positions individuelles, créant de la confusion avec la question posée"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait identifier cette affirmation comme incorrecte car elle oublie les revenus, pensant que c'est la réponse recherchée"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:49:58.967849",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Cette affirmation est incorrecte car le calcul du rendement d'un portefeuille peut se faire directement en utilisant les valeurs totales du portefeuille (valeur initiale et finale), sans nécessairement connaître le rendement individuel de chaque titre. Cette méthode globale est plus simple et tout aussi précise que l'approche titre par titre. Cette compréhension est fondamentale en gestion de portefeuille où l'efficacité des calculs est importante.\n\nPourquoi D est incorrecte: L'inclusion des dividendes et distributions dans le calcul du rendement total est effectivement requise pour une mesure complète.\n\nPourquoi A est incorrecte: La pondération selon la valeur de marché de chaque position est effectivement nécessaire pour une évaluation précise du rendement.\n\nPourquoi B est incorrecte: Le rendement d'un portefeuille doit inclure les revenus (dividendes, intérêts) en plus des variations de prix.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:50:37.514497",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0010",
+      "question": "Votre client possède un portefeuille d'actions canadiennes d'une valeur de 600 000 $ au 31 décembre. Le 15 janvier, il effectue un apport de 50 000 $ et le 30 juin, sa valeur totale s'établit à 715 000 $. Vous calculez un taux de rendement simple de 10% en divisant le gain de 65 000 $ par la valeur initiale plus l'apport (650 000 $). Quel problème cette méthode de calcul présente-t-elle pour évaluer la performance réelle du portefeuille?",
+      "options": {
+        "A": "Cette méthode sous-estime le rendement réel car elle suppose que l'apport de 50 000 $ a été investi pendant toute la période de 6 mois, alors qu'il n'a généré des rendements que pendant 5,5 mois.",
+        "B": "Cette méthode surestime le rendement car elle utilise la valeur finale sans ajuster pour l'inflation qui a réduit le pouvoir d'achat réel des gains de 65 000 $.",
+        "C": "Cette méthode est correcte pour un calcul simple, mais elle devrait utiliser le rendement composé plutôt que simple pour refléter la croissance réelle du portefeuille.",
+        "D": "Cette méthode surestime le rendement réel car elle ne tient pas compte de la dépréciation temporelle de l'apport de 50 000 $ qui perd de sa valeur relative sur la période."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Impact du moment des apports sur le calcul du taux de rendement",
+      "difficulty_notes": "Nécessite de comprendre comment le timing des flux de trésorerie affecte la mesure de performance et pourquoi une méthode pondérée serait plus précise.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'effet du timing des apports avec des concepts de valeur temporelle de l'argent et croire que l'apport perd de la valeur"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait identifier correctement que c'est un calcul simple mais se tromper sur le vrai problème en pensant que c'est la méthode de calcul plutôt que le timing"
+        },
+        {
+          "error_type": "règle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer des concepts de rendement réel ajusté pour l'inflation dans un contexte où le problème principal est le timing des apports"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:50:29.765724",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Cette méthode sous-estime effectivement le rendement réel car elle traite l'apport de 50 000 $ comme s'il avait été investi pendant toute la période de 6 mois (du 31 décembre au 30 juin), alors qu'il n'a été déposé que le 15 janvier et n'a donc généré des rendements que pendant 5,5 mois. Le calcul divise le gain total par le capital initial plus l'apport entier, ce qui dilue artificiellement le taux de rendement puisqu'une partie du capital de référence n'était pas réellement investie pendant toute la période mesurée.\n\nPourquoi D est incorrecte: L'apport ne perd pas de valeur relative dans le temps, le problème est temporel, pas de dépréciation.\n\nPourquoi C est incorrecte: Le problème n'est pas le type de calcul (simple vs composé) mais le timing des flux de trésorerie.\n\nPourquoi B est incorrecte: L'inflation n'est pas le problème principal ici, c'est la pondération temporelle incorrecte des apports.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:50:37.514705",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 10,
+  "timestamp": "2026-01-09T10:50:37.514705",
+  "normalization_stats": {
+    "length_balanced": 9,
+    "distribution_balanced": true
+  }
+}

@@ -1,0 +1,83 @@
+s positions pourra faire l’objet de l’un des trois dénouements
+ci-dessous jusqu’à la date d’échéance des options.
+• La position est liquidée.
+La position peut être liquidée avant l’échéance par une opération de liquidation, ce
+qui a pour effet de l’annuler. Liquider une position acheteur, c’est vendre le même type
+et le même nombre de contrats; liquider une position vendeur, c’est acheter le même
+type et le même nombre de contrats. À moins d’être expressément désignées comme
+étant des options négociables, les options du marché hors cote ne peuvent être liquidées
+qu’à l’issue d’une entente entre les parties acheteur et vendeur au contrat. Pour liquider
+une position sur des options négociables en bourse, par contre, il suffit de prendre une
+position inverse sur les options à la bourse où celles-ci se négocient.
+© CSI
+
+--- Page 14 ---
+10 • 14 COURS SUR LE COMMERCE DES VALEURS MOBILIÈRES AU CANADA VOLUME 1
+• La partie qui détient la position acheteur lève l’option.
+Dans ce cas, la partie qui a pris la position vendeur reçoit un avis d’assignation. Pour le
+détenteur d’une option d’achat, la levée de l’option signifie l’achat du sous-jacent auprès
+du vendeur désigné par assignation, à un prix correspondant au prix de levée. Pour le
+détenteur d’une option de vente, la levée de l’option signifie la vente du sous-jacent au
+vendeur désigné par assignation, à un prix correspondant au prix de levée.
+• La partie qui détient la position acheteur laisse expirer l’option qui n’a plus aucune valeur.
+L’achat d’une option donne un droit, et non une obligation. Le détenteur de l’option n’a
+pas à lever son option si cette opération n’est pas avantageuse pour lui; il peut plutôt
+laisser son option venir à échéance. Dans un tel cas, l’acheteur subit une perte puisqu’il
+a versé le prix de l’option, tandis que le vendeur réalise un gain puisqu’il a reçu le prix de
+l’option.
+Option en jeu Le détenteur d’une option n’exercera son droit de levée que si l’opération sert ses intérêts, ce
+qui sera le cas si l’option est en jeu.
+• Une option d’achat est dite « en jeu » lorsque le cours du sous-jacent est supérieur au prix
+de levée. Le détenteur de l’option d’achat peut alors exercer son droit d’acheter le sous-
+jacent au prix de levée pour ensuite le vendre à profit au cours du marché.
+• Une option de vente est dite « en jeu » lorsque le cours du sous-jacent est inférieur au
+prix de levée. Le détenteur de l’option de vente peut alors exercer son droit de vendre le
+sous-jacent à un prix de levée supérieur au cours du marché. Il se retrouve ainsi détenteur
+d’une position vendeur qu’il peut couvrir à profit au cours du marché.
+Option hors jeu et Le détenteur d’une option n’exercera certainement pas son droit de levée si son option est
+option à parité hors jeu ou à parité.
+• Une option d’achat est dite « hors jeu » si le cours du sous-jacent est inférieur au prix de
+levée.
+• Une option de vente est dite « hors jeu » si le cours du sous-jacent est supérieur au prix
+de levée.
+• Une option d’achat ou de vente est dite « à parité » lorsque le cours du sous-jacent est
+égal au prix de levée.
+Dans toutes ces situations, il n’est pas avantageux pour le détenteur de lever son option. En
+effet, s’il détient une option d’achat hors jeu, pourquoi irait-il acheter le sous-jacent au prix de
+levée (en levant l’option d’achat) s’il peut l’acheter à plus bas prix sur le marché? De même,
+s’il détient une option de vente hors jeu, pourquoi vendrait-il le sous-jacent au prix de levée
+(en levant l’option de vente) s’il peut le vendre à un prix plus élevé sur le marché?
+Comme il n’y a généralement aucun avantage à lever une option à parité (dont le prix de
+levée est égal au cours du sous-jacent), les options à parité sont normalement abandonnées
+puisqu’elles sont sans valeur.
+© CSI
+
+--- Page 15 ---
+CHAPITRE 10 PRODUITS DÉRIVÉS 10 • 15
+Valeur intrinsèque La valeur intrinsèque est la valeur de la certitude. La partie en jeu du prix de l’option d’achat
+ou de vente correspond à la valeur intrinsèque de l’option.
+On calcule la valeur intrinsèque à l’aide des formules suivantes :
+Valeur intrinsèque d’une option d’achat en jeu = Cours du sous-jacent − prix de levée
+Valeur intrinsèque d’une option de vente en jeu = Prix de levée − cours du sous-jacent
+Par exemple, si l’action XYZ se négocie à 60 $, une option d’achat XYZ dont le prix de
+levée est de 55 $ a une valeur intrinsèque de 5 $, soit (60 $ − 55 $ = 5 $). De même, une
+option de vente XYZ dont le prix de levée est de 65 $ a une valeur intrinsèque de 5 $, soit
+(65 $ − 60 $ = 5 $).
+Si une option n’est pas en jeu, elle n’a pas de valeur intrinsèque. Ainsi, une option d’achat XYZ
+dont le prix de levée est de 65 $ n’a pas de valeur intrinsèque lorsque l’action XYZ se négocie
+à 60 $. Il en va de même d’une option de vente XYZ dont le prix de levée est de 55 $.
+La valeur intrinsèque est relativement simple à comprendre. Il s’agit du montant que gagne
+le détenteur d’une option en jeu dès qu’il exerce son droit de levée et liquide la position sur le
+sous-jacent qui a pu en découler.
+Valeur-temps La valeur-temps est moins facile à comprendre que la valeur intrinsèque. En termes simples,
+la valeur-temps représente la valeur de l’incertitude. L’acheteur d’une option souhaite que son
+option soit en jeu à l’échéance alors que le vendeur espère le contraire. Plus l’incertitude est
+grande quant à savoir si l’option sera en jeu ou hors jeu à l’échéance, plus la valeur-temps de
+l’option est élevée.
+Avant la date d’échéance, la plupart des options se négocient à un prix supérieur à leur valeur
+intrinsèque. La valeur-temps est l’excédent du prix de l’option sur la valeur intrinsèque de
+l’option. On calcule la valeur-temps à l’aide de la formule suivante :
+Valeur-temps d’une option = Prix de l’option − valeur intrinsèque de l’option
+Par exemple, si une option d’achat XYZ au prix de levée de 55 $ se négocie à 6 $ et que
+l’action XYZ s’échange à 60 $, l’option a une valeur-temps de 1 $, calculée comme suit :
+6 $ − (60

@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Guy Miller, 32 ans, détient un REER équilibré et vient de recevoir un héritage de 120 000 $ qu'il souhaite investir pour la croissance à long terme dans un compte non enregistré. Son conseiller lui recommande un portefeuille de fonds plutôt que des titres individuels. Une fois la répartition stratégique des actifs (RSA) établie, contre quoi le rendement du portefeuille de Guy sera-t-il principalement mesuré?",
+      "options": {
+        "A": "La RSA devient l'indice de référence contre lequel le rendement du portefeuille du client peut être mesuré.",
+        "B": "Le rendement des fonds individuels sélectionnés par rapport à leur indice sectoriel respectif.",
+        "C": "Le rendement du REER équilibré existant de Guy pour assurer la cohérence entre ses comptes.",
+        "D": "Le taux de rendement moyen des portefeuilles de croissance sur le marché canadien."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La répartition stratégique des actifs (RSA) établie pour Guy devient automatiquement son indice de référence personnalisé. Cette RSA reflète la combinaison optimale de catégories d'actifs (actions, obligations, etc.) selon son profil et ses objectifs de croissance à long terme. Le rendement futur de son portefeuille sera donc comparé à cet indice de référence pour déterminer si la gestion respecte la stratégie établie et génère de la valeur ajoutée.",
+      "concept_tested": "Rôle de la répartition stratégique des actifs comme indice de référence",
+      "difficulty_notes": "Nécessite de comprendre que la RSA n'est pas seulement une allocation initiale, mais aussi un outil de mesure du rendement à long terme.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'évaluation de la performance globale du portefeuille avec l'évaluation individuelle de chaque fonds, qui se mesure effectivement contre des indices sectoriels."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'on doit comparer les différents comptes d'un même client entre eux, alors que chaque compte a ses propres objectifs et indices de référence distincts."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire qu'on mesure la performance contre une moyenne de marché générale plutôt que contre l'indice personnalisé créé par la RSA spécifique du client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:40:50.658578",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la principale distinction entre la répartition stratégique des actifs (RSA) et la répartition tactique des actifs (RTA)?",
+      "options": {
+        "A": "La RSA définit la distribution optimale à long terme selon le profil du client, tandis que la RTA permet de s'écarter temporairement de cette répartition pour profiter d'occasions de marché à court terme, dans des limites prédéfinies.",
+        "B": "La RSA ajuste la distribution des actifs en fonction des conditions de marché actuelles, tandis que la RTA maintient une allocation fixe basée sur le profil de risque du client à long terme, sans possibilité de modification.",
+        "C": "La RSA vise à maximiser les rendements à court terme par des ajustements fréquents, tandis que la RTA établit une répartition stable basée sur l'horizon de placement et la tolérance au risque du client sur plusieurs années.",
+        "D": "La RSA et la RTA sont deux termes interchangeables désignant la même approche de répartition d'actifs, mais utilisés par différentes juridictions réglementaires pour décrire l'allocation optimale selon les objectifs du client."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La répartition stratégique des actifs (RSA) constitue la base de la gestion de portefeuille en établissant l'allocation cible à long terme alignée sur les objectifs, l'horizon de placement et la tolérance au risque du client. La répartition tactique des actifs (RTA) est une stratégie complémentaire et facultative qui permet des ajustements temporaires à cette allocation de base pour exploiter des opportunités de marché à court terme, tout en respectant des paramètres de déviation prédéfinis. Les distracteurs B et C inversent incorrectement les définitions des deux approches, tandis que D les présente à tort comme des concepts identiques.",
+      "concept_tested": "Distinction entre répartition stratégique et répartition tactique des actifs",
+      "difficulty_notes": "Exige de différencier l'horizon temporel et l'objectif de chaque approche, ainsi que le caractère obligatoire vs facultatif.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat inverse les définitions de RSA et RTA, confondant la stratégie à long terme avec l'approche tactique à court terme, ce qui est une erreur fréquente chez ceux qui mémorisent mal les acronymes."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat attribue correctement les horizons temporels mais les associe aux mauvaises stratégies, inversant le rôle de chaque approche dans la gestion de portefeuille."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat reconnaît que les deux approches visent une allocation optimale mais ne comprend pas qu'il s'agit de stratégies distinctes et complémentaires avec des horizons temporels différents."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:40:52.875461",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant les avantages de la répartition des actifs, laquelle est INCORRECTE?",
+      "options": {
+        "A": "La répartition des actifs est le seul facteur déterminant la variabilité des rendements à long terme d'un portefeuille.",
+        "B": "La répartition des actifs permet d'éliminer complètement le risque systématique d'un portefeuille diversifié.",
+        "C": "La répartition des actifs garantit des rendements positifs en toutes circonstances de marché.",
+        "D": "La répartition des actifs améliore le rendement ajusté au risque en éliminant toute corrélation entre les classes d'actifs."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. L'affirmation est incorrecte car la répartition des actifs, bien qu'elle explique environ 90 % de la variabilité des rendements d'un portefeuille, n'est pas le seul facteur déterminant. D'autres facteurs comme la sélection de titres individuels, le market timing (moment d'entrée et de sortie), et les frais de gestion influencent également les rendements à long terme. La répartition stratégique des actifs demeure toutefois le principal déterminant de la performance globale et de la gestion du risque.",
+      "concept_tested": "Avantages et limites de la répartition des actifs",
+      "difficulty_notes": "Question piège testant la nuance entre « facteur principal » et « seul facteur », ce qui requiert une lecture attentive du concept.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le risque non systématique (qui peut être réduit par la diversification) avec le risque systématique (qui ne peut être éliminé par la répartition des actifs)."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que la diversification offre une protection absolue, alors qu'elle réduit seulement la volatilité sans garantir des rendements positifs lors de crises généralisées."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que la répartition élimine totalement les corrélations, alors qu'elle cherche plutôt à exploiter des corrélations faibles ou négatives pour optimiser le rapport risque-rendement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:40:49.389523",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Caroline Dumont, CFA, gère le portefeuille d'un client dont la RSA initiale était de 60% actions, 35% obligations et 5% liquidités. Après une forte hausse des marchés boursiers, la composition actuelle est de 68% actions, 28% obligations et 4% liquidités. Quel processus Caroline doit-elle utiliser pour ramener le portefeuille à sa combinaison cible, et quel en est l'objectif principal?",
+      "options": {
+        "A": "Le rééquilibrage du portefeuille, qui vise à maintenir la combinaison d'avoirs souhaitée conformément à la RSA et aux objectifs de placement à long terme du client.",
+        "B": "L'ajustement tactique d'actifs, qui permet de capitaliser sur les opportunités de marché à court terme tout en respectant les contraintes de la RSA du client.",
+        "C": "La révision de la RSA, qui consiste à ajuster la politique de placement pour refléter la nouvelle tolérance au risque du client suite à l'appréciation du portefeuille.",
+        "D": "Le rééquilibrage discrétionnaire, qui vise à protéger les gains réalisés sur les actions en réduisant l'exposition aux actifs risqués du portefeuille."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le rééquilibrage est le processus systématique qui consiste à ramener le portefeuille à sa répartition stratégique d'actifs (RSA) cible. Lorsque les fluctuations de marché modifient les pondérations (ici les actions sont passées de 60% à 68%), le gestionnaire doit vendre les actifs surpondérés et acheter les actifs sous-pondérés pour restaurer la composition initiale de 60/35/5. L'objectif principal est de maintenir le niveau de risque et le profil rendement-risque conformes aux objectifs à long terme du client définis dans la RSA, et non de réagir aux conditions de marché à court terme.",
+      "concept_tested": "Rééquilibrage du portefeuille et répartition dynamique des actifs",
+      "difficulty_notes": "La question exige de distinguer le rééquilibrage de la RTA et de comprendre que le rééquilibrage maintient la stratégie à long terme plutôt que de chercher à exploiter des occasions tactiques.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le rééquilibrage (retour à la RSA cible) avec l'allocation tactique qui vise à s'écarter temporairement de la RSA pour profiter d'opportunités de marché"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'un changement de valeur du portefeuille justifie une modification de la RSA, alors que la RSA ne change que si les objectifs ou contraintes du client évoluent"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait se concentrer uniquement sur l'aspect de réduction des actions sans comprendre que l'objectif principal est de maintenir la RSA cible, pas de protéger les gains"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:41:13.831206",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T12:41:13.831206",
+  "stats": {
+    "stage1": {
+      "success": 4,
+      "failed": 0,
+      "input_tokens": 9116,
+      "output_tokens": 1207,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 4,
+      "failed": 0,
+      "input_tokens": 4092,
+      "output_tokens": 2222
+    },
+    "content_analysis": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 4046,
+      "output_tokens": 942
+    },
+    "total_questions_in": 4,
+    "total_questions_out": 4
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

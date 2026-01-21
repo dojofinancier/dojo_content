@@ -1,0 +1,112 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre, 70 ans, d\u00e9tient un r\u00e9gime de retraite \u00e0 prestations d\u00e9termin\u00e9es g\u00e9n\u00e9reux de son ancien employeur. Son \u00e9pouse Ruth, 65 ans, poss\u00e8de un REER qu'elle n'a pas encore converti. Dans le cadre de leur planification, quel \u00e9v\u00e9nement r\u00e9glementaire imminent doit \u00eatre consid\u00e9r\u00e9 en priorit\u00e9 pour Ruth concernant son REER?",
+      "options": {
+        "A": "Ruth peut utiliser l'\u00e2ge de Pierre (70 ans) pour d\u00e9terminer les retraits minimums de son FERR, ce qui lui permet de r\u00e9duire ses retraits obligatoires pendant plusieurs ann\u00e9es.",
+        "B": "Ruth doit convertir son REER en FERR ou en rente au plus tard \u00e0 la fin de l'ann\u00e9e o\u00f9 elle atteint 71 ans, ce qui lui laisse environ 6 ans pour planifier cette conversion obligatoire.",
+        "C": "Ruth doit commencer \u00e0 effectuer des retraits minimums de son REER d\u00e8s l'ann\u00e9e suivant ses 65 ans, selon les r\u00e8gles fiscales applicables aux r\u00e9gimes enregistr\u00e9s.",
+        "D": "Ruth doit convertir son REER avant Pierre, car le r\u00e9gime de retraite \u00e0 prestations d\u00e9termin\u00e9es de celui-ci influence l'\u00e9ch\u00e9ancier fiscal de conversion des REER du couple."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La Loi de l'imp\u00f4t sur le revenu exige la conversion de tout REER au plus tard le 31 d\u00e9cembre de l'ann\u00e9e o\u00f9 le titulaire atteint 71 ans. Ruth, \u00e0 65 ans, dispose donc d'environ 6 ans pour planifier cette transition obligatoire vers un FERR ou une rente. Cette \u00e9ch\u00e9ance est d\u00e9termin\u00e9e uniquement par l'\u00e2ge du titulaire du REER, ind\u00e9pendamment de la situation de retraite du conjoint. Le r\u00e9gime de retraite de Pierre n'affecte pas l'obligation de conversion de Ruth.",
+      "concept_tested": "R\u00e8gles de conversion obligatoire du REER \u00e0 71 ans et options de d\u00e9caissement (FERR, rente)",
+      "difficulty_notes": "La difficult\u00e9 r\u00e9side dans l'identification de la priorit\u00e9 r\u00e9glementaire parmi les diff\u00e9rentes pr\u00e9occupations du couple, et la compr\u00e9hension que l'\u00e2ge de Pierre (70 ans) cr\u00e9e une urgence plus imm\u00e9diate pour lui, tandis que Ruth doit tout de m\u00eame planifier.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la r\u00e8gle permettant d'utiliser l'\u00e2ge du conjoint pour calculer les retraits minimums du FERR avec l'\u00e9ch\u00e9ance obligatoire de conversion du REER, qui d\u00e9pend uniquement de l'\u00e2ge du titulaire."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre les r\u00e8gles de retrait minimum du FERR (qui s'appliquent apr\u00e8s conversion) avec celles du REER, qui n'exige aucun retrait minimum avant la conversion obligatoire \u00e0 71 ans."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire \u00e0 tort que le type de r\u00e9gime de retraite d'un conjoint affecte l'\u00e9ch\u00e9ance de conversion du REER de l'autre, alors que cette \u00e9ch\u00e9ance d\u00e9pend uniquement de l'\u00e2ge individuel du titulaire."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:25:04.981016",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:25:05.058888",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller analyse les r\u00e9gimes de retraite de ses clients. L'un participe \u00e0 un r\u00e9gime de retraite \u00e0 prestations d\u00e9termin\u00e9es o\u00f9 la rente est calcul\u00e9e selon une formule fixe par ann\u00e9e de service. L'autre participe \u00e0 un r\u00e9gime de retraite \u00e0 cotisations d\u00e9termin\u00e9es o\u00f9 l'employeur verse un pourcentage fixe du salaire. Quelle distinction fondamentale caract\u00e9rise le risque assum\u00e9 dans chacun de ces r\u00e9gimes?",
+      "options": {
+        "A": "Dans un r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es, l'employ\u00e9 assume le risque de long\u00e9vit\u00e9 puisque la rente est viag\u00e8re. Dans un r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es, l'employeur assume le risque actuariel puisqu'il doit ajuster ses cotisations selon l'esp\u00e9rance de vie des participants.",
+        "B": "Dans un r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es, le risque de placement est partag\u00e9 entre l'employeur et l'employ\u00e9 selon les fluctuations du march\u00e9. Dans un r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es, le risque est \u00e9galement partag\u00e9 puisque l'employeur contribue au fonds de retraite.",
+        "C": "Dans un r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es, l'employeur assume le risque de placement puisqu'il garantit le montant de la rente. Dans un r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es, l'employ\u00e9 assume le risque de placement puisque sa rente d\u00e9pend du rendement des fonds accumul\u00e9s.",
+        "D": "Dans un r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es, l'employ\u00e9 assume le risque de placement car le montant de sa rente d\u00e9pend de sa carri\u00e8re. Dans un r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es, l'employeur assume le risque fiscal puisqu'il doit respecter les limites de d\u00e9ductibilit\u00e9."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Dans un r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es (PD), l'employeur s'engage contractuellement \u00e0 verser une rente calcul\u00e9e selon une formule pr\u00e9d\u00e9termin\u00e9e, ce qui l'oblige \u00e0 assumer le risque de placement : si les rendements sont insuffisants, l'employeur doit combler le manque. Dans un r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es (CD), seules les cotisations sont garanties, et le montant final de la rente d\u00e9pend enti\u00e8rement du rendement des placements, transf\u00e9rant ainsi ce risque \u00e0 l'employ\u00e9. Cette distinction fondamentale d\u00e9termine qui supporte l'incertitude li\u00e9e aux fluctuations des march\u00e9s financiers.",
+      "concept_tested": "Distinction entre r\u00e9gimes de retraite \u00e0 prestations d\u00e9termin\u00e9es (PD) et \u00e0 cotisations d\u00e9termin\u00e9es (CD) quant au risque de placement",
+      "difficulty_notes": "La question exige de comprendre l'implication pratique de chaque type de r\u00e9gime sur la s\u00e9curit\u00e9 financi\u00e8re \u00e0 la retraite, au-del\u00e0 de la simple d\u00e9finition. Le candidat doit identifier qui porte le risque dans chaque structure.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le risque de placement avec le risque de long\u00e9vit\u00e9, deux concepts distincts en mati\u00e8re de r\u00e9gimes de retraite, et inverser incorrectement qui assume quel risque entre employeur et employ\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que la contribution de l'employeur dans les deux types de r\u00e9gimes implique n\u00e9cessairement un partage des risques, sans comprendre la distinction fondamentale quant aux garanties offertes."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le fait que la formule de calcul utilise les ann\u00e9es de service avec l'assomption du risque de placement, et introduire incorrectement des consid\u00e9rations fiscales non pertinentes \u00e0 la question du risque."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:25:04.949768",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:25:05.058888",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 2,
+  "timestamp": "2026-01-09T12:25:05.058888"
+}

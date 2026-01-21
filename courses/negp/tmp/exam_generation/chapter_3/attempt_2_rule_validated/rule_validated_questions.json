@@ -1,0 +1,112 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine rencontre un nouveau client qui souhaite transf\u00e9rer ses comptes d'un autre courtier. Lors de l'ouverture de compte, le client affirme vouloir \u00ab faire fructifier son argent \u00bb mais refuse de discuter de ses projets personnels ou familiaux. Quelle approche le conseiller devrait-il adopter pour respecter ses obligations professionnelles tout en \u00e9tablissant une relation de confiance?",
+      "options": {
+        "A": "Le conseiller doit refuser d'ouvrir le compte tant que le client n'accepte pas de divulguer l'ensemble de ses objectifs personnels et familiaux, car la r\u00e9glementation interdit de fournir des services sans une connaissance compl\u00e8te du client et de sa situation.",
+        "B": "Le conseiller doit expliquer au client que la confidentialit\u00e9 des renseignements est prot\u00e9g\u00e9e par la loi, obtenir son consentement \u00e9crit pour la collecte de donn\u00e9es personnelles, puis proc\u00e9der imm\u00e9diatement \u00e0 une analyse d\u00e9taill\u00e9e de sa situation patrimoniale compl\u00e8te.",
+        "C": "Le conseiller peut ouvrir le compte en se basant uniquement sur les renseignements r\u00e9glementaires minimaux et proposer des placements conservateurs g\u00e9n\u00e9riques, puisque le client a exprim\u00e9 sa r\u00e9ticence \u00e0 divulguer des informations personnelles suppl\u00e9mentaires.",
+        "D": "Le conseiller doit recueillir les renseignements minimaux exig\u00e9s par la r\u00e9glementation pour l'ouverture de compte, puis engager progressivement un dialogue exploratoire pour comprendre les buts et besoins r\u00e9els du client, essentiels \u00e0 l'\u00e9laboration de conseils appropri\u00e9s."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le conseiller doit d'abord respecter les obligations r\u00e9glementaires minimales pour l'ouverture de compte, mais cela ne suffit pas pour prodiguer des conseils appropri\u00e9s. L'approche progressive permet de b\u00e2tir la confiance n\u00e9cessaire pour obtenir les renseignements essentiels sur les buts et besoins r\u00e9els du client. Cette d\u00e9marche concilie les exigences r\u00e9glementaires imm\u00e9diates avec l'objectif professionnel d'une connaissance approfondie du client, indispensable pour formuler des recommandations adapt\u00e9es \u00e0 sa situation unique.",
+      "concept_tested": "Processus de connaissance approfondie du client et distinction entre exigences r\u00e9glementaires minimales et collecte de renseignements pour conseils appropri\u00e9s",
+      "difficulty_notes": "Le candidat doit distinguer entre les obligations l\u00e9gales minimales et la pratique exemplaire de collecte d'information approfondie, tout en reconnaissant que les clients n'exposent pas toujours clairement leurs pr\u00e9occupations.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que la r\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb impose une connaissance exhaustive avant toute ouverture de compte, confondant l'obligation r\u00e9glementaire minimale avec l'id\u00e9al de pratique professionnelle."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'il suffit de respecter les exigences minimales et d'adopter une approche prudente par d\u00e9faut, sans comprendre que m\u00eame des placements conservateurs n\u00e9cessitent une ad\u00e9quation avec les buts du client."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les obligations li\u00e9es \u00e0 la protection des renseignements personnels et au consentement avec le processus graduel d'\u00e9tablissement de la relation client-conseiller, croyant qu'une approche formelle r\u00e9sout la r\u00e9ticence du client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:09:09.574018",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:09:09.835377",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Qu'est-ce qui distingue le \u00ab processus de connaissance approfondie du client \u00bb des exigences minimales de la r\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb \u00e9tablies par l'OCRI?",
+      "options": {
+        "A": "Le processus de connaissance approfondie est requis par l'OCRI pour tous les comptes de gestion discr\u00e9tionnaire, tandis que les exigences minimales s'appliquent aux comptes sur recommandation et aux comptes d'ex\u00e9cution d'ordres seulement.",
+        "B": "Le processus de connaissance approfondie est obligatoire uniquement pour les clients accr\u00e9dit\u00e9s, tandis que les exigences minimales de l'OCRI s'appliquent \u00e0 tous les clients sans distinction de statut ou de niveau d'actifs.",
+        "C": "Le processus de connaissance approfondie va au-del\u00e0 des minimums r\u00e9glementaires en recueillant des donn\u00e9es financi\u00e8res et non financi\u00e8res suppl\u00e9mentaires permettant d'\u00e9valuer les besoins de planification du patrimoine et d'aider le client \u00e0 formuler et hi\u00e9rarchiser ses buts.",
+        "D": "Le processus de connaissance approfondie exige une mise \u00e0 jour annuelle obligatoire des informations du client, alors que les exigences minimales de l'OCRI ne prescrivent aucune fr\u00e9quence sp\u00e9cifique pour la r\u00e9vision des donn\u00e9es."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Le processus de connaissance approfondie du client repr\u00e9sente une d\u00e9marche volontaire qui d\u00e9passe les exigences r\u00e9glementaires minimales \u00e9tablies par l'OCRI. Alors que la r\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb impose un plancher obligatoire d'informations \u00e0 recueillir, la connaissance approfondie va plus loin en collectant des donn\u00e9es financi\u00e8res et non financi\u00e8res additionnelles. Cette approche \u00e9largie permet d'explorer en profondeur les pr\u00e9occupations du client, d'\u00e9valuer ses besoins complexes de planification patrimoniale et de l'aider \u00e0 articuler et prioriser ses objectifs de vie pour \u00e9laborer un plan de gestion de patrimoine complet.",
+      "concept_tested": "Distinction entre les exigences r\u00e9glementaires KYC et le processus de connaissance approfondie du client",
+      "difficulty_notes": "La question exige de comprendre la diff\u00e9rence conceptuelle entre conformit\u00e9 r\u00e9glementaire minimale et pratique professionnelle exemplaire en gestion de patrimoine.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les diff\u00e9rents niveaux de service avec les cat\u00e9gories r\u00e9glementaires de clients, pensant que la connaissance approfondie est r\u00e9serv\u00e9e \u00e0 certains types de clients plut\u00f4t qu'une approche volontaire."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que la distinction r\u00e9side dans les exigences de mise \u00e0 jour p\u00e9riodique plut\u00f4t que dans l'\u00e9tendue et la profondeur des informations recueillies lors de la collecte initiale."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait associer incorrectement la connaissance approfondie \u00e0 un type de compte sp\u00e9cifique plut\u00f4t qu'\u00e0 une d\u00e9marche volontaire de planification, confondant les exigences r\u00e9glementaires selon le type de compte."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:09:09.791233",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:09:09.835377",
+        "issues_found": 0,
+        "warnings": 3,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 2,
+  "timestamp": "2026-01-09T12:09:09.835377"
+}

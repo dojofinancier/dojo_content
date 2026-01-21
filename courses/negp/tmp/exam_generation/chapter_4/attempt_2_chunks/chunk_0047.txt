@@ -1,0 +1,29 @@
+rrespond à la valeur capitalisée de
+versements de fin de période multipliée par (1 + i).
+Dans l’exemple précédent, 95 038,94 $ correspond à 87 999,01 $ × 1,08. La valeur initiale du portefeuille de
+l’épargnant était de 0 $. Toutefois, cette valeur pourrait ne pas être de zéro. Si le calcul de la valeur capitalisée était
+fait à la main, il faudrait calculer deux montants : la valeur capitalisée de la valeur initiale et la valeur capitalisée des
+versements annuels. Grâce aux fonctions de valeur temporelle de l’argent de la calculatrice financière, il est facile de
+résoudre ce problème au moyen d’un seul calcul, en réglant PV comme la valeur initiale du portefeuille.
+EXEMPLE
+Stéphane, un de vos clients, a un portefeuille d’une valeur de 100 000 $. Il veut savoir quelle en serait la valeur à
+la fin d’une période de cinq ans s’il versait 15 000 $ par an à compter de maintenant. Pour répondre à sa question,
+vous devez mettre votre calculatrice en mode BGN, puis calculer la valeur capitalisée, comme suit :
+1. Saisissez 5, puis appuyez sur N pour obtenir 5
+2. Saisissez 8, puis appuyez sur I/Y pour obtenir 8
+3. Saisissez −100 000, puis appuyez sur PV pour obtenir −100 000
+4. Saisissez −15 000, puis appuyez sur PMT pour obtenir −15 000
+5. Appuyez sur COMP FV pour obtenir 241 971,7432
+Donc, à la fin des cinq ans, la valeur du portefeuille de Stéphane serait de 241 971,74 $.
+VALEUR ACTUALISÉE D’UN VERSEMENT UNIQUE
+Jusqu’à présent, nous nous sommes concentrés sur le calcul de la valeur capitalisée. Toutefois, à titre de conseiller,
+vous pouvez être appelé à calculer la valeur actualisée à partir d’une valeur capitalisée connue. Pour calculer la
+valeur actualisée d’un versement unique effectué à une date future, vous devez reformuler l’équation A.1 de sorte à
+trouver la valeur de PV, comme il est indiqué à l’équation A.4.
+Équation A.4 – Valeur actualisée d’un versement unique
+FV = PV ´(1+ i)n
+FV
+PV =
+(1+ i)n
+Toutes les variables ont les mêmes valeurs que dans l’équation A.1.
+LE S

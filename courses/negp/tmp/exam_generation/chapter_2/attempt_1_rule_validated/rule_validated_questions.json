@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Qu'est-ce qui distingue le mieux l'\u00e9thique de la simple conformit\u00e9 r\u00e9glementaire dans le secteur des services financiers?",
+      "options": {
+        "A": "L'\u00e9thique repr\u00e9sente les standards minimaux impos\u00e9s par les autorit\u00e9s de r\u00e9gulation, alors que la conformit\u00e9 r\u00e9glementaire refl\u00e8te les valeurs personnelles des professionnels financiers.",
+        "B": "L'\u00e9thique fournit un cadre pour guider le comportement dans les situations o\u00f9 aucune r\u00e8gle ne s'applique, alors que la conformit\u00e9 r\u00e9glementaire repr\u00e9sente le strict minimum exig\u00e9.",
+        "C": "L'\u00e9thique s'applique uniquement aux situations explicitement couvertes par les codes de conduite professionnels, tandis que la conformit\u00e9 couvre tous les autres aspects des services financiers.",
+        "D": "L'\u00e9thique se concentre sur le respect des lois et r\u00e8glements en vigueur, tandis que la conformit\u00e9 r\u00e9glementaire inclut les principes moraux qui d\u00e9passent les exigences l\u00e9gales minimales."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'\u00e9thique constitue un cadre de valeurs et de principes qui guide les d\u00e9cisions professionnelles m\u00eame lorsqu'aucune r\u00e8gle explicite n'existe, particuli\u00e8rement dans les zones grises. La conformit\u00e9 r\u00e9glementaire, quant \u00e0 elle, repr\u00e9sente le seuil minimal obligatoire \u00e9tabli par les lois et r\u00e8glements. L'\u00e9thique va donc au-del\u00e0 de la simple conformit\u00e9 en encourageant les professionnels \u00e0 agir dans l'int\u00e9r\u00eat sup\u00e9rieur des clients et parties prenantes, m\u00eame quand la loi ne l'exige pas explicitement.",
+      "concept_tested": "Distinction entre \u00e9thique et conformit\u00e9 r\u00e9glementaire",
+      "difficulty_notes": "La distinction est subtile car les deux concepts semblent li\u00e9s \u00e0 la bonne conduite professionnelle, mais l'un est prescriptif tandis que l'autre est un cadre de jugement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce distracteur inverse les d\u00e9finitions d'\u00e9thique et de conformit\u00e9, une confusion courante chez les candidats qui associent l'\u00e9thique aux r\u00e8gles formelles"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option inverse compl\u00e8tement les deux concepts, attirant les candidats qui n'ont pas bien assimil\u00e9 que l'\u00e9thique d\u00e9passe les minimums r\u00e9glementaires"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ce distracteur limite incorrectement l'\u00e9thique aux seules situations codifi\u00e9es, n\u00e9gligeant sa port\u00e9e plus large dans les zones grises sans r\u00e8gles sp\u00e9cifiques"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:06:13.387755",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:06:32.382079",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller en gestion de patrimoine rencontre une situation complexe impliquant un conflit d'int\u00e9r\u00eats potentiel avec un client. Aucune r\u00e8gle pr\u00e9cise de l'OCRI ne couvre cette situation exacte. Comment le conseiller devrait-il aborder cette situation?",
+      "options": {
+        "A": "S'abstenir de toute action jusqu'\u00e0 ce qu'une r\u00e8gle sp\u00e9cifique soit \u00e9tablie par l'OCRI pour couvrir cette situation particuli\u00e8re.",
+        "B": "Documenter la situation et proc\u00e9der selon les pratiques habituelles de l'industrie, en s'alignant sur ce que font les autres conseillers.",
+        "C": "Appliquer les principes \u00e9thiques pour guider son comportement et agir dans l'int\u00e9r\u00eat sup\u00e9rieur du client, m\u00eame si aucune r\u00e8gle sp\u00e9cifique ne s'applique.",
+        "D": "Consulter imm\u00e9diatement l'OCRI pour obtenir une interpr\u00e9tation officielle de la situation avant de prendre toute d\u00e9cision ou action."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les principes \u00e9thiques constituent le fondement de la conduite professionnelle et sont con\u00e7us pr\u00e9cis\u00e9ment pour guider les conseillers dans les zones grises o\u00f9 aucune r\u00e8gle sp\u00e9cifique n'existe. Dans toute situation de conflit d'int\u00e9r\u00eats potentiel, le conseiller doit toujours privil\u00e9gier l'int\u00e9r\u00eat sup\u00e9rieur du client, ce qui repr\u00e9sente un principe \u00e9thique fondamental. Cette approche permet au professionnel d'agir avec int\u00e9grit\u00e9 m\u00eame en l'absence de directive r\u00e9glementaire explicite.",
+      "concept_tested": "Application des principes \u00e9thiques en l'absence de r\u00e8gles",
+      "difficulty_notes": "Le candidat pourrait \u00eatre tent\u00e9 de choisir une r\u00e9ponse ax\u00e9e uniquement sur la consultation juridique ou l'attente d'une directive, ignorant le r\u00f4le actif des principes \u00e9thiques.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'en l'absence de r\u00e8gle claire, il faut syst\u00e9matiquement consulter l'organisme de r\u00e9glementation, ce qui semble prudent mais n'est pas toujours pratique ni requis."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'absence de r\u00e8gle sp\u00e9cifique avec l'impossibilit\u00e9 d'agir, alors que les principes \u00e9thiques permettent justement de combler ces lacunes r\u00e9glementaires."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que les pratiques courantes de l'industrie suffisent comme guide, alors que seuls les principes \u00e9thiques et l'int\u00e9r\u00eat du client doivent primer dans un conflit potentiel."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:06:13.199426",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:06:32.382079",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant les valeurs morales dans le secteur financier, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les valeurs morales sont toujours codifi\u00e9es dans les codes de d\u00e9ontologie professionnels.",
+        "B": "Les valeurs morales peuvent \u00eatre \u00e9tablies ou modifi\u00e9es par les organismes de r\u00e9glementation faisant autorit\u00e9.",
+        "C": "Les valeurs morales s'appliquent uniform\u00e9ment \u00e0 tous les professionnels du secteur financier.",
+        "D": "Les valeurs morales priment sur les obligations r\u00e9glementaires en cas de conflit direct."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les valeurs morales sont fond\u00e9es sur la raison et les principes \u00e9thiques universels; elles ne peuvent pas \u00eatre cr\u00e9\u00e9es ou modifi\u00e9es par d\u00e9cret d'organismes de r\u00e9glementation. Ces organismes peuvent \u00e9tablir des r\u00e8gles et des normes qui s'inspirent de valeurs morales, mais ils ne peuvent pas en changer la nature intrins\u00e8que. Les valeurs morales servent plut\u00f4t de fondement pour \u00e9clairer les d\u00e9cisions r\u00e9glementaires et professionnelles.",
+      "concept_tested": "Nature des valeurs morales vs r\u00e9glementation",
+      "difficulty_notes": "Cette question pi\u00e8ge teste la compr\u00e9hension fine entre ce qui rel\u00e8ve de l'autorit\u00e9 r\u00e9glementaire et ce qui rel\u00e8ve des principes moraux fondamentaux.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'universalit\u00e9 des principes moraux avec leur application uniforme, alors que l'interpr\u00e9tation des valeurs morales peut varier selon les contextes culturels et individuels."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que toutes les valeurs morales sont n\u00e9cessairement formalis\u00e9es dans des codes, alors que certaines valeurs morales restent implicites et ne sont pas syst\u00e9matiquement codifi\u00e9es."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que la primaut\u00e9 morale implique une hi\u00e9rarchie absolue, alors que les professionnels doivent respecter les obligations r\u00e9glementaires tout en s'appuyant sur leurs valeurs morales pour guider leurs d\u00e9cisions."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:06:11.335002",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:06:32.382079",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Quelle est la d\u00e9finition la plus compl\u00e8te de l'\u00e9thique dans le contexte du secteur des services financiers?",
+      "options": {
+        "A": "Un code de conduite professionnel standardis\u00e9 qui prescrit des comportements sp\u00e9cifiques et des proc\u00e9dures \u00e0 suivre dans des situations d\u00e9termin\u00e9es, permettant d'assurer la conformit\u00e9 aux normes du secteur et de prot\u00e9ger la r\u00e9putation de l'organisation financi\u00e8re.",
+        "B": "Un cadre juridique exhaustif \u00e9tabli par les organismes de r\u00e9glementation qui d\u00e9finit les r\u00e8gles minimales de conduite professionnelle et les obligations l\u00e9gales auxquelles doivent se conformer les professionnels des services financiers dans leurs relations avec les clients et les autres parties prenantes.",
+        "C": "Un ensemble de principes d\u00e9ontologiques impos\u00e9s par les associations professionnelles qui \u00e9tablissent les standards minimaux acceptables de comportement professionnel, avec des sanctions disciplinaires en cas de non-respect des obligations envers les clients et le march\u00e9.",
+        "D": "Un ensemble de valeurs morales coh\u00e9rentes qui orientent ou guident le comportement individuel, servant de cadre d'interpr\u00e9tation pour g\u00e9rer les relations avec les diverses parties prenantes au-del\u00e0 des r\u00e8gles minimales \u00e9tablies par les organismes de r\u00e9glementation."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. L'\u00e9thique dans les services financiers constitue un syst\u00e8me de valeurs morales coh\u00e9rentes qui guide le comportement au-del\u00e0 des simples exigences r\u00e9glementaires minimales. Elle fournit un cadre d'interpr\u00e9tation permettant de g\u00e9rer les relations avec toutes les parties prenantes selon des principes tels que l'honn\u00eatet\u00e9, l'\u00e9quit\u00e9, la responsabilit\u00e9 et la confiance. Contrairement \u00e0 la simple conformit\u00e9 r\u00e9glementaire qui \u00e9tablit un plancher d'exigences, l'\u00e9thique repr\u00e9sente une approche proactive et nuanc\u00e9e qui aspire \u00e0 des standards plus \u00e9lev\u00e9s de conduite professionnelle.",
+      "concept_tested": "D\u00e9finition de l'\u00e9thique et distinction entre conformit\u00e9 minimale et comportement \u00e9thique",
+      "difficulty_notes": "La question exige de comprendre que l'\u00e9thique englobe trois dimensions distinctes (normes professionnelles, valeurs morales, \u00e9tude des choix moraux) et qu'elle d\u00e9passe la simple conformit\u00e9 r\u00e9glementaire.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre \u00e9thique et conformit\u00e9 r\u00e9glementaire, pensant que l'\u00e9thique se limite aux r\u00e8gles impos\u00e9es par les autorit\u00e9s plut\u00f4t qu'\u00e0 un syst\u00e8me de valeurs morales d\u00e9passant les exigences minimales l\u00e9gales."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que l'\u00e9thique se r\u00e9duit \u00e0 un code prescriptif de r\u00e8gles sp\u00e9cifiques, ne comprenant pas qu'elle repr\u00e9sente plut\u00f4t un cadre de valeurs morales servant \u00e0 guider l'interpr\u00e9tation et le jugement dans des situations vari\u00e9es."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer l'\u00e9thique uniquement aux r\u00e8gles d\u00e9ontologiques professionnelles avec sanctions, sans reconna\u00eetre que l'\u00e9thique transcende les r\u00e8gles minimales impos\u00e9es et repose sur des valeurs morales guidant volontairement le comportement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:06:32.344313",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:06:32.382079",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:06:32.382079"
+}

@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant les avantages de la répartition des actifs, laquelle est INCORRECTE?",
+      "options": {
+        "A": "La répartition des actifs améliore le rendement ajusté au risque en éliminant toute corrélation entre les classes d'actifs.",
+        "B": "La répartition des actifs permet d'éliminer complètement le risque systématique d'un portefeuille diversifié.",
+        "C": "La répartition des actifs est le seul facteur déterminant la variabilité des rendements à long terme d'un portefeuille.",
+        "D": "La répartition des actifs garantit des rendements positifs en toutes circonstances de marché."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. L'affirmation est incorrecte car la répartition des actifs, bien qu'elle explique environ 90 % de la variabilité des rendements d'un portefeuille, n'est pas le seul facteur déterminant. D'autres facteurs comme la sélection de titres individuels, le market timing (moment d'entrée et de sortie), et les frais de gestion influencent également les rendements à long terme. La répartition stratégique des actifs demeure toutefois le principal déterminant de la performance globale et de la gestion du risque.",
+      "concept_tested": "Avantages et limites de la répartition des actifs",
+      "difficulty_notes": "Question piège testant la nuance entre « facteur principal » et « seul facteur », ce qui requiert une lecture attentive du concept.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le risque non systématique (qui peut être réduit par la diversification) avec le risque systématique (qui ne peut être éliminé par la répartition des actifs)."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que la diversification offre une protection absolue, alors qu'elle réduit seulement la volatilité sans garantir des rendements positifs lors de crises généralisées."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que la répartition élimine totalement les corrélations, alors qu'elle cherche plutôt à exploiter des corrélations faibles ou négatives pour optimiser le rapport risque-rendement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:40:49.389523",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:41:13.890320",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente des faiblesses significatives qui la rendent inadéquate pour un examen de finance réglementaire canadienne:\n\n1. **Qualité des distracteurs (0.5):** Les options A, B et D sont trop manifestement fausses et n'exploitent pas les erreurs courantes des candidats. L'option A énonce une fausseté absolue (la répartition ne peut pas \"éliminer toute corrélation\"), B affirme l'impossible (éliminer complètement le risque systématique), et D est un mensonge évident. Ces affirmations ne reflètent pas des concepts académiques erronés mais des absurdités, ce qui rend la question triviale.\n\n2. **Calibration de la difficulté (0.6):** La question repose principalement sur le repérage d'affirmations absurdes plutôt que sur l'analyse nuancée. Un candidat peut éliminer A, B et D en 15-20 secondes sans comprendre la répartition des actifs. Seule l'option C requiert une compréhension réelle du concept des 90% expliqués.\n\n3. **Anti-patterns détectés (0.55):** L'usage de mots absolus \"toujours\", \"complètement\", \"garantit\" dans A, B, D crée un pattern évident où les réponses incorrectes utilisent des absolus tandis que C est plus nuancée. Cela facilite le devinage. L'explication mentionne également \"environ 90%\", un chiffre spécifique qui n'était pas dans les options - créant une incohérence.\n\n4. **Compétences cognitives (0.65):** La question teste principalement la reconnaissance d'affirmations fausses plutôt que l'application ou l'analyse. Elle n'engage pas un raisonnement multiphase et ne demande pas au candidat de différencier entre des concepts subtils mais correctement énoncés.\n\n5. **Réalisme professionnel (0.7):** Bien que le sujet soit pertinent pour la finance réglementaire canadienne, les affirmations sont trop éloignées de la façon dont ces concepts seraient réellement présentés dans des matériaux professionnels ou des cas clients.\n\n6. **Explication (0.75):** L'explication est claire et correcte sur le fond, mais elle introduit le chiffre \"90%\" qui n'apparaît nulle part dans la question ou les options. Cette référence externe crée une confusion pédagogique.",
+        "scores": {
+          "content_alignment": 0.8,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.65,
+          "distractor_quality": 0.5,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.55,
+          "explanation_quality": 0.75,
+          "clarity": 0.85,
+          "overall": 0.67,
+          "_token_usage": {
+            "input_tokens": 2792,
+            "output_tokens": 1432
+          }
+        },
+        "timestamp": "2026-01-09T12:41:28.333675",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:41:32.178140",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

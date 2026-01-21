@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0004",
+      "question": "Parmi les affirmations suivantes concernant les stratégies de planification fiscale au Canada, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les cotisations à un CELI sont déductibles du revenu imposable du contribuable.",
+        "B": "Les retraits d'un REER après 71 ans sont entièrement exempts d'impôt.",
+        "C": "Le revenu de placement dans un REEE est imposé à l'ouverture du compte.",
+        "D": "Les droits de cotisation inutilisés au REER expirent après 5 ans."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les cotisations à un CELI ne sont jamais déductibles du revenu imposable, contrairement aux cotisations REER. Le CELI offre plutôt l'avantage d'une croissance libre d'impôt et de retraits non imposables. Les cotisations sont faites avec des dollars après impôt, ce qui constitue la principale différence avec le REER où les cotisations réduisent le revenu imposable de l'année.",
+      "concept_tested": "Distinction entre les caractéristiques fiscales du CELI et du REER",
+      "difficulty_notes": "Cette question teste la confusion fréquente entre le traitement fiscal des cotisations REER (déductibles) et CELI (non déductibles). Le format 'trouver l'incorrect' nécessite d'évaluer chaque affirmation.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les règles du CELI (retraits non imposables) avec celles du REER, ou croire qu'après l'âge de conversion obligatoire en FERR, les règles fiscales changent."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre avec d'autres délais de prescription fiscale ou croire qu'il existe une limite temporelle aux droits de cotisation accumulés, alors qu'ils sont reportables indéfiniment."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait mal comprendre le moment d'imposition dans les régimes enregistrés, confondant le traitement fiscal à l'entrée versus à la sortie, alors que c'est au retrait que l'imposition s'applique."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:19:02.250358",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:02.297283",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente plusieurs problèmes significatifs qui compromettent sa qualité globale et son utilité pédagogique pour un examen de finance réglementaire canadienne.\n\n**Critères Critiques Problématiques:**\n\n1. **Qualité des Distracteurs (0.55):** Les distracteurs B, C et D sont factuellement incorrects, mais ne reflètent pas des erreurs courantes ou réalistes des candidats. Par exemple, l'option B (« Les retraits d'un REER après 71 ans sont entièrement exempts d'impôt ») est simplement fausse sans logique d'erreur sous-jacente. Un candidat confondrait-il retraits non imposables avec croissance libre d'impôt? Les distracteurs manquent de sophistication conceptuelle. C et D ne testent pas les confusions typiques entre régimes (CELI vs REER vs REEE).\n\n2. **Calibration de la Difficulté (0.65):** La question est trop simple pour un examen de niveau professionnel. Elle se résout par reconnaissance directe : « Les cotisations au CELI ne sont pas déductibles » est une distinction fondamentale enseignée dès le début. Aucune application multi-étapes, aucune analyse comparative nuancée, aucune contrainte ou condition intégrée. Un candidat ayant étudié les bases peut répondre en <30 secondes sans réfléchir.\n\n3. **Compétences Cognitives Ciblées (0.60):** La question teste principalement la mémorisation et la reconnaissance, non l'analyse, l'application ou l'évaluation. Elle ne force pas une logique d'élimination : la bonne réponse (A) est identifiée directement, les autres options ne sont pas des pièges logiques plausibles.\n\n4. **Anti-Modèles (0.50):** La bonne réponse (A) est structurellement différente des distracteurs : elle énonce une règle positive (cotisations ne sont pas déductibles) tandis que B, C, D énoncent des scénarios/situations (retraits après 71 ans, revenu de placement, droits inutilisés). Ce pattern crée un indice visuel subtle favori à A, même sans connaître la bonne réponse. Les candidats peuvent utiliser une métaposition (« A semble être une affirmation générale ») pour éliminer.\n\n5. **Qualité de l'Explication (0.70):** L'explication contient une erreur majeure : il est indiqué « A est correcte » dans la section explication, mais la bonne réponse est listée comme « A » dans le contexte d'une question demandant quelle affirmation est INCORRECTE. Cela crée une confusion critique. L'explication devrait clarifier que A énonce une proposition (non déductibilité) et que c'EST l'affirmation incorrecte (puisque la bonne réponse est A = l'incorrecte). La logique est confuse.\n\n**Problèmes Secondaires:**\n\n- La distinction CELI vs REER est élémentaire pour les candidats canadiens. La question ne teste pas une confusion réaliste ou une nuance réglementaire avancée.\n- Les options B, C, D, bien qu'incorrectes, ne partagent pas de structure commune ou de confusion thématique, ce qui limite la fiabilité du test.\n- La question manque de contexte qui la rendrait pertinente à un scénario de conseil ou de pratique réelle.\n\n**Adéquation pour l'Examen:**\nCette question convient mieux aux niveaux débutants (CSI 101) qu'aux examens de finance réglementaire avancée (CSI 102, IMPA, etc.). Elle ne teste pas les compétences attendues pour un conseiller en valeurs mobilières ou en gestion de patrimoine.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.65,
+          "cognitive_skill": 0.6,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.75,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.7,
+          "clarity": 0.8,
+          "overall": 0.68,
+          "_token_usage": {
+            "input_tokens": 2728,
+            "output_tokens": 1925
+          }
+        },
+        "timestamp": "2026-01-09T12:19:22.071043",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:19:22.071043",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

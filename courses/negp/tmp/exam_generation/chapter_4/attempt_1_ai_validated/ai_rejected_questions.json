@@ -1,0 +1,160 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0003",
+      "question": "Un client détient un régime de retraite à prestations déterminées et un REER. Comment ces deux éléments devraient-ils être évalués différemment dans l'état de la valeur nette?",
+      "options": {
+        "A": "Le régime à prestations déterminées s'inscrit à sa valeur actuarielle estimée, tandis que le REER s'évalue à sa valeur de marché actuelle puisque ces fonds sont accessibles avec pénalité fiscale contrairement au régime PD.",
+        "B": "Le régime à prestations déterminées s'évalue à sa valeur de rachat, tandis que le REER s'inscrit à sa valeur actuelle puisque les actifs sont immobilisés jusqu'à la retraite pour le régime à cotisations déterminées.",
+        "C": "Le régime à prestations déterminées s'évalue selon les prestations promises à la retraite actualisées, alors que le REER s'inscrit à sa valeur actuelle car il représente un actif liquide contrôlé par le client.",
+        "D": "Les deux véhicules s'inscrivent à leur valeur de marché actuelle dans l'état de la valeur nette, mais le régime à prestations déterminées nécessite un ajustement pour les cotisations futures garanties par l'employeur."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les régimes à prestations déterminées doivent être évalués à leur valeur de rachat dans l'état de la valeur nette du client, car c'est le montant que le client recevrait s'il quittait le régime aujourd'hui. Le REER, comme tout régime à cotisations déterminées, s'inscrit à sa valeur de marché actuelle même si les fonds sont immobilisés jusqu'à la retraite, car cette valeur représente l'actif réel détenu par le client. La distinction clé réside dans le fait que le régime PD génère une obligation de l'employeur (valeur de rachat), tandis que le REER représente un actif directement possédé.",
+      "concept_tested": "Évaluation des régimes de retraite dans l'état de la valeur nette",
+      "difficulty_notes": "Distinction technique entre l'évaluation de différents types de régimes de retraite dans le contexte de la planification financière.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la valeur actuarielle (utilisée pour les obligations de l'employeur) avec la valeur de rachat applicable à l'état de la valeur nette, et présume incorrectement une différence d'accessibilité entre les deux véhicules."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat applique correctement l'évaluation du REER mais omet que les régimes PD utilisent spécifiquement la valeur de rachat plutôt que la valeur de marché, confondant l'évaluation personnelle avec celle de l'employeur."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique le principe d'évaluation des obligations futures du régime PD plutôt que la valeur de rachat applicable à l'individu, et présume incorrectement que le REER est liquide alors qu'il est immobilisé jusqu'à la retraite."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:10:04.301821",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:10:24.171713",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs problèmes importants qui justifient son rejet :\n\n1. **Alignement du contenu (0.5):** La question contient des imprécisions factuelles problématiques. La bonne réponse indiquée (B) affirme que le REER s'inscrit à sa valeur actuelle \"puisque les actifs sont immobilisés jusqu'à la retraite pour le régime à cotisations déterminées\". Cette justification est confuse : le REER n'est pas un régime à cotisations déterminées (CD), c'est un compte d'épargne-retraite distincte. De plus, les REER ne sont pas complètement immobilisés - les retraits anticipés sont possibles (avec pénalités fiscales). Cette confusion terminologique est critique pour un examen de finance réglementaire.\n\n2. **Qualité des distracteurs (0.4):** Les options ne sont pas de qualité comparable. L'option A mélange concepts corrects (valeur actuarielle, pénalité fiscale) mais appliqués de manière incohérente. L'option C est bien formulée et représente une approche raisonnable. L'option D contient aussi des éléments valides. Les distracteurs semblent arbitraires plutôt que basés sur des erreurs pédagogiques réelles ou courantes.\n\n3. **Explication de la réponse (0.5):** L'explication affirme que \"le régime PD génère une obligation de l'employeur (valeur de rachat)\" - c'est un langage imprecis. La valeur de rachat est le montant qu'un participant peut recevoir, pas une obligation générée. De plus, dire que le REER \"représente un actif directement possédé\" par opposition au régime PD est juste, mais cela n'explique pas adéquatement POURQUOI la valeur actuelle (de marché) est l'approche correcte pour les deux dans le contexte d'une évaluation de la valeur nette personnelle.\n\n4. **Difficulté de calibration (0.6):** La question propose une comparaison conceptuelle complexe, mais la distinction entre régimes PD et REER est potentiellement confuse pour les candidats en raison de la formulation ambiguë et des imprécisions factuelles. La question semble plus confuse qu'intellectuellement exigeante.\n\n5. **Compétences cognitives (0.65):** Bien que la question soit censée tester l'application et l'analyse, la justification fournie pour la bonne réponse n'aide pas clairement les candidats à comprendre le raisonnement sous-jacent. Les candidats risquent de mémoriser une réponse plutôt que de comprendre le concept.\n\n6. **Imprécisions terminologiques:** L'option B confond REER avec régime à cotisations déterminées (CD), ce qui est une erreur grave de vocabulaire réglementaire. Un REER est un type de compte d'épargne-retraite, pas un régime de pension collectif.\n\n7. **Réalisme professionnel (0.6):** La question est basée sur un scénario réaliste (comparaison régime PD vs REER), mais la formulation et les définitions utilisées sont trop imprécises pour un contexte réglementaire professionnel.",
+        "scores": {
+          "content_alignment": 0.5,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.65,
+          "distractor_quality": 0.4,
+          "numerical_accuracy": 0.8,
+          "scenario_realism": 0.6,
+          "anti_pattern_detection": 0.55,
+          "explanation_quality": 0.5,
+          "clarity": 0.7,
+          "overall": 0.58,
+          "_token_usage": {
+            "input_tokens": 2982,
+            "output_tokens": 1527
+          }
+        },
+        "timestamp": "2026-01-09T12:10:39.057708",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Jim et Hélène Robert souhaitent épargner pour un voyage à Hawaï coûtant 6 000 $ dans deux ans. Ils ont actuellement 2 000 $ dans un compte sans intérêts. Leur maison vaut 700 000 $ avec un prêt hypothécaire de 400 000 $, ils détiennent 32 000 $ en REER et ont un solde de carte de crédit de 1 200 $. En planification financière, quel aspect est le PLUS important pour évaluer si le couple atteindra son objectif de 1 000 000 $ à la retraite dans 30 ans?",
+      "options": {
+        "A": "Le ratio d'endettement actuel pour déterminer la capacité d'épargne disponible",
+        "B": "Le taux de croissance de la valeur nette au fil du temps plutôt que la valeur nette actuelle",
+        "C": "La valeur nette actuelle de 330 800 $ comme point de départ pour projeter l'atteinte de l'objectif",
+        "D": "L'écart entre la valeur nette actuelle et l'objectif de 1 000 000 $ à combler en 30 ans"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. En planification financière, le taux de croissance de la valeur nette est l'indicateur clé pour évaluer si un objectif à long terme sera atteint. La valeur nette actuelle de 330 800 $ (700 000 $ + 32 000 $ + 2 000 $ - 400 000 $ - 1 200 $) n'indique pas si le couple est sur la bonne trajectoire. C'est plutôt la tendance de croissance annuelle de ce patrimoine, influencée par l'épargne régulière, les rendements des placements et le remboursement de dettes, qui permet de projeter si l'objectif de 1 000 000 $ sera réalisable dans 30 ans.",
+      "concept_tested": "Importance du taux de croissance de la valeur nette en planification financière",
+      "difficulty_notes": "La question teste la compréhension du principe fondamental que c'est l'évolution (taux de croissance) et non le montant absolu actuel qui détermine l'atteinte des objectifs à long terme.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'il faut d'abord calculer la valeur nette actuelle (actifs moins passifs) pour ensuite projeter si le million sera atteint, confondant le point de départ avec le facteur déterminant"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'analyse de l'endettement (important pour la capacité d'épargne à court terme) avec l'évaluation de l'atteinte d'un objectif à long terme basée sur la progression patrimoniale"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire qu'il suffit de mesurer l'écart à combler pour évaluer la faisabilité, alors que sans connaître le taux de croissance historique et projeté, cet écart ne révèle rien sur la capacité d'atteinte"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:10:24.080374",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:10:24.172702",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs problèmes majeurs qui la rendent inadéquate pour un examen de finance réglementaire canadienne.\n\n1. **Incohérence fondamentale du scénario (Critère 1 et 9):** La question présente d'abord un objectif de voyage à Hawaï de 6 000 $ dans deux ans, puis pivote brusquement vers un objectif de retraite de 1 000 000 $ dans 30 ans. Ces deux objectifs n'ont aucun lien logique. L'information sur le voyage semble être un remplissage confus qui distrait de la question réelle.\n\n2. **Ambiguïté majeure de la question (Critère 9):** La formulation \"quel aspect est le PLUS important pour évaluer si le couple atteindra son objectif de 1 000 000 $ à la retraite dans 30 ans\" est vague. On ne sait pas si on évalue: (a) la capacité à atteindre cet objectif, (b) la méthodologie de planification, ou (c) l'indicateur clé de suivi. La bonne réponse semble traiter la question comme une question de \"méthodologie de planification\", mais ce n'est pas clair.\n\n3. **Problème critique avec la bonne réponse (Critère 3 et 7):** L'option B (taux de croissance plutôt que valeur nette actuelle) est conceptuellement correcte, mais la question ne demande jamais explicitement de comparer deux approches. Les options A, C et D offrent tous des éléments valides pour la planification, ce qui rend le choix de B moins évident.\n\n4. **Qualité des distracteurs insuffisante (Critère 4):** \n   - L'option C fournit la valeur nette actuelle correcte (330 800 $), ce qui est factuellement utile.\n   - L'option D propose un écart de 669 200 $ à combler, ce qui est également une approche légitime de planification.\n   - Ces options ne représentent pas des \"erreurs courantes\" mais plutôt des approches alternatives valides. Les distracteurs manquent de clarté sur pourquoi ils seraient incorrects.\n\n5. **Problème de réalisme (Critère 6):** Le scénario mélange deux horizons temporels sans justification. Les informations sur le voyage à Hawaï ne sont jamais utilisées, ce qui crée une confusion professionnelle non réaliste.\n\n6. **Calcul de la valeur nette (Critère 5):** Bien que le calcul de 330 800 $ soit correct (700 000 + 32 000 + 2 000 - 400 000 - 1 200 = 332 800, note: il y a une erreur arithmétique mineure - le résultat devrait être 332 800, pas 330 800), le placement de ce calcul dans l'option C plutôt que dans l'introduction crée une confusion.\n\n7. **Anti-modèles (Critère 7):** L'option B est notablement plus courte et formulée différemment des autres. L'explication de la bonne réponse est également plus longue que celle typiquement fournie pour les distracteurs.\n\n8. **Explication insuffisante des distracteurs (Critère 8):** L'explication ne clarifie pas pourquoi les options A, C et D sont fausses. Pourquoi le ratio d'endettement (A) ne serait-il pas important? Pourquoi la valeur nette actuelle (C) ne serait-elle pas un point de départ valide? Pourquoi l'écart (D) ne serait-il pas important?\n\n9. **Contenu de la finance réglementaire canadienne (Critère 1):** La question ne semble pas correspondre clairement à un sujet spécifique de la finance réglementaire canadienne (CSI, CEI, etc.). Elle semble plutôt générale en planification financière.",
+        "scores": {
+          "content_alignment": 0.5,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.65,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 0.7,
+          "scenario_realism": 0.6,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.65,
+          "clarity": 0.6,
+          "overall": 0.59,
+          "_token_usage": {
+            "input_tokens": 2955,
+            "output_tokens": 1729
+          }
+        },
+        "timestamp": "2026-01-09T12:10:40.354471",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 2,
+  "timestamp": "2026-01-09T12:10:40.354471",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

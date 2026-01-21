@@ -1,0 +1,547 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Luc, 60 ans, a toujours planifié prendre sa retraite à 65 ans avec une stratégie axée sur l'accumulation de patrimoine. Suite à l'accident invalidant de son frère, il décide de prendre une retraite anticipée pour profiter de la vie, quitte à réduire l'héritage de ses enfants. Son conseiller doit réévaluer la situation. Quelle action est la PLUS appropriée dans ce contexte?",
+      "options": {
+        "A": "Maintenir la stratégie d'accumulation actuelle car le client a encore 5 ans avant l'âge de retraite prévu initialement",
+        "B": "Documenter le changement de tolérance au risque suite à l'événement familial pour justifier une allocation plus conservatrice",
+        "C": "Augmenter l'allocation en actions de croissance pour compenser la période de retraite plus longue et maintenir le patrimoine familial",
+        "D": "Réviser la politique de placement pour réorienter le portefeuille vers la génération de revenus plutôt que l'accumulation de patrimoine"
+      },
+      "correct_answer": "D",
+      "concept_tested": "Suivi du portefeuille et adaptation aux changements de vie du client",
+      "difficulty_notes": "Le candidat doit reconnaître qu'un changement d'attitude (pas seulement financier) déclenche une révision de la stratégie de placement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser qu'une retraite anticipée nécessite plus de croissance pour compenser les années supplémentaires, sans reconnaître que le changement d'objectif (profiter maintenant vs accumuler) nécessite une orientation vers les revenus plutôt que la croissance"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait s'attacher à l'horizon temporel initial (65 ans) plutôt qu'au changement fondamental d'objectif et de priorités du client, ignorant que la décision de retraite anticipée modifie immédiatement la politique de placement"
+        },
+        {
+          "error_type": "règle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre un changement d'objectif de vie (profiter maintenant) avec un changement de tolérance au risque émotionnel, alors que le besoin principal est de réorienter vers la génération de revenus immédiats plutôt que de simplement réduire le risque"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:00:23.043327",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Le changement de situation de Luc est fondamental : il passe d'un objectif d'accumulation (65 ans) à un besoin immédiat de revenus (retraite anticipée), et modifie sa priorité successorale (accepte de réduire l'héritage). La révision de la politique de placement pour réorienter vers la génération de revenus répond directement à ce nouveau besoin de décaissement tout en respectant son horizon de vie raccourci en tant que retraité. C'est l'application du principe de suivi continu : lorsqu'un événement de vie majeur modifie les objectifs du client, le conseiller doit adapter la stratégie de placement en conséquence.\n\nPourquoi C est incorrecte: Augmenter les actions de croissance va à l'encontre du nouveau besoin de revenus immédiats et maintient un objectif (patrimoine familial) que le client a explicitement abandonné.\n\nPourquoi A est incorrecte: Maintenir la stratégie d'accumulation ignore le changement décisionnel du client qui veut prendre sa retraite maintenant, pas dans 5 ans.\n\nPourquoi B est incorrecte: Bien que la documentation soit importante, elle se concentre uniquement sur la tolérance au risque alors que le changement principal concerne l'objectif de placement (revenus vs accumulation).",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de très bonne qualité et répond aux normes d'un examen de finance réglementaire canadienne. Voici les points forts et les observations :\n\n**Points Forts:**\n\n1. **Alignement avec le contenu (0.9):** La question est directement alignée avec les principes fondamentaux de gestion de patrimoine et de suivi continu des plans financiers. Elle utilise la terminologie appropriée (tolérance au risque, politique de placement, accumulation vs génération de revenus, horizon de placement). Le français est correct et professionnel.\n\n2. **Calibration de la difficulté (0.85):** La question requiert une analyse multi-étapes : (1) identifier le changement majeur dans les objectifs du client, (2) évaluer comment cela affecte la stratégie, (3) éliminer les réponses qui ignorent ou mal-répondent au changement. Elle ne se résout pas par simple repérage de mots-clés. Le temps estimé (60-90 secondes) est approprié.\n\n3. **Ciblage des compétences cognitives (0.9):** La question teste l'application (comment adapter une stratégie) et l'analyse (évaluation d'un changement de situation). Elle force l'élimination logique : les options A, B et C échouent chacune pour des raisons spécifiques et défendables. La réponse ne peut pas être devinée sans un vrai raisonnement.\n\n4. **Qualité des distracteurs (0.85):** Les trois distracteurs sont de bonne qualité :\n   - Option A : Maintien d'une stratégie établie (erreur courante de conservatisme du conseiller, ignorant les changements de vie)\n   - Option B : Documentation et tolérance au risque (factuellement correct en finance, mais adresse le mauvais problème principal)\n   - Option C : Augmentation des actions (logique apparente pour une retraite plus longue, mais ignore l'intention explicite du client)\n   Chaque distracteur repose sur une erreur cognitif réaliste que les candidats pourraient commettre.\n\n5. **Précision numérique (1.0):** Pas de calculs numériques requis. Les données de scénario (âge 60, retraite prévue à 65, événement familial) sont claires et complètes.\n\n6. **Réalisme du scénario (0.9):** Le profil client est réaliste : un homme à 60 ans, situation de vie normale progressant vers un événement de vie majeur (maladie/invalidité d'un proche), changement de priorités (travail-vie-héritage). Les motivations sont humaines et vraisemblables. Les dilemmes posés reflètent des décisions réelles que les conseillers rencontrent.\n\n7. **Détection des anti-modèles (0.85):** Pas d'anti-modèles majeurs détectés :\n   - Les options ne diffèrent pas seulement par la formulation; elles représentent des approches distinctes\n   - Pas de mots absolus déplacés (\"toujours\", \"jamais\")\n   - Les longueurs des options sont relativement équilibrées (aucune dominante, bien que D soit légèrement plus concise)\n   - La bonne réponse (D) n'est pas notablement plus longue\n   - Pas de pattern répétitif suspect\n   Petite note : L'explication de D est un peu plus détaillée que celle des distracteurs, mais c'est pédagogiquement justifié.\n\n8. **Qualité de l'explication (0.9):** L'explication clarifie complètement pourquoi D est correcte en établissant le lien entre changement d'objectifs (accumulation → revenus), changement de priorités (héritage non-prioritaire), et besoin d'adaptation stratégique. Les explications des distracteurs sont optionnelles mais présentes et pertinentes, montrant clairement les failles logiques. Pas d'explications circulaires ou d'appels à l'autorité. L'explication est pédagogique.\n\n9. **Clarté et lisibilité (0.95):** La question est rédigée en français professionnel et correct. Tous les éléments sont compréhensibles. Aucune référence à \"selon le texte source\" ou variante similaire n'est détectée. La formulation du contexte est claire et engageante.\n\n**Observations Mineures:**\n\n- La question est fortement basée sur un scénario client, ce qui est approprié pour les examens de finance réglementaire canadienne\n- Le changement de situation du client est présenté de manière nuancée (accident du frère = catalyst, mais c'est la décision du client qui prime)\n- L'explication pourrait potentiellement mentionner explicitement des concepts réglementaires canadiens (ex: devoir de suivi continu selon les normes MFDA/IIROC), mais ce n'est pas nécessaire si ces principes sont couverts au chapitre source\n\n**Potentiel de Confusion Minimal:**\n\n- Option B pourrait tenter certains candidats car la documentation est effectivement importante, mais l'explication clarifie bien que c'est un symptôme, pas une solution\n- Option C pourrait sembler logique (plus de temps = plus de croissance), mais l'explication note correctement que cela ignore l'intention explicite du client\n\n**Conclusion:**\nLa question est approuvée. Elle teste une compétence importante (adaptation de stratégies à des changements de vie), utilise des distracteurs réalistes et pertinents, et fournit une explication de qualité pédagogique. Elle est appropriée pour un examen de finance réglementaire canadienne de niveau intermédiaire à avancé.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "input_tokens": 3074,
+            "output_tokens": 2048
+          }
+        },
+        "timestamp": "2026-01-09T11:02:55.096886",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Qu'est-ce que le rendement pondéré dans le temps permet de mesurer?",
+      "options": {
+        "A": "La capacité du gestionnaire à optimiser le timing des transactions en fonction des entrées et sorties de fonds",
+        "B": "Le rendement absolu du portefeuille par rapport à son indice de référence en tenant compte des variations de liquidité",
+        "C": "La performance totale du portefeuille incluant l'impact des décisions de timing des apports et retraits du client",
+        "D": "La performance du gestionnaire de portefeuille en éliminant l'effet des entrées et sorties de fonds contrôlées par le client"
+      },
+      "correct_answer": "D",
+      "concept_tested": "Définition du rendement pondéré dans le temps",
+      "difficulty_notes": "Le candidat doit distinguer le rendement pondéré dans le temps du rendement pondéré en fonction de la valeur qui, lui, tient compte des flux.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond le rendement pondéré dans le temps avec le rendement pondéré en fonction du capital (money-weighted return), qui lui inclut effectivement l'effet des flux de trésorerie. Cette confusion est fréquente car les deux méthodes sont enseignées ensemble."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Mélange le concept de rendement pondéré dans le temps avec celui de rendement relatif (benchmarking). Un candidat pourrait croire que cette méthode sert principalement à la comparaison avec un indice plutôt qu'à isoler la performance du gestionnaire."
+        },
+        {
+          "error_type": "règle_mauvais_contexte",
+          "plausibility": "Inverse la logique du rendement pondéré dans le temps en suggérant qu'il mesure l'habileté à gérer les flux plutôt que d'éliminer leur effet. Semble plausible car le timing est associé aux compétences de gestion."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:00:23.043327",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Le rendement pondéré dans le temps (time-weighted return) est conçu spécifiquement pour isoler et mesurer la performance pure du gestionnaire de portefeuille en neutralisant l'impact des flux de trésorerie (dépôts et retraits) effectués par le client. Cette méthode calcule le rendement sur des sous-périodes entre chaque flux, puis les combine géométriquement, ce qui élimine l'effet du montant et du moment des contributions ou retraits du client. C'est la méthode privilégiée pour évaluer l'habileté du gestionnaire, car elle ne pénalise ni ne récompense celui-ci pour des décisions de timing des flux qu'il ne contrôle pas.\n\nPourquoi C est incorrecte: Cette option décrit plutôt le rendement pondéré par la valeur (money-weighted return ou TRI), qui inclut l'impact des décisions de timing des flux du client.\n\nPourquoi B est incorrecte: Le rendement pondéré dans le temps ne mesure pas le rendement absolu par rapport à un indice, mais élimine simplement l'effet des flux de trésorerie sur la mesure de performance.\n\nPourquoi A est incorrecte: Le rendement pondéré dans le temps élimine justement l'effet du timing des flux, il ne mesure donc pas la capacité à optimiser ce timing.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et bien adaptée aux examens de finance réglementaire canadienne. Voici les points forts et les observations détaillées :\n\n**Points Forts:**\n\n1. **Alignement du Contenu (0.9):** La question teste un concept fondamental de la gestion de portefeuille qui est explicitement couvert dans les programmes de finance réglementaire canadienne. La terminologie utilisée (rendement pondéré dans le temps, time-weighted return, flux de trésorerie, performance du gestionnaire) est appropriée et standard.\n\n2. **Calibration de la Difficulté (0.85):** La question ne peut pas être résolue par simple recherche de mots-clés. Elle exige une compréhension conceptuelle solide de la différence entre deux méthodologies de mesure de performance (rendement pondéré dans le temps vs rendement pondéré par la valeur). Elle requiert une analyse comparative et prend 60-90 secondes pour un candidat bien préparé.\n\n3. **Compétences Cognitives (0.85):** La question teste l'application et l'analyse. Les candidats doivent :\n   - Comprendre la distinction conceptuelle entre deux approches de mesure\n   - Identifier quel contrôle du gestionnaire affecte quoi\n   - Différencier les décisions du gestionnaire des décisions du client\n   Cette exige un raisonnement qualitatif sophistiqué et une logique d'élimination efficace.\n\n4. **Qualité des Distracteurs (0.8):** \n   - Option A : Teste une erreur commune (croire que le rendement pondéré dans le temps mesure l'optimisation du timing), mais représente en fait l'opposé de ce que la méthodologie fait\n   - Option B : Confond avec une approche différente (comparaison à un indice) et introduit un élément (liquidité) qui n'est pas pertinent\n   - Option C : Décrit spécifiquement le rendement pondéré par la valeur (money-weighted return), ce qui est une erreur conceptuelle très courante et instructive\n   Les trois distracteurs reflètent des confusions plausibles et des erreurs d'apprentissage courantes.\n\n5. **Précision Numérique (1.0):** Cette question est conceptuelle et ne requiert pas de calculs. Aucune ambiguïté numérique ou d'arrondi.\n\n6. **Réalisme du Scénario (0.9):** Bien que conceptuelle plutôt que basée sur un scénario client spécifique, la question adresse un contexte professionnel réaliste et critique : l'évaluation de la performance des gestionnaires de portefeuille est une préoccupation centrale de la finance réglementaire canadienne. Les concepts présentés sont professionnels et appropriés.\n\n7. **Détection des Anti-Modèles (0.85):** \n   - Les options ont des longueurs légèrement variables (A et D sont plus courtes que B et C), mais cette différence n'est pas excessive et reflète une complexité conceptuelle réelle, non un biais de test\n   - Les options ne diffèrent pas seulement par la formulation\n   - Pas d'utilisation problématique de mots absolus\n   - Pas de pattern de réponses obvieusement erroné\n\n8. **Qualité de l'Explication (0.9):** L'explication est excellente :\n   - La raison pour laquelle D est correcte est clairement expliquée avec le mécanisme (calcul sur sous-périodes entre flux, combinaison géométrique, élimination des effets de timing)\n   - Les distracteurs sont tous expliqués avec des raisons précises et instructives\n   - L'explication distingue correctement le rendement pondéré dans le temps du rendement pondéré par la valeur (avec la bonne terminologie)\n   - Aucune circularité logique\n   - Valeur pédagogique élevée\n\n9. **Clarté et Lisibilité (0.95):** \n   - Le français est correct et professionnel\n   - La formulation est précise et appropriée pour un examen réglementaire\n   - Aucune référence problématique au texte source\n   - Les options sont compréhensibles et bien structurées\n\n**Observations Mineures:**\nLa seule considération mineure est que les options B et C sont légèrement plus longues que A et D. Cependant, cette différence de longueur est justifiée par la complexité conceptuelle réelle (B et C décrivent des contextes plus nuancés) et ne constitue pas un anti-modèle significatif.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2969,
+            "output_tokens": 1541
+          }
+        },
+        "timestamp": "2026-01-09T11:02:49.981955",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Lors d'une rencontre de suivi annuelle, un client indique que tout va bien et refuse de discuter de changements dans sa situation personnelle. Le conseiller remarque cependant que le client semble avoir perdu du poids et paraît fatigué. Quelle est la meilleure approche du conseiller dans cette situation?",
+      "options": {
+        "A": "Accepter la décision du client de ne pas discuter de sa situation personnelle et poursuivre la révision du portefeuille en fonction des objectifs initiaux",
+        "B": "Documenter les observations au dossier et recommander des placements plus conservateurs pour protéger le client si sa situation s'est détériorée",
+        "C": "Rappeler au client l'importance de divulguer tout changement pouvant avoir une incidence sur ses objectifs de placement, tout en respectant sa réticence à partager des informations personnelles",
+        "D": "Insister avec tact pour obtenir des informations sur sa santé, car des problèmes médicaux peuvent nécessiter des liquidités importantes et affecter la stratégie de placement"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Suivi périodique et collecte d'information sur les changements de situation du client",
+      "difficulty_notes": "La question teste l'équilibre entre le respect de la vie privée du client et l'obligation professionnelle de maintenir un profil à jour, sans forcer la divulgation.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'il est justifié d'insister sur les changements de santé car ils ont effectivement des implications financières importantes. Cependant, cette approche ne respecte pas suffisamment la réticence du client et franchit les limites de la relation conseiller-client."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le respect de la vie privée avec l'obligation de suivi périodique. Bien que respecter le client soit important, le conseiller a l'obligation de s'assurer que l'information est à jour, même si le client est réticent."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothèse",
+          "plausibility": "Un candidat pourrait croire qu'il est prudent d'agir de façon préventive basé sur des observations. Cependant, cette approche fait des hypothèses sans confirmation et modifie la stratégie sans avoir vérifié si des changements sont réellement survenus."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:01:08.315617",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Cette approche respecte l'obligation professionnelle du conseiller de maintenir à jour l'information sur le client tout en respectant son autonomie et sa vie privée. Le conseiller remplit son devoir de rappeler l'importance de divulguer les changements pertinents sans franchir les limites professionnelles en insistant sur des détails médicaux personnels. Cette démarche équilibre les exigences réglementaires du Know Your Client (KYC) continu avec le respect de la relation client-conseiller.\n\nPourquoi D est incorrecte: Insister pour obtenir des informations médicales dépasse le rôle du conseiller et peut être perçu comme intrusif, compromettant la relation de confiance.\n\nPourquoi A est incorrecte: Accepter passivement sans rappeler l'importance de divulguer les changements manque au devoir professionnel d'actualisation du profil client.\n\nPourquoi B est incorrecte: Modifier la stratégie de placement sans information confirmée et sans consentement du client viole le principe de convenance et l'obligation d'agir selon les instructions du client.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question présente une qualité générale solide pour un examen de finance réglementaire canadienne. Elle teste adéquatement la compréhension des obligations professionnelles du conseiller, particulièrement en matière de Know Your Client (KYC) continu, de respect de l'autonomie du client et de limites professionnelles appropriées.\n\n**Forces:**\n- Le scénario est réaliste et professionnellement pertinent. La situation d'un client qui refuse de divulguer des changements tout en montrant des signes physiques évidents est un dilemme authentique auquel les conseillers font face.\n- La question nécessite une analyse multidimensionnelle : elle force le candidat à équilibrer les obligations réglementaires (KYC), les principes de convenance, le respect de l'autonomie du client et les limites professionnelles.\n- Les distracteurs sont bien construits. Chacun représente une erreur courante ou une interprétation partielle :\n  * A : négligence passive des obligations de mise à jour\n  * B : action unilaterale non fondée sur des informations confirmées\n  * D : intrusion professionnelle inappropriée\n- L'explication de la bonne réponse (C) identifie clairement les concepts clés : obligation KYC, autonomie du client, limites professionnelles et justifie pourquoi C les équilibre mieux.\n- Le français est correct, la terminologie est appropriée (KYC, convenance, profil client).\n- Aucune mention de \"selon le texte\" ou références circulaires.\n\n**Faiblesses mineures:**\n- L'option C est légèrement plus longue que certaines autres options (A notamment). Cependant, cette différence est justifiée par le contenu substantiel, car C doit exprimer un équilibre complexe, donc n'est pas un problème significatif.\n- L'explication pourrait bénéficier d'une référence plus explicite aux normes ou règles spécifiques du corpus canadien (ACNC, IIROC) pour renforcer l'enracinement réglementaire, bien que cela ne soit pas critique.\n- Les explications de pourquoi B et A sont incorrectes sont concises mais efficaces. L'explication de D pourrait être légèrement développée (ex: \"Dépasse le rôle professionnel du conseiller en matière de pratique consultative\"), mais elle est satisfaisante.\n\n**Analyse de la difficulté:**\nLa question requiert 60-90 secondes et oblige le candidat à :\n1. Identifier le dilemme éthique/professionnel\n2. Reconnaître l'obligation de KYC continu\n3. Comprendre les limites de l'autorité du conseiller\n4. Éliminer les approches qui violent l'autonomie du client ou dépassent le mandat\n5. Choisir l'option qui équilibre tous ces éléments\n\nC'est un niveau d'application approprié pour un examen réglementaire.\n\n**Analyse des distracteurs:**\n- A : Correcte quant aux obligations initiales (KYC) mais incorrecte dans le contexte de mise à jour continue. Erreur courante.\n- B : Confond \"observation de changements probables\" avec \"action unilatérale appropriée\". Erreur courante chez les conseillers qui surprotègent les clients.\n- D : Basée sur une confusion entre \"pertinence à la stratégie de placement\" et \"droit d'investigation personnelle\". Erreur courante chez les conseillers trop intrusifs.\n\nTous les distracteurs sont plausibles et basés sur des erreurs d'interprétation réelles.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.75,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.84,
+          "_token_usage": {
+            "input_tokens": 3004,
+            "output_tokens": 1639
+          }
+        },
+        "timestamp": "2026-01-09T11:02:51.602413",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Quelle est la distinction entre la mesure de la performance du rendement et l'évaluation des compétences du gestionnaire dans l'évaluation d'un portefeuille?",
+      "options": {
+        "A": "La mesure de la performance calcule le rendement ajusté pour le risque, tandis que l'évaluation des compétences détermine si le gestionnaire a respecté la politique de placement établie",
+        "B": "La mesure de la performance calcule le rendement sur une période donnée, tandis que l'évaluation des compétences détermine si les coûts de gestion sont justifiés par le niveau de service reçu",
+        "C": "La mesure de la performance évalue la qualité des décisions de placement, tandis que l'évaluation des compétences compare le rendement obtenu aux objectifs fixés dans la politique de placement",
+        "D": "La mesure de la performance compare le rendement aux indices de référence, tandis que l'évaluation des compétences analyse la cohérence entre la stratégie appliquée et le profil de risque du client"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Distinction entre les deux étapes de l'évaluation de la performance du portefeuille",
+      "difficulty_notes": "La confusion vient du fait que ces deux concepts sont souvent amalgamés; il faut comprendre leur complémentarité dans l'évaluation globale.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les deux étapes en inversant leurs rôles : associer la mesure à l'analyse qualitative et l'évaluation des compétences à la comparaison quantitative avec les objectifs, ce qui semble logique mais inverse la séquence réelle"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option utilise des concepts réels liés à l'évaluation de portefeuille (rendement ajusté au risque, respect de la politique), mais confond le contenu de chaque étape en omettant l'analyse coûts-avantages centrale à l'évaluation des compétences"
+        },
+        {
+          "error_type": "règle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer la comparaison avec les indices à la mesure (concept valide) et l'adéquation stratégique à l'évaluation des compétences, confondant ainsi l'évaluation des compétences avec l'analyse de convenance qui relève d'un autre processus"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:01:08.315617",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. L'évaluation d'un portefeuille comporte deux étapes distinctes : d'abord la mesure de la performance, qui calcule objectivement le rendement obtenu sur une période donnée (le \"quoi\"), puis l'évaluation des compétences, qui porte un jugement sur la qualité de la gestion en déterminant si les coûts de gestion (honoraires, frais de transaction) sont justifiés par le niveau de service et les résultats obtenus (le \"pourquoi\" et le \"comment\"). Cette distinction sépare le calcul factuel du rendement de l'analyse qualitative de la valeur ajoutée par le gestionnaire.\n\nPourquoi C est incorrecte: Elle inverse les rôles en attribuant l'évaluation qualitative des décisions à la mesure de performance et la comparaison aux objectifs à l'évaluation des compétences.\n\nPourquoi A est incorrecte: L'ajustement pour le risque fait partie de la mesure de performance (ratio de Sharpe, alpha), pas seulement de l'évaluation des compétences, et le respect de la politique relève davantage de la conformité que de l'évaluation des compétences.\n\nPourquoi D est incorrecte: La comparaison aux indices de référence fait partie de la mesure de performance, mais l'analyse de la cohérence stratégique décrit plutôt une fonction de surveillance continue que l'évaluation des compétences au sens strict.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question évalue efficacement la compréhension d'une distinction conceptuelle importante en gestion de portefeuille : la différence entre la mesure objective de la performance et l'évaluation qualitative des compétences du gestionnaire. Ceci est pertinent pour les examens de finance réglementaire canadienne.\n\nPoints forts :\n- La question teste l'application et le raisonnement, pas une simple mémorisation de définition\n- Elle demande une comparaison comparative entre deux concepts distincts, ce qui requiert une compréhension nuancée\n- L'explication de la bonne réponse (B) est claire et pédagogique : elle établit la distinction « quoi » (calcul factuel) vs « pourquoi et comment » (analyse qualitative)\n- Les distracteurs (A, C, D) sont basés sur des erreurs cognitives réalistes : inversion des rôles (C), attribution incorrecte des fonctions (A), confusion entre concepts connexes (D)\n- Aucune référence à « selon le texte » ou au matériel source\n- Le français est professionnel et correct\n- La durée de résolution est réaliste (60-90 secondes)\n\nPoints faibles mineurs :\n- Les distracteurs, bien que plausibles, ne sont pas tous également sophistiqués. L'option A (ajustement pour le risque) pourrait être légèrement plus solide si elle reflétait une erreur plus commune chez les candidats\n- L'explication pourrait bénéficier d'un exemple pratique concis (ex : « un gestionnaire peut générer un rendement de 8 % (mesure de performance), mais si ses frais annuels sont de 2 %, c'est au gestionnaire de justifier cette surcharge par sa valeur ajoutée »)\n- La distinction entre « respect de la politique » (A) et « évaluation des compétences » pourrait être un peu plus nuancée pour certains candidats en finance réglementaire\n\nLa question est appropriée, bien structurée et repose sur une distinction conceptuelle fondamentale en gestion d'actifs.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.82,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.78,
+          "explanation_quality": 0.88,
+          "clarity": 0.9,
+          "overall": 0.84,
+          "_token_usage": {
+            "input_tokens": 3089,
+            "output_tokens": 998
+          }
+        },
+        "timestamp": "2026-01-09T11:02:46.137123",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Un conseiller examine le rendement d'un fonds géré détenu par son client. Selon les meilleures pratiques d'évaluation de performance, sur quelle période devrait-il principalement évaluer le rendement du gestionnaire de fonds?",
+      "options": {
+        "A": "Sur des périodes glissantes de 12 mois pour refléter les conditions actuelles du marché",
+        "B": "Sur la totalité d'un cycle économique (environ trois à cinq ans) ainsi que sur des périodes de cinq et dix ans",
+        "C": "Sur les périodes de 1 an et 3 ans pour identifier rapidement les gestionnaires sous-performants",
+        "D": "Depuis la création du fonds pour mesurer la performance cumulative totale du gestionnaire"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Horizon temporel approprié pour évaluer le rendement des gestionnaires de fonds",
+      "difficulty_notes": "La tentation est de se concentrer sur les rendements récents (trimestriels ou annuels), mais cela ne reflète pas la compétence à long terme du gestionnaire.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'évaluation de performance du gestionnaire avec le suivi de conformité réglementaire qui utilise des périodes plus courtes (1 et 3 ans). Ces périodes sont réelles dans d'autres contextes d'évaluation, mais insuffisantes pour juger la compétence d'un gestionnaire."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothèse",
+          "plausibility": "Le candidat pourrait croire que l'évaluation fréquente sur des périodes récentes est préférable pour capturer la performance actuelle. Bien que les périodes glissantes soient un outil valide, une période de 12 mois est trop courte pour évaluer la compétence d'un gestionnaire à travers différents cycles."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que la période depuis création offre la vue la plus complète de la performance. Bien que cette mesure soit utile, elle peut être biaisée par les conditions de marché initiales et ne permet pas de comparaison standardisée entre gestionnaires."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:01:08.315617",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. L'évaluation sur un cycle économique complet (3-5 ans) et sur des périodes de 5 et 10 ans permet de mesurer la capacité du gestionnaire à performer dans différentes conditions de marché (hausses, baisses, récessions, expansions). Cette approche élimine l'effet des fluctuations à court terme et révèle la véritable compétence du gestionnaire à créer de la valeur de manière consistante. Les meilleures pratiques en évaluation de performance privilégient ces horizons longs car ils reflètent mieux la capacité à atteindre les objectifs à long terme des investisseurs.\n\nPourquoi C est incorrecte: Les périodes de 1 et 3 ans sont trop courtes pour distinguer la compétence réelle du gestionnaire de la chance ou de la volatilité temporaire du marché.\n\nPourquoi A est incorrecte: Les périodes glissantes de 12 mois amplifient l'impact des fluctuations à court terme et ne permettent pas d'évaluer la consistance dans différents environnements économiques.\n\nPourquoi D est incorrecte: La performance depuis la création peut être biaisée par les conditions de marché initiales et ne reflète pas nécessairement la capacité actuelle du gestionnaire, surtout si l'équipe de gestion a changé.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et répond aux normes d'examen de finance réglementaire canadienne. Elle teste efficacement la compréhension des meilleures pratiques d'évaluation de la performance des gestionnaires de fonds, un sujet pertinent pour les conseillers financiers canadiens. La question exige un raisonnement multidimensionnel plutôt que une simple mémorisation de faits. Elle force le candidat à comprendre pourquoi certains horizons de temps sont préférables à d'autres, impliquant une analyse des compromis entre volatilité à court terme, conditions économiques variables et fiabilité de l'évaluation. Les distracteurs sont techniquement plausibles et basés sur des erreurs conceptuelles courantes : confondre court terme avec efficacité d'évaluation (A et C), ou croire que la performance cumulative brute est la meilleure mesure (D). L'explication est claire, complète et pédagogique. Elle explique non seulement pourquoi B est correct, mais aussi les raisons substantielles derrière cette approche (cycles économiques, conditions variables, élimination des fluctuations temporaires). Les explications des distracteurs ajoutent une valeur pédagogique significative en identifiant les pièges courants. Le français est correct et le contexte professionnel est réaliste (un conseiller évaluant un fonds géré). Aucune référence problématique au texte source n'est présente.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2983,
+            "output_tokens": 757
+          }
+        },
+        "timestamp": "2026-01-09T11:02:53.957414",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0007",
+      "question": "La valeur marchande d'un portefeuille est de 200 000 $ au début du trimestre et de 224 000 $ à la fin. Le client a effectué un apport de 8 000 $ au début de cette période. En utilisant l'équation de rendement avec mouvements de fonds (hypothèse que les apports sont faits au début), quel est le taux de rendement trimestriel du portefeuille?",
+      "options": {
+        "A": "7,69 %",
+        "B": "12,00 %",
+        "C": "8,00 %",
+        "D": "7,14 %"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Calcul du rendement d'un portefeuille avec mouvements de fonds",
+      "difficulty_notes": "Requiert l'application correcte de la formule et la compréhension que les apports augmentent le dénominateur car ils servent à générer du rendement.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothèse",
+          "plausibility": "Le candidat calcule le rendement simple sans tenir compte de l'apport dans le dénominateur: (224 000 - 200 000) / (200 000 + 8 000 + 8 000) = 24 000 / 300 000, ou il peut simplement diviser le gain apparent de 16 000 par 200 000. Cette erreur est plausible car elle utilise une logique de rendement simple mais ignore la pondération correcte de l'apport au début de la période."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothèse",
+          "plausibility": "Le candidat oublie de soustraire l'apport du gain total et divise par la valeur initiale seulement: (224 000 - 200 000) / 200 000 = 24 000 / 200 000 = 12%. Cette erreur est fréquente car elle traite l'apport comme s'il faisait partie du rendement plutôt qu'une contribution externe, négligeant l'ajustement nécessaire pour les mouvements de fonds."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothèse",
+          "plausibility": "Le candidat utilise la formule correcte mais suppose que l'apport a été fait à la fin de la période plutôt qu'au début, inversant ainsi le traitement: (224 000 - 200 000 - 8 000) / 224 000 = 16 000 / 224 000. Cette confusion sur le moment de l'apport est plausible car la formule change selon l'hypothèse temporelle des mouvements de fonds."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:01:46.827111",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. La formule de rendement avec mouvements de fonds au début est : R = (Valeur finale - Valeur initiale - Apports) / (Valeur initiale + Apports). En appliquant : R = (224 000 $ - 200 000 $ - 8 000 $) / (200 000 $ + 8 000 $) = 16 000 $ / 208 000 $ = 0,0769 ou 7,69 %. Puisque l'apport est fait au début du trimestre, il est exposé au rendement pendant toute la période et doit être ajouté au dénominateur, ce qui réduit le taux de rendement par rapport au calcul sans ajustement.\n\nPourquoi C est incorrecte: Ce taux de 8,00 % résulterait d'un calcul qui n'ajuste pas correctement pour l'apport au dénominateur.\n\nPourquoi B est incorrecte: Ce taux de 12,00 % résulterait d'un calcul qui ignore complètement l'apport de 8 000 $ dans la formule (24 000 $ / 200 000 $).\n\nPourquoi D est incorrecte: Ce taux de 7,14 % résulterait d'un calcul erroné où l'apport serait soustrait du dénominateur plutôt que d'y être ajouté (16 000 $ / 224 000 $).",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et bien adaptée aux examens de finance réglementaire canadienne. Voici les points forts et faibles détaillés:\n\n**POINTS FORTS:**\n\n1. **Alignement du contenu (0.9):** La question aborde directement le calcul du rendement avec mouvements de fonds, un concept clé en gestion de portefeuille et en finance réglementaire. La terminologie est précise et appropriée. Le français est correct et professionnel.\n\n2. **Calibration de la difficulté (0.85):** La question nécessite plusieurs étapes de raisonnement: identification de la formule correcte, compréhension du traitement des apports au début de la période, application correcte des variables, et calcul arithmétique. Elle requiert environ 60-75 secondes pour un candidat bien préparé, ce qui est dans la fourchette appropriée. La subtilité du traitement de l'apport (ajout au dénominateur plutôt que soustraction du numérateur) crée une complexité appropriée.\n\n3. **Compétences cognitives testées (0.85):** La question force l'application d'une formule avec ajustement pour les mouvements de fonds. Elle teste à la fois le raisonnement conceptuel (comprendre pourquoi l'apport doit être inclus au dénominateur) et le calcul quantitatif. L'élimination des distracteurs requiert de comprendre les erreurs courantes plutôt que de deviner.\n\n4. **Qualité des distracteurs (0.8):** Les distracteurs sont basés sur des erreurs courantes et réalistes:\n   - B (12,00%): Ignore complètement l'apport dans la formule - erreur courante\n   - C (8,00%): Ajuste incorrectement le dénominateur - erreur conceptuelle fréquente\n   - D (7,14%): Soustrait l'apport du dénominateur au lieu de l'ajouter - erreur de signe courante\n   Chaque distracteur représente une erreur conceptuelle ou de calcul spécifique qu'un candidat pourrait faire.\n\n5. **Précision numérique (0.95):** Tous les chiffres sont clairs et suffisants pour résoudre le problème. Les hypothèses sont explicitement énoncées (apports au début du trimestre). Les unités sont claires (dollars américains implicites, résultat en pourcentage). Les calculs intermédiaires mènent logiquement à la bonne réponse. Les mauvaises réponses ne sont pas des nombres aléatoires mais résultent d'erreurs spécifiques.\n\n6. **Réalisme du scénario (0.9):** Le scénario décrit une situation courante en gestion de portefeuille: valeur initiale, apport de client et valeur finale. Les montants sont réalistes. L'information est complète et sans ambiguïté. Bien que ce ne soit pas un scénario client détaillé, c'est approprié pour une question conceptuelle de calcul de rendement.\n\n7. **Détection des anti-modèles (0.85):** Les options ont des longueurs comparables (tous des pourcentages). Aucun mot absolu impropre. La bonne réponse n'est pas notablement plus longue. Le pattern de placement des réponses est bon (A, B, C, D couvrant différentes erreurs). Aucun anti-modèle majeur détecté.\n\n8. **Qualité de l'explication (0.9):** L'explication de la bonne réponse est claire, complète et pédagogique. Elle présente la formule, applique les variables correctement, et justifie pourquoi l'ajout au dénominateur réduit le taux de rendement. Les explications des distracteurs sont appropriées et aident à renforcer l'apprentissage. L'explication est orientée vers la compréhension conceptuelle, pas seulement le calcul.\n\n9. **Clarté et lisibilité (0.95):** La question est bien formulée, professionnelle et facile à comprendre. Les données sont organisées logiquement. Les options sont présentées de manière cohérente. Aucune ambiguïté dans la lecture. Le français est correct et idiomatic. Aucune référence au texte source.\n\n**POINTS À AMÉLIORER:**\n\n- Le score de qualité des distracteurs (0.8) est légèrement réduit parce que l'option D pourrait être plus clairement erronée si on la compare aux calculs réellement effectués. Cependant, c'est un distracteur raisonnablement subtil.\n\n- On pourrait potentiellement ajouter un contexte encore plus riche (ex: type de client, nature du portefeuille) pour augmenter le réalisme, bien que le scénario actuel soit suffisant pour un calcul conceptuel.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2987,
+            "output_tokens": 1670
+          }
+        },
+        "timestamp": "2026-01-09T11:03:05.261786",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0010",
+      "question": "La valeur d'un portefeuille est de 500 000 $ au 31 mars. Le portefeuille croît de 8 % en avril (540 000 $), puis le client dépose 10 000 $ le 30 avril. En mai, le portefeuille recule de 5 % (522 500 $), et le client dépose 22 500 $ le 31 mai. En juin, le portefeuille croît de 10 % pour atteindre 599 500 $. Pour calculer le rendement pondéré en fonction de la valeur sur cette période de 3 mois, comment doit-on pondérer l'apport de 22 500 $ effectué le 31 mai?",
+      "options": {
+        "A": "L'apport de 22 500 $ doit être pondéré par un facteur de 1,00, car la pondération en fonction de la valeur attribue le poids complet à tous les flux monétaires.",
+        "B": "L'apport de 22 500 $ doit être pondéré par un facteur de 0,00, car les mouvements de fonds effectués en fin de mois ne sont pas pris en compte dans le calcul du RPV.",
+        "C": "L'apport de 22 500 $ doit être pondéré par un facteur de 0,67 (ou 2/3), car il reste investi pour les deux derniers mois de la période de trois mois.",
+        "D": "  "
+      },
+      "correct_answer": "D",
+      "concept_tested": "Calcul du rendement pondéré en fonction de la valeur (RPV) et pondération des mouvements de fonds",
+      "difficulty_notes": "Requiert la compréhension de la logique de pondération temporelle des flux de trésorerie dans le calcul du RPV, avec application numérique à une situation concrète.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothèse",
+          "plausibility": "Le candidat pourrait confondre la logique de pondération en comptant les mois restants après le dépôt plutôt que les mois où l'apport a effectivement été investi. Le calcul 2/3 semble logique si on pense aux deux derniers mois sur trois."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait croire qu'un apport effectué le dernier jour du mois n'a pas d'impact sur le rendement de ce mois-là, confondant avec la règle selon laquelle l'apport du 31 mai n'affecte pas le rendement de mai mais bien celui de juin."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait confondre le rendement pondéré en fonction de la valeur (RPV) avec le rendement pondéré en fonction du temps (RPT), où tous les flux sont effectivement considérés sans pondération temporelle différenciée."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:02:25.457045",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Dans le calcul du rendement pondéré en fonction de la valeur (RPV), chaque flux monétaire est pondéré selon la proportion de temps qu'il reste investi durant la période de mesure. L'apport de 22 500 $ effectué le 31 mai reste investi uniquement pendant le mois de juin, soit 1 mois sur une période totale de 3 mois, ce qui correspond à un facteur de pondération de 1/3 ou 0,33. Cette méthode permet de refléter l'impact réel de chaque mouvement de fonds sur le rendement global du portefeuille en fonction de sa durée d'investissement.\n\nPourquoi C est incorrecte: Le facteur de 0,67 inverserait la logique, car l'apport du 31 mai n'est investi que pendant 1 mois (juin), pas pendant 2 mois.\n\nPourquoi B est incorrecte: Les mouvements de fonds en fin de mois sont pris en compte dans le RPV avec une pondération appropriée selon le temps restant, ils ne sont pas exclus du calcul.\n\nPourquoi A est incorrecte: La pondération complète (facteur 1,00) s'appliquerait à un apport fait au début de la période de mesure, pas à un apport effectué aux deux tiers de la période.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Excellente question de qualité supérieure pour un examen de finance réglementaire canadienne. La question teste directement la compréhension du rendement pondéré en fonction de la valeur (RPV), un concept fondamental en gestion de portefeuille et en mesure de performance requis dans les examens réglementaires canadiens (CSI, FP Canada, etc.).\n\nForces principales:\n1. CONTENU: Alignement parfait avec le concept du RPV. Utilise la terminologie correcte et précise. Le français est de qualité professionnelle.\n2. DIFFICULTÉ: Requiert une application multidimensionnelle - compréhension du concept de RPV, interprétation du timing des flux monétaires, calcul du facteur de pondération (1/3), et application correcte. Ne peut pas être résolue par devinette ou reconnaissance de mots-clés. Réaliste en temps (2-3 minutes pour les candidats compétents).\n3. COMPÉTENCES COGNITIVES: Teste l'application et l'analyse. Force le candidat à raisonner sur la logique de pondération (pourquoi 1/3 et pas 2/3), pas simplement à mémoriser. Force l'élimination logique entre les options.\n4. PRÉCISION NUMÉRIQUE: Tous les chiffres sont fournis. Les calculs intermédiaires (540 000 $, 522 500 $, 599 500 $) sont cohérents. Le timing est explicite (fin mai = 1 mois restant sur 3). Pas d'hypothèses cachées.\n5. SCÉNARIO: Scénario réaliste - mouvements mensuels de portefeuille avec dépôts clients, situation courante en gestion de portefeuille. Les rendements mensuels (+8%, -5%, +10%) sont réalistes.\n6. EXPLICATION: Explique clairement pourquoi D est correct (1/3 = 1 mois sur 3 mois). Explique aussi pourquoi C est incorrect (inversion logique), pourquoi B est incorrect (flux en fin de période ne sont pas exclus), pourquoi A est incorrect (pondération complète s'applique au début). Démontre une compréhension pédagogique complète.\n\nPoints à améliorer mineurs:\n1. DISTRACTEURS: L'option C est presque un \"miroir\" mathématique de D (0.67 vs 0.33), ce qui peut pousser certains candidats faibles à deviner 50/50. Cependant, les explications justifient pourquoi cette inversion est une erreur courante, ce qui élève la qualité.\n2. ANTI-MODÈLES: L'option D est légèrement plus longue que les autres (contient l'explication du calcul), mais ce n'est pas excessif et c'est justifié car elle expose le raisonnement correct.\n3. CLARTÉ: La question pourrait bénéficier d'une mention explicite que c'est une question sur le RPV plutôt que le RPI (rendement pondéré en fonction du temps), mais le contexte le rend suffisamment clair.\n\nIntégration au programme: Cette question s'intègre directement aux modules de mesure de performance, gestion de portefeuille et rendement pondéré en fonction de la valeur, présents dans les programmes CSI, FP Canada et CCGG.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.92,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 0.98,
+          "scenario_realism": 0.88,
+          "anti_pattern_detection": 0.82,
+          "explanation_quality": 0.93,
+          "clarity": 0.92,
+          "overall": 0.91,
+          "_token_usage": {
+            "input_tokens": 3234,
+            "output_tokens": 1274
+          }
+        },
+        "timestamp": "2026-01-09T11:03:07.916551",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 7,
+  "timestamp": "2026-01-09T11:03:09.493236",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

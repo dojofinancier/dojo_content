@@ -1,0 +1,23 @@
+de valeur nominale.
+VALEUR ACTUALISÉE DE VERSEMENTS PÉRIODIQUES
+En plus de devoir calculer la valeur capitalisée d’une série de versements, vous devez souvent en calculer la valeur
+actualisée. Par exemple, un client pourrait se demander le montant qu’il doit épargner pendant un certain nombre
+d’années pour financer sa retraite ou les études universitaires de son enfant.
+EXEMPLE
+Petra, une cliente, prévoit avoir besoin de 25 000 $ par an pendant une période de retraite de 30 ans. Elle s’attend
+à ce que ses placements rapportent 5 % par an pendant sa retraite et à retirer ce revenu à la fin de chaque année.
+Au bout de 30 ans, elle prévoit avoir retiré tous les fonds de son portefeuille. Vous pouvez déterminer le capital
+dont elle aura besoin pour pouvoir effectuer les retraits prévus à sa retraite, à l’aide des calculs suivants :
+1. Saisissez 30, puis appuyez sur N pour obtenir 30
+2. Saisissez 5, puis appuyez sur I/Y pour obtenir 5
+3. Saisissez 0, puis appuyez sur FV pour obtenir 0
+4. Saisissez 25 000, puis appuyez sur PMT pour obtenir 25 000
+5. Appuyez sur COMP PV pour arriver à −384 311,2757
+Petra aura donc besoin de 384 311,28 $.
+Dans l’exemple ci-dessus, la cliente était prête à utiliser entièrement les fonds de son portefeuille au bout de la période
+de 30 ans. Dans certains cas cependant, le client ne veut pas toucher au capital de son portefeuille. Quelle somme un
+client devra-t-il accumuler pour pouvoir retirer le revenu désiré tout en maintenant son capital? Malheureusement,
+vous ne pourrez pas résoudre ce problème à l’aide des fonctions de valeur temporelle de l’argent d’une calculatrice
+financière, car il y a deux inconnues. En fait, les deux inconnues (la valeur actualisée et la valeur capitalisée) sont le
+même montant. Vous pouvez par contre résoudre le problème par tâtonnements à l’aide de l’équation A.5.
+© CSI

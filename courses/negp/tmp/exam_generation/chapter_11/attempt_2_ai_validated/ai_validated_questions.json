@@ -1,0 +1,158 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre, 70 ans, détient un régime de retraite à prestations déterminées généreux de son ancien employeur. Son épouse Ruth, 65 ans, possède un REER qu'elle n'a pas encore converti. Dans le cadre de leur planification, quel événement réglementaire imminent doit être considéré en priorité pour Ruth concernant son REER?",
+      "options": {
+        "A": "Ruth peut utiliser l'âge de Pierre (70 ans) pour déterminer les retraits minimums de son FERR, ce qui lui permet de réduire ses retraits obligatoires pendant plusieurs années.",
+        "B": "Ruth doit convertir son REER en FERR ou en rente au plus tard à la fin de l'année où elle atteint 71 ans, ce qui lui laisse environ 6 ans pour planifier cette conversion obligatoire.",
+        "C": "Ruth doit commencer à effectuer des retraits minimums de son REER dès l'année suivant ses 65 ans, selon les règles fiscales applicables aux régimes enregistrés.",
+        "D": "Ruth doit convertir son REER avant Pierre, car le régime de retraite à prestations déterminées de celui-ci influence l'échéancier fiscal de conversion des REER du couple."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La Loi de l'impôt sur le revenu exige la conversion de tout REER au plus tard le 31 décembre de l'année où le titulaire atteint 71 ans. Ruth, à 65 ans, dispose donc d'environ 6 ans pour planifier cette transition obligatoire vers un FERR ou une rente. Cette échéance est déterminée uniquement par l'âge du titulaire du REER, indépendamment de la situation de retraite du conjoint. Le régime de retraite de Pierre n'affecte pas l'obligation de conversion de Ruth.",
+      "concept_tested": "Règles de conversion obligatoire du REER à 71 ans et options de décaissement (FERR, rente)",
+      "difficulty_notes": "La difficulté réside dans l'identification de la priorité réglementaire parmi les différentes préoccupations du couple, et la compréhension que l'âge de Pierre (70 ans) crée une urgence plus immédiate pour lui, tandis que Ruth doit tout de même planifier.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la règle permettant d'utiliser l'âge du conjoint pour calculer les retraits minimums du FERR avec l'échéance obligatoire de conversion du REER, qui dépend uniquement de l'âge du titulaire."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre les règles de retrait minimum du FERR (qui s'appliquent après conversion) avec celles du REER, qui n'exige aucun retrait minimum avant la conversion obligatoire à 71 ans."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire à tort que le type de régime de retraite d'un conjoint affecte l'échéance de conversion du REER de l'autre, alors que cette échéance dépend uniquement de l'âge individuel du titulaire."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:25:04.981016",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:25:05.058888",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de qualité solide et bien alignée avec les normes des examens de finance réglementaire canadienne. Elle traite correctement de l'obligation légale de conversion des REER à 71 ans, un sujet fondamental et critique dans la planification financière canadienne. La question utilise un scénario réaliste avec un couple aux âges différents, ce qui teste la compréhension de règles spécifiques plutôt que la simple mémorisation. L'explication de la bonne réponse (B) est correcte et complète, clarifiant que l'obligation dépend uniquement de l'âge du titulaire du REER, indépendamment de la situation du conjoint. Les distracteurs sont généralement bien construits: l'option A exploite une règle réelle (utilisation de l'âge du conjoint) mais dans le mauvais contexte (FERR vs REER); l'option C confond les règles avec une obligation de retrait minimums dès 65 ans; l'option D crée une fausse interdépendance entre les régimes du couple. La question nécessite une application des règles fiscales canadiennes plutôt qu'une simple mémorisation. Le français est correct et professionnel. Aucune référence à un texte source n'est présente.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.85,
+          "_token_usage": {
+            "input_tokens": 2932,
+            "output_tokens": 758
+          }
+        },
+        "timestamp": "2026-01-09T12:25:12.978949",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller analyse les régimes de retraite de ses clients. L'un participe à un régime de retraite à prestations déterminées où la rente est calculée selon une formule fixe par année de service. L'autre participe à un régime de retraite à cotisations déterminées où l'employeur verse un pourcentage fixe du salaire. Quelle distinction fondamentale caractérise le risque assumé dans chacun de ces régimes?",
+      "options": {
+        "A": "Dans un régime à prestations déterminées, l'employé assume le risque de longévité puisque la rente est viagère. Dans un régime à cotisations déterminées, l'employeur assume le risque actuariel puisqu'il doit ajuster ses cotisations selon l'espérance de vie des participants.",
+        "B": "Dans un régime à prestations déterminées, le risque de placement est partagé entre l'employeur et l'employé selon les fluctuations du marché. Dans un régime à cotisations déterminées, le risque est également partagé puisque l'employeur contribue au fonds de retraite.",
+        "C": "Dans un régime à prestations déterminées, l'employeur assume le risque de placement puisqu'il garantit le montant de la rente. Dans un régime à cotisations déterminées, l'employé assume le risque de placement puisque sa rente dépend du rendement des fonds accumulés.",
+        "D": "Dans un régime à prestations déterminées, l'employé assume le risque de placement car le montant de sa rente dépend de sa carrière. Dans un régime à cotisations déterminées, l'employeur assume le risque fiscal puisqu'il doit respecter les limites de déductibilité."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Dans un régime à prestations déterminées (PD), l'employeur s'engage contractuellement à verser une rente calculée selon une formule prédéterminée, ce qui l'oblige à assumer le risque de placement : si les rendements sont insuffisants, l'employeur doit combler le manque. Dans un régime à cotisations déterminées (CD), seules les cotisations sont garanties, et le montant final de la rente dépend entièrement du rendement des placements, transférant ainsi ce risque à l'employé. Cette distinction fondamentale détermine qui supporte l'incertitude liée aux fluctuations des marchés financiers.",
+      "concept_tested": "Distinction entre régimes de retraite à prestations déterminées (PD) et à cotisations déterminées (CD) quant au risque de placement",
+      "difficulty_notes": "La question exige de comprendre l'implication pratique de chaque type de régime sur la sécurité financière à la retraite, au-delà de la simple définition. Le candidat doit identifier qui porte le risque dans chaque structure.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le risque de placement avec le risque de longévité, deux concepts distincts en matière de régimes de retraite, et inverser incorrectement qui assume quel risque entre employeur et employé."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que la contribution de l'employeur dans les deux types de régimes implique nécessairement un partage des risques, sans comprendre la distinction fondamentale quant aux garanties offertes."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le fait que la formule de calcul utilise les années de service avec l'assomption du risque de placement, et introduire incorrectement des considérations fiscales non pertinentes à la question du risque."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:25:04.949768",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:25:05.058888",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question à choix multiples présente une excellente qualité générale et répond aux normes des examens de finance réglementaire canadienne.\n\n**Points forts:**\n\n1. **Alignement du contenu:** La question traite d'une distinction fondamentale entre les régimes de retraite à prestations déterminées (PD) et à cotisations déterminées (CD), concept central dans la réglementation canadienne des régimes de retraite. La terminologie est précise et conforme aux standards de l'industrie.\n\n2. **Calibration de la difficulté:** La question requiert une compréhension nuancée de la répartition des risques entre employeur et employé. Elle ne peut pas être résolue par simple reconnaissance de mots-clés, mais nécessite une analyse comparative des deux structures de régimes. Le temps requis (60-90 secondes) est approprié.\n\n3. **Compétences cognitives:** La question teste l'analyse et l'application conceptuelle. Elle force le candidat à distinguer les risques inhérents à chaque structure et à comprendre les implications pratiques de ces différences. Le raisonnement d'élimination est possible mais nécessite une compréhension solide.\n\n4. **Qualité des distracteurs:** \n   - Option A confond le risque de longévité avec le partage du risque; elle mélange incorrectement les concepts de risque de longévité et de risque actuariel.\n   - Option B affirme que le risque de placement est partagé dans les deux régimes, ce qui est une erreur courante chez les candidats qui confondent \"contribution de l'employeur\" avec \"partage du risque\".\n   - Option D combine une affirmation partiellement correcte (risque de placement en CD) avec une affirmation sans rapport sur le risque fiscal, ce qui crée une confusion entre différents types de risques.\n\n5. **Précision numérique:** Non applicable - cette question conceptuelle ne contient pas d'éléments numériques et ne nécessite aucun calcul.\n\n6. **Réalisme du scénario:** Le scénario est réaliste et conforme à la pratique professionnelle canadienne. Les deux structures de régimes décrites correspondent aux réalités du marché des régimes de retraite au Canada.\n\n7. **Détection des anti-modèles:** Les options varient légèrement en longueur, mais cette différence est justifiée par le contenu substantiel de chacune. Les options ne diffèrent pas seulement par la formulation - elles présentent des conceptualisations différentes du risque. Aucun mot absolu problématique n'est utilisé.\n\n8. **Qualité de l'explication:** L'explication fournie explique clairement pourquoi l'option C est correcte. Elle établit le lien entre la garantie contractuelle de la rente en régime PD et l'assomption du risque de placement par l'employeur, puis explique comment en régime CD, l'absence de garantie transfère ce risque à l'employé. L'explication est pédagogiquement solide et non circulaire.\n\n9. **Clarté et lisibilité:** La question est formulée en français correct et professionnel. Aucune référence à un texte source n'est présente dans la question, les options ou l'explication.\n\n**Points mineurs à noter:**\n\n- L'option B, bien qu'étant un bon distracteur, pourrait être légèrement affinée pour augmenter sa plausibilité auprès des candidats faibles (elle est peut-être un peu évidentiaire dans sa fausseté).\n- L'explication ne détaille pas explicitement pourquoi les options A, B et D sont incorrectes, bien que cela ne soit pas obligatoire. Ajouter de brèves clarifications sur les erreurs conceptuelles dans les distracteurs renforcerait la valeur pédagogique.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "input_tokens": 3087,
+            "output_tokens": 1608
+          }
+        },
+        "timestamp": "2026-01-09T12:25:19.927219",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 2,
+  "timestamp": "2026-01-09T12:25:19.927219",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

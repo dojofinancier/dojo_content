@@ -1,0 +1,83 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0003",
+      "question": "Une conseillère rencontre une cliente âgée de 78 ans qui souhaite modifier ses placements pour donner accès à son compte à son petit-fils qui l'aide dans ses tâches quotidiennes. Le petit-fils insiste pour être présent à toutes les rencontres et répond souvent aux questions à la place de sa grand-mère. Quelle obligation de conformité la conseillère doit-elle prioriser?",
+      "options": {
+        "A": "Procéder avec les modifications demandées après avoir obtenu une procuration notariée du petit-fils, car cela formalise légalement son autorité pour agir au nom de sa grand-mère dans les transactions financières.",
+        "B": "Demander une évaluation de la capacité mentale de la cliente par un médecin avant de poursuivre, car l'âge avancé et la dépendance envers un tiers constituent des indicateurs d'incapacité à gérer ses finances.",
+        "C": "Accepter la présence du petit-fils aux rencontres tout en documentant soigneusement les instructions de la cliente, car un membre de la famille peut légitimement assister une personne âgée dans ses décisions financières.",
+        "D": "S'assurer de communiquer directement avec la cliente en privé pour évaluer si elle prend ses décisions de façon autonome et vérifier s'il y a des signes de maltraitance financière envers une personne vulnérable."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Dans ce scénario, plusieurs signaux d'alerte indiquent une potentielle maltraitance financière : le petit-fils qui contrôle la communication, répond à la place de sa grand-mère, et insiste pour être présent. Les réformes axées sur le client exigent que les conseillers détectent les signes d'influence indue et protègent les clients vulnérables. La conseillère doit donc rencontrer la cliente seule pour vérifier son autonomie décisionnelle et évaluer la situation avant de procéder à toute modification de compte. Cette approche respecte l'obligation de vigilance envers les personnes vulnérables tout en permettant une évaluation appropriée de la situation.",
+      "concept_tested": "Considérations de conformité avec les clients vulnérables et détection de la maltraitance des personnes âgées",
+      "difficulty_notes": "Le candidat doit reconnaître les signaux d'alarme de maltraitance potentielle et comprendre ses obligations de conformité envers les clients vulnérables, au-delà du simple traitement de la transaction demandée.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'il suffit de documenter les instructions sans identifier les signaux d'alerte d'influence indue, négligeant l'obligation de détecter la maltraitance financière potentielle."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la formalisation légale d'une procuration avec l'obligation de vérifier d'abord l'autonomie décisionnelle de la cliente et l'absence d'influence indue avant toute modification."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire qu'une évaluation médicale formelle est la première étape requise, alors que le conseiller doit d'abord évaluer directement l'autonomie décisionnelle et les signes de maltraitance avant d'escalader."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:32:43.281406",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:32:43.328333",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Excellente question sur la protection des clients vulnérables et la détection de la maltraitance financière. La question traite d'enjeux critiques en finance réglementaire canadienne : obligations de diligence envers les clients vulnérables, détection des signaux d'alerte, et respect des réformes axées sur le client. Le scénario est réaliste et nuancé, présentant plusieurs signaux d'alerte (âge avancé, présence insistante du tiers, réponses à la place de la cliente) qui nécessitent une évaluation professionnelle attentive. La question force un raisonnement en plusieurs étapes : identifier les signaux d'alerte, comprendre les obligations réglementaires, et sélectionner l'action appropriée. Les distracteurs sont de qualité relativement bonne : A représente une fausse assurance légale basée sur une procuration; B applique une règle correcte (évaluation médicale) mais incorrectement (l'âge seul n'exige pas une évaluation systématique); C propose une approche superficiellement raisonnable mais qui ignore les signaux d'alerte graves. La bonne réponse D est correcte et nécessaire. Le français est correct et professionnel. L'explication est claire, complète et pédagogique. Aucune référence inappropriée au texte source détectée.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.75,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2998,
+            "output_tokens": 745
+          }
+        },
+        "timestamp": "2026-01-09T12:32:51.161694",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 1,
+  "timestamp": "2026-01-09T12:33:01.748775",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

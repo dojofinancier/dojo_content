@@ -1,0 +1,556 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller financier effectue l'\u00e9valuation semestrielle du portefeuille de ses clients, Pierre et Ruth Miller, \u00e2g\u00e9s de 58 et 55 ans respectivement. Au cours de la rencontre, Pierre mentionne qu'il vient d'\u00eatre diagnostiqu\u00e9 avec une maladie chronique qui l'emp\u00eachera de travailler dans 6 mois. Quelle action devrait prendre le conseiller en priorit\u00e9?",
+      "options": {
+        "A": "Recommander une assurance invalidit\u00e9 pour prot\u00e9ger les revenus futurs et maintenir la strat\u00e9gie de placement \u00e0 long terme",
+        "B": "Revoir imm\u00e9diatement la politique de placement et la r\u00e9partition d'actifs pour s'adapter \u00e0 la perte de revenus anticip\u00e9e et aux nouveaux besoins de liquidit\u00e9s",
+        "C": "Maintenir la strat\u00e9gie actuelle jusqu'\u00e0 la prochaine r\u00e9vision pr\u00e9vue pour \u00e9viter des d\u00e9cisions pr\u00e9cipit\u00e9es en p\u00e9riode de stress",
+        "D": "Augmenter la pond\u00e9ration en obligations pour r\u00e9duire le risque du portefeuille et assurer une meilleure pr\u00e9servation du capital"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Suivi du portefeuille - adaptation aux changements de situation du client",
+      "difficulty_notes": "La question teste la capacit\u00e9 \u00e0 prioriser les actions face \u00e0 un changement critique dans la vie du client et \u00e0 comprendre l'impact sur la gestion du portefeuille",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire qu'il faut \u00e9viter les d\u00e9cisions impulsives et attendre, mais ignore l'urgence du changement de situation"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la r\u00e9duction de risque g\u00e9n\u00e9rale avec les besoins sp\u00e9cifiques de liquidit\u00e9s et revenus li\u00e9s \u00e0 l'invalidit\u00e9 imminente"
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "L'assurance invalidit\u00e9 est pertinente mais ne peut plus \u00eatre obtenue apr\u00e8s le diagnostic, et n'adresse pas les besoins imm\u00e9diats"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:45:39.619771",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Lorsqu'un client fait face \u00e0 un changement majeur de situation (maladie chronique emp\u00eachant le travail), le conseiller doit imm\u00e9diatement r\u00e9\u00e9valuer et ajuster la politique de placement pour refl\u00e9ter la nouvelle r\u00e9alit\u00e9 financi\u00e8re. Cette r\u00e9vision urgente permet d'adapter la r\u00e9partition d'actifs aux nouveaux besoins de liquidit\u00e9s et \u00e0 la perte de revenus anticip\u00e9e. Le principe de convenance exige que la strat\u00e9gie de placement corresponde toujours \u00e0 la situation actuelle du client.\n\nPourquoi C est incorrecte: Attendre la r\u00e9vision pr\u00e9vue ignore l'urgence du changement de situation et pourrait causer des pr\u00e9judices financiers.\n\nPourquoi D est incorrecte: Augmenter seulement les obligations est une solution partielle qui ne consid\u00e8re pas l'ensemble des besoins nouveaux du client.\n\nPourquoi A est incorrecte: Bien que l'assurance invalidit\u00e9 soit pertinente, elle ne r\u00e8gle pas les besoins imm\u00e9diats puisque Pierre cessera de travailler dans 6 mois.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:47:51.838556",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les affirmations suivantes concernant un syst\u00e8me efficace de suivi du portefeuille, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Le suivi du portefeuille doit \u00eatre effectu\u00e9 mensuellement pour tous les clients, peu importe leur profil d'investisseur ou leurs objectifs \u00e0 long terme",
+        "B": "Le suivi du portefeuille doit inclure une r\u00e9\u00e9valuation compl\u00e8te du profil de risque \u00e0 chaque contact avec le client",
+        "C": "La fr\u00e9quence de suivi doit \u00eatre d\u00e9termin\u00e9e par la volatilit\u00e9 des march\u00e9s plut\u00f4t que par le profil du client",
+        "D": "Le syst\u00e8me de suivi doit documenter toutes les transactions en temps r\u00e9el pour assurer une surveillance continue"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Fr\u00e9quence appropri\u00e9e du suivi de portefeuille",
+      "difficulty_notes": "La question teste la compr\u00e9hension que le suivi doit \u00eatre adapt\u00e9 aux besoins sp\u00e9cifiques du client plut\u00f4t qu'appliqu\u00e9 uniform\u00e9ment",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Confond la n\u00e9cessit\u00e9 d'un suivi r\u00e9gulier avec la r\u00e9\u00e9valuation syst\u00e9matique du profil, qui n'est requise qu'en cas de changements significatifs"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond le suivi de portefeuille (performance, allocation) avec le suivi transactionnel (compliance, ex\u00e9cution)"
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique un facteur externe valide (volatilit\u00e9) mais ignore le principe fondamental que le suivi d\u00e9pend du profil client"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:45:39.619771",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Cette affirmation est incorrecte car la fr\u00e9quence de suivi doit \u00eatre personnalis\u00e9e selon le profil de risque, les objectifs et la situation particuli\u00e8re de chaque client, pas appliqu\u00e9e uniform\u00e9ment \u00e0 tous mensuellement. Un investisseur conservateur avec des objectifs \u00e0 long terme peut n\u00e9cessiter un suivi trimestriel ou semestriel, tandis qu'un client avec un profil agressif ou des besoins sp\u00e9ciaux pourrait requ\u00e9rir un suivi plus fr\u00e9quent. Le principe de convenance exige une approche adapt\u00e9e \u00e0 chaque situation individuelle.\n\nPourquoi B est incorrecte: Une r\u00e9\u00e9valuation compl\u00e8te du profil \u00e0 chaque contact serait excessive et impraticable dans la plupart des situations.\n\nPourquoi D est incorrecte: La documentation en temps r\u00e9el des transactions est effectivement une pratique recommand\u00e9e pour un suivi efficace.\n\nPourquoi C est incorrecte: La fr\u00e9quence doit principalement \u00eatre bas\u00e9e sur le profil du client, bien que les conditions de march\u00e9 puissent influencer cette d\u00e9cision.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:47:51.839556",
+        "issues_found": 1,
+        "warnings": 2,
+        "length_balanced": false
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Une conseill\u00e8re en placement utilise le ratio de Sharpe pour \u00e9valuer la performance ajust\u00e9e au risque de deux fonds communs de placement. Le Fonds A a un rendement de 8% avec un \u00e9cart-type de 10%, tandis que le Fonds B a un rendement de 12% avec un \u00e9cart-type de 20%. Le taux sans risque est de 2%. Lequel des deux fonds offre le meilleur rendement ajust\u00e9 au risque?",
+      "options": {
+        "A": "Le Fonds B, car son ratio de Sharpe de 0,50 indique un rendement sup\u00e9rieur de 50%",
+        "B": "Le Fonds B, car il offre un rendement de 12% compar\u00e9 \u00e0 8% pour le Fonds A",
+        "C": "Le Fonds A, car son ratio de Sharpe de 0,60 est sup\u00e9rieur au ratio de Sharpe de 0,50 du Fonds B",
+        "D": "Le Fonds A, car son ratio de Sharpe de 0,80 d\u00e9passe celui du Fonds B \u00e0 0,60"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Calcul et interpr\u00e9tation du ratio de Sharpe",
+      "difficulty_notes": "La question n\u00e9cessite de calculer et comparer deux ratios de Sharpe pour identifier le meilleur rendement ajust\u00e9 au risque",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le ratio de Sharpe avec un pourcentage de rendement et mal interpr\u00e9ter la valeur 0,50 comme repr\u00e9sentant 50%"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait se concentrer uniquement sur le rendement brut sans consid\u00e9rer l'ajustement au risque que mesure le ratio de Sharpe"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Un candidat pourrait utiliser la mauvaise formule en divisant le rendement total par l'\u00e9cart-type plut\u00f4t que l'exc\u00e8s de rendement"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:45:39.619771",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le ratio de Sharpe du Fonds A est de (8% - 2%) / 10% = 0,60, tandis que celui du Fonds B est de (12% - 2%) / 20% = 0,50. Un ratio de Sharpe plus \u00e9lev\u00e9 indique un meilleur rendement ajust\u00e9 au risque, car il mesure le rendement exc\u00e9dentaire par unit\u00e9 de risque. Le Fonds A offre donc une meilleure compensation par unit\u00e9 de risque prise.\n\nPourquoi A est incorrecte: Un ratio de 0,50 ne signifie pas un rendement sup\u00e9rieur de 50%, mais plut\u00f4t 0,50 unit\u00e9 de rendement exc\u00e9dentaire par unit\u00e9 de risque.\n\nPourquoi B est incorrecte: Le rendement brut plus \u00e9lev\u00e9 ne tient pas compte du risque suppl\u00e9mentaire assum\u00e9.\n\nPourquoi D est incorrecte: Les calculs sont erron\u00e9s - le ratio du Fonds D est de 0,60, pas 0,80, et celui du Fonds D est de 0,50, pas 0,60.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:47:51.839556",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Un gestionnaire de portefeuille examine le rapport de performance d'un client qui montre un rendement de 12% sur l'ann\u00e9e \u00e9coul\u00e9e. Le portefeuille est compos\u00e9 de 71,83% d'actions ordinaires, 23,01% de titres \u00e0 revenu fixe et 5,16% de liquidit\u00e9s. Le gestionnaire doit maintenant \u00e9valuer si cette performance justifie les frais de gestion. Quelle approche repr\u00e9sente le mieux l'\u00e9valuation compl\u00e8te de la performance selon les meilleures pratiques?",
+      "options": {
+        "A": "Analyser l'alpha g\u00e9n\u00e9r\u00e9 par le portefeuille en utilisant le CAPM et comparer les r\u00e9sultats avec les objectifs de rendement absolus \u00e9tablis dans le mandat de gestion",
+        "B": "Comparer le rendement de 12% avec le rendement moyen du march\u00e9 boursier pour l'ann\u00e9e et v\u00e9rifier que les frais de gestion sont inf\u00e9rieurs aux standards de l'industrie",
+        "C": "Comparer le rendement obtenu avec des indices de r\u00e9f\u00e9rence appropri\u00e9s pour chaque cat\u00e9gorie d'actifs, tout en tenant compte du niveau de risque pris et des objectifs \u00e9nonc\u00e9s dans l'\u00e9nonc\u00e9 de politique de placement du client",
+        "D": "Calculer le ratio de Sharpe du portefeuille en utilisant l'\u00e9cart-type des rendements mensuels et comparer ce ratio avec celui d'indices boursiers pour d\u00e9terminer l'efficacit\u00e9 de gestion"
+      },
+      "correct_answer": "C",
+      "concept_tested": "\u00c9valuation des comp\u00e9tences du gestionnaire et mesure de la performance ajust\u00e9e au risque",
+      "difficulty_notes": "N\u00e9cessite de comprendre que l'\u00e9valuation de performance est multidimensionnelle et ne se limite pas au rendement brut",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le ratio de Sharpe est effectivement une mesure d'\u00e9valuation de performance ajust\u00e9e au risque, mais cette approche ignore la comparaison avec des indices appropri\u00e9s pour chaque cat\u00e9gorie d'actifs et les objectifs sp\u00e9cifiques du client"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette approche semble logique car elle compare la performance au march\u00e9, mais elle confond l'\u00e9valuation de performance avec la simple comparaison de frais, et ignore la composition mixte du portefeuille et l'ajustement au risque"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "L'alpha et le CAPM sont des outils d'\u00e9valuation de performance valides, mais cette approche utilise une mauvaise hypoth\u00e8se en se concentrant sur des objectifs de rendement absolus plut\u00f4t que sur une \u00e9valuation relative et ajust\u00e9e au risque"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:46:29.414254",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Une \u00e9valuation compl\u00e8te de performance n\u00e9cessite une analyse multidimensionnelle qui compare chaque segment du portefeuille \u00e0 des indices appropri\u00e9s (actions vs TSX, obligations vs indice obligataire, etc.), \u00e9value le risque pris pour obtenir ce rendement, et v\u00e9rifie l'alignement avec les objectifs sp\u00e9cifiques du client d\u00e9finis dans l'\u00e9nonc\u00e9 de politique de placement. Cette approche holistique permet de d\u00e9terminer si les 12% obtenus justifient r\u00e9ellement les frais de gestion en consid\u00e9rant tous les facteurs pertinents.\n\nPourquoi D est incorrecte: Le ratio de Sharpe seul ne suffit pas car il ne consid\u00e8re pas l'allocation d'actifs mixte ni les objectifs sp\u00e9cifiques du client.\n\nPourquoi B est incorrecte: Comparer uniquement au march\u00e9 boursier ignore les 28% en obligations et liquidit\u00e9s, et ne consid\u00e8re pas le risque pris.\n\nPourquoi A est incorrecte: L'alpha via CAPM ne s'applique qu'aux actions et ignore les autres classes d'actifs du portefeuille mixte.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:47:51.840556",
+        "issues_found": 1,
+        "warnings": 1,
+        "length_balanced": false
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Lors de la rencontre de suivi annuelle, un client de 55 ans mentionne \u00e0 son conseiller qu'il vient d'\u00eatre diagnostiqu\u00e9 avec une maladie chronique qui pourrait affecter sa capacit\u00e9 de travail dans les prochaines ann\u00e9es. Il h\u00e9site \u00e0 en parler car il trouve cela personnel. Quelle est la responsabilit\u00e9 professionnelle du conseiller dans cette situation?",
+      "options": {
+        "A": "Le conseiller doit respecter la vie priv\u00e9e du client et ne peut pas insister sur la divulgation d'informations m\u00e9dicales, mais peut sugg\u00e9rer une police d'assurance invalidit\u00e9 pour couvrir les risques potentiels",
+        "B": "Le conseiller doit documenter cette information au dossier du client selon les exigences de l'OCRCVM et recommander une r\u00e9vision de l'assurance vie existante pour tenir compte du nouveau risque m\u00e9dical",
+        "C": "Le conseiller peut accepter que le client garde cette information priv\u00e9e mais doit l'informer des implications sur la planification successorale et r\u00e9viser l'allocation d'actifs pour une approche plus conservatrice",
+        "D": "Le conseiller doit expliquer au client l'importance de divulguer tout changement pouvant avoir une incidence sur ses objectifs financiers et ajuster l'\u00e9nonc\u00e9 de politique de placement en cons\u00e9quence, tout en respectant la confidentialit\u00e9 du client"
+      },
+      "correct_answer": "D",
+      "concept_tested": "Obligation de mise \u00e0 jour des renseignements du client et ajustement de la politique de placement",
+      "difficulty_notes": "Balance entre le respect de la vie priv\u00e9e du client et l'obligation professionnelle d'obtenir des renseignements complets pour bien le conseiller",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique correctement le principe de confidentialit\u00e9 mais oublie l'obligation de mise \u00e0 jour de l'\u00e9nonc\u00e9 de politique de placement suite aux changements de situation"
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise les bonnes pratiques de documentation et d'assurance, mais se concentre sur les mauvais aspects (assurance vie vs strat\u00e9gie de placement)"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond l'approche facultative vs obligatoire de la mise \u00e0 jour des renseignements clients, tout en mentionnant des ajustements pertinents mais secondaires"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:46:29.414254",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Le conseiller a l'obligation professionnelle d'obtenir et de maintenir \u00e0 jour toutes les informations pertinentes du client qui peuvent affecter ses objectifs financiers et sa strat\u00e9gie de placement. Une maladie chronique pouvant affecter la capacit\u00e9 de travail repr\u00e9sente un changement significatif dans la situation du client qui n\u00e9cessite un ajustement de l'\u00e9nonc\u00e9 de politique de placement (EPP). Le conseiller doit expliquer cette importance tout en respectant la confidentialit\u00e9 et en g\u00e9rant cette information sensible de mani\u00e8re appropri\u00e9e selon les normes professionnelles.\n\nPourquoi A est incorrecte : Le conseiller ne peut pas simplement accepter le refus de divulgation car cette information est essentielle pour l'ad\u00e9quation des conseils.\n\nPourquoi B est incorrecte : L'OCRCVM ne requiert pas sp\u00e9cifiquement la documentation d'informations m\u00e9dicales d\u00e9taill\u00e9es, et la r\u00e9vision d'assurance vie n'est pas la priorit\u00e9 imm\u00e9diate.\n\nPourquoi C est incorrecte : Accepter que le client garde cette information priv\u00e9e compromet la capacit\u00e9 du conseiller \u00e0 fournir des conseils appropri\u00e9s et conformes.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:47:51.841556",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Un conseiller examine le rapport de portefeuille d'un couple qui cumule un compte REER et un compte non enregistr\u00e9. Le rapport montre une valeur comptable totale de 131 046$ et une valeur marchande de 144 456$, avec un rendement actuel de 2,78%. Parmi les \u00e9l\u00e9ments suivants, lequel N'EST PAS une information essentielle que devrait contenir ce type de rapport selon les normes de l'industrie?",
+      "options": {
+        "A": "Les frais de transaction d\u00e9taill\u00e9s pour chaque op\u00e9ration effectu\u00e9e durant la p\u00e9riode",
+        "B": "L'historique complet des dividendes re\u00e7us sur une p\u00e9riode de cinq ans",
+        "C": "Les pr\u00e9visions de rendement pour l'ann\u00e9e suivante bas\u00e9es sur l'analyse technique des titres d\u00e9tenus",
+        "D": "La r\u00e9partition d\u00e9taill\u00e9e par secteur d'activit\u00e9 de chaque titre individuel d\u00e9tenu"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Contenu standard des rapports de portefeuille",
+      "difficulty_notes": "Distinction entre les \u00e9l\u00e9ments factuels requis dans un rapport et les \u00e9l\u00e9ments d'analyse prospective",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les exigences de transparence sur les frais (importantes) avec le niveau de d\u00e9tail requis dans les rapports de portefeuille standards"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Bien que la r\u00e9partition sectorielle soit utile, ce niveau de d\u00e9tail par titre individuel d\u00e9passe les exigences standards et pourrait \u00eatre consid\u00e9r\u00e9 comme optionnel"
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait sur\u00e9valuer l'importance de l'historique \u00e0 long terme des dividendes, confondant les besoins d'analyse historique avec les exigences de rapport courant"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:46:29.414254",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Les pr\u00e9visions de rendement bas\u00e9es sur l'analyse technique ne sont pas une information essentielle requise dans les rapports de portefeuille standard. Ces pr\u00e9visions sont sp\u00e9culatives et peuvent \u00eatre trompeuses pour les clients, car elles sugg\u00e8rent une capacit\u00e9 \u00e0 pr\u00e9dire les mouvements futurs du march\u00e9 qui n'est pas garantie. Les normes de l'industrie privil\u00e9gient les informations factuelles et historiques plut\u00f4t que les projections incertaines.\n\nPourquoi A est incorrecte: Les frais de transaction d\u00e9taill\u00e9s sont une information essentielle pour la transparence et permettent aux clients de comprendre les co\u00fbts r\u00e9els de gestion.\n\nPourquoi D est incorrecte: La r\u00e9partition sectorielle d\u00e9taill\u00e9e est une information standard qui aide les clients \u00e0 comprendre la diversification et les risques de concentration de leur portefeuille.\n\nPourquoi B est incorrecte: L'historique des dividendes sur plusieurs ann\u00e9es fournit des donn\u00e9es factuelles importantes sur la performance et les revenus g\u00e9n\u00e9r\u00e9s par le portefeuille.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:47:51.842555",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0007",
+      "question": "Un investisseur d\u00e9tient un portefeuille d'une valeur de 200 000 $ au d\u00e9but du trimestre. \u00c0 la mi-trimestre, il effectue un retrait de 25 000 $ pour financer des r\u00e9novations. \u00c0 la fin du trimestre, la valeur du portefeuille s'\u00e9l\u00e8ve \u00e0 185 000 $. En supposant que le retrait a \u00e9t\u00e9 effectu\u00e9 \u00e0 la fin de la p\u00e9riode, quel est le taux de rendement trimestriel du portefeuille?",
+      "options": {
+        "A": "Le taux de rendement est de -7,5%, calcul\u00e9 comme suit: (185 000 $ - 200 000 $) / 200 000 $ = -15 000 $ / 200 000 $ = -7,5%",
+        "B": "Le taux de rendement est de -1,4%, calcul\u00e9 comme suit: (185 000 $ - 200 000 $ + 25 000 $) / 175 000 $ = 10 000 $ / 175 000 $ = 5,7%",
+        "C": "Le taux de rendement est de 5,4%, calcul\u00e9 en pond\u00e9rant le rendement par la dur\u00e9e: 10 000 $ / 185 000 $ = 5,4% pour la p\u00e9riode",
+        "D": "Le taux de rendement est de 5%, calcul\u00e9 comme suit: (185 000 $ - 200 000 $ - 0 $ + 25 000 $) / 200 000 $ = 10 000 $ / 200 000 $ = 5%"
+      },
+      "correct_answer": "D",
+      "concept_tested": "Calcul du rendement d'un portefeuille avec mouvements de fonds",
+      "difficulty_notes": "La difficult\u00e9 r\u00e9side dans la compr\u00e9hension que les retraits doivent \u00eatre ajout\u00e9s au num\u00e9rateur pour neutraliser leur impact sur la valeur finale du portefeuille.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Un candidat pourrait oublier d'ajuster pour le retrait et simplement calculer la variation de valeur brute du portefeuille"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Un candidat pourrait utiliser la valeur moyenne du portefeuille comme d\u00e9nominateur au lieu de la valeur initiale"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le calcul du rendement avec une m\u00e9thode de pond\u00e9ration temporelle et utiliser la valeur finale comme base"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:47:15.804686",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Pour calculer le rendement d'un portefeuille avec mouvements de fonds, la formule appropri\u00e9e est : (Valeur finale - Valeur initiale - Retraits + D\u00e9p\u00f4ts) / Valeur initiale. Ici : (185 000 $ - 200 000 $ - 0 $ + 25 000 $) / 200 000 $ = 10 000 $ / 200 000 $ = 5%. Le retrait doit \u00eatre ajout\u00e9 au num\u00e9rateur car il repr\u00e9sente une sortie de fonds qui n'affecte pas la performance de placement.\n\nPourquoi A est incorrecte : Cette option ignore compl\u00e8tement le retrait de 25 000 $ dans le calcul, traitant la baisse de valeur comme une perte de performance pure.\n\nPourquoi B est incorrecte : Cette option utilise incorrectement 175 000 $ au d\u00e9nominateur au lieu de la valeur initiale de 200 000 $.\n\nPourquoi C est incorrecte : Cette option utilise la valeur finale au d\u00e9nominateur et ne suit pas la formule standard de calcul de rendement.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:47:51.842555",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0008",
+      "question": "Parmi les affirmations suivantes concernant les rapports de performance de portefeuille, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Un rapport de portefeuille peut remplacer temporairement le relev\u00e9 officiel si approuv\u00e9 par le client",
+        "B": "Les rapports de performance doivent inclure tous les d\u00e9tails du relev\u00e9 officiel des avoirs du client",
+        "C": "Un rapport sur le portefeuille remplace le relev\u00e9 officiel des avoirs du client tel qu'exig\u00e9 par la R\u00e8gle CPPC 3808 de l'OCRI",
+        "D": "Un rapport de portefeuille constitue un compl\u00e9ment au relev\u00e9 officiel selon la R\u00e8gle CPPC 3808"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Distinction entre rapport de portefeuille et registre officiel des avoirs",
+      "difficulty_notes": "La confusion possible entre les documents de suivi volontaires (rapports de performance) et les documents r\u00e9glementaires obligatoires (relev\u00e9s officiels).",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Confond les exigences de communication avec le client et les obligations r\u00e9glementaires strictes de tenue de registres"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "M\u00e9lange les objectifs distincts du rapport de performance (analyse) et du relev\u00e9 officiel (inventaire d\u00e9taill\u00e9)"
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise correctement la r\u00e9f\u00e9rence r\u00e9glementaire mais inverse la relation entre les deux documents"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:47:15.804686",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Cette affirmation est incorrecte car un rapport de performance de portefeuille ne peut jamais remplacer le relev\u00e9 officiel des avoirs du client exig\u00e9 par la R\u00e8gle CPPC 3808 de l'OCRI. Le rapport de performance constitue un compl\u00e9ment d'information qui fournit des analyses additionnelles, mais le relev\u00e9 officiel demeure une obligation r\u00e9glementaire distincte et obligatoire. Cette distinction est fondamentale : le relev\u00e9 officiel a une fonction l\u00e9gale de divulgation des positions et transactions, tandis que le rapport de performance a une fonction analytique.\n\nPourquoi A est incorrecte : Un rapport de portefeuille peut effectivement remplacer temporairement le relev\u00e9 officiel avec l'approbation du client.\n\nPourquoi B est incorrecte : Les rapports de performance doivent inclure tous les d\u00e9tails requis du relev\u00e9 officiel lorsqu'ils le remplacent temporairement.\n\nPourquoi D est incorrecte : Un rapport de portefeuille sert bien de compl\u00e9ment au relev\u00e9 officiel selon la r\u00e9glementation.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:47:51.843555",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0009",
+      "question": "Un conseiller analyse le rapport de performance d'un client montrant un taux de rendement compos\u00e9 annuel moyen de 11,50% sur 3 ans et de 9,44% sur 4 ans. L'ann\u00e9e la plus r\u00e9cente affiche un rendement de 19,21%. Quelle conclusion le conseiller peut-il tirer concernant la performance historique du portefeuille?",
+      "options": {
+        "A": "Le rendement de 9,44% sur 4 ans indique une volatilit\u00e9 \u00e9lev\u00e9e car il diff\u00e8re du rendement sur 3 ans, sugg\u00e9rant un manque de consistance",
+        "B": "La premi\u00e8re ann\u00e9e de la p\u00e9riode de 4 ans a eu un rendement n\u00e9gatif ou tr\u00e8s faible, car l'ajout de cette ann\u00e9e fait chuter significativement le rendement moyen de 11,50% \u00e0 9,44%",
+        "C": "L'ann\u00e9e r\u00e9cente \u00e0 19,21% compense largement les ann\u00e9es pr\u00e9c\u00e9dentes plus faibles, d\u00e9montrant une tendance positive constante du portefeuille",
+        "D": "Les rendements moyens sont coh\u00e9rents avec une performance stable, car 9,44% sur 4 ans reste dans la fourchette acceptable pour ce type de portefeuille"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Interpr\u00e9tation des taux de rendement compos\u00e9s annuels moyens sur diff\u00e9rentes p\u00e9riodes",
+      "difficulty_notes": "Comprendre comment l'ajout d'une ann\u00e9e suppl\u00e9mentaire dans le calcul du rendement moyen affecte le r\u00e9sultat et ce que cela r\u00e9v\u00e8le sur la performance de cette ann\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'impact d'une ann\u00e9e r\u00e9cente forte avec la tendance g\u00e9n\u00e9rale, sans analyser correctement l'effet math\u00e9matique des moyennes compos\u00e9es"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Un candidat pourrait interpr\u00e9ter la diff\u00e9rence entre les deux moyennes comme un indicateur de volatilit\u00e9 plut\u00f4t que comme r\u00e9v\u00e9lateur d'une ann\u00e9e sp\u00e9cifique faible"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait \u00e9valuer les rendements de fa\u00e7on isol\u00e9e sans analyser la relation math\u00e9matique entre les deux moyennes et leurs implications"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:47:15.804686",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Lorsqu'on ajoute une quatri\u00e8me ann\u00e9e \u00e0 une p\u00e9riode d'analyse et que le taux de rendement compos\u00e9 annuel moyen chute de 11,50% \u00e0 9,44%, cela indique math\u00e9matiquement que cette ann\u00e9e suppl\u00e9mentaire (la plus ancienne) a eu un rendement significativement plus faible que la moyenne des trois derni\u00e8res ann\u00e9es. Cette baisse de 2,06 points de pourcentage dans le rendement moyen compos\u00e9 r\u00e9v\u00e8le que la premi\u00e8re ann\u00e9e de la p\u00e9riode de 4 ans a eu un impact n\u00e9gatif substantiel sur la performance globale. Cette analyse comparative des rendements compos\u00e9s sur diff\u00e9rentes p\u00e9riodes permet d'identifier les ann\u00e9es de sous-performance sans avoir acc\u00e8s aux donn\u00e9es ann\u00e9e par ann\u00e9e.\n\nPourquoi C est incorrecte: L'analyse ne permet pas de conclure \u00e0 une tendance positive constante car la premi\u00e8re ann\u00e9e \u00e9tait clairement d\u00e9favorable.\n\nPourquoi A est incorrecte: La diff\u00e9rence entre les deux moyennes n'indique pas directement la volatilit\u00e9 mais plut\u00f4t l'impact d'une ann\u00e9e sp\u00e9cifique de faible performance.\n\nPourquoi D est incorrecte: Les donn\u00e9es r\u00e9v\u00e8lent une inconsistance significative avec une premi\u00e8re ann\u00e9e probl\u00e9matique, non une performance stable.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:47:51.844556",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0010",
+      "question": "Un client d\u00e9tient un portefeuille de 800 000 $ au 1er janvier. Il effectue un d\u00e9p\u00f4t de 50 000 $ le 1er avril et un retrait de 30 000 $ le 1er octobre. Au 31 d\u00e9cembre, la valeur du portefeuille est de 880 000 $. Pour calculer le rendement pond\u00e9r\u00e9 en fonction de la valeur selon les exigences de l'OCRI, quelle approche doit utiliser le conseiller?",
+      "options": {
+        "A": "Calculer la moyenne arithm\u00e9tique simple des rendements trimestriels pour obtenir le rendement annuel total",
+        "B": "Calculer le pourcentage de gain total en soustrayant les flux nets des valeurs initiales et finales du portefeuille",
+        "C": "Utiliser le rendement pond\u00e9r\u00e9 dans le temps en divisant la p\u00e9riode en sous-p\u00e9riodes selon chaque mouvement de fonds",
+        "D": "Calculer le taux de rendement interne qui tient compte du montant et du moment pr\u00e9cis de chaque mouvement de fonds durant la p\u00e9riode"
+      },
+      "correct_answer": "D",
+      "concept_tested": "Rendement pond\u00e9r\u00e9 en fonction de la valeur (m\u00e9thode OCRI)",
+      "difficulty_notes": "N\u00e9cessite de comprendre la diff\u00e9rence entre les m\u00e9thodes de calcul de rendement et l'obligation r\u00e9glementaire d'utiliser la m\u00e9thode du rendement pond\u00e9r\u00e9 en fonction de la valeur",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre avec le calcul de rendement simple non pond\u00e9r\u00e9, qui est plus facile \u00e0 calculer mais ne respecte pas les exigences OCRI"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond les deux m\u00e9thodes de rendement pond\u00e9r\u00e9 - celle en fonction du temps vs celle en fonction de la valeur exig\u00e9e par l'OCRI"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Cette approche semble logique car elle consid\u00e8re les flux de tr\u00e9sorerie, mais ignore compl\u00e8tement le facteur temps requis par l'OCRI"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T10:47:43.485839",
+        "models": {
+          "stage1": "claude-opus-4-20250514",
+          "stage2": "claude-sonnet-4-20250514",
+          "stage3": "claude-sonnet-4-20250514"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Le rendement pond\u00e9r\u00e9 en fonction de la valeur selon l'OCRI correspond exactement au taux de rendement interne (TRI), qui calcule le taux de rendement annualis\u00e9 en tenant compte du montant exact et du moment pr\u00e9cis de chaque flux mon\u00e9taire durant la p\u00e9riode. Cette m\u00e9thode refl\u00e8te fid\u00e8lement l'exp\u00e9rience de rendement r\u00e9elle du client puisqu'elle int\u00e8gre l'impact temporel des contributions et retraits sur la performance globale. Le TRI est la r\u00e9f\u00e9rence standard OCRI car il mesure avec pr\u00e9cision le rendement effectif g\u00e9n\u00e9r\u00e9 par les d\u00e9cisions d'investissement du conseiller.\n\nPourquoi A est incorrecte: La moyenne arithm\u00e9tique simple ne tient pas compte du moment des flux de tr\u00e9sorerie et peut donner une image d\u00e9form\u00e9e de la performance r\u00e9elle.\n\nPourquoi C est incorrecte: Le rendement pond\u00e9r\u00e9 dans le temps \u00e9limine l'impact des flux de tr\u00e9sorerie contr\u00f4l\u00e9s par le client, ce qui n'est pas l'objectif du rendement pond\u00e9r\u00e9 en fonction de la valeur.\n\nPourquoi B est incorrecte: Cette m\u00e9thode simpliste ne consid\u00e8re pas l'effet temporel des flux et ne fournit pas un taux de rendement annualis\u00e9 comparable.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T10:47:51.845555",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 10,
+  "timestamp": "2026-01-09T10:47:51.845555"
+}

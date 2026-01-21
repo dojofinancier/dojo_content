@@ -1,0 +1,73 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Qu'est-ce qui distingue une courbe de rendement inversée d'une courbe de rendement normale?",
+      "options": {
+        "A": "Dans une courbe de rendement inversée, les taux d'intérêt à court terme sont supérieurs aux taux à long terme, contrairement à la courbe normale où les taux à long terme sont plus élevés.",
+        "B": "Dans une courbe de rendement inversée, la volatilité des taux courts dépasse celle des taux longs, alors que dans une courbe normale la volatilité est équilibrée sur toutes les échéances.",
+        "C": "Dans une courbe de rendement inversée, les obligations à long terme offrent des rendements négatifs, tandis que dans une courbe normale tous les rendements restent positifs quelle que soit l'échéance.",
+        "D": "Dans une courbe de rendement inversée, la pente entre taux courts et longs est positive mais décroissante, contrairement à la courbe normale où la pente est positive et croissante."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Une courbe de rendement inversée se caractérise par des taux courts supérieurs aux taux longs, ce qui représente une anomalie par rapport à la situation normale. Cette inversion reflète généralement les anticipations du marché d'un ralentissement économique futur ou de baisses de taux directeurs par la banque centrale. La courbe normale, avec ses taux longs supérieurs aux taux courts, intègre la prime de liquidité et la prime de risque exigées pour les placements de plus longue durée.",
+      "concept_tested": "Structure par terme des taux d'intérêt et formes de la courbe de rendement",
+      "difficulty_notes": "La question exige de comprendre non seulement les définitions, mais aussi les implications économiques sous-jacentes à chaque forme de courbe.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la structure des niveaux de taux avec leur volatilité, deux caractéristiques distinctes mais liées des courbes de rendement."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer le terme 'inversée' à des rendements négatifs observés dans certains contextes de politique monétaire exceptionnelle."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait mal interpréter le concept de pente inversée en pensant qu'elle reste positive mais avec une dynamique différente."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:45:31.519124",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 1,
+  "timestamp": "2026-01-09T12:45:31.519124",
+  "stats": {
+    "stage1": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 3888,
+      "output_tokens": 259,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 977,
+      "output_tokens": 524
+    },
+    "content_analysis": {
+      "success": 0,
+      "failed": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "total_questions_in": 1,
+    "total_questions_out": 1
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

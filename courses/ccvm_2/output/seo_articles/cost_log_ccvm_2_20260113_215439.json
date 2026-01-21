@@ -1,0 +1,143 @@
+{
+  "tokens": {
+    "gpt5_nano_input": 0,
+    "gpt5_nano_output": 0,
+    "gpt5_mini_input": 27682,
+    "gpt5_mini_output": 18407,
+    "embedding": 61,
+    "total": 46150
+  },
+  "costs": {
+    "gpt5_nano_input": 0.0,
+    "gpt5_nano_output": 0.0,
+    "gpt5_nano_total": 0.0,
+    "gpt5_mini_input": 0.0069205,
+    "gpt5_mini_output": 0.036814,
+    "gpt5_mini_total": 0.043734499999999996,
+    "embedding": 1.22e-06,
+    "total": 0.04373572
+  },
+  "api_calls": [
+    {
+      "timestamp": "2026-01-14T02:49:52.995616",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 16,
+      "output_tokens": 0,
+      "total_tokens": 16,
+      "context": {
+        "article_index": 7,
+        "keyword": "Lignes directrices et restrictions en matière de placement",
+        "course": "ccvm_2",
+        "module": 27
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:51:10.918996",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 8025,
+      "output_tokens": 5150,
+      "total_tokens": 13175,
+      "context": {
+        "article_index": 7,
+        "keyword": "Lignes directrices et restrictions en matière de placement",
+        "course": "ccvm_2",
+        "module": 27,
+        "title": "Comprendre Lignes directrices et restrictions en matière de placement : Guide Complet pour Investisseurs",
+        "context_words": 4567
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:51:12.683056",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 16,
+      "output_tokens": 0,
+      "total_tokens": 16,
+      "context": {
+        "article_index": 8,
+        "keyword": "Négociation haute fréquence (NHF)",
+        "course": "ccvm_2",
+        "module": 27
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:52:22.311635",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 4945,
+      "output_tokens": 4442,
+      "total_tokens": 9387,
+      "context": {
+        "article_index": 8,
+        "keyword": "Négociation haute fréquence (NHF)",
+        "course": "ccvm_2",
+        "module": 27,
+        "title": "Comprendre Négociation haute fréquence (NHF) : Guide Complet pour Investisseurs",
+        "context_words": 2527
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:52:24.046800",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 13,
+      "output_tokens": 0,
+      "total_tokens": 13,
+      "context": {
+        "article_index": 9,
+        "keyword": "Marchés opaques (dark pools)",
+        "course": "ccvm_2",
+        "module": 27
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:53:31.571210",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 3991,
+      "output_tokens": 3593,
+      "total_tokens": 7584,
+      "context": {
+        "article_index": 9,
+        "keyword": "Marchés opaques (dark pools)",
+        "course": "ccvm_2",
+        "module": 27,
+        "title": "Comprendre Marchés opaques (dark pools) : Guide Complet pour Investisseurs",
+        "context_words": 1820
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:53:33.327006",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 16,
+      "output_tokens": 0,
+      "total_tokens": 16,
+      "context": {
+        "article_index": 10,
+        "keyword": "Négociation algorithmique et exécution institutionnelle",
+        "course": "ccvm_2",
+        "module": 27
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:54:39.579173",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10721,
+      "output_tokens": 5222,
+      "total_tokens": 15943,
+      "context": {
+        "article_index": 10,
+        "keyword": "Négociation algorithmique et exécution institutionnelle",
+        "course": "ccvm_2",
+        "module": 27,
+        "title": "Comprendre Négociation algorithmique et exécution institutionnelle : Guide Complet pour Investisseurs",
+        "context_words": 6404
+      }
+    }
+  ],
+  "total_calls": 8
+}

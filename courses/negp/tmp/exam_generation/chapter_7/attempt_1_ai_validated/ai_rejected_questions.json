@@ -1,0 +1,160 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0003",
+      "question": "Un conseiller en gestion de patrimoine élabore un plan de gestion du risque personnel pour une famille. Parmi les éléments suivants, lequel NE fait PAS partie des risques relatifs aux actifs familiaux sous-jacents que le conseiller doit analyser?",
+      "options": {
+        "A": "Le risque de liquidité associé aux placements alternatifs du portefeuille",
+        "B": "Le risque de change sur les investissements internationaux de la famille",
+        "C": "Le risque de volatilité des titres à revenu fixe détenus en portefeuille",
+        "D": "Le risque de corrélation sérielle des rendements des marchés boursiers"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les risques relatifs aux actifs familiaux sous-jacents se concentrent sur trois catégories principales : le capital humain (capacité de génération de revenus), les régimes de retraite (prestations futures) et le domicile familial (actif immobilier principal). La corrélation sérielle des rendements boursiers est une mesure statistique du comportement des marchés financiers qui relève de l'analyse de portefeuille externe, non des actifs familiaux fondamentaux. Les autres options présentent des risques de marché ou de portefeuille qui ne font pas partie de l'analyse des actifs familiaux sous-jacents.",
+      "concept_tested": "Identification des risques liés aux actifs familiaux sous-jacents",
+      "difficulty_notes": "Le candidat doit distinguer entre les risques spécifiques aux actifs familiaux et les mesures techniques du risque de marché, ce qui requiert une compréhension approfondie de la classification des risques.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les risques de portefeuille d'investissement avec les risques spécifiques aux actifs familiaux sous-jacents (capital humain, retraite, domicile)"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que tous les risques d'actifs financiers sont pertinents, sans distinguer les actifs familiaux sous-jacents des actifs d'investissement"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait considérer le risque de change comme un risque d'actif familial alors qu'il s'agit d'un risque de portefeuille externe aux actifs sous-jacents"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:16:26.018236",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:16:48.088374",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente des problèmes significatifs qui justifient son rejet:\n\n1. **Alignement avec le contenu (0.5):** L'explication invoque trois catégories spécifiques de risques (capital humain, régimes de retraite, domicile familial) qui ne sont pas clairement énoncées dans la question elle-même. Cette approche crée une incohérence : la question demande quels risques NE font PAS partie des \"actifs familiaux sous-jacents\", mais l'explication redéfinit complètement ce concept sans que ces définitions soient évidentes dans la question. Cela suggère une dépendance implicite à un matériel source spécifique qui n'est pas transparent.\n\n2. **Qualité des distracteurs (0.4):** Les options A, B et C (liquidité, change, volatilité) sont toutes des risques réels et pertinents en gestion de patrimoine. Aucune de ces trois ne s'aligne clairement avec les trois catégories mentionnées dans l'explication. L'option D (corrélation sérielle) est effectivement une mesure statistique, mais la distinction entre \"risques de portefeuille externe\" et \"risques d'actifs familiaux sous-jacents\" n'est pas intuitive ou bien établie. Les distracteurs ne reflètent pas d'erreurs courantes prévisibles des candidats.\n\n3. **Explication de la bonne réponse (0.4):** L'explication introduit le cadre conceptuel (capital humain, régimes de retraite, domicile familial) APRÈS la question, ce qui est problématique. Elle définit \"corrélation sérielle\" comme relevant de \"l'analyse de portefeuille externe\" par opposition aux \"actifs familiaux fondamentaux\", mais cette distinction n'est pas étayée par un raisonnement pédagogique rigoureux. Pourquoi A, B ou C seraient-ils acceptables alors que D ne l'est pas selon ce même critère?\n\n4. **Calibration de la difficulté (0.6):** La question tente un raisonnement multi-étapes, mais sans les fondations conceptuelles claires nécessaires. Les candidats pourraient deviner D simplement parce que \"corrélation sérielle\" est un terme statistique moins courant, plutôt que de comprendre la logique sous-jacente.\n\n5. **Réalisme du scénario (0.5):** Bien que le contexte d'un conseiller en patrimoine soit réaliste, l'absence de clarté sur ce qui constitue un \"actif familial sous-jacent\" rend le scénario moins tangible. La distinction conceptuelle sur laquelle repose la question n'est pas explicite.\n\n6. **Anti-modèles (0.5):** Les options A et B sont plus longues que C et D. Bien que la différence ne soit pas extrême, elle est notable. De plus, le pattern de réponse (D) peut sembler trop simple pour une question de gestion de patrimoine avancée.",
+        "scores": {
+          "content_alignment": 0.5,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.6,
+          "distractor_quality": 0.4,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.5,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.4,
+          "clarity": 0.7,
+          "overall": 0.55,
+          "_token_usage": {
+            "input_tokens": 2791,
+            "output_tokens": 1480
+          }
+        },
+        "timestamp": "2026-01-09T12:17:03.805685",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Dans le cadre de la préservation stratégique du patrimoine, quelle affirmation décrit le mieux le rôle fondamental du conseiller en gestion de patrimoine?",
+      "options": {
+        "A": "Réduire au maximum le risque de voir les clients perdre de l'argent tout en leur donnant accès à la gamme la plus vaste possible de solutions selon leurs ressources personnelles.",
+        "B": "Établir une stratégie de planification fiscale optimale permettant de réduire la charge fiscale des clients tout en respectant les dispositions réglementaires applicables.",
+        "C": "Maximiser le rendement des placements en fonction du profil de risque tout en assurant une diversification appropriée des actifs selon les objectifs financiers des clients.",
+        "D": "Proposer des produits financiers performants adaptés aux besoins spécifiques des clients en tenant compte de leur horizon de placement et de leur tolérance au risque individuelle."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le rôle fondamental du conseiller en gestion de patrimoine repose d'abord sur la gestion du risque et la protection du patrimoine des clients. Cette responsabilité principale doit être combinée à une approche holistique qui considère l'ensemble de l'actif et du passif du client, tout en donnant accès à la gamme la plus vaste de solutions adaptées à leurs ressources personnelles. La préservation stratégique prime sur toute recherche de rendement ou optimisation fiscale.",
+      "concept_tested": "Préservation stratégique du patrimoine et responsabilité principale du conseiller",
+      "difficulty_notes": "La question teste la compréhension que le rôle va au-delà de la simple protection du capital pour inclure une vision intégrée des besoins du client comme membre d'une famille.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser que le rôle principal est la maximisation des rendements, confondant ainsi l'optimisation du portefeuille avec la priorité fondamentale de préservation du patrimoine."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait considérer la planification fiscale comme le rôle principal, alors qu'elle n'est qu'une composante de l'approche holistique de gestion de patrimoine."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que le rôle se concentre sur la sélection de produits performants, négligeant ainsi la primauté de la gestion du risque et de la protection du patrimoine existant."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:16:48.042621",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:16:48.088374",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs lacunes importantes qui la disqualifient pour un examen de finance réglementaire canadienne de qualité.\n\n**Problèmes majeurs identifiés :**\n\n1. **Alignement du contenu (0.5)** : La question traite du \"rôle fondamental du conseiller en gestion de patrimoine\" mais ne référence aucun cadre réglementaire canadien spécifique (OCRCVM, AMF, NI 31-103, etc.). La notion de \"préservation stratégique du patrimoine\" est vague et n'est pas ancrée dans une exigence réglementaire claire. Une question d'examen réglementaire doit s'appuyer sur des obligations légales ou des normes professionnelles spécifiques.\n\n2. **Difficulté calibration (0.6)** : La question dépend fortement du jugement interprétatif plutôt que d'une compréhension objective des règles. Tous les choix semblent raisonnables pour un conseiller en patrimoine. La distinction entre A et D n'est pas suffisamment claire pour permettre une réponse définitive basée sur les normes réglementaires.\n\n3. **Compétences cognitives (0.55)** : La question vise à tester le raisonnement conceptuel, mais elle ne force pas une logique d'élimination claire. Plusieurs distracteurs (B, C, D) décrivent des aspects légitimes de la gestion de patrimoine sans ambiguïté intrinsèque suffisante pour les disqualifier.\n\n4. **Qualité des distracteurs (0.65)** : Les distracteurs B, C et D sont tous factuellement corrects et décrivent des responsabilités réelles des conseillers en patrimoine. B (optimisation fiscale) et C (maximisation des rendements) sont des composantes reconnues de la gestion de patrimoine selon les standards canadiens. D (produits adaptés) est pratiquement identique à A mais formulé différemment. L'absence de clarté sur pourquoi A serait \"plus fondamental\" que les autres affaiblit la qualité des distracteurs.\n\n5. **Réalisme du scénario (0.6)** : La formulation \"préservation stratégique du patrimoine\" est une construction artificielle qui n'est pas un terme standard de la réglementation canadienne. La question ne reflète pas la réalité opérationnelle des conseillers au Canada, où gestion des risques, optimisation fiscale, diversification et adéquation sont TOUS des obligations concomitantes et non hiérarchisées.\n\n6. **Anti-patterns (0.5)** : Plusieurs problèmes détectés :\n   - A est notablement plus long que les autres options\n   - A et D sont sémantiquement très proches (deux options décrivant la même chose en langage différent)\n   - L'utilisation implicite d'une hiérarchie (préservation \"prime sur\" rendement/fiscalité) n'est pas établie par la réglementation\n\n7. **Qualité de l'explication (0.4)** : L'explication est problématique :\n   - Elle affirme que \"la préservation stratégique prime sur toute recherche de rendement\" sans justification réglementaire\n   - Elle ne reconnaît pas que la gestion des risques, l'optimisation fiscale et la diversification sont tous des obligations simultanées selon NI 31-103\n   - Elle n'explique pas pourquoi les distracteurs (particulièrement B et C) seraient moins corrects\n   - L'affirmation que A est \"correcte\" repose sur une interprétation conceptuelle non justifiée par des références réglementaires précises\n\n**Problème central :** Cette question ne teste pas une norme réglementaire canadienne spécifique mais plutôt une philosophie de gestion de patrimoine que l'examen juge \"correcte\". Or, selon NI 31-103 et les normes de l'industrie, un conseiller doit simultanément : gérer les risques, optimiser la fiscalité, diversifier les actifs ET assurer l'adéquation. Aucune de ces responsabilités ne \"prime\" systématiquement sur les autres.",
+        "scores": {
+          "content_alignment": 0.5,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.55,
+          "distractor_quality": 0.65,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.6,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.4,
+          "clarity": 0.7,
+          "overall": 0.6,
+          "_token_usage": {
+            "input_tokens": 2815,
+            "output_tokens": 1722
+          }
+        },
+        "timestamp": "2026-01-09T12:17:04.190382",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 2,
+  "timestamp": "2026-01-09T12:17:21.693876",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

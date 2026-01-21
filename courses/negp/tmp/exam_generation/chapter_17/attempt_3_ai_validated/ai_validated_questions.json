@@ -1,0 +1,83 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en placement explique à son client les caractéristiques des FNB à bêta intelligent par rapport aux FNB indiciels traditionnels. Quelle affirmation décrit le mieux la distinction entre ces deux types de produits?",
+      "options": {
+        "A": "Les FNB à bêta intelligent offrent une gestion active discrétionnaire où le gestionnaire sélectionne les titres selon son jugement, alors que les FNB indiciels traditionnels suivent une approche passive sans intervention humaine dans la sélection.",
+        "B": "Les FNB à bêta intelligent détiennent exclusivement des produits dérivés pour répliquer la performance d'un indice, tandis que les FNB indiciels traditionnels investissent directement dans les titres sous-jacents de l'indice de référence.",
+        "C": "Les FNB à bêta intelligent génèrent automatiquement des rendements supérieurs grâce à leur rééquilibrage fréquent, contrairement aux FNB indiciels traditionnels qui maintiennent une allocation statique sans ajustements périodiques.",
+        "D": "Les FNB à bêta intelligent utilisent des facteurs boursiers spécifiques pour sélectionner et pondérer les titres, contrairement aux FNB indiciels traditionnels qui répliquent passivement un indice pondéré selon la capitalisation boursière."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les FNB à bêta intelligent (smart beta) utilisent des approches systématiques basées sur des facteurs boursiers spécifiques comme la valeur, le momentum, la qualité ou la faible volatilité pour sélectionner et pondérer les titres. En revanche, les FNB indiciels traditionnels répliquent passivement un indice de référence en respectant sa pondération par capitalisation boursière, sans critères de sélection additionnels. Cette distinction fondamentale positionne les FNB à bêta intelligent entre la gestion passive pure et la gestion active discrétionnaire.",
+      "concept_tested": "Distinction entre FNB à bêta intelligent et FNB indiciels traditionnels",
+      "difficulty_notes": "La difficulté réside dans la compréhension nuancée entre deux approches de gestion passive qui diffèrent par leur méthodologie de construction de portefeuille, et non par leur objectif de suivre un indice.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les FNB à bêta intelligent avec les FNB activement gérés, car les deux s'écartent de la simple réplication indicielle, sans comprendre que le bêta intelligent reste une approche systématique basée sur des règles."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer l'innovation des FNB à bêta intelligent à l'utilisation de produits dérivés, confondant la stratégie de construction du portefeuille avec les méthodes de réplication synthétique utilisées par certains FNB."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le rééquilibrage systématique des FNB à bêta intelligent garantit une surperformance, sans comprendre que ces produits visent à capturer des primes de risque spécifiques sans promesse de rendements supérieurs garantis."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:37:55.915852",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:37:55.960779",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et répond bien aux normes d'examen de finance réglementaire canadienne. Elle traite d'un concept fondamental (FNB à bêta intelligent vs FNB indiciels) qui est central aux examens de titre boursier canadiens (CSC, PFS, etc.). La formulation est professionnelle et en français correct, sans aucune référence au texte source détectée.\n\nPoints forts:\n1. CONTENU: La question cible précisément la distinction conceptuelle entre le bêta intelligent et la réplication indiciell traditionnelle, concepts essentiels en gestion de placements.\n2. DIFFICULTÉ: Bien calibrée pour un examen de niveau titre. Elle nécessite une compréhension nuancée des approches d'investissement (passive vs smart beta vs active) plutôt qu'une simple mémorisation. Le temps de résolution estimé (75-90 secondes) est approprié.\n3. COMPÉTENCES COGNITIVES: La question force l'analyse et la discrimination entre des approches similaires mais distinctes. Elle demande une application de la connaissance conceptuelle.\n4. DISTRACTEURS: Tous les distracteurs sont plausibles et basés sur des erreurs courantes:\n   - Option A: confond gestion active discrétionnaire avec bêta intelligent (erreur commune)\n   - Option B: affirme un modèle de réplication par dérivés (incorrect pour les FNB smart beta)\n   - Option C: promet des rendements supérieurs automatiques et confond rééquilibrage avec approche factorielle\n5. SCÉNARIO: Le contexte (conseiller expliquant à un client) est professionnel et réaliste.\n6. EXPLICATION: L'explication fournie est pédagogique, claire et positionne correctement le smart beta entre l'approche passive et active.\n\nPoints mineurs à noter:\n- L'option D est légèrement plus longue que les autres (mais cette différence est justifiée par la spécificité du concept et ne crée pas de biais de sélection)\n- Aucune ambiguïté détectée dans la formulation\n- Pas de référence au texte source\n- Français correct et professionnel tout au long",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.88,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.92,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.93,
+          "clarity": 0.96,
+          "overall": 0.9,
+          "_token_usage": {
+            "input_tokens": 2962,
+            "output_tokens": 961
+          }
+        },
+        "timestamp": "2026-01-09T12:38:06.561495",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 1,
+  "timestamp": "2026-01-09T12:38:06.561495",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

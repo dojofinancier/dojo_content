@@ -1,0 +1,89 @@
+ell comporte une plus grande convexité que celui de type bullet. Les
+mouvements qui s’exercent sur la courbe de rendement permettront de savoir quel portefeuille obtiendra le
+meilleur résultat.
+© CSI
+
+--- Page 25 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 25
+Comparons la performance des portefeuilles bullet et barbell établis à partir des obligations présentées au
+tableau 22.12.
+Tableau 22.12 | Performance des portefeuilles bullet et barbell établis à partir des obligations
+Taux d’intérêt nominal et Rendement à
+Obligation échéance Cours l’échéance Duration modifiée Convexité
+A 4 %, 2 ans 100,00 4,00 % 1,90 4,62
+B 6 %, 5 ans 100,00 6,00 % 4,27 21,77
+C 8 %, 10 ans 100,00 8,00 % 6,80 60,17
+Le portefeuille de type bullet contient pour 1 000 000 $ de valeur nominale de l’obligation B, qui arrive à échéance
+dans cinq ans. Le portefeuille présente donc une duration modifiée de 4,27 et une convexité de 21,77.
+Le portefeuille de type barbell contient pour 516 000 $ de valeur nominale de l’obligation A, et pour 484 000 $
+de valeur nominale de l’obligation C. On obtient la duration modifiée et la convexité du portefeuille (4,27 et 31,51,
+respectivement) en multipliant la duration modifiée (ou la convexité, si elle est calculée) par sa pondération dans le
+portefeuille et en faisant le total. (Par exemple, la convexité du portefeuille de type barbell se calcule ainsi : (0,516 ×
+4,62) + (0,484 × 60,17) = 31,51). Les deux portefeuilles ont une même valeur totale et une même duration, mais ils
+diffèrent sur le plan de la convexité.
+La convexité du portefeuille de type barbell est de 31,51 contre 21,77 pour le portefeuille de type bullet. Pour
+comprendre comment ces portefeuilles réagissent à un déplacement sur la courbe de rendement, projetons-nous
+dans six mois d’ici et voyons quelle serait leur valeur, compte tenu de variations données de rendement. (Notons
+que dans six mois, chaque obligation versera un intérêt qu’il faudra inclure dans le calcul.)
+DÉPLACEMENTS PARALLÈLES SUR LA TOTALITÉ DE LA COURBE DE RENDEMENT
+Le tableau 22.13 donne la valeur des portefeuilles en cas de déplacements parallèles sur la totalité de la courbe de
+rendement.
+Tableau 22.13 | Performance des portefeuilles bullet et barbell – Déplacements parallèles sur la totalité de
+la courbe de rendement
+Cours + intérêt versé Valeur du portefeuille
+Variation de Portefeuille
+rendement obtenant
+(en points de un résultat
+base) Obligation A Obligation B Obligation C Bullet Barbell supérieur
+−200 104,9410 111,1622 118,3238 1 111 622 $ 1 114 183 $ Barbell
+−150 104,1949 109,0493 114,5089 1 090 493 $ 1 091 869 $ Barbell
+−100 103,4561 106,9854 110,8549 1 069 854 $ 1 070 371 $ Barbell
+−50 102,7245 104,9694 107,3543 1 049 694 $ 1 049 653 $ Bullet
+−10 102,1443 103,3902 104,6595 1 033 902 $ 1 033 617 $ Bullet
+0 102,0000 103,0000 104,0000 1 030 000 $ 1 029 680 $ Bullet
+10 101,8559 102,6116 103,3461 1 026 116 $ 1 025 772 $ Bullet
+50 101,2825 101,0760 100,7852 1 010 760 $ 1 010 418 $ Bullet
+100 100,5720 99,1962 97,7034 991 962 $ 991 836 $ Bullet
+150 99,8683 97,3594 94,7485 973 594 $ 973 903 $ Barbell
+200 99,1714 95,5647 91,9147 955 647 $ 956 591 $ Barbell
+© CSI
+
+--- Page 26 ---
+22 • 26 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+D’après cette analyse, le portefeuille de type barbell surclasse celui de type bullet uniquement lorsque le
+déplacement parallèle est très important, surtout s’il se fait à la baisse. Si le déplacement est peu important, en
+revanche, la plus grande convexité du portefeuille de type barbell ne suffit pas à compenser le meilleur rendement
+du portefeuille de type bullet. Dès que le déplacement est plus important, toutefois, le portefeuille de type barbell
+commence à profiter de sa plus grande convexité.
+LE SAVIEZ-VOUS?
+Le rendement à l’échéance d’un portefeuille d’obligations est le taux auquel la valeur du marché du
+portefeuille est égale à la valeur actualisée des flux de trésorerie du portefeuille. (La définition s’applique
+également à une obligation.) Le rendement à l’échéance du portefeuille de type bullet est de 6 %, ce qui
+correspond au rendement à l’échéance de l’obligation à cinq ans. Il est de 7,13 % pour le portefeuille de
+type barbell.
+DÉPLACEMENTS NON PARALLÈLES SUR LA TOTALITÉ DE LA COURBE DE RENDEMENT
+On peut analyser de la même manière les déplacements non parallèles sur la courbe de rendement. Par exemple,
+si la courbe de rendement s’accentue, comme elle est actuellement ascendante, les taux à court terme baisseront
+par rapport aux taux à long terme. Au tableau 22.14, supposons que la variation de rendement d’une obligation à
+deux ans correspond à la variation de rendement d’une obligation à cinq ans moins 50 points de base. Présumons
+aussi que la variation de rendement d’une obligation à 10 ans correspond à la variation de rendement d’une
+obligation à cinq ans plus 50 points de base.
+Tableau 22.14 | Performance des portefeuilles bullet et barbell – Accentuation de la courbe de rendement
+Cours + intérêt versé Valeur du portefeuille
+Variation de
+rendement des Portefeuille
+obligations A, B obtenant
+et C (en points de un résultat
+base) Obligation A Obligation B Obligation C Bullet Barbell supérieur
+−250, −200, −150 105,6944 111,1622 114,5089 1 111 622 $ 1 099 606 $ Bullet
+−200, −150, −100 104,9410 109,0493 110,8549 1 090 493 $ 1 078 033 $ Bullet
+−150, −100, −50 104,1949 106,9854 107,3543 1 069 854 $ 1 057 241 $ Bullet
+−100, −50, 0 103,4561 104,9694 104,0000 1 049 694 $ 1 037 193 $ Bullet
+−60, −10, 40 102,8702 103,3902 101,4173 1 033 902 $ 1 021 670 $ Bullet
+−50, 0, 50 102,7245 103,0000 100,7852 1 030 000 $ 1 017 859 $ Bullet
+−40, 10, 60 102,5790 102,6116 100,1584 1 026 116 $ 1 014 074 $ Bullet
+0, 50, 100 102,0000 101,0760 97,7034 1 010 760 $ 999 204 $ Bullet
+50, 100, 150 101,2825 99,1962 94,7485 991 962 $ 981 200 $ Bullet
+100, 150, 200 100,5720 97,3594 91,9147 973 594 $ 963 819 $ Bullet
+150, 200, 250 99,8683 95,5647 89,1965 955 647 $ 947 031 $ Bullet
+Lorsqu

@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine apprend que son client, marié depuis 15 ans, envisage une séparation. Le client demande des conseils sur le partage de ses actifs de placement et la pension alimentaire. Quelle approche le conseiller devrait-il adopter?",
+      "options": {
+        "A": "Le conseiller doit fournir une estimation de la valeur des actifs et proposer des scénarios de partage équitable, puis référer à un avocat uniquement si les conjoints ne s'entendent pas sur la répartition.",
+        "B": "Le conseiller peut aider à dresser un portrait financier complet, mais doit référer le client à un avocat spécialisé en droit de la famille pour les questions de partage des biens et de pension alimentaire.",
+        "C": "Le conseiller peut conseiller sur tous les aspects financiers du dossier incluant le partage et la pension, à condition d'utiliser des outils reconnus et de documenter ses recommandations au dossier.",
+        "D": "Le conseiller peut donner des conseils sur le partage des actifs de placement puisqu'il connaît le portefeuille du client, mais doit s'abstenir de conseiller sur la pension alimentaire qui relève du droit de la famille."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le conseiller en gestion de patrimoine peut certainement aider à établir un portrait financier complet et évaluer les implications financières de différents scénarios. Toutefois, le partage des biens matrimoniaux et la pension alimentaire relèvent du droit de la famille, un domaine juridique complexe régi par des lois spécifiques (régime matrimonial, patrimoine familial, lois provinciales). Le conseiller doit reconnaître les limites de sa compétence et référer le client à un avocat spécialisé pour ces questions juridiques, tout en demeurant disponible pour collaborer sur les aspects strictement financiers.",
+      "concept_tested": "Limites du rôle du conseiller en gestion de patrimoine face aux questions de droit familial",
+      "difficulty_notes": "Le candidat doit comprendre les limites professionnelles du conseiller et distinguer entre l'évaluation financière (rôle du conseiller) et l'interprétation juridique (rôle de l'avocat).",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le conseiller peut se prononcer sur le partage des actifs puisqu'il connaît bien le portefeuille, sans réaliser que le partage matrimonial implique des règles juridiques complexes dépassant son expertise."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que le conseiller peut proposer des scénarios de partage tant qu'il y a accord entre les parties, sans comprendre que le cadre juridique doit être établi dès le départ par un avocat."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les aspects financiers généraux que le conseiller maîtrise avec les aspects juridiques du partage matrimonial, croyant que la documentation suffit à justifier cette intervention."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:14:25.139422",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:14:47.523156",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et bien adaptée aux examens de finance réglementaire canadienne. Elle teste efficacement la compréhension des limites professionnelles et du devoir de diligence d'un conseiller en gestion de patrimoine face à des enjeux juridiques complexes. \n\nPoints forts:\n- Le scénario est réaliste et représente une situation concrète que les conseillers rencontrent\n- La question exige une analyse multi-étapes et une compréhension des domaines de compétence\n- Les distracteurs sont bien conçus et reflètent des erreurs courantes: (A) propose une approche partielle, (C) suppose une compétence inappropriée, (D) divise arbitrairement les responsabilités\n- La bonne réponse (B) démontre une compréhension claire du rôle limité du conseiller et du besoin de collaboration interdisciplinaire\n- L'explication est complète, pédagogique et clarifie pourquoi la collaboration avec des professionnels du droit est essentielle\n- Aucune ambiguïté ni auto-référence au contenu source\n- Le français est correct et professionnel\n\nPoints mineurs d'amélioration:\n- Les options A et B pourraient être légèrement plus contrastées dans leur formulation pour renforcer davantage l'importance du rôle limité du conseiller\n- L'explication pourrait mentionner spécifiquement les lois provinciales (ex: Code civil du Québec vs régimes des autres provinces) pour plus de profondeur, bien que ce ne soit pas obligatoire",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2930,
+            "output_tokens": 831
+          }
+        },
+        "timestamp": "2026-01-09T12:14:56.370645",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un conseiller constate qu'un de ses clients âgés de 78 ans n'a jamais discuté de sa situation financière avec ses enfants. Dans le contexte du transfert de patrimoine intergénérationnel, pourquoi cette situation représente-t-elle un défi pour le conseiller?",
+      "options": {
+        "A": "L'âge avancé du client limite la période de placement disponible pour optimiser les stratégies fiscales, obligeant le conseiller à réviser l'allocation d'actifs vers des placements plus conservateurs sans connaître les préférences familiales.",
+        "B": "L'absence de communication familiale crée un vide dans la compréhension des futures obligations financières et des inquiétudes émotionnelles du client, compliquant la planification successorale et menaçant la continuité de la relation client.",
+        "C": "Le client pourrait ne pas avoir complété les formulaires de désignation de bénéficiaires pour tous ses comptes, créant un risque de non-conformité réglementaire et obligeant le conseiller à effectuer une revue complète de la documentation.",
+        "D": "Sans testament ni mandat en cas d'inaptitude, le conseiller ne peut pas garantir que les volontés du client seront respectées, ce qui pourrait entraîner des délais de règlement et des frais supplémentaires pour la succession."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'absence de communication familiale empêche le conseiller de comprendre pleinement les besoins, obligations futures et préoccupations émotionnelles du client concernant son héritage. Plus important encore, si les héritiers ne connaissent pas le conseiller et n'ont jamais participé aux discussions financières, ils sont susceptibles de transférer les actifs ailleurs au décès du client, menaçant ainsi la rétention du patrimoine. Cette situation compromet à la fois la qualité de la planification successorale et la continuité de la relation d'affaires.",
+      "concept_tested": "Importance des discussions familiales dans la planification du patrimoine et la rétention de clientèle",
+      "difficulty_notes": "Le candidat doit relier l'absence de communication familiale à des enjeux concrets de planification financière et de continuité de la relation d'affaires.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le défi relationnel et successoral avec un problème purement administratif de conformité documentaire, qui est aussi important mais ne capture pas l'enjeu principal de rétention."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que le défi principal concerne l'horizon de placement et l'allocation d'actifs plutôt que la continuité relationnelle et la compréhension des dynamiques familiales."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait se concentrer uniquement sur les aspects juridiques de la planification successorale sans reconnaître l'enjeu relationnel et commercial lié à l'absence de communication familiale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:14:26.745249",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:14:47.524156",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question de qualité évalue efficacement la compréhension des enjeux pratiques et professionnels liés à la planification successorale et à la gestion de la relation client dans un contexte de transfert de patrimoine intergénérationnel. Voici les points clés de l'évaluation:\n\n**Forces:**\n- La question cible correctement un enjeu réel et pertinent en finance réglementaire canadienne: l'importance de la communication familiale dans la planification successorale et la rétention du patrimoine.\n- Le scénario est réaliste et fondé sur une situation professionnelle courante (client âgé, absence de communication familiale).\n- La bonne réponse (B) est substantiellement meilleure que les alternatives car elle identifie l'enjeu stratégique et relationnel principal, plutôt que des éléments tactiques ou administratifs.\n- Les distracteurs (A, C, D) sont techniquement fondés et reflètent des erreurs cognitives plausibles: confusion entre optimisation fiscale/allocation d'actifs (A), focalisation sur la conformité réglementaire (C), et importance attribuée aux documents (D).\n- L'explication clarifie pourquoi B est supérieure: elle englobe à la fois la qualité de la planification ET la continuité commerciale, deux dimensions critiques.\n- Aucune référence inappropriée au \"texte source\".\n- Le français est correct et professionnel.\n- La question requiert une analyse multifactorielle et du raisonnement nuancé (application, pas simple rappel).\n\n**Faiblesses mineures:**\n- L'option B est légèrement plus longue que les autres (environ 40-45 mots vs 25-30 pour A, C, D). Bien que cela ne soit pas un problème majeur puisque la substance justifie la longueur, cela pourrait être légèrement raccourci.\n- Les distracteurs C et D, bien que correctement fondés, pourraient bénéficier d'une clarification légèrement plus forte quant à pourquoi ils ne ciblent que des symptômes ou des éléments secondaires plutôt que l'enjeu fondamental.\n- La question ne teste pas explicitement si le candidat connaît les exigences réglementaires canadiennes spécifiques (bien que le contexte soit approprié pour l'examen).\n\n**Calibration de difficulté:**\nLa question teste correctement le niveau d'analyse et d'application attendu pour un examen de finance réglementaire. Elle nécessite:\n- Une compréhension des enjeux de planification successorale\n- Une capacité à distinguer entre optimisation tactique et stratégie relationnelle\n- Un raisonnement qualitatif nuancé dans un contexte professionnel\nLe temps estimé (60-75 secondes) est approprié.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.84,
+          "_token_usage": {
+            "input_tokens": 2935,
+            "output_tokens": 1401
+          }
+        },
+        "timestamp": "2026-01-09T12:15:05.451209",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Une conseillère en gestion de patrimoine accompagne depuis plusieurs années un couple dans la soixantaine. Le mari décède subitement et la veuve, qui n'avait jamais participé activement aux rencontres de planification financière, informe la conseillère qu'elle souhaite transférer tous ses actifs vers un autre conseiller recommandé par sa sœur. Quelle stratégie aurait pu réduire ce risque de perte de clientèle?",
+      "options": {
+        "A": "Effectuer des révisions annuelles approfondies de la planification financière et communiquer régulièrement les changements de marché au client principal.",
+        "B": "Établir des relations solides avec les deux conjoints tout au long de la relation d'affaires et inclure les deux époux dans les discussions financières régulières.",
+        "C": "Proposer des produits d'assurance vie adéquats pour protéger la famille et faciliter le transfert de patrimoine lors du décès d'un conjoint.",
+        "D": "Documenter systématiquement toutes les recommandations et décisions dans un dossier client détaillé pour assurer la continuité du service en cas de transition."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La meilleure stratégie de rétention consiste à établir une relation solide avec les deux conjoints dès le début et tout au long de la relation d'affaires. Lorsqu'un conseiller n'implique qu'un seul conjoint, le survivant se retrouve sans lien de confiance établi après le décès et sera plus enclin à choisir un autre conseiller. L'inclusion active des deux époux dans les rencontres crée un lien de confiance mutuel qui favorise la continuité de la relation même après le décès de l'un d'eux.",
+      "concept_tested": "Rétention d'actifs et gestion de la relation avec les deux conjoints",
+      "difficulty_notes": "La question exige de comprendre que la prévention du risque de perte de clientèle passe par une approche proactive de la relation avec tous les membres du couple, pas seulement celui qui gère habituellement les finances.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat peut confondre la gestion documentaire avec la gestion relationnelle, pensant que la qualité des dossiers suffit à retenir un client après un décès"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat peut penser que la planification successorale technique résout le problème relationnel, alors que l'enjeu est la relation personnelle avec le conjoint survivant"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut croire qu'une communication fréquente avec le client principal suffit, sans réaliser que l'exclusion du conjoint crée le risque de perte"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:14:47.454765",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:14:47.525156",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et appropriée pour un examen de finance réglementaire canadienne. Elle évalue efficacement la compétence en gestion de la relation client et planification financière, domaines fondamentaux pour les conseillers en gestion de patrimoine.\n\n**Forces principales:**\n\n1. **Contenu et Alignement:** La question traite de concepts essentiels en planification financière (rétention de clientèle, gestion de patrimoine, relations client). Elle utilise la terminologie appropriée et pertinente au domaine réglementaire canadien. Le français est correct et professionnel.\n\n2. **Calibration de la Difficulté:** La question n'est pas triviale et exige un raisonnement professionnel en plusieurs étapes. Elle demande de comprendre les implications d'une stratégie défaillante et d'identifier la meilleure stratégie préventive. Le scénario complexe (couple, décès, succession) dépasse la simple reconnaissance de faits.\n\n3. **Compétences Cognitives:** La question teste l'application et l'analyse. Elle force le candidat à évaluer quelle stratégie aurait réduit le risque, exigeant une compréhension des dynamiques relationnelles et de la gestion du risque de clientèle. Elle ne peut pas être devinée sans raisonnement.\n\n4. **Qualité des Distracteurs:** Tous les distracteurs sont factuellement corrects dans d'autres contextes:\n   - Option A: Les révisions annuelles et communication sont correctes, mais n'abordent que un conjoint\n   - Option C: L'assurance vie est un produit pertinent, mais ne résout pas le problème relationnel\n   - Option D: La documentation est appropriée, mais ne crée pas de relation avec le survivant\n   Les distracteurs reflètent des erreurs courantes de conseillers qui se focalisent sur les produits/processus au lieu des relations.\n\n5. **Précision Numérique:** N'applicable - cette question est qualitative. Aucune ambiguïté.\n\n6. **Réalisme du Scénario:** Le scénario est extrêmement réaliste et reflète une situation courante dans la pratique canadienne. Les détails (couple dans la soixantaine, veuve inactive aux rencontres, recommandation familiale) sont authentiques et créent une situation de pression temporelle raisonnable (~60-90 secondes).\n\n7. **Anti-modèles:** La longueur des options est relativement uniforme. La bonne réponse (B) est légèrement plus longue mais justifiée par sa complexité conceptuelle. Aucun mot absolu inapproprié. Pas de patterns suspects.\n\n8. **Qualité de l'Explication:** L'explication justifie clairement pourquoi B est correcte en expliquant la logique causale (absence de relation établie → absence de confiance → changement de conseiller). Elle explique aussi implicitement pourquoi les autres options sont insuffisantes. L'explication est pédagogique et aide à comprendre l'importance de la gestion relationnelle.\n\n9. **Clarté:** La question est claire, professionnelle et sans référence au texte source. Les termes sont bien définis contextuellement.\n\n**Points à noter:** La question suppose une compréhension implicite de la vulnérabilité créée par l'exclusion d'un conjoint. Cette hypothèse est standard dans la formation des conseillers canadiens et ne pose pas de problème.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.88,
+          "distractor_quality": 0.82,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.88,
+          "clarity": 0.92,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2895,
+            "output_tokens": 1309
+          }
+        },
+        "timestamp": "2026-01-09T12:15:01.762366",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine rencontre Marc, 52 ans, qui traverse un divorce après 18 ans de mariage. Marc possède un REER de 450 000$, dont 280 000$ ont été accumulés durant le mariage. Il demande conseil sur les implications de la séparation pour ses comptes enregistrés. Quelle recommandation le conseiller devrait-il formuler concernant le transfert potentiel d'actifs REER à l'ex-conjointe?",
+      "options": {
+        "A": "Le conseiller devrait recommander à Marc de retirer 280 000$ de son REER et de verser cette somme à son ex-conjointe, qui pourra ensuite cotiser ce montant dans son propre REER en utilisant les droits de cotisation inutilisés, évitant ainsi l'imposition immédiate.",
+        "B": "Le conseiller devrait informer Marc que seule la portion de 280 000$ accumulée durant le mariage peut être transférée sans incidence fiscale, et que ce transfert doit être effectué avant la finalisation du divorce pour bénéficier de l'exemption fiscale prévue pour les conjoints.",
+        "C": "Le conseiller devrait informer Marc qu'un transfert d'actifs REER à son ex-conjointe peut être effectué sans incidence fiscale immédiate s'il est effectué dans le cadre d'un règlement de séparation ou de divorce, et recommander une consultation avec un avocat spécialisé pour déterminer la portion assujettie au partage.",
+        "D": "Le conseiller devrait expliquer à Marc qu'un transfert d'actifs REER à son ex-conjointe est possible sans conséquence fiscale uniquement si le couple était légalement marié, et recommander de transférer la totalité du REER de 450 000$ pour éviter toute contestation future."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La Loi de l'impôt sur le revenu permet les transferts de REER entre conjoints ou ex-conjoints en franchise d'impôt lorsqu'ils sont effectués conformément à un jugement, une ordonnance ou un accord écrit de séparation ou de divorce. Le conseiller doit reconnaître les limites de son expertise: bien qu'il puisse expliquer les aspects fiscaux du transfert, la détermination de la portion du REER assujettie au partage relève du droit familial provincial et nécessite l'intervention d'un avocat spécialisé. Il est inapproprié pour le conseiller de déterminer lui-même les montants à partager.",
+      "concept_tested": "Traitement fiscal des transferts REER lors d'une rupture conjugale et limites du rôle du conseiller",
+      "difficulty_notes": "La question exige de distinguer les implications fiscales (domaine du conseiller) des aspects juridiques du partage (domaine de l'avocat), et de comprendre les limites professionnelles du conseiller en gestion de patrimoine.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait croire que l'exemption fiscale pour transferts entre conjoints expire dès la finalisation du divorce, alors qu'elle s'applique aussi aux transferts effectués conformément à un jugement ou une ordonnance de séparation après le divorce."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait confondre le mécanisme de transfert direct REER à REER (formulaire T2220) avec un retrait suivi d'une cotisation, ce qui générerait effectivement une imposition pour Marc et des limites de cotisation pour l'ex-conjointe."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait correctement identifier que le statut de mariage légal est requis (excluant les unions de fait pour ce type de transfert), mais se tromper en suggérant le transfert de la totalité du REER alors que seule la portion matrimoniale est généralement visée par le partage."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:15:31.461269",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:15:31.524795",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et répond aux normes d'examen de finance réglementaire canadienne. Voici les points forts et les observations :\n\n**Points Forts:**\n\n1. **Alignement avec le contenu:** La question traite correctement des transferts de REER dans un contexte de séparation/divorce, sujet réglementaire pertinent en droit fiscal et en gestion de patrimoine. La terminologie (REER, exemption fiscale, règlement de divorce) est appropriée.\n\n2. **Difficulté calibrée:** La question nécessite une analyse multidimensionnelle : comprendre les règles fiscales du REER, reconnaître le contexte de séparation, identifier les limites professionnelles du conseiller et justifier la consultation juridique. Elle ne peut pas être résolue par simple mémorisation de mots-clés.\n\n3. **Compétences cognitives élevées:** La question teste l'application (comment transférer), l'analyse (quand et pourquoi), et l'évaluation (reconnaître les limites professionnelles et la nécessité de collaboration). Elle demande un raisonnement en plusieurs étapes : identifier que c'est possible, comprendre l'exemption fiscale, reconnaître que le partage exact relève du droit familial.\n\n4. **Scénario réaliste:** Le profil client (52 ans, divorce après 18 ans, REER mixte) est authentique. Les montants et proportions sont plausibles. La situation reflète les dilemmes réels rencontrés par les conseillers.\n\n5. **Clarté et français:** La question est bien rédigée en français, sans référence à un texte source externe. Les instructions et le contexte sont clairs.\n\n6. **Précision numérique:** Les chiffres (450 000$, 280 000$, 18 ans) sont pertinents et utilisés correctement. Aucune ambiguïté.\n\n**Observations sur les Distracteurs:**\n\n- **Option A:** Présente une règle correcte (retrait suivi de cotisation) mais dans le mauvais contexte. Un retrait entraînerait une imposition immédiate, ce qui contredit l'intention d'éviter l'imposition. C'est un distracteur crédible fondé sur une erreur courante.\n\n- **Option B:** Partiellement correcte quant à la portion de 280 000$ et à l'exemption fiscale, mais incorrecte sur le timing (avant la finalisation). Elle présente une application correcte de la règle de 280 000$ mais avec une condition erronée. Distracteur solide.\n\n- **Option D:** Clairement erronée avec \"totalement 450 000$\" et autres inexactitudes flagrantes. Distracteur faible qui aide à l'élimination par logique.\n\n**Points d'amélioration mineurs:**\n\n1. **Longueur de la bonne réponse:** L'option C est notablement plus longue que les autres (environ 240 caractères vs 150-180 pour A et B). Bien que ce soit justifié par le contenu (elle doit intégrer plusieurs concepts), cela pourrait créer un biais visuel. Le contenu de C nécessite ces détails, donc c'est acceptable, mais ce point est noté.\n\n2. **Anti-patterns légers:** Il y a une différence de longueur discernable, mais elle reflète une complexité conceptuelle réelle, pas une faiblesse de conception.\n\n**Explication fournie:**\n\nL'explication est excellente. Elle :\n- Explique clairement pourquoi C est correcte (référence à la Loi de l'impôt sur le revenu, exemption, jugement/accord)\n- Reconnaît les limites professionnelles du conseiller\n- Explique la nécessité de collaboration avec un avocat\n- Fournit une justification pédagogique claire\n\nElle ne contient aucune référence à un texte source externe.\n\n**Conclusion:**\nCette question est bien construite, appropriée pour un examen de finance réglementaire canadienne, teste les compétences appropriées et offre une bonne sélection de distracteurs crédibles. La seule observation mineure concerne la longueur légèrement supérieure de la bonne réponse, qui est justifiée pédagogiquement.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.75,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 3105,
+            "output_tokens": 1611
+          }
+        },
+        "timestamp": "2026-01-09T12:15:49.218091",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total": 4,
+  "required": 4,
+  "attempts": 3,
+  "total_generated": 9,
+  "total_cost": 0.32165699999999997,
+  "timestamp": "2026-01-09T12:15:49.267356",
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2": "claude-sonnet-4-5-20250929",
+    "stage3": "claude-sonnet-4-5-20250929",
+    "validation": "claude-haiku-4-5-20251001"
+  }
+}

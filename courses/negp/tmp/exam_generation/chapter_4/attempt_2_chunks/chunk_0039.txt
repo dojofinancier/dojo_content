@@ -1,0 +1,44 @@
+:
+FV =
+5000$´(1,085)3
+= 5000$´1,277289125
+= 6386,45$
+LE SAVIEZ-VOUS?
+Règle no 2 des calculs relatifs à la valeur temporelle de l’argent : Sauf indication contraire, tous les calculs
+relatifs à la valeur temporelle de l’argent supposent que l’intérêt est composé.
+La valeur capitalisée peut être calculée sur plusieurs années de trois manières, comme il est indiqué au tableau A.1.
+Les calculs sont fondés sur un CPG de 5 000 $ portant un intérêt composé à 1,0853.
+Tableau A.1 | Calcul de l’intérêt composé : Trois méthodes
+Méthode 1 : Calcul manuel
+Donnée à entrer Opération Affichage
+1,085 × 1,085
+1,085 × 1,177225
+1,085 = 1,277289125
+Enfin, multipliez le résultat par la valeur actualisée : 1,277289125 × 5 000 = 6 386,45 $.
+Méthode 2 : Utilisation de la fonction exposant
+Donnée à entrer Opération Affichage
+1,085 2ndF Yx 0,00
+3 = 1,277289125
+Enfin, multipliez le résultat par la valeur actualisée : FV = 1,277289125 × 5 000 = 6 386,45 $.
+Méthode 3 : Utilisation d’une calculatrice financière
+Donnée à entrer Opération Affichage
+3 N 3
+8,5 I/Y 8,5
+−5 000 PV −5 000
+0 PMT 0
+COMP FV 6 386,45
+© CSI
+
+--- Page 26 ---
+4 • 26 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 1
+Notons que pour les deux premières méthodes, à moins que l’exposant soit 1 ou 2, il est plus rapide de recourir à la
+fonction exposant de la calculatrice.
+Dans ce calcul, la valeur actualisée PV est négative, car il s’agit d’une sortie de fonds : l’argent placé dans un CPG
+vient de la poche du client. La valeur capitalisée FV qu’affiche la calculatrice est un montant positif, soit une rentrée
+de fonds, car le client encaissera le CPG à l’échéance.
+CALCULS FAISANT INTERVENIR UNE FRACTION D’ANNÉE
+Il est facile de tenir compte des fractions d’année dans les calculs relatifs à la valeur temporelle de l’argent, comme
+l’indique l’exemple ci-dessous.
+EXEMPLE
+Un client investit 15 000 $ à un taux d’intérêt annuel de 7 % pendant deux ans et demi. À la fin de cette période,
+ce montant vaudra 17 764,41 $, calculé comm

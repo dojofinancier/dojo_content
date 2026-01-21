@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant les valeurs morales dans le secteur financier, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les valeurs morales sont toujours codifiées dans les codes de déontologie professionnels.",
+        "B": "Les valeurs morales peuvent être établies ou modifiées par les organismes de réglementation faisant autorité.",
+        "C": "Les valeurs morales s'appliquent uniformément à tous les professionnels du secteur financier.",
+        "D": "Les valeurs morales priment sur les obligations réglementaires en cas de conflit direct."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les valeurs morales sont fondées sur la raison et les principes éthiques universels; elles ne peuvent pas être créées ou modifiées par décret d'organismes de réglementation. Ces organismes peuvent établir des règles et des normes qui s'inspirent de valeurs morales, mais ils ne peuvent pas en changer la nature intrinsèque. Les valeurs morales servent plutôt de fondement pour éclairer les décisions réglementaires et professionnelles.",
+      "concept_tested": "Nature des valeurs morales vs réglementation",
+      "difficulty_notes": "Cette question piège teste la compréhension fine entre ce qui relève de l'autorité réglementaire et ce qui relève des principes moraux fondamentaux.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'universalité des principes moraux avec leur application uniforme, alors que l'interprétation des valeurs morales peut varier selon les contextes culturels et individuels."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que toutes les valeurs morales sont nécessairement formalisées dans des codes, alors que certaines valeurs morales restent implicites et ne sont pas systématiquement codifiées."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que la primauté morale implique une hiérarchie absolue, alors que les professionnels doivent respecter les obligations réglementaires tout en s'appuyant sur leurs valeurs morales pour guider leurs décisions."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:06:11.335002",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:06:32.382079",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs problèmes significatifs qui la rendent inadéquate pour un examen de finance réglementaire canadienne:\n\n1. **Alignement avec le contenu (0.5):** La question traite des valeurs morales de manière philosophique et abstraite, ce qui est peu typique des examens de finance réglementaire canadienne (CSI, CIRO). Le contenu semble plutôt relevant d'un cours d'éthique générale que de finance réglementaire spécifique.\n\n2. **Qualité des distracteurs (0.4):** Les distracteurs A, C et D contiennent tous des formulations absolues problématiques (\"toujours\", \"uniformément\", \"priment\") qui les rendent faciles à éliminer sans comprendre les nuances. A et D sont presque évidemment faux en raison de ces mots absolus. C est vague et peu réaliste dans le contexte canadien. La bonne réponse (B) est la seule formulée de manière nuancée.\n\n3. **Calibration de difficulté (0.6):** La question peut être résolue par simple repérage de formulations absolues problématiques plutôt que par une compréhension profonde des valeurs morales dans la finance réglementaire. Cela relève plus de la trivia que du raisonnement exigé pour un professionnel de la finance.\n\n4. **Réalisme du scénario (0.55):** Les concepts présentés ne reflètent pas les préoccupations pratiques des professionnels financiers canadiens. Un examen de finance réglementaire porterait plutôt sur l'application des codes de déontologie, les obligations de conformité, ou les conflits d'intérêts réels.\n\n5. **Compétences cognitives (0.65):** La question demande surtout de l'identification et de l'analyse superficielle plutôt qu'une application ou évaluation en plusieurs étapes d'une situation réaliste.\n\n6. **Explication de la bonne réponse (0.6):** L'explication correcte affirme que les organismes de réglementation \"ne peuvent pas en changer la nature intrinsèque\", ce qui est une affirmation philosophique mais manque de contexte réglementaire canadien concret. Elle n'explique pas clarement pourquoi les autres réponses sont vraiment incorrectes dans le contexte de la finance réglementaire canadienne.\n\n7. **Anti-modèles (0.5):** Les options A, C et D utilisent toutes des formulations absolues problématiques (\"toujours\", \"uniformément\", \"priment\"), ce qui crée un pattern évident. La bonne réponse B est formulée de manière beaucoup plus nuancée et moins catégorique que les distracteurs, ce qui facilite l'élimination par pattern plutôt que par raisonnement.\n\n8. **Manque de contexte réglementaire canadien:** La question ne fait référence à aucune règle, organisation ou principe spécifique au régime de réglementation financière canadien (CIRO, AMF, OSC, etc.).",
+        "scores": {
+          "content_alignment": 0.5,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.65,
+          "distractor_quality": 0.4,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.55,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.6,
+          "clarity": 0.75,
+          "overall": 0.6,
+          "_token_usage": {
+            "input_tokens": 2728,
+            "output_tokens": 1454
+          }
+        },
+        "timestamp": "2026-01-09T12:06:47.761301",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:06:47.763068",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

@@ -1,0 +1,233 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0002",
+      "question": "Caroline souhaite transférer des obligations à son fils de 14 ans dans le but de fractionner le revenu familial. Les intérêts générés par ces obligations seront imposés entre les mains de qui?",
+      "options": {
+        "A": "Les intérêts seront imposés entre les mains du fils, mais soumis à l'impôt sur le revenu fractionné (IRF), car les règles d'attribution ne visent que les transferts entre conjoints et non entre parents et enfants.",
+        "B": "Les intérêts seront attribués à Caroline et imposés entre ses mains, car les règles d'attribution s'appliquent au revenu d'intérêts gagné par un enfant mineur sur un bien transféré par un parent.",
+        "C": "Les intérêts seront imposés entre les mains du fils, car les règles d'attribution ne s'appliquent qu'aux gains en capital, et non aux revenus d'intérêts ou de dividendes provenant de biens transférés.",
+        "D": "Les intérêts seront partagés entre Caroline et son fils selon leurs taux marginaux respectifs, car les règles de fractionnement du revenu permettent cette optimisation fiscale pour les mineurs."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les règles d'attribution du revenu prévoient que lorsqu'un parent transfère un bien à un enfant mineur, le revenu d'intérêts et les dividendes générés par ce bien sont attribués au parent auteur du transfert. Ces règles visent précisément à empêcher le fractionnement du revenu familial par le transfert d'actifs aux enfants mineurs. Seuls les gains en capital réalisés par l'enfant mineur échappent à l'attribution et sont imposés entre ses mains.",
+      "concept_tested": "Règles d'attribution du revenu - transferts aux enfants mineurs",
+      "difficulty_notes": "Le candidat doit distinguer le traitement fiscal des intérêts (attribués au parent) de celui des gains en capital (non attribués au parent) pour les transferts aux enfants mineurs.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les types de revenus visés par les règles d'attribution, pensant que seuls les gains en capital sont attribués au parent alors que c'est l'inverse"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que l'objectif déclaré de fractionnement du revenu est permis par la loi fiscale, ignorant que les règles d'attribution empêchent justement cette stratégie"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les règles d'attribution avec l'impôt sur le revenu fractionné (IRF), ou croire que les règles d'attribution s'appliquent uniquement aux transferts entre conjoints"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:20:32.240727",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:20:52.952908",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et bien adaptée à un examen de finance réglementaire canadienne. Elle teste la compréhension des règles d'attribution du revenu, un concept fondamental en droit fiscal canadien pertinent pour les professionnels de la finance. La question présente un scénario réaliste (parent voulant fractionner le revenu avec un enfant mineur) et exige une application correcte des règles d'attribution selon la Loi de l'impôt sur le revenu. La bonne réponse (B) est clairement correcte et bien fondée légalement. Les distracteurs sont généralement de bonne qualité car ils reflètent des erreurs courantes : confusion sur le champ d'application des règles (A), confusion entre types de revenus (C), et malentendu fondamental sur les stratégies de fractionnement permises (D). L'explication fournie est claire, complète et pédagogique. La formulation est professionnelle et en français correct. Les critères évalués sont tous au-dessus des seuils d'approbation requis.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.75,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2899,
+            "output_tokens": 680
+          }
+        },
+        "timestamp": "2026-01-09T12:21:01.060481",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les situations suivantes concernant les règles d'attribution du revenu, laquelle représente une exception où ces règles NE S'APPLIQUENT PAS?",
+      "options": {
+        "A": "Lorsque le conjoint bénéficiaire utilise les fonds transférés pour investir dans des REER.",
+        "B": "Lorsqu'un prêt sans intérêt est consenti entre conjoints pour financer un bien locatif.",
+        "C": "Lorsque les conjoints vivent séparément en raison d'une rupture de mariage et répondent à des critères précis.",
+        "D": "Lorsqu'un conjoint transfère des biens à l'autre à leur juste valeur marchande sans documentation."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les règles d'attribution cessent de s'appliquer lorsque les conjoints vivent séparément en raison d'une rupture de mariage et répondent aux critères établis par la Loi de l'impôt sur le revenu. Cette exception reconnaît que la relation conjugale est effectivement terminée. Les autres situations présentées sont en fait des cas où les règles d'attribution s'appliquent, nécessitant des mesures spécifiques pour les éviter.",
+      "concept_tested": "Exceptions aux règles d'attribution du revenu",
+      "difficulty_notes": "Le candidat doit connaître les exceptions aux règles d'attribution, qui constituent une nuance importante pour la planification fiscale lors de séparations conjugales.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'un prêt sans intérêt échappe aux règles d'attribution, alors que c'est justement une situation où elles s'appliquent pleinement pour attribuer le revenu au prêteur."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'exception liée aux cotisations REER au nom du conjoint avec les transferts directs, alors que les règles d'attribution s'appliquent aux transferts non REER."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le transfert à la juste valeur marchande suffit, oubliant qu'il faut aussi un taux d'intérêt prescrit et une documentation appropriée pour éviter l'attribution."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:20:32.506383",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:20:52.952908",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et appropriée pour un examen de finance réglementaire canadienne. Elle évalue la compréhension des règles d'attribution du revenu selon la Loi de l'impôt sur le revenu, un sujet central en planification fiscale canadienne. La terminologie utilisée est correcte et alignée avec le régime fiscal canadien. La formulation en français est appropriée et professionnelle. La question utilise le format 'trouver l'exception' qui requiert une compréhension nuancée des règles et de leurs exceptions. Les distracteurs (A, B et D) représentent tous des situations où les règles d'attribution s'appliquent effectivement, ce qui oblige le candidat à distinguer entre les scénarios où les règles s'appliquent et où elles ne s'appliquent pas. La bonne réponse (C) est correcte : les règles d'attribution cessent effectivement de s'appliquer lorsque les conjoints vivent séparément en raison d'une rupture de mariage et répondent aux critères établis. L'explication fournit une justification claire et contextuelle. La question respecte le délai de réponse approprié (60-90 secondes) et ne contient pas de références problématiques au texte source. Les scores individuels sont tous supérieurs aux seuils d'approbation requis.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.8,
+          "clarity": 0.95,
+          "overall": 0.87,
+          "_token_usage": {
+            "input_tokens": 2772,
+            "output_tokens": 731
+          }
+        },
+        "timestamp": "2026-01-09T12:21:00.487387",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Robert, un contribuable à revenu élevé, souhaite prêter 200 000 $ à son épouse pour qu'elle investisse dans un portefeuille diversifié. Il veut éviter que les revenus de placement générés lui soient attribués. Quelle condition doit être respectée pour que les règles d'attribution ne s'appliquent pas à ce prêt?",
+      "options": {
+        "A": "Le prêt doit être documenté par écrit et porter intérêt au taux du marché en vigueur au moment de l'octroi du prêt, avec paiement des intérêts avant la fin de l'année.",
+        "B": "Les intérêts doivent être calculés au taux prescrit en vigueur ou plus et payés dans les 30 jours suivant la fin de chaque année durant laquelle le prêt est en cours.",
+        "C": "Le prêt doit être remboursable sur demande et les intérêts calculés au taux commercial raisonnable doivent être payés au moins une fois par année avant le 31 décembre.",
+        "D": "Les intérêts doivent être calculés au taux prescrit fixé au moment de l'octroi du prêt et payés mensuellement ou trimestriellement selon les termes du contrat de prêt."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Pour éviter l'attribution du revenu de placement lors d'un prêt entre conjoints, la Loi de l'impôt sur le revenu exige que le prêt porte intérêt au taux prescrit minimum en vigueur (fixé au moment de l'octroi) et que ces intérêts soient payés au plus tard le 30 janvier de l'année suivante. Si ces conditions sont respectées, le revenu généré sera imposé entre les mains du conjoint emprunteur. Le non-respect de cette échéance de 30 jours, même une seule année, entraînera l'attribution de tous les revenus futurs au conjoint prêteur.",
+      "concept_tested": "Prêt à taux prescrit et exception aux règles d'attribution",
+      "difficulty_notes": "Le candidat doit connaître les deux conditions cumulatives (taux prescrit ET paiement dans les 30 jours) pour bénéficier de l'exception aux règles d'attribution.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le taux prescrit spécifique aux règles d'attribution avec le taux du marché utilisé pour d'autres transactions entre personnes liées, et croire que la documentation écrite est la condition principale."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait correctement identifier le taux prescrit mais se tromper sur la fréquence de paiement requise, pensant qu'une fréquence régulière autre qu'annuelle satisfait aux exigences fiscales."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre les conditions d'un prêt commercial standard avec les exigences spécifiques du prêt à taux prescrit, et mal interpréter la date limite de paiement des intérêts."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:20:52.890438",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:20:52.952908",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est bien construite et répond globalement aux normes de qualité pour un examen de finance réglementaire canadienne.\n\n**Points forts:**\n- Le contenu est explicitement aligné avec les règles d'attribution de la Loi de l'impôt sur le revenu (régime de prêts entre conjoints)\n- La terminologie est appropriée et en français correct\n- Le scénario client (Robert et son épouse, montant de 200 000 $, portefeuille diversifié) est réaliste et professionnel\n- La question exige l'application et l'analyse plutôt que simplement repérer un mot-clé\n- Les distracteurs sont factuellement grondés dans des erreurs courantes: (A) confusion avec conditions de marché, (C) confusion avec remboursabilité sur demande, (D) confusion avec le timing du taux prescrit\n- L'explication est complète, claire et explique le critère de 30 janvier sans être circulaire\n- La difficulté est appropriée: nécessite 60-90 secondes, comprend plusieurs conditions intégrées (taux prescrit, délai de paiement, conséquences du non-respect)\n- Aucune référence au texte source dans la question, les options ou l'explication\n\n**Points mineurs à noter:**\n- Les options A et B sont légèrement différentes dans leur formulation (A: \"avant la fin de l'année\", B: \"dans les 30 jours suivant la fin de l'année\"), mais cette différence est précisément l'élément distinctif requis pour tester la connaissance du délai spécifique de 30 janvier\n- L'option B est très légèrement plus détaillée que les autres, mais cela reflète la complexité réelle de la règle plutôt qu'un défaut pédagogique\n- La mention du \"31 décembre\" en option C et du \"30 janvier\" implicite en option B crée une distinction claire et intentionnelle\n\n**Analyse des distracteurs:**\n- Option A: Erreur courante de penser que \"taux du marché\" suffit (confusion avec les arrangements avec tiers)\n- Option C: Erreur courante de penser que la flexibilité du délai de paiement est acceptable\n- Option D: Erreur courante de penser que le timing du paiement peut être flexible (mensuel/trimestriel)\n\nTous les distracteurs reflètent des malentendus réalistes et ne sont pas absurdes.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2964,
+            "output_tokens": 887
+          }
+        },
+        "timestamp": "2026-01-09T12:21:03.097752",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 3,
+  "timestamp": "2026-01-09T12:21:08.211451",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Guy Miller, 32 ans, d\u00e9tient un REER \u00e9quilibr\u00e9 et vient de recevoir un h\u00e9ritage de 120 000 $ qu'il souhaite investir pour la croissance \u00e0 long terme dans un compte non enregistr\u00e9. Son conseiller lui recommande un portefeuille de fonds plut\u00f4t que des titres individuels. Une fois la r\u00e9partition strat\u00e9gique des actifs (RSA) \u00e9tablie, contre quoi le rendement du portefeuille de Guy sera-t-il principalement mesur\u00e9?",
+      "options": {
+        "A": "Le rendement du REER \u00e9quilibr\u00e9 existant de Guy pour assurer la coh\u00e9rence entre ses comptes.",
+        "B": "Le rendement des fonds individuels s\u00e9lectionn\u00e9s par rapport \u00e0 leur indice sectoriel respectif.",
+        "C": "Le taux de rendement moyen des portefeuilles de croissance sur le march\u00e9 canadien.",
+        "D": "La RSA devient l'indice de r\u00e9f\u00e9rence contre lequel le rendement du portefeuille du client peut \u00eatre mesur\u00e9."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. La r\u00e9partition strat\u00e9gique des actifs (RSA) \u00e9tablie pour Guy devient automatiquement son indice de r\u00e9f\u00e9rence personnalis\u00e9. Cette RSA refl\u00e8te la combinaison optimale de cat\u00e9gories d'actifs (actions, obligations, etc.) selon son profil et ses objectifs de croissance \u00e0 long terme. Le rendement futur de son portefeuille sera donc compar\u00e9 \u00e0 cet indice de r\u00e9f\u00e9rence pour d\u00e9terminer si la gestion respecte la strat\u00e9gie \u00e9tablie et g\u00e9n\u00e8re de la valeur ajout\u00e9e.",
+      "concept_tested": "R\u00f4le de la r\u00e9partition strat\u00e9gique des actifs comme indice de r\u00e9f\u00e9rence",
+      "difficulty_notes": "N\u00e9cessite de comprendre que la RSA n'est pas seulement une allocation initiale, mais aussi un outil de mesure du rendement \u00e0 long terme.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'\u00e9valuation de la performance globale du portefeuille avec l'\u00e9valuation individuelle de chaque fonds, qui se mesure effectivement contre des indices sectoriels."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'on doit comparer les diff\u00e9rents comptes d'un m\u00eame client entre eux, alors que chaque compte a ses propres objectifs et indices de r\u00e9f\u00e9rence distincts."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire qu'on mesure la performance contre une moyenne de march\u00e9 g\u00e9n\u00e9rale plut\u00f4t que contre l'indice personnalis\u00e9 cr\u00e9\u00e9 par la RSA sp\u00e9cifique du client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:40:50.658578",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:41:13.890320",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la principale distinction entre la r\u00e9partition strat\u00e9gique des actifs (RSA) et la r\u00e9partition tactique des actifs (RTA)?",
+      "options": {
+        "A": "La RSA d\u00e9finit la distribution optimale \u00e0 long terme selon le profil du client, tandis que la RTA permet de s'\u00e9carter temporairement de cette r\u00e9partition pour profiter d'occasions de march\u00e9 \u00e0 court terme, dans des limites pr\u00e9d\u00e9finies.",
+        "B": "La RSA vise \u00e0 maximiser les rendements \u00e0 court terme par des ajustements fr\u00e9quents, tandis que la RTA \u00e9tablit une r\u00e9partition stable bas\u00e9e sur l'horizon de placement et la tol\u00e9rance au risque du client sur plusieurs ann\u00e9es.",
+        "C": "La RSA et la RTA sont deux termes interchangeables d\u00e9signant la m\u00eame approche de r\u00e9partition d'actifs, mais utilis\u00e9s par diff\u00e9rentes juridictions r\u00e9glementaires pour d\u00e9crire l'allocation optimale selon les objectifs du client.",
+        "D": "La RSA ajuste la distribution des actifs en fonction des conditions de march\u00e9 actuelles, tandis que la RTA maintient une allocation fixe bas\u00e9e sur le profil de risque du client \u00e0 long terme, sans possibilit\u00e9 de modification."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La r\u00e9partition strat\u00e9gique des actifs (RSA) constitue la base de la gestion de portefeuille en \u00e9tablissant l'allocation cible \u00e0 long terme align\u00e9e sur les objectifs, l'horizon de placement et la tol\u00e9rance au risque du client. La r\u00e9partition tactique des actifs (RTA) est une strat\u00e9gie compl\u00e9mentaire et facultative qui permet des ajustements temporaires \u00e0 cette allocation de base pour exploiter des opportunit\u00e9s de march\u00e9 \u00e0 court terme, tout en respectant des param\u00e8tres de d\u00e9viation pr\u00e9d\u00e9finis. Les distracteurs B et C inversent incorrectement les d\u00e9finitions des deux approches, tandis que D les pr\u00e9sente \u00e0 tort comme des concepts identiques.",
+      "concept_tested": "Distinction entre r\u00e9partition strat\u00e9gique et r\u00e9partition tactique des actifs",
+      "difficulty_notes": "Exige de diff\u00e9rencier l'horizon temporel et l'objectif de chaque approche, ainsi que le caract\u00e8re obligatoire vs facultatif.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat inverse les d\u00e9finitions de RSA et RTA, confondant la strat\u00e9gie \u00e0 long terme avec l'approche tactique \u00e0 court terme, ce qui est une erreur fr\u00e9quente chez ceux qui m\u00e9morisent mal les acronymes."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat attribue correctement les horizons temporels mais les associe aux mauvaises strat\u00e9gies, inversant le r\u00f4le de chaque approche dans la gestion de portefeuille."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat reconna\u00eet que les deux approches visent une allocation optimale mais ne comprend pas qu'il s'agit de strat\u00e9gies distinctes et compl\u00e9mentaires avec des horizons temporels diff\u00e9rents."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:40:52.875461",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:41:13.890320",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant les avantages de la r\u00e9partition des actifs, laquelle est INCORRECTE?",
+      "options": {
+        "A": "La r\u00e9partition des actifs am\u00e9liore le rendement ajust\u00e9 au risque en \u00e9liminant toute corr\u00e9lation entre les classes d'actifs.",
+        "B": "La r\u00e9partition des actifs permet d'\u00e9liminer compl\u00e8tement le risque syst\u00e9matique d'un portefeuille diversifi\u00e9.",
+        "C": "La r\u00e9partition des actifs est le seul facteur d\u00e9terminant la variabilit\u00e9 des rendements \u00e0 long terme d'un portefeuille.",
+        "D": "La r\u00e9partition des actifs garantit des rendements positifs en toutes circonstances de march\u00e9."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. L'affirmation est incorrecte car la r\u00e9partition des actifs, bien qu'elle explique environ 90 % de la variabilit\u00e9 des rendements d'un portefeuille, n'est pas le seul facteur d\u00e9terminant. D'autres facteurs comme la s\u00e9lection de titres individuels, le market timing (moment d'entr\u00e9e et de sortie), et les frais de gestion influencent \u00e9galement les rendements \u00e0 long terme. La r\u00e9partition strat\u00e9gique des actifs demeure toutefois le principal d\u00e9terminant de la performance globale et de la gestion du risque.",
+      "concept_tested": "Avantages et limites de la r\u00e9partition des actifs",
+      "difficulty_notes": "Question pi\u00e8ge testant la nuance entre \u00ab facteur principal \u00bb et \u00ab seul facteur \u00bb, ce qui requiert une lecture attentive du concept.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le risque non syst\u00e9matique (qui peut \u00eatre r\u00e9duit par la diversification) avec le risque syst\u00e9matique (qui ne peut \u00eatre \u00e9limin\u00e9 par la r\u00e9partition des actifs)."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que la diversification offre une protection absolue, alors qu'elle r\u00e9duit seulement la volatilit\u00e9 sans garantir des rendements positifs lors de crises g\u00e9n\u00e9ralis\u00e9es."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que la r\u00e9partition \u00e9limine totalement les corr\u00e9lations, alors qu'elle cherche plut\u00f4t \u00e0 exploiter des corr\u00e9lations faibles ou n\u00e9gatives pour optimiser le rapport risque-rendement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:40:49.389523",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:41:13.890320",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Caroline Dumont, CFA, g\u00e8re le portefeuille d'un client dont la RSA initiale \u00e9tait de 60% actions, 35% obligations et 5% liquidit\u00e9s. Apr\u00e8s une forte hausse des march\u00e9s boursiers, la composition actuelle est de 68% actions, 28% obligations et 4% liquidit\u00e9s. Quel processus Caroline doit-elle utiliser pour ramener le portefeuille \u00e0 sa combinaison cible, et quel en est l'objectif principal?",
+      "options": {
+        "A": "Le r\u00e9\u00e9quilibrage discr\u00e9tionnaire, qui vise \u00e0 prot\u00e9ger les gains r\u00e9alis\u00e9s sur les actions en r\u00e9duisant l'exposition aux actifs risqu\u00e9s du portefeuille.",
+        "B": "Le r\u00e9\u00e9quilibrage du portefeuille, qui vise \u00e0 maintenir la combinaison d'avoirs souhait\u00e9e conform\u00e9ment \u00e0 la RSA et aux objectifs de placement \u00e0 long terme du client.",
+        "C": "La r\u00e9vision de la RSA, qui consiste \u00e0 ajuster la politique de placement pour refl\u00e9ter la nouvelle tol\u00e9rance au risque du client suite \u00e0 l'appr\u00e9ciation du portefeuille.",
+        "D": "L'ajustement tactique d'actifs, qui permet de capitaliser sur les opportunit\u00e9s de march\u00e9 \u00e0 court terme tout en respectant les contraintes de la RSA du client."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le r\u00e9\u00e9quilibrage est le processus syst\u00e9matique qui consiste \u00e0 ramener le portefeuille \u00e0 sa r\u00e9partition strat\u00e9gique d'actifs (RSA) cible. Lorsque les fluctuations de march\u00e9 modifient les pond\u00e9rations (ici les actions sont pass\u00e9es de 60% \u00e0 68%), le gestionnaire doit vendre les actifs surpond\u00e9r\u00e9s et acheter les actifs sous-pond\u00e9r\u00e9s pour restaurer la composition initiale de 60/35/5. L'objectif principal est de maintenir le niveau de risque et le profil rendement-risque conformes aux objectifs \u00e0 long terme du client d\u00e9finis dans la RSA, et non de r\u00e9agir aux conditions de march\u00e9 \u00e0 court terme.",
+      "concept_tested": "R\u00e9\u00e9quilibrage du portefeuille et r\u00e9partition dynamique des actifs",
+      "difficulty_notes": "La question exige de distinguer le r\u00e9\u00e9quilibrage de la RTA et de comprendre que le r\u00e9\u00e9quilibrage maintient la strat\u00e9gie \u00e0 long terme plut\u00f4t que de chercher \u00e0 exploiter des occasions tactiques.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le r\u00e9\u00e9quilibrage (retour \u00e0 la RSA cible) avec l'allocation tactique qui vise \u00e0 s'\u00e9carter temporairement de la RSA pour profiter d'opportunit\u00e9s de march\u00e9"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'un changement de valeur du portefeuille justifie une modification de la RSA, alors que la RSA ne change que si les objectifs ou contraintes du client \u00e9voluent"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait se concentrer uniquement sur l'aspect de r\u00e9duction des actions sans comprendre que l'objectif principal est de maintenir la RSA cible, pas de prot\u00e9ger les gains"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:41:13.831206",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:41:13.890320",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:41:13.890320"
+}

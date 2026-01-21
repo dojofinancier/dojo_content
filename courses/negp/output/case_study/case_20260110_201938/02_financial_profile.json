@@ -1,0 +1,413 @@
+{
+  "case_id": "negp_cas_20260110_202011",
+  "generated_at": "2026-01-10T20:21:03.579743",
+  "model": "claude-sonnet-4-20250514",
+  "model_short": "Sonnet 4",
+  "persona_file": "C:\\Users\\User\\Desktop\\DF_Pro_Content\\courses\\negp\\output\\case_study\\case_20260110_201938\\01_persona.json",
+  "chapters": [
+    4,
+    5,
+    6
+  ],
+  "financial_profile": {
+    "investment_policy_statement": {
+      "return_requirements": {
+        "minimum": 0.04,
+        "maximum": 0.09,
+        "target": 0.065,
+        "rationale": "Objectif de rendement de 6.5% pour atteindre l'indépendance financière à 60 ans tout en préservant le capital pour l'achat immobilier à court terme"
+      },
+      "risk_profile": {
+        "max_annual_loss_tolerance": 0.15,
+        "risk_tolerance_description": "Modéré avec tendance conservatrice - tolérance aux fluctuations limitée en raison des objectifs à court terme",
+        "time_to_recover_tolerance": "12-18 mois maximum pour les pertes importantes"
+      },
+      "investment_horizons": [
+        {
+          "objective": "Achat maison",
+          "horizon_years": 1.5,
+          "priority": "Très élevée"
+        },
+        {
+          "objective": "Études de Léa",
+          "horizon_years": 14,
+          "priority": "Élevée"
+        },
+        {
+          "objective": "Retraite",
+          "horizon_years": 28,
+          "priority": "Élevée"
+        }
+      ],
+      "liquidity_needs": {
+        "emergency_fund_months": 6,
+        "upcoming_major_expenses": [
+          {
+            "description": "Mise de fonds maison",
+            "amount": 90000,
+            "timeline": "12-18 mois"
+          },
+          {
+            "description": "Frais de transaction immobilière",
+            "amount": 15000,
+            "timeline": "12-18 mois"
+          }
+        ]
+      },
+      "tax_situation": {
+        "marginal_rate_employment": 0.4297,
+        "marginal_rate_interest": 0.4297,
+        "marginal_rate_dividends_canadian": 0.3186,
+        "marginal_rate_dividends_foreign": 0.4297,
+        "marginal_rate_capital_gains": 0.2148
+      }
+    },
+    "portfolio": {
+      "total_investable_assets": 148500,
+      "accounts": [
+        {
+          "type": "REER - Émilie",
+          "owner": "Émilie",
+          "balance": 28000,
+          "contribution_room": 12500,
+          "holdings": [
+            {
+              "name": "Fonds équilibré canadien Croissance",
+              "category": "Fonds équilibré",
+              "value": 18500,
+              "percentage": 0.66
+            },
+            {
+              "name": "FNB obligations gouvernementales",
+              "category": "Revenu fixe",
+              "value": 9500,
+              "percentage": 0.34
+            }
+          ]
+        },
+        {
+          "type": "REER - Marc-Antoine",
+          "owner": "Marc-Antoine",
+          "balance": 35000,
+          "contribution_room": 8200,
+          "holdings": [
+            {
+              "name": "Fonds d'actions canadiennes Stabilité",
+              "category": "Actions canadiennes",
+              "value": 21000,
+              "percentage": 0.6
+            },
+            {
+              "name": "CPG 3 ans",
+              "category": "Revenu fixe",
+              "value": 14000,
+              "percentage": 0.4
+            }
+          ]
+        },
+        {
+          "type": "CELI - Émilie",
+          "owner": "Émilie",
+          "balance": 42000,
+          "contribution_room": 16500,
+          "holdings": [
+            {
+              "name": "FNB S&P 500",
+              "category": "Actions américaines",
+              "value": 15000,
+              "percentage": 0.36
+            },
+            {
+              "name": "Fonds d'actions canadiennes Dividendes",
+              "category": "Actions canadiennes",
+              "value": 18500,
+              "percentage": 0.44
+            },
+            {
+              "name": "Compte épargne à taux élevé",
+              "category": "Liquidités",
+              "value": 8500,
+              "percentage": 0.2
+            }
+          ]
+        },
+        {
+          "type": "CELI - Marc-Antoine",
+          "owner": "Marc-Antoine",
+          "balance": 25000,
+          "contribution_room": 23000,
+          "holdings": [
+            {
+              "name": "Fonds équilibré prudent",
+              "category": "Fonds équilibré",
+              "value": 25000,
+              "percentage": 1.0
+            }
+          ]
+        },
+        {
+          "type": "REEE - Léa",
+          "owner": "Conjoint",
+          "balance": 8500,
+          "contribution_room": 34000,
+          "holdings": [
+            {
+              "name": "Fonds de croissance long terme",
+              "category": "Fonds équilibré croissance",
+              "value": 8500,
+              "percentage": 1.0
+            }
+          ]
+        },
+        {
+          "type": "Compte épargne - Héritage",
+          "owner": "Conjoint",
+          "balance": 10000,
+          "contribution_room": 0,
+          "holdings": [
+            {
+              "name": "Compte épargne Desjardins",
+              "category": "Liquidités",
+              "value": 10000,
+              "percentage": 1.0
+            }
+          ]
+        }
+      ],
+      "strategic_allocation": {
+        "cash": 0.125,
+        "fixed_income": 0.225,
+        "canadian_equity": 0.4,
+        "us_equity": 0.15,
+        "international_equity": 0.075,
+        "alternatives": 0.025
+      },
+      "tactical_allocation": {
+        "cash": 0.165,
+        "fixed_income": 0.195,
+        "canadian_equity": 0.415,
+        "us_equity": 0.145,
+        "international_equity": 0.055,
+        "alternatives": 0.025
+      }
+    },
+    "fund_performance_data": [
+      {
+        "fund_name": "Fonds équilibré canadien Croissance",
+        "benchmark": "Indice composite 60/40",
+        "return_1y": 0.078,
+        "return_3y": 0.065,
+        "return_5y": 0.072,
+        "std_dev_3y": 0.124,
+        "beta_3y": 0.82,
+        "r_squared": 0.89
+      },
+      {
+        "fund_name": "Fonds d'actions canadiennes Stabilité",
+        "benchmark": "S&P/TSX Composite",
+        "return_1y": 0.062,
+        "return_3y": 0.058,
+        "return_5y": 0.071,
+        "std_dev_3y": 0.168,
+        "beta_3y": 0.91,
+        "r_squared": 0.93
+      },
+      {
+        "fund_name": "FNB S&P 500",
+        "benchmark": "S&P 500 (CAD)",
+        "return_1y": 0.145,
+        "return_3y": 0.089,
+        "return_5y": 0.112,
+        "std_dev_3y": 0.198,
+        "beta_3y": 1.02,
+        "r_squared": 0.97
+      },
+      {
+        "fund_name": "Fonds d'actions canadiennes Dividendes",
+        "benchmark": "S&P/TSX Dividend Index",
+        "return_1y": 0.034,
+        "return_3y": 0.052,
+        "return_5y": 0.067,
+        "std_dev_3y": 0.142,
+        "beta_3y": 0.76,
+        "r_squared": 0.87
+      },
+      {
+        "fund_name": "Fonds équilibré prudent",
+        "benchmark": "Indice composite 30/70",
+        "return_1y": 0.045,
+        "return_3y": 0.041,
+        "return_5y": 0.048,
+        "std_dev_3y": 0.085,
+        "beta_3y": 0.54,
+        "r_squared": 0.84
+      }
+    ],
+    "contribution_history": [
+      {
+        "date": "2023-01-01",
+        "portfolio_value_before": 125000,
+        "contribution": 18000,
+        "portfolio_value_after": 143500
+      },
+      {
+        "date": "2023-07-01",
+        "portfolio_value_before": 138500,
+        "contribution": 45000,
+        "portfolio_value_after": 183200
+      },
+      {
+        "date": "2024-01-01",
+        "portfolio_value_before": 176800,
+        "contribution": 15000,
+        "portfolio_value_after": 192150
+      }
+    ],
+    "other_assets": {
+      "real_estate": [],
+      "business_interests": [
+        {
+          "name": "Options d'achat Ubisoft",
+          "ownership_percentage": 1.0,
+          "estimated_value": 15000,
+          "type": "Options d'actions employé"
+        }
+      ],
+      "other": [
+        {
+          "description": "Véhicules (Honda Civic 2020, Toyota Corolla 2019)",
+          "value": 35000
+        },
+        {
+          "description": "Biens personnels et mobilier",
+          "value": 25000
+        }
+      ]
+    },
+    "liabilities": [
+      {
+        "type": "Prêt étudiant - Marc-Antoine",
+        "balance": 12000,
+        "interest_rate": 0.035,
+        "payment": 185,
+        "remaining_term": "5.5 ans"
+      },
+      {
+        "type": "Carte de crédit conjointe",
+        "balance": 2800,
+        "interest_rate": 0.1999,
+        "payment": 150,
+        "remaining_term": "Variable"
+      }
+    ],
+    "net_worth_summary": {
+      "total_assets": 223500,
+      "total_liabilities": 14800,
+      "net_worth": 208700
+    },
+    "advisor_recommendations": [
+      {
+        "topic": "Optimisation de l'utilisation de l'héritage pour l'achat immobilier",
+        "recommendation": "Utiliser 35 000$ de l'héritage pour augmenter la mise de fonds et conserver 10 000$ comme fonds d'urgence supplémentaire. Considérer l'utilisation du RAP pour les REER existants.",
+        "rationale": "Réduira les coûts hypothécaires et éliminera le besoin d'assurance prêt hypothécaire tout en maintenant une réserve de liquidité",
+        "related_chapters": [
+          4,
+          5
+        ],
+        "priority": "Très élevée"
+      },
+      {
+        "topic": "Rééquilibrage du portefeuille selon les objectifs à court terme",
+        "recommendation": "Augmenter la portion en liquidités et titres à revenu fixe à court terme pour sécuriser les fonds nécessaires à l'achat immobilier",
+        "rationale": "Réduire le risque de volatilité sur les fonds nécessaires dans les 18 prochains mois",
+        "related_chapters": [
+          4
+        ],
+        "priority": "Élevée"
+      },
+      {
+        "topic": "Optimisation des cotisations REEE et planification fiscale",
+        "recommendation": "Augmenter les cotisations REEE à 2 500$/an pour maximiser la SCEE et établir un plan de cotisations REER/CELI équilibré",
+        "rationale": "Maximiser les subventions gouvernementales et optimiser l'efficacité fiscale des épargnes",
+        "related_chapters": [
+          4
+        ],
+        "priority": "Modérée"
+      },
+      {
+        "topic": "Protection juridique et planification matrimoniale",
+        "recommendation": "Réviser la désignation des bénéficiaires et considérer un contrat de mariage pour protéger les futurs actifs immobiliers",
+        "rationale": "Assurer une protection adéquate des biens familiaux selon le régime matrimonial québécois",
+        "related_chapters": [
+          6
+        ],
+        "priority": "Modérée"
+      }
+    ],
+    "client_discussion_points": [
+      {
+        "topic": "Stratégie optimale pour l'héritage de 45 000$",
+        "client_question": "Devrions-nous utiliser tout l'héritage pour la mise de fonds ou en investir une partie pour la retraite? Quels sont les avantages et inconvénients du RAP?",
+        "related_chapters": [
+          4,
+          5
+        ]
+      },
+      {
+        "topic": "Timing d'achat immobilier et capacité d'emprunt",
+        "client_question": "Avec nos revenus actuels, quel montant hypothécaire pouvons-nous obtenir? Vaut-il mieux attendre une correction du marché ou acheter maintenant?",
+        "related_chapters": [
+          5
+        ]
+      },
+      {
+        "topic": "Protection en cas de séparation et planification familiale",
+        "client_question": "Quelles sont nos obligations sous le régime matrimonial québécois? Comment protéger nos biens si nous achetons une maison avant d'avoir des enfants supplémentaires?",
+        "related_chapters": [
+          6
+        ]
+      }
+    ],
+    "calculation_data": {
+      "description": "Données supplémentaires pour permettre des calculs dans les MCQ",
+      "risk_free_rate": 0.042,
+      "market_return": 0.085,
+      "specific_fund_data": {
+        "correlation_matrix": {
+          "cdn_equity_us_equity": 0.72,
+          "cdn_equity_bonds": -0.15,
+          "us_equity_bonds": -0.22
+        },
+        "expense_ratios": {
+          "fonds_equilibre_croissance": 0.0185,
+          "fnb_obligations": 0.0095,
+          "fnb_sp500": 0.0125,
+          "fonds_dividendes": 0.0165
+        }
+      }
+    }
+  },
+  "validation": {
+    "passed": false,
+    "issues": [
+      "Account 'REER - Émilie' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'REER - Marc-Antoine' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'CELI - Émilie' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'CELI - Marc-Antoine' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'REEE - Léa' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'Compte épargne - Héritage' holdings percentages sum to 1.0%, should be ~100%"
+    ]
+  },
+  "cost": {
+    "model": "claude-sonnet-4-20250514",
+    "input": "$0.0329",
+    "output": "$0.0574",
+    "embeddings": "$0.0000",
+    "total": "$0.0903"
+  },
+  "usage": {
+    "input_tokens": 10974,
+    "output_tokens": 3826,
+    "embedding_tokens": 0
+  }
+}

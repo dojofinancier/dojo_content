@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les affirmations suivantes concernant la planification de la retraite au Canada, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les régimes de pension agréés collectifs (RPAC) sont accessibles à tous les travailleurs canadiens",
+        "B": "La majorité des Canadiens à l'aube de la retraite bénéficient d'un régime de retraite d'employeur",
+        "C": "Le taux de cotisation au Régime de pensions du Canada couvre les besoins de retraite de base",
+        "D": "La plupart des travailleurs canadiens maximisent annuellement leurs droits de cotisation REER"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Cette affirmation est incorrecte car elle contredit la réalité statistique: environ la moitié des Canadiens approchant la retraite n'ont pas accès à un régime de retraite d'employeur. Cette situation révèle une lacune importante dans la préparation à la retraite au Canada. De plus, seulement un tiers des contribuables cotisent à un REER chaque année, ce qui aggrave le déficit d'épargne-retraite pour une proportion significative de la population.",
+      "concept_tested": "État de préparation à la retraite des Canadiens",
+      "difficulty_notes": "Question piège testant la connaissance des statistiques réelles sur la préparation à la retraite versus les perceptions communes.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre l'intention législative des RPAC (élargir l'accès aux régimes de retraite) avec leur disponibilité réelle, qui reste limitée selon les provinces et les employeurs participants"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire que le RPC, étant un régime public obligatoire, suffit pour la retraite, alors qu'il ne remplace qu'environ 25% du revenu moyen et nécessite une épargne complémentaire"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait surestimer l'utilisation des REER en raison de leur omniprésence dans le discours financier, ignorant que seulement un tiers des contribuables y cotisent effectivement chaque année"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:27:54.265454",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:27:57.191340",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente plusieurs problèmes qui compromettent sa qualité pour un examen de finance réglementaire canadienne:\n\n1. **Alignement du contenu (0.75):** La question aborde des concepts pertinents (RPAC, RPC, REER, régimes de retraite), mais manque de lien explicite avec des contenus réglementaires spécifiques. La planification de la retraite est un domaine large; la question mériterait plus de contexte pour une évaluation réglementaire précise.\n\n2. **Calibration de la difficulté (0.65):** La question repose principalement sur des connaissances factuelles/statistiques plutôt que sur l'application ou l'analyse. Elle ne nécessite pas de raisonnement en plusieurs étapes ou d'interprétation complexe. Un candidat bien préparé peut identifier la réponse par élimination, mais cela reste relativement direct. Le format \"trouver l'incorrect\" aide, mais la difficulté reste modérée.\n\n3. **Ciblage des compétences cognitives (0.60):** La question teste principalement la mémorisation de statistiques et de faits (ordre de grandeur des taux de participation) plutôt que l'application, l'analyse ou le raisonnement critique. Les candidats doivent connaître les données statistiques précises sur les régimes de retraite au Canada, ce qui relève davantage de la connaissance que de la compétence professionnelle.\n\n4. **Qualité des distracteurs (0.55):** Les options A et C sont formulées comme des déclarations générales mais ne sont pas suffisamment ancrées dans des erreurs courantes de candidats. L'option D (\"maximisent annuellement\") utilise un absolu qui la rend trop facilement repérable comme fausse. Les distracteurs manquent de crédibilité et de rapport avec les erreurs réalistes commises par les candidats.\n\n5. **Précision numérique et computationnelle (0.85):** Pas d'éléments numériques critiques, mais l'explication fournie cite des statistiques précises (moitié des Canadiens, un tiers des contribuables). Ces données doivent être vérifiées contre les sources officielles, mais elles sont présentées de façon claire.\n\n6. **Réalisme du scénario (0.70):** La question aborde des enjeux réalistes de planification de la retraite au Canada. Cependant, pour un examen de finance réglementaire, il faudrait davantage de contexte professionnel (par exemple, un conseiller évaluant les options pour un client) plutôt que des affirmations générales sur l'ensemble de la population.\n\n7. **Détection des anti-modèles (0.65):** L'option B est notablement plus longue et détaillée que les autres, ce qui pourrait créer une indication visuelle vers la bonne réponse. Le format \"trouver l'incorrect\" est approprié, mais la différence de longueur entre B et les autres options est problématique.\n\n8. **Qualité de l'explication (0.70):** L'explication confirme que B est incorrect et fournit un contexte statistique supplémentaire. Cependant, elle n'explique pas pourquoi les options A, C et D sont correctes (ou du moins défendables). Cette omission rend l'apprentissage incomplet. L'explication manque aussi de référence aux sources de ces statistiques.\n\n9. **Clarté (0.75):** La question est formulée clairement en français correct. Cependant, le format \"laquelle est INCORRECTE\" en majuscules pourrait être mieux intégré. Les options sont lisibles et compréhensibles.\n\n**Problèmes critiques:**\n- Les distracteurs ne reflètent pas des erreurs cognitives réalistes des candidats\n- La question teste surtout la mémorisation statistique plutôt que des compétences réglementaires ou appliquées\n- L'option B est plus longue, ce qui crée un biais de réponse\n- Manque de fondement réglementaire explicite pour un examen de finance réglementaire",
+        "scores": {
+          "content_alignment": 0.75,
+          "difficulty_calibration": 0.65,
+          "cognitive_skill": 0.6,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 0.85,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.65,
+          "explanation_quality": 0.7,
+          "clarity": 0.75,
+          "overall": 0.68,
+          "_token_usage": {
+            "input_tokens": 2762,
+            "output_tokens": 1855
+          }
+        },
+        "timestamp": "2026-01-09T12:28:14.949270",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:28:14.949270",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

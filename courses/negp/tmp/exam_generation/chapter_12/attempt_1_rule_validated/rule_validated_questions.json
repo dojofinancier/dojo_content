@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre, \u00e2g\u00e9 de 70 ans, et Ruth, \u00e2g\u00e9e de 65 ans, planifient leur retraite avec leur conseiller. Pierre a travaill\u00e9 comme expert-conseil ind\u00e9pendant pendant toute sa carri\u00e8re, tandis que Ruth a travaill\u00e9 avec lui. Le conseiller leur explique le fonctionnement du financement du RPC/RRQ. Quelle affirmation d\u00e9crit correctement le mode de financement actuel de ces r\u00e9gimes?",
+      "options": {
+        "A": "Les r\u00e9gimes sont financ\u00e9s par r\u00e9partition provisionn\u00e9e o\u00f9 les cotisations couvrent les prestations imm\u00e9diates, mais une r\u00e9serve de trois ans est maintenue pour assurer la stabilit\u00e9 en cas de ralentissement \u00e9conomique.",
+        "B": "Les r\u00e9gimes combinent r\u00e9partition et capitalisation partielle, o\u00f9 une portion des cotisations paie les prestations courantes tandis que l'autre portion est investie pour constituer un fonds de r\u00e9serve.",
+        "C": "Les r\u00e9gimes fonctionnent en mode de r\u00e9partition o\u00f9 les cotisations des travailleurs actuels servent directement \u00e0 payer les prestations des retrait\u00e9s actuels, sans accumulation de r\u00e9serves importantes.",
+        "D": "Les r\u00e9gimes sont en mode de financement complet o\u00f9 les cotisations vers\u00e9es par une g\u00e9n\u00e9ration de travailleurs, combin\u00e9es au rendement des fonds investis, servent \u00e0 payer toutes leurs propres prestations de retraite."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Depuis la r\u00e9forme des ann\u00e9es 1990, le RPC et le RRQ fonctionnent en mode de financement complet (r\u00e9gime permanent). Dans ce mode, les cotisations vers\u00e9es par une g\u00e9n\u00e9ration, combin\u00e9es aux rendements des investissements r\u00e9alis\u00e9s par les caisses (OCIRPC et Caisse de d\u00e9p\u00f4t), servent \u00e0 payer les prestations futures de cette m\u00eame g\u00e9n\u00e9ration. Ce mode diff\u00e8re du syst\u00e8me initial de r\u00e9partition o\u00f9 les cotisations des travailleurs actuels payaient directement les prestations des retrait\u00e9s actuels.",
+      "concept_tested": "Mode de financement du RPC/RRQ - passage du mode r\u00e9partition au financement complet",
+      "difficulty_notes": "La distinction entre le mode de r\u00e9partition historique et le financement complet actuel peut \u00eatre confondue. Le candidat doit comprendre que le changement visait l'\u00e9quit\u00e9 interg\u00e9n\u00e9rationnelle.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire que le RPC/RRQ fonctionne encore selon le mode original de r\u00e9partition, ne connaissant pas la r\u00e9forme majeure des ann\u00e9es 1990 qui a transform\u00e9 le mode de financement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que le syst\u00e8me actuel est hybride ou en transition, confondant la p\u00e9riode de r\u00e9forme avec le mode de financement permanent \u00e9tabli depuis les ann\u00e9es 2000."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le RPC/RRQ avec d'autres r\u00e9gimes publics qui utilisent une r\u00e9partition avec coussin de s\u00e9curit\u00e9, ou mal interpr\u00e9ter l'existence du fonds comme simple r\u00e9serve d'urgence."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:26:03.925959",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:26:25.509368",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller en gestion de patrimoine explique \u00e0 un nouveau client les sources de financement du R\u00e9gime de pensions du Canada. Parmi les affirmations suivantes concernant le financement du RPC, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Le RPC est financ\u00e9 en partie \u00e0 m\u00eame les recettes fiscales g\u00e9n\u00e9rales du gouvernement f\u00e9d\u00e9ral.",
+        "B": "Le R\u00e9gime de pensions du Canada est administr\u00e9 conjointement par les provinces participantes.",
+        "C": "Les employeurs contribuent une part \u00e9gale \u00e0 celle des employ\u00e9s, soit 5,95% du salaire total.",
+        "D": "Les cotisations au RPC sont investies exclusivement dans des obligations du gouvernement f\u00e9d\u00e9ral."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le RPC est un r\u00e9gime contributif autonome financ\u00e9 exclusivement par les cotisations obligatoires des employ\u00e9s, des employeurs et des travailleurs ind\u00e9pendants, ainsi que par les rendements des investissements r\u00e9alis\u00e9s par l'Office d'investissement du RPC. Contrairement \u00e0 certains programmes sociaux, le RPC n'est jamais financ\u00e9 par les recettes fiscales g\u00e9n\u00e9rales du gouvernement f\u00e9d\u00e9ral. Cette structure de financement garantit la viabilit\u00e9 \u00e0 long terme du r\u00e9gime et son ind\u00e9pendance vis-\u00e0-vis du budget gouvernemental.",
+      "concept_tested": "Sources de financement du RPC - r\u00e9gime contributif",
+      "difficulty_notes": "Cette question teste la capacit\u00e9 \u00e0 identifier l'erreur parmi des affirmations qui peuvent sembler plausibles. La confusion vient du fait que d'autres programmes gouvernementaux utilisent les recettes fiscales.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le RPC avec l'ancien mod\u00e8le de financement (pr\u00e9-1997) o\u00f9 les fonds \u00e9taient pr\u00eat\u00e9s aux provinces, ou croire que les fonds publics doivent \u00eatre investis uniquement dans des titres gouvernementaux pour des raisons de s\u00e9curit\u00e9."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le taux est correct (5,95% en 2024), mais un candidat pourrait oublier que ce taux s'applique seulement au salaire ouvrant droit \u00e0 pension (entre le minimum et le maximum), et non au salaire total, cr\u00e9ant ainsi une affirmation techniquement inexacte."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait savoir que les provinces ont un r\u00f4le dans les modifications du RPC (consentement d'au moins 2/3 des provinces repr\u00e9sentant 2/3 de la population), mais confondre gouvernance/modifications avec administration quotidienne qui rel\u00e8ve du f\u00e9d\u00e9ral."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:26:04.314808",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:26:25.509368",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Une conseill\u00e8re rencontre un couple qui r\u00e9side en Ontario et souhaite comprendre la gouvernance des r\u00e9gimes de retraite d'\u00c9tat. L'un des conjoints travaillera bient\u00f4t au Qu\u00e9bec. Quelle affirmation distingue correctement la gestion du RPC de celle du RRQ?",
+      "options": {
+        "A": "Les prestations du RPC sont ajust\u00e9es annuellement selon l'IPC canadien, tandis que les prestations du RRQ suivent l'inflation qu\u00e9b\u00e9coise mesur\u00e9e par l'Institut de la statistique du Qu\u00e9bec.",
+        "B": "Le taux de cotisation du RPC est d\u00e9termin\u00e9 par accord f\u00e9d\u00e9ral-provincial, alors que le taux du RRQ est fix\u00e9 unilat\u00e9ralement par l'Assembl\u00e9e nationale du Qu\u00e9bec chaque ann\u00e9e.",
+        "C": "L'Office d'investissement du RPC investit les fonds exc\u00e9dentaires du RPC de fa\u00e7on ind\u00e9pendante, tandis que les fonds exc\u00e9dentaires du RRQ sont d\u00e9pos\u00e9s aupr\u00e8s de la Caisse de d\u00e9p\u00f4t et placement du Qu\u00e9bec.",
+        "D": "Le RPC est administr\u00e9 conjointement par le gouvernement f\u00e9d\u00e9ral et les provinces participantes, tandis que le RRQ est g\u00e9r\u00e9 exclusivement par Retraite Qu\u00e9bec sans participation f\u00e9d\u00e9rale."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La distinction fondamentale entre le RPC et le RRQ r\u00e9side dans la gestion de leurs fonds exc\u00e9dentaires : l'Office d'investissement du RPC (OIRPC) investit de mani\u00e8re ind\u00e9pendante les surplus du RPC selon un mandat de maximisation du rendement, tandis que les exc\u00e9dents du RRQ sont confi\u00e9s \u00e0 la Caisse de d\u00e9p\u00f4t et placement du Qu\u00e9bec, qui g\u00e8re un portefeuille plus large incluant d'autres mandats publics qu\u00e9b\u00e9cois. Cette structure distincte refl\u00e8te l'autonomie du Qu\u00e9bec en mati\u00e8re de r\u00e9gime de retraite tout en maintenant la coordination des prestations et des cotisations entre les deux r\u00e9gimes.",
+      "concept_tested": "Distinction entre la gouvernance du RPC et du RRQ",
+      "difficulty_notes": "Le candidat doit diff\u00e9rencier les structures administratives distinctes malgr\u00e9 la coordination \u00e9troite des deux r\u00e9gimes et la transf\u00e9rabilit\u00e9 des cotisations entre provinces.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la gouvernance administrative (qui implique effectivement une coordination f\u00e9d\u00e9rale-provinciale) avec la gestion des investissements, qui est le v\u00e9ritable point de distinction entre les deux r\u00e9gimes."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Les deux r\u00e9gimes ajustent effectivement leurs prestations selon l'inflation, mais cette similarit\u00e9 n'est pas un \u00e9l\u00e9ment distinctif de leur gouvernance respective, contrairement \u00e0 la gestion de leurs fonds exc\u00e9dentaires."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Bien que le Qu\u00e9bec ait une autonomie l\u00e9gislative pour le RRQ, les taux des deux r\u00e9gimes sont en r\u00e9alit\u00e9 \u00e9troitement coordonn\u00e9s et similaires, ce qui ne constitue pas la principale distinction en mati\u00e8re de gouvernance."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:26:03.941526",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:26:25.509368",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Quelle affirmation distingue le mieux le mode de financement actuel du RPC/RRQ par rapport au mode de financement original instaur\u00e9 en 1966?",
+      "options": {
+        "A": "Le mode actuel de capitalisation int\u00e9grale exige que les prestations vers\u00e9es correspondent exactement aux cotisations accumul\u00e9es sans rendement d'investissement, alors que le mode original permettait de verser des prestations sup\u00e9rieures aux cotisations gr\u00e2ce \u00e0 un syst\u00e8me de solidarit\u00e9 interg\u00e9n\u00e9rationnelle.",
+        "B": "Le mode actuel de financement mixte permet au gouvernement f\u00e9d\u00e9ral de compl\u00e9ter les cotisations insuffisantes par des transferts budg\u00e9taires en cas de d\u00e9ficit, alors que le mode original de 1966 reposait uniquement sur les cotisations des employeurs sans contribution gouvernementale directe au fonds.",
+        "C": "Le mode actuel de financement complet (r\u00e9gime permanent) fait en sorte que les cotisations d'une g\u00e9n\u00e9ration de travailleurs, combin\u00e9es aux rendements des investissements, financent leurs propres prestations futures, alors que le mode original de r\u00e9partition redistribuait imm\u00e9diatement les cotisations des travailleurs actifs aux retrait\u00e9s de l'\u00e9poque.",
+        "D": "Le mode actuel de pr\u00e9financement oblige les employeurs \u00e0 cotiser davantage que les employ\u00e9s pour cr\u00e9er une r\u00e9serve actuarielle, alors que le mode original de 1966 imposait des cotisations \u00e9gales entre employeurs et employ\u00e9s qui \u00e9taient vers\u00e9es directement aux b\u00e9n\u00e9ficiaires sans accumulation de capital."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La r\u00e9forme des ann\u00e9es 1990 a transform\u00e9 le RPC/RRQ d'un r\u00e9gime par r\u00e9partition (o\u00f9 les cotisations des travailleurs actifs financent imm\u00e9diatement les prestations des retrait\u00e9s) vers un r\u00e9gime de financement complet ou capitalisation. Dans ce nouveau mode, chaque g\u00e9n\u00e9ration accumule ses cotisations et b\u00e9n\u00e9ficie des rendements d'investissement pour financer ses propres prestations futures. Cette transition visait \u00e0 assurer la viabilit\u00e9 \u00e0 long terme du r\u00e9gime face au vieillissement d\u00e9mographique.",
+      "concept_tested": "Distinction entre le financement par r\u00e9partition et le financement complet (r\u00e9gime permanent) du RPC/RRQ",
+      "difficulty_notes": "La question exige de comprendre la distinction fondamentale entre deux modes de financement et les implications de la r\u00e9forme, pas simplement de reconna\u00eetre les termes.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le RPC/RRQ avec d'autres programmes gouvernementaux qui re\u00e7oivent des transferts budg\u00e9taires, ou croire que la r\u00e9forme a introduit une garantie gouvernementale explicite."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait comprendre partiellement le concept de capitalisation mais n\u00e9gliger le r\u00f4le crucial des rendements d'investissement dans le financement actuel, pensant que seules les cotisations directes comptent."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait croire que la r\u00e9forme a modifi\u00e9 la structure de partage des cotisations entre employeurs et employ\u00e9s plut\u00f4t que le m\u00e9canisme fondamental de financement des prestations futures."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:26:25.446929",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:26:25.509368",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:26:25.509368"
+}

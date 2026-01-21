@@ -1,0 +1,233 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marc Lewis, 63 ans, craint de décéder avant son conjoint Carl dont la famille a des antécédents de longévité. Marc souhaite s'assurer que Carl continuera à recevoir un revenu même après son décès. Quel type de rente répondrait le mieux à cette préoccupation?",
+      "options": {
+        "A": "Une rente viagère simple, qui garantit des versements réguliers tant que Marc est vivant et maximise son revenu personnel.",
+        "B": "Une rente certaine de 20 ans, qui verse des prestations pendant une période garantie même si Marc décède prématurément.",
+        "C": "Une rente réversible, qui continue de verser des prestations au conjoint survivant après le décès du rentier principal.",
+        "D": "Une rente différée avec bénéficiaire désigné, qui permet à Carl de recevoir le capital restant au décès de Marc."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La rente réversible (aussi appelée rente de survie ou rente conjointe) est spécifiquement conçue pour protéger le conjoint survivant en continuant de verser des prestations après le décès du rentier principal. Dans ce cas, Carl continuerait à recevoir un revenu après le décès de Marc, généralement à 50%, 60% ou 100% du montant initial selon l'option choisie. C'est la solution idéale lorsqu'un rentier souhaite assurer la sécurité financière à long terme de son conjoint, particulièrement pertinent ici étant donné les antécédents de longévité dans la famille de Carl.",
+      "concept_tested": "Types de rentes - rente réversible",
+      "difficulty_notes": "Le candidat doit distinguer entre plusieurs types de rentes (viagère, certaine, réversible) et identifier celle qui répond au besoin de protection du conjoint survivant.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la rente viagère simple avec la rente réversible, pensant que toute rente viagère protège automatiquement le conjoint survivant."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'une période garantie résout le problème, sans réaliser que cette protection est limitée dans le temps et ne couvre pas toute la vie de Carl."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre la désignation de bénéficiaire (qui verse un capital au décès) avec une rente réversible (qui continue les versements périodiques)."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:29:33.053893",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:29:33.131930",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et répond bien aux normes d'examen de finance réglementaire canadienne.\n\n**Points forts:**\n\n1. **Alignement du contenu (0.9):** La question couvre clairement les types de rentes, concept fondamental en planification financière au Canada. La terminologie est précise (rente viagère simple, rente certaine, rente réversible, rente différée). Aucun contenu hors du champ d'application détecté. Le français est correct et professionnel.\n\n2. **Calibration de la difficulté (0.85):** La question nécessite une application et une analyse à plusieurs étapes. Elle ne peut pas être résolue en repérant simplement un mot-clé. Le candidat doit analyser: (1) la préoccupation principale de Marc (assurer un revenu pour Carl après son décès), (2) les antécédents de longévité (suggérant une longue espérance de vie pour Carl), (3) quel type de rente répond à ces critères. Elle est réaliste en termes de pression temporelle (60-90 secondes). Les contraintes multiples (âge, conjoint, longévité familiale) ajoutent de la complexité.\n\n3. **Compétences cognitives (0.85):** La question teste l'application et l'analyse. Elle demande au candidat d'éliminer les options qui ne répondent pas aux besoins spécifiques. Elle force un raisonnement complet et ne peut être devinée sans comprendre le fonctionnement de chaque type de rente. Elle va au-delà de la simple mémorisation.\n\n4. **Qualité des distracteurs (0.8):** \n   - Option A (rente viagère simple): Correcte dans un contexte, mais répond au mauvais objectif - maximise le revenu de Marc, pas la protection de Carl après décès. Erreur courante.\n   - Option B (rente certaine): Correcte comme concept et pertinente (versements garantis après décès), mais inappropriée car elle cesse après 20 ans, ne protégeant pas Carl à long terme étant donné les antécédents de longévité. Erreur plausible basée sur une mauvaise application.\n   - Option D (rente différée): Concept approprié mais ne garantit pas un revenu continu pour Carl, seulement le capital restant. Distrait ceux qui confondent capital et revenu.\n   Les distracteurs sont tous factuellement corrects dans d'autres contextes et reflètent des erreurs courantes.\n\n5. **Précision numérique (1.0):** Aucun calcul n'est requis. Les hypothèses implicites (antécédents de longévité = besoin de revenu à long terme) sont claires dans le contexte. Pas d'ambiguïtés numériques.\n\n6. **Réalisme du scénario (0.9):** Le profil client est réaliste: homme de 63 ans, conjoint potentiellement bénéficiaire, famille avec antécédents de longévité. La préoccupation (prémortalité relative) est authentique et professionnelle. Les informations fournies sont pertinentes et cohérentes avec la planification réelle. Pas de situations impossibles.\n\n7. **Détection des anti-modèles (0.85):** Légères différences de longueur entre les options (C est légèrement plus détaillée), mais cela n'est pas problématique car elle explique le mécanisme qui la rend correcte. Les options A et B ont des longueurs similaires. Pas de mots absolus incorrects. Pas de répétition de patterns de réponses. La question n'a pas de problèmes significatifs d'anti-modèles.\n\n8. **Qualité de l'explication (0.9):** L'explication clarifie clairement pourquoi C est correcte en expliquant le mécanisme (versements au conjoint survivant, pourcentages possibles 50/60/100%). Elle explique implicitement pourquoi C est approprié au scénario spécifique (protection à long terme étant donné la longévité familiale). L'explication pourrait être légèrement enrichie en expliquant spécifiquement pourquoi les distracteurs échouent, mais ce n'est pas obligatoire. L'explication est pédagogique et aide à comprendre le concept.\n\n9. **Clarté et lisibilité (0.95):** La formulation est professionnelle et appropriée. La question est clairement compréhensible. Les options sont bien structurées. Aucune référence à un texte source détectée. Aucun problème de clarté.\n\n**Score global:** 0.88 - La question dépasse le seuil de 0.75 et tous les scores individuels critiques sont supérieurs à 0.7. La question est appropriée pour les examens de finance réglementaire canadienne.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2853,
+            "output_tokens": 1758
+          }
+        },
+        "timestamp": "2026-01-09T12:29:50.214519",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la distinction fondamentale entre une rente immédiate et une rente différée?",
+      "options": {
+        "A": "La rente immédiate débute ses versements après le paiement d'une somme forfaitaire, tandis que la rente différée permet d'accumuler des primes au fil du temps avant le début des prestations.",
+        "B": "La rente immédiate exige des primes périodiques avant les prestations, tandis que la rente différée nécessite un paiement unique au moment de la retraite.",
+        "C": "La rente immédiate permet l'accumulation de capital pendant la phase de différé, tandis que la rente différée commence les versements dès la signature du contrat.",
+        "D": "La rente immédiate offre des versements garantis à vie, alors que la rente différée propose des versements pour une période déterminée seulement."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La distinction fondamentale réside dans le moment du début des versements par rapport au paiement des primes. Une rente immédiate commence à verser des prestations peu après le dépôt d'une somme forfaitaire unique, sans phase d'accumulation. Une rente différée comporte une phase d'accumulation durant laquelle le titulaire verse des primes (périodiques ou uniques) avant que les versements de prestations ne débutent à une date future prédéterminée.",
+      "concept_tested": "Distinction rente immédiate vs rente différée",
+      "difficulty_notes": "Le candidat doit comprendre les mécanismes de financement et le moment du début des prestations pour chaque type de rente.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les caractéristiques des deux types de rentes, confondant les phases d'accumulation et de service"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la distinction immédiate/différée avec la distinction rente viagère/rente certaine, deux classifications différentes"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer correctement le concept de primes périodiques versus paiement unique, mais l'attribuer aux mauvais types de rentes"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:29:32.756978",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:29:33.131930",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question évalue une distinction conceptuelle fondamentale en matière de rentes, sujet central dans les examens de finance réglementaire canadienne. La formulation est claire, professionnelle et en français correct.\n\nPoints forts:\n- La bonne réponse (A) capture correctement la distinction clé entre les deux types de rentes: le timing des versements par rapport aux paiements de primes\n- L'explication fournie est complète et pédagogique, expliquant clairement pourquoi A est correcte et décrivant les caractéristiques fondamentales de chaque type de rente\n- La question nécessite une compréhension conceptuelle, pas simplement une mémorisation\n- La terminologie utilisée (somme forfaitaire, phase d'accumulation, versements de prestations) est appropriée et cohérente avec les standards canadiens\n- Aucune référence inappropriée au texte source\n\nLimitations identifiées:\n- Qualité des distracteurs (score 0.65): Bien que les distracteurs (B, C, D) contiennent des concepts liés aux rentes, ils ne reflètent pas tous des erreurs courantes de candidats. L'option C inverse intentionnellement les caractéristiques, ce qui pourrait être trop évident. Les options B et D contiennent des affirmations partiellement correctes mais basées sur des incompréhensions plausibles (par exemple, confondre les types de primes avec le timing des versements). Cependant, C n'est pas une erreur typique - c'est plutôt une affirmation clairement incorrecte qui pourrait être éliminée rapidement.\n- Difficulté (score 0.75): La question teste principalement la compréhension et la distinction conceptuelle, ce qui est approprié. Cependant, elle ne requiert pas d'application multi-étapes ou d'analyse complexe. Un candidat bien préparé pourrait répondre en 45-60 secondes. C'est acceptable pour un examen, mais la question se situe à l'extrémité plus facile du spectre des questions de niveau d'examen.\n- Anti-patterns (score 0.75): La bonne réponse (A) est notablement plus longue (environ 180 caractères) que certains distracteurs (B: 145 caractères, C: 165 caractères, D: 105 caractères). Bien que cette différence ne soit pas extrême, elle pourrait légèrement désavantager les candidats qui utilisent la longueur de réponse comme indice heuristique.\n\nGlobalement, la question remplit les critères d'approbation pour un examen de finance réglementaire canadienne.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.65,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.75,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.8,
+          "_token_usage": {
+            "input_tokens": 2803,
+            "output_tokens": 1218
+          }
+        },
+        "timestamp": "2026-01-09T12:29:45.673621",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un couple retraité s'inquiète que ses placements ne produisent pas suffisamment de revenus en raison des taux d'intérêt bas, tout en craignant d'épuiser son capital avant la fin de ses jours. Ce risque de survivre à ses économies porte un nom spécifique. Comment se nomme ce risque?",
+      "options": {
+        "A": "Le risque de décaissement.",
+        "B": "Le risque de longévité.",
+        "C": "Le risque de liquidité.",
+        "D": "Le risque de taux d'intérêt."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le risque de longévité désigne précisément la crainte de survivre à ses économies, soit le risque d'épuiser son capital avant la fin de ses jours. Ce risque est particulièrement préoccupant pour les retraités dans un contexte d'allongement de l'espérance de vie et de rendements faibles. Il s'agit d'un concept clé en planification de retraite qui nécessite des stratégies appropriées comme la diversification des sources de revenus ou l'utilisation de rentes viagères.",
+      "concept_tested": "Définition du risque de longévité",
+      "difficulty_notes": "Le candidat doit reconnaître ce terme clé parmi d'autres types de risques financiers et comprendre son importance dans la planification de retraite.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le manque de revenus avec un problème de liquidité, alors que la liquidité concerne la capacité à convertir des actifs en espèces rapidement, pas la durée de vie des économies."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "La question mentionne explicitement les taux d'intérêt bas comme source d'inquiétude, ce qui pourrait inciter à identifier ce risque, mais celui-ci désigne l'impact des variations de taux sur la valeur des titres, pas la crainte d'épuiser son capital."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce terme évoque l'action de retirer des fonds durant la retraite, ce qui est lié au scénario, mais ne désigne pas spécifiquement le risque de survivre à ses économies, qui a sa propre terminologie établie."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:29:32.041363",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:29:33.131930",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question à choix multiples est de bonne qualité et appropriée pour un examen de finance réglementaire canadienne. Elle teste la compréhension d'un concept fondamental en planification de retraite : le risque de longévité, qui est un élément essentiel du programme de formation en finance personnelle et planification de retraite.\n\nPoints forts:\n1. La question est alignée avec le contenu standard des examens de finance réglementaire canadienne (CSC, CFA, etc.) et utilise la terminologie professionnelle correcte.\n2. Le scénario est réaliste et contextuel : il présente une situation de retraité confronté à un dilemme courant (faibles revenus vs. épuisement du capital).\n3. Les distracteurs sont factuellement corrects dans d'autres contextes et représentent des erreurs courantes :\n   - Le risque de décaissement n'est pas un terme standard reconnu en finance réglementaire\n   - Le risque de liquidité est un concept distinct mais réel\n   - Le risque de taux d'intérêt est pertinent au scénario mais ne capture pas le problème principal\n4. L'explication est claire, pédagogique et relie le concept à des stratégies pratiques (rentes viagères, diversification).\n5. Aucune ambiguïté grammaticale ou référence au texte source.\n6. Le français est correct et professionnel.\n\nPoints à améliorer ou noter:\n1. La difficulté est modérée. La question pourrait bénéficier d'une intégration plus nuancée des éléments du scénario pour augmenter légèrement la complexité cognitive. Actuellement, c'est une question de reconnaissance de concept plutôt qu'une véritable application multi-étapes.\n2. Le distracteur A (risque de décaissement) est légèrement moins crédible que les autres car \"décaissement\" n'est pas un terme réglementaire standard en finance canadienne. Les candidats bien préparés pourraient l'éliminer facilement. Les trois autres distracteurs sont plus forts.\n3. La question teste principalement la mémorisation et la reconnaissance terminologique plutôt que l'analyse ou l'application avancée, bien que cela soit approprié pour un examen réglementaire où la terminologie standardisée est critique.\n\nLa question répond à tous les critères d'approbation pour un examen de finance réglementaire canadienne.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.83,
+          "_token_usage": {
+            "input_tokens": 2740,
+            "output_tokens": 1053
+          }
+        },
+        "timestamp": "2026-01-09T12:30:03.659751",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 3,
+  "timestamp": "2026-01-09T12:30:03.659751",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

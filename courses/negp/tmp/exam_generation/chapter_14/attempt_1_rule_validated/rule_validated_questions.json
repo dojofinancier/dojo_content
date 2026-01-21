@@ -1,0 +1,165 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marc Lewis, 63 ans, craint de d\u00e9c\u00e9der avant son conjoint Carl dont la famille a des ant\u00e9c\u00e9dents de long\u00e9vit\u00e9. Marc souhaite s'assurer que Carl continuera \u00e0 recevoir un revenu m\u00eame apr\u00e8s son d\u00e9c\u00e8s. Quel type de rente r\u00e9pondrait le mieux \u00e0 cette pr\u00e9occupation?",
+      "options": {
+        "A": "Une rente viag\u00e8re simple, qui garantit des versements r\u00e9guliers tant que Marc est vivant et maximise son revenu personnel.",
+        "B": "Une rente certaine de 20 ans, qui verse des prestations pendant une p\u00e9riode garantie m\u00eame si Marc d\u00e9c\u00e8de pr\u00e9matur\u00e9ment.",
+        "C": "Une rente r\u00e9versible, qui continue de verser des prestations au conjoint survivant apr\u00e8s le d\u00e9c\u00e8s du rentier principal.",
+        "D": "Une rente diff\u00e9r\u00e9e avec b\u00e9n\u00e9ficiaire d\u00e9sign\u00e9, qui permet \u00e0 Carl de recevoir le capital restant au d\u00e9c\u00e8s de Marc."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La rente r\u00e9versible (aussi appel\u00e9e rente de survie ou rente conjointe) est sp\u00e9cifiquement con\u00e7ue pour prot\u00e9ger le conjoint survivant en continuant de verser des prestations apr\u00e8s le d\u00e9c\u00e8s du rentier principal. Dans ce cas, Carl continuerait \u00e0 recevoir un revenu apr\u00e8s le d\u00e9c\u00e8s de Marc, g\u00e9n\u00e9ralement \u00e0 50%, 60% ou 100% du montant initial selon l'option choisie. C'est la solution id\u00e9ale lorsqu'un rentier souhaite assurer la s\u00e9curit\u00e9 financi\u00e8re \u00e0 long terme de son conjoint, particuli\u00e8rement pertinent ici \u00e9tant donn\u00e9 les ant\u00e9c\u00e9dents de long\u00e9vit\u00e9 dans la famille de Carl.",
+      "concept_tested": "Types de rentes - rente r\u00e9versible",
+      "difficulty_notes": "Le candidat doit distinguer entre plusieurs types de rentes (viag\u00e8re, certaine, r\u00e9versible) et identifier celle qui r\u00e9pond au besoin de protection du conjoint survivant.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la rente viag\u00e8re simple avec la rente r\u00e9versible, pensant que toute rente viag\u00e8re prot\u00e8ge automatiquement le conjoint survivant."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'une p\u00e9riode garantie r\u00e9sout le probl\u00e8me, sans r\u00e9aliser que cette protection est limit\u00e9e dans le temps et ne couvre pas toute la vie de Carl."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre la d\u00e9signation de b\u00e9n\u00e9ficiaire (qui verse un capital au d\u00e9c\u00e8s) avec une rente r\u00e9versible (qui continue les versements p\u00e9riodiques)."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:29:33.053893",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:29:33.131930",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la distinction fondamentale entre une rente imm\u00e9diate et une rente diff\u00e9r\u00e9e?",
+      "options": {
+        "A": "La rente imm\u00e9diate d\u00e9bute ses versements apr\u00e8s le paiement d'une somme forfaitaire, tandis que la rente diff\u00e9r\u00e9e permet d'accumuler des primes au fil du temps avant le d\u00e9but des prestations.",
+        "B": "La rente imm\u00e9diate exige des primes p\u00e9riodiques avant les prestations, tandis que la rente diff\u00e9r\u00e9e n\u00e9cessite un paiement unique au moment de la retraite.",
+        "C": "La rente imm\u00e9diate permet l'accumulation de capital pendant la phase de diff\u00e9r\u00e9, tandis que la rente diff\u00e9r\u00e9e commence les versements d\u00e8s la signature du contrat.",
+        "D": "La rente imm\u00e9diate offre des versements garantis \u00e0 vie, alors que la rente diff\u00e9r\u00e9e propose des versements pour une p\u00e9riode d\u00e9termin\u00e9e seulement."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La distinction fondamentale r\u00e9side dans le moment du d\u00e9but des versements par rapport au paiement des primes. Une rente imm\u00e9diate commence \u00e0 verser des prestations peu apr\u00e8s le d\u00e9p\u00f4t d'une somme forfaitaire unique, sans phase d'accumulation. Une rente diff\u00e9r\u00e9e comporte une phase d'accumulation durant laquelle le titulaire verse des primes (p\u00e9riodiques ou uniques) avant que les versements de prestations ne d\u00e9butent \u00e0 une date future pr\u00e9d\u00e9termin\u00e9e.",
+      "concept_tested": "Distinction rente imm\u00e9diate vs rente diff\u00e9r\u00e9e",
+      "difficulty_notes": "Le candidat doit comprendre les m\u00e9canismes de financement et le moment du d\u00e9but des prestations pour chaque type de rente.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les caract\u00e9ristiques des deux types de rentes, confondant les phases d'accumulation et de service"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la distinction imm\u00e9diate/diff\u00e9r\u00e9e avec la distinction rente viag\u00e8re/rente certaine, deux classifications diff\u00e9rentes"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer correctement le concept de primes p\u00e9riodiques versus paiement unique, mais l'attribuer aux mauvais types de rentes"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:29:32.756978",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:29:33.131930",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un couple retrait\u00e9 s'inqui\u00e8te que ses placements ne produisent pas suffisamment de revenus en raison des taux d'int\u00e9r\u00eat bas, tout en craignant d'\u00e9puiser son capital avant la fin de ses jours. Ce risque de survivre \u00e0 ses \u00e9conomies porte un nom sp\u00e9cifique. Comment se nomme ce risque?",
+      "options": {
+        "A": "Le risque de d\u00e9caissement.",
+        "B": "Le risque de long\u00e9vit\u00e9.",
+        "C": "Le risque de liquidit\u00e9.",
+        "D": "Le risque de taux d'int\u00e9r\u00eat."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le risque de long\u00e9vit\u00e9 d\u00e9signe pr\u00e9cis\u00e9ment la crainte de survivre \u00e0 ses \u00e9conomies, soit le risque d'\u00e9puiser son capital avant la fin de ses jours. Ce risque est particuli\u00e8rement pr\u00e9occupant pour les retrait\u00e9s dans un contexte d'allongement de l'esp\u00e9rance de vie et de rendements faibles. Il s'agit d'un concept cl\u00e9 en planification de retraite qui n\u00e9cessite des strat\u00e9gies appropri\u00e9es comme la diversification des sources de revenus ou l'utilisation de rentes viag\u00e8res.",
+      "concept_tested": "D\u00e9finition du risque de long\u00e9vit\u00e9",
+      "difficulty_notes": "Le candidat doit reconna\u00eetre ce terme cl\u00e9 parmi d'autres types de risques financiers et comprendre son importance dans la planification de retraite.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le manque de revenus avec un probl\u00e8me de liquidit\u00e9, alors que la liquidit\u00e9 concerne la capacit\u00e9 \u00e0 convertir des actifs en esp\u00e8ces rapidement, pas la dur\u00e9e de vie des \u00e9conomies."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "La question mentionne explicitement les taux d'int\u00e9r\u00eat bas comme source d'inqui\u00e9tude, ce qui pourrait inciter \u00e0 identifier ce risque, mais celui-ci d\u00e9signe l'impact des variations de taux sur la valeur des titres, pas la crainte d'\u00e9puiser son capital."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce terme \u00e9voque l'action de retirer des fonds durant la retraite, ce qui est li\u00e9 au sc\u00e9nario, mais ne d\u00e9signe pas sp\u00e9cifiquement le risque de survivre \u00e0 ses \u00e9conomies, qui a sa propre terminologie \u00e9tablie."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:29:32.041363",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:29:33.131930",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 3,
+  "timestamp": "2026-01-09T12:29:33.131930"
+}

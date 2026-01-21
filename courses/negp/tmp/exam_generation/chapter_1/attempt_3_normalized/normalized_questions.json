@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine rencontre un nouveau client qui mentionne avoir accès à de nombreuses informations financières en ligne et souhaite comprendre ce que le conseiller peut lui apporter de plus. Quelle approche caractérise le mieux le rôle du conseiller en gestion de patrimoine dans le contexte actuel?",
+      "options": {
+        "A": "Une méthode holistique de gestion de patrimoine combinée à l'accès à des spécialistes pour répondre aux besoins complexes du client",
+        "B": "Une sélection de titres supérieure basée sur l'analyse technique et fondamentale pour générer des rendements optimaux",
+        "C": "Un service de gestion discrétionnaire automatisée permettant d'ajuster le portefeuille selon les conditions du marché",
+        "D": "La fourniture d'informations financières en temps réel et l'exécution rapide d'ordres pour maximiser les opportunités de marché"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Dans le contexte actuel où l'information financière est largement accessible en ligne, la valeur ajoutée du conseiller en gestion de patrimoine réside dans son approche holistique qui considère l'ensemble de la situation financière du client (fiscalité, succession, assurance, retraite, placements). Le conseiller offre également l'accès à un réseau de spécialistes (avocats fiscalistes, comptables, planificateurs successoraux) pour répondre aux besoins complexes que les informations génériques en ligne ne peuvent adresser. Cette combinaison d'expertise globale et spécialisée dépasse largement la simple fourniture d'informations ou la sélection de titres.",
+      "concept_tested": "Rôle et valeur ajoutée du conseiller en gestion de patrimoine",
+      "difficulty_notes": "La question teste la compréhension de l'évolution du rôle du conseiller face à la démocratisation de l'information financière.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser que l'avantage principal du conseiller est l'accès rapide aux marchés et aux données, confondant le rôle du conseiller avec celui d'un courtier en ligne ou d'une plateforme de négociation"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que la valeur ajoutée réside principalement dans la capacité du conseiller à choisir les meilleurs placements, ne retenant qu'un aspect traditionnel du rôle sans considérer l'approche globale moderne"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre le rôle personnalisé du conseiller avec les services de robo-conseillers, pensant que l'automatisation et la réactivité aux marchés constituent la principale différenciation"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:27:26.235761",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:27:46.684565",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les affirmations suivantes concernant les compétences requises pour un conseiller en gestion de patrimoine moderne, laquelle est INCORRECTE?",
+      "options": {
+        "A": "La maîtrise des aspects techniques et des produits financiers suffit pour répondre aux besoins des clients",
+        "B": "La capacité d'analyse quantitative des marchés constitue la compétence centrale du conseiller moderne",
+        "C": "La capacité de recommander des titres et d'exécuter des opérations constitue l'essentiel des attentes des clients",
+        "D": "La conformité réglementaire représente la principale préoccupation dans la relation avec les clients"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Cette affirmation est incorrecte car elle reflète une vision dépassée du rôle du conseiller. Les attentes des clients ont évolué au-delà de la simple recommandation de titres et exécution d'opérations. Le conseiller moderne doit offrir une approche holistique incluant la planification financière globale, l'écoute active, la compréhension des objectifs de vie et la coordination de divers aspects patrimoniaux.",
+      "concept_tested": "Compétences et qualités du conseiller en gestion de patrimoine",
+      "difficulty_notes": "Question de type « trouver l'incorrect » qui teste la compréhension de l'évolution des exigences professionnelles dans le secteur.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que l'expertise technique est la compétence principale, sans réaliser que les clients recherchent une approche plus globale incluant l'écoute et la planification holistique"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre une exigence professionnelle importante (la conformité) avec ce qui constitue l'essentiel des attentes client, alors que celles-ci sont plus larges"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait surestimer l'importance de l'analyse quantitative, une compétence utile mais insuffisante face aux attentes actuelles de conseil personnalisé et de planification globale"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:27:24.140634",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:27:46.685565",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Qu'est-ce qui distingue le mieux une firme entièrement intégrée d'une firme monogamme dans le secteur canadien de la gestion de patrimoine?",
+      "options": {
+        "A": "Une firme entièrement intégrée emploie des conseillers salariés exclusivement, tandis qu'une firme monogamme utilise un réseau de représentants indépendants pour distribuer ses produits",
+        "B": "Une firme entièrement intégrée peut vendre des produits de différents manufacturiers, tandis qu'une firme monogamme ne distribue que les produits d'une seule institution financière",
+        "C": "Une firme entièrement intégrée offre une gamme complète de services de gestion de patrimoine sous un même toit, tandis qu'une firme monogamme se spécialise dans un seul type de produit ou service",
+        "D": "Une firme entièrement intégrée détient ses propres licences réglementaires pour chaque service offert, tandis qu'une firme monogamme opère sous une seule catégorie d'inscription auprès des autorités de réglementation"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Une firme entièrement intégrée offre l'ensemble du continuum de services de gestion de patrimoine (planification financière, conseil en placement, services bancaires, assurance, services fiduciaires) de manière coordonnée sous une même bannière. À l'inverse, une firme monogamme se concentre sur une seule expertise spécialisée, comme uniquement les fonds communs de placement ou uniquement l'assurance-vie. Cette distinction porte sur l'étendue de l'offre de services, non sur la structure réglementaire ou le modèle de rémunération.",
+      "concept_tested": "Modèles d'affaires et canaux de distribution en gestion de patrimoine",
+      "difficulty_notes": "La distinction entre ces modèles d'affaires est subtile et requiert une compréhension de la structure du secteur canadien de la gestion de patrimoine.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond les modèles d'affaires avec la structure réglementaire. Les firmes peuvent effectivement détenir différentes licences, mais ce n'est pas ce qui définit l'intégration versus la spécialisation"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond le modèle d'affaires avec le modèle de rémunération des conseillers. Bien que certaines firmes intégrées aient des employés salariés, cette distinction ne définit pas l'intégration versus la spécialisation"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat se concentre uniquement sur l'aspect distribution de produits. Bien qu'une firme monogamme se spécialise, le terme fait référence au type de service, pas nécessairement à la provenance des produits"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:27:26.168048",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:27:46.685565",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Quelle est la définition d'un client à valeur nette élevée selon les critères couramment utilisés au Canada dans le secteur de la gestion de patrimoine?",
+      "options": {
+        "A": "Une personne ou une famille possédant au moins un million de dollars d'actifs nets totaux, incluant les biens immobiliers et les participations dans des sociétés fermées, après déduction des passifs",
+        "B": "Une personne ou une famille possédant au moins un million de dollars d'actifs de placement liquides, excluant les biens immobiliers et les participations dans des sociétés fermées",
+        "C": "Une personne ou une famille possédant au moins deux millions de dollars d'actifs de placement liquides, excluant les biens immobiliers mais incluant les participations dans des fonds privés et alternatifs",
+        "D": "Une personne possédant au moins cinq cent mille dollars d'actifs financiers liquides ou un revenu annuel brut supérieur à deux cent mille dollars au cours des deux dernières années"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Au Canada, le secteur de la gestion de patrimoine définit généralement un client à valeur nette élevée (High Net Worth Individual - HNWI) comme une personne ou famille possédant au minimum un million de dollars d'actifs de placement liquides. Ce critère exclut explicitement la résidence principale, les autres biens immobiliers et les participations dans des sociétés fermées ou privées, car ces actifs sont considérés comme illiquides. Cette définition se concentre uniquement sur les actifs investissables et ne tient pas compte des passifs dans le calcul.",
+      "concept_tested": "Définition de client à valeur nette élevée et notion d'actifs de placement",
+      "difficulty_notes": "La difficulté réside dans la distinction entre actifs de placement (liquides) et valeur nette totale, ainsi que dans l'exclusion des biens immobiliers souvent considérés comme des actifs importants par les clients.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la valeur nette élevée (HNWI) basée sur les actifs liquides avec la valeur nette totale qui inclut tous les actifs moins les passifs, une confusion courante en planification patrimoniale"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Utilise le seuil de deux millions qui s'applique aux investisseurs qualifiés très fortunés (VHNWI) et confond l'inclusion des investissements alternatifs liquides avec les participations privées non liquides"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Applique les critères d'investisseur qualifié selon la réglementation des valeurs mobilières canadienne plutôt que la définition spécifique de client à valeur nette élevée en gestion de patrimoine"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:27:46.636047",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:27:46.686565",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T11:27:46.686565",
+  "normalization_stats": {
+    "length_balanced": 4,
+    "distribution_balanced": false
+  }
+}

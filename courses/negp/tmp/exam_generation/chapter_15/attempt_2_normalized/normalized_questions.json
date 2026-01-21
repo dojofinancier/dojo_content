@@ -1,0 +1,166 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un client de 62 ans vous informe qu'il possède un REER de 450 000$, un compte conjoint avec son épouse de 180 000$ et une résidence principale évaluée à 600 000$. Il souhaite minimiser les frais d'homologation applicables à sa succession. Quelle stratégie serait la plus efficace pour réduire ces frais?",
+      "options": {
+        "A": "Transférer la résidence principale dans une fiducie entre vifs, car les biens détenus en fiducie évitent l'homologation tout en préservant l'exonération pour résidence principale.",
+        "B": "Convertir le compte conjoint en compte avec droit de survie, puisque ces comptes passent automatiquement au survivant sans être inclus dans les actifs successoraux.",
+        "C": "Désigner son épouse comme bénéficiaire directement sur le REER, car les actifs avec désignation de bénéficiaire ne font pas partie de la succession soumise à l'homologation.",
+        "D": "Établir un testament notarié au Québec pour tous les actifs, car ce type de testament n'exige pas d'homologation et élimine ainsi tous les frais associés à la succession."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La désignation directe d'un bénéficiaire sur un REER permet à l'actif de passer directement au bénéficiaire sans transiter par la succession. Les actifs qui ne font pas partie de la succession ne sont pas soumis aux frais d'homologation, qui sont calculés sur la valeur des biens successoraux. Dans ce cas, le REER représente 450 000$, soit l'actif le plus important après la résidence principale (qui bénéficie déjà d'une désignation implicite par testament). Le compte conjoint passe généralement au conjoint survivant par droit de survie.",
+      "concept_tested": "Stratégies de réduction des frais d'homologation et désignation de bénéficiaire",
+      "difficulty_notes": "Le candidat doit comprendre quels actifs sont soumis à l'homologation versus ceux qui sont transférés hors succession, et distinguer les comptes conjoints des désignations de bénéficiaires.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond deux concepts valides : les fiducies peuvent éviter l'homologation, mais transférer la résidence fait perdre l'exonération fiscale et crée des coûts de transfert immédiats importants."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique correctement le principe des comptes conjoints avec droit de survie, mais ne réalise pas que le compte est déjà probablement conjoint et que le REER représente l'actif le plus important à protéger."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat connaît l'avantage du testament notarié au Québec, mais ne comprend pas que cela ne s'applique qu'au Québec et que la désignation de bénéficiaire reste plus efficace pour les REER."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:32:42.687879",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:32:43.328333",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les affirmations suivantes concernant les procurations dans le contexte de la planification successorale, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Une procuration perpétuelle doit obligatoirement être révoquée par testament du mandant.",
+        "B": "Une procuration perpétuelle prend fin automatiquement lorsque le mandant devient inapte mentalement.",
+        "C": "Une procuration ordinaire reste valide après l'inaptitude du mandant si elle est notariée.",
+        "D": "Le mandataire d'une procuration perpétuelle peut prendre des décisions médicales pour le mandant."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'affirmation est incorrecte car une procuration perpétuelle (ou continue) est précisément conçue pour survivre à l'inaptitude du mandant, c'est sa caractéristique distinctive principale. Contrairement à une procuration ordinaire qui prend fin automatiquement lors de l'incapacité du mandant, la procuration perpétuelle demeure en vigueur et permet au mandataire de continuer à agir pour le compte du mandant devenu inapte. Cette caractéristique en fait un outil essentiel de planification successorale pour assurer la gestion continue des affaires patrimoniales.",
+      "concept_tested": "Distinction entre procuration perpétuelle et procuration ordinaire",
+      "difficulty_notes": "Le candidat doit distinguer les différents types de procurations et comprendre leur utilité spécifique en cas d'incapacité, un concept souvent confondu.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait croire que la forme notariée d'une procuration ordinaire lui confère les caractéristiques d'une procuration perpétuelle, confondant la forme juridique avec l'effet juridique."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat peut confondre la procuration perpétuelle pour la gestion des biens avec le mandat de protection qui couvre les soins de santé, deux instruments juridiques distincts en planification successorale."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait penser que seul un acte formel comme le testament peut révoquer une procuration perpétuelle, ignorant que le mandant capable peut la révoquer de diverses façons conformément à la loi."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:32:40.047526",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:32:43.328333",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Une conseillère rencontre une cliente âgée de 78 ans qui souhaite modifier ses placements pour donner accès à son compte à son petit-fils qui l'aide dans ses tâches quotidiennes. Le petit-fils insiste pour être présent à toutes les rencontres et répond souvent aux questions à la place de sa grand-mère. Quelle obligation de conformité la conseillère doit-elle prioriser?",
+      "options": {
+        "A": "Procéder avec les modifications demandées après avoir obtenu une procuration notariée du petit-fils, car cela formalise légalement son autorité pour agir au nom de sa grand-mère dans les transactions financières.",
+        "B": "Demander une évaluation de la capacité mentale de la cliente par un médecin avant de poursuivre, car l'âge avancé et la dépendance envers un tiers constituent des indicateurs d'incapacité à gérer ses finances.",
+        "C": "Accepter la présence du petit-fils aux rencontres tout en documentant soigneusement les instructions de la cliente, car un membre de la famille peut légitimement assister une personne âgée dans ses décisions financières.",
+        "D": "S'assurer de communiquer directement avec la cliente en privé pour évaluer si elle prend ses décisions de façon autonome et vérifier s'il y a des signes de maltraitance financière envers une personne vulnérable."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Dans ce scénario, plusieurs signaux d'alerte indiquent une potentielle maltraitance financière : le petit-fils qui contrôle la communication, répond à la place de sa grand-mère, et insiste pour être présent. Les réformes axées sur le client exigent que les conseillers détectent les signes d'influence indue et protègent les clients vulnérables. La conseillère doit donc rencontrer la cliente seule pour vérifier son autonomie décisionnelle et évaluer la situation avant de procéder à toute modification de compte. Cette approche respecte l'obligation de vigilance envers les personnes vulnérables tout en permettant une évaluation appropriée de la situation.",
+      "concept_tested": "Considérations de conformité avec les clients vulnérables et détection de la maltraitance des personnes âgées",
+      "difficulty_notes": "Le candidat doit reconnaître les signaux d'alarme de maltraitance potentielle et comprendre ses obligations de conformité envers les clients vulnérables, au-delà du simple traitement de la transaction demandée.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'il suffit de documenter les instructions sans identifier les signaux d'alerte d'influence indue, négligeant l'obligation de détecter la maltraitance financière potentielle."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la formalisation légale d'une procuration avec l'obligation de vérifier d'abord l'autonomie décisionnelle de la cliente et l'absence d'influence indue avant toute modification."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire qu'une évaluation médicale formelle est la première étape requise, alors que le conseiller doit d'abord évaluer directement l'autonomie décisionnelle et les signes de maltraitance avant d'escalader."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:32:43.281406",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:32:43.328333",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 3,
+  "timestamp": "2026-01-09T12:32:43.328333",
+  "normalization_stats": {
+    "length_balanced": 3,
+    "distribution_balanced": false
+  }
+}

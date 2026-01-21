@@ -1,0 +1,165 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de patrimoine utilise des produits g\u00e9r\u00e9s pour effectuer des ajustements p\u00e9riodiques dans les portefeuilles de ses clients, en compl\u00e9ment de la r\u00e9partition strat\u00e9gique des actifs \u00e9tablie lors de la planification initiale. Quelle utilisation des produits g\u00e9r\u00e9s cette approche illustre-t-elle?",
+      "options": {
+        "A": "La r\u00e9partition strat\u00e9gique des actifs, qui \u00e9tablit l'allocation de base \u00e0 long terme selon le profil de risque",
+        "B": "La r\u00e9partition tactique des actifs, qui permet des ajustements \u00e0 court terme autour de la r\u00e9partition strat\u00e9gique de base",
+        "C": "La gestion discr\u00e9tionnaire, qui permet au gestionnaire de modifier l'allocation selon son jugement exclusif",
+        "D": "Le r\u00e9\u00e9quilibrage de portefeuille, qui ram\u00e8ne les pond\u00e9rations aux cibles initiales apr\u00e8s d\u00e9rive des march\u00e9s"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La r\u00e9partition tactique des actifs consiste \u00e0 effectuer des ajustements \u00e0 court terme autour de l'allocation strat\u00e9gique de base pour exploiter des opportunit\u00e9s de march\u00e9 ou g\u00e9rer des risques temporaires. Cette approche compl\u00e8te la r\u00e9partition strat\u00e9gique \u00e9tablie lors de la planification initiale, plut\u00f4t que de la remplacer. Les ajustements p\u00e9riodiques mentionn\u00e9s dans la question sont caract\u00e9ristiques de cette gestion tactique qui permet de s'adapter aux conditions changeantes tout en maintenant le cadre strat\u00e9gique \u00e0 long terme.",
+      "concept_tested": "Distinction entre r\u00e9partition strat\u00e9gique et r\u00e9partition tactique des actifs avec produits g\u00e9r\u00e9s",
+      "difficulty_notes": "Exige de comprendre la distinction entre les deux types de r\u00e9partition et comment les produits g\u00e9r\u00e9s facilitent l'approche tactique, pas seulement de reconna\u00eetre les termes.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les deux types de r\u00e9partition, surtout si le terme 'planification initiale' dans la question le fait penser \u00e0 la strat\u00e9gie de base plut\u00f4t qu'aux ajustements p\u00e9riodiques mentionn\u00e9s"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le r\u00e9\u00e9quilibrage implique aussi des ajustements p\u00e9riodiques, mais vise uniquement \u00e0 restaurer l'allocation cible plut\u00f4t qu'\u00e0 effectuer des changements opportunistes autour de celle-ci"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer les ajustements p\u00e9riodiques \u00e0 un pouvoir discr\u00e9tionnaire, sans voir que la question d\u00e9crit sp\u00e9cifiquement une approche tactique compl\u00e9mentaire \u00e0 la strat\u00e9gie \u00e9tablie"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:50:27.390525",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:50:27.452033",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quels sont les trois principaux facteurs que doit consid\u00e9rer un conseiller lorsqu'il \u00e9value l'incidence des co\u00fbts de d\u00e9tention de produits g\u00e9r\u00e9s sur le rendement net d'un client?",
+      "options": {
+        "A": "Les ratios de frais de gestion, la performance du gestionnaire et la liquidit\u00e9",
+        "B": "La volatilit\u00e9 du march\u00e9, les frais de courtage et la diversification du portefeuille",
+        "C": "Les frais d'entr\u00e9e, la capitalisation boursi\u00e8re et le rendement historique",
+        "D": "Les honoraires de gestion, le taux de rotation du portefeuille et les imp\u00f4ts"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les trois principaux facteurs qui affectent le rendement net des produits g\u00e9r\u00e9s sont les honoraires de gestion (co\u00fbt direct r\u00e9current), le taux de rotation du portefeuille (qui g\u00e9n\u00e8re des frais de transaction \u00e0 chaque achat/vente) et les imp\u00f4ts (qui r\u00e9duisent le rendement apr\u00e8s imposition). Ces trois \u00e9l\u00e9ments repr\u00e9sentent les co\u00fbts de d\u00e9tention qui doivent \u00eatre soustraits du rendement brut pour obtenir le rendement net r\u00e9el que le client conserve.",
+      "concept_tested": "Facteurs affectant le rendement net des produits g\u00e9r\u00e9s",
+      "difficulty_notes": "Requiert l'identification des trois facteurs sp\u00e9cifiques et leur interaction, plut\u00f4t que simplement reconna\u00eetre que les frais r\u00e9duisent le rendement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les facteurs de risque et de construction de portefeuille avec les co\u00fbts directs qui r\u00e9duisent le rendement net. La volatilit\u00e9 et la diversification sont importantes pour la gestion du risque, mais ne sont pas des co\u00fbts de d\u00e9tention."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser aux frais d'entr\u00e9e comme co\u00fbt initial, mais ceux-ci ne sont pas des co\u00fbts de d\u00e9tention r\u00e9currents. La capitalisation et le rendement historique sont des caract\u00e9ristiques du placement, non des co\u00fbts qui affectent le rendement net."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconna\u00eetre correctement les ratios de frais de gestion comme co\u00fbt, mais confondre la performance du gestionnaire (qui d\u00e9termine le rendement brut) et la liquidit\u00e9 (une caract\u00e9ristique du produit) avec des co\u00fbts de d\u00e9tention r\u00e9els."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:50:27.016717",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:50:27.452033",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Une conseill\u00e8re \u00e9value diff\u00e9rentes structures de comptes pour un client qui d\u00e9tient plusieurs types de placements g\u00e9r\u00e9s. Elle consid\u00e8re un compte o\u00f9 un seul gestionnaire supervise l'ensemble des comptes g\u00e9r\u00e9s du client. Comment cette approche de gestion est-elle d\u00e9sign\u00e9e et quelles comp\u00e9tences particuli\u00e8res requiert-elle?",
+      "options": {
+        "A": "La gestion consolid\u00e9e, qui exige une expertise technique pour harmoniser les strat\u00e9gies d'investissement et assurer une allocation coh\u00e9rente entre les diff\u00e9rents comptes",
+        "B": "La gestion transversale, qui n\u00e9cessite des comp\u00e9tences sp\u00e9cialis\u00e9es pour coordonner efficacement la supervision de plusieurs comptes g\u00e9r\u00e9s par un seul gestionnaire",
+        "C": "La gestion int\u00e9gr\u00e9e, qui n\u00e9cessite des capacit\u00e9s analytiques pour assurer la coh\u00e9rence des d\u00e9cisions d'investissement \u00e0 travers tous les comptes du client",
+        "D": "La gestion centralis\u00e9e, qui demande des comp\u00e9tences avanc\u00e9es en coordination pour superviser l'ensemble du portefeuille et optimiser la performance globale"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La gestion transversale est le terme r\u00e9glementaire sp\u00e9cifique d\u00e9signant la situation o\u00f9 un seul gestionnaire de patrimoine supervise plusieurs comptes g\u00e9r\u00e9s pour un m\u00eame client. Cette approche requiert effectivement des comp\u00e9tences sp\u00e9cialis\u00e9es particuli\u00e8res pour coordonner efficacement les diff\u00e9rents comptes, assurer la coh\u00e9rence des strat\u00e9gies et optimiser la supervision globale. Les autres termes (consolid\u00e9e, centralis\u00e9e, int\u00e9gr\u00e9e) ne sont pas les d\u00e9signations reconnues pour cette structure de gestion.",
+      "concept_tested": "Gestion transversale et ses exigences en mati\u00e8re de comp\u00e9tences",
+      "difficulty_notes": "Exige de comprendre non seulement la d\u00e9finition mais aussi les implications pratiques en termes de comp\u00e9tences requises pour le gestionnaire.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La gestion consolid\u00e9e semble logique puisqu'on consolide plusieurs comptes, et l'harmonisation des strat\u00e9gies est effectivement importante dans ce contexte"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le terme centralis\u00e9 \u00e9voque bien l'id\u00e9e d'un seul gestionnaire coordonnant tout, et les comp\u00e9tences mentionn\u00e9es sont pertinentes pour ce type de supervision"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "L'int\u00e9gration sugg\u00e8re un lien entre les comptes et la coh\u00e9rence des d\u00e9cisions est un objectif r\u00e9el de cette approche de gestion de patrimoine"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:50:27.027726",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:50:27.453033",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 3,
+  "timestamp": "2026-01-09T12:50:27.453033"
+}

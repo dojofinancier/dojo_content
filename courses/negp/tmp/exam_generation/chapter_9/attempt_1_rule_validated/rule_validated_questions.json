@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marc transf\u00e8re un portefeuille d'actions d'une valeur de 100 000 $ \u00e0 son \u00e9pouse Sylvie, qui se situe dans une tranche d'imposition inf\u00e9rieure. Trois ans plus tard, Sylvie vend ces actions avec un gain en capital de 25 000 $. \u00c0 qui ce gain en capital sera-t-il attribu\u00e9 aux fins de l'imp\u00f4t?",
+      "options": {
+        "A": "Le gain en capital sera attribu\u00e9 \u00e0 Marc, l'auteur du transfert initial, en vertu des r\u00e8gles d'attribution du revenu.",
+        "B": "Le gain sera partag\u00e9 \u00e9galement entre Marc et Sylvie selon les r\u00e8gles de fractionnement du revenu entre conjoints.",
+        "C": "Le gain en capital sera attribu\u00e9 \u00e0 Sylvie puisque le d\u00e9lai de trois ans d\u00e9passe la p\u00e9riode d'attribution de deux ans.",
+        "D": "Le gain en capital sera attribu\u00e9 \u00e0 Sylvie puisqu'elle est propri\u00e9taire l\u00e9gale des actions au moment de la vente."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Selon le paragraphe 74.2(1) de la Loi de l'imp\u00f4t sur le revenu, les gains en capital r\u00e9alis\u00e9s sur des biens transf\u00e9r\u00e9s \u00e0 un conjoint sont attribu\u00e9s \u00e0 l'auteur du transfert. Cette r\u00e8gle d'attribution s'applique sans limite de temps tant que les parties demeurent mari\u00e9es et que le bien n'a pas \u00e9t\u00e9 transf\u00e9r\u00e9 \u00e0 sa juste valeur marchande. Dans ce cas, Marc doit donc d\u00e9clarer le gain en capital de 25 000 $ m\u00eame si Sylvie a effectu\u00e9 la vente.",
+      "concept_tested": "R\u00e8gles d'attribution du revenu - gains en capital entre conjoints",
+      "difficulty_notes": "Le candidat doit savoir que les r\u00e8gles d'attribution s'appliquent aux gains en capital pour les transferts entre conjoints, contrairement aux transferts \u00e0 des enfants mineurs o\u00f9 cette r\u00e8gle ne s'applique pas.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre avec d'autres r\u00e8gles fiscales ayant des d\u00e9lais prescrits, croyant qu'il existe une limite temporelle aux r\u00e8gles d'attribution entre conjoints."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les r\u00e8gles d'attribution avec les r\u00e8gles de fractionnement du revenu de pension ou d'autres m\u00e9canismes de partage du revenu entre conjoints."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que la propri\u00e9t\u00e9 l\u00e9gale au moment de la disposition prime sur les r\u00e8gles d'attribution, appliquant le principe g\u00e9n\u00e9ral sans consid\u00e9rer l'exception des transferts entre conjoints."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:20:32.115895",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:20:52.952908",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Caroline souhaite transf\u00e9rer des obligations \u00e0 son fils de 14 ans dans le but de fractionner le revenu familial. Les int\u00e9r\u00eats g\u00e9n\u00e9r\u00e9s par ces obligations seront impos\u00e9s entre les mains de qui?",
+      "options": {
+        "A": "Les int\u00e9r\u00eats seront impos\u00e9s entre les mains du fils, mais soumis \u00e0 l'imp\u00f4t sur le revenu fractionn\u00e9 (IRF), car les r\u00e8gles d'attribution ne visent que les transferts entre conjoints et non entre parents et enfants.",
+        "B": "Les int\u00e9r\u00eats seront attribu\u00e9s \u00e0 Caroline et impos\u00e9s entre ses mains, car les r\u00e8gles d'attribution s'appliquent au revenu d'int\u00e9r\u00eats gagn\u00e9 par un enfant mineur sur un bien transf\u00e9r\u00e9 par un parent.",
+        "C": "Les int\u00e9r\u00eats seront impos\u00e9s entre les mains du fils, car les r\u00e8gles d'attribution ne s'appliquent qu'aux gains en capital, et non aux revenus d'int\u00e9r\u00eats ou de dividendes provenant de biens transf\u00e9r\u00e9s.",
+        "D": "Les int\u00e9r\u00eats seront partag\u00e9s entre Caroline et son fils selon leurs taux marginaux respectifs, car les r\u00e8gles de fractionnement du revenu permettent cette optimisation fiscale pour les mineurs."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les r\u00e8gles d'attribution du revenu pr\u00e9voient que lorsqu'un parent transf\u00e8re un bien \u00e0 un enfant mineur, le revenu d'int\u00e9r\u00eats et les dividendes g\u00e9n\u00e9r\u00e9s par ce bien sont attribu\u00e9s au parent auteur du transfert. Ces r\u00e8gles visent pr\u00e9cis\u00e9ment \u00e0 emp\u00eacher le fractionnement du revenu familial par le transfert d'actifs aux enfants mineurs. Seuls les gains en capital r\u00e9alis\u00e9s par l'enfant mineur \u00e9chappent \u00e0 l'attribution et sont impos\u00e9s entre ses mains.",
+      "concept_tested": "R\u00e8gles d'attribution du revenu - transferts aux enfants mineurs",
+      "difficulty_notes": "Le candidat doit distinguer le traitement fiscal des int\u00e9r\u00eats (attribu\u00e9s au parent) de celui des gains en capital (non attribu\u00e9s au parent) pour les transferts aux enfants mineurs.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les types de revenus vis\u00e9s par les r\u00e8gles d'attribution, pensant que seuls les gains en capital sont attribu\u00e9s au parent alors que c'est l'inverse"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que l'objectif d\u00e9clar\u00e9 de fractionnement du revenu est permis par la loi fiscale, ignorant que les r\u00e8gles d'attribution emp\u00eachent justement cette strat\u00e9gie"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les r\u00e8gles d'attribution avec l'imp\u00f4t sur le revenu fractionn\u00e9 (IRF), ou croire que les r\u00e8gles d'attribution s'appliquent uniquement aux transferts entre conjoints"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:20:32.240727",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:20:52.952908",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les situations suivantes concernant les r\u00e8gles d'attribution du revenu, laquelle repr\u00e9sente une exception o\u00f9 ces r\u00e8gles NE S'APPLIQUENT PAS?",
+      "options": {
+        "A": "Lorsque le conjoint b\u00e9n\u00e9ficiaire utilise les fonds transf\u00e9r\u00e9s pour investir dans des REER.",
+        "B": "Lorsqu'un pr\u00eat sans int\u00e9r\u00eat est consenti entre conjoints pour financer un bien locatif.",
+        "C": "Lorsque les conjoints vivent s\u00e9par\u00e9ment en raison d'une rupture de mariage et r\u00e9pondent \u00e0 des crit\u00e8res pr\u00e9cis.",
+        "D": "Lorsqu'un conjoint transf\u00e8re des biens \u00e0 l'autre \u00e0 leur juste valeur marchande sans documentation."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les r\u00e8gles d'attribution cessent de s'appliquer lorsque les conjoints vivent s\u00e9par\u00e9ment en raison d'une rupture de mariage et r\u00e9pondent aux crit\u00e8res \u00e9tablis par la Loi de l'imp\u00f4t sur le revenu. Cette exception reconna\u00eet que la relation conjugale est effectivement termin\u00e9e. Les autres situations pr\u00e9sent\u00e9es sont en fait des cas o\u00f9 les r\u00e8gles d'attribution s'appliquent, n\u00e9cessitant des mesures sp\u00e9cifiques pour les \u00e9viter.",
+      "concept_tested": "Exceptions aux r\u00e8gles d'attribution du revenu",
+      "difficulty_notes": "Le candidat doit conna\u00eetre les exceptions aux r\u00e8gles d'attribution, qui constituent une nuance importante pour la planification fiscale lors de s\u00e9parations conjugales.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'un pr\u00eat sans int\u00e9r\u00eat \u00e9chappe aux r\u00e8gles d'attribution, alors que c'est justement une situation o\u00f9 elles s'appliquent pleinement pour attribuer le revenu au pr\u00eateur."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'exception li\u00e9e aux cotisations REER au nom du conjoint avec les transferts directs, alors que les r\u00e8gles d'attribution s'appliquent aux transferts non REER."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le transfert \u00e0 la juste valeur marchande suffit, oubliant qu'il faut aussi un taux d'int\u00e9r\u00eat prescrit et une documentation appropri\u00e9e pour \u00e9viter l'attribution."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:20:32.506383",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:20:52.952908",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Robert, un contribuable \u00e0 revenu \u00e9lev\u00e9, souhaite pr\u00eater 200 000 $ \u00e0 son \u00e9pouse pour qu'elle investisse dans un portefeuille diversifi\u00e9. Il veut \u00e9viter que les revenus de placement g\u00e9n\u00e9r\u00e9s lui soient attribu\u00e9s. Quelle condition doit \u00eatre respect\u00e9e pour que les r\u00e8gles d'attribution ne s'appliquent pas \u00e0 ce pr\u00eat?",
+      "options": {
+        "A": "Le pr\u00eat doit \u00eatre document\u00e9 par \u00e9crit et porter int\u00e9r\u00eat au taux du march\u00e9 en vigueur au moment de l'octroi du pr\u00eat, avec paiement des int\u00e9r\u00eats avant la fin de l'ann\u00e9e.",
+        "B": "Les int\u00e9r\u00eats doivent \u00eatre calcul\u00e9s au taux prescrit en vigueur ou plus et pay\u00e9s dans les 30 jours suivant la fin de chaque ann\u00e9e durant laquelle le pr\u00eat est en cours.",
+        "C": "Le pr\u00eat doit \u00eatre remboursable sur demande et les int\u00e9r\u00eats calcul\u00e9s au taux commercial raisonnable doivent \u00eatre pay\u00e9s au moins une fois par ann\u00e9e avant le 31 d\u00e9cembre.",
+        "D": "Les int\u00e9r\u00eats doivent \u00eatre calcul\u00e9s au taux prescrit fix\u00e9 au moment de l'octroi du pr\u00eat et pay\u00e9s mensuellement ou trimestriellement selon les termes du contrat de pr\u00eat."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Pour \u00e9viter l'attribution du revenu de placement lors d'un pr\u00eat entre conjoints, la Loi de l'imp\u00f4t sur le revenu exige que le pr\u00eat porte int\u00e9r\u00eat au taux prescrit minimum en vigueur (fix\u00e9 au moment de l'octroi) et que ces int\u00e9r\u00eats soient pay\u00e9s au plus tard le 30 janvier de l'ann\u00e9e suivante. Si ces conditions sont respect\u00e9es, le revenu g\u00e9n\u00e9r\u00e9 sera impos\u00e9 entre les mains du conjoint emprunteur. Le non-respect de cette \u00e9ch\u00e9ance de 30 jours, m\u00eame une seule ann\u00e9e, entra\u00eenera l'attribution de tous les revenus futurs au conjoint pr\u00eateur.",
+      "concept_tested": "Pr\u00eat \u00e0 taux prescrit et exception aux r\u00e8gles d'attribution",
+      "difficulty_notes": "Le candidat doit conna\u00eetre les deux conditions cumulatives (taux prescrit ET paiement dans les 30 jours) pour b\u00e9n\u00e9ficier de l'exception aux r\u00e8gles d'attribution.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le taux prescrit sp\u00e9cifique aux r\u00e8gles d'attribution avec le taux du march\u00e9 utilis\u00e9 pour d'autres transactions entre personnes li\u00e9es, et croire que la documentation \u00e9crite est la condition principale."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait correctement identifier le taux prescrit mais se tromper sur la fr\u00e9quence de paiement requise, pensant qu'une fr\u00e9quence r\u00e9guli\u00e8re autre qu'annuelle satisfait aux exigences fiscales."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre les conditions d'un pr\u00eat commercial standard avec les exigences sp\u00e9cifiques du pr\u00eat \u00e0 taux prescrit, et mal interpr\u00e9ter la date limite de paiement des int\u00e9r\u00eats."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:20:52.890438",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:20:52.952908",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:20:52.952908"
+}

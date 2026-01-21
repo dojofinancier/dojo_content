@@ -1,0 +1,233 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre, âgé de 70 ans, et Ruth, âgée de 65 ans, planifient leur retraite avec leur conseiller. Pierre a travaillé comme expert-conseil indépendant pendant toute sa carrière, tandis que Ruth a travaillé avec lui. Le conseiller leur explique le fonctionnement du financement du RPC/RRQ. Quelle affirmation décrit correctement le mode de financement actuel de ces régimes?",
+      "options": {
+        "A": "Les régimes sont financés par répartition provisionnée où les cotisations couvrent les prestations immédiates, mais une réserve de trois ans est maintenue pour assurer la stabilité en cas de ralentissement économique.",
+        "B": "Les régimes combinent répartition et capitalisation partielle, où une portion des cotisations paie les prestations courantes tandis que l'autre portion est investie pour constituer un fonds de réserve.",
+        "C": "Les régimes fonctionnent en mode de répartition où les cotisations des travailleurs actuels servent directement à payer les prestations des retraités actuels, sans accumulation de réserves importantes.",
+        "D": "Les régimes sont en mode de financement complet où les cotisations versées par une génération de travailleurs, combinées au rendement des fonds investis, servent à payer toutes leurs propres prestations de retraite."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Depuis la réforme des années 1990, le RPC et le RRQ fonctionnent en mode de financement complet (régime permanent). Dans ce mode, les cotisations versées par une génération, combinées aux rendements des investissements réalisés par les caisses (OCIRPC et Caisse de dépôt), servent à payer les prestations futures de cette même génération. Ce mode diffère du système initial de répartition où les cotisations des travailleurs actuels payaient directement les prestations des retraités actuels.",
+      "concept_tested": "Mode de financement du RPC/RRQ - passage du mode répartition au financement complet",
+      "difficulty_notes": "La distinction entre le mode de répartition historique et le financement complet actuel peut être confondue. Le candidat doit comprendre que le changement visait l'équité intergénérationnelle.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire que le RPC/RRQ fonctionne encore selon le mode original de répartition, ne connaissant pas la réforme majeure des années 1990 qui a transformé le mode de financement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que le système actuel est hybride ou en transition, confondant la période de réforme avec le mode de financement permanent établi depuis les années 2000."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le RPC/RRQ avec d'autres régimes publics qui utilisent une répartition avec coussin de sécurité, ou mal interpréter l'existence du fonds comme simple réserve d'urgence."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:26:03.925959",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:26:25.509368",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de qualité acceptable pour un examen de finance réglementaire canadienne.\n\n**Forces:**\n\n1. **Alignement avec le contenu (0.95):** La question porte directement sur le fonctionnement du RPC/RRQ, un sujet central de la finance réglementaire canadienne. La terminologie utilisée (répartition, capitalisation, financement complet, régime permanent) est exacte et conforme aux normes de l'industrie. Le français est correct et professionnel.\n\n2. **Clarté (0.95):** La question est bien formulée, compréhensible et ne contient aucune référence inappropriée au \"texte source\". Le contexte du scénario (Pierre et Ruth planifiant leur retraite) fournit une mise en situation réaliste.\n\n3. **Précision numérique (1.0):** Cette question ne nécessite pas de calculs numériques. Elle teste la compréhension conceptuelle d'une distinction fondamentale entre modes de financement.\n\n4. **Réalisme du scénario (0.90):** Le contexte est réaliste et pertinent pour une consultation en retraite. Les profils des clients (expert-conseil indépendant et conjoint) sont plausibles et motivent la question de manière naturelle.\n\n5. **Calibration de difficulté (0.85):** La question nécessite une compréhension substantielle des réformes du RPC/RRQ effectuées dans les années 1990. Elle ne peut pas être résolue simplement en repérant un mot-clé. Elle demande une discrimination entre quatre modes de financement distincts et plausibles. Le temps requis (60-90 secondes) est approprié.\n\n**Points à améliorer:**\n\n1. **Qualité des distracteurs (0.75):** Bien que les distracteurs ne soient pas absurdes, leur qualité varie:\n   - **Option A:** Introduit le concept de \"réserve de trois ans\" qui est une hypothèse plausible mais incorrecte. Cependant, elle reflète une confusion compréhensible sur la stabilité du régime.\n   - **Option B:** Décrit une approche hybride plausible qui existe dans d'autres régimes de retraite. Elle teste efficacement la capacité du candidat à distinguer entre modes de financement.\n   - **Option C:** Décrit correctement le système initial pré-réforme de répartition pure. C'est un distracteur solide car elle reflète une connaissance partielle (le passé du système), ce qui pourrait tromper les candidats qui ne comprendraient pas la transition.\n   \n   Les distracteurs sont généralement basés sur des erreurs conceptuelles plausibles, mais ils pourraient être légèrement renforcés avec plus de détails techniques (par exemple, mentionner spécifiquement l'OCIRPC ou la Caisse de dépôt dans les options pour renforcer la discrimination).\n\n2. **Compétences cognitives (0.80):** La question teste principalement la mémorisation et la compréhension plutôt que l'application ou l'analyse en contexte. Elle ne mélange pas vraiment le raisonnement qualitatif et quantitatif (elle est purement qualitative). Cependant, elle demande une certaine analyse pour distinguer entre des concepts étroitement liés, ce qui est approprié pour ce type d'examen.\n\n3. **Anti-patterns (0.80):** La bonne réponse (D) est notablement plus longue que les autres options (contient plus de clauses explicatives). Cela crée un léger avantage contextuel qui pourrait guider les candidats vers la bonne réponse sans compréhension complète. Cependant, cette différence de longueur est justifiée par la complexité du concept et ne constitue pas un problème grave.\n\n4. **Explication de la bonne réponse (0.85):** L'explication fournie est claire et pédagogique. Elle explique correctement pourquoi D est correcte et mentionne le contexte historique (réforme des années 1990). Cependant, elle ne fournit pas d'analyse explicite de pourquoi les autres distracteurs sont incorrects, ce qui renforcerait sa valeur pédagogique. Une telle explication aurait apporté une valeur supplémentaire en aidant les candidats à comprendre les modes de financement alternatifs.\n\n**Évaluation globale:** La question est appropriée, basée sur des concepts clés et bien formulée. Elle atteint les normes minimales de qualité pour un examen de réglementation financière canadienne. Son score global de 0.86 indique une question de bonne qualité avec quelques opportunités d'amélioration mineures.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.95,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2941,
+            "output_tokens": 1884
+          }
+        },
+        "timestamp": "2026-01-09T12:26:43.643543",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Une conseillère rencontre un couple qui réside en Ontario et souhaite comprendre la gouvernance des régimes de retraite d'État. L'un des conjoints travaillera bientôt au Québec. Quelle affirmation distingue correctement la gestion du RPC de celle du RRQ?",
+      "options": {
+        "A": "Les prestations du RPC sont ajustées annuellement selon l'IPC canadien, tandis que les prestations du RRQ suivent l'inflation québécoise mesurée par l'Institut de la statistique du Québec.",
+        "B": "Le taux de cotisation du RPC est déterminé par accord fédéral-provincial, alors que le taux du RRQ est fixé unilatéralement par l'Assemblée nationale du Québec chaque année.",
+        "C": "L'Office d'investissement du RPC investit les fonds excédentaires du RPC de façon indépendante, tandis que les fonds excédentaires du RRQ sont déposés auprès de la Caisse de dépôt et placement du Québec.",
+        "D": "Le RPC est administré conjointement par le gouvernement fédéral et les provinces participantes, tandis que le RRQ est géré exclusivement par Retraite Québec sans participation fédérale."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La distinction fondamentale entre le RPC et le RRQ réside dans la gestion de leurs fonds excédentaires : l'Office d'investissement du RPC (OIRPC) investit de manière indépendante les surplus du RPC selon un mandat de maximisation du rendement, tandis que les excédents du RRQ sont confiés à la Caisse de dépôt et placement du Québec, qui gère un portefeuille plus large incluant d'autres mandats publics québécois. Cette structure distincte reflète l'autonomie du Québec en matière de régime de retraite tout en maintenant la coordination des prestations et des cotisations entre les deux régimes.",
+      "concept_tested": "Distinction entre la gouvernance du RPC et du RRQ",
+      "difficulty_notes": "Le candidat doit différencier les structures administratives distinctes malgré la coordination étroite des deux régimes et la transférabilité des cotisations entre provinces.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la gouvernance administrative (qui implique effectivement une coordination fédérale-provinciale) avec la gestion des investissements, qui est le véritable point de distinction entre les deux régimes."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Les deux régimes ajustent effectivement leurs prestations selon l'inflation, mais cette similarité n'est pas un élément distinctif de leur gouvernance respective, contrairement à la gestion de leurs fonds excédentaires."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Bien que le Québec ait une autonomie législative pour le RRQ, les taux des deux régimes sont en réalité étroitement coordonnés et similaires, ce qui ne constitue pas la principale distinction en matière de gouvernance."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:26:03.941526",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:26:25.509368",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et appropriée pour un examen de finance réglementaire canadienne. Elle présente plusieurs forces substantielles : (1) Le contexte du scénario (couple en Ontario, l'un se déplaçant au Québec) est réaliste et pertinent pour un conseiller en finance réglementaire. (2) La question teste une compréhension nuancée de la distinction entre deux régimes majeurs canadiens, ce qui dépasse la simple mémorisation. (3) Les quatre options sont bien construites : chacune décrit une différence réelle et plausible entre le RPC et le RRQ, forçant le candidat à identifier la distinction spécifique la plus pertinente. (4) La bonne réponse (C) porte sur un aspect fondamental et vérifiable : la structure de gestion des fonds excédentaires (OIRPC vs CDPQ). (5) L'explication fournie est claire, pédagogique et explique correctement pourquoi C est la meilleure réponse en mettant l'accent sur l'autonomie du Québec et la coordination des prestations. (6) Le français est correct et professionnel. (7) Aucune référence problématique au texte source n'est détectée. Les distracteurs (A, B, D) sont tous factuellement défendables : A mentionne des ajustements d'inflation (réaliste, bien que le détail soit moins fondamental que C) ; B aborde le processus de détermination du taux (réaliste, mais la gouvernance précise n'est pas le point de différenciation clé) ; D décrit la structure administrative générale (vrai, mais moins spécifique que C). La question nécessite une application et une analyse plutôt qu'une simple récitation. Aucun anti-modèle significatif n'est présent : les réponses ont des longueurs comparables et ne suivent pas de pattern de correction évident.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.95,
+          "overall": 0.87,
+          "_token_usage": {
+            "input_tokens": 2962,
+            "output_tokens": 889
+          }
+        },
+        "timestamp": "2026-01-09T12:26:35.276133",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Quelle affirmation distingue le mieux le mode de financement actuel du RPC/RRQ par rapport au mode de financement original instauré en 1966?",
+      "options": {
+        "A": "Le mode actuel de capitalisation intégrale exige que les prestations versées correspondent exactement aux cotisations accumulées sans rendement d'investissement, alors que le mode original permettait de verser des prestations supérieures aux cotisations grâce à un système de solidarité intergénérationnelle.",
+        "B": "Le mode actuel de financement mixte permet au gouvernement fédéral de compléter les cotisations insuffisantes par des transferts budgétaires en cas de déficit, alors que le mode original de 1966 reposait uniquement sur les cotisations des employeurs sans contribution gouvernementale directe au fonds.",
+        "C": "Le mode actuel de financement complet (régime permanent) fait en sorte que les cotisations d'une génération de travailleurs, combinées aux rendements des investissements, financent leurs propres prestations futures, alors que le mode original de répartition redistribuait immédiatement les cotisations des travailleurs actifs aux retraités de l'époque.",
+        "D": "Le mode actuel de préfinancement oblige les employeurs à cotiser davantage que les employés pour créer une réserve actuarielle, alors que le mode original de 1966 imposait des cotisations égales entre employeurs et employés qui étaient versées directement aux bénéficiaires sans accumulation de capital."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La réforme des années 1990 a transformé le RPC/RRQ d'un régime par répartition (où les cotisations des travailleurs actifs financent immédiatement les prestations des retraités) vers un régime de financement complet ou capitalisation. Dans ce nouveau mode, chaque génération accumule ses cotisations et bénéficie des rendements d'investissement pour financer ses propres prestations futures. Cette transition visait à assurer la viabilité à long terme du régime face au vieillissement démographique.",
+      "concept_tested": "Distinction entre le financement par répartition et le financement complet (régime permanent) du RPC/RRQ",
+      "difficulty_notes": "La question exige de comprendre la distinction fondamentale entre deux modes de financement et les implications de la réforme, pas simplement de reconnaître les termes.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le RPC/RRQ avec d'autres programmes gouvernementaux qui reçoivent des transferts budgétaires, ou croire que la réforme a introduit une garantie gouvernementale explicite."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait comprendre partiellement le concept de capitalisation mais négliger le rôle crucial des rendements d'investissement dans le financement actuel, pensant que seules les cotisations directes comptent."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait croire que la réforme a modifié la structure de partage des cotisations entre employeurs et employés plutôt que le mécanisme fondamental de financement des prestations futures."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:26:25.446929",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:26:25.509368",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de haute qualité et bien adaptée aux examens de finance réglementaire canadienne. Elle teste efficacement la compréhension d'une distinction fondamentale dans la structure des régimes de retraite canadiens.\n\n**Points forts:**\n\n1. **Alignement avec le contenu (0.9):** La question porte sur une réforme majeure du RPC/RRQ des années 1990, sujet central dans les programmes de finance réglementaire canadienne. La terminologie (financement par répartition vs capitalisation, régime permanent) est appropriée et professionnelle. La question est en français correct avec une formulation claire.\n\n2. **Calibration de la difficulté (0.85):** La question requiert une compréhension conceptuelle profonde, pas simplement la reconnaissance d'un mot-clé. Un candidat doit comprendre les différences structurelles entre deux modèles de financement distincts, ce qui nécessite un raisonnement analytique. Le temps estimé (60-90 secondes) est réaliste pour une question conceptuelle comparative.\n\n3. **Compétences cognitives (0.85):** Teste l'analyse et l'évaluation (niveaux Bloom 4-5). Force le candidat à comparer deux systèmes, identifier les différences clés, et distinguer entre des affirmations superficiellement similaires. La logique d'élimination est efficace: les distracteurs présentent des distinctions réelles mais incorrectes.\n\n4. **Qualité des distracteurs (0.8):** Les distracteurs sont bien construits:\n   - **A:** Inverse la réalité (la répartition utilise la solidarité, pas la capitalisation intégrale) - éliminé par analyse logique\n   - **B:** Présente un aspect réel (rôle gouvernemental) mais pas la distinction fondamentale entre répartition et capitalisation\n   - **D:** Confond la contribution patronale/salariale avec le mode de financement - distracteur basé sur une erreur conceptuelle commune\n   Chaque distracteur capture une erreur courante ou un malentendu plausible, sans être absurde.\n\n5. **Précision numérique (1.0):** N'applicable pas de calculs numériques; question purement conceptuelle. Aucune ambiguïté arithmétique.\n\n6. **Réalisme du scénario (0.9):** Format comparatif approprié pour tester la compréhension réglementaire. Les dates (1966, années 1990), les noms des régimes (RPC/RRQ), et les concepts (répartition, capitalisation) reflètent la réalité professionnelle canadienne. Aucun élément irréaliste.\n\n7. **Anti-modèles (0.75):** La réponse C est légèrement plus longue que les autres (contient plus d'explications nuancées), ce qui est typique pour la bonne réponse dans les questions comparatives bien construites. Cette différence est justifiée pédagogiquement et non problématique. Pas de répétition excessive de patterns. Pas de mots absolus mal utilisés.\n\n8. **Qualité de l'explication (0.85):** L'explication de la bonne réponse est claire et complète: elle explique précisément la transition de répartition à capitalisation, le contexte historique (vieillissement démographique), et pourquoi ce changement a été nécessaire. L'explication ne s'appuie pas sur \"parce que la règle le dit\". Elle est pédagogique et aide à comprendre le concept fondamental. Les distracteurs ne sont pas explicitement analysés (optionnel), ce qui est acceptable.\n\n9. **Clarté et lisibilité (0.95):** La formulation est professionnelle et claire. La question, les options et l'explication utilisent une terminologie cohérente et appropriée. Aucune référence auto-référentielle au texte source (\"selon le texte\", \"le matériel indique\", etc.). Le français est correct et fluide.\n\n**Légers points à améliorer:**\nLa réponse C pourrait être légèrement équilibrée en longueur avec les autres options, bien que cette différence ne soit pas critique. Les distracteurs, bien que logiquement solides, pourraient potentiellement bénéficier d'une explicitation minimale de leur incorrection dans une explication étendue (bien que ce ne soit pas requis).",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.75,
+          "explanation_quality": 0.85,
+          "clarity": 0.95,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2978,
+            "output_tokens": 1626
+          }
+        },
+        "timestamp": "2026-01-09T12:26:42.513708",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total": 3,
+  "attempt": 1,
+  "timestamp": "2026-01-09T12:26:43.706020",
+  "api": "claude"
+}

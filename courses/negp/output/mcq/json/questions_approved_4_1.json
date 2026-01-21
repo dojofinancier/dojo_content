@@ -1,0 +1,1590 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Mme Dubois poss\u00e8de un r\u00e9gime de retraite \u00e0 prestations d\u00e9termin\u00e9es pour lequel une valeur de rachat est disponible. Comment devez\u2011vous inscrire ce r\u00e9gime dans l'\u00e9tat de la valeur nette du client ?",
+      "options": {
+        "A": "Inscrire la valeur de rachat du r\u00e9gime \u00e0 titre d'actif dans l'\u00e9tat de la valeur nette.",
+        "B": "Pr\u00e9senter la valeur de rachat en note hors bilan plut\u00f4t que comme actif dans l'\u00e9tat de la valeur nette.",
+        "C": "D\u00e9duire la valeur de rachat du passif de retraite pour r\u00e9duire le passif net figurant dans l'\u00e9tat.",
+        "D": "Inclure la prestation projet\u00e9e du r\u00e9gime comme actif dans l'\u00e9tat de la valeur nette."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Traitement des r\u00e9gimes de retraite (prestations d\u00e9termin\u00e9es) dans l'\u00e9tat de la valeur nette",
+      "difficulty_notes": "Demande de distinguer les deux types de r\u00e9gimes et de savoir quand la valeur est comptabilisable (exception possible si le r\u00e9gime est immobilis\u00e9).",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion entre la valeur actuarielle projet\u00e9e et la valeur de rachat; le candidat peut penser que la prestation future repr\u00e9sente l'actif r\u00e9alisable."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confusion avec des exigences de divulgation comptable o\u00f9 certains avantages sont seulement mentionn\u00e9s en note plut\u00f4t que reconnus en bilan."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Application partielle d'une logique de compensation des postes; le candidat peut penser \u00e0 tort que la valeur rachetable compense directement le passif."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:13:00.864814",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. La valeur de rachat repr\u00e9sente un montant r\u00e9alisable et disponible associ\u00e9 au r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es et doit donc \u00eatre inscrite comme actif dans l'\u00e9tat de la valeur nette plut\u00f4t que comme une prestation future non r\u00e9alis\u00e9e. Pourquoi D est incorrecte: la prestation projet\u00e9e est un flux futur estim\u00e9, pas un actif r\u00e9alisable aujourd'hui. Pourquoi B est incorrecte: si une valeur de rachat existe, il s'agit d'un actif concret qui doit figurer au bilan et non seulement en note hors bilan. Pourquoi C est incorrecte: la valeur de rachat appartient au titulaire comme actif et ne sert pas \u00e0 r\u00e9duire directement le passif de retraite.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.130947",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est claire, en fran\u00e7ais correct, r\u00e9aliste et directement pertinente pour des examens de finance r\u00e9glementaire portant sur le traitement des r\u00e9gimes de retraite et l'\u00e9tablissement d'un \u00e9tat de la valeur nette. La bonne r\u00e9ponse (A) est correcte et l'explication fournie est p\u00e9dagogique et d\u00e9crit pourquoi les autres options sont incorrectes.\n\nD\u00e9tail par crit\u00e8re :\n- content_alignment (0.90) : La question utilise la terminologie attendue (\u00ab valeur de rachat \u00bb, \u00ab r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es \u00bb, \u00ab \u00e9tat de la valeur nette \u00bb) et rel\u00e8ve clairement du champ de mati\u00e8res pertinent. Score l\u00e9g\u00e8rement inf\u00e9rieur \u00e0 1.0 uniquement parce qu'on ne sait pas explicitement quel chapitre du manuel est vis\u00e9, mais ce n'est pas requis et le vocabulaire est ad\u00e9quat.\n- difficulty_calibration (0.70) : La question rel\u00e8ve davantage de la connaissance factuelle/applicative qu'un raisonnement en plusieurs \u00e9tapes. Pour un examen r\u00e9glementaire, elle est adapt\u00e9e mais plut\u00f4t de difficult\u00e9 faible \u00e0 moyenne. Elle peut \u00eatre r\u00e9pondue en peu de temps (60\u201390 s), ce qui est acceptable, mais elle n'exige pas une application complexe.\n- cognitive_skill (0.80) : La question teste l'application d'un concept comptable (classification d'un montant comme actif plut\u00f4t que comme flux futur), donc elle cible une comp\u00e9tence de niveau application/\u00e9valuation, pas seulement m\u00e9morisation. Elle ne n\u00e9cessite toutefois aucun calcul ni analyse approfondie.\n- distractor_quality (0.90) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs communes (confondre valeur de rachat et prestation projet\u00e9e, penser \u00e0 un traitement hors bilan, ou tenter de r\u00e9duire un passif avec un actif). Ils sont grammaticalement coh\u00e9rents et similaires en longueur. Tr\u00e8s bonne qualit\u00e9 des distracteurs.\n- numerical_accuracy (1.00) : Aucune donn\u00e9e num\u00e9rique n'est requise pour r\u00e9pondre correctement; il n'y a donc pas d'erreur num\u00e9rique possible ni d'hypoth\u00e8se cach\u00e9e. Crit\u00e8re pleinement satisfait.\n- scenario_realism (1.00) : Le sc\u00e9nario est r\u00e9aliste (une cliente titulaire d'un r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es avec valeur de rachat disponible). Les informations fournies sont suffisantes et plausibles pour prendre une d\u00e9cision professionnelle.\n- anti_pattern_detection (0.90) : Aucune des r\u00e9ponses n'est une simple reformulation d'une autre, pas d'usage abusif de mots absolus, et longueur comparable des options. L\u00e9g\u00e8re diff\u00e9rence de longueur pour la r\u00e9ponse A mais pas significative.\n- explanation_quality (1.00) : L'explication indique clairement pourquoi A est correcte et donne des raisons concises pour lesquelles D, B et C sont incorrectes. L'explication est p\u00e9dagogique et non circulaire.\n- clarity (1.00) : Formulation professionnelle, compr\u00e9hensible, sans r\u00e9f\u00e9rence inappropri\u00e9e au \u00ab texte \u00bb ou \u00ab mat\u00e9riel \u00bb. Pas d'ambigu\u00eft\u00e9 dans l'\u00e9nonc\u00e9.\n\nConclusion : La question est de bonne qualit\u00e9 pour un examen r\u00e9glementaire canadien. Elle est approuvable telle quelle, surtout pour tester la connaissance de la classification d'une valeur de rachat de r\u00e9gime de retraite dans un \u00e9tat de la valeur nette.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.7,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2194,
+            "completion_tokens": 1840,
+            "total_tokens": 4034
+          }
+        },
+        "timestamp": "2026-01-07T13:30:29.472524"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Calculez la valeur nette de M. Tremblay sachant qu'il a : liquidit\u00e9s 15 000 $, compte de placements 120 000 $, REER 80 000 $, r\u00e9sidence valeur marchande 450 000 $; dettes : solde hypoth\u00e9caire 260 000 $, pr\u00eat automobile 12 000 $, cartes de cr\u00e9dit 5 500 $.",
+      "options": {
+        "A": "Valeur nette = 405 000 $ en ne d\u00e9duisant que le solde hypoth\u00e9caire des actifs.",
+        "B": "Valeur nette = 387 000 $ (actifs 665 000 $ \u2212 passifs 278 000 $).",
+        "C": "Valeur nette = 307 500 $ en excluant le REER comme actif non disponible.",
+        "D": "Valeur nette = 387 500 $ (total actifs 665 000 $ \u2212 total passifs 277 500 $)."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Calcul de la valeur nette (actifs moins passifs) et inclusion de la valeur marchande des actifs",
+      "difficulty_notes": "Requiert une addition et soustraction simples mais demande d'identifier correctement quelles composantes sont des actifs vs des passifs et d'utiliser la valeur marchande.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait retenir uniquement l'hypoth\u00e8que comme passif majeur et oublier pr\u00eat auto et cartes."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "On peut croire \u00e0 tort qu'un REER n'est pas inclus dans la valeur nette \u00e0 cause de son statut enregistr\u00e9."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Une simple erreur d'addition ou un arrondi des passifs peut produire cette valeur tr\u00e8s proche."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:13:00.864814",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. La valeur nette se calcule en soustrayant les passifs des actifs\u00a0: actifs = 15 000 + 120 000 + 80 000 + 450 000 = 665 000 $; passifs = 260 000 + 12 000 + 5 500 = 277 500 $, donc valeur nette = 665 000 \u2212 277 500 = 387 500 $. Cela illustre le concept test\u00e9\u00a0: inclure la valeur marchande des actifs (r\u00e9sidence) et tous les passifs pour d\u00e9terminer la valeur nette.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.130947",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est claire, r\u00e9aliste et correctement chiffr\u00e9e. Elle teste la comp\u00e9tence de base consistant \u00e0 calculer la valeur nette personnelle en additionnant les actifs et en soustrayant les passifs. L'explication fournie est correcte, montre les calculs et justifie pourquoi la r\u00e9ponse D est la bonne. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu (0.90) : Le libell\u00e9 utilise la terminologie appropri\u00e9e (actifs, passifs, valeur marchande, REER) et correspond \u00e0 un objectif d'apprentissage commun en finance personnelle/planification financi\u00e8re. L'\u00e9nonc\u00e9 est en fran\u00e7ais correct. Le score n'est pas maximal car la question est g\u00e9n\u00e9rique et n'identifie pas explicitement un chapitre ou une rubrique particuli\u00e8re (ceci n'est pas n\u00e9cessaire mais peut am\u00e9liorer l'alignement p\u00e9dagogique).\n\n2) Calibration de la difficult\u00e9 (0.80) : La difficult\u00e9 est adapt\u00e9e pour un examen r\u00e9glementaire \u00e9l\u00e9mentaire : il s'agit d'une application directe de la formule valeur nette = actifs \u2212 passifs. C'est r\u00e9solu en quelques \u00e9tapes et devrait convenir au temps allou\u00e9 (~60\u201390 s). Le score n'est pas plus \u00e9lev\u00e9 car l'exercice reste de faible complexit\u00e9 cognitive (pas de condition complexe ni d'exception).\n\n3) Ciblage des comp\u00e9tences cognitives (0.80) : La question exige un calcul multi-\u00e9tapes et une application correcte d'un concept fondamental \u2014 ce qui correspond \u00e0 l'application/analyse de bas niveau. Elle ne sollicite pas d'\u00e9valuation complexe ni de jugement professionnel approfondi.\n\n4) Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs typiques (ne d\u00e9duire que l'hypoth\u00e8que, erreurs d'addition/arrondi, exclure le REER). Aucun distracteur n'est absurde et les options sont de longueur comparable. Un l\u00e9ger point d'am\u00e9lioration possible : expliciter pourquoi B et D diff\u00e8rent de 0,5 k$ pour \u00e9viter confusion sur l'origine de l'erreur.\n\n5) Pr\u00e9cision num\u00e9rique (1.00) : Toutes les valeurs n\u00e9cessaires sont fournies; aucun arrondi ambigu n'est requis; la bonne r\u00e9ponse et l'explication sont num\u00e9riquement correctes.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Profil r\u00e9aliste d'un client (liquidit\u00e9s, comptes de placement, REER, r\u00e9sidence, dettes vari\u00e9es). Ce type de situation est courant en pratique.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.90) : Pas d'utilisation de mots absolus ou d'options r\u00e9p\u00e9titives probl\u00e9matiques. Les options B et D sont proches, ce qui est un bon pi\u00e8ge p\u00e9dagogique; l'ensemble \u00e9vite les anti-mod\u00e8les majeurs. Petit b\u00e9mol : la pr\u00e9sence d'encodage JSON/Unicode dans l'\u00e9nonc\u00e9 original (ex. \"\\u00e9\") pourrait nuire \u00e0 la perception professionnelle si non nettoy\u00e9e.\n\n8) Qualit\u00e9 de l'explication (1.00) : L'explication montre clairement les calculs d'actifs et de passifs et explique pourquoi la soustraction donne la valeur nette \u2014 p\u00e9dagogique et suffisante.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.90) : Libell\u00e9 en bon fran\u00e7ais, compr\u00e9hensible. L'affichage des options en bloc JSON et quelques s\u00e9quences d'\u00e9chappement unicode dans l'exemple fourni peuvent \u00eatre nettoy\u00e9s pour la pr\u00e9sentation finale.\n\nConclusion : La question est approuvable pour un examen de finance r\u00e9glementaire canadienne. Elle couvre une comp\u00e9tence de base de mani\u00e8re correcte et p\u00e9dagogique, avec des distracteurs pertinents et une explication compl\u00e8te.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2183,
+            "completion_tokens": 2132,
+            "total_tokens": 4315
+          }
+        },
+        "timestamp": "2026-01-07T13:30:38.132293"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Quel est l'objectif principal de surveiller la valeur nette d'un client dans le cadre de la planification financi\u00e8re ?",
+      "options": {
+        "A": "Surveiller la valeur nette actuelle pour d\u00e9terminer l'allocation d'actifs imm\u00e9diate et ajuster le portefeuille en cons\u00e9quence.",
+        "B": "Surveiller la variation de la valeur nette apr\u00e8s imp\u00f4ts pour optimiser la strat\u00e9gie fiscale et r\u00e9duire l'imposition globale.",
+        "C": "Utiliser la valeur nette comme base principale pour calculer le besoin de liquidit\u00e9s \u00e0 court terme et d\u00e9finir le fonds d'urgence.",
+        "D": "Surveiller le taux de croissance de la valeur nette pour mesurer les progr\u00e8s vers des objectifs financiers futurs."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Importance relative de la valeur nette actuelle vs son taux de croissance en planification financi\u00e8re",
+      "difficulty_notes": "Peut pr\u00eater \u00e0 confusion car la valeur nette actuelle est n\u00e9cessaire comme point de d\u00e9part, mais l'enjeu consiste \u00e0 reconna\u00eetre l'importance du suivi de la progression.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise le concept r\u00e9el d'allocation d'actifs bas\u00e9 sur la situation patrimoniale, mais confond valeur ponctuelle et tendance."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Appuie l'id\u00e9e r\u00e9elle d'estimer un fonds d'urgence, mais omet l'importance des flux de tr\u00e9sorerie et du timing."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Combine l\u00e9gitimement suivi patrimonial et optimisation fiscale, mais d\u00e9place l'objectif principal de croissance vers la fiscalit\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:13:00.864814",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Surveiller le taux de croissance de la valeur nette permet d'\u00e9valuer la trajectoire du client vers ses objectifs financiers \u00e0 long terme (capacit\u00e9 d'atteindre la retraite, achats importants, etc.) plut\u00f4t que de se focaliser sur un montant ponctuel qui peut \u00eatre volatil. Le concept test\u00e9 souligne que la planification se concentre sur la dynamique du patrimoine pour mesurer le progr\u00e8s et ajuster la strat\u00e9gie en cons\u00e9quence.\nPourquoi A est incorrecte: La valeur nette actuelle renseigne sur la situation, mais l'allocation d'actifs imm\u00e9diate d\u00e9pend surtout du profil de risque, de l'horizon et des besoins de liquidit\u00e9, pas seulement d'un instantan\u00e9 de valeur nette.\nPourquoi C est incorrecte: Le besoin de liquidit\u00e9s \u00e0 court terme et le fonds d'urgence se d\u00e9terminent \u00e0 partir des flux de tr\u00e9sorerie et des d\u00e9penses pr\u00e9vues, non comme calcul principal sur la valeur nette totale.\nPourquoi B est incorrecte: La gestion fiscale exige une analyse des revenus, gains r\u00e9alis\u00e9s et du timing fiscal; surveiller seulement la variation de la valeur nette apr\u00e8s imp\u00f4ts ne suffit pas pour optimiser la strat\u00e9gie fiscale.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.138962",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement de bonne qualit\u00e9 pour un examen de finance/planification financi\u00e8re. Elle aborde un concept central (surveillance de la valeur nette) avec une bonne formulation en fran\u00e7ais et des distracteurs plausibles. L'explication fournie est utile et p\u00e9dagogique, elle justifie correctement la bonne r\u00e9ponse et explique bri\u00e8vement pourquoi les autres options sont moins appropri\u00e9es.\n\nCommentaires par crit\u00e8re :\n- Alignement au contenu (0.90) : La question utilise la terminologie pertinente (valeur nette, allocation d'actifs, fonds d'urgence) et se rattache clairement aux pratiques de planification financi\u00e8re. Formulation en bon fran\u00e7ais.\n- Calibration de la difficult\u00e9 (0.75) : Niveau plut\u00f4t \u00e9l\u00e9mentaire / conceptuel. Convenable pour tester la compr\u00e9hension d'un principe, mais pas tr\u00e8s exigeante en termes d'analyse multi-\u00e9tapes. Note moyenne-haute car appropri\u00e9e pour une question de connaissance appliqu\u00e9e.\n- Comp\u00e9tences cognitives (0.80) : Demande d'identifier le principal objectif, ce qui requiert jugement professionnel (\u00e9valuer finalit\u00e9s de la surveillance de la valeur nette) plut\u00f4t que simple rappel. N'exige toutefois pas de calculs.\n- Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs ou confusions courantes (se focaliser sur un instantan\u00e9, confondre liquidit\u00e9s et patrimoine total, confondre analyse fiscale et simple suivi de la valeur nette). Aucun distracteur n'est manifestement absurde.\n- Pr\u00e9cision num\u00e9rique (1.00) : Non applicable (pas de donn\u00e9es chiffr\u00e9es n\u00e9cessaires). L'absence de nombres ou d'hypoth\u00e8ses cach\u00e9es est appropri\u00e9e pour ce type de question.\n- R\u00e9alisme du sc\u00e9nario (0.90) : Question conceptuelle r\u00e9aliste et professionnelle; applicable dans la pratique de la planification financi\u00e8re.\n- D\u00e9tection d'anti-mod\u00e8les (0.90) : Aucune utilisation d'absolus probl\u00e9matiques, longueur des options comparable, aucune duplication de formulation entre choix.\n- Qualit\u00e9 de l'explication (0.90) : L'explication explique clairement pourquoi D est la meilleure r\u00e9ponse et donne des raisons concr\u00e8tes pour rejeter A, B et C. Elle est p\u00e9dagogique et non circulaire.\n- Clart\u00e9 et lisibilit\u00e9 (0.90) : Formulation claire et compr\u00e9hensible en fran\u00e7ais. (Les cha\u00eenes JSON dans l'exemple contiennent des s\u00e9quences d'\u00e9chappement unicode, mais le texte lisible est correct.)\n\nConclusion : La question peut \u00eatre utilis\u00e9e telle quelle dans une banque d'examens. Elle est approuv\u00e9e parce qu'elle satisfait les crit\u00e8res critiques et a un score global \u00e9lev\u00e9.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.88,
+          "_token_usage": {
+            "prompt_tokens": 2278,
+            "completion_tokens": 2065,
+            "total_tokens": 4343
+          }
+        },
+        "timestamp": "2026-01-07T13:30:32.147520"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Julie et Marc ont 35 000 $ dans leurs REER aujourd'hui et visent 1 000 000 $ dans 30 ans sans effectuer d'autres cotisations. Quel taux de rendement annuel moyen doivent-ils obtenir pour atteindre cet objectif (arrondir \u00e0 un chiffre d\u00e9cimal)?",
+      "options": {
+        "A": "Environ 11,0 % par an.",
+        "B": "Environ 13,5 % par ann\u00e9e.",
+        "C": "Environ 11,8 % par ann\u00e9e.",
+        "D": "Environ 10,2 % par ann\u00e9e."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Calcul du rendement requis pour atteindre un objectif de valeur future (croissance exponentielle : FV = PV \u00d7 (1+r)^n).",
+      "difficulty_notes": "N\u00e9cessite de reconna\u00eetre l'hypoth\u00e8se \u00ab sans cotisations \u00bb et d'appliquer la formule d'int\u00e9r\u00eat compos\u00e9; les candidats peuvent confondre avec un calcul incluant des versements p\u00e9riodiques.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Bas\u00e9 sur une approximation lin\u00e9aire au lieu de la capitalisation compos\u00e9e."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "R\u00e9sulte d'une conversion entre taux nominal et taux r\u00e9el ou d'une inclusion d'inflation."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Tient compte d'un calcul en taux continu ou d'un arrondi diff\u00e9rent du taux compos\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:15:01.427156",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. On applique FV = PV \u00d7 (1+r)^n et on r\u00e9sout r = (FV/PV)^(1/n) \u2212 1 : r = (1 000 000 / 35 000)^(1/30) \u2212 1 \u2248 0,118 \u2248 11,8 % par ann\u00e9e. C'est l'application de la croissance exponentielle sur 30 ans, donc un rendement d'environ 11,8 % permet \u00e0 35 000 $ d'atteindre 1 000 000 $. Pourquoi D est incorrecte: 10,2 % est trop bas et n'atteindrait pas 1 000 000 $ en 30 ans. Pourquoi B est incorrecte: 13,5 % est trop \u00e9lev\u00e9 et conduirait \u00e0 un capital final bien sup\u00e9rieur \u00e0 1 000 000 $. Pourquoi A est incorrecte: 11,0 % est l\u00e9g\u00e8rement insuffisant pour atteindre l'objectif en 30 ans.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.138962",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e, en fran\u00e7ais correct, et \u00e9value une comp\u00e9tence fondamentale en finance (valeur future et taux de rendement implicite). Elle est r\u00e9aliste (objectif d'\u00e9pargne dans un REER sur 30 ans), les donn\u00e9es n\u00e9cessaires sont fournies et l'explication indique correctement la m\u00e9thode de r\u00e9solution (r = (FV/PV)^(1/n) \u2212 1). D\u00e9tails par crit\u00e8re :\n\n1) Alignement contenu (0.95) : La question correspond clairement au th\u00e8me \u00ab valeur temporelle de l'argent \u00bb/calcul du taux implicite; la terminologie (REER, rendement annuel) est appropri\u00e9e. Tr\u00e8s bon alignement.\n\n2) Calibration de la difficult\u00e9 (0.90) : Niveau adapt\u00e9 \u00e0 un examen r\u00e9glementaire \u2014 pas triviaux, n\u00e9cessite un calcul de racine n-i\u00e8me ou usage des logarithmes/calculatrice. Temps raisonnable (\u224860\u201390 s).\n\n3) Ciblage des comp\u00e9tences cognitives (0.90) : Teste l'application concr\u00e8te d'une formule, raisonnement num\u00e9rique et validation d'options. L'\u00e9tudiant doit ex\u00e9cuter plusieurs \u00e9tapes (rapport FV/PV, racine 30e) \u2014 bon niveau cognitif.\n\n4) Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont plausibles et de magnitude raisonnable (pas absurdes). Ils permettent l'\u00e9limination par calcul ou estimation. Ils auraient pu \u00eatre encore meilleurs s'ils correspondaient explicitement \u00e0 erreurs courantes identifiables (par ex. erreur d'arrondi, confusion entre taux p\u00e9riodique/annuel, ou usage incorrect d'une approximation), mais restent de bonne qualit\u00e9.\n\n5) Pr\u00e9cision num\u00e9rique (0.95) : Tous les nombres n\u00e9cessaires sont fournis; l'instruction d'arrondir \u00e0 un chiffre d\u00e9cimal est claire; l'unit\u00e9 (par an) est indiqu\u00e9e. Aucune hypoth\u00e8se cach\u00e9e. (Une note mineure : on pourrait pr\u00e9ciser \u00ab rendement annuel compos\u00e9 \u00bb mais c'est implicite et standard.)\n\n6) R\u00e9alisme du sc\u00e9nario (0.95) : REER, horizon 30 ans et objectif 1 000 000 $ sont plausibles et utiles pour un contexte professionnel.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Pas de formulations trompeuses, pas d'absolus probl\u00e9matiques, longueur des options homog\u00e8ne, pas de pattern \u00e9vident favorisant une option particuli\u00e8re. Le format est propre.\n\n8) Qualit\u00e9 de l'explication (0.95) : L'explication donne la bonne formule et le bon raisonnement, et indique bri\u00e8vement pourquoi les autres options sont incorrectes. Pour l'apprentissage, elle pourrait ajouter la valeur interm\u00e9diaire (rapport FV/PV) et la m\u00e9thode par logarithmes pour \u00eatre encore plus p\u00e9dagogique.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.00) : Texte clair, fran\u00e7ais correct, pas de r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou \u00ab mat\u00e9riel \u00bb.\n\nConclusion : C'est une bonne question, adapt\u00e9e aux examens de finance r\u00e9glementaire. Elle peut \u00eatre utilis\u00e9e telle quelle en production. Quelques am\u00e9liorations mineures (voir suggestions) pourraient la rendre encore plus p\u00e9dagogique et robuste.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.95,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2188,
+            "completion_tokens": 2453,
+            "total_tokens": 4641
+          }
+        },
+        "timestamp": "2026-01-07T13:30:37.742740"
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Un client vous informe initialement d'une valeur nette de 332 800 $. Trois semaines plus tard, il r\u00e9v\u00e8le un passif suppl\u00e9mentaire de 48 000 $ et un actif suppl\u00e9mentaire (REER) de 3 000 $. Quel est l'effet net de ces nouvelles informations sur sa valeur nette ?",
+      "options": {
+        "A": "La valeur nette augmente de 3 000 $.",
+        "B": "La valeur nette diminue de 45 000 $.",
+        "C": "La valeur nette diminue de 48 000 $.",
+        "D": "La valeur nette diminue de 51 000 $."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Impact des ajustements d'actifs et de passifs sur la valeur nette (valeur nette = actifs \u2212 passifs).",
+      "difficulty_notes": "Il faut correctement combiner augmentations d'actifs et augmentations de passifs; erreur fr\u00e9quente : additionner les montants sans tenir compte des signes.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Retient l'augmentation du passif et omet l'ajout de l'actif."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Compte la hausse du REER et omet l'ajustement du passif."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Additionne les montants des ajustements au lieu de les compenser."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:15:01.427156",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Le passif additionnel de 48 000 $ diminue la valeur nette tandis que le REER de 3 000 $ l'augmente, donc l'effet net = 3 000 $ \u2212 48 000 $ = \u221245 000 $. Cela d\u00e9coule directement de la formule valeur nette = actifs \u2212 passifs; on ajoute les nouveaux actifs et passifs, puis on calcule la variation. Pourquoi C est incorrecte: Elle retient seulement la baisse de 48 000 $ en ignorant l'actif REER de 3 000 $. Pourquoi A est incorrecte: Elle ne tient compte que de l'augmentation de 3 000 $ et omet le passif suppl\u00e9mentaire de 48 000 $. Pourquoi D est incorrecte: Elle combine mal les signes, donnant \u221251 000 $ comme si le REER \u00e9tait soustrait au lieu d'\u00eatre ajout\u00e9.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.138962",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement avec le contenu (1.0) : La question porte directement sur le concept fondamental de valeur nette (actifs \u2212 passifs), qui est appropri\u00e9 pour la formation en finance personnelle et la r\u00e9glementation. Le fran\u00e7ais est correct et la terminologie est ad\u00e9quate.\n\n2) Calibration de la difficult\u00e9 (0.75) : La question est de faible complexit\u00e9 \u2014 elle n\u00e9cessite un raisonnement arithm\u00e9tique en deux \u00e9tapes (ajouter l'actif, ajouter le passif, calculer l'effet net). C'est adapt\u00e9 pour v\u00e9rifier la ma\u00eetrise d'un concept de base mais reste simple pour un examen de niveau avanc\u00e9. Notez que ce format est acceptable comme question de connaissance/application, mais ne teste pas des comp\u00e9tences plus sophistiqu\u00e9es.\n\n3) Ciblage des comp\u00e9tences cognitives (0.8) : La question exige une application et un petit calcul \u2014 elle n'atteint pas les niveaux sup\u00e9rieurs (analyse complexe, synth\u00e8se), mais elle teste correctement l'application d'une formule et la manipulation des signes (positif/n\u00e9gatif).\n\n4) Qualit\u00e9 des distracteurs (0.95) : Les distracteurs sont plausibles et align\u00e9s avec des erreurs courantes (tenir compte uniquement de l'actif, uniquement du passif, inversion des signes). Aucun distracteur n'est absurde et ils favorisent une \u00e9limination logique.\n\n5) Pr\u00e9cision num\u00e9rique (1.0) : Toutes les donn\u00e9es n\u00e9cessaires sont fournies, aucune ambigu\u00eft\u00e9 d'arrondissement, et les valeurs de r\u00e9ponse refl\u00e8tent des erreurs de calcul plausibles plut\u00f4t que des chiffres al\u00e9atoires.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario client plausible (r\u00e9v\u00e9lation d'actifs et de passifs suppl\u00e9mentaires) et repr\u00e9sentation fid\u00e8le d'une situation r\u00e9elle de travail.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d'antipatterns notables (pas de formulations absolues, pas d'option sensiblement plus longue, la bonne r\u00e9ponse n'est pas identifiable par format). Les options sont de longueur et complexit\u00e9 comparables.\n\n8) Qualit\u00e9 de l'explication (1.0) : L'explication fournie est claire, p\u00e9dagogique et justifie pourquoi les autres options sont incorrectes. Elle explicite le raisonnement (actifs \u2212 passifs) et d\u00e9montre le calcul.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : La question est formul\u00e9e clairement en fran\u00e7ais professionnel. Seul l\u00e9ger b\u00e9mol : l'information initiale (valeur nette initiale de 332 800 $) est superflue pour r\u00e9pondre \u00e0 la question telle qu'elle est pos\u00e9e (on ne demande que l'effet net des nouvelles informations), et pourrait distraire certains candidats.\n\nConclusion : La question est de bonne qualit\u00e9 pour v\u00e9rifier la compr\u00e9hension du calcul de la valeur nette et des erreurs courantes. Elle est approuvable pour un banc d'examens, en particulier comme item de difficult\u00e9 faible \u00e0 moyenne visant \u00e0 tester l'application basique d'un principe financier.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2166,
+            "completion_tokens": 2264,
+            "total_tokens": 4430
+          }
+        },
+        "timestamp": "2026-01-07T13:30:34.803866"
+      }
+    },
+    {
+      "question_id": "q_0007",
+      "question": "Mme Lefebvre, 58 ans, constate un d\u00e9ficit de tr\u00e9sorerie mensuel malgr\u00e9 des revenus stables. Quelle est la premi\u00e8re \u00e9tape la plus appropri\u00e9e pour identifier o\u00f9 r\u00e9duire ses d\u00e9penses?",
+      "options": {
+        "A": "Tenir le suivi d\u00e9taill\u00e9 des d\u00e9penses mensuelles (id\u00e9alement sur un an) pour ventiler les postes et rep\u00e9rer les d\u00e9penses discr\u00e9tionnaires \u00e9lev\u00e9es.",
+        "B": "Basculer sur un budget mensuel en divisant le revenu annuel par 12 et couper proportionnellement les cat\u00e9gories sup\u00e9rieures sans suivre les d\u00e9penses r\u00e9elles.",
+        "C": "Prioriser la r\u00e9duction des d\u00e9penses fixes (loyer, assurances) car ce sont des postes importants suppos\u00e9s g\u00e9n\u00e9rer des \u00e9conomies rapides.",
+        "D": "Augmenter imm\u00e9diatement les cotisations REER pour r\u00e9duire l\u2019imp\u00f4t et ainsi d\u00e9gager plus de revenu disponible pour compenser le d\u00e9ficit."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Suivi des d\u00e9penses et identification des d\u00e9penses discr\u00e9tionnaires vs non discr\u00e9tionnaires",
+      "difficulty_notes": "Difficile car certains conseillers pourraient privil\u00e9gier imm\u00e9diatement la restructuration de dettes ou l\u2019augmentation de revenus; ici la priorit\u00e9 est le diagnostic par suivi des d\u00e9penses.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "R\u00e9duction d\u2019imp\u00f4t per\u00e7ue comme moyen d\u2019augmenter le disponible; un candidat peut penser qu\u2019une d\u00e9duction fiscale am\u00e9liore le cash-flow imm\u00e9diat."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "M\u00e9thode simple et logique (revenu/12) qui para\u00eet rapide \u00e0 appliquer, mais ignore les d\u00e9penses saisonni\u00e8res et irr\u00e9guli\u00e8res r\u00e9v\u00e9l\u00e9es par un suivi d\u00e9taill\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les gros postes semblent offrir le plus d\u2019\u00e9conomie; un candidat peut confondre importance mon\u00e9taire et caract\u00e8re r\u00e9ductible ou discr\u00e9tionnaire."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:16:31.096664",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Tenir un suivi d\u00e9taill\u00e9 des d\u00e9penses permet d'identifier pr\u00e9cis\u00e9ment quels postes sont discr\u00e9tionnaires versus non-discr\u00e9tionnaires, et donc o\u00f9 des r\u00e9ductions auront le plus d'impact sans nuire aux besoins essentiels. Sans ce diagnostic, couper \u00e0 l'aveugle risque d'\u00eatre inefficace ou de r\u00e9duire des d\u00e9penses indispensables, ce qui illustre le concept test\u00e9 de suivi et de ventilation des postes de d\u00e9pense. Pourquoi D est incorrecte: Augmenter les cotisations REER n'am\u00e9liore pas imm\u00e9diatement la tr\u00e9sorerie disponible et peut r\u00e9duire le revenu disponible \u00e0 court terme. Pourquoi B est incorrecte: Un budget th\u00e9orique sans suivi r\u00e9el peut masquer les fuites de tr\u00e9sorerie et conduire \u00e0 des coupes inappropri\u00e9es. Pourquoi C est incorrecte: Les d\u00e9penses fixes sont souvent peu flexibles \u00e0 court terme, donc les cibler en priorit\u00e9 sans d'abord analyser les postes variables peut \u00eatre inefficace.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.138962",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Synth\u00e8se g\u00e9n\u00e9rale : La question est bien formul\u00e9e, r\u00e9aliste et pertinente pour un examen de finance personnelle / finance r\u00e9glementaire canadienne. Elle demande un raisonnement d'application et d'analyse (identifier la premi\u00e8re \u00e9tape logique pour g\u00e9rer un d\u00e9ficit de tr\u00e9sorerie) et les distracteurs sont cr\u00e9dibles et fond\u00e9s sur erreurs courantes. L'explication fournie est p\u00e9dagogique et justifie correctement la bonne r\u00e9ponse tout en indiquant pourquoi les autres options sont inappropri\u00e9es.\n\nCommentaires par crit\u00e8re :\n- Alignement au contenu (0.9) : La question s'inscrit clairement dans le champ du budget et de la gestion de tr\u00e9sorerie, mati\u00e8re typique du programme. La terminologie est appropri\u00e9e et en fran\u00e7ais correct. Note l\u00e9g\u00e8rement inf\u00e9rieure \u00e0 1.0 car elle n'indique pas explicitement un chapitre ou objectif d'apprentissage \u2014 ce n'est pas n\u00e9cessaire mais aurait l\u00e9g\u00e8rement renforc\u00e9 l'alignement.\n- Calibration de la difficult\u00e9 (0.8) : Niveau examen adapt\u00e9 \u2014 demande un raisonnement pratique rapide. Ce n'est pas tr\u00e8s difficile (pas de multi-\u00e9tapes complexes), mais c'est appropri\u00e9 pour une question \u00e0 choix multiple dans une banque d'examen.\n- Comp\u00e9tences cognitives (0.8) : La question teste l'application et l'analyse plut\u00f4t que la simple connaissance. Elle ne requiert pas de calculs num\u00e9riques, mais elle force l'\u00e9l\u00e8ve \u00e0 distinguer des approches op\u00e9rationnelles appropri\u00e9es.\n- Qualit\u00e9 des distracteurs (0.9) : B, C et D sont plausibles et correspondent \u00e0 erreurs courantes (budget th\u00e9orique sans donn\u00e9es r\u00e9elles; viser d\u00e9penses fixes; mauvaise utilisation des REER). Ils ne sont pas absurdes et stimulent un processus d'\u00e9limination.\n- Pr\u00e9cision num\u00e9rique / computationnelle (1.0) : Il n'y a pas de donn\u00e9es num\u00e9riques requises ; l'absence d'ambigu\u00eft\u00e9 de ce type rend ce crit\u00e8re pleinement satisfait.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Profil client cr\u00e9dible (\u00e2ge, sympt\u00f4me financier). Informations pr\u00e9sent\u00e9es sont celles qu'un conseiller recevrait en premier lieu ; la question refl\u00e8te bien la pratique professionnelle.\n- D\u00e9tection des anti-mod\u00e8les (0.8) : Pas d'utilisation d'absolus probl\u00e9matiques. Un l\u00e9ger anti-mod\u00e8le : la bonne r\u00e9ponse (A) est plus longue que les autres, ce qui peut parfois biaiser les candidats; toutefois, la longueur suppl\u00e9mentaire sert \u00e0 clarifier l'action (suivi d\u00e9taill\u00e9 sur une p\u00e9riode) et reste raisonnable.\n- Qualit\u00e9 de l'explication (0.9) : L'explication justifie la r\u00e9ponse correcte et donne des raisons pour lesquelles D, B et C sont incorrectes. Pour \u00eatre parfaite, elle pourrait briefer davantage sur quand certaines distracteurs pourraient \u00eatre appropri\u00e9es (par ex. C si les fixes sont ren\u00e9gociables) pour l'aspect p\u00e9dagogique.\n- Clart\u00e9 et lisibilit\u00e9 (1.0) : Formulation claire, fran\u00e7ais correct, pas de r\u00e9f\u00e9rence au \u00ab texte \u00bb ou au mat\u00e9riel. Le libell\u00e9 et les options sont compr\u00e9hensibles.\n\nConclusion : La question est approuvable telle quelle pour une banque d'examen. Elle respecte les exigences principales et les scores critiques sont sup\u00e9rieurs aux seuils demand\u00e9s.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2352,
+            "completion_tokens": 2259,
+            "total_tokens": 4611
+          }
+        },
+        "timestamp": "2026-01-07T13:31:05.063334"
+      }
+    },
+    {
+      "question_id": "q_0011",
+      "question": "Apr\u00e8s avoir pr\u00e9par\u00e9 l\u2019\u00e9tat des liquidit\u00e9s des Robert, vous notez un d\u00e9ficit de 6 000 $ et un poste \u00ab Divers \u00bb de 22 000 $. Quelle action prioritaire doit prendre le conseiller pour corriger le d\u00e9ficit ?",
+      "options": {
+        "A": "Vendre des actifs non enregistr\u00e9s ou r\u00e9allouer le portefeuille pour d\u00e9gager 22 000 $ du poste \u00ab Divers \u00bb et couvrir le d\u00e9ficit sans modifier d\u2019abord le suivi des d\u00e9penses discr\u00e9tionnaires.",
+        "B": "Augmenter imm\u00e9diatement les cotisations REER pour obtenir une d\u00e9duction fiscale et compenser le d\u00e9ficit, en supposant que l\u2019\u00e9conomie d\u2019imp\u00f4t g\u00e9n\u00e9rera rapidement des liquidit\u00e9s disponibles.",
+        "C": "Questionner pr\u00e9cis\u00e9ment les montants du poste \u00ab Divers \u00bb et instaurer un suivi des d\u00e9penses pour \u00e9laborer un \u00e9tat des flux de tr\u00e9sorerie projet\u00e9s et r\u00e9duire les d\u00e9penses discr\u00e9tionnaires.",
+        "D": "Contracter une marge de cr\u00e9dit pour combler le d\u00e9ficit et financer temporairement le poste \u00ab Divers \u00bb, en planifiant un remboursement ult\u00e9rieur sans prioriser d\u2019abord la ventilation des d\u00e9penses."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Diagnostic des flux de tr\u00e9sorerie et mise en place d\u2019un suivi des d\u00e9penses pour \u00e9laborer un \u00e9tat des flux de tr\u00e9sorerie projet\u00e9s.",
+      "difficulty_notes": "Exige jugement professionnel pour prioriser l\u2019investigation des postes non class\u00e9s plut\u00f4t que des actions imm\u00e9diates comme refinancer la dette; prend en compte aspects comportementaux.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utiliser un cr\u00e9dit \u00e0 court terme para\u00eet une solution rapide pour un d\u00e9ficit, m\u00eame si cela \u00e9vite d\u2019abord de clarifier des postes non d\u00e9taill\u00e9s."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Les candidats savent que les cotisations REER r\u00e9duisent l\u2019imp\u00f4t; ils peuvent croire \u00e0 tort que cela r\u00e8gle un manque de tr\u00e9sorerie \u00e0 court terme."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Liquider des actifs est une r\u00e9ponse courante aux besoins de liquidit\u00e9s, ce qui le rend attractif malgr\u00e9 l\u2019absence d\u2019analyse des d\u00e9penses sous-jacentes."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:18:06.804823",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le conseiller doit d'abord interroger pr\u00e9cis\u00e9ment le poste \u00ab Divers \u00bb et instaurer un suivi des d\u00e9penses pour identifier ce qui est r\u00e9current ou discr\u00e9tionnaire; sans cette ventilation, on risque d'appliquer des solutions inappropri\u00e9es ou co\u00fbteuses. Ce diagnostic permet d'\u00e9laborer un \u00e9tat de flux de tr\u00e9sorerie projet\u00e9 et de cibler des r\u00e9ductions de d\u00e9penses discr\u00e9tionnaires pour corriger durablement le d\u00e9ficit plut\u00f4t que d'emprunter ou de liquider des actifs inutilement.\n\nPourquoi D est incorrecte: Contracter une marge de cr\u00e9dit comble temporairement le d\u00e9ficit mais \u00e9vite d'identifier l'origine du poste \u00ab Divers \u00bb et peut alourdir les co\u00fbts financiers.\n\nPourquoi B est incorrecte: Augmenter les cotisations REER n'apporte pas de liquidit\u00e9s imm\u00e9diates et suppose \u00e0 tort que l'\u00e9conomie d'imp\u00f4t compensera le manque de tr\u00e9sorerie courant.\n\nPourquoi A est incorrecte: Vendre des actifs ou r\u00e9allouer le portefeuille sans ventiler d'abord le poste \u00ab Divers \u00bb risque des d\u00e9cisions de liquidit\u00e9 inefficaces ou fiscalement co\u00fbteuses.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.143911",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral: La question est bien cibl\u00e9e sur une comp\u00e9tence essentielle en planification financi\u00e8re (diagnostic de tr\u00e9sorerie et priorisation d'actions) et convient au niveau d'examen r\u00e9glementaire canadien. Elle exige un raisonnement d'analyse/\u00e9valuation (ne pas liquider/emmprunter sans diagnostiquer), utilise une terminologie appropri\u00e9e en fran\u00e7ais et les distracteurs sont plausibles et p\u00e9dagogiques.\n\nD\u00e9tails par crit\u00e8re:\n- Alignement avec le contenu (0.9): La question correspond clairement aux th\u00e8mes de gestion de tr\u00e9sorerie, budget et priorisation d'actions. Le vocabulaire est conforme aux pratiques professionnelles. L\u00e9g\u00e8re retenue car on ne sait pas explicitement le chapitre de r\u00e9f\u00e9rence, mais ce n'est pas n\u00e9cessaire.\n- Calibration de la difficult\u00e9 (0.85): La question demande une interpr\u00e9tation et une s\u00e9quence d'actions \u2014 bon niveau. Elle peut \u00eatre r\u00e9solue en 60\u201390 secondes par un candidat pr\u00e9par\u00e9. Score l\u00e9g\u00e8rement inf\u00e9rieur \u00e0 1 car l'indice num\u00e9rique (6 000 et 22 000) peut guider rapidement certains candidats vers l'option A sans r\u00e9flexion approfondie.\n- Ciblage des comp\u00e9tences cognitives (0.9): La question teste l'analyse et l'\u00e9valuation (raisonnement qualitatif) plut\u00f4t que la simple m\u00e9morisation; elle force une \u00e9limination logique des mauvaises options.\n- Qualit\u00e9 des distracteurs (0.9): A, B et D repr\u00e9sentent des erreurs professionnelles plausibles (liquidation d'actifs h\u00e2tive, mauvaise hypoth\u00e8se sur REER pour tr\u00e9sorerie, recours au cr\u00e9dit sans diagnostic). Les distracteurs sont cr\u00e9dibles et bas\u00e9s sur erreurs courantes. L\u00e9g\u00e8re retenue pour un l\u00e9ger d\u00e9s\u00e9quilibre de longueur et formulation entre options.\n- Pr\u00e9cision num\u00e9rique (1.0): Les nombres fournis (6 000 $ d\u00e9ficit, 22 000 $ poste \u00ab Divers \u00bb) suffisent pour poser le probl\u00e8me diagnostique; il n'y a pas d'ambigu\u00eft\u00e9 de calcul ou d'hypoth\u00e8se cach\u00e9e.\n- R\u00e9alisme du sc\u00e9nario (1.0): Sc\u00e9nario client r\u00e9aliste et professionnel; informations incompl\u00e8tes (poste \u00ab Divers \u00bb) refl\u00e8tent la pratique r\u00e9elle o\u00f9 un diagnostic est n\u00e9cessaire.\n- D\u00e9tection des anti-mod\u00e8les (0.9): Pas d'absurdit\u00e9, pas d'adverbes absolus probl\u00e9matiques, pas de r\u00e9p\u00e9tition de pattern \u00e9vident. L\u00e9g\u00e8re retenue pour une diff\u00e9rence mineure de longueur entre options.\n- Qualit\u00e9 de l'explication (1.0): L'explication fournie justifie clairement pourquoi C est correcte et pourquoi les autres sont incorrectes; elle est p\u00e9dagogique et utile pour l'apprentissage.\n- Clart\u00e9 et lisibilit\u00e9 (0.95): La formulation est claire et en bon fran\u00e7ais. Remarque mineure: les s\u00e9quences d'\u00e9chappement (p. ex. \"non enregistr\u0000e9s\") semblent provenir d'un encodage et devraient \u00eatre nettoy\u00e9es pour la version finale.\n\nConclusion: La question est de bonne qualit\u00e9 et approuvable pour un examen de finance r\u00e9glementaire canadienne. Elle \u00e9value des comp\u00e9tences analytiques pertinentes, contient des distracteurs p\u00e9dagogiques et une explication didactique compl\u00e8te.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2483,
+            "completion_tokens": 2034,
+            "total_tokens": 4517
+          }
+        },
+        "timestamp": "2026-01-07T13:31:35.880132"
+      }
+    },
+    {
+      "question_id": "q_0012",
+      "question": "Quel est le r\u00f4le principal d\u2019un \u00e9tat des flux de tr\u00e9sorerie projet\u00e9s dans la planification financi\u00e8re d\u2019un client ?",
+      "options": {
+        "A": "\u00c9valuer la disponibilit\u00e9 de liquidit\u00e9s en simulant les flux selon un sc\u00e9nario unique de rendement et de calendrier, pour d\u00e9terminer si les besoins de tr\u00e9sorerie sont couverts.",
+        "B": "Projeter les flux pour optimiser le calendrier fiscal des revenus et d\u00e9penses afin de r\u00e9duire l'imp\u00f4t \u00e0 court terme en ajustant les dates de rentr\u00e9es et sorties.",
+        "C": "Pr\u00e9voir les montants et les dates des rentr\u00e9es et sorties de fonds sur une p\u00e9riode donn\u00e9e afin de v\u00e9rifier que les recommandations sont r\u00e9alistes et r\u00e9alisables.",
+        "D": "Utiliser l'\u00e9tat projet\u00e9 pour d\u00e9montrer la rentabilit\u00e9 future du plan en calculant revenus et charges anticip\u00e9s sur la p\u00e9riode afin d'\u00e9valuer le b\u00e9n\u00e9fice attendu."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Objectif et utilit\u00e9 de l\u2019\u00e9tat des flux de tr\u00e9sorerie projet\u00e9s en planification financi\u00e8re.",
+      "difficulty_notes": "Peut \u00eatre confondu avec un simple budget ou un \u00e9tat de la valeur nette; la question teste la compr\u00e9hension de la fonction prospective et de v\u00e9rification de r\u00e9alisme.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise un concept r\u00e9el (timing fiscal des encaissements) ; un candidat peut croire qu'on projette la tr\u00e9sorerie principalement pour optimiser l'imp\u00f4t \u00e0 court terme."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond flux de tr\u00e9sorerie et compte de r\u00e9sultat : un candidat peut penser qu'on projette des revenus/charges pour mesurer la rentabilit\u00e9 plut\u00f4t que la liquidit\u00e9."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "La simulation de tr\u00e9sorerie est l\u00e9gitime, mais s'appuyer sur une seule hypoth\u00e8se est restrictif ; un candidat peut estimer qu'un sc\u00e9nario suffit \u00e0 valider la faisabilit\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:18:06.804823",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Un \u00e9tat des flux de tr\u00e9sorerie projet\u00e9s pr\u00e9voit les montants et les dates des rentr\u00e9es et sorties de fonds pour v\u00e9rifier que les recommandations sont r\u00e9alistes et r\u00e9alisables en identifiant les p\u00e9riodes de d\u00e9ficit ou d'exc\u00e9dent et en permettant d'ajuster le calendrier ou le financement. Il s'agit d'un outil de v\u00e9rification de faisabilit\u00e9 et de gestion de liquidit\u00e9s dans la planification financi\u00e8re, pas d'un calcul de rentabilit\u00e9 ou d'une optimisation fiscale primaire. Pourquoi B est incorrecte: L'Option B confond l'objectif principal (v\u00e9rifier timing et montants des flux) avec une optimisation fiscale qui est un objectif secondaire. Pourquoi D est incorrecte: L'Option D confond flux de tr\u00e9sorerie (liquidit\u00e9) et rentabilit\u00e9 (compte de r\u00e9sultat), alors que l'\u00e9tat projet\u00e9 \u00e9value la disponibilit\u00e9 de liquidit\u00e9s, pas le b\u00e9n\u00e9fice. Pourquoi A est incorrecte: L'Option D r\u00e9duit la projection \u00e0 un seul sc\u00e9nario de rendement/calendrier alors que l'\u00e9tat sert \u00e0 tester la faisabilit\u00e9 et peut \u00eatre utilis\u00e9 sous plusieurs sc\u00e9narios pour assurer la robustesse du plan.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.143911",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question cible correctement un concept fondamental de la planification financi\u00e8re (l'utilit\u00e9 d'un \u00e9tat des flux de tr\u00e9sorerie projet\u00e9s) et est formul\u00e9e en bon fran\u00e7ais. Les options couvrent des erreurs courantes de compr\u00e9hension (confusion entre liquidit\u00e9 et rentabilit\u00e9, r\u00e9duction \u00e0 un seul sc\u00e9nario, focalisation excessive sur l'optimisation fiscale), ce qui en fait un bon item pour un examen r\u00e9glementaire. D\u00e9tails par crit\u00e8re :\n\n- Alignement au contenu (1.0) : La terminologie est correcte et le th\u00e8me est directement pertinent pour la planification financi\u00e8re. La question est dans le champ attendu pour la mati\u00e8re.\n\n- Calibration de la difficult\u00e9 (0.8) : L'item est plut\u00f4t de difficult\u00e9 faible \u00e0 mod\u00e9r\u00e9e \u2014 il demande compr\u00e9hension et discrimination conceptuelle plut\u00f4t que raisonnement chiffr\u00e9 complexe. C'est appropri\u00e9 pour un QCM de type r\u00e8glementaire, m\u00eame si certains candidats experts le trouveront \u00e9l\u00e9mentaire.\n\n- Comp\u00e9tences cognitives (0.8) : L'exercice exige application et discrimination conceptuelle (capacit\u00e9 \u00e0 distinguer liquidit\u00e9 vs rentabilit\u00e9, et objectif principal vs objectifs secondaires). Il n'exige pas de calculs, mais il n'est pas purement mn\u00e9motechnique.\n\n- Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et fond\u00e9s sur des erreurs typiques. B et D repr\u00e9sentent des confusions courantes; A est proche de la bonne r\u00e9ponse mais incorrect parce qu'elle la restreint ind\u00fbment \u2014 ce qui en fait un distracteur p\u00e9dagogique de qualit\u00e9.\n\n- Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : Aucun calcul requis, donc aucun probl\u00e8me num\u00e9rique ni hypoth\u00e8se cach\u00e9e.\n\n- R\u00e9alisme du sc\u00e9nario (1.0) : Le contexte est professionnel et r\u00e9aliste. La formulation conceptuelle est adapt\u00e9e \u00e0 des situations clients.\n\n- D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'abus d'adverbes absolus ni d'options identiques formul\u00e9es diff\u00e9remment. Les longueurs des options sont comparables et il n'y a pas de pattern \u00e9vident.\n\n- Qualit\u00e9 de l'explication (0.75) : L'explication fournie est globalement bonne et p\u00e9dagogique \u2014 elle explique pourquoi C est correcte et pourquoi B et D sont incorrectes. Toutefois il y a une petite erreur/typo dans l'explication : la justification de pourquoi A est incorrecte mentionne \u00abL'Option D r\u00e9duit...\u00bb au lieu de \u00abL'Option A r\u00e9duit...\u00bb ou une formulation correcte. Cette confusion mineure nuit \u00e0 la clart\u00e9 de l'explication.\n\n- Clart\u00e9 et lisibilit\u00e9 (0.9) : La question et les options sont claires, sans r\u00e9f\u00e9rence interdite \u00e0 un texte source. L'explication gagnerait \u00e0 corriger la faute \u00e9voqu\u00e9e ci\u2011dessus.\n\nConclusion : L'item est de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne et peut \u00eatre approuv\u00e9 apr\u00e8s correction mineure de l'explication. Il remplit les crit\u00e8res critiques demand\u00e9s et obtient un score global \u00e9lev\u00e9.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.75,
+          "clarity": 0.9,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2401,
+            "completion_tokens": 2353,
+            "total_tokens": 4754
+          }
+        },
+        "timestamp": "2026-01-07T13:31:57.142098"
+      }
+    },
+    {
+      "question_id": "q_0013",
+      "question": "Un couple souhaite constituer un fonds d\u2019urgence. Ils veulent une r\u00e9serve facilement accessible et stable en valeur; leur conseiller \u00e9voque plusieurs v\u00e9hicules. Quelle strat\u00e9gie est la plus appropri\u00e9e pour le fonds d\u2019urgence?",
+      "options": {
+        "A": "Constituer l\u2019\u00e9quivalent de 3 \u00e0 6 mois de frais de subsistance dans des placements tr\u00e8s liquides et \u00e0 valeur stable (compte d\u2019\u00e9pargne, CPG encaissable, titres du march\u00e9 mon\u00e9taire).",
+        "B": "Conserver l'\u00e9quivalent d'un mois de frais dans un compte d'\u00e9pargne \u00e0 haut rendement et investir le reste en fonds d'obligations \u00e0 court terme pour un meilleur rendement.",
+        "C": "Constituer 3-6 mois de frais en une strat\u00e9gie de ladder de CPG et obligations \u00e0 court terme, en allouant une petite part \u00e0 ETF actions pour capter rendement suppl\u00e9mentaire.",
+        "D": "Constituer l'\u00e9quivalent d'un an de frais dans des comptes d'\u00e9pargne et CPG \u00e0 courte \u00e9ch\u00e9ance afin d'\u00e9viter de vendre des placements en cas de crise et garantir une s\u00e9curit\u00e9 maximale."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Taille et v\u00e9hicules appropri\u00e9s d\u2019un fonds d\u2019urgence (liquidit\u00e9 et stabilit\u00e9 de la valeur).",
+      "difficulty_notes": "N\u00e9cessite \u00e9quilibrer liquidit\u00e9 vs rendement; certains clients pr\u00e9f\u00e9reront une marge de cr\u00e9dit comme solution compl\u00e9mentaire, ce qui peut pr\u00eater \u00e0 confusion.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Semble logique : un mois offre liquidit\u00e9 imm\u00e9diate et les obligations court terme paraissent stables, mais couvre insuffisamment les urgences plus longues."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Combine des outils r\u00e9els (ladder, CPG, ETF) et para\u00eet \u00e9quilibr\u00e9, mais m\u00e9lange liquidit\u00e9/stabilit\u00e9 avec placements actions plus volatils."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Tr\u00e8s prudent et liquide, ce qui peut rassurer; toutefois la taille (12 mois) augmente le co\u00fbt d'opportunit\u00e9 et d\u00e9passe la recommandation usuelle."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:20:00.813627",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Elle pr\u00e9conise 3\u20136 mois de frais dans des v\u00e9hicules tr\u00e8s liquides et \u00e0 valeur stable (compte d\u2019\u00e9pargne, CPG encaissable, titres du march\u00e9 mon\u00e9taire), garantissant acc\u00e8s imm\u00e9diat et pr\u00e9servation du capital. Cette taille et ces v\u00e9hicules privil\u00e9gient la liquidit\u00e9 et la stabilit\u00e9 n\u00e9cessaires pour couvrir des chocs de revenu \u00e0 court terme sans exposer le fonds \u00e0 la volatilit\u00e9 des march\u00e9s. Pourquoi B est incorrecte: Investir la majeure partie en fonds d'obligations \u00e0 court terme augmente le risque de fluctuation de valeur et peut r\u00e9duire la liquidit\u00e9 imm\u00e9diate par rapport \u00e0 des comptes d\u2019\u00e9pargne. Pourquoi C est incorrecte: Allouer m\u00eame une petite part \u00e0 ETF actions introduit une volatilit\u00e9 inadapt\u00e9e pour une r\u00e9serve destin\u00e9e \u00e0 d\u00e9penses urgentes. Pourquoi D est incorrecte: Constituer l\u2019\u00e9quivalent d\u2019un an immobilise excessivement des capitaux et d\u00e9passe g\u00e9n\u00e9ralement le besoin, r\u00e9duisant l\u2019efficacit\u00e9 du fonds d\u2019urgence.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.143911",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne. Elle est r\u00e9dig\u00e9e en fran\u00e7ais correct (\u00e0 l'exception d'artefacts d'encodage visibles dans l'\u00e9nonc\u00e9 fourni) et porte sur un sujet pertinent (constitution d'un fonds d'urgence), avec une seule meilleure r\u00e9ponse bien justifi\u00e9e. D\u00e9tails par crit\u00e8re :\n\n1) Alignement contenu (0.9) : La question correspond clairement \u00e0 des notions de gestion de tr\u00e9sorerie et de profil de risque client \u2014 th\u00e8mes pr\u00e9sents dans la plupart des programmes de conformit\u00e9/finance personnelle. Aucun \u00e9l\u00e9ment hors-sujet. Score l\u00e9g\u00e8rement inf\u00e9rieur \u00e0 1.0 seulement parce qu'on ne peut pas v\u00e9rifier un chapitre source sp\u00e9cifique, mais conceptuellement bien align\u00e9.\n\n2) Calibration difficult\u00e9 (0.8) : Niveau adapt\u00e9 \u00e0 un QCM d'examen r\u00e9glementaire \u2014 demande d'appliquer une r\u00e8gle pratique (taille et v\u00e9hicules d'un fonds d'urgence). C'est plut\u00f4t de difficult\u00e9 mod\u00e9r\u00e9e et peut \u00eatre r\u00e9pondu en temps limit\u00e9 (60\u201390 s). Pour \u00eatre plus exigeante, la question pourrait inclure circonstances client (revenu variable, acc\u00e8s \u00e0 marge, structure familiale) qui compliqueraient le choix.\n\n3) Comp\u00e9tences cognitives (0.8) : Teste l'application et l'\u00e9valuation (comparer liquidit\u00e9, stabilit\u00e9, rendement). Ne requiert pas de calcul mais demande justification et \u00e9limination logique. Score >0.7 appropri\u00e9.\n\n4) Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont plausibles et repr\u00e9sentent des erreurs de jugement r\u00e9alistes (sous-provisionner la liquidit\u00e9; exposer le fonds \u00e0 actions; surcapitaliser le fonds). Ils sont grammaticalement corrects et similaires en longueur; aucun distracteur n'est manifestement absurde. Quelques formulations pourraient \u00eatre rendues l\u00e9g\u00e8rement plus pi\u00e9geuses pour mieux s\u00e9parer les candidats tr\u00e8s comp\u00e9tents des autres.\n\n5) Pr\u00e9cision num\u00e9rique (1.0) : Les quantit\u00e9s (1 mois, 3\u20136 mois, 1 an) sont explicites ; aucune donn\u00e9e manquante ou ambigu\u00eb. Aucune ambigu\u00eft\u00e9 d'unit\u00e9s.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario client simple et r\u00e9aliste (couple voulant un fonds d'urgence). Les choix propos\u00e9s refl\u00e8tent des pratiques courantes en conseil.\n\n7) D\u00e9tection anti-mod\u00e8les (0.9) : Pas de mots absolus probl\u00e9matiques, pas de r\u00e9p\u00e9tition de pattern \u00e9vidente, longueur des options comparable. Petite perte de points pour la l\u00e9g\u00e8re diff\u00e9rence de d\u00e9tail entre options (ex. A est concise et claire), mais rien de critique.\n\n8) Qualit\u00e9 de l'explication (0.95) : L'explication fournie justifie clairement pourquoi A est correcte et explique bri\u00e8vement pourquoi B/C/D sont inad\u00e9quates. Elle est p\u00e9dagogique et utile pour l'apprentissage. Une pr\u00e9cision suppl\u00e9mentaire sur le compromis rendement vs liquidit\u00e9 (inflation/taxe) pourrait encore enrichir l'explication, mais ce n'est pas requis ici.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.9) : Formulation professionnelle et compr\u00e9hensible. Remarque technique : le texte soumis contient des s\u00e9quences d'\u00e9chappement Unicode (par ex. \\u2019) \u2014 il faut s'assurer que l'\u00e9nonc\u00e9 final affiche correctement les apostrophes et caract\u00e8res accentu\u00e9s pour les candidats.\n\nConclusion : La question peut \u00eatre approuv\u00e9e telle quelle pour un examen de finance r\u00e9glementaire; elle remplit les exigences minimales et pr\u00e9sente une bonne valeur p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.9,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2390,
+            "completion_tokens": 2364,
+            "total_tokens": 4754
+          }
+        },
+        "timestamp": "2026-01-07T13:31:54.953741"
+      }
+    },
+    {
+      "question_id": "q_0014",
+      "question": "Un client veut accumuler 75 000 $ en 15 ans en versant des sommes fixes chaque mois et il anticipe un rendement r\u00e9el (apr\u00e8s inflation et imp\u00f4ts) de 3 % par an. Quel versement mensuel doit-il effectuer pour atteindre cet objectif?",
+      "options": {
+        "A": "Environ 330,51 $ par mois.",
+        "B": "Environ 3 966,12 $ par an.",
+        "C": "Environ 4 807,38 $ par mois.",
+        "D": "Environ 329,69 $ par mois."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Calcul du paiement p\u00e9riodique (PMT) pour une valeur future avec conversion du taux annuel en taux p\u00e9riodique mensuel.",
+      "difficulty_notes": "Exige conversion du taux annuel en taux mensuel et usage d\u2019une calculatrice financi\u00e8re ou de la formule d\u2019annuit\u00e9; arrondissements peuvent l\u00e9g\u00e8rement varier le r\u00e9sultat.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Annualise le paiement mensuel plut\u00f4t que de fournir le montant mensuel demand\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "A appliqu\u00e9 la formule mais a utilis\u00e9 15 p\u00e9riodes (ann\u00e9es) au lieu de 180 mois, gonflant le PMT."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Suppose des versements au d\u00e9but de chaque mois (rente due), ce qui r\u00e9duit l\u00e9g\u00e8rement le paiement requis."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:20:00.813627",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Le taux annuel de 3 % est converti en taux mensuel r = 0,03/12 = 0,0025 avec n = 15\u00d712 = 180 p\u00e9riodes; en utilisant la formule FV = PMT\u00b7((1+r)^n \u2212 1)/r on obtient PMT = FV\u00b7r/((1+r)^n \u2212 1) \u2248 75000\u00b70,0025/((1,0025)^180 \u2212 1) \u2248 330,51 $ par mois. Ceci illustre le concept test\u00e9 : convertir le taux annuel en taux p\u00e9riodique puis calculer le paiement p\u00e9riodique pour une valeur future donn\u00e9e. Pourquoi B est incorrecte: c'est le total annuel \u00e9quivalent (\u2248330,51\u00d712 \u2248 3 966,12 $) alors que la question demande un versement mensuel. Pourquoi C est incorrecte: 4 807,38 $/mois est beaucoup trop \u00e9lev\u00e9 et r\u00e9sulte d'une erreur de calcul ou d'un mauvais horizon. Pourquoi D est incorrecte: 329,69 $ est proche mais diff\u00e8re par arrondis ou approximation du taux p\u00e9riodique et n'est pas la valeur pr\u00e9cise attendue.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.143911",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien r\u00e9dig\u00e9e en fran\u00e7ais, pertinente pour le contenu de valorisation des flux (valeur future d'une rente) et adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire. Elle exige la conversion du taux annuel en taux p\u00e9riodique et l'application correcte de la formule de valeur future d'une annuit\u00e9 \u2014 op\u00e9ration en plusieurs \u00e9tapes appropri\u00e9e pour le niveau d'examen.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement du contenu (1.0) : La question cible explicitement le calcul de paiements p\u00e9riodiques pour une valeur future \u2014 sujet fondamental et attendu dans le programme. Le libell\u00e9 et la terminologie sont appropri\u00e9s et en fran\u00e7ais correct.\n- Calibration de la difficult\u00e9 (0.90) : La question demande plusieurs \u00e9tapes (conversion du taux, calcul d'une annuit\u00e9) et ne peut pas \u00eatre r\u00e9solue par simple rep\u00e9rage d'un mot-cl\u00e9. Le niveau est adapt\u00e9 \u00e0 une question \u00e0 choix multiple en contexte d'examen (\u224860\u201390 s avec calculatrice).\n- Ciblage des comp\u00e9tences cognitives (0.90) : Teste l'application quantitative et la compr\u00e9hension des conversions de p\u00e9riodicit\u00e9 \u2014 comp\u00e9tence importante. La logique d'\u00e9limination est possible (p.ex. rep\u00e9rer B en montant annuel), mais un calcul complet reste requis.\n- Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont majoritairement plausibles : B est une conversion annuelle plausible (bonne source d'erreur), D est tr\u00e8s proche de la bonne r\u00e9ponse (pi\u00e8ge d'arrondis), C est visiblement trop \u00e9lev\u00e9 et un peu moins convaincant mais peut repr\u00e9senter une erreur grave de compr\u00e9hension. Dans l'ensemble, les distracteurs refl\u00e8tent des erreurs courantes plut\u00f4t que des nombres al\u00e9atoires, mais C pourrait \u00eatre rendu plus subtile.\n- Pr\u00e9cision num\u00e9rique (1.0) : Toutes les donn\u00e9es n\u00e9cessaires sont fournies (FV, dur\u00e9e, taux annuel) et les unit\u00e9s sont claires. La formule et la conversion mensuelle sont correctement indiqu\u00e9es dans l'explication. Aucune hypoth\u00e8se cach\u00e9e d\u00e9tect\u00e9e.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario client simple et r\u00e9aliste (\u00e9pargner par versements mensuels pour atteindre une cible sur 15 ans) \u2014 fid\u00e8le au contexte professionnel.\n- D\u00e9tection des anti-mod\u00e8les (0.90) : Pas de mots absolus ni de pattern \u00e9vident. La seule l\u00e9g\u00e8re faiblesse est la proximit\u00e9 entre A et D (arrondis) \u2014 acceptable comme pi\u00e8ge d'arrondi mais \u00e0 surveiller.\n- Qualit\u00e9 de l'explication (0.95) : L'explication donne la conversion du taux, la formule utilis\u00e9e et justifie pourquoi A est correcte ; elle commente \u00e9galement rapidement pourquoi les autres options sont incorrectes. P\u00e9dagogiquement satisfaisante. On pourrait compl\u00e9ter par une valeur interm\u00e9diaire (p.ex. valeur de (1+r)^n \u2212 1) pour plus de transparence.\n- Clart\u00e9 et lisibilit\u00e9 (0.95) : R\u00e9daction claire et professionnelle. Aucune r\u00e9f\u00e9rence au \u00ab texte \u00bb ou au mat\u00e9riel source.\n\nConclusion : La question respecte les normes de qualit\u00e9 et est approuvable pour l'utilisation en pr\u00e9paration/examen. Elle est pr\u00e9cise, r\u00e9aliste et p\u00e9dagogiquement utile.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2229,
+            "completion_tokens": 3114,
+            "total_tokens": 5343
+          }
+        },
+        "timestamp": "2026-01-07T13:32:11.871467"
+      }
+    },
+    {
+      "question_id": "q_0015",
+      "question": "Une cliente envisage plusieurs options pour couvrir une urgence: (A) puiser dans son REER, (B) emprunter sur la valeur de rachat d\u2019une assurance vie permanente, (C) utiliser une marge de cr\u00e9dit pr\u00e9\u00e9tablie, (D) retirer d\u2019un compte d\u2019\u00e9pargne liquide. Quelle option est la moins recommand\u00e9e pour financer une urgence?",
+      "options": {
+        "A": "Utiliser une marge de cr\u00e9dit pr\u00e9\u00e9tablie",
+        "B": "Emprunter sur la valeur de rachat d\u2019une assurance",
+        "C": "Piocher dans son REER (retrait d\u2019un REER).",
+        "D": "Retirer d\u2019un compte d\u2019\u00e9pargne liquide disponible"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Cons\u00e9quences fiscales et d\u2019\u00e9pargne des retraits de REER en situation d\u2019urgence.",
+      "difficulty_notes": "Peut \u00eatre confondu avec d\u2019autres m\u00e9canismes (ex. pr\u00eats sur assurance vie ou HBP/REEP) et implique de conna\u00eetre l\u2019impact fiscal imm\u00e9diat et \u00e0 long terme.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Per\u00e7ue comme liquidit\u00e9 interne sans imp\u00f4t, mais n\u00e9glige l\u2019impact sur la police et le risque de perte de couverture."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Attirante pour l'acc\u00e8s rapide et des taux potentiellement bas, mais suppose \u00e0 tort que le co\u00fbt d'int\u00e9r\u00eat est inf\u00e9rieur au co\u00fbt d'opportunit\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Logique pour la liquidit\u00e9 imm\u00e9diate et l'absence d'imp\u00f4t sur les retraits, mais r\u00e9duit la r\u00e9serve d'urgence et la croissance d'\u00e9pargne."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:20:00.813627",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Retirer d\u2019un REER d\u00e9clenche un revenu imposable imm\u00e9diat, entra\u00eene des retenues \u00e0 la source possibles et r\u00e9duit la capacit\u00e9 d\u2019\u00e9pargne-retraite \u00e0 l\u2019abri de l\u2019imp\u00f4t, ce qui rend ce choix co\u00fbteux et peu souhaitable pour une urgence. Le concept test\u00e9 est que les retraits de REER ont des cons\u00e9quences fiscales et compromettent l\u2019objectif d\u2019\u00e9pargne-retraite, contrairement \u00e0 des solutions de liquidit\u00e9 qui pr\u00e9servent l\u2019avantage fiscal ou la structure du patrimoine.\nPourquoi B est incorrecte: Emprunter sur la valeur de rachat conserve la croissance \u00e0 l\u2019abri d\u2019imp\u00f4t et \u00e9vite un retrait imposable, malgr\u00e9 le co\u00fbt des int\u00e9r\u00eats et l\u2019impact possible sur la valeur nette.\nPourquoi A est incorrecte: Utiliser une marge pr\u00e9\u00e9tablie donne une liquidit\u00e9 rapide sans incidence fiscale imm\u00e9diate, mais comporte un co\u00fbt d\u2019int\u00e9r\u00eat et un risque si elle est garantie par des actifs.\nPourquoi D est incorrecte: Retirer d\u2019un compte d\u2019\u00e9pargne liquide \u00e9vite la fiscalit\u00e9 et pr\u00e9serve les placements \u00e0 long terme, m\u00eame si cela r\u00e9duit la r\u00e9serve d\u2019urgence disponible.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.143911",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nPoints forts\n- Pertinence : La question porte sur un th\u00e8me r\u00e9aliste et central de la planification financi\u00e8re (financer une urgence) et utilise la terminologie canadienne appropri\u00e9e (REER, valeur de rachat, marge de cr\u00e9dit). Elle est donc bien align\u00e9e avec le contenu attendu pour un examen de finance r\u00e9glementaire au Canada.\n- Distracteurs plausibles : Les quatre options sont cr\u00e9dibles dans un contexte r\u00e9el ; chacune repr\u00e9sente une strat\u00e9gie que des clients pourraient envisager, ce qui rend la question utile pour tester le jugement professionnel.\n- Explication p\u00e9dagogique : L'explication fournie pour la bonne r\u00e9ponse (retrait d'un REER) est pertinente \u2014 elle mentionne les cons\u00e9quences fiscales imm\u00e9diates et la perte d'enveloppe d'\u00e9pargne-retraite, ce qui justifie pourquoi ce choix est g\u00e9n\u00e9ralement le moins souhaitable.\n- R\u00e9alisme : Le sc\u00e9nario est concis et proche des d\u00e9cisions que doivent conseiller des conseillers financiers.\n\nPoints \u00e0 am\u00e9liorer / r\u00e9serves\n- Incoh\u00e9rence technique/pr\u00e9sentation : La liste initiale des options (A/B/C/D) diff\u00e8re de l'objet JSON des options (les libell\u00e9s sont r\u00e9ordonn\u00e9s). Cela peut semer la confusion lors de l'administration d'un examen (risque d'erreur de rep\u00e9rage). Ceci rel\u00e8ve d'un anti-mod\u00e8le important \u00e0 corriger.\n- Niveau cognitif : La question \u00e9value principalement la connaissance et l'\u00e9valuation de r\u00e8gles g\u00e9n\u00e9rales plut\u00f4t qu'un raisonnement multi-\u00e9tapes. Pour un examen de niveau sup\u00e9rieur, on pourrait exiger plus de contexte client (montant de l'urgence, tranche d'imp\u00f4t, existence de programmes comme le HBP/LLP) afin d'obliger un raisonnement plus nuanc\u00e9.\n- Clart\u00e9/nuances : L'affirmation \"la moins recommand\u00e9e\" est acceptable mais d\u00e9pend du contexte (p. ex. si le client a droit au HBP/LLP, un retrait REER peut \u00eatre acceptable). L'explication n'aborde pas ces exceptions ni les aspects pratiques comme les retenues \u00e0 la source typiques ou les taux applicables, ce qui pourrait \u00eatre utile p\u00e9dagogiquement.\n- Style mineur : Quelques coquilles mineures dans l'explication (ex. \"C est correcte\" au lieu de \"C'est correcte\") \u2014 pas r\u00e9dhibitoire mais \u00e0 corriger.\n\nConclusion\n- La question est globalement de bonne qualit\u00e9 et appropri\u00e9e pour la pr\u00e9paration \u00e0 un examen de finance r\u00e9glementaire canadienne. Les corrections \u00e0 apporter sont essentiellement de forme (aligner les libell\u00e9s/options) et d'am\u00e9lioration p\u00e9dagogique (ajouter ou mentionner les exceptions et pr\u00e9cisions possibles si on veut \u00e9lever la difficult\u00e9 ou r\u00e9duire l'ambigu\u00eft\u00e9).",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.6,
+          "explanation_quality": 0.8,
+          "clarity": 0.7,
+          "overall": 0.82,
+          "_token_usage": {
+            "prompt_tokens": 2261,
+            "completion_tokens": 2221,
+            "total_tokens": 4482
+          }
+        },
+        "timestamp": "2026-01-07T13:32:06.802970"
+      }
+    },
+    {
+      "question_id": "q_0016",
+      "question": "Un client vous demande s\u2019il peut \u00ab emprunter \u00bb sur son REER pour couvrir une urgence, sans recourir au RAP ni au REEP. Quelle est la r\u00e9ponse appropri\u00e9e \u00e0 lui fournir ?",
+      "options": {
+        "A": "Il est possible d'emprunter en utilisant un REER comme garantie sans le retrait; les int\u00e9r\u00eats sur ce pr\u00eat seraient d\u00e9ductibles si vous investissez les fonds pour g\u00e9n\u00e9rer un revenu imposable, pr\u00e9servant l'avantage fiscal.",
+        "B": "Vous pouvez retirer temporairement et recontribuer le m\u00eame montant au REER avant la fin de l'ann\u00e9e; la d\u00e9duction pour la nouvelle cotisation compensera l'inclusion au revenu, \u00e9vitant ainsi l'impact fiscal d\u00e9finitif.",
+        "C": "Retirer des fonds du REER et les transf\u00e9rer ensuite dans un CELI \u00e9vite l'imposition imm\u00e9diate : le montant plac\u00e9 au CELI cro\u00eetra libre d'imp\u00f4t, ce qui pr\u00e9serve l'avantage fiscal compar\u00e9 \u00e0 un retrait d\u00e9finitif.",
+        "D": "Il n\u2019est pas possible d\u2019emprunter sur un REER ; tout retrait (hors RAP/REEP) est inclus dans le revenu imposable, fait l\u2019objet d\u2019une retenue \u00e0 la source et entra\u00eene la perte du report d\u2019imp\u00f4t sur ces sommes."
+      },
+      "correct_answer": "D",
+      "concept_tested": "R\u00e8gles de retrait des REER et exceptions (RAP, REEP) \u2014 cons\u00e9quences fiscales des retraits",
+      "difficulty_notes": "Le pi\u00e8ge est de confondre \u00ab emprunter \u00bb et \u00ab retirer \u00bb ; il faut aussi conna\u00eetre les exceptions (RAP/REEP) et distinguer retenue \u00e0 la source et imp\u00f4t final \u00e0 payer.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond les r\u00e8gles du CELI (retraits non imposables et possibilit\u00e9 de recontribution) avec celles du REER; un candidat peut penser qu'un transfert pr\u00e9serve automatiquement le traitement fiscal."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "S'appuie sur l'id\u00e9e vraie de cotiser et de d\u00e9duire une contribution, mais omet les limites de droits de cotisation, la retenue \u00e0 la source et les cons\u00e9quences pratiques d'un retrait pr\u00e9alable."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "M\u00e9lange la notion r\u00e9elle d'int\u00e9r\u00eat d\u00e9ductible sur un pr\u00eat d'investissement avec l'id\u00e9e de garantir un pr\u00eat par un compte enregistr\u00e9; cela para\u00eet plausible \u00e0 quelqu'un qui conna\u00eet la d\u00e9ductibilit\u00e9 des int\u00e9r\u00eats."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:21:51.202947",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Sauf pour les exceptions RAP et REEP, tout retrait d\u2019un REER est imposable : l\u2019institution applique une retenue \u00e0 la source et le montant doit \u00eatre inclus dans le revenu de l\u2019ann\u00e9e, ce qui entra\u00eene la perte du report d\u2019imp\u00f4t sur ces sommes. Il n\u2019existe pas de m\u00e9canisme g\u00e9n\u00e9ral permettant de \u00ab emprunter \u00bb sur un REER sans d\u00e9clencher ces cons\u00e9quences fiscales. \n\nPourquoi C est incorrecte: Retirer puis transf\u00e9rer au CELI n\u2019efface pas l\u2019imposition ni la retenue \u00e0 la source, et le placement au CELI d\u00e9pend de l\u2019espace de cotisation disponible.\nPourquoi B est incorrecte: Recontribuer n\u2019annule pas r\u00e9troactivement l\u2019inclusion au revenu; une nouvelle cotisation est distincte et soumise aux droits de cotisation et au traitement fiscal normal.\nPourquoi A est incorrecte: Pledger un REER ne cr\u00e9e pas un emprunt exon\u00e9r\u00e9 d\u2019imp\u00f4t, et les int\u00e9r\u00eats ne sont d\u00e9ductibles que si le pr\u00eat est utilis\u00e9 pour g\u00e9n\u00e9rer un revenu imposable, donc l\u2019affirmation g\u00e9n\u00e9rale est trompeuse.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.143911",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e, pertinente pour un examen de finance r\u00e9glementaire canadienne et r\u00e9dig\u00e9e en bon fran\u00e7ais. Elle teste une connaissance importante et fr\u00e9quemment mal comprise des REER (REER, RAP, REEP). Les distracteurs sont plausibles et reposent sur des erreurs courantes de candidats, et l'explication fournie est correcte et p\u00e9dagogique.\n\nD\u00e9tails par crit\u00e8re :\n- content_alignment (1.0) : Terminologie appropri\u00e9e (REER, RAP, REEP), sujet directement li\u00e9 au contenu r\u00e9glementaire fiscal canadien ; pas de contenu hors-sujet.\n- difficulty_calibration (0.90) : Niveau adapt\u00e9 \u00e0 un examen r\u00e9glementaire \u2014 demande la connaissance d'une r\u00e8gle et de ses exceptions (RAP/REEP). R\u00e9solution r\u00e9aliste en 60\u201390 secondes.\n- cognitive_skill (0.85) : Exige application et jugement (conna\u00eetre le traitement fiscal d'un retrait vs exceptions). Pas de calcul num\u00e9rique complexe, mais n\u00e9cessite raisonnement professionnel.\n- distractor_quality (0.90) : Les trois distracteurs repr\u00e9sentent des id\u00e9es fausses plausibles (garantie, recontribution, transfert au CELI). Aucun distracteur n'est manifestement absurde ou grammaticalement incorrect.\n- numerical_accuracy (1.0) : Pas de donn\u00e9es num\u00e9riques requises; aucune ambigu\u00eft\u00e9 de calcul ou d'unit\u00e9.\n- scenario_realism (1.0) : Sc\u00e9nario client r\u00e9aliste et professionnel \u2014 question courante pour un conseiller.\n- anti_pattern_detection (0.90) : Aucune duplication triviale entre options. L'option D utilise une formulation ferme (\u00ab Il n\u2019est pas possible\u2026 \u00bb) mais elle est correcte dans le contexte pos\u00e9 (absence de RAP/REEP). Les longueurs des options sont raisonnablement \u00e9quilibr\u00e9es.\n- explanation_quality (0.90) : L'explication explique clairement pourquoi D est correcte et pourquoi C, B et A sont incorrectes ; elle est p\u00e9dagogique et utile pour l'apprentissage. Elle pourrait toutefois ajouter une pr\u00e9cision sur la nature de la retenue \u00e0 la source (par ex. qu'elle d\u00e9pend du montant) si l'on veut plus de d\u00e9tail p\u00e9dagogique.\n- clart\u00e9 (1.0) : \u00c9nonc\u00e9 et options clairs et bien r\u00e9dig\u00e9s. Aucune r\u00e9f\u00e9rence au \u00ab texte source \u00bb ou formulation proscrite.\n\nPoints mineurs observ\u00e9s :\n- Le terme \u00ab emprunter sur son REER \u00bb pourrait pr\u00eater \u00e0 deux interpr\u00e9tations (retirer des fonds vs utiliser le REER comme garantie pour un pr\u00eat). Dans le contexte, l'intention est claire, mais il est possible d'am\u00e9liorer la pr\u00e9cision du libell\u00e9 pour \u00e9liminer toute ambigu\u00eft\u00e9.\n- L'option A est l\u00e9g\u00e8rement plus longue que les autres ; ce n'est pas disqualifiant mais m\u00e9rite une petite concision.\n- L'explication pourrait, \u00e0 des fins p\u00e9dagogiques, rappeler bri\u00e8vement que la retenue \u00e0 la source est distincte de l'imp\u00f4t final d\u00fb et que le montant retir\u00e9 doit \u00eatre inclus dans le revenu de l'ann\u00e9e (d\u00e9j\u00e0 indiqu\u00e9, mais cela peut \u00eatre l\u00e9g\u00e8rement d\u00e9velopp\u00e9 pour renforcer la compr\u00e9hension).",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2469,
+            "completion_tokens": 2316,
+            "total_tokens": 4785
+          }
+        },
+        "timestamp": "2026-01-07T13:32:22.608666"
+      }
+    },
+    {
+      "question_id": "q_0018",
+      "question": "Quelle affirmation distingue le mieux le taux annuel indiqu\u00e9 (nominal) du taux annuel effectif (TAE) ?",
+      "options": {
+        "A": "Le TAE tient compte de la fr\u00e9quence de capitalisation et sera sup\u00e9rieur au taux nominal lorsque l\u2019int\u00e9r\u00eat est compos\u00e9 plus d\u2019une fois par ann\u00e9e.",
+        "B": "Le TAE est pr\u00e9sent\u00e9 comme le taux effectif apr\u00e8s prise en compte des frais et commissions, le taux nominal ne refl\u00e9tant que le taux d'int\u00e9r\u00eat brut.",
+        "C": "On confond parfois le taux nominal (taux de base avant ajustements macro) et le TAE pr\u00e9sent\u00e9 comme le rendement annualis\u00e9 net de l'inflation et du risque.",
+        "D": "Certains pr\u00e9sentent le TAE comme le taux nominal ajust\u00e9 par simple division par la fr\u00e9quence de capitalisation, partant d'une annualisation lin\u00e9aire des p\u00e9riodes."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Diff\u00e9rence entre taux nominal (APR) et taux annuel effectif (EAR/TAE) \u2014 impact de la fr\u00e9quence de capitalisation",
+      "difficulty_notes": "Peut porter \u00e0 confusion avec les termes APR/TAE; l\u2019exercice demande de comprendre l\u2019impact pratique de la fr\u00e9quence de composition (mensuelle, quotidienne, etc.).",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confusion fr\u00e9quente entre taux effectif et taux incluant frais : certains pensent que le TAE int\u00e8gre obligatoirement co\u00fbts et commissions."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Approche intuitive d'annualisation lin\u00e9aire : candidats appliquent une division simple plut\u00f4t que la formule exponentielle correcte."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "M\u00e9lange de notions macro\u00e9conomiques et de rendement : certains interpr\u00e8tent le TAE comme d\u00e9j\u00e0 corrig\u00e9 de l'inflation et du risque."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:21:51.202947",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Le TAE int\u00e8gre la fr\u00e9quence de capitalisation des int\u00e9r\u00eats : lorsque les int\u00e9r\u00eats sont compos\u00e9s plus d'une fois par ann\u00e9e, les int\u00e9r\u00eats gagn\u00e9s \u00e0 chaque p\u00e9riode s'ajoutent et le rendement annualis\u00e9 effectif d\u00e9passe le taux nominal. Le taux nominal indique simplement un pourcentage annuel sans tenir compte de la composition des p\u00e9riodes, d'o\u00f9 la diff\u00e9rence conceptuelle test\u00e9e ici.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.148930",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 et justification g\u00e9n\u00e9rale :\nLa question porte clairement sur une distinction fondamentale et pertinente en finance (taux nominal vs taux effectif) et utilise une terminologie appropri\u00e9e en fran\u00e7ais. La bonne r\u00e9ponse (A) est correcte et l'explication fournie est claire et p\u00e9dagogique : elle explique pourquoi la capitalisation multiple par an m\u00e8ne \u00e0 un taux effectif sup\u00e9rieur au taux nominal.\nD\u00e9tail par crit\u00e8re :\n- content_alignment (1.0) : La question est bien align\u00e9e avec le contenu attendu d'un chapitre sur le calcul des taux d'int\u00e9r\u00eat et la capitalisation ; terminologie ad\u00e9quate (taux nominal / taux annuel effectif).\n- difficulty_calibration (0.8) : Niveau adapt\u00e9 \u00e0 un QCM d'examen r\u00e9glementaire : question conceptuelle simple mais essentielle. Ce n'est pas de la pure m\u00e9morisation triviale, mais reste d'un niveau facile-moyen \u2014 raisonnable pour un QCM (60\u201390 s).\n- cognitive_skill (0.8) : La question demande de comprendre le m\u00e9canisme de capitalisation et d'\u00e9liminer des formulations trompeuses \u2014 elle teste la compr\u00e9hension et la capacit\u00e9 d'\u00e9limination, m\u00eame si elle ne demande pas de calcul num\u00e9rique.\n- distractor_quality (0.75) : Les distracteurs sont pour la plupart des confusions plausibles (B confond compounding et frais ; D propose une manipulation arithm\u00e9tique erron\u00e9e), ce qui est utile. Toutefois C est formul\u00e9e de fa\u00e7on confuse et moins plausible (m\u00e9lange inflation/risque/nominal) \u2014 un distracteur peu naturel. Globalement acceptable mais pourrait \u00eatre am\u00e9lior\u00e9.\n- numerical_accuracy (1.0) : Question conceptuelle ne n\u00e9cessitant pas de valeurs num\u00e9riques. Les unit\u00e9s et termes sont clairs (annuel, nominal, effectif).\n- scenario_realism (1.0) : Concept r\u00e9aliste et professionnellement pertinent ; pas d'hypoth\u00e8se irr\u00e9aliste.\n- anti_pattern_detection (1.0) : Pas d'antipatterns majeurs : pas d'absolus mal employ\u00e9s, pas de formulations dupliqu\u00e9es, longueur des options comparable.\n- explanation_quality (1.0) : L'explication fournie pour la bonne r\u00e9ponse est claire et p\u00e9dagogique. Elle pourrait gagner \u00e0 expliciter bri\u00e8vement pourquoi chaque distracteur est incorrect, mais l'essentiel est pr\u00e9sent.\n- clarity (0.95) : Librement compr\u00e9hensible en bon fran\u00e7ais. Les seuls petits b\u00e9mols : l'abr\u00e9viation \u00ab TAE \u00bb est utilis\u00e9e sans mentionner que certains environnements utilisent \u00ab TAEG/TAEG \u00bb pour indiquer des concepts l\u00e9g\u00e8rement diff\u00e9rents \u2014 ce n'est pas n\u00e9cessairement un d\u00e9faut, mais m\u00e9rite attention selon le public.\nConclusion : la question est de bonne qualit\u00e9 et appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne. Elle m\u00e9rite approbation apr\u00e8s quelques am\u00e9liorations mineures des distracteurs et de l'explication.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2203,
+            "completion_tokens": 2758,
+            "total_tokens": 4961
+          }
+        },
+        "timestamp": "2026-01-07T13:32:37.419669"
+      }
+    },
+    {
+      "question_id": "q_0019",
+      "question": "Les Miller ont des d\u00e9penses discr\u00e9tionnaires \u00e9lev\u00e9es et peinent \u00e0 \u00e9pargner pour la retraite. Quel document doit d\u2019abord \u00e9tablir le conseiller pour identifier clairement les flux d\u2019entr\u00e9e et de sortie de tr\u00e9sorerie du m\u00e9nage?",
+      "options": {
+        "A": "L'\u00e9tat des revenus imposables pour calculer la capacit\u00e9 d'\u00e9pargne nette",
+        "B": "L\u2019\u00e9tat des flux de tr\u00e9sorerie (tableau des flux de tr\u00e9sorerie).",
+        "C": "Le budget mensuel d\u00e9taill\u00e9 indiquant d\u00e9penses pr\u00e9vues et r\u00e9elles",
+        "D": "Le bilan personnel pour recenser actifs et passifs du m\u00e9nage"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Outils d\u2019\u00e9valuation de la situation financi\u00e8re \u2014 r\u00f4le de l\u2019\u00e9tat des flux de tr\u00e9sorerie",
+      "difficulty_notes": "Le candidat doit distinguer l\u2019\u00e9tat de la valeur nette (photo \u00e0 un instant) de l\u2019\u00e9tat des flux de tr\u00e9sorerie (p\u00e9riode), et comprendre lequel sert \u00e0 analyser les habitudes de d\u00e9penses.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le bilan montre la situation patrimoniale et peut sembler indiquer la capacit\u00e9 d'\u00e9pargne."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un budget identifie postes de d\u00e9penses mensuels, mais refl\u00e8te souvent des pr\u00e9visions plut\u00f4t que les flux effectifs."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Les revenus imposables aident \u00e0 estimer le revenu disponible, mais n'affichent pas les entr\u00e9es et sorties de tr\u00e9sorerie dans le temps."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:23:27.881717",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. L'\u00e9tat des flux de tr\u00e9sorerie recense de fa\u00e7on chronologique toutes les entr\u00e9es et sorties de liquidit\u00e9s du m\u00e9nage, montrant les exc\u00e9dents ou d\u00e9ficits et la r\u00e9currence des d\u00e9penses discr\u00e9tionnaires; c'est l'outil direct pour identifier o\u00f9 les flux emp\u00eachent l'\u00e9pargne. Il permet au conseiller d'\u00e9valuer imm\u00e9diatement la capacit\u00e9 d'\u00e9pargne et de cibler les r\u00e9ductions de d\u00e9penses n\u00e9cessaires, ce qui correspond au r\u00f4le des outils d'\u00e9valuation de la situation financi\u00e8re. Pourquoi D est incorrecte: Le bilan personnel recense actifs et passifs \u00e0 un instant T mais n'indique pas les flux de tr\u00e9sorerie p\u00e9riodiques. Pourquoi C est incorrecte: Le budget mensuel d\u00e9taille d\u00e9penses pr\u00e9vues et r\u00e9elles mais repose sur l'analyse des flux historiques; il vient apr\u00e8s l'\u00e9tablissement de l'\u00e9tat des flux. Pourquoi A est incorrecte: L'\u00e9tat des revenus imposables montre l'assiette fiscale mais n'affiche pas les sorties de tr\u00e9sorerie ni leur calendrier n\u00e9cessaires pour mesurer la capacit\u00e9 d'\u00e9pargne.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.148930",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est claire, r\u00e9aliste et utilise une terminologie professionnelle appropri\u00e9e en fran\u00e7ais. La bonne r\u00e9ponse (B : l'\u00e9tat des flux de tr\u00e9sorerie) est correcte et l'explication fournie justifie ad\u00e9quatement pourquoi c'est l'outil direct pour identifier les entr\u00e9es et sorties de liquidit\u00e9s du m\u00e9nage. D\u00e9tail par crit\u00e8re :\n\n1) Alignement avec le contenu et le programme (1.0) :\n- La question utilise la terminologie standard (\u00e9tat des flux de tr\u00e9sorerie, bilan personnel, budget) et reste dans le champ de la planification financi\u00e8re. La formulation est en bon fran\u00e7ais.\n\n2) Calibration de la difficult\u00e9 (0.80) :\n- Niveau adapt\u00e9 pour un examen r\u00e9glementaire : question de connaissance appliqu\u00e9e. Elle ne demande pas de calculs complexes ni d'\u00e9tapes longues, mais exige la capacit\u00e9 d'identifier l'outil le plus appropri\u00e9 pour analyser les flux de tr\u00e9sorerie. Elle est l\u00e9g\u00e8rement simple mais appropri\u00e9e pour un QCM de dur\u00e9e limit\u00e9e.\n\n3) Ciblage des comp\u00e9tences cognitives (0.80) :\n- La question teste l'application et la compr\u00e9hension pratique (choisir l'outil pertinent), plus que le simple rappel pur. Elle permet un raisonnement d'\u00e9limination raisonnable.\n\n4) Qualit\u00e9 des distracteurs (0.90) :\n- Les distracteurs sont plausibles et factuellement corrects dans d'autres contextes (p.ex. bilan pour richesse nette, budget pour gestion mensuelle, d\u00e9clarations de revenus pour assiette fiscale). Ils refl\u00e8tent erreurs courantes des candidats, en particulier la confusion entre budget et \u00e9tat des flux.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) :\n- Aucun calcul requis; aucun probl\u00e8me li\u00e9 aux nombres, arrondis ou hypoth\u00e8ses cach\u00e9es.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) :\n- Profil client simple et cr\u00e9dible (d\u00e9penses discr\u00e9tionnaires \u00e9lev\u00e9es, difficult\u00e9 \u00e0 \u00e9pargner). Information suffisante pour r\u00e9pondre sans \u00e9l\u00e9ments irr\u00e9alistes.\n\n7) D\u00e9tection des anti-mod\u00e8les (1.0) :\n- Les options sont de longueur et de style comparables; pas de formulations absolues probl\u00e9matiques; pas de r\u00e9p\u00e9tition de pattern biaisant la question.\n\n8) Qualit\u00e9 de l'explication (0.90) :\n- L'explication explique pourquoi B est pr\u00e9f\u00e9rable et donne une justification p\u00e9dagogique. Les justifications pour les distracteurs sont succinctes et pertinentes. Une petite am\u00e9lioration possible : \u00e9toffer bri\u00e8vement pourquoi le budget mensuel pourrait parfois \u00eatre confondu avec l'\u00e9tat des flux (clarifier la hi\u00e9rarchie/usage pratique).\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) :\n- Formulation professionnelle, compr\u00e9hensible et sans r\u00e9f\u00e9rence interdite \u00e0 un \u00ab texte source \u00bb. La question est bien formul\u00e9e en fran\u00e7ais.\n\nConclusion : La question est appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne et peut \u00eatre utilis\u00e9e telle quelle. Elle remplit les seuils requis pour approbation.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2260,
+            "completion_tokens": 1746,
+            "total_tokens": 4006
+          }
+        },
+        "timestamp": "2026-01-07T13:32:30.697057"
+      }
+    },
+    {
+      "question_id": "q_0020",
+      "question": "Un client dispose d\u2019une mise de fonds de 50 000 $, peut payer environ 2 000 $ par mois et obtient un pr\u00eat hypoth\u00e9caire \u00e0 3,5 % sur 25 ans. Quelle est la limite approximative du prix de la maison qu\u2019il peut se permettre?",
+      "options": {
+        "A": "Environ 449 320 $ (valeur actuelle de l\u2019hypoth\u00e8que \u2248 399 320 $ + mise de fonds 50 000 $).",
+        "B": "Environ 426 000 $ (V.A. de 24 000 $/an \u00e0 3,5 % sur 25 ans + mise de fonds 50 000 $)",
+        "C": "Environ 399 320 $ (V.A. de l'hypoth\u00e8que \u2248 399 320 $; montant financ\u00e9, hors mise de fonds)",
+        "D": "Environ 431 000 $ (V.A. de 2 000 $/mois \u00e0 3,5 % sur 240 mois + mise de fonds 50 000 $)"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Calcul de la valeur actuelle d\u2019une annuit\u00e9 (VTA) pour un pr\u00eat hypoth\u00e9caire \u2014 conversion du taux annuel en taux p\u00e9riodique et N en p\u00e9riodes mensuelles",
+      "difficulty_notes": "N\u00e9cessite de convertir le taux annuel en taux mensuel et d\u2019utiliser la formule de la valeur actuelle d\u2019une annuit\u00e9; des erreurs d\u2019arrondi ou d\u2019intervalle (mensuel vs annuel) peuvent fausser le r\u00e9sultat.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Calcul logique mais avec amortissement r\u00e9duit \u00e0 20 ans (240 mois), ce qui diminue la V.A. et le prix final."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond paiement mensuel et annuel (2 000 $ interpr\u00e9t\u00e9 comme 24 000 $/an), entra\u00eenant un calcul d'annuit\u00e9 annuel incorrect."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Calcule correctement la V.A. du pr\u00eat mais pr\u00e9sente le montant financ\u00e9 comme prix total, omettant d'ajouter la mise de fonds."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:23:27.881717",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. En convertissant 3,5 % en taux mensuel (0,035/12) et N = 25\u00d712 = 300, la VTA d\u2019une annuit\u00e9 de 2 000 $/mois est d\u2019environ 399 320 $; ajout\u00e9 \u00e0 la mise de fonds de 50 000 $, le prix maximal approch\u00e9 est \u2248 449 320 $. C\u2019est l\u2019application directe de la formule VTA PV = PMT\u00b7[1\u2212(1+i)^(\u2212n)]/i en p\u00e9riodes mensuelles.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.148930",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue pour un examen de finance r\u00e9glementaire canadienne. Elle demande une application num\u00e9rique en plusieurs \u00e9tapes (conversion du taux nominal annuel en taux mensuel, calcul de la valeur actuelle d'une annuit\u00e9, ajout de la mise de fonds), les distracteurs refl\u00e8tent des erreurs courantes et l'explication identifie correctement la m\u00e9thodologie. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu (0.9) : La question est clairement li\u00e9e aux calculs d'hypoth\u00e8que/valeur actuelle et utilise une terminologie adapt\u00e9e. Rien hors champ. \n\n2) Calibration de la difficult\u00e9 (0.9) : Niveau appropri\u00e9 \u2014 implique plusieurs \u00e9tapes de raisonnement mais reste r\u00e9alisable en 60\u201390 s pour un candidat entra\u00een\u00e9.\n\n3) Ciblage des comp\u00e9tences cognitives (0.9) : Teste l'application quantitative et le raisonnement proc\u00e9dural ; emp\u00eache une r\u00e9solution par simple rep\u00e9rage de mot-cl\u00e9.\n\n4) Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et bas\u00e9s sur erreurs typiques (calculer en annuel vs mensuel, oublier la mise de fonds, utiliser la dur\u00e9e erron\u00e9e). Ils ne sont pas absurde et demandent \u00e9limination raisonn\u00e9e.\n\n5) Pr\u00e9cision num\u00e9rique (0.95) : Toutes les donn\u00e9es n\u00e9cessaires sont fournies. Le calcul indiqu\u00e9 (i = 0,035/12, n = 300, PV \u2248 399 320 $) est correct \u00e0 l'arrondi; l'addition de la mise de fonds donne \u2248 449 320 $. L'\u00e9nonc\u00e9 pr\u00e9cise le taux nominal annuel mais implicitement suppose conversion mensuelle (ce qui est indiqu\u00e9 dans l'explication). \n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Profil client, paiements et dur\u00e9e r\u00e9alistes; cas professionnel et pertinent.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'utilisation d'absolus ou d'autres anti-mod\u00e8les notables. Les options A et C sont li\u00e9es (montant financ\u00e9 vs prix total) \u2014 c'est acceptable p\u00e9dagogiquement mais fonte possible de confusion mineure.\n\n8) Qualit\u00e9 de l'explication (0.95) : L'explication principale est correcte, claire et p\u00e9dagogique (formule d'annuit\u00e9 appliqu\u00e9e en p\u00e9riodes mensuelles). L'explication pourrait gagner \u00e0 mentionner bri\u00e8vement pourquoi chaque distracteur est incorrect, mais ce n'est pas obligatoire.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.9) : Formulation en fran\u00e7ais correcte et professionnelle. Quelques remarques mineures : incoh\u00e9rence l\u00e9g\u00e8re d'abr\u00e9viation (ex. \"VTA\" vs \"V.A.\") et l'affichage original contenait des s\u00e9quences d'\u00e9chappement Unicode (probablement artefact de copie) \u2014 cela ne nuit pas au fond mais vaut correction pour la pr\u00e9sentation.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.9,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2222,
+            "completion_tokens": 2784,
+            "total_tokens": 5006
+          }
+        },
+        "timestamp": "2026-01-07T13:32:53.695182"
+      }
+    },
+    {
+      "question_id": "q_0021",
+      "question": "Lors de l\u2019utilisation d\u2019une calculatrice financi\u00e8re pour calculer les paiements hypoth\u00e9caires mensuels, quel mode (d\u00e9but ou fin de p\u00e9riode) est g\u00e9n\u00e9ralement appropri\u00e9 pour la plupart des pr\u00eats hypoth\u00e9caires et pourquoi?",
+      "options": {
+        "A": "Le mode BGN (d\u00e9but), car en convertissant un taux nominal p\u00e9riodique on traite souvent les paiements comme intervenant au d\u00e9but.",
+        "B": "Choisir le mode BGN si des frais ou primes sont per\u00e7us \u00e0 l'avance, car les flux nets du pr\u00eat d\u00e9buteraient d\u00e8s l'origine.",
+        "C": "Le mode BGN (d\u00e9but de p\u00e9riode) est parfois utilis\u00e9 car un paiement en d\u00e9but r\u00e9duit l'int\u00e9r\u00eat accumul\u00e9 sur la p\u00e9riode.",
+        "D": "Le mode END (fin de p\u00e9riode), car la plupart des pr\u00eats hypoth\u00e9caires exigent des paiements \u00e0 la fin de chaque p\u00e9riode."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Param\u00e8tre de timing des paiements sur les calculatrices financi\u00e8res (mode END vs BGN)",
+      "difficulty_notes": "Pi\u00e8ge courant : confondre avec des produits \u00e0 versements d\u00e9but de p\u00e9riode (mode BGN) ou oublier que certaines calculatrices ont un autre mode par d\u00e9faut.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond le b\u00e9n\u00e9fice th\u00e9orique d'un paiement anticip\u00e9 avec la convention usuelle des pr\u00eats hypoth\u00e9caires."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "M\u00e9lange la proc\u00e9dure de conversion de taux avec l'hypoth\u00e8se de timing des paiements, rendant l'application erron\u00e9e."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement une logique de flux initial sans consid\u00e9rer que la plupart des \u00e9ch\u00e9ances hypoth\u00e9caires restent post\u00e9rieures."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:23:27.881717",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. La plupart des pr\u00eats hypoth\u00e9caires exigent des paiements \u00e0 la fin de chaque p\u00e9riode, donc le mode END (fin de p\u00e9riode) refl\u00e8te correctement le timing des flux et donne le calcul standard du paiement mensuel. Utiliser BGN d\u00e9placerait chaque paiement au d\u00e9but de la p\u00e9riode et modifierait le montant d'int\u00e9r\u00eat calcul\u00e9, ce qui ne correspond g\u00e9n\u00e9ralement pas aux contrats hypoth\u00e9caires courants. Le concept test\u00e9 est que le param\u00e8tre END vs BGN doit correspondre au moment r\u00e9el des paiements pour obtenir des r\u00e9sultats de calcul corrects.\n\nPourquoi C est incorrecte: Bien que payer au d\u00e9but r\u00e9duise l'int\u00e9r\u00eat accumul\u00e9, la plupart des hypoth\u00e8ques ne pr\u00e9voient pas de paiements en d\u00e9but de p\u00e9riode, donc l'\u00e9nonc\u00e9 n'est pas applicable au cas courant.\nPourquoi A est incorrecte: La conversion d'un taux nominal p\u00e9riodique n'impose pas de traiter les paiements comme intervenant au d\u00e9but; le choix BGN/END d\u00e9pend du contrat de paiement.\nPourquoi B est incorrecte: Des frais ou primes per\u00e7us \u00e0 l'avance affectent le flux initial mais n'indiquent pas que les paiements p\u00e9riodiques du pr\u00eat sont effectu\u00e9s au d\u00e9but de chaque p\u00e9riode.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.148930",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est claire, bien cibl\u00e9e et parfaitement adapt\u00e9e au domaine de la finance hypoth\u00e9caire. Elle utilise la terminologie appropri\u00e9e (BGN/END) et teste un concept fondamental (timing des paiements) important pour les examens de finance r\u00e9glementaire. L'explication fournie est correcte et p\u00e9dagogique. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu (1.0) : La question est explicitement li\u00e9e \u00e0 un concept central des math\u00e9matiques financi\u00e8res (mode de la calculatrice), la terminologie est correcte et la formulation en fran\u00e7ais est bonne.\n\n2) Calibration de la difficult\u00e9 (0.8) : Il s'agit d'une question de niveau basique \u00e0 interm\u00e9diaire \u2014 elle exige compr\u00e9hension conceptuelle plut\u00f4t que calculs longs. C'est appropri\u00e9 pour un examen (60\u201390 s), mais ce n'est pas une question \u00e0 multiple \u00e9tapes. Le niveau est coh\u00e9rent avec des items de connaissance/concept.\n\n3) Ciblage des comp\u00e9tences cognitives (0.8) : L'item exige application et compr\u00e9hension (savoir aligner le param\u00e8tre BGN/END avec le contrat de paiement). Il ne force pas de calcul num\u00e9rique complexe, mais la logique d'\u00e9limination est requise.\n\n4) Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs ou confusions courantes (p.ex. confondre conversion de taux et timing, ou confondre frais initiaux avec timing des paiements). Ils ne sont pas absurdes ni manifestement faux. Un l\u00e9ger chevauchement conceptuel entre A et C existe (voir anti\u2011pattern), mais dans l'ensemble ils sont de bonne qualit\u00e9.\n\n5) Pr\u00e9cision num\u00e9rique/comp. (1.0) : Aucun nombre n'est n\u00e9cessaire ; il n'y a pas d'ambigu\u00eft\u00e9 de calcul ni d'hypoth\u00e8ses cach\u00e9es. Le cadre de la calculatrice et le concept de timing sont coh\u00e9rents.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Le sc\u00e9nario est r\u00e9aliste et professionnel : il refl\u00e8te la pratique courante des pr\u00eats hypoth\u00e9caires canadiens (paiements en fin de p\u00e9riode).\n\n7) D\u00e9tection d'anti\u2011mod\u00e8les (0.8) : Pas d'anti\u2011mod\u00e8les majeurs. Remarque mineure : A et C expriment des raisons proches (les deux vantent un effet du paiement au d\u00e9but) \u2014 cela peut r\u00e9duire l\u00e9g\u00e8rement la diversit\u00e9 des distracteurs. Les options sont de longueur comparable et l'\u00e9nonc\u00e9 n'utilise pas termes absolus probl\u00e9matiques.\n\n8) Qualit\u00e9 de l'explication (1.0) : L'explication justifie correctement pourquoi D est la bonne r\u00e9ponse et pourquoi les autres options sont incorrectes. Elle est p\u00e9dagogique et non circulaire.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : Formulation professionnelle, lisible, sans r\u00e9f\u00e9rence interdite \u00e0 un texte. La question et les r\u00e9ponses sont compr\u00e9hensibles.\n\nConclusion : L'item peut \u00eatre approuv\u00e9 en l'\u00e9tat pour un examen de finance r\u00e9glementaire. Il teste un principe cl\u00e9 et les distracteurs sont pertinents. Le seul point mineur est un l\u00e9ger chevauchement d'argumentation entre deux distracteurs, mais cela n'emp\u00eache pas l'item d'\u00eatre valide et utile.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2386,
+            "completion_tokens": 1822,
+            "total_tokens": 4208
+          }
+        },
+        "timestamp": "2026-01-07T13:32:50.266119"
+      }
+    },
+    {
+      "question_id": "q_0022",
+      "question": "Un client place 10 000 $ \u00e0 un taux nominal de 10 % compos\u00e9 semestriellement pour 3 ans. Quelle sera la valeur capitalis\u00e9e \u00e0 l\u2019\u00e9ch\u00e9ance ?",
+      "options": {
+        "A": "13 400,96 $",
+        "B": "17 715,61 $",
+        "C": "13 310,00 $",
+        "D": "13 000,00 $"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Calcul de la valeur capitalis\u00e9e avec capitalisation plus fr\u00e9quente que annuelle (ajustement i et n : FV = PV\u00b7(1+i/f)^(n\u00b7f))",
+      "difficulty_notes": "N\u00e9cessite de convertir correctement le taux nominal en taux par p\u00e9riode et de bien ajuster le nombre total de p\u00e9riodes; erreurs fr\u00e9quentes sur f et l\u2019exposant.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Calcule la valeur future avec capitalisation annuelle (1,10)^3, confondant fr\u00e9quence de capitalisation."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Applique l'int\u00e9r\u00eat simple: 10 % \u00d7 3 ans = 30 %, puis 10 000 \u00b7 1,30."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Prend 10 % comme taux par semestre et calcule (1,10)^6 \u2014 taux par p\u00e9riode inadapt\u00e9 au taux nominal."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:25:05.789821",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. On utilise FV = PV\u00b7(1 + i/f)^(n\u00b7f) avec PV = 10 000, taux nominal 10 % compos\u00e9 semestriellement \u21d2 taux par p\u00e9riode = 0,10/2 = 0,05 et nombre de p\u00e9riodes = 3\u00b72 = 6, donc FV = 10 000\u00b7(1,05)^6 \u2248 13 400,96 $ qui correspond \u00e0 L'Option A. C'est l'application du principe d'ajustement du taux et du nombre de p\u00e9riodes pour une capitalisation plus fr\u00e9quente que annuelle.\n\nPourquoi C est incorrecte: Elle refl\u00e8te une capitalisation annuelle (10 % par an pour 3 ans) donnant 10 000\u00b71,10^3 = 13 310 $.\nPourquoi D est incorrecte: D correspond \u00e0 l'int\u00e9r\u00eat simple (10 %\u00d73) appliqu\u00e9 \u00e0 10 000, soit 13 000 $.\nPourquoi B est incorrecte: D traite \u00e0 tort 10 % comme taux par p\u00e9riode semiannuelle (1,10^6), soit 10 000\u00b71,10^6 = 17 715,61 $, plut\u00f4t que comme taux nominal annuel.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.150942",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement du contenu (1.0) : La question porte directement sur la capitalisation compos\u00e9e et le concept de taux nominal convertible semestriellement, qui sont des notions standard dans les cursus de finance. La formulation est en fran\u00e7ais correct.\n\n2) Calibration de la difficult\u00e9 (0.9) : La question demande une application en plusieurs \u00e9tapes (conversion du taux nominal en taux par p\u00e9riode et calcul du nombre de p\u00e9riodes), ce qui est appropri\u00e9 pour un QCM d'examen. Elle est plut\u00f4t de difficult\u00e9 faible \u00e0 moyenne, adapt\u00e9e au format (\u224860 s). J'ai l\u00e9g\u00e8rement minor\u00e9 car elle est essentiellement proc\u00e9durale sans pi\u00e8ge conceptuel profond.\n\n3) Comp\u00e9tences cognitives test\u00e9es (0.9) : La question exige un calcul et l'application d'une formule \u2014 c'est un bon test d'habilet\u00e9 quantitative pratique. Elle n'exige pas d'analyse qualitative \u00e9tendue, d'o\u00f9 la note l\u00e9g\u00e8rement inf\u00e9rieure \u00e0 1.\n\n4) Qualit\u00e9 des distracteurs (1.0) : Les trois distracteurs sont pertinents et refl\u00e8tent des erreurs typiques : capitalisation annuelle, int\u00e9r\u00eat simple, et interpr\u00e9tation erron\u00e9e du taux comme taux par p\u00e9riode. Ils sont plausibles et de longueur similaire.\n\n5) Pr\u00e9cision num\u00e9rique (1.0) : Toutes les donn\u00e9es n\u00e9cessaires sont fournies (PV, taux nominal, fr\u00e9quence, dur\u00e9e). L'absence d'ambigu\u00eft\u00e9 est claire. Les valeurs num\u00e9riques des distracteurs correspondent \u00e0 erreurs de calcul r\u00e9elles plut\u00f4t qu'\u00e0 des nombres arbitraires.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : M\u00eame si ce n'est pas un sc\u00e9nario client, l'\u00e9nonc\u00e9 est r\u00e9aliste et professionnel pour un examen de finance.\n\n7) D\u00e9tection des anti-mod\u00e8les (1.0) : Il n'y a pas de formulations dupliqu\u00e9es, d'\u00e9nonc\u00e9s absolus incorrects, ni d'incoh\u00e9rences \u00e9videntes dans les options. Les options sont \u00e9quilibr\u00e9es.\n\n8) Qualit\u00e9 de l'explication (0.85) : L'explication de la bonne r\u00e9ponse est claire et p\u00e9dagogique : formule affich\u00e9e, conversion du taux et du nombre de p\u00e9riodes, calcul abouti. Elle explique aussi pourquoi les distracteurs sont incorrects, ce qui ajoute de la valeur p\u00e9dagogique. Cependant, il y a une petite erreur r\u00e9dactionnelle : dans la phrase expliquant pourquoi B est incorrecte, l'explication mentionne par erreur la lettre \"D\" (\"Pourquoi B est incorrecte: D traite \u00e0 tort...\"). Cette coquille att\u00e9nue l\u00e9g\u00e8rement la qualit\u00e9 de l'explication.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : L'\u00e9nonc\u00e9, les options et l'explication sont clairs, professionnels et sans r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou \u00ab mat\u00e9riel \u00bb. Aucun terme ambigu.\n\nConclusion : Question de haute qualit\u00e9, approuv\u00e9e. L'erreur principale est une coquille mineure dans l'explication qui doit \u00eatre corrig\u00e9e.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 1.0,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.85,
+          "clarity": 1.0,
+          "overall": 0.95,
+          "_token_usage": {
+            "prompt_tokens": 2188,
+            "completion_tokens": 1803,
+            "total_tokens": 3991
+          }
+        },
+        "timestamp": "2026-01-07T13:32:59.900350"
+      }
+    },
+    {
+      "question_id": "q_0023",
+      "question": "Vous saisissez sur une calculatrice financi\u00e8re le d\u00e9p\u00f4t initial de 5 000 $ fait par un client (il paie et remet l\u2019argent). Quelle convention de signe appliquer pour la valeur actualis\u00e9e (PV) et pourquoi ?",
+      "options": {
+        "A": "Saisir PV = +5 000 positif, car en comptabilit\u00e9 bancaire les d\u00e9p\u00f4ts se consignent en positif; on applique la convention comptable plut\u00f4t que la perspective client.",
+        "B": "Saisir PV = \u22125 000 (n\u00e9gatif), car le d\u00e9p\u00f4t est un paiement effectu\u00e9 ; la calculatrice montrera une valeur future n\u00e9gative qu\u2019il faudra inverser manuellement.",
+        "C": "Saisir PV = \u22125 000 (n\u00e9gatif), car il s\u2019agit d\u2019une sortie de fonds de la part du client ; la valeur future r\u00e9sultante appara\u00eetra positive.",
+        "D": "Saisir PV = +5 000 (positif), car le d\u00e9p\u00f4t est une entr\u00e9e sur le compte; la valeur actuelle se note positive et les sorties futures seront n\u00e9gatives."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Convention des signes pour les flux de tr\u00e9sorerie dans les calculs de la valeur temporelle de l\u2019argent (sorties n\u00e9gatives, entr\u00e9es positives)",
+      "difficulty_notes": "Les candidats oublient souvent d\u2019appliquer la convention des signes, conduisant \u00e0 des r\u00e9sultats avec le bon montant mais le signe incorrect.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la perspective comptable du compte (entr\u00e9e positive) avec la perspective du client, ce qui semble logique pour un candidat focalis\u00e9 sur le compte."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Reconna\u00eet correctement que le d\u00e9p\u00f4t est une sortie pour le client, mais applique mal l'interpr\u00e9tation du signe final en supposant qu'il faudra corriger le r\u00e9sultat."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique une r\u00e8gle valide de tenue de comptes (d\u00e9p\u00f4ts positifs) au calcul financier, ignorant que la convention de signe en TVM d\u00e9pend de la perspective du client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:25:05.789821",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le client verse 5 000 $ (il paie), donc du point de vue des flux de tr\u00e9sorerie c'est une sortie pour lui : on saisit PV = \u22125 000 afin que les flux futurs (retraits ou gains) apparaissent de signe oppos\u00e9, g\u00e9n\u00e9ralement positifs. C'est la convention standard en valeur temporelle de l'argent \u2014 paiements (sorties) et recettes (entr\u00e9es) doivent avoir des signes contraires pour que les calculs soient coh\u00e9rents.\nPourquoi D est incorrecte: Elle prend la perspective du solde comptable plut\u00f4t que la perspective des flux (le d\u00e9p\u00f4t est une sortie pour le client, donc n\u00e9gatif). \nPourquoi B est incorrecte: Elle affirme \u00e0 tort qu'on obtiendrait un FV n\u00e9gatif n\u00e9cessitant une inversion manuelle; entrer \u22125 000 produit d\u00e9j\u00e0 des signes coh\u00e9rents sans inversion. \nPourquoi A est incorrecte: Elle confond la convention comptable des \u00e9critures avec la convention de signe des flux en TVM, qui d\u00e9pend de la direction du flux pour le client.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.150942",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est bien cibl\u00e9e sur un concept fondamental de la valeur temporelle de l'argent (convention des signes pour les flux de tr\u00e9sorerie) et est formul\u00e9e en bon fran\u00e7ais. Elle est directement pertinente pour des examens de finance r\u00e9glementaire (utilisation d'une calculatrice financi\u00e8re et perspective du client). Les distracteurs repr\u00e9sentent des erreurs conceptuelles plausibles (perspective comptable, confusion sur le r\u00e9sultat de la calculatrice, perspective du solde du compte), ce qui rend la question discriminante et p\u00e9dagogique. L'explication fournie pour la bonne r\u00e9ponse est claire et justifie pourquoi les autres options sont incorrectes.\nPoints forts :\n- Alignement avec le contenu professionnel attendu (TVM et conventions de signe).\n- Distracteurs plausibles, fond\u00e9s sur erreurs courantes.\n- Pas d'ambigu\u00eft\u00e9 num\u00e9rique ni d'hypoth\u00e8ses cach\u00e9es.\n- Explication p\u00e9dagogique compl\u00e8te qui traite aussi des distracteurs.\nAspects mineurs \u00e0 am\u00e9liorer :\n- La difficult\u00e9 est plut\u00f4t faible : la question teste un concept essentiel mais simple. Pour un examen de niveau avanc\u00e9, on pourrait complexifier (p. ex. inclure flux mixtes, plusieurs p\u00e9riodes, ou perspective d'une institution plut\u00f4t que du client).\n- L'option A est l\u00e9g\u00e8rement plus longue que les autres; cela n'affecte pas fortement la qualit\u00e9, mais id\u00e9alement les options devraient \u00eatre comparables en longueur pour \u00e9viter des indices visuels.\n- La formulation \u00ab (il paie et remet l\u2019argent) \u00bb est redondante ; la phrase peut \u00eatre all\u00e9g\u00e9e pour une lecture plus fluide.\nGlobalement, la question est approuvable pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2379,
+            "completion_tokens": 1931,
+            "total_tokens": 4310
+          }
+        },
+        "timestamp": "2026-01-07T13:33:08.010871"
+      }
+    },
+    {
+      "question_id": "q_0026",
+      "question": "Jamal verse 15 000 $ \u00e0 la fin de chaque ann\u00e9e pendant 5 ans dans un compte qui rapporte 8 % par ann\u00e9e. Quelle sera la valeur du portefeuille \u00e0 la fin de la cinqui\u00e8me ann\u00e9e ?",
+      "options": {
+        "A": "81 000,00 $ (somme des versements 75 000 capitalis\u00e9e une ann\u00e9e \u00e0 8 % : 75 000 \u00d7 1,08)",
+        "B": "87 999,01 $ (valeur future d\u2019une rente ordinaire : 15 000 \u00d7 [(1,08^{5} \u2212 1)/0,08]).",
+        "C": "67 591,95 $ (valeur future d'une rente ordinaire sur 4 ans : 15 000 \u00d7 [(1,08^4 \u2212 1)/0,08])",
+        "D": "95 038,93 $ (valeur future d'une rente due : 15 000 \u00d7 [(1,08^5 \u2212 1)/0,08] \u00d7 1,08)"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Valeur future d\u2019une s\u00e9rie de versements p\u00e9riodiques (rente ordinaire/versements de fin de p\u00e9riode).",
+      "difficulty_notes": "N\u00e9cessite de reconna\u00eetre qu\u2019il s\u2019agit de versements de fin de p\u00e9riode (rente ordinaire) et d\u2019appliquer correctement la formule; l\u2019arrondissement peut l\u00e9g\u00e8rement modifier le r\u00e9sultat final.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion courante entre rente ordinaire et rente due ; candidat multiplie par 1,08 pour les paiements au d\u00e9but."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Erreur de comptage des p\u00e9riodes (n=4 au lieu de 5), calcul de rente correctement appliqu\u00e9 mais avec mauvaise hypoth\u00e8se."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Application partielle : additionne les versements puis ne capitalise qu'une ann\u00e9e au lieu de capitaliser chaque versement selon son \u00e9ch\u00e9ance."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:27:17.924739",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. La situation d\u00e9crit une rente ordinaire (versements \u00e0 la fin de chaque ann\u00e9e), donc on utilise la formule de valeur future FV = PMT \u00d7 [(1 + r)^n \u2212 1] / r avec PMT = 15 000, r = 0,08 et n = 5, ce qui donne 15 000 \u00d7 ((1,08^5 \u2212 1)/0,08) = 87 999,01 $. Pourquoi D est incorrecte: B traite les versements comme une rente due (d\u00e9but de p\u00e9riode) et multiplie par 1,08 alors que ici les paiements sont en fin de p\u00e9riode. Pourquoi C est incorrecte: C n\u2019utilise que 4 p\u00e9riodes au lieu des 5 versements effectifs. Pourquoi A est incorrecte: D additionne les versements puis les capitalise comme s\u2019ils avaient \u00e9t\u00e9 investis en une seule fois, ignorant les diff\u00e9rentes dur\u00e9es de placement.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.150942",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Question bien formul\u00e9e, pertinente pour la mati\u00e8re \u00ab valeur temporelle de l'argent \u00bb et adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire. Points forts :\n- Alignement clair avec le chapitre sur les rentes et la valeur future : terminologie correcte (\u00ab fin de chaque ann\u00e9e \u00bb), donn\u00e9es compl\u00e8tes (PMT, r, n). \n- Niveau appropri\u00e9 : exige d'identifier qu'il s'agit d'une rente ordinaire puis d'appliquer la formule num\u00e9rique \u2014 t\u00e2che r\u00e9aliste en 60\u201390 secondes.\n- Distracteurs de haute qualit\u00e9 : chacun refl\u00e8te une erreur courante plausible (capitaliser la somme totale, utiliser n = 4, confondre rente ordinaire et rente due). Ils ne sont pas absurdes et mesurent bien la compr\u00e9hension conceptuelle.\n- Calculs et valeurs num\u00e9riques fournis sont coh\u00e9rents et corrects (la valeur future indiqu\u00e9e pour la bonne r\u00e9ponse est correcte au cent pr\u00e8s).\nPoints \u00e0 am\u00e9liorer :\n- Petite erreur typographique dans l'explication fournie : la phrase \u00ab Pourquoi D est incorrecte: B traite les versements comme une rente due... \u00bb contient une confusion entre B et D \u2014 il faut indiquer \u00ab D traite les versements comme une rente due... \u00bb. Cette coquille peut semer le doute chez l'apprenant.\n- Pour la clart\u00e9 p\u00e9dagogique, il serait utile d'indiquer explicitement l'arrondi attendu (par ex. arrondir \u00e0 la centaine pr\u00e8s ou aux cents) afin d'\u00e9viter des diff\u00e9rences mineures d'arrondi sur les copies de calculatrice.\nGlobalement, la question est de tr\u00e8s bonne qualit\u00e9 et peut \u00eatre utilis\u00e9e telle quelle apr\u00e8s correction mineure de la formulation de l'explication.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.85,
+          "clarity": 0.95,
+          "overall": 0.95,
+          "_token_usage": {
+            "prompt_tokens": 2312,
+            "completion_tokens": 1891,
+            "total_tokens": 4203
+          }
+        },
+        "timestamp": "2026-01-07T13:33:34.998012"
+      }
+    },
+    {
+      "question_id": "q_0027",
+      "question": "Quelle affirmation r\u00e9sume correctement la relation entre le taux annuel indiqu\u00e9 (taux nominal) et le taux annuel effectif (TAE) selon la fr\u00e9quence de capitalisation ?",
+      "options": {
+        "A": "Si l\u2019int\u00e9r\u00eat est capitalis\u00e9 mensuellement, le TAE est \u00e9gal au taux nominal divis\u00e9 par la fr\u00e9quence, car on r\u00e9partit le taux annuel et la capitalisation ne modifie pas le rendement annuel.",
+        "B": "Le TAE d\u00e9passe le taux nominal quand les int\u00e9r\u00eats sont compos\u00e9s plusieurs fois, mais cet \u00e9cart n\u2019appara\u00eet que si les int\u00e9r\u00eats sont imm\u00e9diatement r\u00e9investis \u00e0 la m\u00eame fr\u00e9quence.",
+        "C": "Si l\u2019int\u00e9r\u00eat est compos\u00e9 une fois par an, le TAE = taux annuel indiqu\u00e9; si l\u2019int\u00e9r\u00eat est compos\u00e9 plusieurs fois par an, le TAE est sup\u00e9rieur au taux annuel indiqu\u00e9.",
+        "D": "Si l\u2019int\u00e9r\u00eat est compos\u00e9 plusieurs fois par an, le TAE reste inf\u00e9rieur au taux nominal parce que le taux p\u00e9riodique est plus faible, donc la somme des int\u00e9r\u00eats p\u00e9riodiques r\u00e9duit le rendement."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Relation entre taux nominal et taux effectif selon la fr\u00e9quence de capitalisation (r\u00e8gle fondamentale de la valeur temporelle de l\u2019argent).",
+      "difficulty_notes": "Concept simple mais souvent mal appliqu\u00e9 dans les comparaisons de produits financiers \u2014 il faut distinguer taux indiqu\u00e9 vs taux r\u00e9ellement gagn\u00e9 selon la fr\u00e9quence.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Diviser le taux annuel par le nombre de p\u00e9riodes est une d\u00e9marche intuitive pour obtenir le taux p\u00e9riodique; un candidat peut confondre p\u00e9riodique et effectif."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion fr\u00e9quente : le taux p\u00e9riodique est plus petit, ce qui peut pousser \u00e0 conclure \u00e0 tort que des p\u00e9riodes suppl\u00e9mentaires diluent le rendement annuel."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Application partielle : le candidat reconna\u00eet la capitalisation multiple mais introduit une condition superflue (r\u00e9investissement imm\u00e9diat) pour expliquer l\u2019\u00e9cart."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:27:17.924739",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Si l\u2019int\u00e9r\u00eat est compos\u00e9 une fois par an, il n\u2019y a pas d\u2019effet d\u2019int\u00e9r\u00eat sur int\u00e9r\u00eat durant l\u2019ann\u00e9e, donc TAE = taux annuel indiqu\u00e9; si la capitalisation est plus fr\u00e9quente, chaque p\u00e9riode g\u00e9n\u00e8re des int\u00e9r\u00eats qui sont eux\u2011m\u00eames capitalis\u00e9s, ce qui augmente le rendement annuel effectif au\u2011del\u00e0 du taux nominal. C\u2019est la r\u00e8gle fondamentale de la valeur temporelle de l\u2019argent : la fr\u00e9quence de capitalisation accro\u00eet le TAE par rapport au taux nominal.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.150942",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : la question aborde un concept fondamental (relation entre taux nominal et taux effectif selon la fr\u00e9quence de capitalisation) et est formul\u00e9e en fran\u00e7ais correct. La bonne r\u00e9ponse (C) est correcte et l'explication fournie est juste et p\u00e9dagogique. D\u00e9tails par crit\u00e8re :\n\n- Alignement contenu (0.9) : La question utilise la terminologie attendue (taux nominal, TAE, fr\u00e9quence de capitalisation) et s'inscrit clairement dans le programme de finance de base. Elle n'indique pas explicitement un chapitre, mais ce n'est pas n\u00e9cessaire ici.\n\n- Calibration difficult\u00e9 (0.8) : C'est une question conceptuelle de niveau fondamental \u2014 appropri\u00e9e pour un examen r\u00e9glementaire comme v\u00e9rification de compr\u00e9hension. Elle est plut\u00f4t facile (rappel/compr\u00e9hension), mais reste pertinente.\n\n- Comp\u00e9tences cognitives (0.8) : La question exige conceptualisation et \u00e9limination des distracteurs fond\u00e9s sur des id\u00e9es fausses courantes (p.ex. division du taux nominal par la fr\u00e9quence). Elle ne n\u00e9cessite pas de calcul num\u00e9rique, donc teste surtout la compr\u00e9hension qualitative.\n\n- Qualit\u00e9 des distracteurs (0.8) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs fr\u00e9quentes. B est un distracteur int\u00e9ressant (m\u00e9lange vrai/erron\u00e9) ; A et D reprennent des confusions communes. Aucun distracteur n'est manifestement absurdement faux, mais B pourrait \u00eatre r\u00e9dig\u00e9 plus pr\u00e9cis\u00e9ment.\n\n- Pr\u00e9cision num\u00e9rique/computationnelle (1.0) : Comme il s'agit d'une question conceptuelle, il n'est pas n\u00e9cessaire d'avoir des valeurs num\u00e9riques ; les unit\u00e9s et termes sont clairs (annuel, nominal, effectif). Il n'y a pas d'hypoth\u00e8se cach\u00e9e.\n\n- R\u00e9alisme du sc\u00e9nario (1.0) : Le format conceptuel est appropri\u00e9 et r\u00e9aliste pour un test de finance r\u00e9glementaire.\n\n- D\u00e9tection anti-mod\u00e8les (0.9) : Pas d'anti-mod\u00e8le s\u00e9rieux (pas de mots absolus trompeurs, pas de pattern \u00e9vident dans les r\u00e9ponses). Les longueurs des options varient l\u00e9g\u00e8rement mais sans avantage \u00e9vident pour la bonne r\u00e9ponse.\n\n- Qualit\u00e9 de l'explication (0.9) : L'explication de la bonne r\u00e9ponse est correcte et p\u00e9dagogique. Elle pourrait \u00eatre compl\u00e9t\u00e9e par une formule (par ex. TAE = (1 + r/m)^m - 1) ou un bref exemple chiffr\u00e9, mais l'essentiel est bien expliqu\u00e9.\n\n- Clart\u00e9 (0.95) : Formulation claire et professionnelle. Seule remarque mineure : la phrase \u00ab taux annuel indiqu\u00e9 (taux nominal) \u00bb est correcte mais on peut uniformiser la terminologie pour \u00e9viter toute ambigu\u00eft\u00e9.\n\nConclusion : la question est apte \u00e0 \u00eatre utilis\u00e9e telle quelle dans un examen de finance r\u00e9glementaire canadienne. Elle \u00e9value une connaissance de base, dispose de distracteurs pertinents et d'une explication ad\u00e9quate.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2354,
+            "completion_tokens": 2192,
+            "total_tokens": 4546
+          }
+        },
+        "timestamp": "2026-01-07T13:33:29.327832"
+      }
+    },
+    {
+      "question_id": "q_0028",
+      "question": "Un client versera 10 000 $ \u00e0 la fin de chaque ann\u00e9e pendant 4 ans dans un compte offrant 5 % l\u2019an. Quelle sera la valeur capitalis\u00e9e du portefeuille \u00e0 la fin de la quatri\u00e8me ann\u00e9e ?",
+      "options": {
+        "A": "35 459,50 $",
+        "B": "45 256,31 $",
+        "C": "43 101,25 $",
+        "D": "40 000,00 $"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Valeur capitalis\u00e9e d\u2019une s\u00e9rie de versements p\u00e9riodiques (annuit\u00e9 ordinaire)",
+      "difficulty_notes": "N\u00e9cessite d\u2019appliquer correctement la formule d\u2019une annuit\u00e9 ordinaire; risque de confusion avec les versements au d\u00e9but de p\u00e9riode ou l\u2019inclusion d\u2019un montant initial.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Somme nominale des quatre versements, r\u00e9sultat d'un calcul qui omet la capitalisation des int\u00e9r\u00eats."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Valeur calcul\u00e9e comme pour une annuit\u00e9 due (paiements au d\u00e9but de chaque p\u00e9riode) plut\u00f4t que pour une annuit\u00e9 ordinaire."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "R\u00e9sultat d'un calcul de la valeur actuelle de l'annuit\u00e9 plut\u00f4t que de sa valeur future, confondant PV et FV."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:29:36.049570",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. C'est la valeur future d'une annuit\u00e9 ordinaire calcul\u00e9e avec la formule FV = PMT \u00d7 [(1+i)^n \u2212 1] / i ; avec PMT = 10 000, i = 0,05 et n = 4 on obtient 10 000 \u00d7 4,310125 = 43 101,25 $. Pourquoi D est incorrecte: 40 000 $ repr\u00e9sente la somme simple des versements sans tenir compte de l'int\u00e9r\u00eat compos\u00e9. Pourquoi B est incorrecte: 45 256,31 $ correspond \u00e0 une annuit\u00e9 due (versements au d\u00e9but de chaque p\u00e9riode), donc inclut une p\u00e9riode de capitalisation suppl\u00e9mentaire. Pourquoi A est incorrecte: 35 459,50 $ est approximativement la valeur actuelle de l'annuit\u00e9, pas sa valeur capitalis\u00e9e \u00e0 la fin de la quatri\u00e8me ann\u00e9e.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.150942",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Question claire, p\u00e9dagogique et bien construite. Elle teste correctement le calcul de la valeur future d'une annuit\u00e9 ordinaire et les distracteurs sont pertinents et fond\u00e9s sur des erreurs communes. D\u00e9tails par crit\u00e8re :\n\n1) Alignement contenu (1.0) : La question est directement li\u00e9e aux notions d'annuit\u00e9s et d'int\u00e9r\u00eat compos\u00e9, emploie la terminologie appropri\u00e9e (PMT implicite, annuit\u00e9 ordinaire) et est r\u00e9dig\u00e9e en bon fran\u00e7ais.\n\n2) Calibration de la difficult\u00e9 (0.8) : Niveau adapt\u00e9 \u00e0 un examen r\u00e9glementaire \u2014 application directe d'une formule connue. Ce n'est pas une question tr\u00e8s complexe (pas de multi-p\u00e9riodes non enti\u00e8res ni de conversions de taux), mais elle est appropri\u00e9e pour v\u00e9rifier la ma\u00eetrise de la m\u00e9thode. Note l\u00e9g\u00e8rement diminu\u00e9e parce que l'effort cognitif requis est essentiellement m\u00e9canique.\n\n3) Comp\u00e9tences cognitives (0.9) : Demande l'application d'une formule et un calcul exact ; emp\u00eache la devinette car les distracteurs sont plausibles. Teste l'application quantitative plut\u00f4t que la simple reconnaissance.\n\n4) Qualit\u00e9 des distracteurs (1.0) : Excellent \u2014 chaque distracteur correspond \u00e0 une erreur typique : somme simple des versements (D), annuit\u00e9 due (B), valeur actuelle/confusion PV-FV (A). Tous sont cr\u00e9dibles et non absurdes.\n\n5) Pr\u00e9cision num\u00e9rique (1.0) : Donn\u00e9es compl\u00e8tes (PMT, i, n), unit\u00e9s claires (5 % l'an, versements annuels en fin d'ann\u00e9e). Les valeurs num\u00e9riques des distracteurs correspondent \u00e0 erreurs de calcul r\u00e9elles (B = FV annuit\u00e9 due, A \u2248 PV, D = somme brute). Aucun hypoth\u00e8se cach\u00e9e.\n\n6) R\u00e9alisme du sc\u00e9nario (0.9) : Sc\u00e9nario cr\u00e9dible et professionnel (client effectuant versements annuels). Information compl\u00e8te pour le calcul ; l\u00e9g\u00e8re baisse car la situation est tr\u00e8s standard (mais acceptable).\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'anti-mod\u00e8les notables \u2014 pas d'adverbes absolus, les options sont de longueurs similaires, aucune r\u00e9p\u00e9tition probl\u00e9matique.\n\n8) Qualit\u00e9 de l'explication (0.95) : L'explication identifie correctement la formule utilis\u00e9e et explique pourquoi chaque distracteur est incorrect. P\u00e9dagogique et non circulaire. L\u00e9g\u00e8re remarque : l'explication pourrait pr\u00e9ciser les \u00e9tapes num\u00e9riques (facteur d'annuit\u00e9), mais ce n'est pas indispensable.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : R\u00e9daction professionnelle et compr\u00e9hensible en fran\u00e7ais. Aucune r\u00e9f\u00e9rence interdite au \u00ab texte source \u00bb.\n\nConclusion : La question est approuvable pour un examen de finance r\u00e9glementaire canadienne \u2014 elle est pr\u00e9cise, p\u00e9dagogique et teste une comp\u00e9tence pertinente.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 1.0,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 1.0,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2123,
+            "completion_tokens": 2332,
+            "total_tokens": 4455
+          }
+        },
+        "timestamp": "2026-01-07T13:33:45.125066"
+      }
+    },
+    {
+      "question_id": "q_0030",
+      "question": "Un conseiller calcule la valeur capitalis\u00e9e d\u2019une s\u00e9rie de versements effectu\u00e9s \u00e0 la fin de chaque p\u00e9riode et obtient 50 000 $. Si ces m\u00eames versements \u00e9taient effectu\u00e9s au d\u00e9but de chaque p\u00e9riode et le taux annuel est de 5 %, quelle serait la valeur capitalis\u00e9e \u00e0 la m\u00eame date ?",
+      "options": {
+        "A": "50 000 $ \u00d7 e^(0,05) \u2248 52 564 $",
+        "B": "50 000 $ \u00f7 (1 + 0,05) = 47 619 $",
+        "C": "50 000 $ \u00d7 (1 + 0,05/2) = 51 250 $",
+        "D": "50 000 $ \u00d7 (1 + 0,05) = 52 500 $"
+      },
+      "correct_answer": "D",
+      "concept_tested": "Relation entre valeur capitalis\u00e9e des versements de d\u00e9but et de fin de p\u00e9riode (FV_begin = FV_end \u00d7 (1 + i))",
+      "difficulty_notes": "Peut induire en erreur si l\u2019on oublie le facteur (1 + i) ou si l\u2019on tente de recalculer enti\u00e8rement l\u2019annuit\u00e9 sans reconna\u00eetre la relation simple.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Confusion entre valeur future et valeur actuelle; diviser para\u00eet logique pour \"inverser\" l'effet"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Utilise la capitalisation continue au lieu d'une capitalisation p\u00e9riodique discr\u00e8te, produisant une valeur voisine"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Suppose une conversion semi\u2011annuelle et divise le taux; applique partiellement une correction de fr\u00e9quence"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:29:36.049570",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Des versements au d\u00e9but de chaque p\u00e9riode encaissent un int\u00e9r\u00eat suppl\u00e9mentaire d'une p\u00e9riode par rapport aux m\u00eames versements faits \u00e0 la fin, donc la valeur capitalis\u00e9e au m\u00eame instant est celle des flux de fin multipli\u00e9e par (1 + i) ; ici 50 000 $ \u00d7 1,05 = 52 500 $.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:30:03.150942",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (en fran\u00e7ais) :\n\nPoints forts :\n- La question porte clairement sur un concept fondamental de la valeur temporelle de l'argent (annuit\u00e9 imm\u00e9diate vs annuit\u00e9 due) pertinent pour la finance r\u00e9glementaire. La formulation est en bon fran\u00e7ais.\n- La solution correcte (D) est math\u00e9matiquement et conceptuellement exacte : les flux pay\u00e9s au d\u00e9but de chaque p\u00e9riode valent (1 + i) fois les m\u00eames flux pay\u00e9s \u00e0 la fin.\n- Les distracteurs sont bien choisis : chacun refl\u00e8te une erreur plausible (confusion avec capitalisation continue pour A, confusion entre d\u00e9but/fin ou actualisation pour B, confusion avec fractionnement du taux pour C). Ils ne sont pas absurdes et forcent une r\u00e9flexion rapide.\n- L'explication fournie pour la bonne r\u00e9ponse est claire et p\u00e9dagogique \u2014 elle explique le m\u00e9canisme (une p\u00e9riode d'int\u00e9r\u00eat suppl\u00e9mentaire) et montre le calcul num\u00e9rique.\n\nPoints \u00e0 am\u00e9liorer / remarques :\n- L'\u00e9nonc\u00e9 omet de pr\u00e9ciser explicitement que le taux de 5 % est un taux effectif par p\u00e9riode (on le pr\u00e9sume, mais une pr\u00e9cision aide \u00e0 \u00e9viter toute ambigu\u00eft\u00e9, surtout parce que l'option C introduit une alternative semi-annuelle).\n- L'expression \u00ab valeur capitalis\u00e9e \u00e0 la m\u00eame date \u00bb est compr\u00e9hensible mais l\u00e9g\u00e8rement vague : pr\u00e9ciser \u00ab \u00e0 la m\u00eame date de r\u00e9f\u00e9rence \u00bb ou \u00ab au m\u00eame instant \u00bb rendrait l'\u00e9nonc\u00e9 plus net.\n- L'option A (50 000 \u00d7 e^{0,05}) est un distracteur plausible mais un peu inhabituelle dans ce contexte d'annuit\u00e9s (compounding continu). C'est acceptable mais on pourrait pr\u00e9f\u00e9rer un distracteur fond\u00e9 sur une erreur plus courante en annuit\u00e9s (p. ex. multiplication par (1 + i)^n si n mal interpr\u00e9t\u00e9). Cela dit, A peut servir \u00e0 attraper les candidats confondant capitalisation discr\u00e8te et continue.\n\nConclusion : la question est bien con\u00e7ue, adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire et m\u00e9rite d'\u00eatre approuv\u00e9e apr\u00e8s les petites clarifications sugg\u00e9r\u00e9es ci\u2011dessus.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 0.85,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 1.0,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2106,
+            "completion_tokens": 1792,
+            "total_tokens": 3898
+          }
+        },
+        "timestamp": "2026-01-07T13:33:54.271562"
+      }
+    }
+  ],
+  "total": 22,
+  "export_timestamp": "2026-01-07T13:36:04.021232"
+}

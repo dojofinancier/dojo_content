@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller rencontre les Miller pour la premi\u00e8re fois et souhaite \u00e9valuer leur situation financi\u00e8re. En planification de patrimoine, pourquoi le taux de croissance de la valeur nette est-il consid\u00e9r\u00e9 comme plus important que la valeur nette actuelle?",
+      "options": {
+        "A": "Le taux de croissance indique la performance des placements du client et permet de comparer les rendements obtenus par rapport aux indices de r\u00e9f\u00e9rence du march\u00e9.",
+        "B": "Le taux de croissance permet d'identifier les actifs qui prennent de la valeur et ceux qui se d\u00e9pr\u00e9cient afin d'optimiser l'allocation d'actifs du portefeuille.",
+        "C": "Le taux de croissance permet de mesurer la progression vers les objectifs financiers futurs et d'\u00e9valuer si le client est sur la bonne voie pour atteindre ses buts.",
+        "D": "Le taux de croissance refl\u00e8te la capacit\u00e9 du client \u00e0 g\u00e9n\u00e9rer des revenus suppl\u00e9mentaires et \u00e0 augmenter son \u00e9pargne mensuelle de fa\u00e7on constante."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Le taux de croissance de la valeur nette est un indicateur dynamique qui mesure la progression du client vers ses objectifs financiers \u00e0 long terme. Contrairement \u00e0 la valeur nette actuelle qui repr\u00e9sente un simple instantan\u00e9, le taux de croissance r\u00e9v\u00e8le si les strat\u00e9gies mises en place sont efficaces et si le client avance dans la bonne direction. Cet indicateur permet au conseiller de d\u00e9terminer si des ajustements sont n\u00e9cessaires pour maintenir le cap vers les objectifs \u00e9tablis.",
+      "concept_tested": "Planification de la valeur nette et mesure des progr\u00e8s financiers",
+      "difficulty_notes": "Distinction subtile entre une mesure statique (valeur nette actuelle) et une mesure dynamique (taux de croissance) dans le contexte de la planification financi\u00e8re.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le taux de croissance de la valeur nette avec le taux d'\u00e9pargne ou la croissance des revenus, qui sont des composantes mais ne repr\u00e9sentent pas la mesure globale de progression."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette r\u00e9ponse se concentre uniquement sur un \u00e9l\u00e9ment (les rendements de placements) alors que le taux de croissance de la valeur nette englobe tous les aspects financiers incluant l'\u00e9pargne, les d\u00e9penses et l'endettement."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer le concept de suivi de performance \u00e0 l'\u00e9chelle des actifs individuels plut\u00f4t que de comprendre que le taux de croissance global mesure la progression vers les objectifs d'ensemble."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:10:01.947128",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:10:24.154544",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Pierre et Ruth Miller poss\u00e8dent une maison \u00e9valu\u00e9e \u00e0 450 000 $, un REER de 125 000 $, des comptes d'\u00e9pargne de 35 000 $ et une automobile de 28 000 $. Ils ont un solde hypoth\u00e9caire de 180 000 $, un pr\u00eat automobile de 15 000 $ et des dettes de cartes de cr\u00e9dit de 8 000 $. Quelle est leur valeur nette?",
+      "options": {
+        "A": "443 000 $",
+        "B": "407 000 $",
+        "C": "435 000 $",
+        "D": "638 000 $"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La valeur nette se calcule en soustrayant les passifs totaux des actifs totaux. Les actifs totaux sont de 638 000 $ (450 000 + 125 000 + 35 000 + 28 000). Les passifs totaux sont de 203 000 $ (180 000 + 15 000 + 8 000). La valeur nette est donc de 435 000 $ (638 000 - 203 000).",
+      "concept_tested": "Calcul de la valeur nette (actifs totaux moins passifs totaux)",
+      "difficulty_notes": "Requiert d'identifier correctement tous les actifs et passifs, puis d'effectuer le calcul avec plusieurs \u00e9l\u00e9ments.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le candidat oublie de soustraire les dettes de cartes de cr\u00e9dit (8 000 $) du calcul des passifs, ne consid\u00e9rant que l'hypoth\u00e8que et le pr\u00eat automobile comme passifs r\u00e9els"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat calcule correctement les actifs totaux mais oublie de soustraire les passifs totaux, confondant actif total avec valeur nette"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat exclut le REER (125 000 $) des actifs en pensant qu'il ne fait pas partie de la valeur nette personnelle puisqu'il est enregistr\u00e9 fiscalement, calculant ainsi (638 000 - 125 000 - 203 000)"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:09:58.328696",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:10:24.170170",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un client d\u00e9tient un r\u00e9gime de retraite \u00e0 prestations d\u00e9termin\u00e9es et un REER. Comment ces deux \u00e9l\u00e9ments devraient-ils \u00eatre \u00e9valu\u00e9s diff\u00e9remment dans l'\u00e9tat de la valeur nette?",
+      "options": {
+        "A": "Le r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es s'inscrit \u00e0 sa valeur actuarielle estim\u00e9e, tandis que le REER s'\u00e9value \u00e0 sa valeur de march\u00e9 actuelle puisque ces fonds sont accessibles avec p\u00e9nalit\u00e9 fiscale contrairement au r\u00e9gime PD.",
+        "B": "Le r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es s'\u00e9value \u00e0 sa valeur de rachat, tandis que le REER s'inscrit \u00e0 sa valeur actuelle puisque les actifs sont immobilis\u00e9s jusqu'\u00e0 la retraite pour le r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es.",
+        "C": "Le r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es s'\u00e9value selon les prestations promises \u00e0 la retraite actualis\u00e9es, alors que le REER s'inscrit \u00e0 sa valeur actuelle car il repr\u00e9sente un actif liquide contr\u00f4l\u00e9 par le client.",
+        "D": "Les deux v\u00e9hicules s'inscrivent \u00e0 leur valeur de march\u00e9 actuelle dans l'\u00e9tat de la valeur nette, mais le r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es n\u00e9cessite un ajustement pour les cotisations futures garanties par l'employeur."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les r\u00e9gimes \u00e0 prestations d\u00e9termin\u00e9es doivent \u00eatre \u00e9valu\u00e9s \u00e0 leur valeur de rachat dans l'\u00e9tat de la valeur nette du client, car c'est le montant que le client recevrait s'il quittait le r\u00e9gime aujourd'hui. Le REER, comme tout r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es, s'inscrit \u00e0 sa valeur de march\u00e9 actuelle m\u00eame si les fonds sont immobilis\u00e9s jusqu'\u00e0 la retraite, car cette valeur repr\u00e9sente l'actif r\u00e9el d\u00e9tenu par le client. La distinction cl\u00e9 r\u00e9side dans le fait que le r\u00e9gime PD g\u00e9n\u00e8re une obligation de l'employeur (valeur de rachat), tandis que le REER repr\u00e9sente un actif directement poss\u00e9d\u00e9.",
+      "concept_tested": "\u00c9valuation des r\u00e9gimes de retraite dans l'\u00e9tat de la valeur nette",
+      "difficulty_notes": "Distinction technique entre l'\u00e9valuation de diff\u00e9rents types de r\u00e9gimes de retraite dans le contexte de la planification financi\u00e8re.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la valeur actuarielle (utilis\u00e9e pour les obligations de l'employeur) avec la valeur de rachat applicable \u00e0 l'\u00e9tat de la valeur nette, et pr\u00e9sume incorrectement une diff\u00e9rence d'accessibilit\u00e9 entre les deux v\u00e9hicules."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat applique correctement l'\u00e9valuation du REER mais omet que les r\u00e9gimes PD utilisent sp\u00e9cifiquement la valeur de rachat plut\u00f4t que la valeur de march\u00e9, confondant l'\u00e9valuation personnelle avec celle de l'employeur."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique le principe d'\u00e9valuation des obligations futures du r\u00e9gime PD plut\u00f4t que la valeur de rachat applicable \u00e0 l'individu, et pr\u00e9sume incorrectement que le REER est liquide alors qu'il est immobilis\u00e9 jusqu'\u00e0 la retraite."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:10:04.301821",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:10:24.171713",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Jim et H\u00e9l\u00e8ne Robert souhaitent \u00e9pargner pour un voyage \u00e0 Hawa\u00ef co\u00fbtant 6 000 $ dans deux ans. Ils ont actuellement 2 000 $ dans un compte sans int\u00e9r\u00eats. Leur maison vaut 700 000 $ avec un pr\u00eat hypoth\u00e9caire de 400 000 $, ils d\u00e9tiennent 32 000 $ en REER et ont un solde de carte de cr\u00e9dit de 1 200 $. En planification financi\u00e8re, quel aspect est le PLUS important pour \u00e9valuer si le couple atteindra son objectif de 1 000 000 $ \u00e0 la retraite dans 30 ans?",
+      "options": {
+        "A": "Le ratio d'endettement actuel pour d\u00e9terminer la capacit\u00e9 d'\u00e9pargne disponible",
+        "B": "Le taux de croissance de la valeur nette au fil du temps plut\u00f4t que la valeur nette actuelle",
+        "C": "La valeur nette actuelle de 330 800 $ comme point de d\u00e9part pour projeter l'atteinte de l'objectif",
+        "D": "L'\u00e9cart entre la valeur nette actuelle et l'objectif de 1 000 000 $ \u00e0 combler en 30 ans"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. En planification financi\u00e8re, le taux de croissance de la valeur nette est l'indicateur cl\u00e9 pour \u00e9valuer si un objectif \u00e0 long terme sera atteint. La valeur nette actuelle de 330 800 $ (700 000 $ + 32 000 $ + 2 000 $ - 400 000 $ - 1 200 $) n'indique pas si le couple est sur la bonne trajectoire. C'est plut\u00f4t la tendance de croissance annuelle de ce patrimoine, influenc\u00e9e par l'\u00e9pargne r\u00e9guli\u00e8re, les rendements des placements et le remboursement de dettes, qui permet de projeter si l'objectif de 1 000 000 $ sera r\u00e9alisable dans 30 ans.",
+      "concept_tested": "Importance du taux de croissance de la valeur nette en planification financi\u00e8re",
+      "difficulty_notes": "La question teste la compr\u00e9hension du principe fondamental que c'est l'\u00e9volution (taux de croissance) et non le montant absolu actuel qui d\u00e9termine l'atteinte des objectifs \u00e0 long terme.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'il faut d'abord calculer la valeur nette actuelle (actifs moins passifs) pour ensuite projeter si le million sera atteint, confondant le point de d\u00e9part avec le facteur d\u00e9terminant"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'analyse de l'endettement (important pour la capacit\u00e9 d'\u00e9pargne \u00e0 court terme) avec l'\u00e9valuation de l'atteinte d'un objectif \u00e0 long terme bas\u00e9e sur la progression patrimoniale"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire qu'il suffit de mesurer l'\u00e9cart \u00e0 combler pour \u00e9valuer la faisabilit\u00e9, alors que sans conna\u00eetre le taux de croissance historique et projet\u00e9, cet \u00e9cart ne r\u00e9v\u00e8le rien sur la capacit\u00e9 d'atteinte"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:10:24.080374",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:10:24.172702",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:10:24.173332"
+}

@@ -1,0 +1,293 @@
+{
+  "tokens": {
+    "gpt5_nano_input": 0,
+    "gpt5_nano_output": 0,
+    "gpt5_mini_input": 87912,
+    "gpt5_mini_output": 36555,
+    "embedding": 157,
+    "total": 124624
+  },
+  "costs": {
+    "gpt5_nano_input": 0.0,
+    "gpt5_nano_output": 0.0,
+    "gpt5_nano_total": 0.0,
+    "gpt5_mini_input": 0.021978,
+    "gpt5_mini_output": 0.07311,
+    "gpt5_mini_total": 0.09508799999999999,
+    "embedding": 3.14e-06,
+    "total": 0.09509113999999999
+  },
+  "api_calls": [
+    {
+      "timestamp": "2026-01-14T19:25:05.762584",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 9,
+      "output_tokens": 0,
+      "total_tokens": 9,
+      "context": {
+        "article_index": 1,
+        "keyword": "Rente viagère",
+        "course": "negp",
+        "module": 13
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:26:30.051676",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 7019,
+      "output_tokens": 4071,
+      "total_tokens": 11090,
+      "context": {
+        "article_index": 1,
+        "keyword": "Rente viagère",
+        "course": "negp",
+        "module": 13,
+        "title": "Comprendre Rente viagère : Guide Complet pour Investisseurs",
+        "context_words": 4005
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:26:32.231358",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 17,
+      "output_tokens": 0,
+      "total_tokens": 17,
+      "context": {
+        "article_index": 2,
+        "keyword": "Risque de longévité et allocation d'actifs",
+        "course": "negp",
+        "module": 13
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:27:47.020222",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11470,
+      "output_tokens": 3880,
+      "total_tokens": 15350,
+      "context": {
+        "article_index": 2,
+        "keyword": "Risque de longévité et allocation d'actifs",
+        "course": "negp",
+        "module": 13,
+        "title": "Comprendre Risque de longévité et allocation d'actifs : Guide Complet pour Investisseurs",
+        "context_words": 7001
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:27:48.815172",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 15,
+      "output_tokens": 0,
+      "total_tokens": 15,
+      "context": {
+        "article_index": 3,
+        "keyword": "Conversion REER/FERR et fractionnement du revenu",
+        "course": "negp",
+        "module": 13
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:29:00.839566",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 8609,
+      "output_tokens": 4230,
+      "total_tokens": 12839,
+      "context": {
+        "article_index": 3,
+        "keyword": "Conversion REER/FERR et fractionnement du revenu",
+        "course": "negp",
+        "module": 13,
+        "title": "Comprendre Conversion REER/FERR et fractionnement du revenu : Guide Complet pour Investisseurs",
+        "context_words": 5043
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:29:02.780977",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 17,
+      "output_tokens": 0,
+      "total_tokens": 17,
+      "context": {
+        "article_index": 4,
+        "keyword": "Conversion REER / FERR et stratégie de retrait",
+        "course": "negp",
+        "module": 13
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:29:45.118124",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11273,
+      "output_tokens": 3285,
+      "total_tokens": 14558,
+      "context": {
+        "article_index": 4,
+        "keyword": "Conversion REER / FERR et stratégie de retrait",
+        "course": "negp",
+        "module": 13,
+        "title": "Comprendre Conversion REER / FERR et stratégie de retrait : Guide Complet pour Investisseurs",
+        "context_words": 6895
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:29:46.964897",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 17,
+      "output_tokens": 0,
+      "total_tokens": 17,
+      "context": {
+        "article_index": 5,
+        "keyword": "Rentes viagères et risque de longévité",
+        "course": "negp",
+        "module": 13
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:30:36.110448",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11470,
+      "output_tokens": 3618,
+      "total_tokens": 15088,
+      "context": {
+        "article_index": 5,
+        "keyword": "Rentes viagères et risque de longévité",
+        "course": "negp",
+        "module": 13,
+        "title": "Comprendre Rentes viagères et risque de longévité : Guide Complet pour Investisseurs",
+        "context_words": 7001
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:30:38.906292",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 22,
+      "output_tokens": 0,
+      "total_tokens": 22,
+      "context": {
+        "article_index": 6,
+        "keyword": "Fonds distincts et garantie à l’échéance / garantie au décès",
+        "course": "negp",
+        "module": 14
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:31:55.305116",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10903,
+      "output_tokens": 4879,
+      "total_tokens": 15782,
+      "context": {
+        "article_index": 6,
+        "keyword": "Fonds distincts et garantie à l’échéance / garantie au décès",
+        "course": "negp",
+        "module": 14,
+        "title": "Comprendre Fonds distincts et garantie à l’échéance / garantie au décès : Guide Complet pour Investisseurs",
+        "context_words": 6622
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:31:57.086405",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 19,
+      "output_tokens": 0,
+      "total_tokens": 19,
+      "context": {
+        "article_index": 7,
+        "keyword": "Contrats de prestations de retrait minimum garanti (PRMG)",
+        "course": "negp",
+        "module": 14
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:33:12.247314",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11220,
+      "output_tokens": 4751,
+      "total_tokens": 15971,
+      "context": {
+        "article_index": 7,
+        "keyword": "Contrats de prestations de retrait minimum garanti (PRMG)",
+        "course": "negp",
+        "module": 14,
+        "title": "Comprendre Contrats de prestations de retrait minimum garanti (PRMG) : Guide Complet pour Investisseurs",
+        "context_words": 6809
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:33:14.162556",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 20,
+      "output_tokens": 0,
+      "total_tokens": 20,
+      "context": {
+        "article_index": 8,
+        "keyword": "Rentes viagères, rentes réversibles et rentes indexées",
+        "course": "negp",
+        "module": 14
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:34:14.881812",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10738,
+      "output_tokens": 3897,
+      "total_tokens": 14635,
+      "context": {
+        "article_index": 8,
+        "keyword": "Rentes viagères, rentes réversibles et rentes indexées",
+        "course": "negp",
+        "module": 14,
+        "title": "Comprendre Rentes viagères, rentes réversibles et rentes indexées : Guide Complet pour Investisseurs",
+        "context_words": 6526
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:34:16.835530",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 21,
+      "output_tokens": 0,
+      "total_tokens": 21,
+      "context": {
+        "article_index": 10,
+        "keyword": "Procurations (pouvoirs) et protection des clients vulnérables",
+        "course": "negp",
+        "module": 15
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:35:15.158492",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 5210,
+      "output_tokens": 3944,
+      "total_tokens": 9154,
+      "context": {
+        "article_index": 10,
+        "keyword": "Procurations (pouvoirs) et protection des clients vulnérables",
+        "course": "negp",
+        "module": 15,
+        "title": "Comprendre Procurations (pouvoirs) et protection des clients vulnérables : Guide Complet pour Investisseurs",
+        "context_words": 2760
+      }
+    }
+  ],
+  "total_calls": 18
+}

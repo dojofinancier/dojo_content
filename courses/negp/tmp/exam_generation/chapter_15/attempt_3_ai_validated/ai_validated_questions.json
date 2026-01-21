@@ -1,0 +1,158 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine rencontre un couple dont l'un des conjoints est atteint d'une maladie dégénérative progressive. Le client en bonne santé souhaite s'assurer qu'il pourra continuer à gérer les comptes de placement et les biens de son conjoint si celui-ci devient inapte. Quel document juridique le conseiller devrait-il recommander de mettre en place pendant que le conjoint malade possède encore sa capacité juridique?",
+      "options": {
+        "A": "Une procuration perpétuelle (ou procuration continue) pour l'administration des biens, car elle demeure valide même après l'incapacité du mandant.",
+        "B": "Une procuration ordinaire avec clause de survivance, car elle permet au mandataire de continuer à agir après l'inaptitude du mandant.",
+        "C": "Un mandat de protection future homologué par le tribunal, car il permet de désigner à l'avance la personne qui gérera les biens.",
+        "D": "Un testament notarié avec nomination d'exécuteur testamentaire, car celui-ci pourra gérer les biens du conjoint malade."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La procuration perpétuelle (ou procuration continue selon les juridictions) est l'instrument juridique spécifiquement conçu pour demeurer en vigueur après la perte de capacité juridique du mandant. Elle doit impérativement être signée pendant que la personne possède encore sa pleine capacité juridique. Contrairement à la procuration ordinaire qui devient automatiquement caduque dès l'incapacité du mandant, la procuration perpétuelle permet au mandataire de continuer à gérer les biens et les comptes de placement sans interruption, répondant ainsi précisément aux besoins exprimés par le couple.",
+      "concept_tested": "Distinction entre procuration perpétuelle et procuration ordinaire dans le contexte de l'incapacité",
+      "difficulty_notes": "Requiert de distinguer entre les types de procurations et de comprendre leur validité en cas d'incapacité, un concept souvent confondu.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le mandat de protection future est un concept réel de planification, mais il prend effet seulement après constatation de l'inaptitude et requiert une homologation judiciaire, contrairement à la procuration perpétuelle qui est immédiatement opérationnelle."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Les candidats peuvent croire qu'une clause contractuelle peut modifier la nature juridique d'une procuration ordinaire, alors qu'en réalité seule la procuration perpétuelle (ou continue) demeure valide après l'incapacité, peu importe les clauses ajoutées."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le testament et l'exécuteur testamentaire sont des instruments juridiques valides, mais ils ne prennent effet qu'au décès, pas lors de l'incapacité du vivant de la personne, ce qui ne répond pas au besoin immédiat de gestion pendant l'inaptitude."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:33:29.908122",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:33:33.234170",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et bien adaptée aux examens de finance réglementaire canadienne. Elle évalue la compréhension critique d'instruments juridiques essentiels en gestion de patrimoine et planification successorale. Les forces principales incluent: (1) Un scénario réaliste et crédible mettant en scène un couple confronté à une situation concrète d'inaptitude progressive, reflétant les préoccupations authentiques des clients. (2) Une distinction conceptuelle claire et pertinente entre quatre instruments juridiques distincts (procuration perpétuelle, procuration ordinaire, mandat de protection future, testament), qui teste l'application plutôt que la simple mémorisation. (3) Des distracteurs de qualité élevée basés sur des erreurs courantes : B confond procuration ordinaire et perpétuelle, C décrit un mécanisme valide mais non optimal (mandat homologué s'applique généralement après l'inaptitude), D mélange succession et gestion de vivant. (4) Une explication complète et bien structurée qui justifie clairement pourquoi A est correct (procuration perpétuelle demeure valide) et pourquoi chaque alternative est inappropriée. (5) Un français correct et professionnel tout au long. (6) Un timing réaliste (60-90 secondes) nécessitant raisonnement logique en plusieurs étapes. Les points mineurs d'amélioration : L'explication pourrait mentionner brièvement les exigences légales de signature (signature avant perte de capacité) de façon encore plus explicite, bien que cela soit implicite dans le contexte. Les distracteurs, bien que solides, pourraient bénéficier de 1-2 phrases supplémentaires d'explication détaillée dans la section de justification.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "input_tokens": 2903,
+            "output_tokens": 794
+          }
+        },
+        "timestamp": "2026-01-09T12:33:41.680479",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Lors d'une révision de portefeuille, un conseiller constate que son client de 78 ans, veuf et sans enfant, n'a jamais rédigé de testament. Le client détient un REER de 320 000$ sans bénéficiaire désigné et un compte non enregistré de 150 000$. Quelle conséquence principale le conseiller devrait-il expliquer au client concernant l'absence de testament?",
+      "options": {
+        "A": "Le liquidateur nommé par défaut devra obligatoirement liquider tous les placements dans les 90 jours suivant le décès, ce qui peut entraîner des pertes importantes si les marchés sont défavorables et empêcher toute stratégie de transfert efficace.",
+        "B": "La succession sera réglée selon les règles de dévolution ab intestat, ce qui peut entraîner des délais importants, des frais juridiques supplémentaires et une distribution des actifs qui ne correspond pas nécessairement aux souhaits du défunt.",
+        "C": "Les actifs du REER et du compte non enregistré seront automatiquement transférés à l'État provincial, qui deviendra propriétaire des biens faute d'héritiers directs, conformément aux règles de déshérence applicables aux personnes sans descendance.",
+        "D": "Le REER de 320 000$ sera imposé comme un revenu dans l'année du décès, et l'absence de bénéficiaire désigné entraînera une retenue d'impôt immédiate de 30%, ce qui réduira considérablement la valeur transmise aux héritiers légaux."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. En l'absence de testament, la succession est réglée selon les règles de dévolution ab intestat prévues par le Code civil. Ces règles déterminent qui hérite et dans quelles proportions selon un ordre établi par la loi (conjoint survivant, descendants, ascendants, collatéraux). Cette situation entraîne généralement des délais administratifs prolongés, car le tribunal doit désigner un liquidateur et établir qui sont les héritiers légaux. Les frais juridiques sont souvent plus élevés en raison des démarches supplémentaires requises. De plus, la distribution légale des biens ne reflète pas nécessairement les volontés réelles du défunt, qui aurait pu souhaiter léguer ses biens à des amis, des organismes de charité ou des parents éloignés spécifiques.",
+      "concept_tested": "Conséquences d'un décès ab intestat (sans testament) sur la transmission de la succession",
+      "difficulty_notes": "Nécessite de comprendre les implications pratiques et financières de l'absence de testament, au-delà de la simple définition du terme ab intestat.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat peut confondre les conséquences fiscales du REER au décès (qui existent effectivement) avec les conséquences juridiques de l'absence de testament, en pensant que le problème principal est fiscal plutôt que successoral."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut croire que l'absence d'enfants signifie automatiquement que l'État hérite, confondant la déshérence (qui ne survient qu'en l'absence totale d'héritiers légaux) avec la situation d'une personne sans testament mais ayant potentiellement d'autres parents éloignés."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat peut penser qu'il existe une obligation légale de liquidation rapide en l'absence de testament, confondant les délais administratifs avec des exigences de vente forcée qui n'existent pas systématiquement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:33:33.156023",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:33:33.235170",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et répond aux normes d'un examen de finance réglementaire canadienne.\n\n**Forces principales:**\n\n1. **Alignement du contenu (0.9):** La question traite de concepts fondamentaux en planification successorale et droit des successions (dévolution ab intestat, testament, bénéficiaires désignés), qui sont essentiels dans les examens de conformité financière canadienne. La terminologie est appropriée et précise.\n\n2. **Scénario réaliste (0.9):** Le profil du client (78 ans, veuf, sans enfant) et la situation (absence de testament, REER sans bénéficiaire désigné) reflètent des scénarios authentiques qu'un conseiller financier rencontrerait. Les montants (320 000$ REER, 150 000$ compte non enregistré) sont réalistes.\n\n3. **Calibration de la difficulté (0.85):** La question nécessite une compréhension des conséquences pratiques et légales de l'absence de testament, ce qui demande une application du raisonnement plutôt qu'une simple mémorisation. Elle se situe à un niveau intermédiaire approprié pour un examen professionnel.\n\n4. **Compétences cognitives (0.85):** La question teste l'application et l'analyse : le candidat doit comprendre les règles de dévolution ab intestat, évaluer les conséquences pratiques (délais, frais, distribution non souhaitée) et les comparer aux options offertes.\n\n5. **Qualité des distracteurs (0.8):** Les trois options incorrectes contiennent des éléments qui peuvent sembler plausibles à première vue :\n   - L'option A mentionne un liquidateur et des délais (partiellement vrai, mais exagère les règles obligatoires)\n   - L'option C se concentre sur la déshérence (concept valide mais incorrectement appliqué : le client a des héritiers légaux)\n   - L'option D confond l'imposition du REER avec les règles de liquidation (erreur courante)\n   Ces distracteurs reflètent des confusions réelles que les candidats pourraient avoir.\n\n6. **Précision numérique (0.95):** Les montants fournis sont clairs et pertinents au contexte, bien que la question ne demande pas de calcul. Les montants servent à établir la réalité du scénario sans ambiguïté.\n\n7. **Explication (0.9):** L'explication de la bonne réponse est claire, complète et pédagogique. Elle explique le concept de dévolution ab intestat, énumère les conséquences pratiques (délais, frais juridiques, distribution légale) et justifie pourquoi c'est le point crucial à communiquer au client. L'explication pourrait être légèrement améliorée en abordant brièvement pourquoi les autres options sont incorrectes.\n\n8. **Clarté (0.95):** La question est bien formulée, professionnelle et sans ambiguïté. Le français est correct et la structure est logique.\n\n9. **Anti-modèles (0.85):** Les longueurs des options varient légèrement (B et D sont plus longues), mais cette différence est justifiée par la complexité des concepts. Il n'y a pas de pattern problématique dans les réponses correctes, et les mots absolus (\"obligatoirement\", \"automatiquement\") sont utilisés à bon escient pour identifier les fausses affirmations.\n\n**Aspects à noter:**\nLa question combine un scénario pratique réaliste avec une compréhension conceptuelle solide du droit successoral canadien. Elle est appropriée pour évaluer si un conseiller financier comprend les implications de ne pas avoir de testament et pourrait donc conseiller adéquatement un client dans cette situation.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 3076,
+            "output_tokens": 1467
+          }
+        },
+        "timestamp": "2026-01-09T12:33:47.525360",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 2,
+  "timestamp": "2026-01-09T12:33:47.526360",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

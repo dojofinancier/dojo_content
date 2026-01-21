@@ -1,0 +1,73 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine fait face à une situation où les intérêts financiers de sa firme entrent en conflit avec les besoins réels de son client. Selon les principes éthiques du secteur financier canadien, quelle approche le conseiller doit-il privilégier?",
+      "options": {
+        "A": "Agir dans l'intérêt supérieur du client, même si cela va à l'encontre des intérêts de la firme",
+        "B": "Trouver un compromis équilibré entre les intérêts du client et ceux de la firme",
+        "C": "Consulter son supérieur pour déterminer la meilleure solution pour toutes les parties",
+        "D": "Divulguer le conflit au client et suivre les directives de la politique interne de la firme"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. L'obligation fiduciaire au Canada impose au conseiller de toujours placer l'intérêt du client au premier plan, sans compromis. Cette obligation découle du principe fondamental de confiance dans la relation client-conseiller et constitue le cœur de la réglementation canadienne en gestion de patrimoine. Aucun intérêt commercial de la firme ne peut justifier une action contraire aux meilleurs intérêts du client.",
+      "concept_tested": "Obligation fiduciaire et devoir d'agir dans l'intérêt supérieur du client",
+      "difficulty_notes": "La difficulté réside dans la reconnaissance que l'obligation envers le client prime sur les intérêts commerciaux de la firme, un dilemme éthique fréquent dans la pratique professionnelle.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire qu'une approche de compromis est acceptable, confondant la recherche d'équilibre commercial avec l'obligation fiduciaire absolue envers le client"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option semble prudente et professionnelle, mais elle dilue la responsabilité fiduciaire personnelle du conseiller et suggère que les intérêts de la firme peuvent influencer la décision"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "La divulgation est effectivement importante dans la gestion des conflits, mais elle ne remplace pas l'obligation d'agir dans l'intérêt supérieur du client, qui demeure prioritaire"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:07:06.366536",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 1,
+  "timestamp": "2026-01-09T12:07:06.366536",
+  "stats": {
+    "stage1": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 3747,
+      "output_tokens": 325,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 1024,
+      "output_tokens": 456
+    },
+    "content_analysis": {
+      "success": 0,
+      "failed": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "total_questions_in": 1,
+    "total_questions_out": 1
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

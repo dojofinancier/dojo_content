@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller explique \u00e0 son client les diff\u00e9rentes formes que peut prendre la courbe de rendement. Le client demande quelle situation serait g\u00e9n\u00e9ralement consid\u00e9r\u00e9e comme un signal pr\u00e9curseur d'une r\u00e9cession \u00e9conomique potentielle. Parmi les configurations de courbe de rendement suivantes, laquelle correspond \u00e0 ce signal?",
+      "options": {
+        "A": "Une courbe de rendement invers\u00e9e, o\u00f9 les taux d'int\u00e9r\u00eat \u00e0 court terme sont sup\u00e9rieurs aux taux d'int\u00e9r\u00eat \u00e0 long terme",
+        "B": "Une courbe de rendement en bosse, o\u00f9 les taux d'int\u00e9r\u00eat \u00e0 moyen terme sont sup\u00e9rieurs aux taux \u00e0 court et long terme",
+        "C": "Une courbe de rendement plate, o\u00f9 les taux d'int\u00e9r\u00eat \u00e0 court terme sont \u00e9gaux aux taux d'int\u00e9r\u00eat \u00e0 long terme",
+        "D": "Une courbe de rendement pentue, o\u00f9 les taux d'int\u00e9r\u00eat \u00e0 long terme sont significativement sup\u00e9rieurs aux taux \u00e0 court terme"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Une courbe de rendement invers\u00e9e se produit lorsque les taux courts d\u00e9passent les taux longs, refl\u00e9tant les anticipations du march\u00e9 d'un ralentissement \u00e9conomique futur et d'une baisse des taux directeurs par la banque centrale. Historiquement, cette configuration a pr\u00e9c\u00e9d\u00e9 la plupart des r\u00e9cessions \u00e9conomiques, en faisant un indicateur avanc\u00e9 fiable. Les investisseurs exigent alors des rendements plus \u00e9lev\u00e9s sur les obligations \u00e0 court terme en raison des risques imm\u00e9diats, tout en acceptant des rendements inf\u00e9rieurs \u00e0 long terme par anticipation de conditions \u00e9conomiques plus faibles.",
+      "concept_tested": "Structure par terme des taux d'int\u00e9r\u00eat et interpr\u00e9tation des diff\u00e9rentes formes de courbes de rendement",
+      "difficulty_notes": "La question exige de distinguer entre trois types de courbes (normale, invers\u00e9e, plate) et de comprendre l'implication \u00e9conomique de chacune, pas simplement de m\u00e9moriser des d\u00e9finitions.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Une courbe plate indique effectivement une transition \u00e9conomique et pr\u00e9c\u00e8de parfois une inversion, ce qui peut cr\u00e9er une confusion sur le signal r\u00e9el de r\u00e9cession"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait confondre l'interpr\u00e9tation, pensant qu'une forte diff\u00e9rence entre taux courts et longs signale une anomalie \u00e9conomique pr\u00e9occupante"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette configuration inhabituelle pourrait \u00eatre per\u00e7ue comme anormale et donc associ\u00e9e \u00e0 tort \u00e0 des anticipations n\u00e9gatives sur l'\u00e9conomie"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:46:03.987209",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:46:04.043537",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 1,
+  "timestamp": "2026-01-09T12:46:04.043537"
+}

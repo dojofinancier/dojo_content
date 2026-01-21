@@ -1,0 +1,308 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller rencontre les Miller pour la première fois et souhaite évaluer leur situation financière. En planification de patrimoine, pourquoi le taux de croissance de la valeur nette est-il considéré comme plus important que la valeur nette actuelle?",
+      "options": {
+        "A": "Le taux de croissance indique la performance des placements du client et permet de comparer les rendements obtenus par rapport aux indices de référence du marché.",
+        "B": "Le taux de croissance permet d'identifier les actifs qui prennent de la valeur et ceux qui se déprécient afin d'optimiser l'allocation d'actifs du portefeuille.",
+        "C": "Le taux de croissance permet de mesurer la progression vers les objectifs financiers futurs et d'évaluer si le client est sur la bonne voie pour atteindre ses buts.",
+        "D": "Le taux de croissance reflète la capacité du client à générer des revenus supplémentaires et à augmenter son épargne mensuelle de façon constante."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Le taux de croissance de la valeur nette est un indicateur dynamique qui mesure la progression du client vers ses objectifs financiers à long terme. Contrairement à la valeur nette actuelle qui représente un simple instantané, le taux de croissance révèle si les stratégies mises en place sont efficaces et si le client avance dans la bonne direction. Cet indicateur permet au conseiller de déterminer si des ajustements sont nécessaires pour maintenir le cap vers les objectifs établis.",
+      "concept_tested": "Planification de la valeur nette et mesure des progrès financiers",
+      "difficulty_notes": "Distinction subtile entre une mesure statique (valeur nette actuelle) et une mesure dynamique (taux de croissance) dans le contexte de la planification financière.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le taux de croissance de la valeur nette avec le taux d'épargne ou la croissance des revenus, qui sont des composantes mais ne représentent pas la mesure globale de progression."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette réponse se concentre uniquement sur un élément (les rendements de placements) alors que le taux de croissance de la valeur nette englobe tous les aspects financiers incluant l'épargne, les dépenses et l'endettement."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer le concept de suivi de performance à l'échelle des actifs individuels plutôt que de comprendre que le taux de croissance global mesure la progression vers les objectifs d'ensemble."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:10:01.947128",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:10:24.154544",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est bien construite et répond aux normes de qualité pour un examen de finance réglementaire canadienne. Voici les points clés de l'évaluation:\n\n1. **Alignement du contenu (0.85):** La question porte sur un concept fondamental de la planification de patrimoine - l'importance du taux de croissance de la valeur nette par rapport à sa valeur actuelle. Le français est correct et la terminologie est appropriée. La question est clairement liée aux objectifs de planification financière personnelle.\n\n2. **Calibration de la difficulté (0.80):** La question nécessite une compréhension conceptuelle et comparative, pas simplement une définition. Elle demande au candidat de justifier pourquoi un indicateur est plus important qu'un autre dans un contexte de première rencontre client, ce qui représente une application pratique réaliste. Résolvable en 60-90 secondes.\n\n3. **Compétences cognitives (0.85):** La question teste l'analyse et l'application - le candidat doit comprendre la différence entre un indicateur statique (valeur nette actuelle) et un indicateur dynamique (taux de croissance), et comprendre leur utilité relative dans la planification. Cela nécessite un raisonnement conceptuel véritable.\n\n4. **Qualité des distracteurs (0.75):** Les trois distracteurs (A, B, D) sont factuellement corrects dans d'autres contextes mais ne répondent pas à la question spécifique. A parle de performance des placements, B d'optimisation d'allocation d'actifs, D de revenus supplémentaires - tous des concepts valides mais qui ne répondent pas au 'pourquoi' du taux de croissance en tant qu'indicateur de progression vers les objectifs. Les distracteurs reflètent des erreurs courantes de compréhension sur ce qu'on mesure réellement.\n\n5. **Précision numérique (1.0):** Aucun calcul requis; la question est conceptuelle. Les unités et formulations sont claires.\n\n6. **Réalisme du scénario (0.85):** Le contexte est réaliste - une première rencontre client (les Miller) pour évaluer leur situation financière est un scénario classique en planification de patrimoine. La question porte sur une décision d'orientation stratégique que les conseillers prennent réellement.\n\n7. **Anti-modèles (0.80):** Les réponses ont une longueur légèrement variable, C étant un peu plus long. Cependant, cette différence est justifiée car C est la bonne réponse et elle doit être plus complète. Pas de mots absolus problématiques. Pas de patterns de réponses suspectes.\n\n8. **Qualité de l'explication (0.85):** L'explication énonce clairement pourquoi C est correct - le taux de croissance est un indicateur dynamique de progression vers les objectifs, contrairement à la valeur nette actuelle qui est un instantané. L'explication établit bien le contraste conceptuel. Elle pourrait être légèrement améliorée en expliquant brièvement pourquoi les distracteurs ne conviennent pas, mais ce n'est pas obligatoire.\n\n9. **Clarté (0.90):** La question est claire, professionnelle et sans référence aux matériaux source. Le français est correct et courant.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.83,
+          "_token_usage": {
+            "input_tokens": 2844,
+            "output_tokens": 1262
+          }
+        },
+        "timestamp": "2026-01-09T12:10:36.298557",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Pierre et Ruth Miller possèdent une maison évaluée à 450 000 $, un REER de 125 000 $, des comptes d'épargne de 35 000 $ et une automobile de 28 000 $. Ils ont un solde hypothécaire de 180 000 $, un prêt automobile de 15 000 $ et des dettes de cartes de crédit de 8 000 $. Quelle est leur valeur nette?",
+      "options": {
+        "A": "443 000 $",
+        "B": "407 000 $",
+        "C": "435 000 $",
+        "D": "638 000 $"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La valeur nette se calcule en soustrayant les passifs totaux des actifs totaux. Les actifs totaux sont de 638 000 $ (450 000 + 125 000 + 35 000 + 28 000). Les passifs totaux sont de 203 000 $ (180 000 + 15 000 + 8 000). La valeur nette est donc de 435 000 $ (638 000 - 203 000).",
+      "concept_tested": "Calcul de la valeur nette (actifs totaux moins passifs totaux)",
+      "difficulty_notes": "Requiert d'identifier correctement tous les actifs et passifs, puis d'effectuer le calcul avec plusieurs éléments.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le candidat oublie de soustraire les dettes de cartes de crédit (8 000 $) du calcul des passifs, ne considérant que l'hypothèque et le prêt automobile comme passifs réels"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat calcule correctement les actifs totaux mais oublie de soustraire les passifs totaux, confondant actif total avec valeur nette"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat exclut le REER (125 000 $) des actifs en pensant qu'il ne fait pas partie de la valeur nette personnelle puisqu'il est enregistré fiscalement, calculant ainsi (638 000 - 125 000 - 203 000)"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:09:58.328696",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:10:24.170170",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est globalement de bonne qualité et répond aux normes pour un examen de finance réglementaire canadienne. POINTS FORTS: (1) Alignement solide avec le contenu financier fondamental (calcul de la valeur nette) - concept central en planification financière et gestion de patrimoine. (2) Calculs numériques parfaitement précis: actifs totaux 638 000 $, passifs totaux 203 000 $, valeur nette 435 000 $ - tous les chiffres sont vérifiés et justes. (3) Scénario réaliste avec un couple canadien (Miller) et des actifs/passifs typiques (maison, REER, comptes d'épargne, automobile, hypothèque, prêt auto, cartes de crédit). (4) Explication claire et structurée qui montre le calcul étape par étape. (5) Français correct et professionnel. (6) Aucune référence au texte source. POINTS FAIBLES: (1) Qualité des distracteurs modérée - bien que les trois distracteurs donnent des résultats différents, il manque une cohérence pédagogique claire. L'option A (443 000 $) semble résulter d'une simple soustraction partielle; B (407 000 $) n'a pas d'erreur conceptuelle évidente et apparaît comme un nombre générique; D (638 000 $) est simplement le total des actifs sans soustraction des passifs. Ces distracteurs représentent plausiblement des erreurs communes (oublier certains actifs/passifs, oublier de soustraire les passifs), mais pourraient être mieux documentés. (2) La difficulté est à la limite basse pour un examen de niveau licence - c'est essentiellement une application directe de la formule valeur nette = actifs - passifs sans complications supplémentaires, bien que le calcul multi-étapes soit approprié pour cet objectif d'apprentissage. (3) L'explication pourrait bénéficier d'une brève clarification sur pourquoi le REER est inclus dans les actifs (bien que cela soit correct, certains contextes imposent des traitements différents). RESPECTE LES CRITÈRES D'ACCEPTATION: Tous les scores critiques dépassent 0.75, la question est appropriée pour les examens canadiens, et le français est correct.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.65,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.82,
+          "_token_usage": {
+            "input_tokens": 2745,
+            "output_tokens": 1063
+          }
+        },
+        "timestamp": "2026-01-09T12:10:35.339345",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine utilise la valeur temporelle de l'argent pour aider un client à planifier l'achat d'une résidence secondaire dans 5 ans. Le client dispose de 50 000 $ aujourd'hui et souhaite savoir combien il aura accumulé s'il obtient un rendement annuel composé de 6 %. Quelle est la valeur future de cet investissement?",
+      "options": {
+        "A": "69 185,78 $ (calculé avec capitalisation mensuelle: 50 000 $ × (1,005)^60)",
+        "B": "65 000 $ (calculé comme 50 000 $ + (50 000 $ × 0,06 × 5))",
+        "C": "37 363,77 $ (calculé comme 50 000 $ ÷ (1,06)^5 en actualisant)",
+        "D": "66 911,28 $ (calculé comme 50 000 $ × (1,06)^5)"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. La valeur future se calcule avec la formule VF = VA × (1 + r)^n, où VA est la valeur actuelle, r le taux de rendement et n le nombre de périodes. Ici: 50 000 $ × (1,06)^5 = 50 000 $ × 1,338226 = 66 911,28 $. Ce calcul utilise l'intérêt composé annuellement, permettant au client de connaître précisément le capital accumulé dans 5 ans pour son projet immobilier.",
+      "concept_tested": "Valeur temporelle de l'argent - calcul de la valeur future",
+      "difficulty_notes": "Requiert l'application correcte de la formule de capitalisation avec exposant, concept fondamental pour tout gestionnaire de patrimoine.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond l'intérêt composé avec l'intérêt simple, calculant 50 000 $ + 15 000 $ d'intérêts non composés sur 5 ans, ce qui est une erreur fréquente en valeur temporelle de l'argent"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le candidat suppose une capitalisation mensuelle plutôt qu'annuelle, divisant le taux par 12 et multipliant les périodes par 12, ce qui donne un résultat plus élevé mais ne correspond pas aux données de la question"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat inverse le calcul en actualisant plutôt qu'en capitalisant, utilisant la formule de valeur actuelle au lieu de valeur future, confondant les deux concepts symétriques de la valeur temporelle"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:11:05.456274",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:11:05.557582",
+        "issues_found": 1,
+        "warnings": 2,
+        "length_balanced": false
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de bonne qualité et bien adaptée à un examen de finance réglementaire canadienne. Elle évalue la compréhension et l'application de la formule de valeur future avec intérêt composé, un concept fondamental en planification financière.\n\n**Points forts:**\n- Contexte réaliste et professionnel: Un conseiller en gestion de patrimoine aidant un client à planifier l'achat d'une résidence secondaire est une situation authentique.\n- Calculs numériques précis: La bonne réponse (D) est correctement calculée à 66 911,28 $ avec la formule VF = VA × (1 + r)^n.\n- Distracteurs pertinents: Les trois distracteurs reflètent des erreurs courantes:\n  * Option A: Utilise une capitalisation mensuelle (0,005 × 12 = 6%) au lieu d'annuelle, ce qui représente une mauvaise interprétation de la fréquence de capitalisation.\n  * Option B: Applique l'intérêt simple au lieu de composé (50 000 $ + 15 000 $ = 65 000 $), une erreur conceptuelle classique.\n  * Option C: Inverse la formule en actualisant au lieu de capitaliser, montrant une confusion entre valeur future et valeur actuelle.\n- Terminologie correcte: Tous les termes (valeur actuelle, rendement annuel composé, capitalisation) sont appropriés et utilisés correctement.\n- Difficulté appropriée: La question nécessite le rappel de la formule, la substitution correcte des variables et un calcul en plusieurs étapes. Elle peut être résolue en 60-90 secondes.\n- Explication claire: L'explication de la bonne réponse est pédagogique et aide à comprendre pourquoi la capitalisation annuelle est pertinente pour le scénario.\n- Français correct: La question et toutes les options sont rédigées en français correct et professionnel.\n\n**Points à améliorer (mineurs):**\n- L'explication ne détaille pas explicitement pourquoi chaque distracteur est incorrect. Bien que la réponse D soit clairement justifiée, une brève mention des erreurs dans A, B et C renforcerait l'apprentissage.\n- Aucune mention du taux d'inflation ou d'autres considérations réelles de planification, mais cela est approprié pour une question d'introduction à la valeur temporelle.\n- La question pourrait mentionner explicitement que la capitalisation est annuelle pour éliminer complètement toute ambiguïté, bien que cela soit déjà clair du contexte.\n\n**Alignement réglementaire:** La question s'aligne bien avec les objectifs d'apprentissage des examens de finance réglementaire canadienne (comme CSI, CFP ou examens IIROC), qui testent régulièrement la compréhension des concepts fondamentaux de valeur temporelle de l'argent.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2853,
+            "output_tokens": 1280
+          }
+        },
+        "timestamp": "2026-01-09T12:11:19.391658",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller prépare l'état de la valeur nette d'un nouveau client. Parmi les éléments suivants, lequel représente correctement la définition de la valeur nette utilisée en planification de patrimoine?",
+      "options": {
+        "A": "La capacité d'emprunt résiduelle calculée selon les actifs disponibles moins les obligations existantes",
+        "B": "La différence entre l'actif total et le passif total d'un particulier, d'une famille ou d'une entreprise",
+        "C": "La somme de tous les actifs liquides moins les dettes à court terme d'un particulier ou d'une famille",
+        "D": "L'ensemble des actifs d'un particulier ou d'une famille, excluant les biens personnels non liquides"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La valeur nette représente l'équation fondamentale en planification financière : Actif total - Passif total = Valeur nette. Cette mesure inclut tous les actifs (liquides, immobiliers, placements, biens personnels) et tous les passifs (hypothèques, prêts, dettes) sans exception. Elle constitue le portrait financier global du client à un moment précis et sert de point de départ pour établir des stratégies d'accumulation de patrimoine.",
+      "concept_tested": "Définition de la valeur nette en planification financière",
+      "difficulty_notes": "Question de définition fondamentale qui teste la compréhension précise d'un concept de base en gestion de patrimoine, souvent confondu avec d'autres mesures financières.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la valeur nette avec le fonds de roulement personnel ou la liquidité nette, concepts qui se concentrent uniquement sur les éléments à court terme plutôt que sur l'ensemble du patrimoine"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que la valeur nette ne considère que les actifs sans soustraire les passifs, ou qu'elle exclut certaines catégories d'actifs comme les biens personnels"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre la valeur nette avec la capacité d'endettement ou le ratio d'endettement, qui sont des concepts distincts utilisés pour l'analyse du crédit plutôt que pour mesurer le patrimoine"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:11:05.511178",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:11:05.557582",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et appropriée pour un examen de finance réglementaire canadienne. Elle cible un concept fondamental en planification de patrimoine (la définition de la valeur nette) que tout conseiller doit maîtriser.\n\nPoints forts:\n1. Le contenu est parfaitement aligné avec la planification financière canadienne. La valeur nette (Actif total - Passif total) est une notion centrale et non ambiguë dans la profession.\n2. La question utilise la terminologie professionnelle appropriée en français (valeur nette, actif total, passif total, biens personnels).\n3. Les distracteurs (A, C, D) présentent des erreurs courantes mais plausibles: définitions partielles, concepts connexes mal appliqués, ou restrictions inappropriées aux actifs liquides. Chaque distracteur reflète une méprise pédagogique réaliste.\n4. L'explication de la bonne réponse est claire, complète et justifie pourquoi B est correct en montrant l'équation fondamentale et l'inclusivité requise (tous les actifs, tous les passifs).\n5. Le scénario (conseiller préparant un état de valeur nette) est réaliste et contextuel.\n6. Aucune référence inappropriée au texte source. La question est autonome.\n7. La longueur des options est cohérente et n'affiche pas de pattern de réponse évident.\n\nPoints à améliorer:\n1. La question teste principalement la reconnaissance/mémorisation d'une définition plutôt qu'une application ou analyse profonde. Le niveau de difficulté cognitive est acceptable mais modéré pour un examen professionnel.\n2. La question pourrait être légèrement enrichie en ajoutant un contexte plus détaillé (par exemple, demander d'identifier la valeur nette dans un scénario client spécifique avec données), mais ce n'est pas obligatoire pour une question de définition.\n3. Les distracteurs, bien que plausibles, ne reflètent pas tous des erreurs de calcul courantes (la question n'étant pas quantitative). Cependant, pour une question conceptuelle, leur qualité reste acceptable.\n\nCette question remplit les critères minimaux d'approbation et peut être utilisée efficacement pour évaluer la compréhension fondamentale des candidats.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.84,
+          "_token_usage": {
+            "input_tokens": 2775,
+            "output_tokens": 1072
+          }
+        },
+        "timestamp": "2026-01-09T12:11:16.488352",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total": 4,
+  "attempt": 2,
+  "timestamp": "2026-01-09T12:11:19.441732",
+  "api": "claude"
+}

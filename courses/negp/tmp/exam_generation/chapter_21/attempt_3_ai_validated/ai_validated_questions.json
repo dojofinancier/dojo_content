@@ -1,0 +1,83 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller explique à son client les différentes formes que peut prendre la courbe de rendement. Le client demande quelle situation serait généralement considérée comme un signal précurseur d'une récession économique potentielle. Parmi les configurations de courbe de rendement suivantes, laquelle correspond à ce signal?",
+      "options": {
+        "A": "Une courbe de rendement inversée, où les taux d'intérêt à court terme sont supérieurs aux taux d'intérêt à long terme",
+        "B": "Une courbe de rendement en bosse, où les taux d'intérêt à moyen terme sont supérieurs aux taux à court et long terme",
+        "C": "Une courbe de rendement plate, où les taux d'intérêt à court terme sont égaux aux taux d'intérêt à long terme",
+        "D": "Une courbe de rendement pentue, où les taux d'intérêt à long terme sont significativement supérieurs aux taux à court terme"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Une courbe de rendement inversée se produit lorsque les taux courts dépassent les taux longs, reflétant les anticipations du marché d'un ralentissement économique futur et d'une baisse des taux directeurs par la banque centrale. Historiquement, cette configuration a précédé la plupart des récessions économiques, en faisant un indicateur avancé fiable. Les investisseurs exigent alors des rendements plus élevés sur les obligations à court terme en raison des risques immédiats, tout en acceptant des rendements inférieurs à long terme par anticipation de conditions économiques plus faibles.",
+      "concept_tested": "Structure par terme des taux d'intérêt et interprétation des différentes formes de courbes de rendement",
+      "difficulty_notes": "La question exige de distinguer entre trois types de courbes (normale, inversée, plate) et de comprendre l'implication économique de chacune, pas simplement de mémoriser des définitions.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Une courbe plate indique effectivement une transition économique et précède parfois une inversion, ce qui peut créer une confusion sur le signal réel de récession"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait confondre l'interprétation, pensant qu'une forte différence entre taux courts et longs signale une anomalie économique préoccupante"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette configuration inhabituelle pourrait être perçue comme anormale et donc associée à tort à des anticipations négatives sur l'économie"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:46:03.987209",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:46:04.043537",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de bonne qualité et répond aux normes d'examen de finance réglementaire canadienne. Elle teste efficacement la compréhension d'un concept clé en analyse des courbes de rendement et en économie financière.\n\n**Points forts:**\n1. Alignement du contenu: La question porte directement sur les courbes de rendement et leur interprétation économique, un sujet standard dans les programmes de finance réglementaire canadienne.\n2. Contexte professionnel réaliste: La mise en scène d'un conseiller expliquant à un client est authentique et reflète les responsabilités des professionnels en valeurs mobilières.\n3. Clarté: La formulation est professionnelle, précise et sans ambiguïté. Aucune référence inappropriée au texte source.\n4. Explication complète: L'explication justifie correctement pourquoi A est la bonne réponse et fournit le contexte économique pertinent (attentes du marché, comportement des investisseurs, historique des récessions).\n5. Pas de calcul requuis: Approprié pour une question conceptuelle sur les indicateurs économiques.\n\n**Points à améliorer légèrement:**\n1. Qualité des distracteurs: Bien que les options B, C et D soient des configurations réelles de courbes de rendement (ce qui les rend plausibles), elles pourraient être améliorées. Actuellement:\n   - B (courbe en bosse) et C (courbe plate) sont correctes techniquement mais manquent de rationalité quant à leur signification économique précise dans l'explication.\n   - D (courbe pentue) est la situation \"normale\" ou \"saine\", ce qui rend l'élimination plus facile pour les candidats ayant des connaissances basiques.\n2. Difficulté modérée: La question teste plutôt la reconnaissance d'un concept bien documenté (courbe inversée = signal de récession). Un candidat avec une préparation standard pourrait deviner correctement sans comprendre pleinement les mécanismes sous-jacents.\n3. Explication des distracteurs: L'explication pourrait enrichir sa valeur pédagogique en expliquant brièvement pourquoi les autres configurations ne sont pas des signaux de récession (ex: pourquoi une courbe pentue signale en réalité une économie saine).\n\n**Temps de réponse:** Estimé entre 60-90 secondes, approprié pour un examen.\n\n**Français:** Correct et professionnel tout au long.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.95,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2866,
+            "output_tokens": 1148
+          }
+        },
+        "timestamp": "2026-01-09T12:46:16.113462",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 1,
+  "timestamp": "2026-01-09T12:46:16.113462",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

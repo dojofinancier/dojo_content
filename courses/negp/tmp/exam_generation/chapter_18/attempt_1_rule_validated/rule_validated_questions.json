@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Guy Miller vient de recevoir un h\u00e9ritage de 120 000 $ qu'il souhaite investir dans des titres individuels hors REER. Son conseiller lui explique le processus de gestion de portefeuille. Parmi les \u00e9l\u00e9ments suivants, lequel repr\u00e9sente correctement la r\u00e9partition strat\u00e9gique des actifs (RSA)?",
+      "options": {
+        "A": "La r\u00e9partition d'actifs ajust\u00e9e p\u00e9riodiquement selon les perspectives de march\u00e9 \u00e0 court terme pour maximiser les rendements tactiques",
+        "B": "La diversification entre diff\u00e9rentes classes d'actifs effectu\u00e9e annuellement lors de la r\u00e9vision du portefeuille avec le client",
+        "C": "La r\u00e9partition d'actifs de r\u00e9f\u00e9rence qui doit permettre d'atteindre les objectifs \u00e0 long terme du client, tenant compte de ses contraintes de placement",
+        "D": "La m\u00e9thode de s\u00e9lection des titres individuels au sein de chaque cat\u00e9gorie d'actifs pour optimiser le ratio rendement-risque du portefeuille"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La r\u00e9partition strat\u00e9gique des actifs (RSA) est la r\u00e9partition de r\u00e9f\u00e9rence \u00e0 long terme qui \u00e9tablit les pond\u00e9rations cibles entre les diff\u00e9rentes classes d'actifs (actions, obligations, liquidit\u00e9s, etc.) en fonction des objectifs financiers du client, de son horizon de placement, de sa tol\u00e9rance au risque et de ses contraintes. Elle sert de point d'ancrage pour toutes les d\u00e9cisions d'investissement subs\u00e9quentes. Contrairement \u00e0 la r\u00e9partition tactique qui vise des ajustements \u00e0 court terme, la RSA demeure stable et guide la strat\u00e9gie globale du portefeuille.",
+      "concept_tested": "D\u00e9finition de la r\u00e9partition strat\u00e9gique des actifs (RSA)",
+      "difficulty_notes": "Distinction entre r\u00e9partition strat\u00e9gique (long terme, r\u00e9f\u00e9rence) et tactique (court terme, opportuniste)",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la r\u00e9partition strat\u00e9gique avec la r\u00e9partition tactique, qui elle implique des ajustements \u00e0 court terme bas\u00e9s sur les conditions de march\u00e9"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la RSA avec la s\u00e9lection de titres, une \u00e9tape subs\u00e9quente du processus de gestion qui vient apr\u00e8s l'\u00e9tablissement de la r\u00e9partition"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat comprend partiellement la diversification mais associe incorrectement la RSA \u00e0 une r\u00e9vision annuelle plut\u00f4t qu'\u00e0 une strat\u00e9gie de r\u00e9f\u00e9rence \u00e0 long terme"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:38:38.671443",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:39:03.795757",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller en gestion de patrimoine doit expliquer \u00e0 son client pourquoi les titres dans une m\u00eame cat\u00e9gorie d'actifs sont regroup\u00e9s ensemble. Quelle caract\u00e9ristique d\u00e9finit principalement une cat\u00e9gorie d'actifs selon la th\u00e9orie du portefeuille?",
+      "options": {
+        "A": "Un groupe de titres ayant des caract\u00e9ristiques de risque et de rendement similaires, pr\u00e9sentant une corr\u00e9lation faible ou n\u00e9gative avec les autres cat\u00e9gories d'actifs",
+        "B": "Un groupe de titres ayant une volatilit\u00e9 identique et pr\u00e9sentant une corr\u00e9lation positive \u00e9lev\u00e9e entre eux pour faciliter la gestion du risque",
+        "C": "Un ensemble de titres n\u00e9goci\u00e9s sur les m\u00eames march\u00e9s boursiers et soumis aux m\u00eames r\u00e8gles de divulgation et de gouvernance r\u00e9glementaire",
+        "D": "Un groupe de titres \u00e9mis dans le m\u00eame pays ou la m\u00eame r\u00e9gion g\u00e9ographique, partageant des conditions \u00e9conomiques et r\u00e9glementaires communes"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Une cat\u00e9gorie d'actifs se d\u00e9finit par deux caract\u00e9ristiques essentielles : premi\u00e8rement, les titres au sein de cette cat\u00e9gorie partagent des profils de risque et de rendement similaires; deuxi\u00e8mement, et c'est crucial pour la diversification, cette cat\u00e9gorie doit pr\u00e9senter une corr\u00e9lation faible ou n\u00e9gative avec les autres cat\u00e9gories d'actifs. Cette faible corr\u00e9lation permet de r\u00e9duire le risque global du portefeuille sans n\u00e9cessairement r\u00e9duire le rendement esp\u00e9r\u00e9, principe fondamental de la th\u00e9orie moderne du portefeuille. Les distracteurs confondent la d\u00e9finition avec des crit\u00e8res g\u00e9ographiques, r\u00e9glementaires ou omettent l'importance de la faible corr\u00e9lation inter-cat\u00e9gories.",
+      "concept_tested": "D\u00e9finition d'une cat\u00e9gorie d'actifs et corr\u00e9lation",
+      "difficulty_notes": "Compr\u00e9hension que la faible corr\u00e9lation entre cat\u00e9gories est essentielle pour la diversification du portefeuille",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la classification g\u00e9ographique des investissements avec la d\u00e9finition d'une cat\u00e9gorie d'actifs, car la localisation est souvent utilis\u00e9e comme crit\u00e8re de classification en gestion de portefeuille"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que les caract\u00e9ristiques r\u00e9glementaires et le lieu de n\u00e9gociation d\u00e9finissent une cat\u00e9gorie d'actifs, confondant ainsi les aspects op\u00e9rationnels avec les caract\u00e9ristiques financi\u00e8res fondamentales"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait retenir uniquement l'aspect de similarit\u00e9 interne sans comprendre que la corr\u00e9lation doit \u00eatre faible avec les autres cat\u00e9gories, et non \u00e9lev\u00e9e au sein de la m\u00eame cat\u00e9gorie pour les objectifs de diversification"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:38:40.474259",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:39:03.795757",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les sept \u00e9tapes du processus de gestion d'un portefeuille, lesquelles font partie des quatre \u00e9tapes abord\u00e9es apr\u00e8s la d\u00e9termination des objectifs et la formulation de l'\u00e9nonc\u00e9 de politique de placement?",
+      "options": {
+        "A": "\u00c9tablir une strat\u00e9gie de r\u00e9partition des actifs, s\u00e9lectionner des titres, suivre l'\u00e9volution de la situation des clients et des march\u00e9s, et \u00e9valuer le rendement du portefeuille",
+        "B": "D\u00e9terminer le profil de risque du client, \u00e9tablir les contraintes r\u00e9glementaires, analyser la situation financi\u00e8re, et documenter l'horizon de placement",
+        "C": "R\u00e9\u00e9quilibrer le portefeuille, r\u00e9viser l'\u00e9nonc\u00e9 de politique, communiquer avec les autorit\u00e9s r\u00e9glementaires, et pr\u00e9parer les d\u00e9clarations fiscales",
+        "D": "Analyser les classes d'actifs, d\u00e9terminer les limites de placement, calculer la tol\u00e9rance au risque, et \u00e9tablir les frais de gestion du portefeuille"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les sept \u00e9tapes du processus de gestion de portefeuille commencent par la d\u00e9termination des objectifs et la formulation de l'\u00e9nonc\u00e9 de politique de placement. Les quatre \u00e9tapes suivantes sont la strat\u00e9gie de r\u00e9partition des actifs, la s\u00e9lection de titres, le suivi de l'\u00e9volution, et l'\u00e9valuation du rendement. La septi\u00e8me \u00e9tape est le r\u00e9\u00e9quilibrage du portefeuille. Ces \u00e9tapes forment un processus continu et it\u00e9ratif de gestion.",
+      "concept_tested": "\u00c9tapes du processus de gestion d'un portefeuille",
+      "difficulty_notes": "M\u00e9morisation de l'ordre et du contenu des \u00e9tapes du processus de gestion de portefeuille",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ces \u00e9l\u00e9ments font partie des \u00e9tapes initiales de d\u00e9termination des objectifs et de formulation de l'\u00e9nonc\u00e9 de politique de placement, mais ne sont pas les \u00e9tapes qui suivent ces phases"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le r\u00e9\u00e9quilibrage et la r\u00e9vision sont des \u00e9tapes r\u00e9elles du processus, mais cette r\u00e9ponse omet les \u00e9tapes essentielles de strat\u00e9gie et s\u00e9lection, et inclut des t\u00e2ches administratives qui ne sont pas des \u00e9tapes distinctes"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Ces activit\u00e9s sont pertinentes en gestion de portefeuille mais correspondent davantage \u00e0 la phase de planification initiale et \u00e0 l'\u00e9nonc\u00e9 de politique plut\u00f4t qu'aux \u00e9tapes subs\u00e9quentes de mise en \u0153uvre"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:38:38.514813",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:39:03.795757",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Un gestionnaire de portefeuille constate que la r\u00e9partition actuelle du portefeuille de son client est de 3% en esp\u00e8ces, 30% en obligations et 67% en actions, alors que la r\u00e9partition strat\u00e9gique des actifs (RSA) \u00e9tablie est de 5% en esp\u00e8ces, 25% en obligations et 70% en actions. Quelle action le gestionnaire devrait-il envisager et pourquoi?",
+      "options": {
+        "A": "Le gestionnaire devrait maintenir la r\u00e9partition actuelle car les actions ont surperform\u00e9, ce qui d\u00e9montre une bonne gestion et justifie de laisser courir les gains pour maximiser le rendement du portefeuille \u00e0 court terme.",
+        "B": "Le gestionnaire devrait r\u00e9viser la RSA pour refl\u00e9ter la composition actuelle, car le portefeuille a g\u00e9n\u00e9r\u00e9 de meilleurs rendements que pr\u00e9vu, indiquant que le client peut tol\u00e9rer un niveau de risque plus \u00e9lev\u00e9 qu'initialement \u00e9valu\u00e9.",
+        "C": "Le gestionnaire devrait attendre que les \u00e9carts atteignent un seuil de 10% par classe d'actifs avant de r\u00e9\u00e9quilibrer, car des ajustements trop fr\u00e9quents g\u00e9n\u00e8rent des co\u00fbts de transaction excessifs qui r\u00e9duisent le rendement net.",
+        "D": "Le gestionnaire devrait proc\u00e9der au r\u00e9\u00e9quilibrage du portefeuille pour ramener la combinaison des avoirs vers la RSA de r\u00e9f\u00e9rence, car les fluctuations des cours ont fait d\u00e9vier le portefeuille de sa strat\u00e9gie \u00e0 long terme."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le r\u00e9\u00e9quilibrage est n\u00e9cessaire lorsque les fluctuations du march\u00e9 font d\u00e9vier la r\u00e9partition actuelle de la RSA de r\u00e9f\u00e9rence \u00e9tablie selon le profil du client. Ici, les actions ont augment\u00e9 \u00e0 67% (cible: 70%) tandis que les obligations ont chut\u00e9 \u00e0 30% (cible: 25%) et les esp\u00e8ces \u00e0 3% (cible: 5%), cr\u00e9ant des \u00e9carts qui modifient le profil de risque global. Le gestionnaire doit ramener le portefeuille vers la RSA pour maintenir l'alignement avec les objectifs \u00e0 long terme et la tol\u00e9rance au risque du client.",
+      "concept_tested": "R\u00e9\u00e9quilibrage du portefeuille vs r\u00e9partition strat\u00e9gique des actifs",
+      "difficulty_notes": "Requiert de distinguer le r\u00e9\u00e9quilibrage (correction vers la RSA) de la r\u00e9partition tactique (modification d\u00e9lib\u00e9r\u00e9e de la RSA) et de comprendre quand l'action est appropri\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la discipline du r\u00e9\u00e9quilibrage avec la strat\u00e9gie de momentum, pensant qu'il faut laisser les positions gagnantes continuer \u00e0 cro\u00eetre plut\u00f4t que de les r\u00e9duire."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer correctement le concept de seuils de tol\u00e9rance au r\u00e9\u00e9quilibrage, mais imposer une r\u00e8gle arbitraire sans consid\u00e9rer que les \u00e9carts actuels (3% actions, 2% esp\u00e8ces, 5% obligations) peuvent d\u00e9j\u00e0 justifier une intervention."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le r\u00e9\u00e9quilibrage tactique avec la r\u00e9vision de la RSA, pensant qu'une bonne performance justifie de modifier la strat\u00e9gie \u00e0 long terme plut\u00f4t que de maintenir la discipline d'allocation."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:39:03.740113",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:39:03.795757",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:39:03.795757"
+}

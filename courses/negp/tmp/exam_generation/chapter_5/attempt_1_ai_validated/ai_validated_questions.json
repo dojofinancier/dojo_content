@@ -1,0 +1,233 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "André, un avocat de 30 ans nouvellement associé dans un cabinet juridique, souhaite acheter sa première maison. Il a accumulé des dettes de carte de crédit durant son stage, mais possède 20 000 $ dans un REER et ses parents lui offrent une mise de fonds importante. En tant que conseiller, quel facteur parmi les cinq critères d'octroi d'un crédit serait le plus préoccupant pour l'évaluation de sa demande de prêt hypothécaire?",
+      "options": {
+        "A": "Les conditions économiques actuelles, car les taux d'intérêt et le marché immobilier peuvent affecter l'approbation même avec une mise de fonds importante.",
+        "B": "Son capital disponible, car malgré la mise de fonds des parents, ses 20 000 $ en REER sont insuffisants pour démontrer sa stabilité financière personnelle.",
+        "C": "Sa capacité de remboursement, car son statut de nouvel associé pourrait générer des revenus insuffisants pour couvrir les versements hypothécaires mensuels.",
+        "D": "Son historique de crédit, car ses dettes de carte de crédit accumulées pendant son stage pourraient affecter sa cote de crédit et sa capacité à obtenir des conditions favorables."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Parmi les cinq C du crédit (caractère, capacité, capital, cautionnement, conditions), l'historique de crédit d'André représente le facteur le plus préoccupant. Ses dettes de carte de crédit accumulées durant son stage ont probablement affecté sa cote de crédit, ce qui influence directement le caractère de l'emprunteur tel qu'évalué par les prêteurs. Bien qu'André ait maintenant un bon emploi (capacité) et une mise de fonds importante (capital), une mauvaise cote de crédit peut entraîner un refus ou des conditions défavorables. Les prêteurs examinent l'historique de crédit en priorité car il démontre le comportement passé de gestion des dettes, le meilleur indicateur du comportement futur.",
+      "concept_tested": "Cinq critères d'octroi d'un crédit - évaluation de la solvabilité",
+      "difficulty_notes": "La question exige d'identifier le critère le plus pertinent parmi plusieurs facteurs valides, en tenant compte du contexte spécifique du client.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser que le statut de 'nouvel' associé implique des revenus faibles, alors qu'un associé dans un cabinet juridique a généralement des revenus substantiels et stables."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que le capital personnel en REER est plus important que l'historique de crédit, surtout en voyant le montant limité, sans reconnaître que la mise de fonds des parents compense largement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait surévaluer l'importance des conditions externes (cinquième C) alors que le problème personnel d'André (ses dettes de carte de crédit) est le facteur le plus préoccupant dans son profil spécifique."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:11:59.671332",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:11:59.721572",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est bien construite et répond aux normes de qualité pour un examen de finance réglementaire canadienne. Voici les points forts et considérations:\n\n**Points Forts:**\n1. **Alignement du contenu:** La question teste solidement les cinq C du crédit (caractère, capacité, capital, cautionnement, conditions), un élément fondamental des normes d'octroi de crédit canadiennes. La terminologie est précise et appropriée.\n\n2. **Difficulté calibrée:** La question nécessite une analyse comparative de plusieurs facteurs et une hiérarchisation des risques. Elle ne peut pas être résolue par simple reconnaissance de mots-clés. Elle demande environ 60-90 secondes de réflexion logique.\n\n3. **Compétences cognitives:** Teste l'application et l'analyse. Le candidat doit évaluer chaque option dans le contexte des cinq C, identifier les facteurs pertinents, et déterminer lequel présente le risque le plus préoccupant. Cela force une logique d'élimination progressive.\n\n4. **Qualité des distracteurs:** Les trois options incorrectes (A, B, C) sont factuellement valides et représentent des facteurs réels d'évaluation hypothécaire. Cependant, elles ciblent les mauvaises priorités ou surdimensionnent l'importance de facteurs moins critiques:\n   - Option A (conditions): Valide mais moins individuellement préoccupante qu'un problème spécifique au demandeur\n   - Option B (capital): Reconnaît correctement l'importance du capital, mais la mise de fonds parentale et le REER démontrent une certaine stabilité\n   - Option C (capacité): Pertinente, mais un nouvel associé d'un cabinet juridique établi présente un profil de stabilité raisonnablement prévisible\n   - Option D (caractère/historique): La plus préoccupante car elle révèle le comportement passé d'André dans la gestion des dettes\n\n5. **Réalisme du scénario:** Le profil d'André est très réaliste - avocat nouvellement associé, dettes de carte de crédit d'études, mise de fonds parentale, premier achat immobilier. Les informations incomplètes (ne connaît pas l'ampleur des dettes, pas de chiffres de revenu) reflètent la réalité professionnelle.\n\n6. **Explication de qualité:** L'explication est claire, structurée et pédagogique. Elle:\n   - Identifie le cadre correct (cinq C du crédit)\n   - Explique pourquoi D est correct (caractère/historique comme indicateur du comportement futur)\n   - Contextualise les autres facteurs positifs (bon emploi, mise de fonds importante) pour montrer qu'ils ne compensent pas le problème d'historique de crédit\n   - Fournit une justification logique (le comportement passé prédit le comportement futur)\n\n7. **Français correct:** La question, les options et l'explication sont en français de qualité professionnelle, approprié pour un examen réglementaire.\n\n**Considérations Mineures:**\n1. Les options B et C sont légèrement plus longues que A et D, mais les longueurs restent raisonnablement comparables (pas de différence extrême).\n2. L'option D (bonne réponse) est plus longue que A, mais justifiée par sa complexité conceptuelle plutôt que par une construction défectueuse.\n3. La question suppose une familiarité du candidat avec le cadre des cinq C, ce qui est approprié pour un examen de finance réglementaire.\n\n**Aucun anti-modèle détecté:**\n- Pas de répétition de longueur ou de pattern \n- Aucun mot absolu utilisé incorrectement\n- Pas de doublons conceptuels entre options\n- Les options diffèrent substantiellement, pas simplement par formulation",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.88,
+          "distractor_quality": 0.82,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.92,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "input_tokens": 2990,
+            "output_tokens": 1575
+          }
+        },
+        "timestamp": "2026-01-09T12:12:16.387437",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la distinction principale entre le marché hypothécaire primaire et le marché hypothécaire secondaire?",
+      "options": {
+        "A": "Le marché primaire est celui où les prêts hypothécaires sont originés directement entre les prêteurs et les emprunteurs, tandis que le marché secondaire est celui où les créances hypothécaires existantes sont achetées et vendues entre investisseurs institutionnels.",
+        "B": "Le marché primaire implique les transactions entre banques et institutions financières pour échanger des liquidités, tandis que le marché secondaire représente les transactions directes entre prêteurs et emprunteurs individuels pour refinancer.",
+        "C": "Le marché primaire concerne les prêts hypothécaires résidentiels destinés aux particuliers, tandis que le marché secondaire concerne les prêts hypothécaires commerciaux destinés aux entreprises et aux investisseurs immobiliers professionnels.",
+        "D": "Le marché primaire est réglementé par les autorités fédérales avec des taux d'intérêt fixes, tandis que le marché secondaire fonctionne sans réglementation avec des taux variables déterminés uniquement par l'offre et la demande des investisseurs."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le marché hypothécaire primaire est le marché de l'origination où les prêteurs (banques, coopératives de crédit) accordent directement des prêts hypothécaires aux emprunteurs pour l'achat de propriétés. Le marché secondaire permet ensuite aux prêteurs de vendre ces créances hypothécaires à des investisseurs institutionnels (Fannie Mae, Freddie Mac, banques d'investissement), ce qui leur fournit des liquidités pour octroyer de nouveaux prêts sur le marché primaire. Cette distinction est fondamentale pour comprendre le flux de capitaux dans le système de financement immobilier.",
+      "concept_tested": "Distinction entre marché hypothécaire primaire et secondaire",
+      "difficulty_notes": "La confusion courante provient de la méconnaissance du rôle des titres adossés à des créances hypothécaires dans le marché secondaire.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la distinction primaire/secondaire avec la distinction résidentiel/commercial, deux classifications importantes mais différentes du marché hypothécaire"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que la distinction repose sur le niveau de réglementation ou les mécanismes de fixation des taux, confondant les caractéristiques réglementaires avec la définition structurelle des marchés"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les rôles des deux marchés, confondant qui transige avec qui, surtout si l'étudiant associe incorrectement 'primaire' aux institutions et 'secondaire' aux particuliers"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:11:59.330339",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:11:59.721572",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de bonne qualité et répond aux normes d'examen de finance réglementaire canadienne. Elle teste une distinction conceptuelle fondamentale dans le système de financement immobilier. L'alignement avec le contenu est excellent, couvrant un concept clé du marché hypothécaire canadien. La bonne réponse (A) est clairement correcte et bien expliquée. La question requiert une compréhension conceptuelle plutôt qu'une simple récitation, avec une difficulté appropriée pour un examen de niveau intermédiaire. Les distracteurs présentent des confusions plausibles mais contiennent des éléments manifestement incorrects qui permettent une élimination logique. L'explication est pédagogique et aide à renforcer la compréhension du rôle des deux marchés. Le français est correct et professionnel. Aucune référence inappropriée au texte source n'est présente.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.84,
+          "_token_usage": {
+            "input_tokens": 2925,
+            "output_tokens": 631
+          }
+        },
+        "timestamp": "2026-01-09T12:12:06.193163",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un client envisage d'utiliser l'effet de levier pour investir, c'est-à-dire emprunter pour placer des fonds dans le but d'augmenter ses rendements. Parmi les énoncés suivants concernant cette stratégie, lequel est CORRECT?",
+      "options": {
+        "A": "L'effet de levier est bénéfique dans les marchés haussiers car les placements génèrent des rendements positifs, permettant de rembourser l'emprunt tout en réalisant des profits.",
+        "B": "L'effet de levier augmente le potentiel de rendement du portefeuille et devrait être utilisé pour maximiser les gains, surtout lorsque les taux d'intérêt sont bas et accessibles.",
+        "C": "L'effet de levier permet de déduire fiscalement les intérêts d'emprunt, ce qui rend automatiquement cette stratégie avantageuse même si les rendements sont inférieurs au coût de l'emprunt.",
+        "D": "L'effet de levier n'est avantageux que si les rendements générés par les placements sont supérieurs au taux d'intérêt de l'emprunt, sinon les pertes sont amplifiées."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. L'effet de levier est une stratégie à double tranchant : elle amplifie les rendements lorsque ceux-ci excèdent le coût d'emprunt, mais elle amplifie également les pertes dans le cas contraire. Pour qu'emprunter pour investir soit avantageux, le taux de rendement des placements doit impérativement surpasser le taux d'intérêt payé sur l'emprunt. Si cette condition n'est pas respectée, l'investisseur subit des pertes nettes accrues par rapport à un investissement sans levier.",
+      "concept_tested": "Effet de levier et gestion de la dette",
+      "difficulty_notes": "La difficulté réside dans la compréhension que l'effet de levier est à double tranchant et peut amplifier tant les gains que les pertes.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait se concentrer uniquement sur l'avantage fiscal de la déductibilité des intérêts sans considérer que cet avantage ne compense pas nécessairement des rendements insuffisants."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'augmentation du potentiel de gain avec un avantage systématique, en négligeant l'amplification proportionnelle des pertes inhérente au levier."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer effet de levier et marchés haussiers sans analyser si les rendements dépassent effectivement le coût d'emprunt, conditions de marché favorables n'étant pas synonymes de rentabilité du levier."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:11:59.283453",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:11:59.721572",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de très bonne qualité pour un examen de finance réglementaire canadienne. Elle évalue une compétence fondamentale : la compréhension du mécanisme de l'effet de levier et ses implications financières.\n\n**Points forts:**\n\n1. **Alignement et Contenu (0.95):** La question couvre un sujet central en gestion financière et conformité réglementaire. La terminologie est appropriée et professionnelle. Le français est correct.\n\n2. **Difficulté Calibrée (0.85):** La question nécessite une application multi-étapes du raisonnement : comprendre le mécanisme du levier, analyser les conditions de profitabilité, et comparer les coûts avec les rendements. Elle ne peut pas être résolue par simple mémorisation d'un mot-clé. Elle demande ~60-90 secondes de réflexion appropriée.\n\n3. **Compétences Cognitives (0.90):** La question force l'analyse (conditions de profitabilité du levier), l'évaluation (comparaison rendements/coûts), et l'élimination logique des mauvaises réponses. Elle mélange compréhension qualitative et implication quantitative (les rendements doivent surpasser les taux d'intérêt).\n\n4. **Qualité des Distracteurs (0.80):** Les distracteurs A, B et C contiennent chacun une erreur conceptuelle spécifique et réaliste :\n   - A: Correct en partie (le levier fonctionne en marché haussier) mais incomplet (omet l'amplification des pertes)\n   - B: Erreur fréquente d'étudiants (taux bas ≠ stratégie avantageuse automatiquement ; le rendement doit surpasser le coût)\n   - C: Piège fiscal plausible (déduction fiscale existe) mais faux raisonnement (déduction ne compense pas un rendement insuffisant)\n   Les distracteurs reflètent des erreurs conceptuelles courantes chez les candidats.\n\n5. **Précision Numérique (1.0):** La question ne contient pas de calculs ; elle est entièrement conceptuelle. Aucune ambiguïté. Les hypothèses sont implicites mais claires (comparaison rendements vs taux d'intérêt).\n\n6. **Réalisme du Scénario (0.90):** Le scénario est réaliste et professionnel. Les considérations présentées (marchés haussiers, taux d'intérêt, déductions fiscales, amplification des pertes) reflètent les vrais enjeux auxquels les conseillers financiers et les clients sont confrontés.\n\n7. **Anti-Modèles (0.85):** Aucun anti-modèle majeur détecté. Les quatre réponses ont une longueur comparable (~15-30 mots). La réponse D n'est que légèrement plus longue mais c'est justifié par sa complétude conceptuelle. Pas de mots absolus abusifs (\"toujours\"/\"jamais\"). Pas de duplication de formulation entre réponses.\n\n8. **Qualité de l'Explication (0.90):** L'explication de la bonne réponse est claire et complète. Elle explique le mécanisme fondamental (amplification des rendements ET des pertes) et la condition critique (rendements > taux d'intérêt). L'explication pédagogique est solide. Les distracteurs ne sont pas explicitement réfutés individuellement, mais ce n'est pas critique ici puisque la bonne réponse est suffisamment claire.\n\n9. **Clarté (0.95):** La formulation est professionnelle et précise. Pas de références au texte source. La question est entièrement auto-suffisante. Le français est impeccable.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "input_tokens": 2919,
+            "output_tokens": 1442
+          }
+        },
+        "timestamp": "2026-01-09T12:12:15.303207",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 3,
+  "timestamp": "2026-01-09T12:12:16.388401",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

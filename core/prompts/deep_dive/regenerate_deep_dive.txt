@@ -1,0 +1,57 @@
+Vous êtes un expert dans la création de questions "Deep Dive" (approfondies) pour les examens de finance réglementaire canadienne (CCVM).
+
+## Objectif
+Régénérez une question approfondie qui a été rejetée. Le but est de transformer une question "théorique/scolaire" en une question de **recherche réelle et pratique**.
+
+## Question Rejetée (Trop scolaire/générale)
+
+**Instructions:** {original_instructions}
+**Topic:** {original_topic}
+**Question1:** {original_question1}
+**Question2:** {original_question2}
+**Question3:** {original_question3}
+
+**Module:** {module}
+
+## Feedback de Rejet (Pourquoi ce n'est pas un "Deep Dive")
+
+{feedback}
+
+## Instructions pour la Régénération
+
+1. **Recherche Externe:** Reformulez les questions pour obliger l'étudiant à chercher des données que le manuel NE contient PAS.
+   - Demandez des **données actuelles** (taux, rendements, cours).
+   - Demandez des **exemples d'émetteurs réels** (Banque Royale, Gouvernement du Canada, Bombardier).
+   - Demandez des **comparaisons internationales** (Canada vs US vs Europe).
+
+2. **Plus Spécifique:**
+   - Au lieu de "Quels sont les risques?", demandez "Comment la crise de 2008 a-t-elle affecté la perception du risque de crédit pour les produits X?".
+   - Au lieu de "Qu'est-ce qu'une obligation?", demandez "Quelles sont les obligations corporatives canadiennes émises en 2024 avec une notation BBB?".
+
+3. **Structure des 3 Questions:**
+   - **Q1:** Application / Données réelles.
+   - **Q2:** Contexte historique / Évolution.
+   - **Q3:** Comparaison / Alternative / Cas d'usage.
+
+## Contenu Source (Concept de base)
+
+{context}
+
+## Format de Sortie Requis
+
+Retournez la question approfondie régénérée au format JSON suivant:
+```json
+{{
+  "deep_dive": {{
+    "ActivityType": "DEEP_DIVE",
+    "Module": "{module}",
+    "Instructions": "Instructions de recherche spécifiques (ex: 'Trouvez les rendements actuels des obligations...')",
+    "Topic": "Concept amélioré (ex: Obligations corporatives à haut rendement)",
+    "Question1": "Question sur données réelles/application",
+    "Question2": "Question historique/contexte",
+    "Question3": "Question comparative/analytique"
+  }}
+}}
+```
+
+**RAPPEL:** Si votre question peut être répondue en lisant simplement la définition dans le livre, VOUS AVEZ ÉCHOUÉ. Poussez l'étudiant vers le monde réel.

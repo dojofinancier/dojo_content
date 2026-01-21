@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de portefeuille explique \u00e0 un client que son fonds d'actions canadiennes a g\u00e9n\u00e9r\u00e9 un rendement de 12% l'an dernier, alors que l'indice S&P/TSX a affich\u00e9 un rendement de 10%. Le gestionnaire mentionne que le coefficient de d\u00e9termination (R\u00b2) du fonds par rapport \u00e0 l'indice est de 0,85. Quelle interpr\u00e9tation de ce R\u00b2 est correcte?",
+      "options": {
+        "A": "Le fonds est corr\u00e9l\u00e9 \u00e0 85% avec l'indice S&P/TSX, ce qui indique que 85% des titres en portefeuille sont les m\u00eames que ceux de l'indice et que 15% repr\u00e9sentent des positions distinctes.",
+        "B": "La performance du fonds d\u00e9pend \u00e0 85% des mouvements de l'indice, ce qui signifie que seulement 15% du rendement de 12% (soit 1,8%) provient r\u00e9ellement des d\u00e9cisions du gestionnaire.",
+        "C": "Le fonds a surperform\u00e9 l'indice de 2% avec un niveau de confiance de 85%, ce qui signifie que le gestionnaire a ajout\u00e9 de la valeur par ses d\u00e9cisions d'investissement dans 85% des cas.",
+        "D": "85% de la variation du rendement du fonds peut \u00eatre expliqu\u00e9e par les mouvements de l'indice S&P/TSX, tandis que 15% est attribuable \u00e0 d'autres facteurs comme la s\u00e9lection de titres par le gestionnaire."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le coefficient de d\u00e9termination (R\u00b2) mesure la proportion de la variance (variation) du rendement du portefeuille qui est expliqu\u00e9e par la variable ind\u00e9pendante, soit l'indice de r\u00e9f\u00e9rence. Un R\u00b2 de 0,85 signifie que 85% des fluctuations du fonds s'expliquent par les mouvements du march\u00e9 (b\u00eata syst\u00e9matique), tandis que les 15% restants proviennent de facteurs sp\u00e9cifiques comme la s\u00e9lection de titres, le timing ou d'autres risques idiosyncratiques. Le R\u00b2 ne mesure pas la corr\u00e9lation directe (qui serait \u221a0,85 \u2248 0,92) ni ne s'applique au niveau de rendement absolu, mais bien \u00e0 la variance des rendements.",
+      "concept_tested": "Coefficient de d\u00e9termination (R\u00b2) et son interpr\u00e9tation dans l'analyse de portefeuille",
+      "difficulty_notes": "Requiert la compr\u00e9hension conceptuelle du R\u00b2 comme mesure de la part du risque syst\u00e9matique versus non syst\u00e9matique, et non simplement sa d\u00e9finition technique.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond le R\u00b2 avec une mesure de surperformance ou un niveau de confiance statistique, ce qui semble logique puisque le fonds a effectivement battu l'indice et que 0,85 ressemble \u00e0 un pourcentage de r\u00e9ussite."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond R\u00b2 avec le coefficient de corr\u00e9lation ou la composition du portefeuille, une erreur fr\u00e9quente car R\u00b2 d\u00e9rive effectivement de la corr\u00e9lation (r\u00b2) et un R\u00b2 \u00e9lev\u00e9 sugg\u00e8re une similarit\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat applique incorrectement le R\u00b2 au niveau de rendement absolu plut\u00f4t qu'\u00e0 la variation, ce qui semble plausible car il tente de quantifier la contribution du gestionnaire en termes de rendement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:40:01.649844",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:40:01.723032",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 1,
+  "timestamp": "2026-01-09T12:40:01.723032"
+}

@@ -1,0 +1,95 @@
+dans leur portefeuille.
+LE SAVIEZ-VOUS?
+Dans le cadre du MEDAF, le portefeuille de marché ne correspond pas à l’indice composé S&P/TSX, ni à
+l’indice S&P 500. Il correspond plutôt à un indice composé de tous les éléments d’actif de l’économie,
+comme les actions et les obligations, les biens immobiliers, les bijoux, les objets d’art, etc. Comme un
+tel indice n’existe pas, le MEDAF est appliqué à l’aide d’un substitut du portefeuille de marché. Puisque
+le MEDAF s’applique plus souvent aux titres de participation qu’aux titres d’emprunt, le substitut utilisé
+est souvent l’indice boursier le plus large d’un marché donné. Ainsi, il est courant de recourir à l’indice
+composé S&P/TSX au Canada et à l’indice S&P 500 aux États-Unis.
+Par définition, le portefeuille de marché a un bêta de 1. En théorie, le bêta de tout autre titre pourra afficher
+n’importe quelle valeur :
+• Si un titre a un bêta de 1, le risque systématique qu’il comporte est égal à celui du marché. Par conséquent, son
+rendement espéré sera égal à celui du portefeuille de marché.
+• Si un titre a un bêta supérieur à 1, le risque systématique qu’il comporte est supérieur à celui du marché. Par
+conséquent, son rendement espéré sera supérieur à celui du portefeuille de marché. C’est logique, car un bêta
+élevé reflète un risque supérieur à celui du marché. À mesure que le risque augmente, le rendement espéré
+devrait aussi augmenter.
+• Si un titre a un bêta inférieur à 1, son risque systématique est inférieur à celui du marché. Par conséquent, son
+rendement espéré est inférieur à celui du portefeuille de marché. Un bêta moins élevé signifie que le risque est
+moins élevé et donc que le rendement espéré est moins élevé.
+© CSI
+
+--- Page 21 ---
+CHAPITRE 18 GESTION DE PLACEMENTS 18 • 21
+Comme le titre sans risque ne comporte aucun risque, son bêta est de 0.
+BÊTA D’UN PORTEFEUILLE
+Le bêta d’un portefeuille est la moyenne pondérée des coefficients bêta des titres qui en font partie. L’équation 18.4
+illustre cette formule.
+Équation 18.4 – Bêta d’un portefeuille
+n
+b = åw ´b
+P i i
+i=1
+Où :
+W = la pondération d'un titre dans le portefeuille
+i
+b = le bêta d'un titre
+i
+EXEMPLE
+Si un portefeuille se compose à 50 % d’un titre au bêta de 1,2 et à 50 % d’un titre au bêta de 0,7, le bêta du
+portefeuille sera de 0,95, calculé comme suit :
+((0,5´1,2)+(0,5´0,7))
+= 0,6 +0,35
+= 0,95
+CALCUL DU BÊTA
+On se fonde souvent sur les bêtas antérieurs pour prédire les bêtas futurs. Ils sont calculés à l’aide d’une analyse
+de régression simple, qui est un moyen statistique de déterminer la relation linéaire entre deux variables à partir de
+données historiques. Généralement effectuée sur ordinateur à l’aide d’un logiciel statistique, l’analyse nécessite de
+nombreux calculs. On peut aussi l’effectuer au moyen d’un tableur.
+Lors du calcul du bêta d’une action, la variable indépendante correspond au rendement historique de l’indice
+boursier, et la variable dépendante, au rendement du titre. On suppose que la variable indépendante influe sur la
+variable dépendante.
+Les données relatives aux rendements de l’indice boursier et aux rendements de l’action sont portés sur un
+graphique, les premiers sur l’axe des abscisses, les seconds sur l’axe des ordonnées. L’analyse de régression produit
+une équation pour une droite représentant la relation entre les points de données.
+COEFFICIENT DE DÉTERMINATION
+Avec quelle précision le bêta représente-t-il la relation entre le rendement du titre ou du portefeuille et le
+rendement de l’indice du marché? On peut mesurer cette précision à l’aide du coefficient de détermination, plus
+communément appelé R2. Il s’agit du carré du coefficient de corrélation entre le rendement du titre ou portefeuille
+et le rendement de l’indice du marché, comme il est indiqué dans l’équation 18.5.
+Équation 18.5 – Coefficient de détermination (R2)
+R2 = r 2
+im
+Où :
+r = la corrélation entre le rendement du titre ou portefeuille i et le rendement de l'indice boursier
+im
+© CSI
+
+--- Page 22 ---
+18 • 22 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+EXEMPLE
+Si la corrélation entre le rendement de l’action DEF et l’indice composé S&P/TSX est de 0,8, la valeur R2 de
+l’action DEF est de 0,64, calculée comme suit :
+R2 = (0,8)2
+R2 = 0,64
+Le coefficient R2 est compris entre 0 et 1.
+• Une valeur de 0 indique une absence totale de corrélation entre les rendements du titre ou du portefeuille et les
+rendements de l’indice boursier. Par conséquent, la variabilité du titre ou du portefeuille ne peut s’expliquer par
+la variabilité de l’indice.
+• Une valeur de 1 reflète une corrélation parfaite (positive ou négative) entre le rendement du titre et celui de
+l’indice du marché. Par conséquent, la variabilité du titre s’explique en totalité par la variabilité de l’indice.
+Il existe un lien étroit entre la valeur de R2 d’un titre et le risque non systématique du titre ou portefeuille. Plus
+la part du risque non systématique dans le risque total est grande, plus la valeur de R2 est petite, et vice versa.
+Autrement dit, plus le risque non systématique inhérent à un titre ou portefeuille est grand, moins le risque total est
+lié à l’indice boursier.
+DIVERSIFICATION ET RISQUE NON SYSTÉMATIQUE
+La diversification et le risque non systématique sont étroitement liés. Nous avons expliqué que la diversification
+d’un portefeuille est le moyen de réduire le risque total du portefeuille en y ajoutant des titres, surtout si ces titres
+ne sont pas parfaitement corrélés positivement. Mais qu’est-ce qui entraîne la réduction de ce risque?
+La réduction du risque d’un portefeuille se produit lorsque la totalité ou la quasi-totalité du risque non systématique
+inhérent aux différents titres en portefeuille vient annuler la totalité ou la quasi-totalité du risque non systématique
+inhérent aux autres titres. Toutefois, un risque systématique résiduel demeure en raison de l’influence du marché sur
+tous les titres.
+PLACEMENT SUR LES MARCHÉS INTERNATIONAUX
+6 |Expliquer le placement sur les marchés inter

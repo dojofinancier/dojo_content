@@ -1,0 +1,221 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en placement explique à son client les différents émetteurs de titres d'emprunt au Canada. Le client demande quels organismes émettent des titres constituant des obligations directes du gouvernement fédéral. Parmi les organismes suivants, lequel émet des titres qui sont des obligations directes du gouvernement fédéral?",
+      "options": {
+        "A": "La Société canadienne d'hypothèques et de logement (SCHL)",
+        "B": "La Banque du Canada",
+        "C": "Hydro-Québec",
+        "D": "La Banque de développement du Canada (BDC)"
+      },
+      "correct_answer": "A",
+      "explanation": "La Société canadienne d'hypothèques et de logement (SCHL) est correcte. La SCHL est une société d'État fédérale dont les titres d'emprunt constituent des obligations directes du gouvernement du Canada. Cela signifie que le gouvernement fédéral garantit pleinement le remboursement de ces titres. D'autres organismes fédéraux comme Financement agricole Canada, Exportation et Développement Canada et la BDC bénéficient également de ce statut d'obligation directe.",
+      "concept_tested": "Classification des émetteurs de titres d'emprunt - obligations directes du gouvernement fédéral",
+      "difficulty_notes": "Nécessite de distinguer entre les différents types d'émetteurs publics et de connaître lesquels bénéficient de la garantie directe du gouvernement fédéral.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la Banque du Canada, institution centrale qui émet la monnaie et les bons du Trésor, avec les sociétés d'État dont les dettes sont garanties directement par le fédéral. Bien qu'elle soit fédérale, la Banque du Canada n'émet pas de titres d'emprunt constituant des obligations directes du gouvernement."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'une société d'État importante comme Hydro-Québec émet des obligations gouvernementales directes. Cependant, Hydro-Québec est une société provinciale du Québec, pas fédérale, et ses obligations sont garanties par le gouvernement provincial, non fédéral."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconnaître que la BDC est effectivement un organisme fédéral dont les dettes sont des obligations directes du gouvernement fédéral. Cette réponse serait techniquement correcte selon la justification fournie, créant une ambiguïté avec la SCHL comme réponse attendue."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:35.196677",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la différence fondamentale entre les titres adossés à des créances (TAC) et les obligations de sociétés traditionnelles en ce qui concerne leur garantie?",
+      "options": {
+        "A": "Les TAC sont garantis par des blocs d'actifs financiers (créances hypothécaires, cartes de crédit, prêts automobiles), tandis que les obligations de sociétés sont garanties par le crédit général de la société émettrice.",
+        "B": "Les TAC sont garantis par une notation de crédit d'une agence spécialisée, tandis que les obligations de sociétés sont garanties par les flux de trésorerie futurs anticipés de l'entreprise émettrice.",
+        "C": "Les TAC sont garantis par une structure de titrisation avec rehaussement de crédit, tandis que les obligations de sociétés sont garanties par des actifs corporels spécifiques de la société émettrice.",
+        "D": "Les TAC sont garantis par des dérivés de crédit et des swaps, tandis que les obligations de sociétés sont garanties par la performance boursière et la capitalisation de l'entreprise émettrice."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les titres adossés à des créances (TAC) sont des instruments dont la valeur et les paiements proviennent directement d'un portefeuille spécifique d'actifs financiers sous-jacents (créances hypothécaires, prêts automobiles, créances de cartes de crédit). En revanche, les obligations de sociétés traditionnelles sont des titres de créance non garantis dont le remboursement dépend de la capacité générale de l'émetteur à honorer ses obligations, sans affectation d'actifs spécifiques. Cette distinction fondamentale explique pourquoi l'analyse de crédit diffère substantiellement entre ces deux types de titres.",
+      "concept_tested": "Distinction entre types de garanties des titres d'emprunt",
+      "difficulty_notes": "Requiert la compréhension des structures de garantie différentes et leur impact sur le profil de risque.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la notation de crédit (qui évalue le risque) avec la garantie elle-même, et associer les flux de trésorerie aux obligations traditionnelles sans distinguer la nature de la garantie sous-jacente."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconnaître correctement que les TAC utilisent la titrisation, mais confondre le rehaussement de crédit (mécanisme de protection) avec la garantie de base, et croire que les obligations sont des titres garantis par des actifs spécifiques."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les instruments financiers complexes parfois utilisés dans la structuration des TAC avec leur garantie fondamentale, et associer incorrectement la valeur boursière à la garantie des obligations."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:37.765829",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Guy Miller souhaite diversifier son portefeuille avec des titres d'emprunt émis par différents paliers de gouvernement au Canada. Parmi les affirmations suivantes concernant les titres d'emprunt gouvernementaux, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les titres émis par les gouvernements provinciaux sont garantis par des actifs précis de la province.",
+        "B": "Les obligations d'épargne du Canada peuvent être rachetées en tout temps sans pénalité.",
+        "C": "Les bons du Trésor fédéraux sont émis avec des échéances maximales de 364 jours.",
+        "D": "Les titres du gouvernement fédéral sont considérés sans risque de défaut au Canada."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les titres émis par les gouvernements provinciaux ne sont pas garantis par des actifs précis mais plutôt par la foi et le crédit général de la province émettrice. Il s'agit d'obligations non garanties qui reposent sur la capacité fiscale et la solvabilité globale de la province. Cette caractéristique distingue les titres gouvernementaux des obligations corporatives qui peuvent être garanties par des actifs spécifiques.",
+      "concept_tested": "Caractéristiques des titres d'emprunt gouvernementaux - nature de la garantie",
+      "difficulty_notes": "Question de type 'trouver l'incorrect' qui teste la compréhension des mécanismes de garantie des titres gouvernementaux.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre avec les anciennes Obligations d'épargne du Canada (OEC) qui avaient effectivement cette caractéristique de rachat flexible, mais le programme a été abandonné en 2017."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est correcte pour les bons du Trésor canadiens, ce qui la rend plausible comme énoncé véridique dans un contexte où on cherche l'affirmation incorrecte."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est vraie concernant les titres fédéraux canadiens, ce qui la rend attractive pour un candidat qui cherche l'énoncé incorrect mais ne lit pas attentivement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:35.612685",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Parmi les affirmations suivantes concernant l'ordre de priorité de remboursement en cas de faillite d'une société, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les actionnaires privilégiés sont remboursés avant les obligations non garanties",
+        "B": "Les créanciers garantis sont remboursés avant les actionnaires ordinaires",
+        "C": "Les obligations convertibles ont priorité sur les actions privilégiées",
+        "D": "Les dettes fiscales et salariales sont remboursées avant les créanciers"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. L'ordre de priorité en cas de faillite est strictement hiérarchisé : (1) créances prioritaires, (2) créanciers garantis, (3) obligations non garanties, (4) actions privilégiées, (5) actions ordinaires. L'affirmation que les actionnaires privilégiés sont remboursés avant les obligations non garanties inverse cet ordre et est donc incorrecte. Les porteurs d'obligations, même non garanties, conservent toujours la priorité sur tous les actionnaires.",
+      "concept_tested": "Ordre de priorité de remboursement de la structure du capital",
+      "difficulty_notes": "Confusion fréquente entre le terme 'privilégié' qui suggère une priorité et la réalité de la structure du capital où les dettes passent avant les actions.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est vraie et respecte l'ordre de priorité, mais la question demande l'affirmation INCORRECTE. Un candidat pressé pourrait sélectionner une affirmation vraie sans lire attentivement la consigne."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les obligations convertibles sont effectivement des titres d'emprunt qui ont priorité sur les actions privilégiées, rendant cette affirmation vraie. Un candidat pourrait confondre la nature hybride de ces instruments et croire que c'est incorrect."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette affirmation est correcte car les créances prioritaires (fiscales, salariales) sont effectivement au rang 1, avant les créanciers garantis. Un candidat pourrait penser que cette inversion de l'ordre habituel est incorrecte."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:57.011138",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Un gestionnaire de portefeuille examine un titre d'emprunt remboursable par anticipation dont le rendement coté est de 4,5%. Que représente ce rendement coté pour ce type de titre?",
+      "options": {
+        "A": "Le rendement approximatif jusqu'à la date de remboursement anticipé, supposant que l'émetteur exercera son option de rachat",
+        "B": "Le rendement jusqu'à l'échéance finale, en supposant que l'émetteur n'exercera pas son option de rachat anticipé",
+        "C": "Le rendement au pire scénario, calculé en comparant tous les rendements possibles selon différentes dates de rachat",
+        "D": "Le rendement courant basé uniquement sur le coupon annuel divisé par le prix actuel du titre sur le marché"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Pour les titres remboursables par anticipation (callable bonds), le rendement coté représente généralement le rendement jusqu'au rachat (yield-to-call), qui suppose que l'émetteur exercera son option de remboursement anticipé à la première date possible. Cette convention reflète la réalité économique : lorsque les taux d'intérêt baissent, l'émetteur a intérêt à racheter l'obligation pour se refinancer à moindre coût. Le rendement coté intègre donc cette probabilité de remboursement anticipé plutôt que de supposer une détention jusqu'à l'échéance finale.",
+      "concept_tested": "Rendement des obligations remboursables par anticipation",
+      "difficulty_notes": "Distinction subtile entre le rendement à l'échéance standard et le rendement au remboursement pour les obligations avec clause de rachat anticipé.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le rendement coté d'une obligation callable avec le yield-to-maturity (YTM) standard, qui suppose la détention jusqu'à l'échéance finale sans remboursement anticipé"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique correctement le concept de yield-to-worst, mais ce n'est pas ce que représente systématiquement le rendement coté, même si c'est une mesure importante pour ces titres"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser au rendement courant (current yield), qui est une mesure simplifiée mais ne tient pas compte du remboursement anticipé ni de la valeur temporelle"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:58.475163",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 5,
+  "timestamp": "2026-01-09T12:44:58.476175",
+  "stats": {
+    "stage1": {
+      "success": 5,
+      "failed": 0,
+      "input_tokens": 9907,
+      "output_tokens": 1275,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 5,
+      "failed": 0,
+      "input_tokens": 4906,
+      "output_tokens": 2679
+    },
+    "content_analysis": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 4057,
+      "output_tokens": 908
+    },
+    "total_questions_in": 5,
+    "total_questions_out": 5
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

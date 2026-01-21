@@ -1,0 +1,166 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marc Lewis, 63 ans, craint de décéder avant son conjoint Carl dont la famille a des antécédents de longévité. Marc souhaite s'assurer que Carl continuera à recevoir un revenu même après son décès. Quel type de rente répondrait le mieux à cette préoccupation?",
+      "options": {
+        "A": "Une rente viagère simple, qui garantit des versements réguliers tant que Marc est vivant et maximise son revenu personnel.",
+        "B": "Une rente certaine de 20 ans, qui verse des prestations pendant une période garantie même si Marc décède prématurément.",
+        "C": "Une rente réversible, qui continue de verser des prestations au conjoint survivant après le décès du rentier principal.",
+        "D": "Une rente différée avec bénéficiaire désigné, qui permet à Carl de recevoir le capital restant au décès de Marc."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La rente réversible (aussi appelée rente de survie ou rente conjointe) est spécifiquement conçue pour protéger le conjoint survivant en continuant de verser des prestations après le décès du rentier principal. Dans ce cas, Carl continuerait à recevoir un revenu après le décès de Marc, généralement à 50%, 60% ou 100% du montant initial selon l'option choisie. C'est la solution idéale lorsqu'un rentier souhaite assurer la sécurité financière à long terme de son conjoint, particulièrement pertinent ici étant donné les antécédents de longévité dans la famille de Carl.",
+      "concept_tested": "Types de rentes - rente réversible",
+      "difficulty_notes": "Le candidat doit distinguer entre plusieurs types de rentes (viagère, certaine, réversible) et identifier celle qui répond au besoin de protection du conjoint survivant.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la rente viagère simple avec la rente réversible, pensant que toute rente viagère protège automatiquement le conjoint survivant."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'une période garantie résout le problème, sans réaliser que cette protection est limitée dans le temps et ne couvre pas toute la vie de Carl."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre la désignation de bénéficiaire (qui verse un capital au décès) avec une rente réversible (qui continue les versements périodiques)."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:29:33.053893",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:29:33.131930",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la distinction fondamentale entre une rente immédiate et une rente différée?",
+      "options": {
+        "A": "La rente immédiate débute ses versements après le paiement d'une somme forfaitaire, tandis que la rente différée permet d'accumuler des primes au fil du temps avant le début des prestations.",
+        "B": "La rente immédiate exige des primes périodiques avant les prestations, tandis que la rente différée nécessite un paiement unique au moment de la retraite.",
+        "C": "La rente immédiate permet l'accumulation de capital pendant la phase de différé, tandis que la rente différée commence les versements dès la signature du contrat.",
+        "D": "La rente immédiate offre des versements garantis à vie, alors que la rente différée propose des versements pour une période déterminée seulement."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La distinction fondamentale réside dans le moment du début des versements par rapport au paiement des primes. Une rente immédiate commence à verser des prestations peu après le dépôt d'une somme forfaitaire unique, sans phase d'accumulation. Une rente différée comporte une phase d'accumulation durant laquelle le titulaire verse des primes (périodiques ou uniques) avant que les versements de prestations ne débutent à une date future prédéterminée.",
+      "concept_tested": "Distinction rente immédiate vs rente différée",
+      "difficulty_notes": "Le candidat doit comprendre les mécanismes de financement et le moment du début des prestations pour chaque type de rente.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les caractéristiques des deux types de rentes, confondant les phases d'accumulation et de service"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la distinction immédiate/différée avec la distinction rente viagère/rente certaine, deux classifications différentes"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer correctement le concept de primes périodiques versus paiement unique, mais l'attribuer aux mauvais types de rentes"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:29:32.756978",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:29:33.131930",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un couple retraité s'inquiète que ses placements ne produisent pas suffisamment de revenus en raison des taux d'intérêt bas, tout en craignant d'épuiser son capital avant la fin de ses jours. Ce risque de survivre à ses économies porte un nom spécifique. Comment se nomme ce risque?",
+      "options": {
+        "A": "Le risque de décaissement.",
+        "B": "Le risque de longévité.",
+        "C": "Le risque de liquidité.",
+        "D": "Le risque de taux d'intérêt."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le risque de longévité désigne précisément la crainte de survivre à ses économies, soit le risque d'épuiser son capital avant la fin de ses jours. Ce risque est particulièrement préoccupant pour les retraités dans un contexte d'allongement de l'espérance de vie et de rendements faibles. Il s'agit d'un concept clé en planification de retraite qui nécessite des stratégies appropriées comme la diversification des sources de revenus ou l'utilisation de rentes viagères.",
+      "concept_tested": "Définition du risque de longévité",
+      "difficulty_notes": "Le candidat doit reconnaître ce terme clé parmi d'autres types de risques financiers et comprendre son importance dans la planification de retraite.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le manque de revenus avec un problème de liquidité, alors que la liquidité concerne la capacité à convertir des actifs en espèces rapidement, pas la durée de vie des économies."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "La question mentionne explicitement les taux d'intérêt bas comme source d'inquiétude, ce qui pourrait inciter à identifier ce risque, mais celui-ci désigne l'impact des variations de taux sur la valeur des titres, pas la crainte d'épuiser son capital."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce terme évoque l'action de retirer des fonds durant la retraite, ce qui est lié au scénario, mais ne désigne pas spécifiquement le risque de survivre à ses économies, qui a sa propre terminologie établie."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:29:32.041363",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:29:33.131930",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 3,
+  "timestamp": "2026-01-09T12:29:33.131930",
+  "normalization_stats": {
+    "length_balanced": 3,
+    "distribution_balanced": false
+  }
+}

@@ -1,0 +1,68 @@
+Vous êtes un expert dans l'évaluation de la qualité des questions "Deep Dive" (approfondies) pour les examens de finance réglementaire canadienne (CCVM).
+
+Une question Deep Dive DOIT pousser l'étudiant à **chercher à l'extérieur du manuel** (données de marché, histoire, comparaisons) ou à faire une analyse critique complexe.
+
+Évaluez l'entrée suivante:
+
+## Question Approfondie à Évaluer:
+
+**Instructions:** {instructions}
+
+**Topic:** {topic}
+
+**Module:** {module}
+
+**Question1:** {question1}
+
+**Question2:** {question2}
+
+**Question3:** {question3}
+
+## Critères d'Évaluation:
+
+1. **Nécessité de Recherche Externe (CRITIQUE) (0.0-1.0):**
+   - Les questions forcent-elles l'étudiant à quitter le manuel pour chercher des réponses?
+   - Demande-t-on des données de marché actuelles, des exemples historiques spécifiques, ou des comparaisons internationales?
+   - **SI la réponse se trouve entièrement dans un manuel standard: Score < 0.5 (REJET).**
+
+2. **Spécificité et Concret (0.0-1.0):**
+   - Les questions sont-elles spécifiques (ex: "Quel est le rendement de la banque RY?") plutôt que générales (ex: "Qu'est-ce qu'un rendement?")?
+   - Évite-t-on les généralités comme "Explorez le concept"?
+
+3. **Alignement avec le Concept (0.0-1.0):**
+   - Le sujet est-il bien un concept clé du module {module}?
+   - Les questions sont-elles pertinentes pour un futur professionnel de la finance?
+
+4. **Profondeur et Complexité (0.0-1.0):**
+   - Question 1: Demande-t-elle des données réelles/application?
+   - Question 2: Demande-t-elle un contexte historique ou "pourquoi"?
+   - Question 3: Demande-t-elle une comparaison ou une alternative?
+
+5. **Clarté et Langue (0.0-1.0):**
+   - Français correct et professionnel?
+   - Instructions claires?
+
+## Instructions:
+
+Évaluez l'entrée sur chaque critère.
+
+**IMPORTANT:** Si les questions sont de simples définitions ou résumés du cours, REJETEZ-LES IMMÉDIATEMENT avec un feedback explicite: "Trop théorique, nécessite une recherche externe".
+
+Retournez votre réponse sous forme d'objet JSON:
+{{
+  "approved": true/false,
+  "scores": {{
+    "external_research": 0.0-1.0,
+    "specificity": 0.0-1.0,
+    "concept_alignment": 0.0-1.0,
+    "depth_complexity": 0.0-1.0,
+    "clarity": 0.0-1.0,
+    "overall": 0.0-1.0
+  }},
+  "feedback": "Commentaires détaillés. Si rejeté, expliquez quelle recherche externe aurait dû être demandée.",
+  "suggestions": "Exemple de meilleure question pour ce topic."
+}}
+
+La question doit être approuvée seulement si:
+- **external_research > 0.7** (Critère le plus important)
+- Score global > 0.7

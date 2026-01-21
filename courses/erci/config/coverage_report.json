@@ -1,0 +1,98 @@
+{
+  "course": "erci",
+  "computed_at": "2026-01-20T13:25:34.898062",
+  "total_elements": 5,
+  "elements_covered": 2,
+  "elements_partial": 2,
+  "elements_needs_sources": 1,
+  "coverage_results": [
+    {
+      "coverage_score": 73.5,
+      "status": "partial",
+      "keyword_hits": 3,
+      "keywords_found": 3,
+      "keywords_total": 12,
+      "keyword_coverage": 25.0,
+      "semantic_similarity": 10,
+      "tier_diversity": 7.5,
+      "text_volume": 47591,
+      "source_count": 5,
+      "chunk_count": 50,
+      "tier_distribution": {
+        "A": 5
+      },
+      "element_id": "1.1"
+    },
+    {
+      "coverage_score": 35.8,
+      "status": "needs_sources",
+      "keyword_hits": 2,
+      "keywords_found": 2,
+      "keywords_total": 10,
+      "keyword_coverage": 20.0,
+      "semantic_similarity": 6,
+      "tier_diversity": 1.5,
+      "text_volume": 12133,
+      "source_count": 1,
+      "chunk_count": 12,
+      "tier_distribution": {
+        "B": 1
+      },
+      "element_id": "5.1"
+    },
+    {
+      "coverage_score": 81.7,
+      "status": "covered",
+      "keyword_hits": 3,
+      "keywords_found": 3,
+      "keywords_total": 10,
+      "keyword_coverage": 30.0,
+      "semantic_similarity": 10,
+      "tier_diversity": 10.0,
+      "text_volume": 66908,
+      "source_count": 4,
+      "chunk_count": 47,
+      "tier_distribution": {
+        "A": 3,
+        "B": 1
+      },
+      "element_id": "2.1"
+    },
+    {
+      "coverage_score": 76.8,
+      "status": "partial",
+      "keyword_hits": 5,
+      "keywords_found": 5,
+      "keywords_total": 12,
+      "keyword_coverage": 41.7,
+      "semantic_similarity": 10,
+      "tier_diversity": 7.5,
+      "text_volume": 122960,
+      "source_count": 8,
+      "chunk_count": 50,
+      "tier_distribution": {
+        "A": 8
+      },
+      "element_id": "1.2"
+    },
+    {
+      "coverage_score": 88.0,
+      "status": "covered",
+      "keyword_hits": 6,
+      "keywords_found": 6,
+      "keywords_total": 10,
+      "keyword_coverage": 60.0,
+      "semantic_similarity": 10,
+      "tier_diversity": 10.0,
+      "text_volume": 70902,
+      "source_count": 6,
+      "chunk_count": 50,
+      "tier_distribution": {
+        "A": 2,
+        "B": 2,
+        "C": 2
+      },
+      "element_id": "9.1"
+    }
+  ]
+}

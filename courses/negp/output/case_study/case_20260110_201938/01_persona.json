@@ -1,0 +1,178 @@
+{
+  "case_id": "negp_cas_20260110_202011",
+  "generated_at": "2026-01-10T20:20:11.342605",
+  "model": "claude-sonnet-4-20250514",
+  "model_short": "Sonnet 4",
+  "theme": {
+    "name": "fiscalite_comptes_enregistres",
+    "description": "Planification fiscale, REER, CELI, REEE, RAP",
+    "chapters": [
+      4,
+      5,
+      6
+    ]
+  },
+  "client_type": "young_couple",
+  "persona": {
+    "persona": {
+      "primary_client": {
+        "first_name": "Émilie",
+        "last_name": "Tremblay",
+        "age": 32,
+        "occupation": "Ingénieure en informatique",
+        "employer": "Ubisoft Montréal",
+        "annual_income": 95000,
+        "employment_benefits": {
+          "pension_plan": "Régime de retraite à cotisations déterminées avec contrepartie patronale de 4%",
+          "stock_options": "Options d'achat d'actions Ubisoft avec période d'acquisition de 3 ans",
+          "group_insurance": "Assurance vie collective 2x le salaire, assurance invalidité"
+        }
+      },
+      "spouse": {
+        "first_name": "Marc-Antoine",
+        "last_name": "Bouchard",
+        "age": 34,
+        "occupation": "Enseignant au secondaire",
+        "annual_income": 68000
+      },
+      "children": [
+        {
+          "name": "Léa",
+          "age": 4,
+          "situation": "Préscolaire, fréquente la garderie"
+        }
+      ],
+      "marital_status": "Mariés depuis 2018",
+      "province": "Québec",
+      "residence": {
+        "type": "Appartement en copropriété",
+        "ownership": "Locataires",
+        "value": 380000,
+        "mortgage_balance": null
+      }
+    },
+    "financial_history": {
+      "wealth_origin": "Épargne systématique depuis l'université, héritage de 45 000$ des grands-parents de Marc-Antoine en 2023",
+      "recent_events": [
+        "Héritage de 45 000$ reçu il y a 6 mois",
+        "Promotion d'Émilie avec augmentation de salaire de 15 000$ annuellement",
+        "Début des recherches sérieuses pour l'achat d'une première maison"
+      ],
+      "advisor_relationship": {
+        "duration_years": 2,
+        "context": "Rencontrés lors d'un séminaire sur la planification financière organisé par la Caisse Desjardins"
+      }
+    },
+    "objectives": {
+      "short_term": [
+        {
+          "description": "Acheter une première maison unifamiliale dans la région de Montréal",
+          "target_amount": 450000,
+          "timeline": "12-18 mois"
+        },
+        {
+          "description": "Constituer un fonds d'urgence équivalent à 6 mois de dépenses",
+          "target_amount": 24000,
+          "timeline": "6 mois"
+        }
+      ],
+      "medium_term": [
+        {
+          "description": "Épargner pour les études universitaires de Léa",
+          "target_amount": 80000,
+          "timeline": "14 ans"
+        },
+        {
+          "description": "Planifier un deuxième enfant et optimiser les congés parentaux",
+          "target_amount": 25000,
+          "timeline": "2-3 ans"
+        }
+      ],
+      "long_term": [
+        {
+          "description": "Atteindre l'indépendance financière pour une retraite à 60 ans",
+          "target_amount": 1200000,
+          "timeline": "28 ans"
+        },
+        {
+          "description": "Constituer un héritage pour Léa et futurs enfants",
+          "target_amount": 500000,
+          "timeline": "30+ ans"
+        }
+      ]
+    },
+    "concerns": [
+      {
+        "topic": "Gestion optimale de l'héritage récent",
+        "description": "Incertains sur la meilleure façon d'utiliser les 45 000$ : mise de fonds, REER, ou placement diversifié",
+        "related_chapters": [
+          4,
+          5
+        ]
+      },
+      {
+        "topic": "Admissibilité hypothécaire et stratégies d'achat",
+        "description": "Inquiets de leur capacité d'emprunt et des meilleures stratégies pour optimiser leur dossier hypothécaire",
+        "related_chapters": [
+          5
+        ]
+      },
+      {
+        "topic": "Protection familiale en cas de séparation",
+        "description": "Questions sur la protection de leurs biens et les implications du régime matrimonial québécois",
+        "related_chapters": [
+          6
+        ]
+      }
+    ],
+    "risk_profile": {
+      "risk_tolerance": "Modéré avec tendance conservatrice pour les objectifs à court terme",
+      "risk_tolerance_score": 6,
+      "knowledge_level": "Intermédiaire - comprennent les concepts de base mais cherchent des conseils pour l'optimisation",
+      "involvement_level": "Actifs - aiment comprendre leurs décisions et participer au processus",
+      "emotional_reactions": "Émilie est plus tolérante aux fluctuations, Marc-Antoine préfère la stabilité et s'inquiète des corrections de marché"
+    },
+    "advisor_recommendations_context": [
+      {
+        "recommendation_topic": "Optimisation du budget et analyse des flux de trésorerie",
+        "context": "Leurs dépenses mensuelles incluent 1800$ de loyer, 800$ de garderie et 2200$ d'autres dépenses courantes",
+        "related_chapters": [
+          4
+        ]
+      },
+      {
+        "recommendation_topic": "Stratégies hypothécaires et utilisation du RAP",
+        "context": "Émilie a 28 000$ dans son REER, Marc-Antoine 35 000$. Ils évaluent utiliser le RAP pour augmenter leur mise de fonds",
+        "related_chapters": [
+          5
+        ]
+      },
+      {
+        "recommendation_topic": "Planification familiale et protection juridique",
+        "context": "Mariés sous le régime de la société d'acquêts du Québec, pas de contrat de mariage, questionnent la nécessité d'une planification plus formelle",
+        "related_chapters": [
+          6
+        ]
+      }
+    ],
+    "narrative_hooks": [
+      "Options d'achat d'actions Ubisoft qui deviennent exercisables dans 8 mois avec un gain potentiel de 15 000$",
+      "Grands-parents de Marc-Antoine qui possèdent un chalet en Estrie qu'ils envisagent de léguer",
+      "Émilie considère un poste de gestionnaire avec augmentation de 20 000$ mais plus de responsabilités",
+      "Couple hésite entre acheter maintenant ou attendre une potentielle correction du marché immobilier",
+      "Marc-Antoine a une pension du secteur public mais Émilie s'inquiète de la stabilité de l'industrie du jeu vidéo"
+    ]
+  },
+  "cost": {
+    "model": "claude-sonnet-4-20250514",
+    "input": "$0.0332",
+    "output": "$0.0269",
+    "embeddings": "$0.0000",
+    "total": "$0.0601"
+  },
+  "usage": {
+    "input_tokens": 11070,
+    "output_tokens": 1791,
+    "embedding_tokens": 0
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Ruth Miller, 65 ans, et son mari Pierre, 70 ans, prévoient prendre leur retraite l'année prochaine. Ruth n'a jamais demandé sa pension de la Sécurité de la vieillesse (SV) et souhaite comprendre ses options. Sachant que la pension de la SV peut être reportée au-delà de 65 ans, quelle est la conséquence principale d'un tel report pour Ruth?",
+      "options": {
+        "A": "La pension de la SV accumulera des intérêts composés pour chaque mois de report après 65 ans, créant un montant forfaitaire payable à 70 ans, auquel s'ajoute la pension mensuelle régulière.",
+        "B": "La pension de la SV est bonifiée de 0,6% par mois de report après 65 ans, mais Ruth devra rembourser une partie de cette bonification si son revenu dépasse le seuil de récupération fiscal.",
+        "C": "La pension de la SV est bonifiée d'un pourcentage pour chaque mois de report après 65 ans, jusqu'à un maximum à 70 ans, ce qui augmente le montant mensuel permanent de ses prestations.",
+        "D": "La pension de la SV sera bonifiée de 7,2% par année de report, mais cette bonification est temporaire et prendra fin lorsque Pierre commencera à recevoir sa propre pension de la SV."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Le report de la pension de la SV après 65 ans entraîne une bonification de 0,6% par mois (ou 7,2% par année), jusqu'à un maximum de 36% à 70 ans. Cette bonification augmente de façon permanente le montant mensuel de la pension que Ruth recevra pour le reste de sa vie. Il s'agit d'un avantage viager, non d'un paiement temporaire ou forfaitaire, et il est indépendant du revenu ou du statut de pension du conjoint.",
+      "concept_tested": "Report de la pension de la Sécurité de la vieillesse et bonification des prestations",
+      "difficulty_notes": "La question exige de comprendre le mécanisme de bonification du report de la SV et d'évaluer si cette stratégie convient à la situation particulière d'un client proche de la retraite.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat peut confondre la bonification pour report avec le mécanisme de récupération fiscale de la SV, qui sont deux concepts distincts mais qui coexistent dans le programme."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait penser que le report accumule les paiements non reçus avec intérêts, comme un compte d'épargne, plutôt qu'une bonification du montant mensuel futur."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut connaître le taux de bonification annuel correct (7,2%) mais croire erronément que la bonification est temporaire ou liée au statut de pension du conjoint."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:27:05.421863",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:27:05.484278",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question évalue de manière appropriée la compréhension des règles de report de la pension de la Sécurité de la vieillesse (SV), un sujet central dans les examens de finance réglementaire canadienne. Le scénario avec Ruth et Pierre (un couple approchant la retraite) est réaliste et contextuellement pertinent. La bonne réponse (C) est correcte et bien justifiée : le report de la SV après 65 ans génère une bonification permanente de 0,6% par mois jusqu'à 70 ans, augmentant le montant mensuel viager.\n\nPoints forts : (1) La question teste l'application et l'analyse plutôt que la simple mémorisation, en mélange des éléments quantitatifs (0,6% par mois, 7,2% par année) et qualitatifs (bonification permanente vs temporaire). (2) Le scénario client est réaliste avec des âges appropriés et une situation de retraite imminente. (3) Les distracteurs sont tous plausibles et reposent sur des erreurs conceptuelles courantes : A confond bonification avec intérêts composés et paiement forfaitaire; B introduit le faux concept de remboursement basé sur le revenu; D mélange correctement le taux (7,2%) mais introduit à tort une temporalité liée au conjoint. (4) La terminologie est appropriée et en français correct.\n\nPoints faibles mineurs : (1) Les distracteurs pourraient bénéficier d'une explication plus détaillée (pourquoi A est incorrect malgré son taux de 0,6%, pourquoi D est tentant). (2) L'option B introduit un concept de récupération fiscale qui, bien que réel pour la SV, crée une distraction potentielle sans être directement lié à la question principale du report. Cependant, cela renforce la qualité du distracteur en testant si le candidat confond deux concepts distincts. (3) La longueur des options varie légèrement mais demeure acceptable et proportionnelle à la complexité du concept.\n\nLa question respecte les critères d'examen : elle demande environ 60-90 secondes de raisonnement, exige une élimination logique des mauvaises réponses, et repose sur des connaissances réglementaires précises et documentées. L'explication fournit une justification claire de la bonne réponse avec le cadre légal pertinent.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.95,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2957,
+            "output_tokens": 1031
+          }
+        },
+        "timestamp": "2026-01-09T12:27:16.697992",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 1,
+  "timestamp": "2026-01-09T12:27:16.697992",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

@@ -1,0 +1,29 @@
+les
+résoudre consiste à utiliser les fonctions de valeur temporelle de l’argent de votre calculatrice.
+DÉTERMINATION DU NOMBRE DE PÉRIODES
+Dans certains cas, vous devrez trouver la durée (c.-à-d., le nombre d’années) nécessaire à l’atteinte d’une valeur
+capitalisée donnée. L’exemple suivant illustre deux situations qui exigent de déterminer le nombre de périodes.
+EXEMPLE
+Lucas, votre client, investit 10 000 $ à un taux d’intérêt de 10 % composé une fois l’an. Il souhaite savoir combien
+d’années il faudra pour que son placement atteigne 50 000 $. Dans ce cas, vous connaissez toutes les variables
+du calcul relatif à la valeur temporelle de l’argent, à l’exception de N. Vous pouvez facilement trouver cette valeur
+de la façon suivante :
+1. Saisissez 10, puis appuyez sur I/Y pour obtenir 10
+2. Saisissez −10 000, puis appuyez sur PV pour obtenir −10 000
+3. Saisissez 0, puis appuyez sur PMT pour obtenir 0
+4. Saisissez 50 000, puis appuyez sur FV pour obtenir 50 000
+5. Appuyez sur COMP n pour obtenir 16,88631703
+Lucas doit donc attendre 16,89 ans avant que son placement atteigne 50 000 $.
+Hannah, une autre cliente, investit 15 000 $ par an dans une rente à un taux de 10 % composé une fois l’an.
+Elle souhaite savoir combien de temps il lui faudra pour accumuler 200 000 $. Encore une fois, vous connaissez
+toutes les variables, à l’exception de N, y compris le montant des versements périodiques. Vous pouvez résoudre
+ce problème comme suit :
+1. Saisissez 10, puis appuyez sur I/Y pour obtenir 10
+2. Saisissez 0, puis appuyez sur PV pour obtenir 0
+3. Saisissez −15 000, puis appuyez sur PMT pour obtenir −15 000
+4. Saisissez 200 000, puis appuyez sur FV pour obtenir 200 000
+5. Appuyez sur COMP N pour obtenir 8,889898877
+En conséquence, Hannah devra attendre près de neuf ans (précisément 8,89 ans) pour accumuler 200 000 $.
+DÉTERMINATION DU TAUX D’INTÉRÊT
+Dans certains cas, vous devrez trouver le taux de rendement requis pour qu’un placement atteigne une valeur
+capitalisée donnée. L’e

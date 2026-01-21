@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0003",
+      "question": "Une conseillère évalue différentes structures de comptes pour un client qui détient plusieurs types de placements gérés. Elle considère un compte où un seul gestionnaire supervise l'ensemble des comptes gérés du client. Comment cette approche de gestion est-elle désignée et quelles compétences particulières requiert-elle?",
+      "options": {
+        "A": "La gestion consolidée, qui exige une expertise technique pour harmoniser les stratégies d'investissement et assurer une allocation cohérente entre les différents comptes",
+        "B": "La gestion transversale, qui nécessite des compétences spécialisées pour coordonner efficacement la supervision de plusieurs comptes gérés par un seul gestionnaire",
+        "C": "La gestion intégrée, qui nécessite des capacités analytiques pour assurer la cohérence des décisions d'investissement à travers tous les comptes du client",
+        "D": "La gestion centralisée, qui demande des compétences avancées en coordination pour superviser l'ensemble du portefeuille et optimiser la performance globale"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La gestion transversale est le terme réglementaire spécifique désignant la situation où un seul gestionnaire de patrimoine supervise plusieurs comptes gérés pour un même client. Cette approche requiert effectivement des compétences spécialisées particulières pour coordonner efficacement les différents comptes, assurer la cohérence des stratégies et optimiser la supervision globale. Les autres termes (consolidée, centralisée, intégrée) ne sont pas les désignations reconnues pour cette structure de gestion.",
+      "concept_tested": "Gestion transversale et ses exigences en matière de compétences",
+      "difficulty_notes": "Exige de comprendre non seulement la définition mais aussi les implications pratiques en termes de compétences requises pour le gestionnaire.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La gestion consolidée semble logique puisqu'on consolide plusieurs comptes, et l'harmonisation des stratégies est effectivement importante dans ce contexte"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le terme centralisé évoque bien l'idée d'un seul gestionnaire coordonnant tout, et les compétences mentionnées sont pertinentes pour ce type de supervision"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "L'intégration suggère un lien entre les comptes et la cohérence des décisions est un objectif réel de cette approche de gestion de patrimoine"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:50:27.027726",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:50:27.453033",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs problèmes critiques qui la rendent inadéquate pour un examen de finance réglementaire canadienne:\n\n1. **Alignement avec le contenu (0.3):** Le terme \"gestion transversale\" (réponse B) n'est pas un terme réglementaire standard reconnu dans les cadres réglementaires canadiens (ACVM, AMF, CSA). Les termes \"gestion consolidée\", \"gestion intégrée\" et \"gestion centralisée\" sont également problématiques car ils ne correspondent pas à des définitions standardisées officielles du secteur. La question manque de fondement dans la réglementation canadienne réelle.\n\n2. **Compétences cognitives (0.4):** La question repose principalement sur la mémorisation de terminologie plutôt que sur l'application ou l'analyse. Un candidat doit simplement reconnaître le \"bon\" terme sans comprendre les principes sous-jacents de la gestion de portefeuille multi-comptes.\n\n3. **Qualité des distracteurs (0.4):** Les options A, C et D utilisent tous des termes plausibles (consolidée, intégrée, centralisée) qui pourraient tous être raisonnablement appliqués à un scénario de gestion multi-comptes. Aucun n'est basé sur des erreurs conceptuelles courantes ou sur une mauvaise application d'une règle correcte. Les distracteurs ne reflètent pas des pièges réalistes.\n\n4. **Explication de qualité insuffisante (0.3):** L'explication affirme que \"gestion transversale\" est \"le terme réglementaire spécifique\" sans citer aucune source réglementaire ou règle. Elle déclare simplement que les autres termes \"ne sont pas les désignations reconnues\" sans expliquer pourquoi ni fournir d'alternative correcte. L'explication manque de fondement pédagogique.\n\n5. **Calibration de difficulté (0.5):** Si le terme n'est pas clairement enseigné dans le matériel source, cette question devient un simple test de mémorisation plutôt qu'une évaluation de compétences applicables. Le scénario décrit est réaliste, mais il n'aide pas si la terminologie elle-même n'est pas rigoureusement établie.\n\n6. **Réalisme professionnel (0.6):** Bien que le scénario de base soit plausible, la dépendance envers une terminologie non standard réduit la pertinence professionnelle réelle.",
+        "scores": {
+          "content_alignment": 0.3,
+          "difficulty_calibration": 0.5,
+          "cognitive_skill": 0.4,
+          "distractor_quality": 0.4,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.6,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.3,
+          "clarity": 0.7,
+          "overall": 0.48,
+          "_token_usage": {
+            "input_tokens": 2851,
+            "output_tokens": 1362
+          }
+        },
+        "timestamp": "2026-01-09T12:50:40.670233",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:50:41.705107",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

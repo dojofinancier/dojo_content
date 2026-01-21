@@ -1,0 +1,323 @@
+{
+  "tokens": {
+    "gpt5_nano_input": 0,
+    "gpt5_nano_output": 0,
+    "gpt5_mini_input": 91806,
+    "gpt5_mini_output": 43043,
+    "embedding": 172,
+    "total": 135021
+  },
+  "costs": {
+    "gpt5_nano_input": 0.0,
+    "gpt5_nano_output": 0.0,
+    "gpt5_nano_total": 0.0,
+    "gpt5_mini_input": 0.0229515,
+    "gpt5_mini_output": 0.086086,
+    "gpt5_mini_total": 0.1090375,
+    "embedding": 3.44e-06,
+    "total": 0.10904093999999999
+  },
+  "api_calls": [
+    {
+      "timestamp": "2026-01-14T02:43:02.025200",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 15,
+      "output_tokens": 0,
+      "total_tokens": 15,
+      "context": {
+        "article_index": 71,
+        "keyword": "Stratégies actives vs passives et coefficient alpha",
+        "course": "ccvm_2",
+        "module": 15
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:43:50.375209",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10836,
+      "output_tokens": 3037,
+      "total_tokens": 13873,
+      "context": {
+        "article_index": 71,
+        "keyword": "Stratégies actives vs passives et coefficient alpha",
+        "course": "ccvm_2",
+        "module": 15,
+        "title": "Comprendre Stratégies actives vs passives et coefficient alpha : Guide Complet pour Investisseurs",
+        "context_words": 6557
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:43:52.081936",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 25,
+      "output_tokens": 0,
+      "total_tokens": 25,
+      "context": {
+        "article_index": 73,
+        "keyword": "Billets négociés en bourse (BNB) et risque de contrepartie",
+        "course": "ccvm_2",
+        "module": 19
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:44:54.721674",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11244,
+      "output_tokens": 4197,
+      "total_tokens": 15441,
+      "context": {
+        "article_index": 73,
+        "keyword": "Billets négociés en bourse (BNB) et risque de contrepartie",
+        "course": "ccvm_2",
+        "module": 19,
+        "title": "Comprendre Billets négociés en bourse (BNB) et risque de contrepartie : Guide Complet pour Investisseurs",
+        "context_words": 6771
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:44:56.516771",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 26,
+      "output_tokens": 0,
+      "total_tokens": 26,
+      "context": {
+        "article_index": 75,
+        "keyword": "RPAC (régime de pension accessible collectif) et régimes de report de l'impôt",
+        "course": "ccvm_2",
+        "module": 24
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:45:50.454844",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11641,
+      "output_tokens": 4692,
+      "total_tokens": 16333,
+      "context": {
+        "article_index": 75,
+        "keyword": "RPAC (régime de pension accessible collectif) et régimes de report de l'impôt",
+        "course": "ccvm_2",
+        "module": 24,
+        "title": "Comprendre RPAC (régime de pension accessible collectif) et régimes de report de l'impôt : Guide Complet pour Investisseurs",
+        "context_words": 6906
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:45:52.105884",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 8,
+      "output_tokens": 0,
+      "total_tokens": 8,
+      "context": {
+        "article_index": 77,
+        "keyword": "Planification successorale",
+        "course": "ccvm_2",
+        "module": 26
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:46:56.694497",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10529,
+      "output_tokens": 3761,
+      "total_tokens": 14290,
+      "context": {
+        "article_index": 77,
+        "keyword": "Planification successorale",
+        "course": "ccvm_2",
+        "module": 26,
+        "title": "Comprendre Planification successorale : Guide Complet pour Investisseurs",
+        "context_words": 6465
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:46:58.520657",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 20,
+      "output_tokens": 0,
+      "total_tokens": 20,
+      "context": {
+        "article_index": 79,
+        "keyword": "Établir la relation client‑conseiller et lettre d'entente",
+        "course": "ccvm_2",
+        "module": 26
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:47:54.366991",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 9117,
+      "output_tokens": 4968,
+      "total_tokens": 14085,
+      "context": {
+        "article_index": 79,
+        "keyword": "Établir la relation client‑conseiller et lettre d'entente",
+        "course": "ccvm_2",
+        "module": 26,
+        "title": "Comprendre Établir la relation client‑conseiller et lettre d'entente : Guide Complet pour Investisseurs",
+        "context_words": 5627
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:47:56.044671",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 17,
+      "output_tokens": 0,
+      "total_tokens": 17,
+      "context": {
+        "article_index": 80,
+        "keyword": "Teneurs de marché / Négociateurs pour compte propre",
+        "course": "ccvm_2",
+        "module": 27
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:49:13.224681",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10757,
+      "output_tokens": 5360,
+      "total_tokens": 16117,
+      "context": {
+        "article_index": 80,
+        "keyword": "Teneurs de marché / Négociateurs pour compte propre",
+        "course": "ccvm_2",
+        "module": 27,
+        "title": "Comprendre Teneurs de marché / Négociateurs pour compte propre : Guide Complet pour Investisseurs",
+        "context_words": 6480
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:49:15.015096",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 16,
+      "output_tokens": 0,
+      "total_tokens": 16,
+      "context": {
+        "article_index": 82,
+        "keyword": "Lignes directrices et restrictions en matière de placement",
+        "course": "ccvm_2",
+        "module": 27
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:50:22.884515",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 8025,
+      "output_tokens": 5386,
+      "total_tokens": 13411,
+      "context": {
+        "article_index": 82,
+        "keyword": "Lignes directrices et restrictions en matière de placement",
+        "course": "ccvm_2",
+        "module": 27,
+        "title": "Comprendre Lignes directrices et restrictions en matière de placement : Guide Complet pour Investisseurs",
+        "context_words": 4567
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:50:24.634252",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 16,
+      "output_tokens": 0,
+      "total_tokens": 16,
+      "context": {
+        "article_index": 84,
+        "keyword": "Négociation haute fréquence (NHF)",
+        "course": "ccvm_2",
+        "module": 27
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:51:39.140270",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 4945,
+      "output_tokens": 3860,
+      "total_tokens": 8805,
+      "context": {
+        "article_index": 84,
+        "keyword": "Négociation haute fréquence (NHF)",
+        "course": "ccvm_2",
+        "module": 27,
+        "title": "Comprendre Négociation haute fréquence (NHF) : Guide Complet pour Investisseurs",
+        "context_words": 2527
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:51:40.917017",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 13,
+      "output_tokens": 0,
+      "total_tokens": 13,
+      "context": {
+        "article_index": 86,
+        "keyword": "Marchés opaques (dark pools)",
+        "course": "ccvm_2",
+        "module": 27
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:52:45.715894",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 3991,
+      "output_tokens": 3772,
+      "total_tokens": 7763,
+      "context": {
+        "article_index": 86,
+        "keyword": "Marchés opaques (dark pools)",
+        "course": "ccvm_2",
+        "module": 27,
+        "title": "Comprendre Marchés opaques (dark pools) : Guide Complet pour Investisseurs",
+        "context_words": 1820
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:52:47.463077",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 16,
+      "output_tokens": 0,
+      "total_tokens": 16,
+      "context": {
+        "article_index": 88,
+        "keyword": "Négociation algorithmique et exécution institutionnelle",
+        "course": "ccvm_2",
+        "module": 27
+      }
+    },
+    {
+      "timestamp": "2026-01-14T02:53:48.444041",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10721,
+      "output_tokens": 4010,
+      "total_tokens": 14731,
+      "context": {
+        "article_index": 88,
+        "keyword": "Négociation algorithmique et exécution institutionnelle",
+        "course": "ccvm_2",
+        "module": 27,
+        "title": "Comprendre Négociation algorithmique et exécution institutionnelle : Guide Complet pour Investisseurs",
+        "context_words": 6404
+      }
+    }
+  ],
+  "total_calls": 20
+}

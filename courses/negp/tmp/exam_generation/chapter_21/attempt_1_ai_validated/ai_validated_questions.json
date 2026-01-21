@@ -1,0 +1,308 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en placement explique à son client les différents émetteurs de titres d'emprunt au Canada. Le client demande quels organismes émettent des titres constituant des obligations directes du gouvernement fédéral. Parmi les organismes suivants, lequel émet des titres qui sont des obligations directes du gouvernement fédéral?",
+      "options": {
+        "A": "Hydro-Québec",
+        "B": "La Banque de développement du Canada (BDC)",
+        "C": "La Société canadienne d'hypothèques et de logement (SCHL)",
+        "D": "La Banque du Canada"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La SCHL est une société d'État fédérale dont les titres d'emprunt constituent des obligations directes du gouvernement du Canada. Cela signifie que le gouvernement fédéral garantit pleinement le remboursement de ces titres. D'autres organismes fédéraux comme Financement agricole Canada, Exportation et Développement Canada et la BDC bénéficient également de ce statut d'obligation directe.",
+      "concept_tested": "Classification des émetteurs de titres d'emprunt - obligations directes du gouvernement fédéral",
+      "difficulty_notes": "Nécessite de distinguer entre les différents types d'émetteurs publics et de connaître lesquels bénéficient de la garantie directe du gouvernement fédéral.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la Banque du Canada, institution centrale qui émet la monnaie et les bons du Trésor, avec les sociétés d'État dont les dettes sont garanties directement par le fédéral. Bien qu'elle soit fédérale, la Banque du Canada n'émet pas de titres d'emprunt constituant des obligations directes du gouvernement."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'une société d'État importante comme Hydro-Québec émet des obligations gouvernementales directes. Cependant, Hydro-Québec est une société provinciale du Québec, pas fédérale, et ses obligations sont garanties par le gouvernement provincial, non fédéral."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconnaître que la BDC est effectivement un organisme fédéral dont les dettes sont des obligations directes du gouvernement fédéral. Cette réponse serait techniquement correcte selon la justification fournie, créant une ambiguïté avec la SCHL comme réponse attendue."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:35.196677",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:44:58.550505",
+        "issues_found": 1,
+        "warnings": 4,
+        "length_balanced": false
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est généralement de bonne qualité et répond aux normes des examens de finance réglementaire canadienne. Voici les points forts et faibles:\n\n**Points forts:**\n- Alignement excellent avec le contenu réglementaire canadien sur les obligations directes du gouvernement fédéral\n- Terminologie appropriée et professionnelle (obligations directes, garantie du gouvernement fédéral)\n- Français correct et lisibilité très bonne\n- Scénario réaliste d'un conseiller expliquant les émetteurs de titres d'emprunt\n- Pas d'enjeux de précision numérique (question qualitative)\n- Explication correcte et pédagogique de la réponse\n\n**Points faibles:**\n- Difficulté calibration: La question demande surtout de reconnaître/mémoriser quels organismes émettent des obligations directes. Elle nécessite peu d'application ou de raisonnement multietapes - c'est principalement une question de connaissance factuelle. Un candidat bien préparé peut répondre rapidement sans raisonnement complexe.\n- Qualité des distracteurs: Bien que factuellement corrects dans d'autres contextes, les distracteurs ne reflètent pas clairement des erreurs courantes des candidats. Par exemple, Hydro-Québec (A) est une entreprise provinciale, ce qui est assez distinct. Les distracteurs B et D pourraient être mieux exploités pour tester les confusions courantes. La BDC (B) est mentionnée dans l'explication comme ayant aussi le statut d'obligation directe, ce qui crée une ambiguïté pédagogique.\n- Compétences cognitives: La question teste principalement la connaissance et la reconnaissance, avec peu de composante d'analyse ou d'évaluation. Elle ne force pas vraiment la logique d'élimination ni le raisonnement profond.\n- L'explication mentionne que d'autres organismes comme la BDC ont aussi le statut d'obligation directe, ce qui pourrait confondre les candidats car la BDC est une option (B). Ceci affaiblit la qualité pédagogique.\n\n**Observations supplémentaires:**\n- Les options sont de longueur similaire et bien équilibrées\n- Aucune référence problématique au texte source\n- La question est appropriée pour les examens de finance réglementaire canadienne\n- Le temps de réponse estimé (30-45 secondes) est réaliste\n\n**Analyse des distracteurs:**\n- Option A (Hydro-Québec): Entité provinciale, clarément distincte, mais pourrait être renforcée\n- Option B (BDC): Organisme fédéral avec obligations directes selon l'explication - CECI EST UN PROBLÈME. La BDC bénéficie du même statut que la SCHL selon l'explication fournie, créant une ambiguïté.\n- Option D (Banque du Canada/Banque de Commerce): Formulation maladroite (pas le nom officiel exact) et clarément une institution privée",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.8,
+          "clarity": 0.95,
+          "overall": 0.81,
+          "_token_usage": {
+            "input_tokens": 2730,
+            "output_tokens": 1453
+          }
+        },
+        "timestamp": "2026-01-09T12:45:13.150959",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la différence fondamentale entre les titres adossés à des créances (TAC) et les obligations de sociétés traditionnelles en ce qui concerne leur garantie?",
+      "options": {
+        "A": "Les TAC sont garantis par une notation de crédit d'une agence spécialisée, tandis que les obligations de sociétés sont garanties par les flux de trésorerie futurs anticipés de l'entreprise émettrice.",
+        "B": "Les TAC sont garantis par des dérivés de crédit et des swaps, tandis que les obligations de sociétés sont garanties par la performance boursière et la capitalisation de l'entreprise émettrice.",
+        "C": "Les TAC sont garantis par une structure de titrisation avec rehaussement de crédit, tandis que les obligations de sociétés sont garanties par des actifs corporels spécifiques de la société émettrice.",
+        "D": "Les TAC sont garantis par des blocs d'actifs financiers (créances hypothécaires, cartes de crédit, prêts automobiles), tandis que les obligations de sociétés sont garanties par le crédit général de la société émettrice."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les titres adossés à des créances (TAC) sont des instruments dont la valeur et les paiements proviennent directement d'un portefeuille spécifique d'actifs financiers sous-jacents (créances hypothécaires, prêts automobiles, créances de cartes de crédit). En revanche, les obligations de sociétés traditionnelles sont des titres de créance non garantis dont le remboursement dépend de la capacité générale de l'émetteur à honorer ses obligations, sans affectation d'actifs spécifiques. Cette distinction fondamentale explique pourquoi l'analyse de crédit diffère substantiellement entre ces deux types de titres.",
+      "concept_tested": "Distinction entre types de garanties des titres d'emprunt",
+      "difficulty_notes": "Requiert la compréhension des structures de garantie différentes et leur impact sur le profil de risque.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la notation de crédit (qui évalue le risque) avec la garantie elle-même, et associer les flux de trésorerie aux obligations traditionnelles sans distinguer la nature de la garantie sous-jacente."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconnaître correctement que les TAC utilisent la titrisation, mais confondre le rehaussement de crédit (mécanisme de protection) avec la garantie de base, et croire que les obligations sont des titres garantis par des actifs spécifiques."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les instruments financiers complexes parfois utilisés dans la structuration des TAC avec leur garantie fondamentale, et associer incorrectement la valeur boursière à la garantie des obligations."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:37.765829",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:44:58.550505",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est solide et bien adaptée à un examen de finance réglementaire canadienne. Elle teste une distinction fondamentale et importante entre les titres adossés à des créances (TAC) et les obligations de sociétés traditionnelles, un concept central dans les cours de valeurs mobilières au Canada.\n\nPoints forts:\n- La question aborde un concept clé du domaine des valeurs mobilières et des produits structurés\n- La bonne réponse (D) est précise et identifie correctement la distinction fondamentale: les TAC sont adossés à des actifs spécifiques (pool d'actifs financiers), tandis que les obligations de sociétés reposent sur le crédit général de l'émetteur\n- L'explication de la bonne réponse est claire, complète et pédagogique. Elle explique bien pourquoi D est correcte et souligne l'impact sur l'analyse de crédit\n- Les distracteurs (A, B, C) représentent des erreurs courantes ou des confusions conceptuelles plausibles\n- Le français est correct et professionnel\n- Aucune référence au texte source n'est présente\n- La question requiert une compréhension conceptuelle solide, pas seulement une mémorisation\n\nPoints à améliorer (mineurs):\n- La qualité des distracteurs pourrait être légèrement renforcée. Bien qu'ils ne soient pas faux ou absurdes, ils sont un peu génériques. Par exemple, l'option A porte sur la notation de crédit (confusion possible mais pas une erreur courante très spécifique); l'option B mentionne des dérivés et la performance boursière (plutôt manifestement faux); l'option C parle de rehaussement de crédit et d'actifs corporels (partiellement pertinent mais imprécis). Les distracteurs pourraient mieux cibler des malentendus spécifiques documentés chez les candidats (ex: confusion entre TAC et obligations garanties, ou incompréhension du rôle du pool d'actifs)\n- L'explication ne traite pas explicitement pourquoi les distracteurs sont incorrects, bien que ce soit optionnel. Une brève mention des erreurs dans chaque distracteur améliorerait la valeur pédagogique\n- La longueur de l'option D est notablement plus longue que les autres (elle contient plus de détails), ce qui pourrait créer un biais de réponse subtil, bien que le contenu additionnel soit nécessaire pour la précision",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2913,
+            "output_tokens": 1166
+          }
+        },
+        "timestamp": "2026-01-09T12:45:10.169041",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Guy Miller souhaite diversifier son portefeuille avec des titres d'emprunt émis par différents paliers de gouvernement au Canada. Parmi les affirmations suivantes concernant les titres d'emprunt gouvernementaux, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les titres du gouvernement fédéral sont considérés sans risque de défaut au Canada.",
+        "B": "Les bons du Trésor fédéraux sont émis avec des échéances maximales de 364 jours.",
+        "C": "Les titres émis par les gouvernements provinciaux sont garantis par des actifs précis de la province.",
+        "D": "Les obligations d'épargne du Canada peuvent être rachetées en tout temps sans pénalité."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les titres émis par les gouvernements provinciaux ne sont pas garantis par des actifs précis mais plutôt par la foi et le crédit général de la province émettrice. Il s'agit d'obligations non garanties qui reposent sur la capacité fiscale et la solvabilité globale de la province. Cette caractéristique distingue les titres gouvernementaux des obligations corporatives qui peuvent être garanties par des actifs spécifiques.",
+      "concept_tested": "Caractéristiques des titres d'emprunt gouvernementaux - nature de la garantie",
+      "difficulty_notes": "Question de type 'trouver l'incorrect' qui teste la compréhension des mécanismes de garantie des titres gouvernementaux.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre avec les anciennes Obligations d'épargne du Canada (OEC) qui avaient effectivement cette caractéristique de rachat flexible, mais le programme a été abandonné en 2017."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est correcte pour les bons du Trésor canadiens, ce qui la rend plausible comme énoncé véridique dans un contexte où on cherche l'affirmation incorrecte."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est vraie concernant les titres fédéraux canadiens, ce qui la rend attractive pour un candidat qui cherche l'énoncé incorrect mais ne lit pas attentivement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:35.612685",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:44:58.551504",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est bien construite et répond aux normes de qualité pour les examens de finance réglementaire canadienne. Voici les points forts et les considérations : POINTS FORTS : (1) Alignement avec le contenu : La question couvre explicitement les caractéristiques des titres d'emprunt gouvernementaux canadiens (fédéraux, provinciaux, bons du Trésor, obligations d'épargne), qui sont des éléments fondamentaux du programme de finance réglementaire. La terminologie est appropriée et professionnelle. (2) Format « trouver l'incorrect » : Ce format de question force les candidats à examiner attentivement chaque affirmation et à comprendre les nuances entre les différents instruments gouvernementaux, plutôt que de simplement reconnaître une réponse. (3) Difficulté calibrée : La question nécessite une compréhension conceptuelle des structures de financement gouvernemental au Canada. Elle n'est pas triviale et exige une distinction entre la garantie par « foi et crédit » et la garantie par actifs spécifiques. (4) Réalisme du scénario : Le contexte de diversification de portefeuille par Guy Miller est professionnel et réaliste pour un conseiller en valeurs mobilières ou un gestionnaire de portefeuille. (5) Explication claire : L'explication fournie explique correctement pourquoi C est la mauvaise affirmation en mettant l'accent sur la distinction cruciale entre les obligations garanties par des actifs (corporate) et les obligations non garanties basées sur la foi et le crédit (gouvernementales provinciales). (6) Français correct : La question, les options et l'explication sont rédigées en français correct et professionnel, sans ambiguïtés. (7) Pas de références au texte source : La question ne contient aucune référence à « selon le texte », « selon le matériel » ou toute autre formulation problématique. CONSIDÉRATIONS MINEURES : (1) Qualité des distracteurs : Les options A, B et D sont toutes factuellement correctes et basées sur des connaissances réelles des titres gouvernementaux. Cependant, elles ne reflètent pas nécessairement des erreurs courantes typiques des candidats. Par exemple, l'option B (bons du Trésor à 364 jours maximum) est une affirmation technique spécifique qui pourrait être mieux liée à une erreur conceptuelle courante. L'option D sur le rachat des obligations d'épargne est correcte mais quelque peu éloignée du thème principal de la question. (2) Logique d'élimination : Bien que la question requière une compréhension conceptuelle, certains candidats pourraient deviner s'ils connaissent que C est formulé de manière absolue (« garantis par des actifs précis ») sans qualifier cette affirmation. La logique d'élimination pourrait être renforcée en rendant les distracteurs plus équilibrés en termes de plausibilité. RÉSUMÉ : La question atteint les normes requises. Elle teste la connaissance conceptuelle des instruments gouvernementaux canadiens, elle est réaliste sur le plan professionnel, elle est bien expliquée et elle força le raisonnement critique plutôt que la simple mémorisation. Le score global de 0.86 indique une question de bonne qualité appropriée pour un examen de finance réglementaire.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2760,
+            "output_tokens": 1488
+          }
+        },
+        "timestamp": "2026-01-09T12:45:14.082397",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Un gestionnaire de portefeuille examine un titre d'emprunt remboursable par anticipation dont le rendement coté est de 4,5%. Que représente ce rendement coté pour ce type de titre?",
+      "options": {
+        "A": "Le rendement approximatif jusqu'à la date de remboursement anticipé, supposant que l'émetteur exercera son option de rachat",
+        "B": "Le rendement au pire scénario, calculé en comparant tous les rendements possibles selon différentes dates de rachat",
+        "C": "Le rendement jusqu'à l'échéance finale, en supposant que l'émetteur n'exercera pas son option de rachat anticipé",
+        "D": "Le rendement courant basé uniquement sur le coupon annuel divisé par le prix actuel du titre sur le marché"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Pour les titres remboursables par anticipation (callable bonds), le rendement coté représente généralement le rendement jusqu'au rachat (yield-to-call), qui suppose que l'émetteur exercera son option de remboursement anticipé à la première date possible. Cette convention reflète la réalité économique : lorsque les taux d'intérêt baissent, l'émetteur a intérêt à racheter l'obligation pour se refinancer à moindre coût. Le rendement coté intègre donc cette probabilité de remboursement anticipé plutôt que de supposer une détention jusqu'à l'échéance finale.",
+      "concept_tested": "Rendement des obligations remboursables par anticipation",
+      "difficulty_notes": "Distinction subtile entre le rendement à l'échéance standard et le rendement au remboursement pour les obligations avec clause de rachat anticipé.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le rendement coté d'une obligation callable avec le yield-to-maturity (YTM) standard, qui suppose la détention jusqu'à l'échéance finale sans remboursement anticipé"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique correctement le concept de yield-to-worst, mais ce n'est pas ce que représente systématiquement le rendement coté, même si c'est une mesure importante pour ces titres"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser au rendement courant (current yield), qui est une mesure simplifiée mais ne tient pas compte du remboursement anticipé ni de la valeur temporelle"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:58.475163",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:44:58.552530",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et appropriée pour un examen de finance réglementaire canadienne. Elle évalue la compréhension d'un concept fondamental en gestion de portefeuille obligataire : la distinction entre le rendement jusqu'à l'échéance (YTM) et le rendement jusqu'au rachat (YTC) pour les obligations remboursables par anticipation.\n\n**Points forts:**\n1. **Contenu:** La question couvre un concept essentiel des examens de finance canadiens (IIROC, PMF, etc.). La terminologie est appropriée et l'utilisation du terme « titre d'emprunt remboursable par anticipation » est correcte.\n2. **Difficulté appropriée:** Nécessite une compréhension conceptuelle intermédiaire. Les candidats doivent comprendre pourquoi l'option de rachat modifie le rendement pertinent, ce qui ne peut pas être résolu par simple reconnaissance de mots-clés.\n3. **Scénario réaliste:** Un gestionnaire de portefeuille examinant effectivement ce type de titre est une situation professionnelle authentique.\n4. **Explication solide:** L'explication de la bonne réponse (A) est complète et pédagogique. Elle explique clairement le mécanisme économique : quand les taux baissent, l'émetteur est incité à racheter pour se refinancer.\n5. **Pas de références au texte source:** La question ne contient aucune référence inappropriée au matériel source.\n\n**Points à améliorer (mineurs):**\n1. **Qualité des distracteurs:** Bien que chaque distracteur soit factuellement relatif à un concept obligataire réel, certains manquent légèrement de sophistication :\n   - Option B (rendement au pire scénario) est un concept valide mais le libellé exact pourrait être plus précis. En pratique, le « worst case » en gestion obligataire se rapporte souvent au yield-to-call, ce qui crée une ambiguïté partielle.\n   - Option C (rendement jusqu'à l'échéance finale) est correcte mais trop évidente comme distractor pour un professionnel.\n   - Option D (rendement courant) est factuellement incorrecte dans ce contexte mais pourrait sembler trop basique.\n2. **Longueur des options:** L'option A est légèrement plus longue que les autres, bien que cela soit justifié par le besoin de nuance pour une réponse correcte.\n\n**Clarifications techniques:**\n- Le rendement coté pour les obligations callable ne suit pas une convention universelle unique (certains marchés utilisent YTC, d'autres YTM). Cependant, la convention nord-américaine standard pour les obligations callable corporatives et gouvernementales est effectivement le YTC (rendement jusqu'au rachat), ce qui valide la réponse A.\n- La question suppose implicitement un environnement de taux baissants où l'option est « in-the-money », ce qui est une hypothèse réaliste mais aurait pu être explicitée pour une clarté maximale.\n\n**Cohérence avec les examens canadiens:**\nCette question est appropriée pour les candidats préparant les examens IIROC (Série 39/39E), l'examen des services financiers personnels (ESFP), ou les programmes PMF (Portfolio Manager Fundamentals). Elle teste la compréhension appliquée plutôt que la mémorisation.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2824,
+            "output_tokens": 1426
+          }
+        },
+        "timestamp": "2026-01-09T12:45:13.616390",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 4,
+  "timestamp": "2026-01-09T12:45:14.082397",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

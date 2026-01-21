@@ -1,0 +1,236 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les affirmations suivantes concernant les compétences requises pour un conseiller en gestion de patrimoine moderne, laquelle est INCORRECTE?",
+      "options": {
+        "A": "La maîtrise des aspects techniques et des produits financiers suffit pour répondre aux besoins des clients",
+        "B": "La capacité d'analyse quantitative des marchés constitue la compétence centrale du conseiller moderne",
+        "C": "La capacité de recommander des titres et d'exécuter des opérations constitue l'essentiel des attentes des clients",
+        "D": "La conformité réglementaire représente la principale préoccupation dans la relation avec les clients"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Cette affirmation est incorrecte car elle reflète une vision dépassée du rôle du conseiller. Les attentes des clients ont évolué au-delà de la simple recommandation de titres et exécution d'opérations. Le conseiller moderne doit offrir une approche holistique incluant la planification financière globale, l'écoute active, la compréhension des objectifs de vie et la coordination de divers aspects patrimoniaux.",
+      "concept_tested": "Compétences et qualités du conseiller en gestion de patrimoine",
+      "difficulty_notes": "Question de type « trouver l'incorrect » qui teste la compréhension de l'évolution des exigences professionnelles dans le secteur.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que l'expertise technique est la compétence principale, sans réaliser que les clients recherchent une approche plus globale incluant l'écoute et la planification holistique"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre une exigence professionnelle importante (la conformité) avec ce qui constitue l'essentiel des attentes client, alors que celles-ci sont plus larges"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait surestimer l'importance de l'analyse quantitative, une compétence utile mais insuffisante face aux attentes actuelles de conseil personnalisé et de planification globale"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:27:24.140634",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:27:46.685565",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente plusieurs problèmes structurels et pédagogiques qui la rendent inadéquate pour un examen de finance réglementaire canadienne.\n\n1. **Alignement au contenu (0.6):** La question aborde les compétences d'un conseiller en gestion de patrimoine, mais il manque une clarté sur le lien avec un chapitre ou module spécifique du programme. Les affirmations semblent génériques et non ancrées dans un contenu réglementaire ou normatif canadien précis (ex: normes de l'ACVM, directives de l'AMF, exigences de diligence raisonnable, etc.).\n\n2. **Calibration de la difficulté (0.65):** La question repose largement sur une interprétation subjective de ce qu'est un \"conseiller moderne\". Elle n'exige pas un raisonnement en plusieurs étapes basé sur des règles claires, mais plutôt une opinion professionnelle. Cela rend difficile la distinction entre une compréhension réelle du matériel et une simple intuition. Les candidats pourraient résoudre cela en 30-40 secondes par élimination plutôt que par application de principes.\n\n3. **Qualité des distracteurs (0.55):** Les options A, B et D sont toutes factuellement défendables dans certains contextes, mais aucune n'est vraiment une erreur courante ou une méprise réaliste. Par exemple:\n   - Option A (maîtrise technique seule) : Correcte comme affirmation incorrecte, mais trop évidente.\n   - Option B (analyse quantitative comme compétence centrale) : Valide dans certains contextes (gestion quantitative).\n   - Option D (conformité comme principale préoccupation) : Potentiellement correcte selon la perspective réglementaire canadienne.\n   Les distracteurs ne reflètent pas des erreurs courantes, mais plutôt des variantes d'approches professionnelles légitimes.\n\n4. **Réalisme du scénario (0.65):** Bien que le contexte soit réaliste (évolution du rôle du conseiller), les affirmations manquent de spécificité réglementaire canadienne. Une question de qualité examen devrait faire référence à des cadres réglementaires spécifiques (Loi sur les valeurs mobilières, Règlement 31-103, normes de l'OCRCVM, etc.) ou à des cas professionnels précis.\n\n5. **Détection d'anti-modèles (0.5):** PROBLÈME MAJEUR - Les quatre affirmations sont très proches en longueur et en complexité, mais aucun pattern évident n'en facilite la résolution. La formulation vague des options (\"insuffisamment abordée\", \"dépassée\") rend le format \"trouver l'incorrect\" moins efficace. De plus, les mots absolus implicites (\"suffit\", \"constitue\") pourraient créer de l'ambiguïté.\n\n6. **Qualité de l'explication (0.75):** L'explication justifie correctement pourquoi C est la bonne réponse en soulignant que le rôle moderne requiert une approche holistique. Cependant, elle ne contredit pas explicitement pourquoi les autres affirmations pourraient être défendables (notamment D, qui est très pertinent pour la finance réglementaire). L'explication pourrait être plus robuste en expliquant pourquoi D n'est pas la meilleure réponse.\n\n7. **Problèmes pédagogiques supplémentaires:**\n   - La question teste un concept évolutionniste (\"vision dépassée\") plutôt que des connaissances réglementaires précises.\n   - Il n'y a pas de contexte client ou de scénario ancré dans la réalité canadienne.\n   - L'option D (conformité réglementaire) semble particulièrement pertinente pour un examen de finance RÉGLEMENTAIRE canadienne, ce qui pourrait créer une confusion légitime.\n\n8. **Français correct:** La formulation en français est généralement adéquate, bien que certaines formulations pourraient être plus précises.",
+        "scores": {
+          "content_alignment": 0.6,
+          "difficulty_calibration": 0.65,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.65,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.75,
+          "clarity": 0.8,
+          "overall": 0.65,
+          "_token_usage": {
+            "input_tokens": 2739,
+            "output_tokens": 1799
+          }
+        },
+        "timestamp": "2026-01-09T11:28:03.600627",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Qu'est-ce qui distingue le mieux une firme entièrement intégrée d'une firme monogamme dans le secteur canadien de la gestion de patrimoine?",
+      "options": {
+        "A": "Une firme entièrement intégrée emploie des conseillers salariés exclusivement, tandis qu'une firme monogamme utilise un réseau de représentants indépendants pour distribuer ses produits",
+        "B": "Une firme entièrement intégrée peut vendre des produits de différents manufacturiers, tandis qu'une firme monogamme ne distribue que les produits d'une seule institution financière",
+        "C": "Une firme entièrement intégrée offre une gamme complète de services de gestion de patrimoine sous un même toit, tandis qu'une firme monogamme se spécialise dans un seul type de produit ou service",
+        "D": "Une firme entièrement intégrée détient ses propres licences réglementaires pour chaque service offert, tandis qu'une firme monogamme opère sous une seule catégorie d'inscription auprès des autorités de réglementation"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Une firme entièrement intégrée offre l'ensemble du continuum de services de gestion de patrimoine (planification financière, conseil en placement, services bancaires, assurance, services fiduciaires) de manière coordonnée sous une même bannière. À l'inverse, une firme monogamme se concentre sur une seule expertise spécialisée, comme uniquement les fonds communs de placement ou uniquement l'assurance-vie. Cette distinction porte sur l'étendue de l'offre de services, non sur la structure réglementaire ou le modèle de rémunération.",
+      "concept_tested": "Modèles d'affaires et canaux de distribution en gestion de patrimoine",
+      "difficulty_notes": "La distinction entre ces modèles d'affaires est subtile et requiert une compréhension de la structure du secteur canadien de la gestion de patrimoine.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond les modèles d'affaires avec la structure réglementaire. Les firmes peuvent effectivement détenir différentes licences, mais ce n'est pas ce qui définit l'intégration versus la spécialisation"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond le modèle d'affaires avec le modèle de rémunération des conseillers. Bien que certaines firmes intégrées aient des employés salariés, cette distinction ne définit pas l'intégration versus la spécialisation"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat se concentre uniquement sur l'aspect distribution de produits. Bien qu'une firme monogamme se spécialise, le terme fait référence au type de service, pas nécessairement à la provenance des produits"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:27:26.168048",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:27:46.685565",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente plusieurs faiblesses significatives qui justifient un rejet :\n\n1. **Alignement avec le contenu (0.5):** Le terme « firme monogamme » est extrêmement problématique. Ce terme n'est pas standard dans la réglementation canadienne de la gestion de patrimoine. Les autorités de réglementation (ACVM, IIROC, etc.) utilisent plutôt les termes « distribution exclusive », « arrangement moniste » ou « catégorie d'inscription », mais jamais « monogamme ». Ce terme crée une confusion conceptuelle majeure et ne correspond pas à la terminologie réglementaire canadienne reconnue. La distinction présentée est floue et non alignée avec les cadres réglementaires réels.\n\n2. **Calibration de la difficulté (0.6):** La question dépend largement de la reconnaissance d'une terminologie non standard. Un candidat ne pouvant pas deviner le sens exact de « monogamme » aura du mal à analyser correctement les options. Le raisonnement requis est superficiel (comparaison simple), sans application ou évaluation en plusieurs étapes.\n\n3. **Compétences cognitives (0.65):** La question teste principalement la reconnaissance de vocabulaire plutôt que l'application ou l'analyse. Il n'y a pas de logique d'élimination graduelle - les distracteurs ne forcent pas un raisonnement profond sur les structures d'affaires ou les modèles de conformité.\n\n4. **Qualité des distracteurs (0.55):** \n   - Option A mélange un concept potentiellement valide (salariés vs indépendants) avec une fausse prémisse (« monogamme »).\n   - Options B et C offrent des distinctions réelles dans le secteur, mais le terme « monogamme » reste ambigu.\n   - Les distracteurs ne reflètent pas clairement les erreurs courantes des candidats concernant les structures d'affaires réelles.\n\n5. **Précision numérique (1.0):** Sans objet (question conceptuelle) - aucun problème de calcul ou de données numériques.\n\n6. **Réalisme du scénario (0.7):** Bien que la gestion de patrimoine intégrée soit un concept réel au Canada, l'utilisation du terme « monogamme » rend le scénario problématique. Les firmes réelles sont décrites comme « distributrices exclusives » ou selon leur « modèle de distribution », pas comme « monogammes ».\n\n7. **Détection des anti-modèles (0.6):** Les réponses B et C sont toutes deux valides pour distinguer les modèles d'affaires, mais la question ne cible que l'une d'elles comme « meilleure ». Il existe une ambiguïté dans ce qui constitue la « meilleure » distinction. La longueur des options varie légèrement mais ne pose pas de problème majeur.\n\n8. **Qualité de l'explication (0.65):** L'explication affirme que C est correct et explique pourquoi, mais elle ne justifie pas adéquatement pourquoi B ne serait pas également correct. L'explication aurait dû clarifier que la distribution exclusive est un attribut d'une architecture commerciale, pas la distinction fondamentale entre « intégré » et « monogamme ». L'explication manque de clarté sur pourquoi la distinction présentée est correcte dans le contexte réglementaire canadien.\n\n9. **Clarté (0.75):** La question est lisible, mais le terme « monogamme » est profondément problématique et ne correspond pas à la terminologie standard. Les phrases sont bien construites, mais le vocabulaire crée une ambiguïté fondamentale.",
+        "scores": {
+          "content_alignment": 0.5,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.65,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.6,
+          "explanation_quality": 0.65,
+          "clarity": 0.75,
+          "overall": 0.66,
+          "_token_usage": {
+            "input_tokens": 2900,
+            "output_tokens": 1878
+          }
+        },
+        "timestamp": "2026-01-09T11:28:04.773135",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Quelle est la définition d'un client à valeur nette élevée selon les critères couramment utilisés au Canada dans le secteur de la gestion de patrimoine?",
+      "options": {
+        "A": "Une personne ou une famille possédant au moins un million de dollars d'actifs nets totaux, incluant les biens immobiliers et les participations dans des sociétés fermées, après déduction des passifs",
+        "B": "Une personne ou une famille possédant au moins un million de dollars d'actifs de placement liquides, excluant les biens immobiliers et les participations dans des sociétés fermées",
+        "C": "Une personne ou une famille possédant au moins deux millions de dollars d'actifs de placement liquides, excluant les biens immobiliers mais incluant les participations dans des fonds privés et alternatifs",
+        "D": "Une personne possédant au moins cinq cent mille dollars d'actifs financiers liquides ou un revenu annuel brut supérieur à deux cent mille dollars au cours des deux dernières années"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Au Canada, le secteur de la gestion de patrimoine définit généralement un client à valeur nette élevée (High Net Worth Individual - HNWI) comme une personne ou famille possédant au minimum un million de dollars d'actifs de placement liquides. Ce critère exclut explicitement la résidence principale, les autres biens immobiliers et les participations dans des sociétés fermées ou privées, car ces actifs sont considérés comme illiquides. Cette définition se concentre uniquement sur les actifs investissables et ne tient pas compte des passifs dans le calcul.",
+      "concept_tested": "Définition de client à valeur nette élevée et notion d'actifs de placement",
+      "difficulty_notes": "La difficulté réside dans la distinction entre actifs de placement (liquides) et valeur nette totale, ainsi que dans l'exclusion des biens immobiliers souvent considérés comme des actifs importants par les clients.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la valeur nette élevée (HNWI) basée sur les actifs liquides avec la valeur nette totale qui inclut tous les actifs moins les passifs, une confusion courante en planification patrimoniale"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Utilise le seuil de deux millions qui s'applique aux investisseurs qualifiés très fortunés (VHNWI) et confond l'inclusion des investissements alternatifs liquides avec les participations privées non liquides"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Applique les critères d'investisseur qualifié selon la réglementation des valeurs mobilières canadienne plutôt que la définition spécifique de client à valeur nette élevée en gestion de patrimoine"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:27:46.636047",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:27:46.686565",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs problèmes significatifs qui la rendent inadéquate pour un examen de finance réglementaire canadienne:\n\n1. **Alignement au Contenu (0.5):** La question définit un concept (HNWI) sans référence claire à un cadre réglementaire canadien spécifique. Il est peu probable que cette définition soit explicitement couverte dans un cours de finance réglementaire canadienne (comme le CSI, IIROC ou AMF). Cette question semble davantage adaptée à un cours de gestion de patrimoine ou de marketing financier, non à la réglementation.\n\n2. **Calibration de la Difficulté (0.4):** La question est essentiellement une question de mémorisation pure. Elle ne nécessite qu'une reconnaissance de la bonne définition parmi quatre options. Il n'y a pas d'application, pas de scénario, pas de raisonnement multiples étapes. Un candidat peut la résoudre en moins de 30 secondes ou la deviner sans véritable compréhension. Cette approche n'est pas appropriée pour un examen de niveau professionnel.\n\n3. **Compétences Cognitives (0.3):** La question teste uniquement la connaissance factuelle (mémorisation), pas l'application ou l'analyse. Elle ne force pas la logique d'élimination - c'est simplement une reconnaissance de définition. Aucun raisonnement professionnel n'est requis.\n\n4. **Qualité des Distracteurs (0.5):** \n   - L'option A inclut les biens immobiliers et les sociétés fermées (concept très différent)\n   - L'option C utilise un seuil de 2 millions (variation numérique)\n   - L'option D ajoute un critère de revenu (dimension additionnelle)\n   Ces distracteurs ne reflètent pas des erreurs conceptuelles courantes commises par les candidats dans un contexte réglementaire. Ils semblent plutôt construits arbitrairement pour différencier des définitions techniques du secteur privé.\n\n5. **Précision Numérique (0.6):** Les chiffres sont clairs et sans ambiguïté (1 million, 2 millions, 500 000$, 200 000$). Cependant, ces seuils ne sont pas ancrés dans une source réglementaire identifiée.\n\n6. **Réalisme du Scénario (0.6):** Bien que HNWI soit un terme réel, la question est purement conceptuelle sans contexte professionnel appliqué. Elle ne simule pas une situation réelle qu'un professionnel en finance réglementaire rencontrerait dans sa pratique quotidienne.\n\n7. **Anti-Modèles (0.4):** \n   - La bonne réponse (B) est notablement plus courte que les autres options, ce qui peut créer un pattern visuel\n   - Les options A et C sont substantiellement plus longues (effet structurel potentiellement biaisé)\n   - Les options diffèrent sur plusieurs dimensions (liquidité, montants, inclusions/exclusions), ce qui est correct, mais l'asymétrie de longueur est problématique\n\n8. **Qualité de l'Explication (0.5):** L'explication affirme que B est correcte parce que \"le secteur de la gestion de patrimoine définit généralement\" - c'est une affirmation d'autorité sans citation de source réglementaire ou pédagogique. L'explication ne clarifie pas pourquoi les options A, C et D sont incorrectes dans un contexte réglementaire canadien. Elle est également très longue pour ce qui est essentiellement une question de définition.\n\n9. **Clarté (0.7):** La question est formulée clairement en français correct. Aucun problème de grammaire ou de lisibilité. Aucune référence au texte source détectée.\n\n**Problème Fondamental:** Cette question ne convient pas à un examen de \"finance réglementaire canadienne\". Les définitions de HNWI ne font pas partie du corpus réglementaire (IIROC, AMF, CSI). C'est une notion de marketing ou de gestion de patrimoine, pas de réglementation.",
+        "scores": {
+          "content_alignment": 0.5,
+          "difficulty_calibration": 0.4,
+          "cognitive_skill": 0.3,
+          "distractor_quality": 0.5,
+          "numerical_accuracy": 0.6,
+          "scenario_realism": 0.6,
+          "anti_pattern_detection": 0.4,
+          "explanation_quality": 0.5,
+          "clarity": 0.7,
+          "overall": 0.5,
+          "_token_usage": {
+            "input_tokens": 2861,
+            "output_tokens": 1773
+          }
+        },
+        "timestamp": "2026-01-09T11:28:04.579072",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 3,
+  "timestamp": "2026-01-09T11:28:04.774186",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

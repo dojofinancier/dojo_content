@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Francine, 20 ans, cotise 2 000 $ par année à son REER pendant 10 ans, puis cesse ses cotisations. Cathy, qui commence à cotiser 2 000 $ par année à 30 ans et continue jusqu'à 65 ans, aura cotisé 70 000 $ au total comparativement aux 20 000 $ de Francine. En supposant un rendement annuel de 7 %, laquelle des deux clientes aura accumulé le plus d'épargne à 65 ans et pourquoi?",
+      "options": {
+        "A": "Francine aura accumulé plus d'épargne (environ 295 015 $ contre 276 474 $ pour Cathy) grâce à 10 années supplémentaires de capitalisation en franchise d'impôt.",
+        "B": "Francine aura accumulé plus (environ 295 015 $ contre 140 000 $ pour Cathy) car le REER offre des déductions fiscales qui doublent la valeur des cotisations précoces.",
+        "C": "Les deux clientes auront accumulé sensiblement le même montant (environ 285 000 $ chacune) puisque les cotisations supérieures de Cathy équilibrent l'avantage temporel de Francine.",
+        "D": "Cathy aura accumulé plus d'épargne (environ 366 000 $ contre 295 015 $ pour Francine) car elle a cotisé 50 000 $ de plus, ce qui compense les années de capitalisation manquées."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Francine cotise 2 000 $ par année de 20 à 29 ans (10 ans × 2 000 $ = 20 000 $), puis laisse fructifier son capital de 30 à 65 ans (35 ans). Cathy cotise 2 000 $ par année de 30 à 65 ans (35 ans × 2 000 $ = 70 000 $). Malgré des cotisations totales de 50 000 $ inférieures, Francine accumule environ 295 015 $ contre 276 474 $ pour Cathy grâce à 10 années additionnelles de croissance composée à 7 %. Cet exemple illustre la puissance de commencer tôt: le temps de capitalisation surpasse le montant des cotisations.",
+      "concept_tested": "Puissance de la capitalisation et importance de cotiser tôt à un REER",
+      "difficulty_notes": "Question contre-intuitive car on pourrait penser que cotiser plus longtemps et plus au total génère plus d'épargne. Teste la compréhension de l'effet du temps sur la capitalisation.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait croire intuitivement que cotiser 3,5 fois plus (70 000 $ vs 20 000 $) générera nécessairement plus d'épargne, sans calculer l'effet réel de la capitalisation sur 10 années supplémentaires."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'il existe un point d'équilibre où les cotisations additionnelles compensent exactement le temps de capitalisation perdu, sans faire les calculs précis démontrant la supériorité du démarrage précoce."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'avantage de la capitalisation composée avec les déductions fiscales du REER, surestimant ainsi l'écart entre les deux clientes et attribuant l'avantage au mauvais mécanisme fiscal."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:22:57.235557",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:23:16.851426",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de bonne qualité et conforme aux normes d'examen en finance réglementaire canadienne. Elle évalue efficacement la compréhension d'un concept clé: la puissance de la capitalisation composée sur le long terme versus le montant des cotisations. La question utilise deux scénarios clients réalistes (Francine et Cathy) avec des profils et des horizons de placement différents, ce qui est approprié pour un contexte de conseil en placement. Le français est correct et professionnel. Les calculs fournis sont précis et vérifiables (utilisation d'une formule de valeur future d'une annuité à taux constant de 7%). La bonne réponse (A) est bien fondée mathématiquement et illustre un principe pédagogique important. Les distracteurs sont généralement de bonne qualité: l'option B exploite une confusion courante sur les déductions fiscales (concept correct mais appliqué incorrectement aux rendements), l'option C représente une hypothèse équilibriste superficielle, et l'option D reflète une erreur logique commune (penser que plus de cotisations compenseront le manque de temps). La question nécessite un raisonnement en plusieurs étapes (comprendre la chronologie, visualiser la capitalisation, comparer les résultats) et ne peut pas être résolue par simple reconnaissance d'un mot-clé. L'explication de la bonne réponse est claire et pédagogique, expliquant le concept de croissance composée. Aucune référence problématique au texte source n'a été détectée.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.85,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.87,
+          "_token_usage": {
+            "input_tokens": 3065,
+            "output_tokens": 795
+          }
+        },
+        "timestamp": "2026-01-09T12:23:25.757542",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Pierre Miller, 70 ans, et sa conjointe Ruth, 65 ans, possèdent tous deux des REER et des comptes non enregistrés. Ruth possède des œuvres d'art de grande valeur, des bijoux et une collection de vin. Elle souhaite savoir si elle peut détenir l'un de ces articles dans son REER. Que devriez-vous lui répondre?",
+      "options": {
+        "A": "Les œuvres d'art et bijoux ne sont pas admissibles, mais le vin peut être détenu s'il est considéré comme placement de collection répondant aux critères de l'ARC.",
+        "B": "Elle peut détenir ces articles si leur valeur totale ne dépasse pas 10% de la juste valeur marchande du REER et qu'ils sont évalués annuellement par un expert indépendant.",
+        "C": "Ces articles peuvent être détenus dans un REER autogéré à condition qu'ils soient entreposés chez un dépositaire agréé et assurés contre le vol et les dommages.",
+        "D": "Ces articles ne constituent pas des placements admissibles dans un REER; seuls les placements admissibles définis par la réglementation peuvent être détenus dans un REER."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les REER ne peuvent détenir que des placements admissibles tels que définis par la Loi de l'impôt sur le revenu et ses règlements. Ces placements incluent notamment les actions, obligations, fonds communs, CPG et certains autres instruments financiers. Les biens personnels tangibles comme les œuvres d'art, bijoux et collections de vin ne figurent pas parmi les catégories de placements admissibles, même s'ils ont une valeur marchande importante.",
+      "concept_tested": "Placements admissibles dans un REER",
+      "difficulty_notes": "Teste la connaissance des restrictions sur les placements REER, un piège courant pour les clients fortunés qui voudraient y loger des actifs tangibles.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre avec les règles de diversification ou les limites de concentration qui s'appliquent à certains placements admissibles, pensant qu'un seuil permettrait ces actifs."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre avec les exigences de garde d'actifs physiques admissibles comme l'or ou les lingots, qui nécessitent effectivement un dépositaire agréé."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser que certaines catégories de biens de collection bénéficient d'un traitement fiscal préférentiel ou que des exceptions existent pour certains actifs tangibles."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:22:56.341013",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:23:16.851426",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et appropriée pour un examen de finance réglementaire canadienne. Elle évalue efficacement la compréhension des règles strictes concernant les placements admissibles dans les REER, un concept fondamental de la réglementation canadienne en matière de retraite.\n\nPoints forts:\n1. Alignement avec le contenu: La question porte directement sur les règles de la Loi de l'impôt sur le revenu concernant les placements admissibles dans les REER. Elle utilise une terminologie appropriée et précise.\n2. Difficulté calibrée: La question nécessite une compréhension approfondie plutôt qu'une simple reconnaissance de mots-clés. Elle présente un scénario réaliste avec plusieurs articles (art, bijoux, vin) pouvant induire en erreur les candidats moins préparés.\n3. Compétences cognitives: Elle teste l'application de connaissances réglementaires à un scénario pratique et implique un raisonnement logique d'élimination des options plausibles mais incorrectes.\n4. Scénario réaliste: Le profil du client (couple retraité avec actifs diversifiés) et la question sur la détention d'actifs dans un REER sont très réalistes et représentatifs des situations que les conseillers financiers rencontrent.\n5. Clarté: La question est bien formulée, en français correct, et sans ambiguïté.\n\nPoints à améliorer:\n1. Qualité des distracteurs: Les options A, B et C contiennent des éléments de règles réelles (pourcentages, dépositaires agréés, assurance) mais les appliquent incorrectement au contexte des REER. Cette approche est acceptable, mais certains distracteurs pourraient être renforcés:\n   - L'option A mentionne un \"placement de collection\" ce qui pourrait créer une confusion légère, bien que l'explication corrige cela.\n   - L'option B introduit un seuil de 10% qui est une règle réelle pour les placements non conformes, créant une confusion élégante mais potentiellement ambiguë.\n   - L'option C se concentre sur l'entreposage et l'assurance, ce qui est moins directement lié à l'admissibilité des placements.\n\n2. Explication des distracteurs: Bien que l'explication de la bonne réponse soit solide, elle ne commente pas spécifiquement pourquoi les options A, B et C sont erronées. Une explication plus complète pourrait clarifier les concepts mal appliqués dans chaque distracteur (par exemple, préciser que la règle du 10% s'applique à une situation différente).\n\nExactitude:\n- Les informations réglementaires sont exactes et conformes à la Loi de l'impôt sur le revenu du Canada.\n- Pas d'erreurs numérique ou conceptuelle détectée.\n\nAnti-modèles:\n- La longueur des options varie légèrement (D est plus courte) mais cette différence est justifiée par la nature de la réponse correcte (un énoncé catégorique et clair).\n- La bonne réponse (D) est la plus simple et directe, ce qui est approprié pour une question testant une règle stricte et sans exception.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.95,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2898,
+            "output_tokens": 1340
+          }
+        },
+        "timestamp": "2026-01-09T12:23:30.760250",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un retraité de 67 ans reçoit un revenu de plusieurs sources : pension de l'employeur, Sécurité de la vieillesse, FERR et compte non enregistré. Son revenu total place potentiellement sa pension de SV en situation de récupération. Parmi les stratégies suivantes, laquelle contribuerait à réduire l'incidence de la récupération de la SV?",
+      "options": {
+        "A": "Augmenter les retraits du FERR pour maximiser l'utilisation des crédits d'impôt personnels et ainsi compenser la récupération de la SV.",
+        "B": "Transférer les actifs du compte non enregistré vers un REER pour reporter l'impôt et réduire le revenu imposable actuel du retraité.",
+        "C": "Convertir les revenus de placement du compte non enregistré en gains en capital pour bénéficier de l'exonération cumulative des gains en capital.",
+        "D": "Réduire le revenu imposable sous le seuil de récupération grâce à une planification fiscale appropriée, comme le fractionnement du revenu de pension entre conjoints."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. La récupération de la SV s'applique lorsque le revenu net imposable dépasse un seuil établi (79 845 $ en 2023). Le fractionnement du revenu de pension admissible (pension de l'employeur et FERR) permet de transférer jusqu'à 50% de ce revenu au conjoint, réduisant ainsi le revenu net individuel. Cette stratégie peut maintenir le revenu sous le seuil de récupération ou en minimiser l'impact, préservant davantage la prestation de SV.",
+      "concept_tested": "Stratégies fiscales pour éviter la récupération de la Sécurité de la vieillesse",
+      "difficulty_notes": "Nécessite de comprendre le lien entre revenu imposable et récupération de la SV, ainsi que l'application du fractionnement de revenu de pension.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le candidat pourrait croire que maximiser les crédits d'impôt compense la récupération, alors qu'augmenter les retraits du FERR accroît le revenu imposable et aggrave la récupération."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat confond les règles de cotisation REER qui cessent à 71 ans, rendant cette stratégie impossible pour un retraité de 67 ans qui approche ou dépasse cette limite."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond l'exonération cumulative des gains en capital qui s'applique aux actions de petites entreprises et biens agricoles, non aux placements ordinaires, et les gains sont quand même inclus à 50% dans le revenu."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:22:57.361120",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:23:16.851426",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et répond aux normes d'examen de finance réglementaire canadienne. POINTS FORTS: (1) La question aborde un concept clé et réaliste de la planification fiscale pour retraités canadiens - la récupération de la Sécurité de la vieillesse (SV) - directement pertinent aux examens réglementaires. (2) Le scénario est très réaliste avec un profil client détaillé (67 ans, revenus multiples) et des seuils numériques appropriés (79 845 $ en 2023). (3) La question exige une analyse multicouche: identification du problème (récupération de SV), compréhension des mécanismes (seuils de revenu), et évaluation des stratégies de planification. (4) Les distracteurs A, B et C sont de qualité: ils présentent des stratégies fiscales valides dans d'autres contextes mais inadéquates ou contre-productives pour résoudre spécifiquement la récupération de SV. L'option A utilise une logique d'impôt erronée; B reporte seulement l'impôt sans résoudre le revenu actuel; C confond les gains en capital avec la récupération de SV. (5) L'explication de la bonne réponse est pédagogique, clarifiant le mécanisme du fractionnement du revenu de pension (transfert de 50% du revenu admissible) et son effet direct sur le seuil de récupération. (6) La question se résout en 60-90 secondes pour un candidat préparé. (7) Le français est correct et professionnel. LÉGÈRES AMÉLIORATIONS POSSIBLES: L'explication pourrait mentionner brièvement pourquoi les distracteurs A et B ne résolvent pas le problème de récupération (A ne réduit pas le revenu net imposable pertinent; B reporte plutôt que de réduire immédiatement). Cependant, cette omission est mineure et ne compromet pas la qualité globale.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.88,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.92,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.88,
+          "clarity": 0.92,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2892,
+            "output_tokens": 961
+          }
+        },
+        "timestamp": "2026-01-09T12:23:26.824320",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Cathy commence à cotiser à son REER à 30 ans avec des versements annuels de 2 000 $ à un taux de rendement de 7 %. Si elle souhaite accumuler le même montant qu'une collègue qui a cotisé 2 000 $ par année de 20 à 30 ans seulement, quel montant annuel Cathy devrait-elle cotiser jusqu'à 65 ans?",
+      "options": {
+        "A": "Environ 2 700 $ par année",
+        "B": "Environ 2 134 $ par année",
+        "C": "Environ 2 000 $ par année",
+        "D": "Environ 1 467 $ par année"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La collègue a cotisé 2 000 $ pendant 10 ans (de 20 à 30 ans), accumulant environ 27 633 $ à 30 ans, qui croîtra jusqu'à 295 015 $ à 65 ans grâce à 35 années de capitalisation. Pour atteindre ce même montant de 295 015 $ en commençant à 30 ans sans capital initial, Cathy doit cotiser environ 2 134 $ annuellement pendant 35 ans. Cela illustre l'avantage significatif de commencer tôt : les 10 années supplémentaires de la collègue ne nécessitent qu'une augmentation de 7 % des cotisations annuelles pour compenser le retard.",
+      "concept_tested": "Puissance de la capitalisation et impact du temps sur l'accumulation d'épargne-retraite",
+      "difficulty_notes": "Nécessite la compréhension que le temps a plus d'impact que le montant total cotisé, et l'application du concept de valeur temporelle de l'argent.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait croire que le même montant annuel suffit, ne tenant pas compte du fait que la collègue a bénéficié de 10 années supplémentaires de capitalisation composée qui génèrent des rendements sur les rendements."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le candidat pourrait calculer le ratio des périodes (35 ans vs 45 ans) et surestimer l'ajustement nécessaire en multipliant par un facteur trop élevé, sans tenir compte de l'effet exact de la capitalisation sur les différentes périodes."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait diviser incorrectement la valeur future par le nombre d'années restantes ou confondre le calcul en pensant que moins d'années de cotisation signifie automatiquement des cotisations réduites, inversant la logique du problème."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:23:16.804611",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:23:16.851426",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et bien adaptée aux examens de finance réglementaire canadienne. Voici l'analyse détaillée:\n\n**Alignement du contenu (0.9):** La question porte clairement sur les principes fondamentaux des REER (régimes enregistrés d'épargne-retraite), un sujet central de la réglementation financière canadienne. Elle utilise la terminologie appropriée (REER, cotisations annuelles, taux de rendement) et le français est correct. Aucune référence inappropriée au texte source n'est présente.\n\n**Calibration de la difficulté (0.85):** La question nécessite une compréhension multi-étapes : (1) calculer la valeur future des cotisations de la collègue sur 10 ans, (2) projeter cette valeur sur 35 années supplémentaires, (3) déterminer les cotisations annuelles requises de Cathy pour égaler ce montant. Cela dépasse le simple repérage de mots-clés et requiert un raisonnement financier solide. Le temps estimé (70-90 secondes) est réaliste pour un examen d'ordre professionnel.\n\n**Compétences cognitives (0.9):** Excelle dans ce domaine. La question force l'application de concepts de valeur temporelle de l'argent, l'analyse comparative de deux scénarios, et le calcul de rentes. Elle mélange le raisonnement qualitatif (avantage de commencer tôt) et quantitatif (calculs exacts). Les candidats doivent résoudre complètement le problème; la réponse ne peut pas être devinée.\n\n**Qualité des distracteurs (0.8):** Les distracteurs sont résonables mais présenteraient un léger avantage pédagogique avec plus d'explication. Option A (2 700 $) pourrait représenter une surestimation courante. Option C (2 000 $) pourrait refléter une fausse hypothèse que le même montant suffit. Option D (1 467 $) représente environ 73% de la bonne réponse et pourrait resulter d'une erreur de calcul spécifique. Aucun distracteur n'est absurde, mais ils pourraient mieux refléter des erreurs de raisonnement financier specifiques.\n\n**Précision numérique (0.85):** Tous les nombres nécessaires sont fournis (âges, montants, taux). Le problème assume une capitalisation annuelle et des versements annuels, ce qui est standard et clair. Les calculs sont vérifiables. Notation mineure : l'explication cite des montants spécifiques (27 633 $ et 295 015 $) qui, bien que corrects, reflètent des arrondis que les candidats doivent reproduire. Cette hypothèse est raisonnable pour un environnement d'examen.\n\n**Réalisme du scénario (0.9):** Hautement réaliste. Les ages (20, 30, 65 ans) et les montants de cotisation (2 000 $/an) sont typiques des scénarios de planification REER au Canada. La comparaison entre deux strategies de cotisation est une situation authentique que les professionnels en finance rencontrent. Les hypotheses (taux de rendement constant de 7%, versements annuels) sont standards et appropriées.\n\n**Détection des anti-modèles (0.85):** Les options sont de longueur comparable et bien équilibrées. Aucun mot absolu problématique. La bonne réponse (B) ne se démarque pas par sa longueur ou sa formulation. Aucun pattern de réponse apparent. Notation mineure : l'explication est un peu plus longue que nécessaire, mais cela n'affecte pas la question elle-même.\n\n**Qualité de l'explication (0.85):** L'explication de pourquoi B est correcte est claire et complète. Elle demontre les calculs pas à pas et illustre le concept de « l'avantage de commencer tôt ». L'ajout que « une augmentation de seulement 7% des cotisations » est nécessaire renforce la leçon pédagogique. Amélioration mineure : une explication plus explicite de pourquoi les autres options sont incorrectes enrichirait la compréhension du candidat.\n\n**Clarté et lisibilité (0.9):** La question est formulée de manière professionnelle et claire. Le scénario comparatif est facile à comprendre. Les options sont présentées de manière cohérente. Aucune ambiguïté majeure. Aucune référence inappropriée au texte source détectée.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.85,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.87,
+          "_token_usage": {
+            "input_tokens": 2834,
+            "output_tokens": 1772
+          }
+        },
+        "timestamp": "2026-01-09T12:23:34.867200",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total": 4,
+  "required": 4,
+  "attempts": 1,
+  "total_generated": 4,
+  "total_cost": 0.142502,
+  "timestamp": "2026-01-09T12:23:34.929754",
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2": "claude-sonnet-4-5-20250929",
+    "stage3": "claude-sonnet-4-5-20250929",
+    "validation": "claude-haiku-4-5-20251001"
+  }
+}

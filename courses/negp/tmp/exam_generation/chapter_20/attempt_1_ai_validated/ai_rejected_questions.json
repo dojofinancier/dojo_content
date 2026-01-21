@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0003",
+      "question": "Guy, un ingénieur qui détient un portefeuille géré axé sur la croissance, souhaite comprendre pourquoi le cours d'une action dans son portefeuille a récemment chuté. Le conseil d'administration de l'entreprise vient d'annoncer la suspension de son dividende trimestriel. Cette réaction du marché est-elle typique et pourquoi?",
+      "options": {
+        "A": "Oui, cette réaction est typique car la réduction ou l'arrêt du versement de dividendes entraîne généralement une réaction négative des actionnaires et une baisse du cours de l'action, sauf dans de rares circonstances.",
+        "B": "Oui, mais cette réaction est temporaire car les marchés efficients ajustent rapidement les attentes et le cours se stabilise généralement au niveau précédent une fois que les investisseurs comprennent les motifs stratégiques.",
+        "C": "Non, cette réaction n'est pas typique car les investisseurs axés sur la croissance privilégient l'appréciation du capital plutôt que les dividendes, et devraient donc accueillir favorablement cette décision de réinvestir.",
+        "D": "Non, cette réaction n'est pas typique car la suspension d'un dividende libère des liquidités pour la croissance future, ce qui devrait être perçu positivement par le marché et entraîner une hausse du cours de l'action."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La suspension ou la réduction de dividendes constitue généralement un signal négatif pour le marché, car les entreprises maintiennent habituellement une politique de dividende stable et croissante. Cette décision suggère des difficultés financières ou une performance décevante, ce qui provoque une réaction négative des actionnaires et une baisse du cours de l'action. Même pour un portefeuille axé sur la croissance, cette suspension indique des problèmes fondamentaux qui affectent la valorisation.",
+      "concept_tested": "Impact de la politique de dividende sur le cours des actions ordinaires",
+      "difficulty_notes": "Le scénario exige d'appliquer la théorie de la politique de dividende à une situation concrète et de comprendre les attentes des investisseurs.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la préférence théorique des investisseurs croissance pour le réinvestissement avec la réalité que la suspension de dividende signale généralement des difficultés financières, ce qui affecte négativement toutes les catégories d'investisseurs."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat applique partiellement la théorie selon laquelle réinvestir plutôt que distribuer peut favoriser la croissance, mais ignore que les marchés interprètent généralement une suspension comme un signal négatif sur la santé financière de l'entreprise."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique incorrectement la théorie des marchés efficients en supposant un retour automatique au niveau précédent, alors que la suspension de dividende reflète souvent une détérioration fondamentale justifiant la baisse durable du cours."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:42:39.263743",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:42:58.948627",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente plusieurs défauts importants qui réduisent sa qualité globale pour un examen de finance réglementaire canadienne.\n\n**Forces:**\n- Le français est correct et professionnel\n- Le scénario du client (Guy, ingénieur avec portefeuille de croissance) est réaliste\n- La question aborde un concept pertinent (signalisation du marché par les actions de dividendes)\n- Aucune référence inadéquate au texte source\n- La précision numérique est appropriée (pas de nombres)\n\n**Faiblesses majeures:**\n\n1. **Qualité des distracteurs insuffisante (0.55):** Les options B, C et D contiennent des affirmations factuellement problématiques ou incohérentes:\n   - L'option B affirme que \"le cours se stabilise généralement au niveau précédent\" - c'est contredit par l'explication qui reconnaît que la suspension signal des difficultés fondamentales\n   - L'option C présente une logique circulaire : \"les investisseurs de croissance ne devraient pas se préoccuper des dividendes, donc devraient accueillir favorablement cette décision\" - mais ne tient pas compte du signal négatif\n   - L'option D ignore complètement la théorie du signal de marché, qui est centrale au concept\n\n2. **Anti-patterns détectés (0.5):** Les réponses B et D présentent une autre fausse dichotomie. La réalité en finance réglementaire est que la suspension de dividende signale presque toujours des difficultés financières, indépendamment de la réinvestissement potentiel. Les distracteurs ne reflètent pas des erreurs cognitives courantes de candidats réels.\n\n3. **Calibration de la difficulté (0.65):** La question est relativement simple pour les candidats ayant compris la théorie du signal. Un candidat avec des connaissances de base en finance reconnaîtra immédiatement que les suspensions de dividendes sont perçues négativement. La discrimination entre candidats forts et faibles est limitée.\n\n4. **Explication insuffisante des distracteurs (0.65):** L'explication ne corrige pas les failles logiques des options B, C et D. Elle se contente d'affirmer que A est correct mais ne démontre pas pourquoi les alternatives sont trompeuses. L'explication mériterait de clarifier:\n   - Pourquoi la théorie du signal s'applique même pour les portefeuilles de croissance\n   - Pourquoi l'affirmation de B concernant la stabilisation est inexacte\n   - Pourquoi C ignore le signal négatif inhérent\n\n5. **Alignement avec le contenu (0.6):** Bien que pertinent pour la finance réglementaire, la question ne semble pas ancrée dans un chapitre ou module spécifique du programme. Elle traite la théorie du signal de marché de manière assez générale sans approfondir les nuances canadiennes ou réglementaires.\n\n6. **Compétences cognitives (0.7):** La question teste principalement la connaissance et la compréhension. Elle ne nécessite pas vraiment d'analyse en plusieurs étapes ni l'application de concepts dans des contextes complexes. La logique d'élimination existe mais est relativement faible.",
+        "scores": {
+          "content_alignment": 0.6,
+          "difficulty_calibration": 0.65,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.65,
+          "clarity": 0.75,
+          "overall": 0.66,
+          "_token_usage": {
+            "input_tokens": 2946,
+            "output_tokens": 1567
+          }
+        },
+        "timestamp": "2026-01-09T12:43:35.149171",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:43:35.152169",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

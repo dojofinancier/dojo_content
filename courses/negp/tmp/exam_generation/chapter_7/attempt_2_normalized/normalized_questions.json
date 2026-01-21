@@ -1,0 +1,114 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Quelle distinction différencie le mieux le risque pur du risque spéculatif dans le contexte de la gestion du risque personnel?",
+      "options": {
+        "A": "Le risque pur affecte uniquement les particuliers et leurs biens, tandis que le risque spéculatif s'applique aux entreprises et investisseurs institutionnels.",
+        "B": "Le risque pur concerne les événements involontaires et fortuits, alors que le risque spéculatif résulte de décisions volontaires prises dans un contexte d'incertitude.",
+        "C": "Le risque pur peut être transféré par assurance tandis que le risque spéculatif ne peut être géré que par diversification ou couverture financière.",
+        "D": "Le risque pur implique uniquement une possibilité de perte sans gain potentiel, tandis que le risque spéculatif comporte la possibilité d'enregistrer soit des pertes, soit des gains."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. La distinction fondamentale entre risque pur et risque spéculatif repose sur la nature des résultats possibles. Le risque pur (comme l'incendie, le décès, l'invalidité) ne présente que deux issues : la perte ou aucune perte, sans possibilité de gain. Le risque spéculatif (comme un investissement boursier) comporte trois issues possibles : perte, aucun changement, ou gain. Cette caractéristique définit la nature même de chaque type de risque, indépendamment des méthodes de gestion ou des parties concernées.",
+      "concept_tested": "Caractérisation du risque - distinction entre risque pur et risque spéculatif",
+      "difficulty_notes": "Requiert la compréhension de la nuance conceptuelle entre deux types de risques qui peuvent sembler similaires mais ont des implications distinctes pour la planification.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce distracteur confond la caractéristique distinctive (perte vs perte/gain) avec les méthodes de gestion. Bien que généralement vrai, ce n'est pas la distinction fondamentale entre les deux types de risque."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette distinction, bien que souvent observée en pratique, n'est pas la caractéristique définitoire principale. Un candidat pourrait confondre la nature volontaire de l'exposition avec la caractéristique des résultats possibles."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Ce distracteur confond les types de risque avec les catégories d'acteurs économiques. Un candidat pourrait associer à tort le risque pur à la gestion personnelle mentionnée dans la question."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:17:47.849591",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:17:48.083852",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller rencontre un couple de 45 ans qui souhaite établir un plan de gestion du risque personnel. Le couple s'inquiète principalement de la volatilité de leurs placements boursiers depuis la pandémie de 2020. Quelle approche le conseiller doit-il adopter concernant la perception du risque de ses clients?",
+      "options": {
+        "A": "Le conseiller doit recommander immédiatement une réallocation vers des placements à faible volatilité pour répondre aux préoccupations exprimées par les clients et réduire leur anxiété face aux marchés boursiers.",
+        "B": "Le conseiller doit utiliser des outils de profilage psychométrique pour quantifier la tolérance au risque du couple, puis aligner le portefeuille sur cette tolérance mesurée afin d'assurer leur confort psychologique.",
+        "C": "Le conseiller doit valider les inquiétudes des clients en reconnaissant que la volatilité post-pandémie constitue un risque accru, puis ajuster leur profil d'investisseur vers une tolérance au risque plus conservatrice.",
+        "D": "Le conseiller doit aider les clients à comprendre la différence entre les risques perçus et les risques réels, et leur expliquer le degré de risque qu'ils doivent accepter pour atteindre leurs objectifs financiers."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le rôle du conseiller consiste à éduquer les clients sur la distinction entre leur perception subjective du risque (influencée par des événements récents comme la pandémie) et le risque objectif réellement nécessaire pour atteindre leurs objectifs financiers. Les clients, n'étant pas des spécialistes, ont souvent une perception déformée du risque qui peut les amener à prendre des décisions sous-optimales. Le conseiller doit donc clarifier cette distinction et expliquer le niveau de risque approprié en fonction de leurs objectifs, plutôt que de simplement valider leurs craintes ou ajuster le portefeuille selon leurs émotions momentanées.",
+      "concept_tested": "Gestion de la perception du risque client - distinction entre risque objectif et risque subjectif",
+      "difficulty_notes": "Exige l'application pratique du concept de risque subjectif versus objectif dans un contexte de relation client, tout en tenant compte du rôle éducatif du conseiller.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire qu'il faut répondre directement aux préoccupations émotionnelles des clients en réduisant la volatilité, sans considérer que cela pourrait compromettre leurs objectifs à long terme."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'écoute empathique avec la validation des perceptions erronées, et croire qu'il faut systématiquement ajuster le profil selon les émotions momentanées plutôt que d'éduquer sur le risque réel."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que le profilage et l'alignement sur la tolérance perçue sont suffisants, sans comprendre que l'éducation sur le risque nécessaire pour atteindre les objectifs est prioritaire."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:17:48.005815",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:17:48.083852",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 2,
+  "timestamp": "2026-01-09T12:17:48.083852",
+  "normalization_stats": {
+    "length_balanced": 2,
+    "distribution_balanced": false
+  }
+}

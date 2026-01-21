@@ -1,0 +1,323 @@
+{
+  "tokens": {
+    "gpt5_nano_input": 0,
+    "gpt5_nano_output": 0,
+    "gpt5_mini_input": 95136,
+    "gpt5_mini_output": 42652,
+    "embedding": 231,
+    "total": 138019
+  },
+  "costs": {
+    "gpt5_nano_input": 0.0,
+    "gpt5_nano_output": 0.0,
+    "gpt5_nano_total": 0.0,
+    "gpt5_mini_input": 0.023784,
+    "gpt5_mini_output": 0.085304,
+    "gpt5_mini_total": 0.109088,
+    "embedding": 4.62e-06,
+    "total": 0.10909262
+  },
+  "api_calls": [
+    {
+      "timestamp": "2026-01-14T18:43:59.427784",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 19,
+      "output_tokens": 0,
+      "total_tokens": 19,
+      "context": {
+        "article_index": 1,
+        "keyword": "Collaboration avec des centres d'influence (alliances externes)",
+        "course": "negp",
+        "module": 1
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:44:48.790228",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 3789,
+      "output_tokens": 3817,
+      "total_tokens": 7606,
+      "context": {
+        "article_index": 1,
+        "keyword": "Collaboration avec des centres d'influence (alliances externes)",
+        "course": "negp",
+        "module": 1,
+        "title": "Comprendre Collaboration avec des centres d'influence (alliances externes) : Guide Complet pour Investisseurs",
+        "context_words": 1754
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:44:50.510061",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 28,
+      "output_tokens": 0,
+      "total_tokens": 28,
+      "context": {
+        "article_index": 2,
+        "keyword": "Réformes axées sur le client et MRCC2 (transparence, rapports frais/rendement)",
+        "course": "negp",
+        "module": 1
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:46:00.931378",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10346,
+      "output_tokens": 4609,
+      "total_tokens": 14955,
+      "context": {
+        "article_index": 2,
+        "keyword": "Réformes axées sur le client et MRCC2 (transparence, rapports frais/rendement)",
+        "course": "negp",
+        "module": 1,
+        "title": "Comprendre Réformes axées sur le client et MRCC2 (transparence, rapports frais/rendement) : Guide Complet pour Investisseurs",
+        "context_words": 6316
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:46:03.901186",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 25,
+      "output_tokens": 0,
+      "total_tokens": 25,
+      "context": {
+        "article_index": 3,
+        "keyword": "Solutions pour les dons de bienfaisance (fondations caritatives privées)",
+        "course": "negp",
+        "module": 1
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:46:55.425034",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 2520,
+      "output_tokens": 3809,
+      "total_tokens": 6329,
+      "context": {
+        "article_index": 3,
+        "keyword": "Solutions pour les dons de bienfaisance (fondations caritatives privées)",
+        "course": "negp",
+        "module": 1,
+        "title": "Comprendre Solutions pour les dons de bienfaisance (fondations caritatives privées) : Guide Complet pour Investisseurs",
+        "context_words": 891
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:46:57.928980",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 21,
+      "output_tokens": 0,
+      "total_tokens": 21,
+      "context": {
+        "article_index": 4,
+        "keyword": "Compétences du conseiller et mise sur pied d'une équipe de spécialistes",
+        "course": "negp",
+        "module": 1
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:47:47.970156",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10390,
+      "output_tokens": 4247,
+      "total_tokens": 14637,
+      "context": {
+        "article_index": 4,
+        "keyword": "Compétences du conseiller et mise sur pied d'une équipe de spécialistes",
+        "course": "negp",
+        "module": 1,
+        "title": "Comprendre Compétences du conseiller et mise sur pied d'une équipe de spécialistes : Guide Complet pour Investisseurs",
+        "context_words": 6353
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:47:50.729289",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 19,
+      "output_tokens": 0,
+      "total_tokens": 19,
+      "context": {
+        "article_index": 5,
+        "keyword": "Canaux et modèles d'affaires de gestion de patrimoine",
+        "course": "negp",
+        "module": 1
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:48:36.489150",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10367,
+      "output_tokens": 4092,
+      "total_tokens": 14459,
+      "context": {
+        "article_index": 5,
+        "keyword": "Canaux et modèles d'affaires de gestion de patrimoine",
+        "course": "negp",
+        "module": 1,
+        "title": "Comprendre Canaux et modèles d'affaires de gestion de patrimoine : Guide Complet pour Investisseurs",
+        "context_words": 6418
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:48:38.279274",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 30,
+      "output_tokens": 0,
+      "total_tokens": 30,
+      "context": {
+        "article_index": 6,
+        "keyword": "Interactions entre décaissement REER/FERR et récupération de la Sécurité de la vieillesse (SV)",
+        "course": "negp",
+        "module": 10
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:49:27.733608",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11893,
+      "output_tokens": 3445,
+      "total_tokens": 15338,
+      "context": {
+        "article_index": 6,
+        "keyword": "Interactions entre décaissement REER/FERR et récupération de la Sécurité de la vieillesse (SV)",
+        "course": "negp",
+        "module": 10,
+        "title": "Comprendre Interactions entre décaissement REER/FERR et récupération de la Sécurité de la vieillesse (SV) : Guide Complet pour Investisseurs",
+        "context_words": 6965
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:49:29.834156",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 16,
+      "output_tokens": 0,
+      "total_tokens": 16,
+      "context": {
+        "article_index": 7,
+        "keyword": "Conversion des REER en FERR et retraits minimums",
+        "course": "negp",
+        "module": 10
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:50:32.386841",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11864,
+      "output_tokens": 3876,
+      "total_tokens": 15740,
+      "context": {
+        "article_index": 7,
+        "keyword": "Conversion des REER en FERR et retraits minimums",
+        "course": "negp",
+        "module": 10,
+        "title": "Comprendre Conversion des REER en FERR et retraits minimums : Guide Complet pour Investisseurs",
+        "context_words": 6998
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:50:34.166592",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 32,
+      "output_tokens": 0,
+      "total_tokens": 32,
+      "context": {
+        "article_index": 8,
+        "keyword": "Arbitrage entre RAP (RAP), CELIAPP (FHSA) et contributions REER pour l'achat d'une première maison",
+        "course": "negp",
+        "module": 10
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:51:49.568782",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11814,
+      "output_tokens": 4561,
+      "total_tokens": 16375,
+      "context": {
+        "article_index": 8,
+        "keyword": "Arbitrage entre RAP (RAP), CELIAPP (FHSA) et contributions REER pour l'achat d'une première maison",
+        "course": "negp",
+        "module": 10,
+        "title": "Comprendre Arbitrage entre RAP (RAP), CELIAPP (FHSA) et contributions REER pour l'achat d'une première maison : Guide Complet pour Investisseurs",
+        "context_words": 6964
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:51:51.459373",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 19,
+      "output_tokens": 0,
+      "total_tokens": 19,
+      "context": {
+        "article_index": 9,
+        "keyword": "Fractionnement du revenu de retraite et REER de conjoint",
+        "course": "negp",
+        "module": 10
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:52:54.336169",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11915,
+      "output_tokens": 4196,
+      "total_tokens": 16111,
+      "context": {
+        "article_index": 9,
+        "keyword": "Fractionnement du revenu de retraite et REER de conjoint",
+        "course": "negp",
+        "module": 10,
+        "title": "Comprendre Fractionnement du revenu de retraite et REER de conjoint : Guide Complet pour Investisseurs",
+        "context_words": 7059
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:52:56.053530",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 22,
+      "output_tokens": 0,
+      "total_tokens": 22,
+      "context": {
+        "article_index": 10,
+        "keyword": "Désignation de bénéficiaire et conséquences fiscales au décès",
+        "course": "negp",
+        "module": 10
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:54:28.115702",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10238,
+      "output_tokens": 6000,
+      "total_tokens": 16238,
+      "context": {
+        "article_index": 10,
+        "keyword": "Désignation de bénéficiaire et conséquences fiscales au décès",
+        "course": "negp",
+        "module": 10,
+        "title": "Comprendre Désignation de bénéficiaire et conséquences fiscales au décès : Guide Complet pour Investisseurs",
+        "context_words": 6023
+      }
+    }
+  ],
+  "total_calls": 20
+}

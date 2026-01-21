@@ -1,0 +1,44 @@
+Macaulay ne
+signifie pas grand-chose. La véritable valeur de la duration de Macaulay réside dans le fait qu’elle peut servir à
+calculer la duration modifiée, une mesure beaucoup plus utile de la volatilité du cours d’une obligation.
+DURATION MODIFIÉE
+La duration modifiée d’une obligation est une mesure du pourcentage de changement approximatif de cours d’une
+obligation pour une variation de rendement de 100 points de base.
+Si on connaît la duration de Macaulay d’une obligation, on peut utiliser l’équation 22.2 pour calculer sa duration
+modifiée à la date de paiement de l’intérêt.
+Équation 22.2 – Duration modifiée
+Duration de Macaulay
+Duration modifiée =
+(1+(y k))
+Où :
+y = le rendement
+k = le nombre de paiements d’intérêt par année
+© CSI
+
+--- Page 15 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 15
+EXEMPLE
+La duration modifiée d’une obligation à 10 ans ayant une duration de Macaulay de 7,99, portant intérêt à 5 %
+payable semestriellement et dont le rendement est aussi de 5 %, sera de 7,80.
+7,99
+(1+(0,05 2))
+7,99
+=
+(1+0,025)
+7,99
+=
+1,025
+= 7,80
+La duration modifiée peut servir à déterminer le pourcentage de changement approximatif de cours d’une
+obligation pour une variation de rendement donnée. Si on connaît la duration modifiée d’une obligation, on peut
+utiliser l’équation 22.3 pour calculer le pourcentage de changement approximatif de cours pour une variation de
+rendement donnée.
+Équation 22.3 – Pourcentage de changement approximatif de cours d’une obligation, pour une variation de
+rendement donnée
+Pourcentage de changement approximatif de cours = −Duration modifiée × ∆y × 100
+Où :
+∆y = la variation de rendement, exprimée en décimales
+Le signe négatif (–) devant la duration modifiée indique la relation inverse entre le cours et le rendement du titre.
+EXEMPLE
+Le rendement d’une obligation 5 % à 10 ans passe de 5 % à 4,5 %. Si la duration modifiée de l’obligation est de
+7,80, on peut établir que cette baisse de rendement se

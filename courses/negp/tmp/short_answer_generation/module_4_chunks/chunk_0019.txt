@@ -1,0 +1,88 @@
+issez 5 000, puis appuyez sur PV pour obtenir 5 000
+4. Saisissez 0, puis appuyez sur FV pour obtenir 0
+5. Appuyez sur COMP PMT pour obtenir −1 387,04866
+Ella doit donc effectuer un versement annuel de 1 387,05 $.
+Ella vous dit qu’une banque concurrente lui propose le même prêt de 5 000 $, assorti de versements annuels
+de 1 527 $ pendant la même période de cinq ans. Elle veut connaître le taux d’intérêt imputé par la banque
+concurrente. Vous pouvez calculer le taux comme suit :
+1. Saisissez 5, puis appuyez sur N pour obtenir 5
+2. Saisissez 5 000, puis appuyez sur PV pour obtenir 5 000
+3. Saisissez −1 527, puis appuyez sur PMT pour obtenir −1 527
+4. Saisissez 0, puis appuyez sur FV pour obtenir 0
+5. Appuyez sur COMP I/Y pour obtenir 15,99868315
+La banque concurrente demande donc un taux de 16 %.
+Ella décide de contracter le prêt proposé par votre banque. Après deux ans, elle décide d’éteindre le prêt. Quel
+montant devra-t-elle payer? Pour calculer le paiement final, vous devez calculer la valeur actualisée des trois
+versements restants, comme suit :
+1. Saisissez 3, puis appuyez sur N pour obtenir 3
+2. Saisissez 12, puis appuyez sur I/Y pour obtenir 12
+3. Saisissez −1 387,05, puis appuyez sur PMT pour obtenir −1 387,05
+4. Saisissez 0, puis appuyez sur FV pour obtenir 0
+5. Appuyez sur COMP PV pour obtenir 3 331,460061
+Ella devra donc verser 3 331,46 $ pour éteindre le prêt à la fin de la deuxième année.
+© CSI
+
+--- Page 39 ---
+CHAPITRE 4 ÉVALUER LA SITUATION FINANCIÈRE ACTUELLE DU CLIENT 4 • 39
+PRÊTS HYPOTHÉCAIRES
+Les calculs relatifs aux prêts hypothécaires comportent une variante par rapport aux calculs types de la valeur
+actualisée que nous avons effectués jusqu’à présent. Au Canada, les paiements hypothécaires sont habituellement
+effectués chaque mois, mais les taux sont composés une fois par semestre. Pour cette raison, le facteur d’intérêt
+doit être ajusté en conséquence. Dans l’exemple qui suit, nous poserons comme hypothèse que la fréquence de
+capitalisation est identique à la périodicité des paiements; dans l’exemple ultérieur, nous abandonnerons cette
+hypothèse.
+EXEMPLE
+Vos clients Ravi et Sabina sont mariés et désirent acheter une maison. Compte tenu de leur budget, ils peuvent
+se permettre des mensualités hypothécaires d’environ 2 000 $. Leur banque leur a proposé un prêt hypothécaire
+amorti sur 25 ans à un taux annuel de 8,5 %. Quel est le montant du prêt hypothécaire que Ravi et Sabina
+peuvent se permettre?
+Pour trouver la réponse, nous faisons abstraction de la capitalisation semestrielle et des paiements mensuels,
+et posons plutôt comme hypothèse que Ravi et Sabina effectueront un paiement annuel de 24 000 $ à la fin de
+chaque année. À partir de là, vous pouvez déterminer le prêt hypothécaire que la famille peut se permettre de la
+façon suivante :
+1. Saisissez 25, puis appuyez sur N pour obtenir 25
+2. Saisissez 8,5, puis appuyez sur I/Y pour obtenir 8,5
+3. Saisissez −24 000, puis appuyez sur PMT pour obtenir −24 000
+4. Saisissez 0, puis appuyez sur FV pour obtenir 0
+5. Appuyez sur COMP PV pour obtenir 245 621
+La famille est donc en mesure d’assumer un prêt hypothécaire de 245 000 $.
+Revoyons maintenant nos hypothèses. Pour calculer précisément le montant maximal du prêt hypothécaire que
+la famille peut se permettre, nous devons tenir compte de la capitalisation semestrielle des intérêts, ainsi que
+des paiements mensuels. Trouver le nombre de mois est facile; il suffit de multiplier le nombre d’années par 12.
+Cependant, trouver le taux d’intérêt à utiliser exige une analyse plus approfondie. Il faut alors utiliser la formule de
+calcul du facteur de l’intérêt hypothécaire, présentée à l’équation A.6.
+Équation A.6 – Facteur de l’intérêt hypothécaire
+Facteur de l'intérêt hypothécaire = (1+ i 2)212 -1
+Dans la formule ci-dessus, l’intérêt divisé par 2 (soit i 2) représente un taux semestriel. Si la fréquence de
+capitalisation était semestrielle, nous obtiendrions le facteur de l’intérêt hypothécaire exact en élevant (1 + i 2) à
+la puissance 2 et en soustrayant 1. L’élévation de (1 + i 2) à la puissance 2 12 (ou 0,166666667) et la soustraction
+de 1 transforme le facteur de l’intérêt hypothécaire en un facteur mensuel composé chaque semestre. Soulignons
+qu’arrondir à moins de quatre ou cinq décimales modifie sensiblement les résultats.
+© CSI
+
+--- Page 40 ---
+4 • 40 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 1
+EXEMPLE
+Dans l’exemple précédent, le facteur de l’intérêt hypothécaire se calcule de la manière suivante pour le taux
+hypothécaire annuel de 8,5 % :
+æ ç ç çè 1+ 0,0 2 850ö ÷ ÷ ÷÷ø 212 = 1,0425 (0.166666667) = 1,006961062
+Veuillez noter que 1,006961062 est calculé à l’aide de la calculatrice, comme suit :
+1. Saisissez 1,0425, puis appuyez sur 2ndF Yx pour obtenir 0,00
+2. Saisissez 0,166666667, puis appuyez sur = pour arriver à 1,006961062
+3. Appuyez sur − pour obtenir 1,006961062
+Le facteur de l’intérêt hypothécaire devient ainsi 1,006961062 − 1, ou 0,006961062.
+Il est également possible de calculer le facteur de l’intérêt hypothécaire en utilisant la fonction de conversion des
+taux d’intérêt de la calculatrice, comme suit :
+1. Saisissez 2 (x,y) 8,5, puis appuyez sur 2ndF EFF pour obtenir 8,680625
+2. Saisissez 12 (x,y) 8,680625, puis appuyez sur 2ndF APR pour obtenir 8,3532745
+3. Saisissez 8,3532745/12, puis appuyez sur = pour obtenir 0,6961062
+Vous pouvez utiliser la calculatrice financière pour calculer plus précisément le montant que Ravi et Sabina
+peuvent se permettre :
+1. Saisissez 300, puis appuyez sur N pour obtenir 300 (ou 12 mois × 25 ans)
+2. Saisissez 0,696106212, puis appuyez sur I/Y pour obtenir 0,696106212 (ou 0,006961062 × 100)
+3. Saisissez −2 000, puis appuyez sur PMT pour obtenir −2 000
+4. Saisissez 0, puis appuyez sur FV pour obtenir 0
+5. Appuyez sur COMP PV pour obtenir 251 457,3467
+Les clients peuvent donc se permettre un prêt hypothécaire légèrement supérieur à 250 000 $.
+LE SAVIEZ-VOUS?
+Lorsque vous utilisez une calculatrice financière, vous deve

@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre Miller demande à son conseiller d'expliquer la différence entre une déduction fiscale et un crédit d'impôt. Quelle affirmation distingue le mieux ces deux concepts?",
+      "options": {
+        "A": "Une déduction fiscale s'applique après le calcul de l'impôt pour réduire le montant dû, tandis qu'un crédit d'impôt réduit le revenu imposable avant le calcul de l'impôt.",
+        "B": "Une déduction fiscale offre un avantage identique à tous les contribuables, tandis qu'un crédit d'impôt offre un avantage proportionnel au taux marginal d'imposition.",
+        "C": "Une déduction fiscale réduit le revenu imposable avant le calcul de l'impôt, tandis qu'un crédit d'impôt réduit directement le montant d'impôt à payer après le calcul.",
+        "D": "Une déduction fiscale et un crédit d'impôt réduisent tous deux le revenu imposable, mais la déduction s'applique aux revenus d'emploi uniquement, tandis que le crédit s'applique à tous les revenus."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La différence fondamentale réside dans le moment d'application: la déduction fiscale réduit le revenu imposable avant que l'impôt ne soit calculé, tandis que le crédit d'impôt réduit directement le montant d'impôt après son calcul. Cette distinction est cruciale car une déduction de 1000$ n'a pas la même valeur pour tous les contribuables (elle vaut plus pour ceux ayant un taux marginal élevé), alors qu'un crédit de 1000$ réduit l'impôt du même montant pour tous. Par exemple, une déduction de 1000$ économise 500$ à un taux marginal de 50%, mais seulement 200$ à un taux de 20%, tandis qu'un crédit de 1000$ économise exactement 1000$ dans les deux cas.",
+      "concept_tested": "Distinction entre déduction fiscale et crédit d'impôt",
+      "difficulty_notes": "Cette distinction est souvent confondue car les deux mécanismes réduisent l'impôt, mais leur impact varie selon la tranche d'imposition du contribuable.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option inverse complètement les définitions de déduction et crédit, une confusion fréquente chez les candidats qui mémorisent mal l'ordre d'application de ces deux concepts."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option inverse la logique d'impact: les candidats peuvent croire que les déductions sont uniformes et les crédits proportionnels, alors que c'est précisément l'inverse."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option applique incorrectement une restriction de type de revenu et confond le mécanisme fondamental en affirmant que les deux réduisent le revenu imposable, négligeant que le crédit réduit l'impôt lui-même."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:18:44.281430",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:02.297283",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un client souhaite accumuler du patrimoine à l'abri de l'impôt pour sa retraite. Son conseiller lui recommande d'utiliser un CELI. Parmi les énoncés suivants concernant le CELI, lequel est CORRECT?",
+      "options": {
+        "A": "Les cotisations au CELI sont déductibles du revenu imposable et tous les revenus générés dans le compte sont libres d'impôt, mais les retraits sont imposables comme revenu ordinaire.",
+        "B": "Les cotisations au CELI ne sont pas déductibles du revenu imposable, mais tous les revenus générés dans le compte et tous les retraits sont entièrement libres d'impôt.",
+        "C": "Les cotisations au CELI ne sont pas déductibles du revenu imposable, mais les revenus générés dans le compte ne sont imposés qu'au moment du retrait à titre de gain en capital.",
+        "D": "Les cotisations au CELI sont déductibles du revenu imposable jusqu'à la limite annuelle, et les revenus générés dans le compte sont imposables uniquement au moment du retrait."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le CELI est un véhicule de placement où les cotisations sont versées en dollars après impôt (donc non déductibles), mais où tous les revenus de placement (intérêts, dividendes, gains en capital) s'accumulent à l'abri de l'impôt et où tous les retraits sont complètement libres d'impôt. Cela en fait une stratégie d'élimination de l'impôt, contrairement au REER qui est une stratégie de report d'impôt avec cotisations déductibles mais retraits imposables.",
+      "concept_tested": "Caractéristiques fiscales du CELI - stratégie d'élimination de l'impôt",
+      "difficulty_notes": "Le piège réside dans la confusion entre les avantages à l'entrée (pas de déduction) et les avantages à la sortie (pas d'imposition), contrairement au REER.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les caractéristiques du CELI avec celles du REER, où les cotisations sont déductibles et l'imposition est reportée au retrait."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que seule la première partie de l'avantage fiscal s'applique (cotisations non déductibles) et appliquer incorrectement les règles d'imposition des placements hors régime aux retraits."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les caractéristiques fiscales du CELI et du REER, créant un hybride confus qui mélange la déduction à l'entrée du REER avec l'imposition à la sortie."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:18:42.745181",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:02.297283",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Ruth Miller, dont le revenu est significativement plus élevé que celui de son conjoint Pierre, cherche à réduire la facture fiscale globale de leur ménage. Quelle stratégie de planification fiscale son conseiller devrait-il lui suggérer?",
+      "options": {
+        "A": "Fractionner le revenu de retraite avec Pierre ou utiliser un prêt à taux prescrit pour transférer du revenu vers le conjoint ayant un revenu plus faible.",
+        "B": "Utiliser un compte d'épargne libre d'impôt (CELI) au nom de Ruth pour générer des revenus de placement à l'abri de l'impôt pour le ménage.",
+        "C": "Transférer directement des revenus d'intérêts et de dividendes de Ruth à Pierre pour profiter de son taux d'imposition marginal plus faible.",
+        "D": "Cotiser le maximum permis au REER de Ruth pour reporter l'impôt et maximiser les déductions fiscales disponibles au taux marginal le plus élevé."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le fractionnement du revenu de retraite permet de transférer jusqu'à 50% du revenu de pension admissible au conjoint à faible revenu. Le prêt à taux prescrit permet de transférer des actifs générateurs de revenus au conjoint sans déclencher les règles d'attribution, à condition que l'intérêt au taux prescrit soit payé annuellement. Ces stratégies exploitent la progressivité du système fiscal canadien: en répartissant le revenu entre deux contribuables plutôt qu'un seul, le ménage paie moins d'impôt total puisque davantage de revenu est imposé aux tranches inférieures.",
+      "concept_tested": "Stratégie de réduction de l'impôt par fractionnement du revenu",
+      "difficulty_notes": "La difficulté réside dans l'identification de la bonne stratégie parmi les trois types (élimination, réduction, report) et la compréhension du mécanisme de fractionnement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les cotisations REER sont effectivement une stratégie fiscale valide, mais elles ne fractionnent pas le revenu entre conjoints et ne profitent pas de la progressivité des taux pour réduire l'impôt total du ménage."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette stratégie semble logique pour fractionner le revenu, mais les règles d'attribution fiscale empêchent les transferts directs de revenu de placement entre conjoints sans mécanisme approprié comme le prêt à taux prescrit."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le CELI est un excellent outil de planification fiscale, mais il ne permet pas de fractionner le revenu avec le conjoint à faible revenu et ne réduit pas l'impôt déjà payé sur le revenu élevé de Ruth."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:18:45.277122",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:02.297283",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Parmi les affirmations suivantes concernant les stratégies de planification fiscale au Canada, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les cotisations à un CELI sont déductibles du revenu imposable du contribuable.",
+        "B": "Les retraits d'un REER après 71 ans sont entièrement exempts d'impôt.",
+        "C": "Le revenu de placement dans un REEE est imposé à l'ouverture du compte.",
+        "D": "Les droits de cotisation inutilisés au REER expirent après 5 ans."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les cotisations à un CELI ne sont jamais déductibles du revenu imposable, contrairement aux cotisations REER. Le CELI offre plutôt l'avantage d'une croissance libre d'impôt et de retraits non imposables. Les cotisations sont faites avec des dollars après impôt, ce qui constitue la principale différence avec le REER où les cotisations réduisent le revenu imposable de l'année.",
+      "concept_tested": "Distinction entre les caractéristiques fiscales du CELI et du REER",
+      "difficulty_notes": "Cette question teste la confusion fréquente entre le traitement fiscal des cotisations REER (déductibles) et CELI (non déductibles). Le format 'trouver l'incorrect' nécessite d'évaluer chaque affirmation.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les règles du CELI (retraits non imposables) avec celles du REER, ou croire qu'après l'âge de conversion obligatoire en FERR, les règles fiscales changent."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre avec d'autres délais de prescription fiscale ou croire qu'il existe une limite temporelle aux droits de cotisation accumulés, alors qu'ils sont reportables indéfiniment."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait mal comprendre le moment d'imposition dans les régimes enregistrés, confondant le traitement fiscal à l'entrée versus à la sortie, alors que c'est au retrait que l'imposition s'applique."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:19:02.250358",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:02.297283",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T12:19:02.297283",
+  "normalization_stats": {
+    "length_balanced": 4,
+    "distribution_balanced": false
+  }
+}

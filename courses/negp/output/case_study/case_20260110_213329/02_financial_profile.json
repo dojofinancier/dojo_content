@@ -1,0 +1,473 @@
+{
+  "case_id": "negp_cas_20260110_213403",
+  "generated_at": "2026-01-10T21:35:03.516921",
+  "model": "claude-sonnet-4-20250514",
+  "model_short": "Sonnet 4",
+  "persona_file": "C:\\Users\\User\\Desktop\\DF_Pro_Content\\courses\\negp\\output\\case_study\\case_20260110_213329\\01_persona.json",
+  "chapters": [
+    4,
+    5,
+    6
+  ],
+  "financial_profile": {
+    "investment_policy_statement": {
+      "return_requirements": {
+        "minimum": 0.04,
+        "maximum": 0.08,
+        "target": 0.06,
+        "rationale": "Besoin de 6% de rendement réel pour atteindre l'objectif de 100 000$ de revenus annuels à la retraite tout en préservant le capital"
+      },
+      "risk_profile": {
+        "max_annual_loss_tolerance": 0.15,
+        "risk_tolerance_description": "Modérément conservatrice avec tolérance limitée aux pertes importantes",
+        "time_to_recover_tolerance": "Maximum 2-3 ans pour récupérer les pertes"
+      },
+      "investment_horizons": [
+        {
+          "objective": "Retraite de Marie-Claude",
+          "horizon_years": 4,
+          "priority": "Élevée"
+        },
+        {
+          "objective": "Retraite de François",
+          "horizon_years": 7,
+          "priority": "Élevée"
+        },
+        {
+          "objective": "Achat du chalet",
+          "horizon_years": 6,
+          "priority": "Moyenne"
+        }
+      ],
+      "liquidity_needs": {
+        "emergency_fund_months": 6,
+        "upcoming_major_expenses": [
+          {
+            "description": "Aide à Samuel pour mise de fonds",
+            "amount": 50000,
+            "timeline": "6-9 mois"
+          },
+          {
+            "description": "Remboursement hypothèque résidence",
+            "amount": 125000,
+            "timeline": "3 ans"
+          }
+        ]
+      },
+      "tax_situation": {
+        "marginal_rate_employment": 0.4837,
+        "marginal_rate_interest": 0.4837,
+        "marginal_rate_dividends_canadian": 0.3532,
+        "marginal_rate_dividends_foreign": 0.4837,
+        "marginal_rate_capital_gains": 0.2419
+      }
+    },
+    "portfolio": {
+      "total_investable_assets": 1475000,
+      "accounts": [
+        {
+          "type": "REER",
+          "owner": "Marie-Claude",
+          "balance": 425000,
+          "contribution_room": 18500,
+          "holdings": [
+            {
+              "name": "Fonds équilibré conservateur Desjardins",
+              "category": "Fonds équilibré",
+              "value": 180000,
+              "percentage": 0.4235
+            },
+            {
+              "name": "Fonds obligations canadiennes Stabilité",
+              "category": "Revenu fixe",
+              "value": 127500,
+              "percentage": 0.3
+            },
+            {
+              "name": "Fonds actions canadiennes Dividendes Plus",
+              "category": "Actions canadiennes",
+              "value": 85000,
+              "percentage": 0.2
+            },
+            {
+              "name": "Fonds actions américaines Croissance",
+              "category": "Actions américaines",
+              "value": 32500,
+              "percentage": 0.0765
+            }
+          ]
+        },
+        {
+          "type": "REER",
+          "owner": "François",
+          "balance": 285000,
+          "contribution_room": 12800,
+          "holdings": [
+            {
+              "name": "FNB obligations gouvernementales (XGB)",
+              "category": "Revenu fixe",
+              "value": 142500,
+              "percentage": 0.5
+            },
+            {
+              "name": "FNB actions canadiennes (VTI)",
+              "category": "Actions canadiennes",
+              "value": 85500,
+              "percentage": 0.3
+            },
+            {
+              "name": "Parts privilégiées Desjardins",
+              "category": "Actions privilégiées",
+              "value": 57000,
+              "percentage": 0.2
+            }
+          ]
+        },
+        {
+          "type": "CELI",
+          "owner": "Marie-Claude",
+          "balance": 95000,
+          "contribution_room": 6500,
+          "holdings": [
+            {
+              "name": "FNB marché total canadien (VTI)",
+              "category": "Actions canadiennes",
+              "value": 47500,
+              "percentage": 0.5
+            },
+            {
+              "name": "FNB obligations à court terme (VSB)",
+              "category": "Revenu fixe",
+              "value": 28500,
+              "percentage": 0.3
+            },
+            {
+              "name": "Certificat de placement garanti 18 mois",
+              "category": "CPG",
+              "value": 19000,
+              "percentage": 0.2
+            }
+          ]
+        },
+        {
+          "type": "CELI",
+          "owner": "François",
+          "balance": 88500,
+          "contribution_room": 6500,
+          "holdings": [
+            {
+              "name": "FNB actions internationales (VTI)",
+              "category": "Actions internationales",
+              "value": 44250,
+              "percentage": 0.5
+            },
+            {
+              "name": "Compte épargne à intérêt élevé",
+              "category": "Liquidités",
+              "value": 26550,
+              "percentage": 0.3
+            },
+            {
+              "name": "FNB obligations provinciales (VPB)",
+              "category": "Revenu fixe",
+              "value": 17700,
+              "percentage": 0.2
+            }
+          ]
+        },
+        {
+          "type": "Non enregistré",
+          "owner": "Conjoint",
+          "balance": 396500,
+          "contribution_room": 0,
+          "holdings": [
+            {
+              "name": "Héritage - Compte épargne temporaire",
+              "category": "Liquidités",
+              "value": 185000,
+              "percentage": 0.4664
+            },
+            {
+              "name": "Fonds actions canadiennes Croissance",
+              "category": "Actions canadiennes",
+              "value": 95000,
+              "percentage": 0.2396
+            },
+            {
+              "name": "FNB obligations corporatives (XCB)",
+              "category": "Revenu fixe",
+              "value": 75000,
+              "percentage": 0.1891
+            },
+            {
+              "name": "Actions individuelles (Shopify, Banque Nationale)",
+              "category": "Actions canadiennes",
+              "value": 41500,
+              "percentage": 0.1047
+            }
+          ]
+        },
+        {
+          "type": "REEE",
+          "owner": "Famille",
+          "balance": 185000,
+          "contribution_room": 0,
+          "holdings": [
+            {
+              "name": "Fonds équilibré croissance",
+              "category": "Fonds équilibré",
+              "value": 111000,
+              "percentage": 0.6
+            },
+            {
+              "name": "FNB obligations canadiennes",
+              "category": "Revenu fixe",
+              "value": 55500,
+              "percentage": 0.3
+            },
+            {
+              "name": "Compte épargne études",
+              "category": "Liquidités",
+              "value": 18500,
+              "percentage": 0.1
+            }
+          ]
+        }
+      ],
+      "strategic_allocation": {
+        "cash": 0.08,
+        "fixed_income": 0.37,
+        "canadian_equity": 0.32,
+        "us_equity": 0.12,
+        "international_equity": 0.08,
+        "alternatives": 0.03
+      },
+      "tactical_allocation": {
+        "cash": 0.16,
+        "fixed_income": 0.35,
+        "canadian_equity": 0.3,
+        "us_equity": 0.1,
+        "international_equity": 0.06,
+        "alternatives": 0.03
+      }
+    },
+    "fund_performance_data": [
+      {
+        "fund_name": "Fonds équilibré conservateur Desjardins",
+        "benchmark": "Indice mixte 30/70",
+        "return_1y": 0.0425,
+        "return_3y": 0.0578,
+        "return_5y": 0.0692,
+        "std_dev_3y": 0.0845,
+        "beta_3y": 0.72,
+        "r_squared": 0.89
+      },
+      {
+        "fund_name": "Fonds actions canadiennes Dividendes Plus",
+        "benchmark": "S&P/TSX Capped Composite",
+        "return_1y": 0.0156,
+        "return_3y": 0.0834,
+        "return_5y": 0.0756,
+        "std_dev_3y": 0.1456,
+        "beta_3y": 0.95,
+        "r_squared": 0.92
+      },
+      {
+        "fund_name": "FNB actions américaines Croissance",
+        "benchmark": "S&P 500 (CAD)",
+        "return_1y": 0.1234,
+        "return_3y": 0.0987,
+        "return_5y": 0.1156,
+        "std_dev_3y": 0.1834,
+        "beta_3y": 1.08,
+        "r_squared": 0.96
+      },
+      {
+        "fund_name": "FNB obligations gouvernementales (XGB)",
+        "benchmark": "FTSE Canada Universe Bond",
+        "return_1y": -0.0234,
+        "return_3y": 0.0145,
+        "return_5y": 0.0298,
+        "std_dev_3y": 0.0456,
+        "beta_3y": 0.15,
+        "r_squared": 0.78
+      }
+    ],
+    "contribution_history": [
+      {
+        "date": "2024-01-01",
+        "portfolio_value_before": 1290000,
+        "contribution": 185000,
+        "portfolio_value_after": 1475000
+      },
+      {
+        "date": "2023-12-31",
+        "portfolio_value_before": 1275000,
+        "contribution": 31500,
+        "portfolio_value_after": 1290000
+      },
+      {
+        "date": "2023-01-01",
+        "portfolio_value_before": 1185000,
+        "contribution": 28500,
+        "portfolio_value_after": 1275000
+      }
+    ],
+    "other_assets": {
+      "real_estate": [
+        {
+          "description": "Résidence familiale à Brossard",
+          "value": 750000,
+          "mortgage_balance": 125000,
+          "ownership": "Copropriété"
+        }
+      ],
+      "business_interests": [
+        {
+          "name": "Parts privilégiées Caisse Desjardins (employeur)",
+          "ownership_percentage": 0,
+          "estimated_value": 57000,
+          "type": "Parts sociales"
+        }
+      ],
+      "other": [
+        {
+          "description": "Véhicules (2 automobiles)",
+          "value": 45000
+        },
+        {
+          "description": "Biens personnels et meubles",
+          "value": 35000
+        }
+      ]
+    },
+    "liabilities": [
+      {
+        "type": "Hypothèque résidence principale",
+        "balance": 125000,
+        "interest_rate": 0.0565,
+        "payment": 2850,
+        "remaining_term": "3 ans 8 mois"
+      },
+      {
+        "type": "Marge de crédit personnelle",
+        "balance": 12000,
+        "interest_rate": 0.0745,
+        "payment": 350,
+        "remaining_term": "Variable"
+      },
+      {
+        "type": "Cartes de crédit",
+        "balance": 3500,
+        "interest_rate": 0.1995,
+        "payment": 150,
+        "remaining_term": "Renouvelable"
+      }
+    ],
+    "net_worth_summary": {
+      "total_assets": 2365000,
+      "total_liabilities": 140500,
+      "net_worth": 2224500
+    },
+    "advisor_recommendations": [
+      {
+        "topic": "Optimisation de l'héritage de 185 000$",
+        "recommendation": "Répartir l'héritage entre le remboursement partiel de l'hypothèque (50 000$), maximisation des REER (60 000$) et fonds d'urgence bonifié (75 000$)",
+        "rationale": "Cette stratégie optimise la réduction des intérêts non déductibles, maximise les avantages fiscaux des REER et maintient la liquidité nécessaire pour l'aide à Samuel",
+        "related_chapters": [
+          4,
+          5
+        ],
+        "priority": "Élevée"
+      },
+      {
+        "topic": "Restructuration de la répartition d'actifs",
+        "recommendation": "Rééquilibrer le portefeuille pour réduire la surpondération en liquidités (actuellement 16% vs cible 8%) et augmenter l'exposition aux actions internationales",
+        "rationale": "Le portefeuille est trop défensif pour l'horizon de placement et les objectifs de croissance nécessaires à la retraite",
+        "related_chapters": [
+          4
+        ],
+        "priority": "Moyenne"
+      },
+      {
+        "topic": "Stratégie hypothécaire optimisée",
+        "recommendation": "Maintenir les paiements accélérés actuels et utiliser une partie de l'héritage pour réduire le solde, libérant ainsi 2 850$/mois pour l'épargne-retraite d'ici 2027",
+        "rationale": "L'élimination de la dette hypothécaire avant la retraite améliore les flux de trésorerie et réduit le risque financier",
+        "related_chapters": [
+          4,
+          5
+        ],
+        "priority": "Élevée"
+      },
+      {
+        "topic": "Planification de l'aide à Samuel via RAP",
+        "recommendation": "Utiliser le RAP de Marie-Claude (35 000$) combiné à un don de 15 000$ du compte non enregistré pour la mise de fonds de Samuel",
+        "rationale": "Cette approche minimise l'impact fiscal tout en aidant Samuel, et le remboursement du RAP s'étalera sur la période pré-retraite de Marie-Claude",
+        "related_chapters": [
+          5,
+          6
+        ],
+        "priority": "Moyenne"
+      }
+    ],
+    "client_discussion_points": [
+      {
+        "topic": "Dilemme remboursement hypothécaire vs REER",
+        "client_question": "Avec l'héritage reçu, vaut-il mieux rembourser entièrement notre hypothèque ou maximiser nos contributions REER? Quel est l'impact fiscal de chaque option?",
+        "related_chapters": [
+          4,
+          5
+        ]
+      },
+      {
+        "topic": "Impact du RAP sur la planification familiale",
+        "client_question": "Si nous aidons Samuel avec le RAP, comment cela affecte-t-il notre planification de retraite? Y a-t-il des implications successorales à considérer?",
+        "related_chapters": [
+          5,
+          6
+        ]
+      },
+      {
+        "topic": "Optimisation des flux de trésorerie pré-retraite",
+        "client_question": "François souhaite réduire ses revenus de consultation dès 2025. Comment planifier cette transition tout en maintenant notre épargne-retraite?",
+        "related_chapters": [
+          4
+        ]
+      }
+    ],
+    "calculation_data": {
+      "description": "Données supplémentaires pour calculs MCQ",
+      "risk_free_rate": 0.045,
+      "market_return": 0.085,
+      "specific_fund_data": {
+        "equity_risk_premium": 0.04,
+        "bond_duration": 6.2,
+        "correlation_can_us": 0.78,
+        "mortgage_remaining_payments": 44
+      }
+    }
+  },
+  "validation": {
+    "passed": false,
+    "issues": [
+      "Account 'REER' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'REER' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'CELI' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'CELI' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'Non enregistré' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'REEE' holdings percentages sum to 1.0%, should be ~100%"
+    ]
+  },
+  "cost": {
+    "model": "claude-sonnet-4-20250514",
+    "input": "$0.0329",
+    "output": "$0.0645",
+    "embeddings": "$0.0000",
+    "total": "$0.0974"
+  },
+  "usage": {
+    "input_tokens": 10960,
+    "output_tokens": 4301,
+    "embedding_tokens": 0
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "question": "Dans le cadre des obligations de connaissance du client (KYC) et de convenance, un conseiller doit recueillir des renseignements suffisants pour comprendre la situation financi\u00e8re et les objectifs du client et recommander une strat\u00e9gie appropri\u00e9e. Un client mari\u00e9 demande une mise \u00e0 jour de son profil de risque et insiste pour que l\u2019analyse se limite \u00e0 son compte non enregistr\u00e9 \u00ab parce que c\u2019est mon compte \u00bb. Il refuse toutefois de discuter du budget familial, des dettes communes et des objectifs du conjoint. Quelle est la meilleure fa\u00e7on de proc\u00e9der pour respecter une d\u00e9marche int\u00e9gr\u00e9e de gestion du risque personnel, tout en tenant compte des limites de consentement et de confidentialit\u00e9?",
+      "options": {
+        "A": "Accepter de limiter l\u2019analyse au compte non enregistr\u00e9 et recommander une allocation prudente; les informations sur le conjoint ne sont pas n\u00e9cessaires si le compte est au seul nom du client",
+        "B": "Expliquer quelles informations du m\u00e9nage sont pertinentes \u00e0 la gestion du risque (p. ex., dettes et obligations communes, personnes \u00e0 charge, r\u00e9gimes de retraite, assurances), demander le consentement pour les recueillir; si le client refuse, documenter le refus, expliquer les limites sur la qualit\u00e9 du conseil et restreindre la port\u00e9e du mandat/les recommandations \u00e0 ce qui peut \u00eatre jug\u00e9 convenable avec l\u2019information disponible",
+        "C": "Demander directement au conjoint de fournir sa situation financi\u00e8re compl\u00e8te afin de compl\u00e9ter le dossier KYC, m\u00eame sans consentement explicite du client, puisque le plan doit \u00eatre \u00e9tabli au niveau du m\u00e9nage",
+        "D": "Suspendre toute recommandation et ex\u00e9cuter uniquement des ordres sans conseil (execution-only), car le refus de partager des informations familiales rend automatiquement toute op\u00e9ration non conforme"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Une d\u00e9marche int\u00e9gr\u00e9e de gestion du risque personnel vise \u00e0 \u00e9valuer les expositions et besoins r\u00e9els du client dans son contexte (souvent celui du m\u00e9nage) afin d\u2019\u00e9viter des recommandations \u00ab techniquement \u00bb raisonnables sur un compte, mais inadapt\u00e9es une fois consid\u00e9r\u00e9es les dettes communes, les personnes \u00e0 charge, les revenus (capital humain) et les engagements. Sur le plan de la conformit\u00e9 (KYC/convenance), le conseiller doit obtenir l\u2019information pertinente pour formuler une recommandation appropri\u00e9e. Si le client refuse de fournir des renseignements cl\u00e9s, la bonne pratique consiste \u00e0 (1) expliquer pourquoi ces informations sont n\u00e9cessaires, (2) demander le consentement pour les recueillir, (3) documenter le refus et ses cons\u00e9quences, puis (4) limiter la port\u00e9e du mandat et des recommandations \u00e0 ce qui peut \u00eatre raisonnablement \u00e9valu\u00e9 comme convenable avec l\u2019information disponible (ou s\u2019abstenir de recommander certains produits/strat\u00e9gies si l\u2019incertitude est trop grande).\n\nPourquoi A est incorrecte : limiter l\u2019analyse au seul compte non enregistr\u00e9 peut mener \u00e0 une \u00e9valuation biais\u00e9e du risque (par exemple, ignorer une dette hypoth\u00e9caire conjointe ou une d\u00e9pendance au revenu du client). Une allocation \u00ab prudente \u00bb ne corrige pas le probl\u00e8me de fond : l\u2019absence d\u2019informations pertinentes peut rendre la recommandation incompl\u00e8te ou inadapt\u00e9e, m\u00eame si elle para\u00eet conservatrice.\n\nPourquoi D est incorrecte : le refus d\u2019information ne force pas automatiquement un passage \u00e0 l\u2019ex\u00e9cution seulement. De plus, \u00ab execution-only \u00bb n\u2019est pas une solution de contournement si le conseiller est engag\u00e9 dans une relation de conseil. La r\u00e9ponse attendue est d\u2019abord de clarifier la port\u00e9e, obtenir/chercher le consentement, documenter, puis ajuster les recommandations \u00e0 ce qui est d\u00e9fendable avec les donn\u00e9es disponibles.\n\nPourquoi C est incorrecte : contacter le conjoint et recueillir sa situation financi\u00e8re sans consentement explicite soul\u00e8ve un probl\u00e8me de confidentialit\u00e9 et de consentement. M\u00eame si l\u2019analyse au niveau du m\u00e9nage est souvent pertinente, elle doit \u00eatre faite de fa\u00e7on appropri\u00e9e (consentement, informations pertinentes, limites claires), et non en contournant le client.",
+      "regeneration_metadata": {
+        "original_question_id": "q_0003",
+        "rejection_reason": "ai_validation_failed",
+        "regeneration_timestamp": "2026-01-06T06:10:41.720523",
+        "retry_count": 1,
+        "original_scores": {
+          "content_alignment": 0.72,
+          "difficulty_calibration": 0.62,
+          "cognitive_skill": 0.65,
+          "distractor_quality": 0.68,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.78,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.86,
+          "clarity": 0.8,
+          "overall": 0.73,
+          "_token_usage": {
+            "prompt_tokens": 2076,
+            "completion_tokens": 1440,
+            "total_tokens": 3516
+          }
+        },
+        "token_usage": {
+          "prompt_tokens": 3630,
+          "completion_tokens": 855,
+          "total_tokens": 4485
+        }
+      },
+      "question_id": "q_0003",
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "1) Alignement avec le contenu/programme: Tr\u00e8s bon. La question cible clairement les obligations KYC et de convenance, ainsi que les enjeux de consentement/confidentialit\u00e9, th\u00e8mes centraux des examens de conformit\u00e9 au Canada. La terminologie est appropri\u00e9e (KYC, convenance, consentement, documentation). Le fran\u00e7ais est correct et professionnel.\n\n2) Calibration de la difficult\u00e9: Niveau examen. Le candidat doit arbitrer entre (i) collecte d\u2019information pertinente, (ii) limites de consentement, (iii) documentation et (iv) ajustement de la port\u00e9e du mandat/recommandations. Ce n\u2019est pas du rep\u00e9rage de mot-cl\u00e9; la r\u00e9ponse exige un raisonnement en plusieurs \u00e9tapes. Faisable en 60\u201390 secondes.\n\n3) Comp\u00e9tences cognitives: Bonne \u00e9valuation de l\u2019application et du jugement professionnel (analyse de situation, conformit\u00e9, gestion du risque au niveau du m\u00e9nage vs limites de confidentialit\u00e9). La bonne r\u00e9ponse est difficile \u00e0 deviner sans comprendre la logique KYC/convenance et la gestion du refus d\u2019information.\n\n4) Qualit\u00e9 des distracteurs: Globalement bons et plausibles. A refl\u00e8te une erreur fr\u00e9quente (se limiter au compte au nom du client et \u00ab compenser \u00bb par prudence). C teste bien la fronti\u00e8re confidentialit\u00e9/consentement. D introduit une option souvent mal comprise (execution-only) et l\u2019id\u00e9e erron\u00e9e que le refus rend toute op\u00e9ration automatiquement non conforme. L\u00e9ger b\u00e9mol: D est formul\u00e9e de mani\u00e8re assez absolue (\u00ab automatiquement \u00bb), ce qui la rend plus facile \u00e0 \u00e9liminer.\n\n5) Pr\u00e9cision num\u00e9rique/computationnelle: Sans objet ici (pas de calcul), mais aucun probl\u00e8me de chiffres, d\u2019unit\u00e9s ou d\u2019hypoth\u00e8ses cach\u00e9es. Score maximal justifi\u00e9.\n\n6) R\u00e9alisme du sc\u00e9nario: Tr\u00e8s r\u00e9aliste (client mari\u00e9, compte non enregistr\u00e9, refus de partager des informations du m\u00e9nage). Refl\u00e8te bien les contraintes r\u00e9elles de consentement et de collecte d\u2019information.\n\n7) Anti-mod\u00e8les: Aucun motif de rejet automatique d\u00e9tect\u00e9. La bonne r\u00e9ponse n\u2019est pas uniquement identifiable par la longueur (m\u00eame si B est la plus d\u00e9taill\u00e9e, ce n\u2019est pas \u00ab syst\u00e9matique \u00bb au niveau d\u2019un seul item et les autres options restent cr\u00e9dibles). Pas de r\u00e9f\u00e9rence interdite au texte source. Pas de doublons de r\u00e9ponses.\n\n8) Qualit\u00e9 de l\u2019explication: Excellente. Elle justifie la bonne r\u00e9ponse et explique clairement pourquoi chaque distracteur est incorrect, sans circularit\u00e9 ni appel \u00e0 l\u2019autorit\u00e9. Elle met aussi l\u2019accent sur la documentation et la limitation de la port\u00e9e, ce qui est p\u00e9dagogique.\n\n9) Clart\u00e9 et lisibilit\u00e9: Bonne clart\u00e9. La question est longue mais structur\u00e9e et compr\u00e9hensible. Les options sont bien r\u00e9dig\u00e9es. Aucun \u00e9l\u00e9ment interdit (pas de mention \u00ab selon le texte \u00bb).",
+        "scores": {
+          "content_alignment": 0.88,
+          "difficulty_calibration": 0.82,
+          "cognitive_skill": 0.84,
+          "distractor_quality": 0.78,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.86,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.9,
+          "clarity": 0.83,
+          "overall": 0.85,
+          "_token_usage": {
+            "prompt_tokens": 2512,
+            "completion_tokens": 934,
+            "total_tokens": 3446
+          }
+        },
+        "timestamp": "2026-01-06T06:12:18.638711"
+      }
+    }
+  ],
+  "total": 1,
+  "export_timestamp": "2026-01-06T06:13:13.382105"
+}

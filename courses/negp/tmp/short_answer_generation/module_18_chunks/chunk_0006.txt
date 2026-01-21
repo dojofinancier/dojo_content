@@ -1,0 +1,90 @@
+archés des capitaux, où le calcul infinitésimal, l’algèbre et les
+statistiques servent à proposer des solutions de placement.
+Markowitz a fait deux contributions importantes au domaine de la finance quantitative. D’abord, à
+partir de concepts statistiques simples, il a conçu une définition mathématique du risque inhérent au
+portefeuille (risque du portefeuille). Ensuite, d’après cette définition et l’information utile qu’il en a tirée,
+il a créé une méthode permettant de déterminer les portefeuilles qui présentent le meilleur compromis
+risque-rendement.
+L’autre percée importante dans l’histoire de la théorie moderne du portefeuille s’est produite quand
+William Sharpe a inventé le modèle d’évaluation des actifs financiers (MEDAF).** Sharpe a soutenu
+que le rendement espéré de tout titre ou portefeuille-titres était lié de manière linéaire au risque de
+ce titre ou portefeuille relativement au risque inhérent à un portefeuille de marché. Un portefeuille de
+marché est un portefeuille regroupant tous les titres existant sur le marché, chacun pondéré dans la
+proportion qu’il représente dans la capitalisation boursière totale du marché.
+La théorie de Sharpe sert à déterminer le rendement espéré d’un titre ou portefeuille compte tenu des
+deux facteurs suivants :
+• le rendement espéré d’un substitut du portefeuille de marché;
+• la relation entre le rendement espéré du titre et le rendement espéré du portefeuille de marché
+(appelé « bêta »).
+Les hypothèses quelque peu irréalistes sur lesquelles le MEDAF repose ont poussé nombre de chercheurs à
+réfuter les conclusions lourdes de conséquences auxquelles Sharpe arrive. Cette controverse a donné lieu à
+de nouveaux travaux de recherche sur ce qu’on connaît aujourd’hui sous le nom d’évaluation des actifs. Les
+théories les mieux reçues parmi ces travaux sont les modèles multifactoriels qui lient le rendement d’un
+actif à une série de variables ou de facteurs. Dans certains cas, les facteurs sont des variables bien connues,
+comme le rendement d’un indice boursier, ou dans le cas d’une action, le ratio cours-valeur comptable.
+* MARKOWITZ, Harry. « Portfolio Selection », The Journal of Finance, vol. 7, no 1 (mars 1952), p. 77 à 91.
+** SHARPE, William F. « Capital Asset Prices – A Theory of Market Equilibrium under Conditions of Risk », The Journal of Finance,
+vol. 19, no 3 (1964), p. 425 à 42.
+MATHÉMATIQUES FINANCIÈRES
+Même une connaissance de base de la théorie du portefeuille exige de savoir calculer le rendement et le risque d’un
+portefeuille à partir du rendement et du risque des titres composant le portefeuille. Ces importants calculs ont été
+établis au départ par Markowitz2.
+RENDEMENT ESPÉRÉ DU PORTEFEUILLE
+Le rendement espéré d’un portefeuille équivaut à la moyenne pondérée des rendements espérés de chacun des titres
+qui le composent. La proportion du rendement espéré d’un titre dans le portefeuille représente la proportion de la
+valeur marchande du titre par rapport à la valeur marchande du portefeuille.
+2 MARKOWITZ, Harry. « Portfolio Selection », The Journal of Finance, vol. 7, no 1 (mars 1952), 1952 mars p. 77 à 91.
+© CSI
+
+--- Page 11 ---
+CHAPITRE 18 GESTION DE PLACEMENTS 18 • 11
+Le rendement espéré d’un portefeuille se calcule à l’aide de l’équation 18.1.
+Équation 18.1 – Rendement espéré du portefeuille
+n
+E(R ) = åw ´E(R)
+p i i
+i=1
+Où :
+E(R ) = le rendement espéré du portefeuille
+p
+w = la part de la valeur du marché du portefeuille affectée au titre i
+i
+E(R) = le rendement espéré du titre i
+i
+n = le nombre de titres en portefeuille
+EXEMPLE
+Imaginons qu’un investisseur ne puisse acheter que des titres appartenant aux deux grandes catégories
+suivantes : les obligations (O) et les actions (A). Le rendement espéré est de 5 % pour les obligations et de 10 %
+pour les actions. Si l’actif d’un portefeuille se compose de 40 % d’obligations et de 60 % d’actions, le rendement
+espéré du portefeuille sera de 8 %, calculé comme suit :
+E(R p ) = ëê éw O ´E(R O ) ûú ù + é êë w A ´E(R A )ù úû
+= (0,40´5%)+(0,60´10%)
+= 2%+6%
+= 8%
+Le rendement espéré d’un portefeuille dépend uniquement du rendement espéré de chaque titre qu’il contient
+et de la pondération relative de chaque titre en portefeuille. Par conséquent, si on ajoute au portefeuille un titre
+dont le rendement espéré est relativement élevé (tout en maintenant la pondération relative des autres titres en
+portefeuille), le rendement espéré du portefeuille augmentera. En revanche, si on ajoute au portefeuille un titre
+dont le rendement espéré est relativement faible, le rendement espéré du portefeuille diminuera.
+EXEMPLE
+Le rendement espéré des actifs immobiliers (I) est de 12 %. Supposons qu’on revoit la répartition du portefeuille
+composé à 40 % d’obligations et à 60 % d’actions pour y inclure 20 % d’actifs immobiliers, en conservant les
+mêmes proportions entre les obligations et les actions (40-60) sur les 80 % qui leur sont maintenant dévolus.
+Cette composition aboutit donc à 32 % d’obligations et 48 % d’actions. Le rendement espéré du portefeuille est
+maintenant de 8,8 %, calculé comme suit :
+E(R p ) = ê é ë w O ´E(R O ) ú ù û + êë éw A ´E(R A ) úû ù + êë éw I ´E(R 1 )ù úû
+= (0,32´5%)+(0,48´10%)+(0,20´12%)
+= 1,6%+4,8%+2,4%
+= 8,8%
+Ce rendement dépasse le rendement espéré du portefeuille initial sans actifs immobiliers, parce que le rendement
+espéré des actifs immobiliers dépasse celui des autres actifs qui se trouvaient déjà dans le portefeuille.
+© CSI
+
+--- Page 12 ---
+18 • 12 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+Ce qu’il importe de noter au sujet du rendement espéré d’un portefeuille, c’est qu’il dépend entièrement du
+rendement espéré et de la pondération de chaque catégorie d’actifs qu’il contient.
+RISQUE DU PORTEFEUILLE
+Le risque est une notion plus difficile à définir que le rendement, en partie parce que les investisseurs ne le
+perçoivent pas tous de la même manière. Aux fins de la théorie du portefeuille, le risque est censé représenter la
+volatilité des rendements, aussi connue

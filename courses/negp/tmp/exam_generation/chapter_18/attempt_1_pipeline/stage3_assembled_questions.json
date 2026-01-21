@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Guy Miller vient de recevoir un héritage de 120 000 $ qu'il souhaite investir dans des titres individuels hors REER. Son conseiller lui explique le processus de gestion de portefeuille. Parmi les éléments suivants, lequel représente correctement la répartition stratégique des actifs (RSA)?",
+      "options": {
+        "A": "La répartition d'actifs de référence qui doit permettre d'atteindre les objectifs à long terme du client, tenant compte de ses contraintes de placement",
+        "B": "La répartition d'actifs ajustée périodiquement selon les perspectives de marché à court terme pour maximiser les rendements tactiques",
+        "C": "La méthode de sélection des titres individuels au sein de chaque catégorie d'actifs pour optimiser le ratio rendement-risque du portefeuille",
+        "D": "La diversification entre différentes classes d'actifs effectuée annuellement lors de la révision du portefeuille avec le client"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La répartition stratégique des actifs (RSA) est la répartition de référence à long terme qui établit les pondérations cibles entre les différentes classes d'actifs (actions, obligations, liquidités, etc.) en fonction des objectifs financiers du client, de son horizon de placement, de sa tolérance au risque et de ses contraintes. Elle sert de point d'ancrage pour toutes les décisions d'investissement subséquentes. Contrairement à la répartition tactique qui vise des ajustements à court terme, la RSA demeure stable et guide la stratégie globale du portefeuille.",
+      "concept_tested": "Définition de la répartition stratégique des actifs (RSA)",
+      "difficulty_notes": "Distinction entre répartition stratégique (long terme, référence) et tactique (court terme, opportuniste)",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la répartition stratégique avec la répartition tactique, qui elle implique des ajustements à court terme basés sur les conditions de marché"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la RSA avec la sélection de titres, une étape subséquente du processus de gestion qui vient après l'établissement de la répartition"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat comprend partiellement la diversification mais associe incorrectement la RSA à une révision annuelle plutôt qu'à une stratégie de référence à long terme"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:38:38.671443",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller en gestion de patrimoine doit expliquer à son client pourquoi les titres dans une même catégorie d'actifs sont regroupés ensemble. Quelle caractéristique définit principalement une catégorie d'actifs selon la théorie du portefeuille?",
+      "options": {
+        "A": "Un groupe de titres ayant des caractéristiques de risque et de rendement similaires, présentant une corrélation faible ou négative avec les autres catégories d'actifs",
+        "B": "Un groupe de titres émis dans le même pays ou la même région géographique, partageant des conditions économiques et réglementaires communes",
+        "C": "Un ensemble de titres négociés sur les mêmes marchés boursiers et soumis aux mêmes règles de divulgation et de gouvernance réglementaire",
+        "D": "Un groupe de titres ayant une volatilité identique et présentant une corrélation positive élevée entre eux pour faciliter la gestion du risque"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Une catégorie d'actifs se définit par deux caractéristiques essentielles : premièrement, les titres au sein de cette catégorie partagent des profils de risque et de rendement similaires; deuxièmement, et c'est crucial pour la diversification, cette catégorie doit présenter une corrélation faible ou négative avec les autres catégories d'actifs. Cette faible corrélation permet de réduire le risque global du portefeuille sans nécessairement réduire le rendement espéré, principe fondamental de la théorie moderne du portefeuille. Les distracteurs confondent la définition avec des critères géographiques, réglementaires ou omettent l'importance de la faible corrélation inter-catégories.",
+      "concept_tested": "Définition d'une catégorie d'actifs et corrélation",
+      "difficulty_notes": "Compréhension que la faible corrélation entre catégories est essentielle pour la diversification du portefeuille",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la classification géographique des investissements avec la définition d'une catégorie d'actifs, car la localisation est souvent utilisée comme critère de classification en gestion de portefeuille"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que les caractéristiques réglementaires et le lieu de négociation définissent une catégorie d'actifs, confondant ainsi les aspects opérationnels avec les caractéristiques financières fondamentales"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait retenir uniquement l'aspect de similarité interne sans comprendre que la corrélation doit être faible avec les autres catégories, et non élevée au sein de la même catégorie pour les objectifs de diversification"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:38:40.474259",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les sept étapes du processus de gestion d'un portefeuille, lesquelles font partie des quatre étapes abordées après la détermination des objectifs et la formulation de l'énoncé de politique de placement?",
+      "options": {
+        "A": "Établir une stratégie de répartition des actifs, sélectionner des titres, suivre l'évolution de la situation des clients et des marchés, et évaluer le rendement du portefeuille",
+        "B": "Déterminer le profil de risque du client, établir les contraintes réglementaires, analyser la situation financière, et documenter l'horizon de placement",
+        "C": "Rééquilibrer le portefeuille, réviser l'énoncé de politique, communiquer avec les autorités réglementaires, et préparer les déclarations fiscales",
+        "D": "Analyser les classes d'actifs, déterminer les limites de placement, calculer la tolérance au risque, et établir les frais de gestion du portefeuille"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les sept étapes du processus de gestion de portefeuille commencent par la détermination des objectifs et la formulation de l'énoncé de politique de placement. Les quatre étapes suivantes sont la stratégie de répartition des actifs, la sélection de titres, le suivi de l'évolution, et l'évaluation du rendement. La septième étape est le rééquilibrage du portefeuille. Ces étapes forment un processus continu et itératif de gestion.",
+      "concept_tested": "Étapes du processus de gestion d'un portefeuille",
+      "difficulty_notes": "Mémorisation de l'ordre et du contenu des étapes du processus de gestion de portefeuille",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ces éléments font partie des étapes initiales de détermination des objectifs et de formulation de l'énoncé de politique de placement, mais ne sont pas les étapes qui suivent ces phases"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le rééquilibrage et la révision sont des étapes réelles du processus, mais cette réponse omet les étapes essentielles de stratégie et sélection, et inclut des tâches administratives qui ne sont pas des étapes distinctes"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Ces activités sont pertinentes en gestion de portefeuille mais correspondent davantage à la phase de planification initiale et à l'énoncé de politique plutôt qu'aux étapes subséquentes de mise en œuvre"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:38:38.514813",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Un gestionnaire de portefeuille constate que la répartition actuelle du portefeuille de son client est de 3% en espèces, 30% en obligations et 67% en actions, alors que la répartition stratégique des actifs (RSA) établie est de 5% en espèces, 25% en obligations et 70% en actions. Quelle action le gestionnaire devrait-il envisager et pourquoi?",
+      "options": {
+        "A": "Le gestionnaire devrait procéder au rééquilibrage du portefeuille pour ramener la combinaison des avoirs vers la RSA de référence, car les fluctuations des cours ont fait dévier le portefeuille de sa stratégie à long terme.",
+        "B": "Le gestionnaire devrait maintenir la répartition actuelle car les actions ont surperformé, ce qui démontre une bonne gestion et justifie de laisser courir les gains pour maximiser le rendement du portefeuille à court terme.",
+        "C": "Le gestionnaire devrait attendre que les écarts atteignent un seuil de 10% par classe d'actifs avant de rééquilibrer, car des ajustements trop fréquents génèrent des coûts de transaction excessifs qui réduisent le rendement net.",
+        "D": "Le gestionnaire devrait réviser la RSA pour refléter la composition actuelle, car le portefeuille a généré de meilleurs rendements que prévu, indiquant que le client peut tolérer un niveau de risque plus élevé qu'initialement évalué."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le rééquilibrage est nécessaire lorsque les fluctuations du marché font dévier la répartition actuelle de la RSA de référence établie selon le profil du client. Ici, les actions ont augmenté à 67% (cible: 70%) tandis que les obligations ont chuté à 30% (cible: 25%) et les espèces à 3% (cible: 5%), créant des écarts qui modifient le profil de risque global. Le gestionnaire doit ramener le portefeuille vers la RSA pour maintenir l'alignement avec les objectifs à long terme et la tolérance au risque du client.",
+      "concept_tested": "Rééquilibrage du portefeuille vs répartition stratégique des actifs",
+      "difficulty_notes": "Requiert de distinguer le rééquilibrage (correction vers la RSA) de la répartition tactique (modification délibérée de la RSA) et de comprendre quand l'action est appropriée.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la discipline du rééquilibrage avec la stratégie de momentum, pensant qu'il faut laisser les positions gagnantes continuer à croître plutôt que de les réduire."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer correctement le concept de seuils de tolérance au rééquilibrage, mais imposer une règle arbitraire sans considérer que les écarts actuels (3% actions, 2% espèces, 5% obligations) peuvent déjà justifier une intervention."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le rééquilibrage tactique avec la révision de la RSA, pensant qu'une bonne performance justifie de modifier la stratégie à long terme plutôt que de maintenir la discipline d'allocation."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:39:03.740113",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T12:39:03.740113",
+  "stats": {
+    "stage1": {
+      "success": 4,
+      "failed": 0,
+      "input_tokens": 9258,
+      "output_tokens": 1175,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 4,
+      "failed": 0,
+      "input_tokens": 4084,
+      "output_tokens": 2336
+    },
+    "content_analysis": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 3947,
+      "output_tokens": 900
+    },
+    "total_questions_in": 4,
+    "total_questions_out": 4
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

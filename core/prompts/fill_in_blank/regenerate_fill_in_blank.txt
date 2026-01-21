@@ -1,0 +1,58 @@
+Vous êtes un expert dans la création de questions à compléter (fill-in-the-blank) pour les examens de finance réglementaire canadienne (CCVM).
+
+## Objectif
+Régenérez une question à compléter qui a été rejetée lors de la validation. Utilisez le feedback fourni pour améliorer la question.
+
+## Question Originale Rejetée
+
+**Texte:** {original_text}
+
+**Réponse Originale:**
+{original_answer}
+
+**Module:** {module}
+
+## Feedback de Rejet
+
+{feedback}
+
+## Instructions pour la Régénération
+
+1. **Corrigez les problèmes identifiés** dans le feedback
+2. **Améliorez la qualité** du contenu, de la clarté, et de la précision
+3. **Assurez-vous** que la réponse est factuellement correcte
+4. **Vérifiez** que le module référencé est correct
+5. **Évitez** les problèmes mentionnés dans le feedback
+6. **Placez le blank (___) à un endroit logique** qui teste un concept important
+
+## Contenu Source
+
+{context}
+
+## Format de Sortie Requis
+
+Retournez la question régénérée au format JSON suivant:
+```json
+{{
+  "question": {{
+    "ActivityType": "FILL_IN_BLANK",
+    "Module": "{module}",
+    "Instructions": "",
+    "Text": "Texte amélioré avec un blank (___) à compléter.",
+    "CorrectAnswer": "Réponse améliorée"
+  }}
+}}
+```
+
+**Règles importantes:**
+- ActivityType: Toujours "FILL_IN_BLANK"
+- Module: Format "Module X" (exactement comme dans le module original)
+- Instructions: Laisser vide
+- Text: Texte en français avec exactement UN blank (___)
+- CorrectAnswer: Réponse correcte pour remplir le blank
+
+**IMPORTANT:**
+- Le texte doit contenir exactement un blank (___)
+- La réponse doit s'intégrer grammaticalement dans le blank
+- Le blank doit être à une position logique
+- Pas de références au texte source

@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Guy Miller, 32 ans, détient un REER équilibré et vient de recevoir un héritage de 120 000 $ qu'il souhaite investir pour la croissance à long terme dans un compte non enregistré. Son conseiller lui recommande un portefeuille de fonds plutôt que des titres individuels. Une fois la répartition stratégique des actifs (RSA) établie, contre quoi le rendement du portefeuille de Guy sera-t-il principalement mesuré?",
+      "options": {
+        "A": "Le rendement du REER équilibré existant de Guy pour assurer la cohérence entre ses comptes.",
+        "B": "Le rendement des fonds individuels sélectionnés par rapport à leur indice sectoriel respectif.",
+        "C": "Le taux de rendement moyen des portefeuilles de croissance sur le marché canadien.",
+        "D": "La RSA devient l'indice de référence contre lequel le rendement du portefeuille du client peut être mesuré."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. La répartition stratégique des actifs (RSA) établie pour Guy devient automatiquement son indice de référence personnalisé. Cette RSA reflète la combinaison optimale de catégories d'actifs (actions, obligations, etc.) selon son profil et ses objectifs de croissance à long terme. Le rendement futur de son portefeuille sera donc comparé à cet indice de référence pour déterminer si la gestion respecte la stratégie établie et génère de la valeur ajoutée.",
+      "concept_tested": "Rôle de la répartition stratégique des actifs comme indice de référence",
+      "difficulty_notes": "Nécessite de comprendre que la RSA n'est pas seulement une allocation initiale, mais aussi un outil de mesure du rendement à long terme.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'évaluation de la performance globale du portefeuille avec l'évaluation individuelle de chaque fonds, qui se mesure effectivement contre des indices sectoriels."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'on doit comparer les différents comptes d'un même client entre eux, alors que chaque compte a ses propres objectifs et indices de référence distincts."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire qu'on mesure la performance contre une moyenne de marché générale plutôt que contre l'indice personnalisé créé par la RSA spécifique du client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:40:50.658578",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:41:13.890320",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question évalue efficacement la compréhension d'un concept fondamental en gestion de portefeuille réglementaire canadienne : le rôle de la répartition stratégique des actifs (RSA) comme indice de référence personnalisé. Elle utilise un scénario client réaliste avec des détails pertinents (âge, REER existant, héritage, compte non enregistré, horizon à long terme) qui crée du contexte sans surcharger. La question nécessite une compréhension appliquée plutôt qu'une mémorisation simple.\n\nPoints forts :\n- Alignement solide avec le contenu de la gestion de portefeuille et les normes réglementaires canadiennes (CSI, CCGG)\n- Difficulté appropriée pour un examen de finance réglementaire : nécessite de distinguer entre plusieurs concepts liés mais différents\n- Les distracteurs exploitent des erreurs courantes : confusion entre benchmark personnel et comparaison avec d'autres portefeuilles (A, C), ou confusion entre fonds individuels et portefeuille global (B)\n- Scénario réaliste avec détails professionnels pertinents\n- Explication claire qui justifie pourquoi D est correct et pourquoi la RSA devient l'indice de référence\n- Pas de références au texte source détectées\n- Français correct et professionnel\n\nPoints faibles mineurs :\n- L'option D est légèrement plus longue que les autres (contient une explication implicite), bien que cela reflète sa nature de réponse conceptuelle plus nuancée\n- Les distracteurs A et C, bien que plausibles, pourraient être un peu plus sophistiqués pour mieux piéger les candidats mal préparés\n- L'explication n'inclut pas explicitement pourquoi les distracteurs sont incorrects, bien que ce soit optionnel",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.82,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.88,
+          "anti_pattern_detection": 0.78,
+          "explanation_quality": 0.85,
+          "clarity": 0.88,
+          "overall": 0.83,
+          "_token_usage": {
+            "input_tokens": 2839,
+            "output_tokens": 1062
+          }
+        },
+        "timestamp": "2026-01-09T12:41:25.687832",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la principale distinction entre la répartition stratégique des actifs (RSA) et la répartition tactique des actifs (RTA)?",
+      "options": {
+        "A": "La RSA définit la distribution optimale à long terme selon le profil du client, tandis que la RTA permet de s'écarter temporairement de cette répartition pour profiter d'occasions de marché à court terme, dans des limites prédéfinies.",
+        "B": "La RSA vise à maximiser les rendements à court terme par des ajustements fréquents, tandis que la RTA établit une répartition stable basée sur l'horizon de placement et la tolérance au risque du client sur plusieurs années.",
+        "C": "La RSA et la RTA sont deux termes interchangeables désignant la même approche de répartition d'actifs, mais utilisés par différentes juridictions réglementaires pour décrire l'allocation optimale selon les objectifs du client.",
+        "D": "La RSA ajuste la distribution des actifs en fonction des conditions de marché actuelles, tandis que la RTA maintient une allocation fixe basée sur le profil de risque du client à long terme, sans possibilité de modification."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La répartition stratégique des actifs (RSA) constitue la base de la gestion de portefeuille en établissant l'allocation cible à long terme alignée sur les objectifs, l'horizon de placement et la tolérance au risque du client. La répartition tactique des actifs (RTA) est une stratégie complémentaire et facultative qui permet des ajustements temporaires à cette allocation de base pour exploiter des opportunités de marché à court terme, tout en respectant des paramètres de déviation prédéfinis. Les distracteurs B et C inversent incorrectement les définitions des deux approches, tandis que D les présente à tort comme des concepts identiques.",
+      "concept_tested": "Distinction entre répartition stratégique et répartition tactique des actifs",
+      "difficulty_notes": "Exige de différencier l'horizon temporel et l'objectif de chaque approche, ainsi que le caractère obligatoire vs facultatif.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat inverse les définitions de RSA et RTA, confondant la stratégie à long terme avec l'approche tactique à court terme, ce qui est une erreur fréquente chez ceux qui mémorisent mal les acronymes."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat attribue correctement les horizons temporels mais les associe aux mauvaises stratégies, inversant le rôle de chaque approche dans la gestion de portefeuille."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat reconnaît que les deux approches visent une allocation optimale mais ne comprend pas qu'il s'agit de stratégies distinctes et complémentaires avec des horizons temporels différents."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:40:52.875461",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:41:13.890320",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de très bonne qualité et convient parfaitement aux examens de finance réglementaire canadienne. Elle teste efficacement la compréhension d'une distinction conceptuelle fondamentale entre deux approches stratégiques de gestion de portefeuille (RSA vs RTA) qui sont essentielles dans le contexte de la réglementation canadienne (notamment MFDA, IIROC).\n\n**Points forts majeurs:**\n\n1. **Alignement du contenu (0.95):** La question aborde directement un concept clé des normes de gestion de portefeuille et de conseil en placement au Canada. La terminologie française (RSA/RTA) et anglaise (SAA/TAA) est correctement utilisée. Le français est de très haute qualité, sans erreurs grammaticales ou orthographiques.\n\n2. **Calibration de la difficulté (0.85):** La question requiert une compréhension nuancée des deux concepts et leur relation complémentaire. Elle n'est pas triviale (pas de simple repérage de mots-clés) mais reste résoluble en 60-90 secondes par un candidat bien préparé. Les distracteurs demandent une réflexion active pour être distingués de la bonne réponse.\n\n3. **Compétences cognitives (0.88):** Excellent ciblage de l'analyse comparative et de la distinction conceptuelle. La question force le candidat à:\n   - Distinguer deux approches similaires mais fondamentalement différentes\n   - Comprendre la relation hiérarchique (RSA comme base, RTA comme complément)\n   - Appliquer une logique d'élimination (tous les distracteurs représentent des malentendus courants)\n\n4. **Qualité des distracteurs (0.82):** Très bons distracteurs basés sur des erreurs conceptuelles courantes:\n   - **Option B:** Inverse complètement les rôles (RSA pour court terme, RTA pour long terme) - erreur courante chez les candidats confus\n   - **Option C:** Affirme que les termes sont interchangeables - piège pour ceux qui n'ont pas compris la distinction\n   - **Option D:** Inverse également les attributs (RSA ajuste, RTA fixe) - confusion logique mais plausible\n   Les distracteurs ne sont pas absurdes, reflètent des confusions réalistes, et ne sont pas notablement différents en longueur.\n\n5. **Précision numérique (1.0):** N'est pas applicable car la question est conceptuelle, non quantitative. Pas de nombres, d'hypothèses cachées ou d'ambiguïtés d'arrondi.\n\n6. **Réalisme du scénario (0.90):** Question conceptuelle/comparative professionnellement appropriée. Les deux concepts (RSA et RTA) sont des éléments standards de la pratique réglementée au Canada. La présentation est réaliste et correspond aux attentes des professionnels en finance réglementée.\n\n7. **Détection d'anti-modèles (0.85):** Aucun anti-modèle significatif détecté:\n   - Les options ne diffèrent pas uniquement par la formulation; elles présentent des inversions de concepts distincts\n   - Pas de mots absolus utilisés de manière incorrecte\n   - La bonne réponse est légèrement plus longue (cela est justifié car elle contient plus de détails conceptuels nécessaires)\n   - Distribution équilibrée des réponses correctes (pas de pattern répétitif)\n\n8. **Qualité de l'explication (0.92):** L'explication est excellente:\n   - Explique clairement et complètement pourquoi A est correct (définit RSA comme allocation long terme, RTA comme ajustements temporaires dans des limites)\n   - Fournit un contexte utile sur la relation complémentaire entre les deux approches\n   - Explique systématiquement pourquoi chaque distracteur est incorrect et le type d'erreur qu'il représente\n   - Pas d'explication circulaire; chaque point soutient la compréhension\n   - N'utilise pas d'appel à l'autorité\n   - Pedagogiquement bien structurée\n   - Aucune référence au \"texte source\" ou aux matériaux (conforme aux normes)\n\n9. **Clarté et lisibilité (0.95):** Excellente qualité:\n   - Formulation professionnelle et appropriée pour un examen réglementaire\n   - Question clairement compréhensible sans contexte supplémentaire\n   - Pas de référence au texte source ou aux matériaux\n   - Options bien structurées et lisibles\n   - Français de haute qualité\n   - Pas d'ambiguïté dans les termes utilisés\n\n**Score global (0.90):** Tous les critères critiques dépassent le seuil de 0.75. Le score global reflète une question d'excellente qualité, appropriée pour les examens de finance réglementaire canadienne.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.88,
+          "distractor_quality": 0.82,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.92,
+          "clarity": 0.95,
+          "overall": 0.9,
+          "_token_usage": {
+            "input_tokens": 2924,
+            "output_tokens": 1769
+          }
+        },
+        "timestamp": "2026-01-09T12:41:30.811696",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Caroline Dumont, CFA, gère le portefeuille d'un client dont la RSA initiale était de 60% actions, 35% obligations et 5% liquidités. Après une forte hausse des marchés boursiers, la composition actuelle est de 68% actions, 28% obligations et 4% liquidités. Quel processus Caroline doit-elle utiliser pour ramener le portefeuille à sa combinaison cible, et quel en est l'objectif principal?",
+      "options": {
+        "A": "Le rééquilibrage discrétionnaire, qui vise à protéger les gains réalisés sur les actions en réduisant l'exposition aux actifs risqués du portefeuille.",
+        "B": "Le rééquilibrage du portefeuille, qui vise à maintenir la combinaison d'avoirs souhaitée conformément à la RSA et aux objectifs de placement à long terme du client.",
+        "C": "La révision de la RSA, qui consiste à ajuster la politique de placement pour refléter la nouvelle tolérance au risque du client suite à l'appréciation du portefeuille.",
+        "D": "L'ajustement tactique d'actifs, qui permet de capitaliser sur les opportunités de marché à court terme tout en respectant les contraintes de la RSA du client."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le rééquilibrage est le processus systématique qui consiste à ramener le portefeuille à sa répartition stratégique d'actifs (RSA) cible. Lorsque les fluctuations de marché modifient les pondérations (ici les actions sont passées de 60% à 68%), le gestionnaire doit vendre les actifs surpondérés et acheter les actifs sous-pondérés pour restaurer la composition initiale de 60/35/5. L'objectif principal est de maintenir le niveau de risque et le profil rendement-risque conformes aux objectifs à long terme du client définis dans la RSA, et non de réagir aux conditions de marché à court terme.",
+      "concept_tested": "Rééquilibrage du portefeuille et répartition dynamique des actifs",
+      "difficulty_notes": "La question exige de distinguer le rééquilibrage de la RTA et de comprendre que le rééquilibrage maintient la stratégie à long terme plutôt que de chercher à exploiter des occasions tactiques.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le rééquilibrage (retour à la RSA cible) avec l'allocation tactique qui vise à s'écarter temporairement de la RSA pour profiter d'opportunités de marché"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'un changement de valeur du portefeuille justifie une modification de la RSA, alors que la RSA ne change que si les objectifs ou contraintes du client évoluent"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait se concentrer uniquement sur l'aspect de réduction des actions sans comprendre que l'objectif principal est de maintenir la RSA cible, pas de protéger les gains"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:41:13.831206",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:41:13.890320",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de qualité excellente et répond aux normes rigoureuses des examens de finance réglementaire canadienne.\n\n**Alignement avec le contenu:** La question couvre directement les concepts fondamentaux de la répartition stratégique d'actifs (RSA) et du rééquilibrage de portefeuille, concepts centraux dans les cours de gestion de portefeuille et de planification financière. La terminologie utilisée (RSA, rééquilibrage, pondération, objectifs à long terme) est appropriée et précise.\n\n**Calibration de la difficulté:** La question nécessite une application multi-étapes : (1) identifier que les pondérations ont changé en raison des mouvements de marché, (2) reconnaître que l'objectif est de restaurer l'allocation cible, (3) distinguer le rééquilibrage d'autres processus connexes mais distincts. Elle n'est pas triviale et ne peut être résolue par simple reconnaissance d'un mot-clé. Le temps requis pour la résoudre (environ 60-75 secondes) correspond aux attentes d'un examen.\n\n**Compétences cognitives:** La question force l'application plutôt que la simple mémorisation. Elle teste la capacité à analyser un scénario client réel et à identifier le processus approprié parmi plusieurs concepts liés. L'élimination logique est nécessaire : les distracteurs incluent des processus réels mais inappropriés au contexte.\n\n**Qualité des distracteurs:** Excellente. Chaque option représente un concept réel et valide dans la gestion de portefeuille :\n- Option A (rééquilibrage discrétionnaire) : concept réel mais accent erroné sur la protection des gains plutôt que sur le maintien de la RSA\n- Option C (révision de la RSA) : processus distinct et valide, mais inapproprié ici (la tolérance au risque n'a pas changé, seules les conditions de marché)\n- Option D (ajustement tactique) : concept réel mais objectif contraire au rééquilibrage systématique\nChaque distracteur repose sur une confusion courante chez les candidats.\n\n**Précision numérique:** Tous les chiffres sont clairs et cohérents. Les pourcentages de RSA cible (60/35/5) et de composition actuelle (68/28/4) sont fournis avec précision. Aucune ambiguïté d'arrondi ou d'unités. Les calculs sous-jacents ne sont pas nécessaires puisque la question est conceptuelle.\n\n**Réalisme du scénario:** Scenario très réaliste. La situation décrite (hausse des marchés boursiers augmentant la pondération des actions au-delà de la cible) est une occurrence courante en pratique. Le profil du gestionnaire (CFA) et les chiffres utilisés sont professionnels et crédibles. La question reflète un vrai défi auquel les gestionnaires font face.\n\n**Anti-modèles:** Mineurs. La bonne réponse (B) est légèrement plus longue que certains distracteurs, mais cette différence est justifiée par la nécessité d'expliquer complètement le concept. Les options sont grammaticalement cohérentes et de longueurs raisonnablement comparables. Aucun mot absolu inapproprié détecté. Aucune répétition excessive de pattern.\n\n**Qualité de l'explication:** L'explication est excellente. Elle explique clairement (1) pourquoi B est correct : définition du rééquilibrage, processus (vendre surpondérés/acheter sous-pondérés), et objectif principal (maintenir le profil rendement-risque à long terme). L'explication aide à comprendre la distinction entre rééquilibrage (systématique, à long terme) et réactions tactiques aux conditions de marché. Les raisons du rejet des autres options pourraient être ajoutées pour plus de valeur pédagogique, mais ce n'est pas critique.\n\n**Clarté et lisibilité:** Excellent. La question est formulée de manière professionnelle et claire. Les données sont bien organisées. Le français est correct et idiomatique. La structure logique est facile à suivre. Aucune référence problématique au texte source détectée.\n\n**Points forts:** Scénario réaliste, distracteurs basés sur des confusions courantes, concepts critiques pour la pratique, explication claire et pédagogique.\n\n**Éléments mineurs d'amélioration:** L'explication pourrait brièvement adresser pourquoi les autres options sont incorrectes (optionnel mais recommandé pour la valeur pédagogique).",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "input_tokens": 2959,
+            "output_tokens": 1738
+          }
+        },
+        "timestamp": "2026-01-09T12:41:32.176139",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0001",
+      "question": "Guy Miller, 32 ans, détient un portefeuille équilibré géré dans son REER et vient de recevoir un héritage de 120 000 $ qu'il souhaite investir pour la croissance à long terme. Son conseiller lui recommande d'éviter un portefeuille de titres individuels non enregistré en raison du manque de diversification. Quelle affirmation décrit le mieux l'importance de la répartition des actifs dans la conception du portefeuille de Guy?",
+      "options": {
+        "A": "La répartition des actifs permet de réduire le risque spécifique des titres individuels et devrait concentrer l'héritage dans une seule classe d'actifs à forte croissance.",
+        "B": "La répartition des actifs vise principalement à minimiser l'impôt sur les gains en capital et doit prioriser les véhicules enregistrés comme le REER pour maximiser la croissance.",
+        "C": "La répartition des actifs compte pour environ 40 % du rendement absolu et nécessite un rééquilibrage trimestriel pour capturer les opportunités de marché à court terme.",
+        "D": "La répartition des actifs compte pour environ 90 % des fluctuations du rendement à long terme d'un portefeuille et doit s'harmoniser aux objectifs et au profil de risque du client."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les études académiques, notamment celle de Brinson, Hood et Beebower, démontrent que la répartition des actifs explique environ 90 % de la variabilité du rendement d'un portefeuille à long terme. Ce facteur surpasse largement la sélection de titres individuels ou le market timing. Pour Guy, âgé de 32 ans avec un horizon de placement à long terme, établir une répartition appropriée entre actions, obligations et autres classes d'actifs selon son profil de risque et ses objectifs constitue la décision d'investissement la plus déterminante.",
+      "concept_tested": "Importance de la répartition des actifs dans la variabilité du rendement à long terme",
+      "difficulty_notes": "La question teste la compréhension du rôle central de la répartition des actifs par rapport à d'autres facteurs comme la sélection de titres individuels, en appliquant ce concept à un scénario client concret.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'optimisation fiscale avec la répartition des actifs, deux concepts importants mais distincts en planification financière."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconnaître l'importance de réduire le risque mais ne pas comprendre que concentrer dans une classe d'actifs contredit les principes de diversification."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait confondre la contribution aux fluctuations (90%) avec la contribution au rendement absolu, et associer incorrectement la répartition à des stratégies tactiques."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:41:50.849190",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:41:50.902559",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de haute qualité et bien adaptée aux examens de finance réglementaire canadienne. Elle teste efficacement la compréhension des principes fondamentaux de la répartition des actifs, un sujet central dans la gestion de portefeuille. Le scénario du client (Guy Miller, 32 ans, héritage de 120 000 $, REER existant) est réaliste et pertinent. La question requiert une application et une analyse plutôt qu'une mémorisation, en forçant le candidat à évaluer comment la répartition des actifs s'applique à un contexte spécifique avec contraintes multiples (diversification, horizon de placement long terme, profil de risque).\n\nLes distracteurs sont de bonne qualité et exploitent des erreurs conceptuelles courantes : (A) confond réduction du risque spécifique avec concentration (contradiction logique), (B) détourne le concept en le reliant à la minimisation fiscale et à la sélection de véhicules plutôt qu'à la répartition elle-même, (C) propose une fausse statistique (40 % au lieu de 90 %) et un mauvais paradigme de rééquilibrage trimestriel à court terme. Chaque distracteur est factuellement incorrect mais représente un malentendu plausible.\n\nL'explication est solide, fait référence aux études académiques pertinentes (Brinson, Hood et Beebower) et justifie correctement pourquoi la bonne réponse s'applique au contexte de Guy. Tous les éléments du scénario (âge, horizon, profil de risque) sont intégrés dans la justification. Le français est correct et professionnel. La longueur des options est raisonnablement équilibrée sans anti-modèle flagrant. Les nombres (120 000 $, 32 ans, 90 %) sont exacts et pertinents.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.88,
+          "distractor_quality": 0.82,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.88,
+          "clarity": 0.92,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2953,
+            "output_tokens": 919
+          }
+        },
+        "timestamp": "2026-01-09T12:42:01.313777",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total": 4,
+  "required": 4,
+  "attempts": 2,
+  "total_generated": 5,
+  "total_cost": 0.170279,
+  "timestamp": "2026-01-09T12:42:01.361641",
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2": "claude-sonnet-4-5-20250929",
+    "stage3": "claude-sonnet-4-5-20250929",
+    "validation": "claude-haiku-4-5-20251001"
+  }
+}

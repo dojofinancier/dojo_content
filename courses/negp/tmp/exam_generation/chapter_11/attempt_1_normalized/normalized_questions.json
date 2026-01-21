@@ -1,0 +1,166 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre, 70 ans, est un avocat à la retraite bénéficiant d'un régime de retraite à prestations déterminées. Son épouse Ruth, 65 ans, possède un REER qu'elle n'a pas encore converti. Concernant les comptes à impôt différé du couple, quelle mesure importante Pierre doit-il avoir prise avant la fin de l'année de ses 71 ans?",
+      "options": {
+        "A": "Convertir le REER de Ruth en FERR avant le 31 décembre de l'année de ses 71 ans",
+        "B": "Convertir son REER en FERR ou en rente avant le 31 décembre de l'année de ses 71 ans",
+        "C": "Effectuer un retrait minimal obligatoire de son FERR avant le 31 décembre",
+        "D": "Transférer son REER au REER de son conjoint pour reporter la conversion"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La législation fiscale canadienne exige que tout détenteur de REER convertisse son compte en FERR ou en rente viagère au plus tard le 31 décembre de l'année où il atteint 71 ans. Pierre ayant 70 ans, il doit obligatoirement effectuer cette conversion avant la fin de l'année de ses 71 ans, faute de quoi la totalité du solde de son REER deviendrait imposable comme revenu. Le fait que Ruth n'ait que 65 ans lui laisse encore plusieurs années avant d'être assujettie à cette même obligation.",
+      "concept_tested": "Règles de conversion obligatoire des REER à 71 ans",
+      "difficulty_notes": "Le candidat doit connaître l'âge limite de conversion des REER et les conséquences du non-respect de cette règle.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'âge limite de Pierre avec celui de Ruth, pensant que la conversion doit se faire à 71 ans pour Ruth également, alors qu'elle n'a que 65 ans"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre l'obligation de conversion du REER avec l'obligation de retrait minimal du FERR, appliquant une règle correcte mais dans le mauvais contexte temporel"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'un transfert au conjoint plus jeune permet de reporter l'échéance de conversion, confondant avec les cotisations au REER du conjoint qui sont possibles jusqu'à ses 71 ans"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:24:15.842469",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:24:15.920504",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un employeur offre un REER collectif à ses employés plutôt qu'un régime de pension agréé. Quelle est la principale différence entre ces deux types de régimes en ce qui concerne l'impact sur les droits de cotisation REER de l'employé?",
+      "options": {
+        "A": "Les cotisations au REER collectif génèrent un facteur d'équivalence qui réduit les droits REER, tout comme les cotisations à un RPA",
+        "B": "Les cotisations à un RPA réduisent directement les droits REER de l'année courante, tandis que le REER collectif génère un facteur d'équivalence",
+        "C": "Les cotisations au REER collectif ne réduisent pas les droits de cotisation REER de l'employé, contrairement aux cotisations à un RPA",
+        "D": "Les cotisations au REER collectif réduisent les droits de cotisation REER de l'employé, tandis que les cotisations à un RPA réduisent le facteur d'équivalence"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les cotisations à un REER collectif utilisent directement les droits de cotisation REER disponibles de l'employé pour l'année en cours, exactement comme un REER individuel. En revanche, les cotisations à un régime de pension agréé (RPA) génèrent un facteur d'équivalence (FE) qui est calculé par l'employeur et déclaré à l'Agence du revenu du Canada. Ce FE vient ensuite réduire les droits de cotisation REER de l'employé pour l'année suivante, reflétant la valeur de la prestation de retraite accumulée dans le RPA.",
+      "concept_tested": "Distinction entre REER collectif et régime de pension agréé (RPA)",
+      "difficulty_notes": "Requiert de comprendre les mécanismes distincts d'impact sur les droits de cotisation selon le type de régime.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les mécanismes, croyant que tous les régimes parrainés par l'employeur génèrent un facteur d'équivalence, sans distinguer REER collectif et RPA"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire à tort que les REER collectifs sont traités différemment des REER individuels en matière de droits de cotisation disponibles"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les mécanismes entre REER collectif et RPA, confondant la réduction immédiate des droits avec le mécanisme du facteur d'équivalence"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:24:13.849308",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:24:15.920504",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant les régimes de retraite d'employeur à impôt différé, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les cotisations de l'employeur à un régime de retraite sont imposables comme revenu d'emploi",
+        "B": "Les retraits d'un régime de retraite d'employeur sont toujours exempts d'impôt à la retraite",
+        "C": "Les placements dans un régime de retraite d'employeur sont imposés annuellement sur les gains réalisés",
+        "D": "Les cotisations salariales versées au régime de retraite ne sont pas déductibles d'impôt"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les régimes de retraite d'employeur à impôt différé permettent une croissance des placements à l'abri de l'impôt. Les gains en capital, dividendes et intérêts ne sont pas imposés annuellement pendant la phase d'accumulation. L'impôt n'est payable qu'au moment des retraits, généralement à la retraite lorsque le taux marginal d'imposition est souvent plus bas.",
+      "concept_tested": "Avantages fiscaux des régimes de retraite d'employeur",
+      "difficulty_notes": "Question piège testant la compréhension du report d'impôt versus l'imposition courante des placements.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre avec les règles d'imposition des revenus d'emploi ordinaires, alors que les cotisations patronales aux régimes enregistrés constituent un avantage imposable différé"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait mal comprendre l'avantage fiscal, croyant que le report d'impôt signifie une exemption permanente plutôt qu'un simple différé"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre avec les règles applicables aux comptes d'épargne ordinaires, ignorant que les cotisations aux régimes enregistrés sont généralement déductibles"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:24:14.521566",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:24:15.920504",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 3,
+  "timestamp": "2026-01-09T12:24:15.920504",
+  "normalization_stats": {
+    "length_balanced": 3,
+    "distribution_balanced": false
+  }
+}

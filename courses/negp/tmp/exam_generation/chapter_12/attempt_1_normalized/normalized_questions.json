@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre, âgé de 70 ans, et Ruth, âgée de 65 ans, planifient leur retraite avec leur conseiller. Pierre a travaillé comme expert-conseil indépendant pendant toute sa carrière, tandis que Ruth a travaillé avec lui. Le conseiller leur explique le fonctionnement du financement du RPC/RRQ. Quelle affirmation décrit correctement le mode de financement actuel de ces régimes?",
+      "options": {
+        "A": "Les régimes sont financés par répartition provisionnée où les cotisations couvrent les prestations immédiates, mais une réserve de trois ans est maintenue pour assurer la stabilité en cas de ralentissement économique.",
+        "B": "Les régimes combinent répartition et capitalisation partielle, où une portion des cotisations paie les prestations courantes tandis que l'autre portion est investie pour constituer un fonds de réserve.",
+        "C": "Les régimes fonctionnent en mode de répartition où les cotisations des travailleurs actuels servent directement à payer les prestations des retraités actuels, sans accumulation de réserves importantes.",
+        "D": "Les régimes sont en mode de financement complet où les cotisations versées par une génération de travailleurs, combinées au rendement des fonds investis, servent à payer toutes leurs propres prestations de retraite."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Depuis la réforme des années 1990, le RPC et le RRQ fonctionnent en mode de financement complet (régime permanent). Dans ce mode, les cotisations versées par une génération, combinées aux rendements des investissements réalisés par les caisses (OCIRPC et Caisse de dépôt), servent à payer les prestations futures de cette même génération. Ce mode diffère du système initial de répartition où les cotisations des travailleurs actuels payaient directement les prestations des retraités actuels.",
+      "concept_tested": "Mode de financement du RPC/RRQ - passage du mode répartition au financement complet",
+      "difficulty_notes": "La distinction entre le mode de répartition historique et le financement complet actuel peut être confondue. Le candidat doit comprendre que le changement visait l'équité intergénérationnelle.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire que le RPC/RRQ fonctionne encore selon le mode original de répartition, ne connaissant pas la réforme majeure des années 1990 qui a transformé le mode de financement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que le système actuel est hybride ou en transition, confondant la période de réforme avec le mode de financement permanent établi depuis les années 2000."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le RPC/RRQ avec d'autres régimes publics qui utilisent une répartition avec coussin de sécurité, ou mal interpréter l'existence du fonds comme simple réserve d'urgence."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:26:03.925959",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:26:25.509368",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller en gestion de patrimoine explique à un nouveau client les sources de financement du Régime de pensions du Canada. Parmi les affirmations suivantes concernant le financement du RPC, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Le RPC est financé en partie à même les recettes fiscales générales du gouvernement fédéral.",
+        "B": "Le Régime de pensions du Canada est administré conjointement par les provinces participantes.",
+        "C": "Les employeurs contribuent une part égale à celle des employés, soit 5,95% du salaire total.",
+        "D": "Les cotisations au RPC sont investies exclusivement dans des obligations du gouvernement fédéral."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le RPC est un régime contributif autonome financé exclusivement par les cotisations obligatoires des employés, des employeurs et des travailleurs indépendants, ainsi que par les rendements des investissements réalisés par l'Office d'investissement du RPC. Contrairement à certains programmes sociaux, le RPC n'est jamais financé par les recettes fiscales générales du gouvernement fédéral. Cette structure de financement garantit la viabilité à long terme du régime et son indépendance vis-à-vis du budget gouvernemental.",
+      "concept_tested": "Sources de financement du RPC - régime contributif",
+      "difficulty_notes": "Cette question teste la capacité à identifier l'erreur parmi des affirmations qui peuvent sembler plausibles. La confusion vient du fait que d'autres programmes gouvernementaux utilisent les recettes fiscales.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le RPC avec l'ancien modèle de financement (pré-1997) où les fonds étaient prêtés aux provinces, ou croire que les fonds publics doivent être investis uniquement dans des titres gouvernementaux pour des raisons de sécurité."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le taux est correct (5,95% en 2024), mais un candidat pourrait oublier que ce taux s'applique seulement au salaire ouvrant droit à pension (entre le minimum et le maximum), et non au salaire total, créant ainsi une affirmation techniquement inexacte."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait savoir que les provinces ont un rôle dans les modifications du RPC (consentement d'au moins 2/3 des provinces représentant 2/3 de la population), mais confondre gouvernance/modifications avec administration quotidienne qui relève du fédéral."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:26:04.314808",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:26:25.509368",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Une conseillère rencontre un couple qui réside en Ontario et souhaite comprendre la gouvernance des régimes de retraite d'État. L'un des conjoints travaillera bientôt au Québec. Quelle affirmation distingue correctement la gestion du RPC de celle du RRQ?",
+      "options": {
+        "A": "Les prestations du RPC sont ajustées annuellement selon l'IPC canadien, tandis que les prestations du RRQ suivent l'inflation québécoise mesurée par l'Institut de la statistique du Québec.",
+        "B": "Le taux de cotisation du RPC est déterminé par accord fédéral-provincial, alors que le taux du RRQ est fixé unilatéralement par l'Assemblée nationale du Québec chaque année.",
+        "C": "L'Office d'investissement du RPC investit les fonds excédentaires du RPC de façon indépendante, tandis que les fonds excédentaires du RRQ sont déposés auprès de la Caisse de dépôt et placement du Québec.",
+        "D": "Le RPC est administré conjointement par le gouvernement fédéral et les provinces participantes, tandis que le RRQ est géré exclusivement par Retraite Québec sans participation fédérale."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La distinction fondamentale entre le RPC et le RRQ réside dans la gestion de leurs fonds excédentaires : l'Office d'investissement du RPC (OIRPC) investit de manière indépendante les surplus du RPC selon un mandat de maximisation du rendement, tandis que les excédents du RRQ sont confiés à la Caisse de dépôt et placement du Québec, qui gère un portefeuille plus large incluant d'autres mandats publics québécois. Cette structure distincte reflète l'autonomie du Québec en matière de régime de retraite tout en maintenant la coordination des prestations et des cotisations entre les deux régimes.",
+      "concept_tested": "Distinction entre la gouvernance du RPC et du RRQ",
+      "difficulty_notes": "Le candidat doit différencier les structures administratives distinctes malgré la coordination étroite des deux régimes et la transférabilité des cotisations entre provinces.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la gouvernance administrative (qui implique effectivement une coordination fédérale-provinciale) avec la gestion des investissements, qui est le véritable point de distinction entre les deux régimes."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Les deux régimes ajustent effectivement leurs prestations selon l'inflation, mais cette similarité n'est pas un élément distinctif de leur gouvernance respective, contrairement à la gestion de leurs fonds excédentaires."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Bien que le Québec ait une autonomie législative pour le RRQ, les taux des deux régimes sont en réalité étroitement coordonnés et similaires, ce qui ne constitue pas la principale distinction en matière de gouvernance."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:26:03.941526",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:26:25.509368",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Quelle affirmation distingue le mieux le mode de financement actuel du RPC/RRQ par rapport au mode de financement original instauré en 1966?",
+      "options": {
+        "A": "Le mode actuel de capitalisation intégrale exige que les prestations versées correspondent exactement aux cotisations accumulées sans rendement d'investissement, alors que le mode original permettait de verser des prestations supérieures aux cotisations grâce à un système de solidarité intergénérationnelle.",
+        "B": "Le mode actuel de financement mixte permet au gouvernement fédéral de compléter les cotisations insuffisantes par des transferts budgétaires en cas de déficit, alors que le mode original de 1966 reposait uniquement sur les cotisations des employeurs sans contribution gouvernementale directe au fonds.",
+        "C": "Le mode actuel de financement complet (régime permanent) fait en sorte que les cotisations d'une génération de travailleurs, combinées aux rendements des investissements, financent leurs propres prestations futures, alors que le mode original de répartition redistribuait immédiatement les cotisations des travailleurs actifs aux retraités de l'époque.",
+        "D": "Le mode actuel de préfinancement oblige les employeurs à cotiser davantage que les employés pour créer une réserve actuarielle, alors que le mode original de 1966 imposait des cotisations égales entre employeurs et employés qui étaient versées directement aux bénéficiaires sans accumulation de capital."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La réforme des années 1990 a transformé le RPC/RRQ d'un régime par répartition (où les cotisations des travailleurs actifs financent immédiatement les prestations des retraités) vers un régime de financement complet ou capitalisation. Dans ce nouveau mode, chaque génération accumule ses cotisations et bénéficie des rendements d'investissement pour financer ses propres prestations futures. Cette transition visait à assurer la viabilité à long terme du régime face au vieillissement démographique.",
+      "concept_tested": "Distinction entre le financement par répartition et le financement complet (régime permanent) du RPC/RRQ",
+      "difficulty_notes": "La question exige de comprendre la distinction fondamentale entre deux modes de financement et les implications de la réforme, pas simplement de reconnaître les termes.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le RPC/RRQ avec d'autres programmes gouvernementaux qui reçoivent des transferts budgétaires, ou croire que la réforme a introduit une garantie gouvernementale explicite."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait comprendre partiellement le concept de capitalisation mais négliger le rôle crucial des rendements d'investissement dans le financement actuel, pensant que seules les cotisations directes comptent."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait croire que la réforme a modifié la structure de partage des cotisations entre employeurs et employés plutôt que le mécanisme fondamental de financement des prestations futures."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:26:25.446929",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:26:25.509368",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T12:26:25.509368",
+  "normalization_stats": {
+    "length_balanced": 4,
+    "distribution_balanced": false
+  }
+}

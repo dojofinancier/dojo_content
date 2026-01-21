@@ -1,0 +1,147 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre Miller, 70 ans, et Ruth, 65 ans, planifient leur retraite avec des actifs diversifiés incluant des régimes d'État, des portefeuilles de placements et deux propriétés. Ils souhaitent maximiser leur revenu tout en laissant une succession importante. Avec une espérance de vie potentielle de 30 à 35 ans à la retraite, quel risque principal devrait être au cœur de leur stratégie de planification?",
+      "options": {
+        "A": "Le risque de longévité, soit le risque de survivre à ses actifs de retraite",
+        "B": "Le risque de marché lié à la volatilité des portefeuilles de placements",
+        "C": "Le risque de succession inadéquate compromettant l'héritage familial",
+        "D": "Le risque d'inflation érodant le pouvoir d'achat sur le long terme"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Avec une espérance de vie combinée pouvant s'étendre sur 30 à 35 ans, le risque de longévité constitue la menace principale pour Pierre et Ruth. Ce risque signifie qu'ils pourraient épuiser leurs actifs avant leur décès, compromettant à la fois leur sécurité financière et leur objectif successoral. Une retraite de cette durée nécessite une stratégie robuste intégrant des sources de revenus viagers garantis et une gestion prudente du taux de retrait pour éviter l'épuisement prématuré du capital.",
+      "concept_tested": "Risque de longévité en planification de retraite",
+      "difficulty_notes": "Requiert de comprendre que la durée prolongée de la retraite moderne crée un risque distinct des autres risques financiers.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait se concentrer sur les actifs mentionnés (portefeuilles de placements) et penser que leur volatilité est le risque principal, sans considérer l'horizon temporel exceptionnel de 30-35 ans"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait privilégier l'objectif de succession mentionné dans la question, mais cet objectif est secondaire face au besoin primordial d'assurer un revenu viager suffisant"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "L'inflation est effectivement un risque important sur 30-35 ans, mais elle représente un facteur aggravant du risque de longévité plutôt que le risque principal à gérer dans ce contexte"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:27:54.892231",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les affirmations suivantes concernant la planification de la retraite au Canada, laquelle est INCORRECTE?",
+      "options": {
+        "A": "La majorité des Canadiens à l'aube de la retraite bénéficient d'un régime de retraite d'employeur",
+        "B": "Les régimes de pension agréés collectifs (RPAC) sont accessibles à tous les travailleurs canadiens",
+        "C": "Le taux de cotisation au Régime de pensions du Canada couvre les besoins de retraite de base",
+        "D": "La plupart des travailleurs canadiens maximisent annuellement leurs droits de cotisation REER"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Cette affirmation est incorrecte car elle contredit la réalité statistique: environ la moitié des Canadiens approchant la retraite n'ont pas accès à un régime de retraite d'employeur. Cette situation révèle une lacune importante dans la préparation à la retraite au Canada. De plus, seulement un tiers des contribuables cotisent à un REER chaque année, ce qui aggrave le déficit d'épargne-retraite pour une proportion significative de la population.",
+      "concept_tested": "État de préparation à la retraite des Canadiens",
+      "difficulty_notes": "Question piège testant la connaissance des statistiques réelles sur la préparation à la retraite versus les perceptions communes.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre l'intention législative des RPAC (élargir l'accès aux régimes de retraite) avec leur disponibilité réelle, qui reste limitée selon les provinces et les employeurs participants"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire que le RPC, étant un régime public obligatoire, suffit pour la retraite, alors qu'il ne remplace qu'environ 25% du revenu moyen et nécessite une épargne complémentaire"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait surestimer l'utilisation des REER en raison de leur omniprésence dans le discours financier, ignorant que seulement un tiers des contribuables y cotisent effectivement chaque année"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:27:54.265454",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Quelle distinction caractérise le mieux l'évolution de l'approche en planification de retraite pour les conseillers en gestion de patrimoine?",
+      "options": {
+        "A": "Le passage d'un accompagnement uniquement vers la retraite à une planification englobant les services aux retraités actuels avec une approche personnalisée axée sur les étapes de vie",
+        "B": "Le passage d'une approche basée sur l'accumulation d'actifs à une stratégie centrée sur la décumulation optimale avec gestion fiscale intégrée",
+        "C": "La transition d'un modèle transactionnel vers un modèle relationnel continu incluant la gestion des revenus de retraite et l'optimisation fiscale",
+        "D": "L'évolution d'une planification standardisée vers une approche segmentée selon l'âge avec services différenciés pour pré-retraités et retraités"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. L'évolution majeure en planification de retraite représente un élargissement significatif du rôle du conseiller : historiquement concentrés sur l'accumulation d'actifs en vue de la retraite, les conseillers accompagnent maintenant aussi les clients déjà retraités. Cette approche moderne reconnaît que la retraite n'est plus un objectif final simple (loisirs et voyages), mais une période de vie complexe nécessitant une personnalisation selon les transitions individuelles, les dynamiques familiales et les préoccupations de santé évolutives.",
+      "concept_tested": "Évolution de l'approche de planification de retraite",
+      "difficulty_notes": "Exige de comprendre que la planification de retraite dépasse les aspects purement financiers pour inclure les dimensions émotionnelles et les étapes de vie.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette évolution représente effectivement un changement important en planification de retraite, mais elle concerne davantage les stratégies techniques de gestion d'actifs plutôt que l'évolution globale de l'approche client qui intègre maintenant tous les aspects de vie du retraité"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ce changement vers un modèle relationnel est réel et important, mais cette option se concentre principalement sur les aspects financiers (revenus et fiscalité) sans capturer l'ampleur complète de l'approche personnalisée moderne qui englobe les étapes de vie et dimensions non-financières"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "La segmentation par âge représente une amélioration de service, mais cette approche reste trop simpliste comparée à la planification moderne qui personnalise selon les transitions de vie individuelles plutôt que selon des catégories d'âge prédéfinies"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:27:57.117282",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 3,
+  "timestamp": "2026-01-09T12:27:57.117282",
+  "stats": {
+    "stage1": {
+      "success": 3,
+      "failed": 0,
+      "input_tokens": 4572,
+      "output_tokens": 764,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 3,
+      "failed": 0,
+      "input_tokens": 2955,
+      "output_tokens": 1617
+    },
+    "content_analysis": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 4303,
+      "output_tokens": 1002
+    },
+    "total_questions_in": 3,
+    "total_questions_out": 3
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

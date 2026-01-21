@@ -1,0 +1,62 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Quel est l'avantage principal qui distingue le compte d'épargne libre d'impôt (CELI) des autres régimes enregistrés comme le REER en ce qui concerne le traitement fiscal des revenus de placement?",
+      "options": {
+        "A": "Les revenus de placement du CELI sont imposables annuellement, mais les retraits ne le sont pas, contrairement au REER où tout est imposable au retrait.",
+        "B": "Les revenus de placement et les retraits du CELI ne sont jamais imposables, contrairement au REER où les retraits sont ajoutés au revenu imposable.",
+        "C": "Les revenus de placement du CELI bénéficient d'un crédit d'impôt pour dividendes, contrairement au REER où les revenus sont pleinement imposables.",
+        "D": "Les cotisations au CELI sont déductibles d'impôt et les retraits sont imposables, mais à un taux réduit comparativement au REER où le taux est plein."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le CELI offre un avantage fiscal unique : les revenus de placement (intérêts, dividendes, gains en capital) croissent à l'abri de l'impôt et les retraits sont entièrement libres d'impôt, peu importe le montant ou le moment. En revanche, bien que les cotisations au REER soient déductibles du revenu imposable, tous les retraits sont imposés comme revenu ordinaire au taux marginal du particulier. Cette différence fondamentale fait du CELI un véhicule particulièrement avantageux pour l'épargne flexible.",
+      "concept_tested": "Caractéristiques fiscales du CELI vs autres régimes enregistrés",
+      "difficulty_notes": "Requiert une compréhension comparative des traitements fiscaux différents entre deux véhicules d'épargne couramment utilisés, avec distinction entre le moment de l'imposition (entrée vs sortie).",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le CELI avec un compte non enregistré où les revenus sont imposables annuellement, tout en retenant correctement que les retraits du CELI sont libres d'impôt."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les caractéristiques fiscales du CELI et du REER, confondant lequel offre la déduction à la cotisation et l'imposition au retrait."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer incorrectement le traitement fiscal des dividendes des comptes non enregistrés au CELI, pensant que le crédit d'impôt s'applique à l'intérieur du régime."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:22:02.605496",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:22:02.652345",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 1,
+  "timestamp": "2026-01-09T12:22:02.652345",
+  "normalization_stats": {
+    "length_balanced": 1,
+    "distribution_balanced": false
+  }
+}

@@ -1,0 +1,110 @@
+Vous êtes un expert en pédagogie pour les examens de finance réglementaire canadienne.
+
+## Votre Tâche UNIQUE
+Rédigez une explication pédagogique complète pour la question ci-dessous. L'explication doit aider un candidat à APPRENDRE, pas seulement à connaître la bonne réponse.
+
+## Question Complète
+
+**Question:** {question}
+
+**Options:**
+A: {option_a}
+B: {option_b}
+C: {option_c}
+D: {option_d}
+
+**Bonne Réponse:** {correct_letter}
+
+**Concept Testé:** {concept_tested}
+
+## Structure OBLIGATOIRE de l'Explication
+
+### ATTENTION - LA BONNE RÉPONSE EST: {correct_letter}
+La bonne réponse est l'option {correct_letter}. Vous DEVEZ expliquer pourquoi {correct_letter} est correcte.
+
+### CONCISION OBLIGATOIRE
+**CRITIQUE:** L'explication doit être CONCISE et DIRECTE. Évitez les détails excessifs, les exemples multiples, et les développements trop longs.
+- **Cible:** 2-4 phrases pour la bonne réponse
+- **Maximum:** 5-6 phrases si le concept est complexe
+- **Évitez:** Paragraphes longs, répétitions, exemples multiples, calculs détaillés sauf si essentiels
+
+### Partie 1: Expliquer la Bonne Réponse ({correct_letter})
+- PREMIÈRE PHRASE OBLIGATOIRE: "{correct_letter} est correcte."
+- N'écrivez PAS "A est correcte" si la bonne réponse est B, C ou D
+- Expliquez POURQUOI l'option {correct_letter} est correcte de manière CONCISE (2-4 phrases)
+- Reliez au concept testé en 1-2 phrases
+- Donnez le raisonnement essentiel, pas tous les détails
+
+### Partie 2: Expliquer les Distracteurs (OPTIONNEL et CONCIS)
+Vous pouvez expliquer pourquoi les distracteurs sont incorrects si cela ajoute de la valeur pédagogique, mais ce n'est PAS obligatoire.
+
+Si vous choisissez d'expliquer les distracteurs:
+- **Maximum 1 phrase par distracteur**
+- Utilisez ce format: "Pourquoi [LETTRE] est incorrecte: [explication en 1 phrase]"
+- Identifiez l'erreur principale seulement
+- Évitez les développements longs
+
+**IMPORTANT:** 
+- L'explication de la bonne réponse est OBLIGATOIRE mais doit être CONCISE (2-4 phrases)
+- L'explication des distracteurs est OPTIONNELLE et doit être TRÈS CONCISE (1 phrase max par distracteur)
+- Privilégiez la clarté et la concision sur l'exhaustivité
+
+## Règles CRITIQUES
+
+### CORRESPONDANCE DES LETTRES (CRITIQUE - Vérifiez 3 fois!)
+- Si correct_letter = "B", l'explication DOIT dire "B est correcte"
+- Quand vous expliquez pourquoi A est incorrecte, décrivez le CONTENU de l'option A
+- NE JAMAIS mélanger les lettres et les contenus
+
+### À ÉVITER ABSOLUMENT
+❌ "Cette option ne correspond pas à la réponse correcte" (trop générique)
+❌ "Parce que c'est la bonne réponse" (circulaire)
+❌ "Parce que la règle le dit" (appel à l'autorité)
+❌ "Selon le texte..." ou toute référence au matériel source
+❌ Mentionner une lettre incorrecte comme correcte
+
+### QUALITÉ PÉDAGOGIQUE
+✅ Expliquez le "pourquoi", pas juste le "quoi"
+✅ Identifiez l'erreur de raisonnement dans chaque distracteur (si expliqué)
+✅ Utilisez un ton professionnel et clair
+✅ **SOYEZ CONCIS** - 2-4 phrases pour la bonne réponse, 1 phrase max par distracteur
+✅ Privilégiez l'essentiel - évitez les détails, exemples multiples, et développements longs
+
+## Exemple de BONNE Explication
+
+**Question:** Un client de 62 ans veut vendre toutes ses actions après une baisse...
+**Options:**
+A: Approuver la vente intégrale...
+B: Proposer une réallocation partielle avec réserve de liquidités...
+C: Suggérer des obligations à long terme...
+D: Recommander une rente immédiate...
+**Bonne Réponse:** B
+
+**BONNE explication (CONCISE):**
+"B est correcte. Cette approche équilibre l'aversion au risque immédiate du client avec ses besoins à long terme (30 ans de décaissement). La réserve de liquidités répond à l'anxiété actuelle, tandis que les placements de croissance protègent contre l'inflation sur l'horizon. C'est l'application du principe de convenance qui considère à la fois le profil émotionnel et l'objectif financier.
+
+Pourquoi A est incorrecte: La vente intégrale expose le client au risque d'inflation et de longévité sur 30 ans.
+
+Pourquoi C est incorrecte: Les obligations à long terme introduisent un risque de taux et ne protègent pas adéquatement contre l'inflation.
+
+Pourquoi D est incorrecte: Une rente immédiate peut manquer de flexibilité et de protection contre l'inflation."
+
+## Retournez en JSON:
+{{
+  "explanation": "L'explication complète suivant la structure obligatoire (en français)",
+  "verification": {{
+    "correct_letter_mentioned_first": true,
+    "correct_answer_fully_explained": true,
+    "distractors_explained": false,
+    "no_generic_phrases": true,
+    "no_text_references": true,
+    "letters_match_content": true
+  }}
+}}
+
+RAPPEL FINAL - VÉRIFICATION AVANT DE SOUMETTRE:
+1. ✅ L'explication commence par "{correct_letter} est correcte"
+2. ✅ L'explication de la bonne réponse est complète et pédagogique
+3. ✅ Les explications des distracteurs (si incluses) correspondent au CONTENU de chaque option
+4. ✅ Aucune phrase générique ou circulaire
+5. ✅ Aucune référence au texte source

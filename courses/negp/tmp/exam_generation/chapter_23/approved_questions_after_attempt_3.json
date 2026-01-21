@@ -1,0 +1,533 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0003",
+      "question": "Une conseillère évalue si elle devrait recommander des produits gérés plutôt que des titres individuels à un client disposant d'un capital modeste. Quel facteur justifie le MIEUX l'utilisation de produits gérés dans ce contexte?",
+      "options": {
+        "A": "Les frais de gestion des produits gérés sont proportionnellement moins élevés que les commissions multiples liées à l'achat de titres individuels.",
+        "B": "Les produits gérés offrent des conseils personnalisés et un suivi régulier que le client ne pourrait obtenir en gérant lui-même des titres individuels.",
+        "C": "Le client ne dispose pas d'un capital suffisant pour acheter assez de titres individuels afin de réaliser une diversification adéquate.",
+        "D": "Le client bénéficiera d'une meilleure liquidité avec les produits gérés qu'avec un portefeuille composé de plusieurs titres individuels différents."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Un client disposant d'un capital modeste ne peut pas acquérir suffisamment de titres individuels différents pour constituer un portefeuille bien diversifié, ce qui l'exposerait à un risque de concentration important. Les produits gérés (fonds communs, FNB) permettent d'accéder à une diversification instantanée même avec des montants investis relativement faibles, en regroupant les capitaux de multiples investisseurs. Cette diversification immédiate représente le principal avantage des produits gérés pour les petits portefeuilles.",
+      "concept_tested": "Rôle des produits gérés pour la diversification des petits portefeuilles",
+      "difficulty_notes": "Le candidat doit identifier parmi plusieurs facteurs potentiels celui qui est le plus directement lié à la taille limitée du portefeuille.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les avantages de la gestion professionnelle (expertise, suivi) avec l'enjeu principal de diversification pour un petit capital."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Bien que les coûts de transaction soient une considération valide, ce n'est pas la justification principale pour un client à capital modeste, où la diversification est l'enjeu central."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que la liquidité est un avantage clé des produits gérés, mais ce n'est pas la raison fondamentale pour recommander ces produits à un client avec un capital limité."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:48:47.013915",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.325216",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et répond aux normes pour les examens de finance réglementaire canadienne. Elle teste efficacement la compréhension d'un concept fondamental en gestion des placements : l'avantage de la diversification via les produits gérés pour les petits portefeuilles. La réponse correcte (C) est clairement justifiée et représente le raisonnement qui devrait prévaloir dans une décision de conseiller en placements. Les distracteurs sont tous factuellement plausibles et représentent des erreurs de raisonnement courantes : confondre les frais (A), mettre l'accent sur les services plutôt que sur la contrainte structurelle (B), et ignorer les avantages de diversification en faveur de la liquidité (D). Le français est correct et professionnel. L'explication clarifie bien pourquoi C est supérieure aux autres réponses. Aucune référence problématique au texte source n'a été détectée.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2849,
+            "output_tokens": 611
+          }
+        },
+        "timestamp": "2026-01-09T12:49:41.897745",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Quelle est la principale distinction entre un fonds de fonds et un compte intégré en gestion distincte?",
+      "options": {
+        "A": "Le fonds de fonds exige des frais de gestion moins élevés grâce aux économies d'échelle, alors que le compte intégré en gestion distincte impose des frais multiples en raison de la gestion personnalisée et du choix de gestionnaires.",
+        "B": "Le fonds de fonds offre une diversification supérieure en combinant plusieurs styles de gestion sous une seule structure, alors que le compte intégré en gestion distincte se limite à un seul gestionnaire et une seule stratégie d'investissement.",
+        "C": "Le compte intégré en gestion distincte regroupe plusieurs fonds communs de placement dans un seul compte, tandis que le fonds de fonds permet au client de sélectionner directement les titres individuels selon ses préférences personnelles.",
+        "D": "Le compte intégré en gestion distincte permet au client de détenir des titres individuels et de choisir son gestionnaire de portefeuille, alors que le fonds de fonds détient uniquement d'autres produits gérés sans personnalisation."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le compte intégré en gestion distincte se caractérise par la détention directe de titres individuels au nom du client et la possibilité pour ce dernier de choisir son gestionnaire de portefeuille, offrant ainsi une personnalisation maximale. En revanche, le fonds de fonds investit dans d'autres produits gérés (fonds communs, fonds distincts) sans que l'investisseur ne détienne directement les titres sous-jacents ni ne puisse personnaliser les choix de gestion. Cette distinction fondamentale reflète deux niveaux différents de personnalisation et de contrôle pour l'investisseur.",
+      "concept_tested": "Distinction entre les types de produits intégrés",
+      "difficulty_notes": "Requiert de comprendre les différences structurelles et le niveau de personnalisation offert par chaque type de produit intégré.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'avantage de diversification du fonds de fonds avec une limitation du compte intégré, alors que ce dernier peut aussi combiner plusieurs gestionnaires"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les caractéristiques des deux produits, confondant lequel offre la détention directe de titres versus l'investissement dans des produits gérés"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer le principe des économies d'échelle au mauvais produit, alors que le fonds de fonds implique généralement des frais superposés plus élevés"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:49:18.038121",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.326216",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question évalue efficacement la distinction conceptuelle fondamentale entre deux structures de gestion d'actifs importantes dans le contexte réglementaire canadien. Elle teste une compétence cognitive d'ordre supérieur (analyse comparative et discrimination entre concepts similaires) plutôt qu'une simple mémorisation. Le français est correct et professionnel. L'explication de la bonne réponse est claire, détaillée et pédagogique, expliquant les caractéristiques distinctives (détention de titres individuels vs produits gérés, personnalisation vs absence de personnalisation). Les distracteurs sont plausibles et reflètent des erreurs courantes : confusion sur les frais (A), confusion sur la diversification (B), et confusion sur la nature des actifs sous-jacents (C). Aucune référence problématique au texte source n'a été détectée. La longueur des options est relativement équilibrée. La réponse D n'est pas significativement plus longue que les autres, ce qui évite un anti-modèle majeur. Le tempo résolution est réaliste (60-90 secondes) pour un examen d'un niveau professionnel. Le contenu s'aligne bien avec les concepts de gestion distincte et de fonds de fonds, qui sont des sujets pertinents pour les examens de réglementation financière canadienne.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.82,
+          "_token_usage": {
+            "input_tokens": 2913,
+            "output_tokens": 742
+          }
+        },
+        "timestamp": "2026-01-09T12:49:43.931072",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Un client disposant de 50 000 $ souhaite investir dans des obligations internationales, mais son courtier ne peut pas exécuter d'ordres sur les marchés étrangers. Quelle solution parmi les produits gérés répond le mieux à son besoin d'accès aux titres étrangers tout en minimisant les coûts d'opération?",
+      "options": {
+        "A": "Un fonds commun de placement constitué de titres étrangers, car il offre accès aux marchés internationaux, permet des investissements réguliers à faible coût et résout le problème d'exécution d'ordres à l'étranger.",
+        "B": "Un contrat de fonds distincts investis dans des obligations étrangères, car il combine l'accès aux marchés internationaux avec une garantie du capital, justifiant ainsi les frais de gestion plus élevés.",
+        "C": "Un fonds négocié en bourse (FNB) d'obligations internationales, car bien qu'il offre accès aux marchés étrangers, les frais de courtage à chaque transaction augmentent les coûts d'opération pour des investissements réguliers.",
+        "D": "Un compte géré distinctement avec mandat d'investissement international, car il offre une gestion personnalisée des titres étrangers et permet au gestionnaire d'exécuter directement les ordres sur les marchés internationaux."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les fonds communs de placement permettent aux investisseurs d'accéder aux marchés internationaux sans que leur courtier n'ait à exécuter des ordres à l'étranger, puisque le gestionnaire du fonds s'en charge. De plus, ils permettent des investissements réguliers sans frais de courtage à chaque transaction, minimisant ainsi les coûts d'opération. Avec 50 000 $, le fonds commun est également accessible, contrairement aux comptes gérés qui exigent généralement des montants minimaux beaucoup plus élevés.",
+      "concept_tested": "Avantages des produits gérés pour l'accès aux marchés étrangers",
+      "difficulty_notes": "Le candidat doit intégrer plusieurs facteurs: taille du capital, accès aux marchés étrangers, et frais d'opérations pour identifier la solution optimale.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire qu'un compte géré résout le problème d'accès aux marchés étrangers, sans considérer que le montant de 50 000 $ est insuffisant pour ce type de produit et que les coûts seraient prohibitifs."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconnaître que les FNB donnent accès aux marchés internationaux, mais ne pas réaliser que pour des investissements réguliers, les frais de courtage répétés rendent cette solution moins avantageuse qu'un fonds commun."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que les garanties des fonds distincts justifient leurs frais plus élevés, sans considérer que l'objectif principal est de minimiser les coûts d'opération, pas d'obtenir des garanties."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:49:16.670603",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.326216",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question présente une bonne qualité générale et répond aux normes d'examen pour la finance réglementaire canadienne. Elle teste efficacement la connaissance des produits de placement gérés et leur adéquation avec les besoins des clients.\n\n**Points forts:**\n- La question est bien ancrée dans un scénario réaliste : un client avec une contrainte d'exécution (courtier ne pouvant pas exécuter sur les marchés étrangers) cherchant une solution d'investissement. Cela reflète une situation professionnelle authentique.\n- Elle exige une application multi-critères du raisonnement : accès aux marchés étrangers, minimisation des coûts ET résolution du problème d'exécution. Cela dépasse la simple récitation de fait.\n- La bonne réponse (A) est justifiée de manière pédagogiquement solide : elle explique comment les FCP résolvent le problème d'exécution (le gestionnaire s'en charge) ET pourquoi les coûts sont minimisés (pas de frais de courtage par transaction).\n- Les distracteurs sont factuellement sensés dans d'autres contextes, ce qui les rend plausibles :\n  * B : Les fonds distincts offrent réellement accès international et garanties, mais les coûts plus élevés contredisent l'objectif de minimiser les coûts.\n  * C : Les FNB offrent réellement accès international, mais l'explication reconnaît explicitement qu'ils augmentent les coûts pour les investissements réguliers, ce qui teste la compréhension des compromis.\n  * D : Les comptes gérés offrent réellement ce qui est décrit, mais la mention des exigences de montant minimum élevé élimine cette option pour un client avec 50 000 $.\n- La terminologie est appropriée et correcte : FCP, fonds distincts, FNB, mandat d'investissement.\n- Le français est correct et professionnel.\n\n**Points faibles mineurs:**\n- L'explication ne discute pas explicitement pourquoi les distracteurs B, C et D sont incorrects, au-delà de l'impulsion du candidat à les éliminer par la logique. Une brève mention du compromis ou de la contrainte pour chaque distracteur renforcerait la pédagogie.\n- La question suppose une connaissance des seuils minimaux typiques pour les comptes gérés (mentionnés indirectement dans l'explication, mais pas dans la question elle-même). Cela pourrait être un point de friction mineure pour certains candidats, bien que ce soit une connaissance standard.\n\n**Calibration de la difficulté:**\nLa question est appropriée pour un niveau d'examen intermédiaire. Elle ne peut pas être résolue simplement en « repérant un mot-clé » - elle exige une comparaison systématique des quatre options par rapport aux deux critères : accès aux marchés étrangers ET minimisation des coûts d'opération. Le temps nécessaire (60-90 secondes) est conforme aux attentes.\n\n**Qualité des distracteurs:**\nLes quatre options présentent une bonne variation pédagogique. Aucune n'est absurde, toutes sont factuellement plausibles dans d'autres contextes. Les candidats faibles pourraient être tentés par B (garantie du capital semble attrayante) ou D (gestion personnalisée semble supérieure), ce qui reflète des erreurs conceptuelles courantes.\n\n**Réalisme du scénario:**\nLe scénario est hautement réaliste. Les courtiers canadiens ont effectivement des limitations sur l'exécution directe sur les marchés étrangers. Les contraintes budgétaires (50 000 $) et les objectifs (accès international, minimisation des coûts) sont authentiques et pertinents.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.82,
+          "distractor_quality": 0.78,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.88,
+          "overall": 0.83,
+          "_token_usage": {
+            "input_tokens": 2950,
+            "output_tokens": 1550
+          }
+        },
+        "timestamp": "2026-01-09T12:49:57.676891",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0007",
+      "question": "Un conseiller explique à un client les caractéristiques des FNB synthétiques. Parmi les affirmations suivantes, laquelle décrit correctement une particularité distinctive des FNB synthétiques?",
+      "options": {
+        "A": "Les FNB synthétiques détiennent les mêmes titres que l'indice de référence, mais utilisent également des swaps pour améliorer les rendements et réduire l'erreur de suivi.",
+        "B": "Les FNB synthétiques ne détiennent pas les mêmes sous-jacents que l'indice suivi et utilisent des produits dérivés comme les swaps pour reproduire le rendement de l'indice.",
+        "C": "Les FNB synthétiques détiennent un panier de titres différents de l'indice mais corrélés, ce qui permet de réduire les coûts de transaction et d'améliorer la liquidité.",
+        "D": "Les FNB synthétiques utilisent la vente à découvert et l'effet de levier pour reproduire le rendement inverse de l'indice sans détenir les titres sous-jacents."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les FNB synthétiques se distinguent par leur méthode de réplication qui repose sur des produits dérivés, principalement des contrats de swap, plutôt que sur la détention physique des actifs composant l'indice. Cette structure implique que les avoirs sont notionnels et non réels, contrairement aux FNB classiques « en nature » qui détiennent physiquement les titres sous-jacents. Cette particularité crée également un risque de contrepartie spécifique aux FNB synthétiques.",
+      "concept_tested": "Caractéristiques distinctives des FNB synthétiques versus FNB classiques",
+      "difficulty_notes": "La difficulté réside dans la distinction entre les FNB synthétiques et classiques, et la compréhension du concept d'avoirs notionnels versus réels. Les candidats peuvent confondre avec d'autres types de FNB utilisant des dérivés.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les FNB synthétiques avec les FNB optimisés qui détiennent physiquement des titres tout en utilisant des produits dérivés pour améliorer la performance, alors que les FNB synthétiques ne détiennent pas les actifs sous-jacents."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les FNB synthétiques avec les FNB inversés ou à effet de levier qui utilisent des produits dérivés pour amplifier les rendements, alors que les FNB synthétiques visent simplement à répliquer l'indice."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser aux FNB à réplication par échantillonnage qui détiennent un sous-ensemble représentatif de titres physiques, mais les FNB synthétiques utilisent des swaps plutôt qu'un échantillonnage de titres réels."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:49:35.275349",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.327216",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de bonne qualité et bien adaptée aux examens de finance réglementaire canadienne. Elle teste efficacement la compréhension des FNB synthétiques, un concept fondamental du programme. Le français est correct et professionnel. La bonne réponse (B) est clairement la plus appropriée et sa justification est pédagogique. L'explication fournit un contexte utile sur le risque de contrepartie, ce qui enrichit l'apprentissage.\n\nPoints forts:\n- La question se concentre sur une particularité distinctive des FNB synthétiques (utilisation de produits dérivés plutôt que détention physique des actifs), ce qui est le cœur du concept.\n- L'explication de la bonne réponse est claire, complète et pédagogique, mentionnant spécifiquement les swaps, la nature notionnelle des avoirs et le risque de contrepartie.\n- Le scénario (un conseiller expliquant à un client) est réaliste et professionnel.\n- Les termes utilisés (FNB synthétiques, swaps, indice de référence, erreur de suivi) correspondent au vocabulaire standard de l'industrie et du programme réglementaire.\n\nPoints à améliorer légèrement:\n- Les distracteurs, bien que substantiellement différents, pourraient être mieux orientés vers des erreurs conceptuelles communes. L'option A mélangerait correctement les caractéristiques des FNB synthétiques avec une amélioration des rendements (concept confus). L'option C décrit plutôt les FNB traditionnels en nature avec optimisation. L'option D inverse à tort le concept. Ces distracteurs fonctionnent mais ne ciblent pas de manière très ciblée les erreurs typiques des candidats.\n- La difficulté calibrée est appropriée pour un examen professionnel (nécessite application et compréhension, pas simple repérage de mots-clés), mais la question pourrait légèrement bénéficier d'un contexte client plus détaillé pour augmenter la complexité cognitive.\n- Aucune ambiguïté grammaticale ou structurelle détectée. Pas de références au texte source.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2865,
+            "output_tokens": 947
+          }
+        },
+        "timestamp": "2026-01-09T12:49:52.401274",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de patrimoine utilise des produits gérés pour effectuer des ajustements périodiques dans les portefeuilles de ses clients, en complément de la répartition stratégique des actifs établie lors de la planification initiale. Quelle utilisation des produits gérés cette approche illustre-t-elle?",
+      "options": {
+        "A": "La répartition stratégique des actifs, qui établit l'allocation de base à long terme selon le profil de risque",
+        "B": "La répartition tactique des actifs, qui permet des ajustements à court terme autour de la répartition stratégique de base",
+        "C": "La gestion discrétionnaire, qui permet au gestionnaire de modifier l'allocation selon son jugement exclusif",
+        "D": "Le rééquilibrage de portefeuille, qui ramène les pondérations aux cibles initiales après dérive des marchés"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La répartition tactique des actifs consiste à effectuer des ajustements à court terme autour de l'allocation stratégique de base pour exploiter des opportunités de marché ou gérer des risques temporaires. Cette approche complète la répartition stratégique établie lors de la planification initiale, plutôt que de la remplacer. Les ajustements périodiques mentionnés dans la question sont caractéristiques de cette gestion tactique qui permet de s'adapter aux conditions changeantes tout en maintenant le cadre stratégique à long terme.",
+      "concept_tested": "Distinction entre répartition stratégique et répartition tactique des actifs avec produits gérés",
+      "difficulty_notes": "Exige de comprendre la distinction entre les deux types de répartition et comment les produits gérés facilitent l'approche tactique, pas seulement de reconnaître les termes.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les deux types de répartition, surtout si le terme 'planification initiale' dans la question le fait penser à la stratégie de base plutôt qu'aux ajustements périodiques mentionnés"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le rééquilibrage implique aussi des ajustements périodiques, mais vise uniquement à restaurer l'allocation cible plutôt qu'à effectuer des changements opportunistes autour de celle-ci"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer les ajustements périodiques à un pouvoir discrétionnaire, sans voir que la question décrit spécifiquement une approche tactique complémentaire à la stratégie établie"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:50:27.390525",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:50:27.452033",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et bien adaptée aux examens de finance réglementaire canadienne. Elle teste efficacement la compréhension d'un concept fondamental en gestion de portefeuille : la distinction entre répartition stratégique et tactique des actifs. La question est bien formulée en français, avec une terminologie appropriée et professionnelle. Le scénario est réaliste et reflète une pratique courante dans la gestion de patrimoine. La bonne réponse (B) est clairement correcte et justifiée. Les distracteurs sont de qualité : l'option A teste la confusion entre stratégique et tactique; l'option C introduit un concept connexe (gestion discrétionnaire) mais différent; l'option D décrit une activité connexe (rééquilibrage) qui pourrait être confondus avec les ajustements tactiques. La question nécessite une application et une analyse plutôt qu'une simple reconnaissance terminologique. L'explication fournie est claire, pédagogique et justifie adéquatement pourquoi B est correct. Aucune référence problématique au texte source n'a été détectée. La longueur des réponses est équilibrée.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2816,
+            "output_tokens": 559
+          }
+        },
+        "timestamp": "2026-01-09T12:50:33.605993",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quels sont les trois principaux facteurs que doit considérer un conseiller lorsqu'il évalue l'incidence des coûts de détention de produits gérés sur le rendement net d'un client?",
+      "options": {
+        "A": "Les ratios de frais de gestion, la performance du gestionnaire et la liquidité",
+        "B": "La volatilité du marché, les frais de courtage et la diversification du portefeuille",
+        "C": "Les frais d'entrée, la capitalisation boursière et le rendement historique",
+        "D": "Les honoraires de gestion, le taux de rotation du portefeuille et les impôts"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les trois principaux facteurs qui affectent le rendement net des produits gérés sont les honoraires de gestion (coût direct récurrent), le taux de rotation du portefeuille (qui génère des frais de transaction à chaque achat/vente) et les impôts (qui réduisent le rendement après imposition). Ces trois éléments représentent les coûts de détention qui doivent être soustraits du rendement brut pour obtenir le rendement net réel que le client conserve.",
+      "concept_tested": "Facteurs affectant le rendement net des produits gérés",
+      "difficulty_notes": "Requiert l'identification des trois facteurs spécifiques et leur interaction, plutôt que simplement reconnaître que les frais réduisent le rendement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les facteurs de risque et de construction de portefeuille avec les coûts directs qui réduisent le rendement net. La volatilité et la diversification sont importantes pour la gestion du risque, mais ne sont pas des coûts de détention."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser aux frais d'entrée comme coût initial, mais ceux-ci ne sont pas des coûts de détention récurrents. La capitalisation et le rendement historique sont des caractéristiques du placement, non des coûts qui affectent le rendement net."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconnaître correctement les ratios de frais de gestion comme coût, mais confondre la performance du gestionnaire (qui détermine le rendement brut) et la liquidité (une caractéristique du produit) avec des coûts de détention réels."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:50:27.016717",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:50:27.452033",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est bien construite et appropriée pour les examens de finance réglementaire canadienne. Elle teste la compréhension des composantes critiques des coûts de détention de produits gérés, un concept fondamental en gestion de portefeuille et en conseil en investissement.\n\n**Points forts:**\n1. **Alignement du contenu:** La question aborde un sujet central dans les programmes de certification (CSI, IIROC). Les trois facteurs identifiés (honoraires de gestion, taux de rotation, impôts) sont reconnus dans la littérature canadienne sur les produits gérés et l'analyse de performance nette.\n2. **Difficulté calibrée:** La question nécessite une compréhension nuancée des coûts implicites et explicites affectant le rendement net. Elle n'est pas triviale et demande du raisonnement en plusieurs étapes (distinguer entre coûts directs, frais de transaction induits, et impacts fiscaux).\n3. **Compétences cognitives:** La question force à analyser et comparer plusieurs facteurs, puis à sélectionner l'ensemble qui affecte spécifiquement le rendement NET (pas brut). Elle demande une application du concept, pas une simple mémorisation.\n4. **Qualité des distracteurs:** \n   - Option A mélange des concepts valides mais moins directement liés aux coûts de détention (ratios de frais vs frais réels; performance du gestionnaire est un résultat, pas un coût).\n   - Option B inclut des éléments pertinents (frais de courtage) mais confond des facteurs de risque/structure avec les coûts de détention spécifiques.\n   - Option C combine des éléments partiellement valides mais mal alignés avec le concept de coûts de détention.\n5. **Explication:** L'explication fournie est pédagogique. Elle explique clairement pourquoi chaque élément de la réponse D est pertinent (coûts directs récurrents, frais de transaction induits, impacts fiscaux). Elle articule bien la distinction entre rendement brut et rendement net.\n6. **Clarté et langue:** La question est rédigée en français correct et professionnel. La terminologie est cohérente avec celle utilisée en finance canadienne.\n\n**Points à noter:**\n1. **Distracteurs modérément différenciés:** Bien que chaque distracteur soit plausible, les distinctions entre certains (A vs D notamment) pourraient être plus nuancées pour augmenter la difficulté. Cependant, le niveau actuel est acceptable.\n2. **Longueur des réponses:** Les quatre options ont des longueurs comparables et appropriées, sans biais vers la bonne réponse.\n3. **Absence de références au texte source:** Aucune mention de \"selon le texte\" ou de matériel source détecté.\n4. **Réalisme professionnel:** La question reflète une situation réaliste que les conseillers en placement rencontrent quotidiennement lors de l'évaluation des produits gérés pour leurs clients.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.82,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.88,
+          "clarity": 0.9,
+          "overall": 0.83,
+          "_token_usage": {
+            "input_tokens": 2752,
+            "output_tokens": 1381
+          }
+        },
+        "timestamp": "2026-01-09T12:50:41.705107",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de portefeuille utilise une approche où il place la majorité des actifs d'un client dans des fonds indiciels à faible coût, tout en allouant une portion plus petite à des stratégies actives visant à générer un rendement supérieur. Quelle approche de construction de portefeuille ce gestionnaire applique-t-il?",
+      "options": {
+        "A": "L'approche barbell (haltère), qui concentre les investissements aux deux extrémités du spectre risque-rendement avec une exposition minimale au centre.",
+        "B": "La stratégie de répartition tactique de l'actif, qui ajuste dynamiquement les pondérations entre gestion passive et active selon les conditions de marché.",
+        "C": "La diversification stratégique par classes d'actifs, qui répartit le capital entre différentes catégories pour réduire le risque de concentration du portefeuille.",
+        "D": "Le modèle cœur-satellite, qui combine un noyau de placements passifs avec des positions satellites en gestion active pour optimiser le rapport coût-rendement."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le modèle cœur-satellite est précisément la stratégie décrite où la majorité des actifs (le cœur) est investie dans des fonds indiciels passifs à faible coût, tandis qu'une portion plus petite (les satellites) est allouée à des stratégies de gestion active. Cette approche vise à combiner l'efficience des coûts de la gestion passive avec le potentiel de surperformance de la gestion active, optimisant ainsi le rapport coût-rendement global du portefeuille.",
+      "concept_tested": "Modèle cœur-satellite dans la construction de portefeuilles de produits gérés",
+      "difficulty_notes": "Requiert la compréhension de la distinction entre gestion passive et active, ainsi que l'application pratique du modèle cœur-satellite mentionné dans les termes clés du chapitre sur les produits gérés.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le modèle cœur-satellite avec la répartition tactique car les deux approches combinent différentes stratégies, mais la répartition tactique implique des ajustements fréquents plutôt qu'une structure fixe cœur-satellite."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La stratégie barbell combine aussi deux approches distinctes dans un portefeuille, ce qui peut prêter à confusion, mais elle se concentre sur les extrêmes de risque plutôt que sur la distinction passif-actif."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait identifier correctement que la diversification est présente, mais ce concept général ne capture pas la structure spécifique cœur passif-satellite actif décrite dans la question."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:51:03.168025",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:51:03.234536",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et répond aux normes d'examen de finance réglementaire canadienne. La question teste la compréhension du modèle cœur-satellite, un concept fondamental en gestion de portefeuille moderne enseigné dans les programmes de formation en finance réglementaire. Le scénario est réaliste et décrit une situation professionnelle courante. La bonne réponse (D) est clairement correcte et bien justifiée. Les distracteurs (A, B, C) sont tous des concepts réels et valides dans d'autres contextes, ce qui crée une bonne logique d'élimination. L'explication est claire, pédagogique et explique pourquoi D est la meilleure réponse sans appel à l'autorité. Aucune référence inappropriée au texte source n'est détectée. La longueur de la bonne réponse est légèrement plus longue que les autres options, mais cela est justifié par la nécessité de couvrir les deux composantes du modèle (cœur et satellites) et leurs objectifs respectifs.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2869,
+            "output_tokens": 714
+          }
+        },
+        "timestamp": "2026-01-09T12:51:11.099027",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total": 7,
+  "attempt": 3,
+  "timestamp": "2026-01-09T12:51:11.145601",
+  "api": "claude"
+}

@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Guy Miller, 32 ans, d\u00e9tient un portefeuille \u00e9quilibr\u00e9 g\u00e9r\u00e9 dans son REER et vient de recevoir un h\u00e9ritage de 120 000 $ qu'il souhaite investir pour la croissance \u00e0 long terme. Son conseiller lui recommande d'\u00e9viter un portefeuille de titres individuels non enregistr\u00e9 en raison du manque de diversification. Quelle affirmation d\u00e9crit le mieux l'importance de la r\u00e9partition des actifs dans la conception du portefeuille de Guy?",
+      "options": {
+        "A": "La r\u00e9partition des actifs permet de r\u00e9duire le risque sp\u00e9cifique des titres individuels et devrait concentrer l'h\u00e9ritage dans une seule classe d'actifs \u00e0 forte croissance.",
+        "B": "La r\u00e9partition des actifs vise principalement \u00e0 minimiser l'imp\u00f4t sur les gains en capital et doit prioriser les v\u00e9hicules enregistr\u00e9s comme le REER pour maximiser la croissance.",
+        "C": "La r\u00e9partition des actifs compte pour environ 40 % du rendement absolu et n\u00e9cessite un r\u00e9\u00e9quilibrage trimestriel pour capturer les opportunit\u00e9s de march\u00e9 \u00e0 court terme.",
+        "D": "La r\u00e9partition des actifs compte pour environ 90 % des fluctuations du rendement \u00e0 long terme d'un portefeuille et doit s'harmoniser aux objectifs et au profil de risque du client."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les \u00e9tudes acad\u00e9miques, notamment celle de Brinson, Hood et Beebower, d\u00e9montrent que la r\u00e9partition des actifs explique environ 90 % de la variabilit\u00e9 du rendement d'un portefeuille \u00e0 long terme. Ce facteur surpasse largement la s\u00e9lection de titres individuels ou le market timing. Pour Guy, \u00e2g\u00e9 de 32 ans avec un horizon de placement \u00e0 long terme, \u00e9tablir une r\u00e9partition appropri\u00e9e entre actions, obligations et autres classes d'actifs selon son profil de risque et ses objectifs constitue la d\u00e9cision d'investissement la plus d\u00e9terminante.",
+      "concept_tested": "Importance de la r\u00e9partition des actifs dans la variabilit\u00e9 du rendement \u00e0 long terme",
+      "difficulty_notes": "La question teste la compr\u00e9hension du r\u00f4le central de la r\u00e9partition des actifs par rapport \u00e0 d'autres facteurs comme la s\u00e9lection de titres individuels, en appliquant ce concept \u00e0 un sc\u00e9nario client concret.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'optimisation fiscale avec la r\u00e9partition des actifs, deux concepts importants mais distincts en planification financi\u00e8re."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconna\u00eetre l'importance de r\u00e9duire le risque mais ne pas comprendre que concentrer dans une classe d'actifs contredit les principes de diversification."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait confondre la contribution aux fluctuations (90%) avec la contribution au rendement absolu, et associer incorrectement la r\u00e9partition \u00e0 des strat\u00e9gies tactiques."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:41:50.849190",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:41:50.902559",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 1,
+  "timestamp": "2026-01-09T12:41:50.902559"
+}

@@ -1,0 +1,191 @@
+{
+  "case_id": "negp_cas_20260110_201620",
+  "generated_at": "2026-01-10T20:16:20.299434",
+  "model": "claude-sonnet-4-20250514",
+  "model_short": "Sonnet 4",
+  "theme": {
+    "name": "gestion_risques",
+    "description": "Assurance, gestion des risques, protection du patrimoine",
+    "chapters": [
+      20,
+      21,
+      22
+    ]
+  },
+  "client_type": "entrepreneur",
+  "persona": {
+    "persona": {
+      "primary_client": {
+        "first_name": "Marie-Claude",
+        "last_name": "Bergeron",
+        "age": 52,
+        "occupation": "Propriétaire et PDG d'une entreprise de fabrication de meubles sur mesure",
+        "employer": "Ébénisterie Bergeron Inc.",
+        "annual_income": 285000,
+        "employment_benefits": {
+          "pension_plan": null,
+          "stock_options": null,
+          "group_insurance": "Assurance vie collective de 500 000$ et assurance invalidité"
+        }
+      },
+      "spouse": {
+        "first_name": "Denis",
+        "last_name": "Bergeron",
+        "age": 54,
+        "occupation": "Directeur des ventes chez Ébénisterie Bergeron Inc.",
+        "annual_income": 95000
+      },
+      "children": [
+        {
+          "name": "Julien",
+          "age": 26,
+          "situation": "Diplômé en administration, travaille dans l'entreprise familiale comme directeur de production"
+        },
+        {
+          "name": "Camille",
+          "age": 24,
+          "situation": "Finissante en design industriel à l'Université de Montréal, intéressée à rejoindre l'entreprise"
+        },
+        {
+          "name": "Alexandre",
+          "age": 21,
+          "situation": "Étudiant en médecine à l'Université Laval, pas intéressé par l'entreprise familiale"
+        }
+      ],
+      "marital_status": "Mariée",
+      "province": "Québec",
+      "residence": {
+        "type": "Maison unifamiliale",
+        "ownership": "Propriétaire",
+        "value": 850000,
+        "mortgage_balance": 185000
+      }
+    },
+    "financial_history": {
+      "wealth_origin": "Création et développement de l'entreprise familiale d'ébénisterie sur 25 ans, héritée partiellement du père de Marie-Claude",
+      "recent_events": [
+        "Offre d'achat sérieuse de 3,2M$ pour l'entreprise d'une grande chaîne de meubles",
+        "Décès du père de Marie-Claude il y a 18 mois, héritage de 400 000$ en placements",
+        "Julien exprime le désir de reprendre l'entreprise d'ici 5-7 ans"
+      ],
+      "advisor_relationship": {
+        "duration_years": 8,
+        "context": "Rencontré lors d'une conférence sur la planification successorale pour entrepreneurs"
+      }
+    },
+    "objectives": {
+      "short_term": [
+        {
+          "description": "Optimiser la structure salariale vs dividendes pour minimiser l'impôt",
+          "target_amount": 50000,
+          "timeline": "Prochaine année fiscale"
+        },
+        {
+          "description": "Investir l'héritage paternel de façon prudente mais rentable",
+          "target_amount": 400000,
+          "timeline": "6 prochains mois"
+        }
+      ],
+      "medium_term": [
+        {
+          "description": "Mettre en place un gel successoral pour transférer l'entreprise aux enfants intéressés",
+          "target_amount": 3200000,
+          "timeline": "3-5 ans"
+        },
+        {
+          "description": "Constituer un fonds d'éducation pour Alexandre en médecine",
+          "target_amount": 150000,
+          "timeline": "4 ans"
+        }
+      ],
+      "long_term": [
+        {
+          "description": "Assurer une retraite confortable sans dépendre de la vente de l'entreprise",
+          "target_amount": 2500000,
+          "timeline": "13 ans (à 65 ans)"
+        },
+        {
+          "description": "Léguer un patrimoine équitable aux trois enfants malgré la reprise d'entreprise",
+          "target_amount": null,
+          "timeline": "Planification testamentaire"
+        }
+      ]
+    },
+    "concerns": [
+      {
+        "topic": "Volatilité des placements obligataires",
+        "description": "L'héritage est actuellement dans des obligations, mais Marie-Claude s'inquiète de l'impact des variations de taux d'intérêt sur la valeur du portefeuille",
+        "related_chapters": [
+          21,
+          22
+        ]
+      },
+      {
+        "topic": "Diversification du patrimoine",
+        "description": "Trop de richesse concentrée dans l'entreprise familiale, besoin de diversifier avec des actions et obligations sans compromettre le contrôle de l'entreprise",
+        "related_chapters": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "topic": "Stratégie de transfert équitable",
+        "description": "Comment structurer le transfert de l'entreprise à Julien et Camille tout en compensant Alexandre qui ne sera pas impliqué",
+        "related_chapters": [
+          20
+        ]
+      }
+    ],
+    "risk_profile": {
+      "risk_tolerance": "Modérée avec tendance conservatrice pour les fonds de retraite, plus agressive pour la croissance à long terme",
+      "risk_tolerance_score": 6,
+      "knowledge_level": "Intermédiaire - comprend les concepts de base mais a besoin d'explications pour les stratégies complexes",
+      "involvement_level": "Modérément impliquée - veut comprendre les décisions mais préfère déléguer l'exécution",
+      "emotional_reactions": "Stable généralement, mais devient anxieuse lors de corrections majeures du marché, tendance à vouloir protéger les acquis"
+    },
+    "advisor_recommendations_context": [
+      {
+        "recommendation_topic": "Stratégie d'échelonnement obligataire pour l'héritage",
+        "context": "Gérer le risque de taux d'intérêt tout en générant un revenu prévisible pour compléter les revenus d'entreprise",
+        "related_chapters": [
+          21,
+          22
+        ]
+      },
+      {
+        "recommendation_topic": "Allocation actions de croissance vs actions à dividendes",
+        "context": "Équilibrer la croissance pour la retraite avec des revenus de dividendes pour diversifier les sources de revenus de l'entreprise",
+        "related_chapters": [
+          20
+        ]
+      },
+      {
+        "recommendation_topic": "Utilisation d'options pour protéger le portefeuille",
+        "context": "Considérer des stratégies avec options pour protéger les investissements pendant la période de transition de l'entreprise",
+        "related_chapters": [
+          20
+        ]
+      }
+    ],
+    "narrative_hooks": [
+      "Offre d'achat surprise de 3,2M$ qui remet en question la stratégie de transfert aux enfants",
+      "Héritage paternel de 400 000$ en obligations qui perdent de la valeur avec la hausse des taux",
+      "Tension familiale potentielle entre les enfants impliqués dans l'entreprise et Alexandre qui sera exclu",
+      "Pression temporelle car Julien veut reprendre l'entreprise mais Marie-Claude n'est pas certaine d'être prête financièrement",
+      "Questionnement sur l'analyse technique vs fondamentale pour gérer l'héritage obligataire"
+    ]
+  },
+  "cost": {
+    "model": "claude-sonnet-4-20250514",
+    "input": "$0.0335",
+    "output": "$0.0294",
+    "embeddings": "$0.0000",
+    "total": "$0.0629"
+  },
+  "usage": {
+    "input_tokens": 11165,
+    "output_tokens": 1962,
+    "embedding_tokens": 0
+  }
+}

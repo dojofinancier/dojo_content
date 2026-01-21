@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine rencontre Marc, 52 ans, qui traverse un divorce apr\u00e8s 18 ans de mariage. Marc poss\u00e8de un REER de 450 000$, dont 280 000$ ont \u00e9t\u00e9 accumul\u00e9s durant le mariage. Il demande conseil sur les implications de la s\u00e9paration pour ses comptes enregistr\u00e9s. Quelle recommandation le conseiller devrait-il formuler concernant le transfert potentiel d'actifs REER \u00e0 l'ex-conjointe?",
+      "options": {
+        "A": "Le conseiller devrait recommander \u00e0 Marc de retirer 280 000$ de son REER et de verser cette somme \u00e0 son ex-conjointe, qui pourra ensuite cotiser ce montant dans son propre REER en utilisant les droits de cotisation inutilis\u00e9s, \u00e9vitant ainsi l'imposition imm\u00e9diate.",
+        "B": "Le conseiller devrait informer Marc que seule la portion de 280 000$ accumul\u00e9e durant le mariage peut \u00eatre transf\u00e9r\u00e9e sans incidence fiscale, et que ce transfert doit \u00eatre effectu\u00e9 avant la finalisation du divorce pour b\u00e9n\u00e9ficier de l'exemption fiscale pr\u00e9vue pour les conjoints.",
+        "C": "Le conseiller devrait informer Marc qu'un transfert d'actifs REER \u00e0 son ex-conjointe peut \u00eatre effectu\u00e9 sans incidence fiscale imm\u00e9diate s'il est effectu\u00e9 dans le cadre d'un r\u00e8glement de s\u00e9paration ou de divorce, et recommander une consultation avec un avocat sp\u00e9cialis\u00e9 pour d\u00e9terminer la portion assujettie au partage.",
+        "D": "Le conseiller devrait expliquer \u00e0 Marc qu'un transfert d'actifs REER \u00e0 son ex-conjointe est possible sans cons\u00e9quence fiscale uniquement si le couple \u00e9tait l\u00e9galement mari\u00e9, et recommander de transf\u00e9rer la totalit\u00e9 du REER de 450 000$ pour \u00e9viter toute contestation future."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La Loi de l'imp\u00f4t sur le revenu permet les transferts de REER entre conjoints ou ex-conjoints en franchise d'imp\u00f4t lorsqu'ils sont effectu\u00e9s conform\u00e9ment \u00e0 un jugement, une ordonnance ou un accord \u00e9crit de s\u00e9paration ou de divorce. Le conseiller doit reconna\u00eetre les limites de son expertise: bien qu'il puisse expliquer les aspects fiscaux du transfert, la d\u00e9termination de la portion du REER assujettie au partage rel\u00e8ve du droit familial provincial et n\u00e9cessite l'intervention d'un avocat sp\u00e9cialis\u00e9. Il est inappropri\u00e9 pour le conseiller de d\u00e9terminer lui-m\u00eame les montants \u00e0 partager.",
+      "concept_tested": "Traitement fiscal des transferts REER lors d'une rupture conjugale et limites du r\u00f4le du conseiller",
+      "difficulty_notes": "La question exige de distinguer les implications fiscales (domaine du conseiller) des aspects juridiques du partage (domaine de l'avocat), et de comprendre les limites professionnelles du conseiller en gestion de patrimoine.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait croire que l'exemption fiscale pour transferts entre conjoints expire d\u00e8s la finalisation du divorce, alors qu'elle s'applique aussi aux transferts effectu\u00e9s conform\u00e9ment \u00e0 un jugement ou une ordonnance de s\u00e9paration apr\u00e8s le divorce."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait confondre le m\u00e9canisme de transfert direct REER \u00e0 REER (formulaire T2220) avec un retrait suivi d'une cotisation, ce qui g\u00e9n\u00e9rerait effectivement une imposition pour Marc et des limites de cotisation pour l'ex-conjointe."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait correctement identifier que le statut de mariage l\u00e9gal est requis (excluant les unions de fait pour ce type de transfert), mais se tromper en sugg\u00e9rant le transfert de la totalit\u00e9 du REER alors que seule la portion matrimoniale est g\u00e9n\u00e9ralement vis\u00e9e par le partage."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:15:31.461269",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:15:31.524795",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 1,
+  "timestamp": "2026-01-09T12:15:31.525796"
+}

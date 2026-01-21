@@ -1,0 +1,1662 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Emma, 45 ans, participe \u00e0 un REER collectif o\u00f9 l'employeur verse une cotisation \u00e9quivalente \u00e0 la sienne via la paie. Quelle est la caract\u00e9ristique fiscale principale des cotisations patronales au REER collectif et quelle contrainte de cotisation s'applique?",
+      "options": {
+        "A": "Les cotisations patronales sont trait\u00e9es comme r\u00e9mun\u00e9ration imposable et sont compt\u00e9es dans un plafond distinct li\u00e9 au rajustement de pension (PA); elles seraient trait\u00e9es via le PA, laissant inchang\u00e9 le droit de cotisation REER de l'employ\u00e9.",
+        "B": "Les cotisations patronales sont trait\u00e9es comme un avantage imposable inclus dans le revenu d'emploi; la somme des cotisations patronales et salariales doit respecter le plafond de cotisation REER de l'employ\u00e9.",
+        "C": "Les cotisations patronales sont incluses dans le revenu d'emploi, mais l'employ\u00e9 peut d\u00e9clarer cette m\u00eame somme comme cotisation REER d\u00e9ductible sur sa d\u00e9claration, ce qui permettrait d'ajuster son plafond de cotisation.",
+        "D": "Les cotisations patronales sont consid\u00e9r\u00e9es comme des versements affect\u00e9s au compte REER sans incidence fiscale imm\u00e9diate; les cotisations salariales seraient consid\u00e9r\u00e9es comme relevant du plafond individuel de l'employ\u00e9."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Traitement fiscal des cotisations au REER collectif et plafond de cotisation REER",
+      "difficulty_notes": "Peut pr\u00eater \u00e0 confusion parce que l'avantage imposable est d\u00e9duit diff\u00e9remment \u00e0 la paie vs. lors de la d\u00e9claration fiscale; il faut distinguer traitement \u00e0 la source et plafond global des cotisations.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond le traitement effectif (inclusion au revenu) avec l'id\u00e9e que les apports affect\u00e9s au compte n'ont pas d'effet sur le plafond; plausible si l'on assimile au fonctionnement d'autres r\u00e9gimes."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique la notion r\u00e9elle du rajustement de pension (PA) \u00e0 une cotisation REER collective, confusion fr\u00e9quente entre r\u00e8gles de r\u00e9gimes de pension et limites REER."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Raisonnement partiellement correct (inclusion au revenu) mais erreur d'application sur la d\u00e9ductibilit\u00e9; plausible pour qui confond l'inscription au revenu et la possibilit\u00e9 de r\u00e9clamer une d\u00e9duction distincte."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:41:16.282801",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Les cotisations patronales vers\u00e9es \u00e0 un REER collectif sont trait\u00e9es comme un avantage imposable et sont incluses dans le revenu d'emploi de l'employ\u00e9 au moment du versement; elles n'\u00e9chappent pas \u00e0 l'imposition imm\u00e9diate. Parce qu'elles constituent des cotisations affect\u00e9es au compte de l'employ\u00e9, ces montants s'ajoutent aux cotisations salariales et doivent, ensemble, respecter le plafond de cotisation REER de l'employ\u00e9. Pourquoi D est incorrecte: elle affirme qu'il n'y a pas d'incidence fiscale imm\u00e9diate, ce qui est faux puisque l'avantage est inclus dans le revenu. Pourquoi A est incorrecte: elle confond le rajustement de pension (PA) applicable aux r\u00e9gimes de pension avec le traitement des cotisations patronales au REER collectif. Pourquoi C est incorrecte: m\u00eame si l'avantage est inclus dans le revenu, on ne peut pas l'utiliser pour \u00abaugmenter\u00bb s\u00e9par\u00e9ment le droit de cotisation \u2014 les cotisations patronales sont d\u00e9j\u00e0 compt\u00e9es dans le plafond REER.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.965693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e, r\u00e9aliste et adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire canadienne. Le sujet (traitement fiscal des cotisations patronales au REER collectif) est pertinent et la bonne r\u00e9ponse B est correcte. L'explication fournie est claire et p\u00e9dagogique, et les distracteurs repr\u00e9sentent des erreurs plausibles que des candidats pourraient commettre.\n\nCommentaires d\u00e9taill\u00e9s par crit\u00e8re :\n1) Alignement contenu (0.95) : La question utilise la terminologie pertinente (REER collectif, cotisations patronales, rajustement de pension) et couvre un point de fiscalit\u00e9 pratique. Tr\u00e8s bon alignement avec le programme attendu. Une petite r\u00e9serve : la mention \u00ab rajustement de pension (PA) \u00bb pourrait pr\u00eater \u00e0 confusion si elle n'est pas d\u00e9finie, mais dans l'ensemble c'est acceptable.\n\n2) Calibration difficult\u00e9 (0.80) : Niveau appropri\u00e9 pour un examen r\u00e9glementaire \u2014 n\u00e9cessite connaissance sp\u00e9cifique et application de la r\u00e8gle fiscale, mais pas un raisonnement arithm\u00e9tique complexe. Peut se r\u00e9soudre en 60\u201390 secondes par un candidat pr\u00e9par\u00e9.\n\n3) Comp\u00e9tences cognitives (0.85) : Teste l'application et l'\u00e9limination logique, pas du simple rep\u00e9rage de mot-cl\u00e9. La formulation force \u00e0 distinguer des concepts voisins (avantage imposable vs. impact sur la cotisation REER).\n\n4) Qualit\u00e9 des distracteurs (0.90) : Bien construits \u2014 chaque distracteur est plausible et refl\u00e8te une erreur courante (confusion avec PA, id\u00e9e d'absence d'imposition imm\u00e9diate, ou mauvaise interpr\u00e9tation sur la d\u00e9ductibilit\u00e9). Ils ne sont pas manifestement absurdes et sont grammaticalement corrects.\n\n5) Pr\u00e9cision num\u00e9rique (1.00) : Pas de nombres requis pour cette question conceptuelle; aucun probl\u00e8me num\u00e9rique ou d'unit\u00e9s.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Profil simple et cr\u00e9dible (Emma, 45 ans). Le contexte d'un REER collectif avec \u00e9galisation par paie est r\u00e9aliste et professionnel.\n\n7) D\u00e9tection d'anti-mod\u00e8les (0.90) : Les options sont distinctes et aucune n'est une reformulation triviale d'une autre. Aucune utilisation abusive de mots absolus. L\u00e9g\u00e8re diff\u00e9rence de longueur entre les options (A est plus longue) mais cela ne biaise pas significativement.\n\n8) Qualit\u00e9 de l'explication (0.90) : L'explication justifie pourquoi B est correcte et explique bri\u00e8vement pourquoi A, C et D sont incorrectes. P\u00e9dagogiquement solide pour l'apprentissage.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.80) : La question est compr\u00e9hensible et professionnelle. Remarque mineure : le texte transmis contient des s\u00e9quences d'\u00e9chappement Unicode (ex. \"trait\\u00e9es\") \u2014 cela semble \u00eatre un artefact d'encodage et peut nuire \u00e0 l'apparence dans le QCM final. Le langage est par ailleurs correct.\n\nConclusion : La question est approuvable pour usage en pr\u00e9paration d'examen; elle atteint les seuils requis pour les crit\u00e8res critiques et obtient une note globale \u00e9lev\u00e9e.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.8,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2443,
+            "completion_tokens": 2114,
+            "total_tokens": 4557
+          }
+        },
+        "timestamp": "2026-01-07T17:58:02.777452"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Dans un REER collectif typique, \u00e0 quel moment les cotisations patronales deviennent-elles acquises (vested) pour l'employ\u00e9?",
+      "options": {
+        "A": "Elles sont acquises apr\u00e8s une p\u00e9riode d'anciennet\u00e9 fix\u00e9e par l'employeur.",
+        "B": "Elles sont acquises apr\u00e8s conversion en prestations lors d'un d\u00e9part en retraite.",
+        "C": "Les cotisations patronales sont acquises d\u00e8s qu'elles sont vers\u00e9es.",
+        "D": "Les cotisations deviennent acquises au moment du retrait par l'employ\u00e9."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Vesting des cotisations patronales dans un REER collectif",
+      "difficulty_notes": "Difficile car il existe des exceptions (plans qui immobilisent les cotisations), il faut donc conna\u00eetre la r\u00e8gle g\u00e9n\u00e9rale et reconna\u00eetre les exceptions possibles.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confusion avec r\u00e9gimes o\u00f9 un calendrier d'acquisition d\u00e9pend de l'anciennet\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond l'acquisition avec l'acc\u00e8s aux fonds ou l'implication fiscale au retrait."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique la logique de conversion en prestations (rente) plut\u00f4t qu'au versement des cotisations."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:41:16.282673",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Dans un REER collectif, les cotisations patronales sont vers\u00e9es directement au compte REER de l'employ\u00e9 et deviennent sa propri\u00e9t\u00e9 d\u00e8s le d\u00e9p\u00f4t, sans p\u00e9riode d'acquisition distincte; contrairement aux r\u00e9gimes de pension, il n'y a g\u00e9n\u00e9ralement pas de vesting diff\u00e9r\u00e9. Ce principe relie directement au concept de vesting: dans un REER collectif les contributions sont imm\u00e9diatement acquises \u00e0 l'employ\u00e9, alors que seuls certains r\u00e9gimes de pension pr\u00e9voient des d\u00e9lais d'anciennet\u00e9.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.966693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente, claire et correctement cibl\u00e9e pour des examens de finance r\u00e9glementaire canadiens sur les r\u00e9gimes de retraite et les produits d'\u00e9pargne enregistr\u00e9s. La bonne r\u00e9ponse (C) est correcte et l'explication fournie est concise et didactique. D\u00e9tails par crit\u00e8re :\n\n1) Alignement du contenu (1.0) : La question porte directement sur un concept fondamental (vesting) appliqu\u00e9 aux REER collectifs. La terminologie est appropri\u00e9e et la port\u00e9e est ad\u00e9quate pour le programme.\n\n2) Calibration de la difficult\u00e9 (0.80) : Il s'agit d'une question factuelle de connaissance/concept, plut\u00f4t simple. Pour des examens r\u00e9glementaires, ce type de question est acceptable comme \u00e9l\u00e9ment de base mais n'exige pas de raisonnement complexe. La difficult\u00e9 est donc l\u00e9g\u00e8rement sup\u00e9rieure au pur trivia car elle demande de distinguer REER collectifs et r\u00e9gimes de pension.\n\n3) Ciblage des comp\u00e9tences cognitives (0.80) : La question teste la compr\u00e9hension et l'application d'un concept (vesting). Ce n'est pas un item d'analyse sophistiqu\u00e9e, mais il oblige le candidat \u00e0 appliquer un concept \u00e0 un type pr\u00e9cis de r\u00e9gime (REER collectif) \u2014 ce qui est appropri\u00e9 pour un MCQ.\n\n4) Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont plausibles et refl\u00e8tent des confusions courantes (confusion avec les r\u00e9gimes de pension, moment de conversion en prestations, moment du retrait). Aucun distracteur n'est \u00e9videmment absurde, et les options sont de longueur comparable.\n\n5) Pr\u00e9cision num\u00e9rique (1.0) : Item non num\u00e9rique \u2014 crit\u00e8re pleinement satisfait (aucune donn\u00e9e manquante ni ambigu\u00eft\u00e9 de calcul).\n\n6) R\u00e9alisme et contexte professionnel (1.0) : Sc\u00e9nario conceptuel r\u00e9aliste; la formulation \u00ab REER collectif typique \u00bb est acceptable et professionnelle.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.90) : Pas d'anti-mod\u00e8les \u00e9vidents (pas de r\u00e9ponses r\u00e9p\u00e9t\u00e9es uniquement par formulation, pas d'absolus trompeurs, pas de longueur notablement diff\u00e9rente). L'utilisation du terme \u00ab acquises (vested) \u00bb est appropri\u00e9e et non redondante.\n\n8) Qualit\u00e9 de l'explication (0.90) : L'explication fournie explique clairement pourquoi C est correcte et fait la comparaison utile avec les r\u00e9gimes de pension. Elle pourrait \u00eatre enrichie par une phrase expliquant pourquoi les autres options sont incorrectes, mais elle reste p\u00e9dagogique et acceptable.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : Formulation claire en fran\u00e7ais correct. Les options sont compr\u00e9hensibles et grammaticalement correctes.\n\nConclusion : La question est de bonne qualit\u00e9 pour un examen r\u00e9glementaire. Elle couvre un concept fondamental de fa\u00e7on claire et p\u00e9dagogique, avec des distracteurs plausibles et une explication utile. Elle peut \u00eatre utilis\u00e9e telle quelle, ou l\u00e9g\u00e8rement am\u00e9lior\u00e9e pour augmenter le niveau cognitif si souhait\u00e9.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2117,
+            "completion_tokens": 2029,
+            "total_tokens": 4146
+          }
+        },
+        "timestamp": "2026-01-07T17:58:23.697083"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Quelle affirmation distingue le mieux un REER collectif d'un r\u00e9gime de pension agr\u00e9\u00e9 (RPA)?",
+      "options": {
+        "A": "Un REER collectif rel\u00e8ve des r\u00e8gles fiscales mais fournit des droits acquis semblables \u00e0 un RPA, avec des restrictions de transf\u00e9rabilit\u00e9 et des protections de cr\u00e9anciers align\u00e9es sur la l\u00e9gislation provinciale des r\u00e9gimes de retraite.",
+        "B": "Un REER collectif est principalement r\u00e9gi par les lois fiscales et, comme un RPA, exige un provisionnement actuariel minimal et des r\u00e8gles de garanties pour les prestations; le RPA, lui, ajoute des exigences de transfert et de fiducie distinctes.",
+        "C": "Les cotisations patronales vers\u00e9es \u00e0 un REER collectif sont trait\u00e9es comme une d\u00e9duction fiscale pour l'employeur et ne sont pas incluses au revenu d'emploi du salari\u00e9, tandis qu'un RPA impose des r\u00e8gles d'imposition diff\u00e9r\u00e9e et de provisionnement distinctes.",
+        "D": "Un REER collectif est r\u00e9gi par les lois fiscales et traite les cotisations patronales comme un avantage imposable inclus au revenu d'emploi, tandis qu'un RPA est r\u00e9gi par les lois sur les r\u00e9gimes de retraite et ob\u00e9it \u00e0 des r\u00e8gles de provisionnement et de transfert sp\u00e9cifiques."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Diff\u00e9rence r\u00e9glementaire entre REER collectif et r\u00e9gime de pension agr\u00e9\u00e9",
+      "difficulty_notes": "Niveau de difficult\u00e9 mod\u00e9r\u00e9 d\u00fb au chevauchement des aspects fiscaux et de protection des prestations; il faut distinguer la sph\u00e8re d'application (fiscal vs. l\u00e9gislative) et les cons\u00e9quences pratiques.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "M\u00e9lange r\u00e9el de concepts de provisionnement et de garanties propres aux RPA ; un candidat peut supposer que des r\u00e9gimes collectifs REER imposent des exigences actuarielle similaires."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confusion entre le traitement fiscal des cotisations employeur et l'imposition du salari\u00e9 ; la logique de d\u00e9ductibilit\u00e9 pour l'employeur existe, ce qui rend l'option plausible pour un candidat press\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les deux types de r\u00e9gimes visent la retraite et prot\u00e8gent les prestations ; un candidat peut confondre la port\u00e9e des protections et en conclure \u00e0 tort qu'elles sont align\u00e9es sur la l\u00e9gislation des RPA."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:41:16.282673",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Un REER collectif est principalement r\u00e9gi par les lois fiscales et les cotisations patronales y sont trait\u00e9es comme des avantages imposables pour le salari\u00e9 plut\u00f4t que soumis aux r\u00e8gles de provisionnement et de fiducie des r\u00e9gimes de retraite. Un RPA est r\u00e9gi par la l\u00e9gislation sur les r\u00e9gimes de retraite et comporte des obligations de financement actuariel, des r\u00e8gles de transfert et des exigences de fiducie distinctes. C'est donc la diff\u00e9rence r\u00e9glementaire fondamentale \u2014 fiscalit\u00e9 vs. r\u00e9gime de pension \u2014 qui distingue les deux.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.966693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : la question est pertinente pour un examen de finance r\u00e9glementaire canadienne et met en contraste, de fa\u00e7on professionnelle, les caract\u00e9ristiques r\u00e9glementaires et fiscales d'un REER collectif (group RRSP) et d'un r\u00e9gime de pension agr\u00e9\u00e9 (RPA). La bonne r\u00e9ponse (D) est correcte et l'explication fournie identifie la distinction fondamentale : r\u00e9gime r\u00e9gi par la loi fiscale (REER collectif) versus r\u00e9gime r\u00e9gi par la l\u00e9gislation des r\u00e9gimes de retraite (RPA) avec obligations de provisionnement, r\u00e8gles de transfert et exigences de fiducie.\n\nCommentaires par crit\u00e8re :\n- Alignement du contenu (0.90) : Le vocabulaire et le sujet sont appropri\u00e9s pour le programme (distinction fiscalit\u00e9 vs. lois sur les r\u00e9gimes de retraite). La question utilise la terminologie attendue (REER collectif, RPA, provisionnement, fiducie).\n- Calibration de la difficult\u00e9 (0.80) : La question rel\u00e8ve plut\u00f4t de la connaissance conceptuelle appliqu\u00e9e. Ce n'est pas du simple trivia car les distracteurs sont techniquement plausibles, ce qui exige une \u00e9limination raisonn\u00e9e, mais elle reste de difficult\u00e9 moyenne (r\u00e9soluble en 60\u201390 s par candidat pr\u00e9par\u00e9).\n- Comp\u00e9tences cognitives (0.80) : Teste la compr\u00e9hension et l'analyse comparative; demande d'\u00e9liminer des distracteurs plausibles plut\u00f4t que de m\u00e9moriser un chiffre. Ce n'est pas un calcul complexe mais exige un raisonnement professionnel.\n- Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont plausibles et bas\u00e9s sur erreurs communes (confusion entre r\u00e8gles fiscales et obligations de pension, attribution des cotisations, exigence d'\u00e9valuation actuarielle). Aucun distracteur n'est manifestement absurde. Ils sont de longueur comparable.\n- Pr\u00e9cision num\u00e9rique (1.00) : Non applicable (aucun calcul requis) ; aucune ambigu\u00eft\u00e9 num\u00e9rique.\n- R\u00e9alisme du sc\u00e9nario (1.00) : Format conceptuel appropri\u00e9 au contexte professionnel ; situation r\u00e9aliste et utile pour la formation r\u00e9glementaire.\n- D\u00e9tection des anti-mod\u00e8les (0.90) : Pas d'absolutisme probl\u00e9matique, pas de r\u00e9p\u00e9tition de formulation identique; l\u00e9g\u00e8re variation de longueur acceptable. Les options B et A contiennent des d\u00e9tails techniques incorrects mais plausibles \u2014 ce qui est souhaitable pour un bon distracteur.\n- Qualit\u00e9 de l'explication (0.90) : L'explication justifie clairement pourquoi D est correcte (taxation des cotisations employer aux REER collectifs vs. obligations de fiducie et de provisionnement des RPA). L'explication pourrait \u00eatre enrichie en expliquant pourquoi chaque distracteur est incorrect, mais elle est d\u00e9j\u00e0 p\u00e9dagogique pour l'essentiel.\n- Clart\u00e9 et lisibilit\u00e9 (0.95) : La formulation est professionnelle et compr\u00e9hensible en fran\u00e7ais. Remarque technique : le texte donn\u00e9 contient des s\u00e9quences d'\u00e9chappement JSON (par ex. \"\\u00e9\") \u2014 en production, pr\u00e9senter les accents directement am\u00e9liore la lisibilit\u00e9.\n\nPoints mineurs \u00e0 noter :\n- Il existe des nuances pratiques dans le traitement fiscal des contributions li\u00e9es aux r\u00e9gimes collectifs (par ex. certaines m\u00e9thodes de versement ou conventions employeur/employ\u00e9 peuvent modifier le traitement op\u00e9rationnel). Pour un MCQ ciblant la distinction r\u00e9glementaire, la formulation \u00ab les cotisations patronales y sont trait\u00e9es comme un avantage imposable \u00bb est acceptable mais il peut \u00eatre utile de pr\u00e9ciser \u00ab en r\u00e8gle g\u00e9n\u00e9rale \u00bb si l'on veut tenir compte d'exceptions rares.\n- L'explication gagnerait en valeur p\u00e9dagogique si elle pr\u00e9cisait bri\u00e8vement pourquoi A, B et C sont incorrectes (pour montrer aux candidats les erreurs de raisonnement typiques).",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2340,
+            "completion_tokens": 2533,
+            "total_tokens": 4873
+          }
+        },
+        "timestamp": "2026-01-07T17:58:10.598957"
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Jusqu'\u00e0 quelle date un employeur doit-il verser ses cotisations \u00e0 un r\u00e9gime de pension agr\u00e9\u00e9 pour qu'elles soient d\u00e9ductibles pour l'ann\u00e9e d'imposition consid\u00e9r\u00e9e, et quelle est la date limite distincte pour les cotisations salariales des employ\u00e9s?",
+      "options": {
+        "A": "Les cotisations patronales et salariales doivent \u00eatre vers\u00e9es durant l'ann\u00e9e d'imposition ou dans les 120 jours suivant sa cl\u00f4ture; la d\u00e9duction est permise pour les deux types si elles sont pay\u00e9es au plus tard \u00e0 l'expiration de ces 120 jours.",
+        "B": "Les cotisations patronales doivent \u00eatre vers\u00e9es durant l'ann\u00e9e ou dans les 120 jours apr\u00e8s sa cl\u00f4ture; pour les cotisations salariales, il suffit qu'elles aient \u00e9t\u00e9 retenues sur la paie avant le 31 d\u00e9cembre et qu'elles soient vers\u00e9es au r\u00e9gime dans les 120 jours suivants.",
+        "C": "Les cotisations patronales doivent \u00eatre vers\u00e9es durant l'ann\u00e9e d'imposition ou dans les 120 jours suivant la fin de celle-ci; les cotisations salariales doivent \u00eatre effectu\u00e9es avant le 31 d\u00e9cembre de l'ann\u00e9e pour laquelle la d\u00e9duction est demand\u00e9e.",
+        "D": "Les cotisations patronales sont d\u00e9ductibles si elles sont vers\u00e9es durant l'ann\u00e9e d'imposition ou dans les 60 jours suivant sa cl\u00f4ture (r\u00e8gle analogue aux REER); les cotisations salariales doivent \u00eatre vers\u00e9es avant le 31 d\u00e9cembre de l'ann\u00e9e vis\u00e9e."
+      },
+      "correct_answer": "C",
+      "concept_tested": "D\u00e9ductibilit\u00e9 fiscale et d\u00e9lais de versement des cotisations aux RPA",
+      "difficulty_notes": "N\u00e9cessite de distinguer les d\u00e9lais diff\u00e9rents pour l'employeur et pour l'employ\u00e9; confusion fr\u00e9quente entre dates de paiement et p\u00e9riodes fiscales.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la r\u00e8gle r\u00e9elle de 120 jours applicable aux cotisations patronales avec le d\u00e9lai pour les cotisations salariales, ce qui para\u00eet coh\u00e9rent pour qui conna\u00eet la r\u00e8gle des 120 jours."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique \u00e0 tort le d\u00e9lai de 60 jours des REER aux cotisations patronales d'un RPA; un candidat familier des \u00e9ch\u00e9ances REER pourrait extrapoler cette r\u00e8gle par analogie."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Retient la partie correcte sur la r\u00e9tention \u00e0 la source et le d\u00e9lai de 120 jours pour les employeurs, mais oublie que les cotisations salariales exigent un versement effectif avant le 31 d\u00e9cembre pour la d\u00e9duction."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:43:02.525239",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Les cotisations patronales \u00e0 un r\u00e9gime de pension agr\u00e9\u00e9 sont d\u00e9ductibles pour l'employeur si elles sont vers\u00e9es pendant l'ann\u00e9e d'imposition ou au plus tard dans les 120 jours suivant la fin de celle-ci; les cotisations salariales des employ\u00e9s doivent, pour \u00eatre d\u00e9ductibles pour l'ann\u00e9e vis\u00e9e, \u00eatre vers\u00e9es au r\u00e9gime avant le 31 d\u00e9cembre de cette ann\u00e9e. Cela illustre la distinction cl\u00e9 en fiscalit\u00e9 des RPA entre le d\u00e9lai de 120 jours accord\u00e9 aux employeurs (li\u00e9 \u00e0 la cl\u00f4ture d'exercice) et l'exigence de versement li\u00e9 \u00e0 l'ann\u00e9e civile pour les employ\u00e9s. Pourquoi A est incorrecte: elle \u00e9tend ind\u00fbment le d\u00e9lai de 120 jours aux cotisations salariales. Pourquoi D est incorrecte: elle confond le d\u00e9lai patronal avec le d\u00e9lai REER de 60 jours plut\u00f4t qu'avec le vrai d\u00e9lai de 120 jours. Pourquoi B est incorrecte: elle suppose qu'une retenue salariale avant le 31 d\u00e9cembre suffit et que le versement peut attendre 120 jours, alors que la remise au r\u00e9gime doit \u00eatre faite avant le 31 d\u00e9cembre pour la d\u00e9duction des employ\u00e9s.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.967693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s par crit\u00e8re (en fran\u00e7ais)\n\n1. Alignement avec le contenu (1.0) :\nLa question porte pr\u00e9cis\u00e9ment sur les \u00e9ch\u00e9ances fiscales applicables aux cotisations \u00e0 un r\u00e9gime de pension agr\u00e9\u00e9 (RPA) au Canada, sujet attendu dans un cours/examen de finance r\u00e9glementaire. La terminologie (\u00ab cotisations patronales \u00bb, \u00ab cotisations salariales \u00bb, \u00ab 120 jours \u00bb, \u00ab 31 d\u00e9cembre \u00bb) est appropri\u00e9e et conforme au vocabulaire professionnel.\n\n2. Calibration de la difficult\u00e9 (0.9) :\nLe niveau est adapt\u00e9 \u00e0 un examen professionnel : il demande de conna\u00eetre et de distinguer deux r\u00e8gles similaires mais diff\u00e9rentes (d\u00e9lais pour l'employeur vs l'employ\u00e9). Ce n'est pas un simple mot-cl\u00e9, mais la question reste essentiellement factuelle \u2014 ce qui est acceptable pour ce type d'objet d'apprentissage. La dur\u00e9e estim\u00e9e de r\u00e9solution (\u2248 60\u201390 s) est raisonnable.\n\n3. Ciblage des comp\u00e9tences cognitives (0.8) :\nLa question \u00e9value surtout la connaissance et la discrimination conceptuelle (compr\u00e9hension appliqu\u00e9e). Ce n'est pas un probl\u00e8me de raisonnement multi-\u00e9tapes complexe ni un calcul, mais elle force une logique d'\u00e9limination entre options proches \u2014 ce qui est pertinent. Pour \u00eatre plus exigeante cognitive- ment, on pourrait incorporer un bref sc\u00e9nario avec des dates effectives.\n\n4. Qualit\u00e9 des distracteurs (0.9) :\nLes distracteurs sont plausibles et fond\u00e9s sur des erreurs courantes : \u00e9tendre le d\u00e9lai de 120 jours aux retenues salariales (A), confondre retenue sur paie et versement au r\u00e9gime (B), et appliquer \u00e0 tort le d\u00e9lai REER de 60 jours (D). Aucun distracteur n'est absurde et ils testent des confusions r\u00e9elles.\n\n5. Pr\u00e9cision num\u00e9rique et computationnelle (1.0) :\nLes nombres clefs (120 jours, 31 d\u00e9cembre, 60 jours) sont fournis clairement et coh\u00e9rents. Il n'y a pas d'ambigu\u00eft\u00e9 d'arrondi ou d'unit\u00e9s.\n\n6. R\u00e9alisme du sc\u00e9nario et contexte professionnel (1.0) :\nLa question est r\u00e9aliste et refl\u00e8te une distinction pratique importante en fiscalit\u00e9 des RPA. Le format conceptuel est appropri\u00e9 pour la pr\u00e9paration professionnelle.\n\n7. D\u00e9tection des anti-mod\u00e8les (0.9) :\nLes options sont bien diff\u00e9renci\u00e9es et il n'y a pas d'utilisation inappropri\u00e9e de mots absolus. La longueur des options est comparable; aucune r\u00e9ponse n'est manifestement plus longue pour trahir la bonne option.\n\n8. Qualit\u00e9 de l'explication (0.9) :\nL'explication fournie justifie correctement pourquoi C est la bonne r\u00e9ponse et explique bri\u00e8vement pourquoi A, B et D sont incorrectes. Elle est p\u00e9dagogique et aide \u00e0 comprendre la distinction cl\u00e9. On pourrait renforcer l'explication en pr\u00e9cisant que le \u00ab 120 jours \u00bb se r\u00e9f\u00e8re \u00e0 la fin de l'exercice/ann\u00e9e d'imposition de l'employeur (et non obligatoirement \u00e0 l'ann\u00e9e civile si l'employeur a un exercice non calendaire).\n\n9. Clart\u00e9 et lisibilit\u00e9 (0.95) :\nLa formulation est claire et en bon fran\u00e7ais. Les options sont compr\u00e9hensibles. Seule remarque mineure : les cha\u00eenes Unicode (par ex. \u00ab \\u00eatre \u00bb) semblent \u00eatre un artefact d'encodage et doivent \u00eatre corrig\u00e9es pour la version finale.\n\nConclusion globale : la question est de bonne qualit\u00e9, pertinente pour un examen de finance r\u00e9glementaire canadienne, et peut \u00eatre approuv\u00e9e telle quelle apr\u00e8s corrections mineures d'encodage et une petite am\u00e9lioration d'exactitude r\u00e9dactionnelle concernant la r\u00e9f\u00e9rence \u00e0 l'exercice fiscal de l'employeur.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2566,
+            "completion_tokens": 2357,
+            "total_tokens": 4923
+          }
+        },
+        "timestamp": "2026-01-07T17:58:07.481132"
+      }
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Une banque qui offre un r\u00e9gime de pension \u00e0 ses employ\u00e9s rel\u00e8ve de quelle l\u00e9gislation pour l'agr\u00e9ment du r\u00e9gime et la supervision des prestations?",
+      "options": {
+        "A": "De la l\u00e9gislation provinciale sur les r\u00e9gimes de retraite, car les r\u00e9gimes d'employ\u00e9s sont administr\u00e9s selon le lieu de travail.",
+        "B": "De la Loi sur les normes de prestation de pension (LNPP) f\u00e9d\u00e9rale, car l'entreprise rel\u00e8ve de la comp\u00e9tence f\u00e9d\u00e9rale.",
+        "C": "De la loi provinciale sur les normes d'emploi, car les prestations seraient consid\u00e9r\u00e9es comme conditions de travail locales.",
+        "D": "De la LNPP f\u00e9d\u00e9rale pour l'agr\u00e9ment, mais la surveillance des prestations rel\u00e8verait de la commission provinciale comp\u00e9tente."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Comp\u00e9tence f\u00e9d\u00e9rale vs provinciale pour l'agr\u00e9ment des RPA (LNPP)",
+      "difficulty_notes": "Exige de reconna\u00eetre quels secteurs sont de comp\u00e9tence f\u00e9d\u00e9rale; certaines provinces ont des lois similaires, ce qui peut semer la confusion.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confusion entre comp\u00e9tence f\u00e9d\u00e9rale de l'employeur et lieu physique d'administration; les provinces g\u00e8rent souvent les RPA."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond les prestations de pension avec des conditions d'emploi r\u00e9glement\u00e9es au niveau provincial plut\u00f4t qu'avec la LNPP."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique correctement la LNPP pour l'agr\u00e9ment mais postule \u00e0 tort que la supervision op\u00e9rationnelle rel\u00e8ve d'une autorit\u00e9 provinciale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:43:02.525239",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Une banque est un employeur relevant de la comp\u00e9tence f\u00e9d\u00e9rale, donc son r\u00e9gime de pension d'employ\u00e9s doit \u00eatre agr\u00e9\u00e9 et supervis\u00e9 en vertu de la LNPP f\u00e9d\u00e9rale applicable aux employeurs f\u00e9d\u00e9raux. Le principe test\u00e9 est la r\u00e9partition des comp\u00e9tences : l'agr\u00e9ment des r\u00e9gimes de pension d\u00e9pend de la juridiction constitutionnelle de l'employeur, non du lieu physique du travail. \n\nPourquoi A est incorrecte: Les lois provinciales sur les r\u00e9gimes de retraite s'appliquent aux employeurs de comp\u00e9tence provinciale, pas aux institutions f\u00e9d\u00e9rales comme les banques. \nPourquoi C est incorrecte: Les lois provinciales sur les normes d'emploi r\u00e9gissent les conditions de travail, mais elles ne remplacent pas l'agr\u00e9ment et la supervision des r\u00e9gimes de pension f\u00e9d\u00e9raux. \nPourquoi D est incorrecte: Pour un employeur f\u00e9d\u00e9ral, l'agr\u00e9ment et la surveillance du r\u00e9gime rel\u00e8vent de la comp\u00e9tence f\u00e9d\u00e9rale; il n'y a pas de division automatique entre agr\u00e9ment f\u00e9d\u00e9ral et surveillance provinciale.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.968693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n- Alignement avec le contenu (0.90) : La question porte directement sur la r\u00e9partition des comp\u00e9tences en mati\u00e8re de r\u00e9gimes de pension pour employeurs f\u00e9d\u00e9raux vs provinciaux, un sujet central en finance r\u00e9glementaire canadienne. La terminologie employ\u00e9e (agr\u00e9ment, supervision, LNPP) est appropri\u00e9e. Note : l'abr\u00e9viation \u00ab LNPP \u00bb est utilis\u00e9e sans d\u00e9veloppement \u2014 dans un contexte d'examen il peut \u00eatre pr\u00e9f\u00e9rable d'indiquer le nom complet la premi\u00e8re fois (Loi sur les normes de prestation de pension) pour \u00e9viter toute confusion.\n\n- Calibration de la difficult\u00e9 (0.80) : La question \u00e9value un point de doctrine important mais relativement \u00e9l\u00e9mentaire (rappel et application directe). C'est adapt\u00e9 \u00e0 un examen de base sur la r\u00e9glementation, mais ce n'est pas un item \u00e0 r\u00e9flexion multi-\u00e9tapes. La difficult\u00e9 est acceptable pour une question factuelle de r\u00e9glementation.\n\n- Ciblage des comp\u00e9tences cognitives (0.80) : L'item exige l'application d'un principe (d\u00e9terminer la juridiction de l'employeur), ce qui rel\u00e8ve davantage de la connaissance appliqu\u00e9e que de l'analyse complexe. Il faut toutefois un raisonnement correct (identifier qu'une banque est un employeur f\u00e9d\u00e9ral), donc le niveau cognitif est appropri\u00e9 pour l'objectif p\u00e9dagogique.\n\n- Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs fr\u00e9quentes (confondre lieu de travail et juridiction de l'employeur, confondre lois sur les normes d'emploi et lois sur les r\u00e9gimes de retraite, croire en une division mixte de comp\u00e9tences). Aucun distracteur n'est manifestement absurde et ils aident \u00e0 distinguer candidats inform\u00e9s/moins inform\u00e9s.\n\n- Pr\u00e9cision num\u00e9rique (1.00) : Non applicable (aucun calcul requis). Aucune ambigu\u00eft\u00e9 num\u00e9rique.\n\n- R\u00e9alisme du sc\u00e9nario (1.00) : Sc\u00e9nario tr\u00e8s r\u00e9aliste et professionnel \u2014 une banque employeur est un exemple naturel pour tester la comp\u00e9tence sur les juridictions applicables aux r\u00e9gimes de pension.\n\n- D\u00e9tection des anti-mod\u00e8les (0.90) : Aucun anti-mod\u00e8le significatif. Les options sont de longueur et de structure comparables. Pas d'usage d'absolus trompeurs ni de formulations quasi identiques.\n\n- Qualit\u00e9 de l'explication (0.95) : L'explication fournie est claire, p\u00e9dagogique et explique pourquoi la bonne r\u00e9ponse est correcte et pourquoi les autres sont incorrectes. Elle n'appelle pas \u00e0 l'autorit\u00e9 sans justification. Comme mentionn\u00e9, indiquer le nom complet de la loi la premi\u00e8re fois renforcerait la clart\u00e9.\n\n- Clart\u00e9 et lisibilit\u00e9 (0.95) : Formulation en fran\u00e7ais correcte et compr\u00e9hensible. Les options sont claires. Quelques caract\u00e8res \u00e9chapp\u00e9s dans l'exemple transmis (unicode) semblent \u00eatre un artefact de formatage, mais la langue et la lisibilit\u00e9 sont bonnes.\n\nGlobalement, la question est valide et pertinente pour un examen de finance r\u00e9glementaire canadienne : elle teste un principe fondamental, les distracteurs sont de qualit\u00e9 et l'explication est p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2310,
+            "completion_tokens": 2242,
+            "total_tokens": 4552
+          }
+        },
+        "timestamp": "2026-01-07T17:58:35.136977"
+      }
+    },
+    {
+      "question_id": "q_0007",
+      "question": "Un participant cesse sa participation \u00e0 un r\u00e9gime de retraite \u00e0 prestations d\u00e9termin\u00e9es plus de 10 ans avant son \u00e2ge normal de retraite. Quelles sont les options dont il (ou son survivant) dispose pour disposer de ses droits \u00e0 pension ?",
+      "options": {
+        "A": "Transf\u00e9rer la valeur capitalis\u00e9e au r\u00e9gime du nouvel employeur en supposant que le transfert convertira automatiquement le cr\u00e9dit en prestations identiques et imm\u00e9diatement transf\u00e9rables, \u00e0 condition que le nouveau r\u00e9gime accepte les transferts, puis encaisser ou diff\u00e9rer la rente selon besoin.",
+        "B": "Transf\u00e9rer les droits \u00e0 un autre r\u00e9gime de pension autorisant le transfert, ou \u00e0 un r\u00e9gime d\u2019\u00e9pargne\u2011retraite pr\u00e9vu par r\u00e8glement (p. ex. r\u00e9gime d\u2019\u00e9pargne immobilis\u00e9), ou utiliser les droits pour acheter une rente viag\u00e8re imm\u00e9diate ou diff\u00e9r\u00e9e pr\u00e9vue par r\u00e8glement.",
+        "C": "Transf\u00e9rer la valeur accumul\u00e9e directement dans un r\u00e9gime enregistr\u00e9 individuel (p. ex. REER) afin de maintenir la flexibilit\u00e9 des retraits et de la gestion du capital, puis liquider ou convertir le solde en rente au moment souhait\u00e9.",
+        "D": "Conserver les droits dans le r\u00e9gime d\u2019origine et demander une prestation diff\u00e9r\u00e9e payable \u00e0 l\u2019\u00e2ge normal de retraite, puis transf\u00e9rer ou convertir la prestation accumul\u00e9e en une rente viag\u00e8re au moment de la retraite si le r\u00e9gime le permet."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Transf\u00e9rabilit\u00e9 des droits \u00e0 pension et options de r\u00e8glement lors de cessation de participation",
+      "difficulty_notes": "Difficile car il faut conna\u00eetre l\u2019ensemble des options possibles (transfert vers un autre r\u00e9gime, transfert vers un r\u00e9gime d\u2019\u00e9pargne pr\u00e9vu, achat de rente) et ne pas confondre avec options applicables une fois l\u2019admissibilit\u00e9 atteinte.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat peut confondre la flexibilit\u00e9 des r\u00e9gimes enregistr\u00e9s (REER/CELI) avec les r\u00e8gles de fonds immobilis\u00e9s et penser que un transfert vers un REER r\u00e9sout la question de liquidit\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option m\u00e9lange l\u2019id\u00e9e de prestations diff\u00e9r\u00e9es et de transferts : un candidat peut croire qu\u2019il suffit de laisser les droits au r\u00e9gime d\u2019origine et que tout se convertira librement en rente plus tard."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut retenir la notion r\u00e9elle de transfert entre r\u00e9gimes mais omettre que les modalit\u00e9s et le type de prestations peuvent changer et que l\u2019\u00e9quivalence imm\u00e9diate n\u2019est pas garantie."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:44:54.376760",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Elle d\u00e9crit les options permises lorsqu\u2019un participant cesse sa participation plus de 10 ans avant l\u2019\u00e2ge normal : transf\u00e9rer les droits vers un autre r\u00e9gime qui accepte le transfert, vers un r\u00e9gime d\u2019\u00e9pargne immobilis\u00e9 prescrit (p. ex. un r\u00e9gime d\u2019\u00e9pargne immobilis\u00e9), ou utiliser la valeur pour acheter une rente viag\u00e8re imm\u00e9diate ou diff\u00e9r\u00e9e prescrite. Cela illustre le principe que les droits issus d\u2019un r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es sont transf\u00e9rables uniquement vers des v\u00e9hicules prescrits ou peuvent servir \u00e0 l\u2019achat d\u2019une rente pour pr\u00e9server le caract\u00e8re immobilis\u00e9 de la prestation. Pourquoi C est incorrecte: un transfert direct vers un REER non immobilis\u00e9 n\u2019est g\u00e9n\u00e9ralement pas permis pour des droits immobilis\u00e9s. Pourquoi D est incorrecte: laisser la prestation dans le r\u00e9gime comme prestation diff\u00e9r\u00e9e peut \u00eatre possible, mais l\u2019option omet les restrictions sur les transferts et ne pr\u00e9sente pas les solutions prescrites de disposition imm\u00e9diate. Pourquoi A est incorrecte: on ne peut pas pr\u00e9sumer qu\u2019un transfert au r\u00e9gime du nouvel employeur convertira automatiquement les cr\u00e9dits en prestations identiques sans l\u2019accord du nouveau r\u00e9gime et l\u2019\u00e9quivalence actuarielle.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.969693",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur un point concret et r\u00e9glementairement pertinent (disposition des droits d\u2019un r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es lorsqu\u2019un participant cesse sa participation plus de 10 ans avant l\u2019\u00e2ge normal de retraite). Le libell\u00e9 utilise une terminologie appropri\u00e9e (rente viag\u00e8re, r\u00e9gime immobilis\u00e9, transfert) et les distracteurs sont plausibles et ancr\u00e9s dans des erreurs courantes. Elle demande une connaissance appliqu\u00e9e des r\u00e8gles de transf\u00e9rabilit\u00e9 des droits pensionn\u00e9s et n\u2019est pas de type purement factuel ou triviaux.\n\nCommentaires par crit\u00e8re :\n- Alignement de contenu (0.95) : Tr\u00e8s align\u00e9e avec le sujet l\u00e9gal/r\u00e9glementaire des r\u00e9gimes \u00e0 prestations d\u00e9termin\u00e9es et la notion d\u2019immobilisation des droits. La formulation est en fran\u00e7ais correct. Note l\u00e9g\u00e8rement r\u00e9duite parce que la question ne pr\u00e9cise pas la juridiction (f\u00e9d\u00e9rale/provinciale) ; cela est acceptable mais pourrait \u00eatre indiqu\u00e9 si le mat\u00e9riel du cours le requiert.\n- Calibration de la difficult\u00e9 (0.90) : Niveau d\u2019examen appropri\u00e9 : exige connaissance et application de r\u00e8gles plut\u00f4t qu\u2019un rappel direct. Temps de r\u00e9solution r\u00e9aliste (60\u201390 s).\n- Comp\u00e9tences cognitives (0.90) : Teste l\u2019application et la s\u00e9lection fond\u00e9e sur des contraintes r\u00e9glementaires ; oblige \u00e0 \u00e9liminer les distracteurs plausibles.\n- Qualit\u00e9 des distracteurs (0.90) : A, C et D sont cr\u00e9dibles et refl\u00e8tent des erreurs courantes (pr\u00e9somption d\u2019automaticit\u00e9, transfert vers REER non immobilis\u00e9, laisser les droits en diff\u00e9r\u00e9 sans pr\u00e9ciser les contraintes). L\u00e9g\u00e8re remarque : la r\u00e9ponse A est la plus longue et contient un mot absolu (\u00ab automatiquement \u00bb) qui la rend un peu plus reconnaissable comme incorrecte. Mais globalement bons distracteurs.\n- Pr\u00e9cision num\u00e9rique (1.00) : Question conceptuelle \u2014 aucune donn\u00e9e num\u00e9rique manquante ni hypoth\u00e8se cach\u00e9e ; crit\u00e8re pleinement respect\u00e9.\n- R\u00e9alisme du sc\u00e9nario (1.00) : Sc\u00e9nario r\u00e9aliste et professionnel ; format adapt\u00e9 aux questions r\u00e9glementaires sur les pensions.\n- D\u00e9tection des anti-mod\u00e8les (0.90) : Pas d\u2019usage abusif de termes absolus dans la bonne r\u00e9ponse. Les options ne diff\u00e8rent pas uniquement par la formulation. L\u00e9g\u00e8re disparit\u00e9 de longueur entre options, mais pas critique.\n- Qualit\u00e9 de l\u2019explication (0.90) : L\u2019explication fournie identifie correctement pourquoi B est la bonne r\u00e9ponse et explique succinctement pourquoi C, D et A sont incorrectes. Pour l\u2019apprentissage, l\u2019explication pourrait \u00eatre un peu plus d\u00e9taill\u00e9e sur le concept d\u2019immobilisation et sur les cas o\u00f9 la prestation diff\u00e9r\u00e9e est effectivement possible, mais elle est globalement satisfaisante.\n- Clart\u00e9 et lisibilit\u00e9 (0.80) : Le fran\u00e7ais est correct; toutefois la question contient une formulation maladroite (\u00ab dispose pour disposer de ses droits \u00bb) et le texte brut montre quelques encodages d\u2019\u00e9chappement Unicode dans les options (p. ex. \"Transf\\u00e9rer\"). Les options varient l\u00e9g\u00e8rement en longueur, ce qui peut biaiser les candidats.\n\nConclusion : La question est approuvable pour un examen de finance r\u00e9glementaire canadienne. Elle est pertinente, r\u00e9aliste, bien calibr\u00e9e et p\u00e9dagogiquement utile.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.8,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2584,
+            "completion_tokens": 2131,
+            "total_tokens": 4715
+          }
+        },
+        "timestamp": "2026-01-07T17:58:37.064005"
+      }
+    },
+    {
+      "question_id": "q_0008",
+      "question": "Sophie a particip\u00e9 25 ans \u00e0 un r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es qui accorde 2 % du salaire moyen par ann\u00e9e de service. Les trois meilleures ann\u00e9es parmi ses cinq derni\u00e8res r\u00e9mun\u00e9rations sont 60 000 $, 58 000 $ et 55 000 $. Quelle sera sa prestation annuelle \u00e0 la retraite ?",
+      "options": {
+        "A": "14 416,67 $ par ann\u00e9e",
+        "B": "28 833,34 $ par ann\u00e9e",
+        "C": "30 000 $ par ann\u00e9e",
+        "D": "34 600 $ par ann\u00e9e"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Calcul de la prestation d\u2019un r\u00e9gime salaires fin de carri\u00e8re / salaire maximal moyen (moyenne des meilleures ann\u00e9es \u00d7 pourcentage \u00d7 ann\u00e9es de service)",
+      "difficulty_notes": "Niveau de difficult\u00e9 mod\u00e9r\u00e9 : n\u00e9cessite s\u00e9lectionner les trois meilleures ann\u00e9es, calculer la moyenne puis appliquer le pourcentage et multiplier par les ann\u00e9es de service; attention \u00e0 l\u2019arrondi.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Calcule 2 % \u00d7 25 sur le dernier salaire (60 000 $) au lieu de la moyenne des meilleures ann\u00e9es"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Applique 1 % par ann\u00e9e (ou confond 2 % et 1 %), soit 57 666,67 $ \u00d7 1 % \u00d7 25"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Utilise un facteur de service erron\u00e9 (p.ex. 30 ans plut\u00f4t que 25) donnant 57 666,67 $ \u00d7 0,60"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:44:54.376760",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Calcul: moyenne des 3 meilleures ann\u00e9es = (60 000 + 58 000 + 55 000) / 3 = 57 666,67 $; taux total = 2 % \u00d7 25 ans = 50 %, donc prestation = 57 666,67 $ \u00d7 50 % = 28 833,34 $ par ann\u00e9e. C'est l'application directe du calcul \u00ab salaire moyen des meilleures ann\u00e9es \u00d7 pourcentage annuel \u00d7 ann\u00e9es de service \u00bb. Pourquoi C est incorrecte: 30 000 $ correspond \u00e0 50 % d'une seule ann\u00e9e (60 000 $) au lieu de la moyenne des 3 meilleures. Pourquoi A est incorrecte: 14 416,67 $ est la moiti\u00e9 de la bonne valeur, indiquant l'utilisation d'un taux total de 25 % (1 % par ann\u00e9e) au lieu de 50 %. Pourquoi D est incorrecte: 34 600 $ refl\u00e8te une moyenne ou un calcul arithm\u00e9tique erron\u00e9 et ne correspond pas \u00e0 50 % de la moyenne des 3 meilleures ann\u00e9es.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.969693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nPoints forts\n- Alignement disciplinaire : La question est directement pertinente pour les r\u00e9gimes \u00e0 prestations d\u00e9termin\u00e9es et utilise la terminologie attendue (taux par ann\u00e9e de service, moyenne des meilleures ann\u00e9es, ann\u00e9es de service). La formulation est en fran\u00e7ais correct et professionnelle.\n- Comp\u00e9tences test\u00e9es : La question exige une application en plusieurs \u00e9tapes (calcul de la moyenne des 3 meilleures ann\u00e9es parmi 5, calcul du taux total et application \u00e0 la moyenne), ce qui correspond \u00e0 un objectif cognitif utile (application / calcul). Elle ne se r\u00e9sout pas par simple rep\u00e9rage d'un mot-cl\u00e9.\n- R\u00e9alisme : Le sc\u00e9nario (r\u00e9gime DB, 2 % par ann\u00e9e, meilleure moyenne de 3 sur 5) est tr\u00e8s courant dans la pratique canadienne et r\u00e9aliste comme question d'examen.\n- Pr\u00e9cision num\u00e9rique : Tous les nombres n\u00e9cessaires sont fournis, les unit\u00e9s sont claires, et l'arrondi utilis\u00e9 dans l'explication est coh\u00e9rent et acceptable.\n- Qualit\u00e9 p\u00e9dagogique : L'explication fournie est claire, montre le calcul \u00e9tape par \u00e9tape et explique pourquoi les distracteurs A et C sont incorrects (avec une br\u00e8ve justification pour D). Ceci aide \u00e0 l'apprentissage.\n\nAspects \u00e0 am\u00e9liorer (mineurs)\n- Difficult\u00e9 : La question est plut\u00f4t basique pour un examen r\u00e9glementaire \u2014 elle est parfaitement adapt\u00e9e, mais elle n'exerce pas des comp\u00e9tences d'analyse complexes. Cela n'est pas un d\u00e9faut si l'objectif est de v\u00e9rifier la ma\u00eetrise du calcul de prestation, mais pour varier le banc d'examens on pourrait proposer des variantes avec prorata, plafonds, ou p\u00e9riodes de cong\u00e9 non cotis\u00e9es.\n- Distracteur D : il est plausible mais l'explication l'identifie de fa\u00e7on un peu vague (\u00ab moyenne ou calcul arithm\u00e9tique erron\u00e9 \u00bb). Un distracteur encore meilleur serait explicitement rattach\u00e9 \u00e0 une erreur fr\u00e9quente (p. ex. moyenne des 5 derni\u00e8res ann\u00e9es ou usage du salaire final plut\u00f4t que de la moyenne des 3 meilleures).\n- Arrondi : m\u00eame si l'arrondi pr\u00e9sent\u00e9 est raisonnable, il peut \u00eatre utile d'indiquer la r\u00e8gle d'arrondi attendue (ex. arrondir au cent le plus proche ou au dollar) pour \u00e9viter toute contestation mineure sur les centimes.\n\nConclusion\nLa question r\u00e9pond aux normes de qualit\u00e9 exig\u00e9es : claire, r\u00e9aliste, pr\u00e9cise, avec des distracteurs pertinents et une explication p\u00e9dagogique. Elle est approuv\u00e9e pour un examen de finance r\u00e9glementaire canadienne.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.95,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2210,
+            "completion_tokens": 1841,
+            "total_tokens": 4051
+          }
+        },
+        "timestamp": "2026-01-07T17:58:56.701897"
+      }
+    },
+    {
+      "question_id": "q_0009",
+      "question": "Quelle est la principale faiblesse d\u2019un r\u00e9gime \u00e0 prestations forfaitaires pour un employ\u00e9 ?",
+      "options": {
+        "A": "Il ne tient pas compte des diff\u00e9rences de salaire entre participants : les salari\u00e9s \u00e0 revenu sup\u00e9rieur re\u00e7oivent le m\u00eame montant que ceux \u00e0 revenu inf\u00e9rieur.",
+        "B": "La formule fixe par ann\u00e9e offre peu d\u2019ajustement pour le travail \u00e0 temps partiel ou les ann\u00e9es fractionn\u00e9es, r\u00e9duisant la prestation pour carri\u00e8res interrompues.",
+        "C": "Elle expose l\u2019employeur au risque d\u2019investissement puisque la prestation est fixe par ann\u00e9e de service et n\u2019augmente pas si les placements sous-performent.",
+        "D": "Absence d\u2019indexation automatique des prestations, ce qui peut \u00e9roder le pouvoir d\u2019achat des retrait\u00e9s en p\u00e9riode d\u2019inflation si les prestations ne sont pas revaloris\u00e9es."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Caract\u00e9ristiques et inconv\u00e9nients d\u2019un r\u00e9gime \u00e0 prestations forfaitaires (RRPD)",
+      "difficulty_notes": "Peut pr\u00eater \u00e0 confusion avec l\u2019autre inconv\u00e9nient courant (\u00e9rosion par l\u2019inflation) ; ici il faut identifier la faiblesse sp\u00e9cifiquement li\u00e9e \u00e0 la non\u2011prise en compte des salaires.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat peut confondre la nature fixe de la prestation avec une exposition directe de l\u2019employeur au risque d\u2019investissement et en faire la faiblesse principale."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "L\u2019indexation est un concept r\u00e9el ; un candidat pourrait pr\u00e9sumer qu\u2019un r\u00e9gime forfaitaire implique forc\u00e9ment l\u2019absence d\u2019indexation et la consid\u00e9rer comme le d\u00e9faut majeur."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "C\u2019est une application partielle d\u2019un vrai probl\u00e8me (traitement des p\u00e9riodes fractionn\u00e9es) : un candidat peut penser que c\u2019est inh\u00e9rent \u00e0 tout r\u00e9gime forfaitaire."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:44:54.376760",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Un r\u00e9gime \u00e0 prestations forfaitaires verse un montant fixe par p\u00e9riode de service ind\u00e9pendamment du salaire, donc des salari\u00e9s \u00e0 revenu sup\u00e9rieur re\u00e7oivent la m\u00eame prestation que ceux \u00e0 revenu inf\u00e9rieur, ce qui ne refl\u00e8te pas la r\u00e9mun\u00e9ration relative et peut \u00eatre per\u00e7u comme in\u00e9quitable. C\u2019est une faiblesse centrale de ce type de r\u00e9gime puisque la prestation n\u2019est pas proportionnelle au salaire, contrairement aux formules fond\u00e9es sur le salaire moyen ou final. Pourquoi C est incorrecte: Cela d\u00e9crit un risque support\u00e9 par l\u2019employeur (risque d\u2019investissement) plut\u00f4t qu\u2019une faiblesse sp\u00e9cifique pour l\u2019employ\u00e9. Pourquoi D est incorrecte: L\u2019absence d\u2019indexation peut \u00e9roder le pouvoir d\u2019achat mais ce n\u2019est pas la caract\u00e9ristique distinctive principale d\u2019un r\u00e9gime forfaitaire. Pourquoi B est incorrecte: Les carri\u00e8res fractionn\u00e9es peuvent r\u00e9duire la prestation, mais l\u2019erreur est de la pr\u00e9senter comme la faiblesse principale alors que l\u2019absence d\u2019ajustement au salaire est fondamentale.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.970693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur un concept cl\u00e9 des r\u00e9gimes de retraite (r\u00e9gime \u00e0 prestations forfaitaires) et convient pour un examen de finance r\u00e9glementaire. Le libell\u00e9 est en fran\u00e7ais correct et les options sont plausibles et professionnelles. L'explication fournie est claire et justifie correctement la r\u00e9ponse A tout en expliquant pourquoi les autres options sont moins appropri\u00e9es.\n\nCommentaires par crit\u00e8re :\n- Alignement contenu (0.9) : La question utilise la terminologie pertinente (\u00ab r\u00e9gime \u00e0 prestations forfaitaires \u00bb, \u00ab montant fixe par p\u00e9riode de service \u00bb implicite) et rel\u00e8ve du domaine des pensions/retraite ; elle est bien align\u00e9e sur le programme attendu. Note l\u00e9g\u00e8rement inf\u00e9rieure \u00e0 1.0 car la question pourrait gagner en pr\u00e9cision en rappelant bri\u00e8vement la d\u00e9finition dans l'\u00e9nonc\u00e9 si souhait\u00e9.\n- Calibration de la difficult\u00e9 (0.8) : Niveau adapt\u00e9 \u00e0 un examen professionnel : pas purement triviaux et demande compr\u00e9hension du m\u00e9canisme. Ce n'est pas un raisonnement multi-\u00e9tapes complexe, donc pas au niveau le plus \u00e9lev\u00e9 de difficult\u00e9, mais appropri\u00e9 pour un QCM de connaissance conceptuelle.\n- Comp\u00e9tence cognitive (0.75) : La question teste principalement la compr\u00e9hension et l'analyse (capacit\u00e9 \u00e0 distinguer une faiblesse pour l'employ\u00e9 vs. un risque pour l'employeur). Ce n'est pas un calcul ni un cas long, mais exige un raisonnement d'\u00e9limination.\n- Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (confusion entre risque employeur/employ\u00e9, indexation, effets du temps partiel). Ils sont grammaticalement coh\u00e9rents et de longueur comparable.\n- Pr\u00e9cision num\u00e9rique (1.0) : Aucun \u00e9l\u00e9ment num\u00e9rique requis ; il n'y a donc pas d'ambigu\u00eft\u00e9 chiffr\u00e9e. Crit\u00e8re satisfaisant.\n- R\u00e9alisme du sc\u00e9nario (0.9) : Conceptualisation r\u00e9aliste et professionnelle. La formulation est pertinente pour des questions de r\u00e9glementation/gestion des r\u00e9gimes de retraite.\n- D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'utilisation d'absolus trompeurs, pas de r\u00e9p\u00e9tition de sch\u00e9mas \u00e9vidents, options de longueur comparable. Donc peu d'anti-mod\u00e8les.\n- Qualit\u00e9 de l'explication (0.85) : L'explication justifie correctement la bonne r\u00e9ponse et pr\u00e9cise pourquoi C/D/B sont moins ad\u00e9quates. Elle pourrait \u00eatre l\u00e9g\u00e8rement \u00e9largie pour expliciter davantage l'impact distributif (effet r\u00e9gressif) et donner un exemple concret mais reste suffisante pour l'apprentissage.\n- Clart\u00e9 (0.9) : Formulation claire et professionnelle. Un petit ajustement stylistique possible (\u00ab employ\u00e9 \u00bb \u2192 \u00ab salari\u00e9 \u00bb ou \u00ab participant \u00bb) mais non n\u00e9cessaire.\n\nPoints d'attention mineurs :\n- L'option B est un peu longue et sa formulation (\u00ab la formule fixe par ann\u00e9e offre peu d\u2019ajustement pour le travail \u00e0 temps partiel ou les ann\u00e9es fractionn\u00e9es \u00bb) pourrait \u00eatre resserr\u00e9e pour \u00e9liminer toute ambigu\u00eft\u00e9. Elle reste toutefois plausible.\n- L'option C pourrait confondre certains candidats car elle \u00e9voque un risque r\u00e9el (risque d'investissement) \u2014 utile comme distracteur, mais l'explication devrait insister sur le fait que c'est un inconv\u00e9nient pour l'employeur plut\u00f4t que pour l'employ\u00e9.\n\nConclusion : La question est apte \u00e0 \u00eatre utilis\u00e9e telle quelle en banque d'examens ou dans un QCM. Elle satisfait les crit\u00e8res critiques requis pour approbation.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.88,
+          "_token_usage": {
+            "prompt_tokens": 2344,
+            "completion_tokens": 2050,
+            "total_tokens": 4394
+          }
+        },
+        "timestamp": "2026-01-07T17:58:51.183394"
+      }
+    },
+    {
+      "question_id": "q_0010",
+      "question": "Un participant \u00e0 un r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es a acquis une prestation annuelle de 3 000 $ pour l'ann\u00e9e civile. Quel est le facteur d'\u00e9quivalence pour cette ann\u00e9e ?",
+      "options": {
+        "A": "(3 000 $ \u00d7 9) \u2212 600 $ = 26 400 $",
+        "B": "(3 000 $ \u00d7 10) \u2212 600 $ = 29 400 $",
+        "C": "(3 000 $ \u00d7 9) \u2212 0 $ = 27 000 $",
+        "D": "(3 000 $ \u00d7 9 \u00d7 12) \u2212 600 $ = 316 800 $"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Calcul du facteur d'\u00e9quivalence (formule du facteur 9) pour un RRPD",
+      "difficulty_notes": "Exige d'appliquer correctement la formule du facteur 9 et de faire la soustraction de 600 $; pi\u00e8ge possible si l'on oublie l'\u00e9tape \u00ab\u2212 600 $\u00bb.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Utilise un coefficient erron\u00e9 (10 au lieu de 9), calcul arithm\u00e9tiquement correct"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Omet l'ajustement fixe de 600 $ et retient le reste de la formule"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Annualise \u00e0 tort la prestation mensuelle en multipliant par 12, confond p\u00e9riodicit\u00e9"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:46:47.229671",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Le facteur d'\u00e9quivalence pour un r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es utilise le \u00abfacteur 9\u00bb: FE = prestation annuelle \u00d7 9 \u2212 600 $, donc FE = 3 000 \u00d7 9 \u2212 600 = 26 400 $. Pourquoi B est incorrecte: elle multiplie par 10 au lieu de 9, ce qui surestime le FE. Pourquoi C est incorrecte: elle omet la d\u00e9duction de 600 $ (exemption de base) et donne 27 000 $. Pourquoi D est incorrecte: elle traite la prestation comme mensuelle en multipliant par 12 avant d'appliquer le facteur, produisant un montant manifestement excessif.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.970693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral\nLa question \u00e9value correctement la connaissance du calcul du facteur d'\u00e9quivalence (FE) pour un r\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es et est r\u00e9dig\u00e9e en fran\u00e7ais correct. L'\u00e9nonc\u00e9 fournit les nombres n\u00e9cessaires et l'explication fournie est claire et p\u00e9dagogique. La question est appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne.\nD\u00e9tails par crit\u00e8re\n1) Alignement avec le contenu et le programme (1.0)\n- La formulation (\u00abfacteur d'\u00e9quivalence\u00bb, \u00abr\u00e9gime \u00e0 prestations d\u00e9termin\u00e9es\u00bb, \u00abprestation annuelle\u00bb) utilise la terminologie adapt\u00e9e et est directement li\u00e9e au concept attendu. Aucun \u00e9l\u00e9ment hors sujet n'est pr\u00e9sent.\n\n2) Calibration de la difficult\u00e9 (0.8)\n- La question est plut\u00f4t \u00e9l\u00e9mentaire : un seul calcul (\u00d79 puis \u2212600). Pour un examen de niveau professionnel, c'est un item de base acceptable, mais il manque de complexit\u00e9 ou d'\u00e9tapes multiples. Cependant, pour tester une connaissance factuelle-cl\u00e9, ce niveau est justifi\u00e9.\n\n3) Ciblage des comp\u00e9tences cognitives (0.8)\n- L'exercice teste l'application num\u00e9rique d'une r\u00e8gle (comp\u00e9tence \u00abapplication/calcul\u00bb). Il n'exige pas d'analyse complexe ni d'int\u00e9gration de multiples concepts, mais il n\u00e9cessite d'appliquer correctement la formule et d'identifier l'erreur dans les distracteurs.\n\n4) Qualit\u00e9 des distracteurs (0.8)\n- Les distracteurs correspondent \u00e0 erreurs typiques : mauvais multiplicateur (B), omission de la d\u00e9duction (C), annualisation incorrecte (D). Toutefois, l'option D est manifestement aberrante num\u00e9riquement (316 800 $), ce qui la rend trop facilement \u00e9liminable et diminue l\u00e9g\u00e8rement la qualit\u00e9 des distracteurs.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0)\n- Toutes les informations n\u00e9cessaires sont pr\u00e9sentes, les unit\u00e9s sont claires (prestation annuelle en $), pas d'ambigu\u00eft\u00e9 d'arrondi. Les valeurs des distracteurs refl\u00e8tent des erreurs de calcul plausibles (sauf D trop extr\u00eame).\n\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (1.0)\n- Sc\u00e9nario concis et r\u00e9aliste. La question colle \u00e0 une situation m\u00e9tier courante (acquisition annuelle d'une prestation dans un r\u00e9gime DB).\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95)\n- Pas d'anti-mod\u00e8le majeur (pas d'absolus, pas de redondance textuelle probl\u00e9matique, la bonne r\u00e9ponse n'est pas notablement plus longue). L\u00e9g\u00e8re diff\u00e9rence de longueur pour D, mais justifi\u00e9e par l'erreur de logique qu'elle illustre.\n\n8) Qualit\u00e9 de l'explication (1.0)\n- L'explication est claire, explique la r\u00e8gle appliqu\u00e9e et pourquoi chaque distracteur est incorrect de fa\u00e7on p\u00e9dagogique. Pas d'appel circulaire ni r\u00e9f\u00e9rence interdite au \u00abtexte\u00bb.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0)\n- \u00c9nonc\u00e9 et options r\u00e9dig\u00e9s correctement en fran\u00e7ais; pas d'ambigu\u00eft\u00e9. Les caract\u00e8res d'\u00e9chappement Unicode visibles ici (p. ex. \\u00d7) semblent \u00eatre un artefact d'encodage mais l'intention est claire. Aucun terme du type \u00abselon le texte\u00bb n'appara\u00eet.\nConclusion\nLa question est globalement de bonne qualit\u00e9 et appropri\u00e9e pour un examen r\u00e9glementaire. Son niveau est basique mais valide pour tester une r\u00e8gle fondamentale. Le principal point d'am\u00e9lioration concerne la plausibilit\u00e9 des distracteurs (rendre l'option la moins plausible moins \u00e9vidente).",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2162,
+            "completion_tokens": 2161,
+            "total_tokens": 4323
+          }
+        },
+        "timestamp": "2026-01-07T17:59:04.058044"
+      }
+    },
+    {
+      "question_id": "q_0011",
+      "question": "Marie, dont le salaire a diminu\u00e9 au cours des cinq derni\u00e8res ann\u00e9es avant la retraite, s'inqui\u00e8te de la valeur de sa future pension. Quel type de formule de prestation la d\u00e9savantagerait le plus dans ce contexte ?",
+      "options": {
+        "A": "Une formule bas\u00e9e sur le salaire de fin de carri\u00e8re (moyenne des derni\u00e8res ann\u00e9es / salaire final)",
+        "B": "Une formule de capitalisation du dernier salaire en fonction d'un taux de rendement projet\u00e9",
+        "C": "Une formule calcul\u00e9e sur le salaire de la derni\u00e8re ann\u00e9e, avec un plafond sectoriel appliqu\u00e9 au montant",
+        "D": "Une formule bas\u00e9e sur la moyenne des meilleures ann\u00e9es de salaire plut\u00f4t que sur le salaire final \u00e0 la retraite"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Diff\u00e9rence entre r\u00e9gime \u00e0 salaire de fin de carri\u00e8re (final-average) et r\u00e9gime \u00e0 salaire de carri\u00e8re (career-average)",
+      "difficulty_notes": "N\u00e9cessite de distinguer les effets d'une baisse salariale sur diff\u00e9rentes formules de calcul des prestations; confusion possible avec les avantages inflationnistes des formules finales si les salaires augmentent.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La \u00abmoyenne des meilleures ann\u00e9es\u00bb est un concept r\u00e9el souvent confondu avec les formules centr\u00e9es sur les ann\u00e9es r\u00e9centes, ce qui peut tromper un candidat."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "La capitalisation selon un rendement projet\u00e9 est un raisonnement logique mais repose sur une hypoth\u00e8se d'investissement erron\u00e9e pour comparer formules de pension."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "L'application d'un plafond au salaire final est une r\u00e8gle partielle r\u00e9elle; un candidat peut estimer \u00e0 tort qu'elle p\u00e9nalise davantage qu'une moyenne de fin de carri\u00e8re."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:46:47.229671",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. La formule \u00e0 salaire de fin de carri\u00e8re calcule la pension sur la base du salaire proche de la retraite (souvent la moyenne des derni\u00e8res ann\u00e9es ou le salaire final), donc une baisse progressive des revenus dans les cinq derni\u00e8res ann\u00e9es r\u00e9duit directement la base de calcul et abaisse la pension. Le concept test\u00e9 oppose ce r\u00e9gime au r\u00e9gime \u00e0 salaire de carri\u00e8re, qui lisse les gains sur toute la carri\u00e8re et est moins sensible aux baisses en fin de carri\u00e8re. Pourquoi D est incorrecte: La moyenne des meilleures ann\u00e9es prot\u00e8ge contre les baisses de fin de carri\u00e8re en excluant ou att\u00e9nuant les ann\u00e9es faibles. Pourquoi B est incorrecte: La capitalisation du dernier salaire repose sur des projections de rendement qui peuvent compenser une baisse et n'est pas la m\u00eame m\u00e9canique que le calcul final-average. Pourquoi C est incorrecte: Le calcul sur la derni\u00e8re ann\u00e9e avec un plafond implique d'autres r\u00e8gles (plafond sectoriel) et ne correspond pas pr\u00e9cis\u00e9ment \u00e0 la vuln\u00e9rabilit\u00e9 propre \u00e0 la moyenne de fin de carri\u00e8re.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.971693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement de bonne qualit\u00e9 pour un examen de finance/pensions. Elle pr\u00e9sente un sc\u00e9nario professionnel r\u00e9aliste (une salari\u00e9e dont le salaire baisse en fin de carri\u00e8re) et demande d'identifier la formule de prestation la plus d\u00e9favorable dans ce contexte \u2014 ce qui teste l'application et la compr\u00e9hension des m\u00e9canismes de calcul des pensions. Points positifs :\n- Sujet pertinent et r\u00e9aliste pour la finance r\u00e9glementaire et la gestion des r\u00e9gimes de retraite.\n- Formulation claire du probl\u00e8me (impact d'une baisse salariale en fin de carri\u00e8re).\n- La bonne r\u00e9ponse (A) est coh\u00e9rente : un r\u00e9gime \u00ab salaire de fin de carri\u00e8re / final-average \u00bb est directement sensible aux baisses r\u00e9centes.\n- Explication fournie est correcte dans son noyau didactique (contraste final-average vs career-average / best-years).\nPoints \u00e0 am\u00e9liorer / observations d\u00e9taill\u00e9es :\n1) Precision terminologique : L'option A m\u00e9lange deux formulations possibles (\u00ab moyenne des derni\u00e8res ann\u00e9es / salaire final \u00bb). Cela peut introduire ambigu\u00eft\u00e9 : \u00ab salaire final \u00bb et \u00ab moyenne des derni\u00e8res ann\u00e9es \u00bb sont deux variantes distinctes de r\u00e9gimes \u00ab final-average \u00bb (ex. final salary vs final average). Il vaut mieux choisir une formulation unique et pr\u00e9cise.\n2) Distracteurs : Globalement plausibles (D est un bon distracteur), mais B est maladroitement formul\u00e9e (\u00ab capitalisation du dernier salaire en fonction d'un taux de rendement projet\u00e9 \u00bb n'est pas une description standard d'un r\u00e9gime \u00e0 cotisations d\u00e9finies ou d'un m\u00e9canisme de capitalisation) et C (calcul\u00e9 sur la derni\u00e8re ann\u00e9e avec plafond sectoriel) se recoupe un peu conceptuellement avec A. Les distracteurs devraient \u00eatre clairement distincts et correspondre \u00e0 des r\u00e9gimes/politiques d\u00e9crites de fa\u00e7on conventionnelle.\n3) Explication : Elle identifie correctement pourquoi A est d\u00e9favorable, et pourquoi D prot\u00e8ge mieux. Cependant les raisons pour lesquelles B et C sont moins pertinentes pourraient \u00eatre expos\u00e9es plus pr\u00e9cis\u00e9ment (par exemple, expliquer la m\u00e9canique d'un r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es / \u00ab money purchase \u00bb et pr\u00e9ciser en quoi un plafond sectoriel affecte \u2014 ou non \u2014 la sensibilit\u00e9 \u00e0 une baisse de salaire en fin de carri\u00e8re).\n4) Niveau : La question est de bon niveau mais plut\u00f4t de type compr\u00e9hension/appliqu\u00e9 basique \u2014 appropri\u00e9e pour un QCM \u00e0 contrainte de temps. Si l'on veut renforcer la difficult\u00e9, on pourrait demander de comparer deux formules num\u00e9riques ou d'introduire une exception (p. ex. indexation diff\u00e9r\u00e9e, clause de salaire moyen sur X ann\u00e9es).\n5) Pr\u00e9sentation technique : Veiller \u00e0 homog\u00e9n\u00e9iser le style des options (longueur, format) et \u00e0 \u00e9viter les formulations ambigu\u00ebs.\nConclusion : La question peut \u00eatre utilis\u00e9e dans une banque d'examens apr\u00e8s de petites corrections de clart\u00e9 et de terminologie. Elle satisfait aux crit\u00e8res essentiels et le score global est bon.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.72,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.75,
+          "clarity": 0.9,
+          "overall": 0.85,
+          "_token_usage": {
+            "prompt_tokens": 2268,
+            "completion_tokens": 2817,
+            "total_tokens": 5085
+          }
+        },
+        "timestamp": "2026-01-07T17:59:20.935966"
+      }
+    },
+    {
+      "question_id": "q_0013",
+      "question": "Une petite entreprise offre un r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es (RRCD). Quel est le devoir fiduciaire du promoteur envers les participants concernant les placements et l'information?",
+      "options": {
+        "A": "Le promoteur doit g\u00e9rer activement les placements du r\u00e9gime et s\u00e9lectionner des fonds prudents pour tous les participants afin d'assurer un rendement s\u00e9curis\u00e9 et homog\u00e8ne, m\u00eame sans mandats de gestion discr\u00e9tionnaire.",
+        "B": "Le promoteur doit se conformer aux normes de convenance applicables aux conseillers individuels et, par cons\u00e9quent, proposer une gamme standard ajust\u00e9e au profil moyen des participants sans devoir faciliter l'acc\u00e8s au conseil personnalis\u00e9.",
+        "C": "Le promoteur a une relation fiduciaire et doit permettre aux participants d'obtenir des conseils en placement et offrir une gamme suffisante de choix de placements appropri\u00e9s (ou faciliter l'acc\u00e8s \u00e0 une formation/conseil).",
+        "D": "Le promoteur doit fournir des rapports p\u00e9riodiques de performance et des informations agr\u00e9g\u00e9es sur les fonds, la responsabilit\u00e9 fiduciaire se limitant, selon cette interpr\u00e9tation, \u00e0 l'information collective plut\u00f4t qu'au conseil individuel."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Obligations fiduciaires du promoteur d\u2019un RRCD (devoir d'information et d'offrir des choix ad\u00e9quats)",
+      "difficulty_notes": "N\u00e9cessite de distinguer l'obligation l\u00e9gale (relation fiduciaire) de l'obligation op\u00e9rationnelle (fournir effectivement la formation), et de comprendre que l\u2019employeur limite son risque mais conserve une responsabilit\u00e9 d\u2019information.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la responsabilit\u00e9 fiduciaire d'offrir choix et information avec une obligation de gestion discr\u00e9tionnaire centralis\u00e9e; semble prudent et protecteur pour les participants."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement l'id\u00e9e d'obligation d'information en la restreignant aux rapports agr\u00e9g\u00e9s, oubliant l'exigence d'aider l'acc\u00e8s au conseil ou \u00e0 des choix ad\u00e9quats."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique une r\u00e8gle vraie (normes de convenance) au mauvais contexte en supposant que la conformit\u00e9 substitue la facilitation du conseil et la diversit\u00e9 des choix pour les participants."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:48:36.057550",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le promoteur d\u2019un RRCD a un devoir fiduciaire d\u2019agir dans l\u2019int\u00e9r\u00eat des participants en leur offrant un choix de placements ad\u00e9quat et en facilitant l\u2019acc\u00e8s \u00e0 l\u2019information, \u00e0 la formation ou au conseil en placement lorsque n\u00e9cessaire, plut\u00f4t que de g\u00e9rer activement chaque compte. Cela implique de fournir des options adapt\u00e9es aux profils des participants et des informations claires pour prendre des d\u00e9cisions \u00e9clair\u00e9es, sans garantir de rendement ni exercer une gestion discr\u00e9tionnaire. Pourquoi A est incorrecte: Il confond le r\u00f4le fiduciaire avec une gestion active et une garantie de rendement que le promoteur n\u2019est pas tenu d\u2019assurer. Pourquoi D est incorrecte: R\u00e9duire la responsabilit\u00e9 \u00e0 la seule information agr\u00e9g\u00e9e omet l\u2019obligation d\u2019offrir des choix ad\u00e9quats et l\u2019acc\u00e8s au conseil. Pourquoi B est incorrecte: Imposer la norme de convenance des conseillers individuels reviendrait \u00e0 exiger un conseil personnalis\u00e9 permanent que le promoteur n\u2019a pas l\u2019obligation d\u2019assurer, bien qu\u2019il doive faciliter l\u2019acc\u00e8s au conseil.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.972693",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Question bien formul\u00e9e, pertinente pour des examens de finance r\u00e9glementaire canadienne et correctement cibl\u00e9e sur l'obligation fiduciaire du promoteur d'un r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es. La bonne r\u00e9ponse (C) et l'explication fournie sont justes et p\u00e9dagogiques. D\u00e9tail par crit\u00e8re :\n\n1) Alignement avec le contenu (0.9) : Le libell\u00e9 utilise une terminologie adapt\u00e9e (promoteur, participants, devoir fiduciaire, RRCD) et reste dans le p\u00e9rim\u00e8tre attendu d'un chapitre sur les obligations fiduciaires et la gouvernance des r\u00e9gimes. Pas de r\u00e9f\u00e9rence \u00e0 un texte source ; formulation en fran\u00e7ais correcte. La note n'est pas maximale uniquement parce que la question n'identifie pas explicitement le cadre r\u00e9glementaire (par ex. loi provinciale/loi f\u00e9d\u00e9rale ou r\u00e8gles des organismes de r\u00e9glementation), ce qui pourrait la renforcer.\n\n2) Calibration de la difficult\u00e9 (0.9) : Niveau adapt\u00e9 pour examen r\u00e9glementaire : demande d'application/\u00e9valuation plut\u00f4t que m\u00e9morisation factuelle. Temps de r\u00e9solution raisonnable (~60\u201390 s).\n\n3) Ciblage des comp\u00e9tences cognitives (0.9) : Exige analyse et \u00e9limination des distracteurs plausibles ; test d'application du concept de devoir fiduciaire plut\u00f4t que rappel brut.\n\n4) Qualit\u00e9 des distracteurs (0.95) : Les trois distracteurs sont plausibles et reposent sur erreurs communes (confusion avec gestion active/garantie de rendement, confusion avec norme de convenance des conseillers, et r\u00e9duction excessive \u00e0 la seule information). Ils sont grammaticalement corrects et comparables en longueur. Tr\u00e8s bonne qualit\u00e9.\n\n5) Pr\u00e9cision num\u00e9rique (1.0) : Question conceptuelle sans calculs ; aucune erreur num\u00e9rique ou d'unit\u00e9 possible.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario (petite entreprise, RRCD) est r\u00e9aliste et professionnel ; la formulation refl\u00e8te la pratique et les attentes r\u00e9glementaires.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'utilisation incoh\u00e9rente d'absolus (comme \"toujours\" ou \"jamais\") ni de r\u00e9p\u00e9tition de patterns faciles \u00e0 exploiter. Les options sont \u00e9quilibr\u00e9es en longueur et en structure; la note n'est pas maximale car l'option A contient un langage un peu fort (\u00ab assurer un rendement s\u00e9curis\u00e9 et homog\u00e8ne \u00bb) qui pourrait attirer ind\u00fbment l'attention d'un candidat attentif.\n\n8) Qualit\u00e9 de l'explication (0.95) : L'explication identifie correctement pourquoi C est la bonne r\u00e9ponse et explique bri\u00e8vement pourquoi les autres options sont incorrectes. L'argumentation est p\u00e9dagogique et non circulaire.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : R\u00e9daction claire et professionnelle en fran\u00e7ais ; caract\u00e8res unicode \u00e9taient pr\u00e9sents dans l'\u00e9nonc\u00e9 transmis mais cela semble \u00eatre un artefact de l'encodage plut\u00f4t qu'une erreur de r\u00e9daction. Aucun terme ambigu majeur.\n\nConclusion : La question est de bonne qualit\u00e9 et adapt\u00e9e \u00e0 la pr\u00e9paration d'examens r\u00e9glementaires. Elle peut \u00eatre approuv\u00e9e telle quelle, avec quelques am\u00e9liorations mineures sugg\u00e9r\u00e9es ci\u2011dessous.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2406,
+            "completion_tokens": 2120,
+            "total_tokens": 4526
+          }
+        },
+        "timestamp": "2026-01-07T17:59:21.269860"
+      }
+    },
+    {
+      "question_id": "q_0014",
+      "question": "Tyrone quitte son emploi le 1er novembre et transf\u00e8re ses prestations de r\u00e9gime agr\u00e9\u00e9 dans un CRI le 17 d\u00e9cembre; Nicola quitte le m\u00eame jour mais laisse ses droits dans le r\u00e9gime jusqu'\u00e0 la retraite. Qui est admissible \u00e0 un facteur d\u2019\u00e9quivalence rectifi\u00e9 (FER) pour l\u2019ann\u00e9e en cours?",
+      "options": {
+        "A": "Tyrone est admissible au FER; Nicola ne l\u2019est pas.",
+        "B": "Nicola est admissible au FER; Tyrone ne l\u2019est pas.",
+        "C": "Tyrone et Nicola sont tous deux admissibles au FER.",
+        "D": "Le transfert au CRI est trait\u00e9 comme maintien; pas de FER."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Admissibilit\u00e9 au facteur d\u2019\u00e9quivalence rectifi\u00e9 (FER) \u2014 cessation de participation vs maintien des droits",
+      "difficulty_notes": "Requiert de comprendre la distinction entre cessation de participation et simple cessation d'emploi avec maintien des droits dans le r\u00e9gime; le timing du transfert est crucial.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond cessation de participation et maintien des droits apr\u00e8s le d\u00e9part."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Suppose que quitter l\u2019emploi le m\u00eame jour implique cessation pour les deux participants."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique la r\u00e8gle du maintien aux transferts verrouill\u00e9s, confond CRI et maintien effectif."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:48:36.057550",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Tyrone a transf\u00e9r\u00e9 ses prestations \u00e0 un CRI pendant l\u2019ann\u00e9e, ce qui constitue une cessation de participation et d\u00e9clenche l\u2019admissibilit\u00e9 au facteur d\u2019\u00e9quivalence rectifi\u00e9 (FER). Nicola a quitt\u00e9 l\u2019emploi mais a laiss\u00e9 ses droits dans le r\u00e9gime (maintien des droits) et n\u2019a donc pas cess\u00e9 de participer; elle n\u2019est pas admissible au FER.\nPourquoi B est incorrecte: Nicola n\u2019est pas admissible puisqu\u2019elle a maintenu ses droits dans le r\u00e9gime plut\u00f4t que de transf\u00e9rer ou cesser la participation.\nPourquoi C est incorrecte: Les deux ne sont pas admissibles \u2014 seul Tyrone a cess\u00e9 de participer par transfert, Nicola non.\nPourquoi D est incorrecte: Un transfert \u00e0 un CRI est trait\u00e9 comme une cessation de participation, pas comme un maintien, donc le FER peut s\u2019appliquer.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.972693",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur un concept important en fiscalit\u00e9/pensions canadienne (admissibilit\u00e9 au facteur d\u2019\u00e9quivalence rectifi\u00e9 \u2014 FER \u2014 en fonction de la cessation de participation versus le maintien des droits) et est formul\u00e9e en bon fran\u00e7ais. Le sc\u00e9nario est r\u00e9aliste et les distracteurs repr\u00e9sentent des erreurs plausibles que des candidats pourraient faire. L\u2019explication fournie pour la bonne r\u00e9ponse est correcte et p\u00e9dagogique.\n\nCommentaires par crit\u00e8re :\n- content_alignment (0.9) : La question correspond clairement au programme sur la d\u00e9termination du FER et emploie une terminologie appropri\u00e9e (CRI, transfert, maintien des droits). Tr\u00e8s bon alignement.\n- difficulty_calibration (0.8) : Niveau adapt\u00e9 \u00e0 un examen r\u00e9glementaire \u2014 il exige la connaissance d\u2019une r\u00e8gle pr\u00e9cise et son application, sans \u00eatre trivial. La difficult\u00e9 est l\u00e9g\u00e8rement faible pour un examen de haut niveau (question binaire), mais reste pertinente.\n- cognitive_skill (0.8) : La question requiert application et discrimination entre deux \u00e9tats juridiques (cessation vs maintien). Pas de calcul mais bonne exigence de raisonnement.\n- distractor_quality (0.85) : Les distracteurs sont plausibles (erreurs typiques) et non absurdes. L\u2019option D est un \u00e9nonc\u00e9 de fausse croyance fr\u00e9quente. Les options sont homog\u00e8nes en longueur et style.\n- numerical_accuracy (1.0) : Pas de donn\u00e9es num\u00e9riques n\u00e9cessaires \u2014 crit\u00e8re respect\u00e9 sans ambigu\u00eft\u00e9.\n- scenario_realism (0.95) : Situation cr\u00e9dible (dates, transfert \u00e0 CRI, maintien des droits jusqu\u2019\u00e0 la retraite). Bonne contextualisation pratique.\n- anti_pattern_detection (0.9) : Pas d\u2019antipatterns majeurs (pas d\u2019absolus trompeurs, pas de r\u00e9ponses se diff\u00e9renciant seulement par formulation). L\u00e9g\u00e8re variation de longueur acceptable.\n- explanation_quality (0.9) : L\u2019explication justifie la bonne r\u00e9ponse et explique pourquoi l\u2019autre cas n\u2019est pas admissible. Elle pourrait \u00eatre enrichie par une r\u00e9f\u00e9rence plus explicite \u00e0 la r\u00e8gle (sans citer de texte source) mais reste p\u00e9dagogique.\n- clart\u00e9 (0.9) : Formulation claire et professionnelle. Petit point : dans la version fournie il y a des s\u00e9quences d\u2019\u00e9chappement dans les options (caract\u00e8res Unicode \u00e9chapp\u00e9s) \u2014 ceci pourrait provenir d\u2019un formatage et n\u2019affecte pas le fond, mais m\u00e9rite d\u2019\u00eatre corrig\u00e9 pour l\u2019examen.\n\nConclusion : La question peut \u00eatre utilis\u00e9e telle quelle pour un examen de finance/pensions r\u00e9glementaire canadienne. Elle respecte les exigences p\u00e9dagogiques et professionnelles et n\u2019affiche pas de d\u00e9fauts majeurs qui justifieraient un rejet.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2179,
+            "completion_tokens": 1759,
+            "total_tokens": 3938
+          }
+        },
+        "timestamp": "2026-01-07T17:59:24.116833"
+      }
+    },
+    {
+      "question_id": "q_0015",
+      "question": "Quel est le principal risque support\u00e9 par un employ\u00e9 participant \u00e0 un RRCD par rapport \u00e0 un RRPD?",
+      "options": {
+        "A": "Le risque d\u2019inflation \u00e9rodant le pouvoir d\u2019achat \u00e0 la retraite (les prestations ne sont pas automatiquement index\u00e9es dans un RRCD comme dans certains RRPD).",
+        "B": "Le risque de long\u00e9vit\u00e9 et d\u2019\u00e9puisement des \u00e9conomies \u00e0 la retraite (l'employ\u00e9 supporte la possibilit\u00e9 de vivre plus longtemps que son \u00e9pargne).",
+        "C": "Le risque actuariel d\u00e9coulant de mauvaises hypoth\u00e8ses de mortalit\u00e9 et de rendement utilis\u00e9es pour calculer la rente promise par l'employeur.",
+        "D": "Le risque de placement et l\u2019incertitude du montant de la rente \u00e0 la retraite (l'employ\u00e9 assume enti\u00e8rement le risque de rendement des placements)."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Allocation du risque dans les r\u00e9gimes \u00e0 cotisations d\u00e9termin\u00e9es (RRCD) vs prestations d\u00e9termin\u00e9es (RRPD)",
+      "difficulty_notes": "Il faut diff\u00e9rencier risque d'employeur (RRPD) et risque d'employ\u00e9 (RRCD) et reconna\u00eetre que la rente n'est pas garantie dans un RRCD.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "On peut penser que l'absence d'une rente garantie transf\u00e8re le risque de long\u00e9vit\u00e9 \u00e0 l'employ\u00e9, alors que la diff\u00e9rence cl\u00e9 porte sur le risque de placement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La non-indexation est un risque r\u00e9el; un candidat peut donc le consid\u00e9rer comme principal, m\u00eame si l'incertitude majeure en RRCD demeure le rendement des placements."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Les hypoth\u00e8ses actuarielles d\u00e9terminent effectivement une rente promise dans un RRPD; un candidat peut donc appliquer cette r\u00e8gle par erreur au RRCD o\u00f9 il n'y a pas de rente garantie."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:48:36.057550",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Dans un RRCD, les cotisations sont investies au nom de l'employ\u00e9 et le montant disponible \u00e0 la retraite d\u00e9pend des rendements r\u00e9alis\u00e9s, donc l'employ\u00e9 assume le risque de placement et l'incertitude quant \u00e0 la rente finale. Dans un RRPD, l'employeur promet une prestation d\u00e9termin\u00e9e et supporte le risque de rendement/actuariel, d'o\u00f9 la diff\u00e9rence d'allocation du risque entre les deux r\u00e9gimes. Pourquoi B est incorrecte: le risque de long\u00e9vit\u00e9 existe globalement mais le contraste cl\u00e9 RRCD vs RRPD porte sur le risque de placement, pas principalement sur la long\u00e9vit\u00e9. Pourquoi A est incorrecte: l'inflation est un risque r\u00e9el, mais l'opposition RRCD/RRPD concerne surtout qui supporte le risque de rendement des investissements. Pourquoi C est incorrecte: le risque actuariel li\u00e9 \u00e0 des hypoth\u00e8ses erron\u00e9es concerne typiquement l'employeur dans un RRPD, pas l'employ\u00e9 d'un RRCD.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.973693",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est bien cibl\u00e9e sur une comparaison fondamentale entre r\u00e9gimes \u00e0 cotisations d\u00e9termin\u00e9es (RRCD) et r\u00e9gimes \u00e0 prestations d\u00e9termin\u00e9es (RRPD). La formulation est correcte en fran\u00e7ais, les distracteurs sont plausibles et l'explication fournie est claire et p\u00e9dagogique. D\u00e9tail par crit\u00e8re :\n\n1) Alignement au contenu (1.0) : La question utilise la terminologie appropri\u00e9e (RRCD / RRPD) et porte sur un concept central de la mati\u00e8re (allocation du risque entre employeur et employ\u00e9). Elle est donc pleinement align\u00e9e. \n\n2) Calibration de la difficult\u00e9 (0.8) : Niveau appropri\u00e9 pour un examen de base/interm\u00e9diaire \u2014 conceptuel et comparable au format MCQ d'examen. La question est plut\u00f4t de compr\u00e9hension/application \u00e9l\u00e9mentaire plut\u00f4t que de raisonnement multi-\u00e9tapes; elle reste adapt\u00e9e si l'objectif est v\u00e9rifier la ma\u00eetrise d'un concept cl\u00e9. \n\n3) Ciblage des comp\u00e9tences cognitives (0.8) : La question requiert l'application d'un principe (qui assume quel risque) et permet une \u00e9limination logique des options. Ce n'est pas un calcul, mais teste l'analyse conceptuelle attendue. \n\n4) Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et fond\u00e9s sur erreurs courantes (inflation, long\u00e9vit\u00e9, risque actuariel). Aucun distracteur n'est manifestement absurde et les formulations sont comparables en longueur et en pr\u00e9cision. \n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : Pas d'\u00e9l\u00e9ments num\u00e9riques requis \u2014 aucun probl\u00e8me de chiffres, d'unit\u00e9s ou d'hypoth\u00e8ses cach\u00e9es. \n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Question conceptuelle r\u00e9aliste et pertinente pour la pratique professionnelle et l'examen. \n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'utilisation d'absolus probl\u00e9matiques ni de r\u00e9p\u00e9titions de patron injustifi\u00e9es. Les options sont \u00e9quilibr\u00e9es en longueur et en style. \n\n8) Qualit\u00e9 de l'explication (1.0) : L'explication justifie correctement pourquoi D est la meilleure r\u00e9ponse et explique succinctement pourquoi les autres options sont moins pertinentes, ce qui est p\u00e9dagogique pour l'apprentissage. \n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : R\u00e9daction en fran\u00e7ais correcte et formulation claire. Un tout petit b\u00e9mol stylistique possible (verbe \"supporter\" vs \"assumer\"), mais rien qui nuise \u00e0 la compr\u00e9hension.\n\nPoints \u00e0 noter :\n- L'option B (risque de long\u00e9vit\u00e9) est vraie en termes g\u00e9n\u00e9raux pour tout titulaire de RRCD qui ne convertit pas son \u00e9pargne en rente, mais la question demande le \"principal\" risque compar\u00e9 au RRPD, d'o\u00f9 D est la meilleure r\u00e9ponse. L'explication le pr\u00e9cise, ce qui \u00e9vite l'ambigu\u00eft\u00e9.\n- L'option C pourrait induire en erreur si un candidat confond r\u00e9gime et promesse d'employeur : l'explication clarifie que le risque actuariel p\u00e8se plut\u00f4t sur l'employeur dans un RRPD.\n\nConclusion : La question est appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne et peut \u00eatre approuv\u00e9e telle quelle, \u00e9ventuellement avec de petites am\u00e9liorations de formulation pour la pr\u00e9cision p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2325,
+            "completion_tokens": 2044,
+            "total_tokens": 4369
+          }
+        },
+        "timestamp": "2026-01-07T17:59:33.600680"
+      }
+    },
+    {
+      "question_id": "q_0016",
+      "question": "Lucie, participante \u00e0 un r\u00e9gime \u00e0 prestations d\u00e9finies, veut garantir que son conjoint survivant re\u00e7oive 100 % de sa rente apr\u00e8s son d\u00e9c\u00e8s. Quelle cons\u00e9quence imm\u00e9diate cette d\u00e9cision aura-t-elle sur les prestations vers\u00e9es \u00e0 Lucie de son vivant ?",
+      "options": {
+        "A": "Les prestations courantes resteraient identiques mais Lucie cotiserait volontairement davantage pour garantir la rente au conjoint.",
+        "B": "Les prestations mensuelles de Lucie resteraient inchang\u00e9es; le r\u00e9gime verserait la diff\u00e9rence au conjoint apr\u00e8s son d\u00e9c\u00e8s.",
+        "C": "Les prestations vers\u00e9es \u00e0 Lucie seraient diff\u00e9r\u00e9es jusqu'\u00e0 son d\u00e9c\u00e8s pour financer la rente r\u00e9versible vers le conjoint.",
+        "D": "Les prestations vers\u00e9es \u00e0 Lucie pendant sa vie seront r\u00e9duites pour financer la rente r\u00e9versible plus \u00e9lev\u00e9e au conjoint."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Rente r\u00e9versible (choix de pourcentage au conjoint) et compromis entre prestations pendant la vie et prestation survivante",
+      "difficulty_notes": "Complexit\u00e9 li\u00e9e au fait que certaines provinces imposent une rente r\u00e9versible minimale (souvent 60 %) sauf renonciation; il faut distinguer l'obligation minimale et l'option d'augmenter le pourcentage au prix d'une rente moindre.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la r\u00e9duction actuarielle avec un report des paiements; plausible pour qui imagine financer la r\u00e9version par diff\u00e9r\u00e9."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Suppose que le participant peut compenser le co\u00fbt par cotisations suppl\u00e9mentaires; plausible mais rarement la m\u00e9canique d'un r\u00e9gime \u00e0 prestations d\u00e9finies."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement l'id\u00e9e que le r\u00e9gime prend en charge la r\u00e9version sans ajuster la rente actuelle; convaincant si on ignore l'ajustement actuariel."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:50:10.404120",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Choisir une rente r\u00e9versible \u00e0 100 % augmente la prestation destin\u00e9e au conjoint survivant et, pour financer ce co\u00fbt suppl\u00e9mentaire, la rente vers\u00e9e \u00e0 Lucie de son vivant est r\u00e9duite par un ajustement actuariel. C'est le compromis standard dans un r\u00e9gime \u00e0 prestations d\u00e9finies : un pourcentage de r\u00e9version plus \u00e9lev\u00e9 se traduit par une prestation imm\u00e9diate plus faible. \nPourquoi C est incorrecte: l'option parle de prestations diff\u00e9r\u00e9es, alors qu'en r\u00e9alit\u00e9 le financement se fait par r\u00e9duction imm\u00e9diate de la rente, pas par report. \nPourquoi A est incorrecte: il n'est pas habituel que la participante augmente volontairement ses cotisations pour assurer la r\u00e9version; le r\u00e9gime ajuste la rente elle-m\u00eame. \nPourquoi B est incorrecte: la rente de Lucie n'est pas laiss\u00e9e inchang\u00e9e en vie avec le r\u00e9gime payant la diff\u00e9rence seulement apr\u00e8s son d\u00e9c\u00e8s; le co\u00fbt de la r\u00e9version est int\u00e9gr\u00e9 d\u00e8s le calcul de la rente.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.974693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (en fran\u00e7ais):\n\n1) Alignement du contenu (0.9) : La question porte clairement sur un concept central des r\u00e9gimes \u00e0 prestations d\u00e9finies (rente r\u00e9versible / rente de r\u00e9version) et utilise une terminologie appropri\u00e9e (rente, conjoint survivant, ajustement actuariel). Elle cadre bien avec le programme de finance/pensions. Score l\u00e9g\u00e8rement en dessous de 1.0 uniquement parce que la question pourrait pr\u00e9ciser le terme technique \"rente r\u00e9versible\" d\u00e8s l'\u00e9nonc\u00e9 pour un alignement maximal.\n\n2) Calibration de la difficult\u00e9 (0.8) : Niveau d'examen ad\u00e9quat \u2014 exige la compr\u00e9hension d'un compromis actuariel (r\u00e9duction imm\u00e9diate en \u00e9change d'une r\u00e9version plus \u00e9lev\u00e9e). Ce n'est pas purement trivia; toutefois la r\u00e9ponse est souvent apprise comme r\u00e8gle de base, donc le niveau ne met pas fortement \u00e0 l'\u00e9preuve un raisonnement multi-\u00e9tapes complexe.\n\n3) Ciblage des comp\u00e9tences cognitives (0.8) : Teste l'application d'un principe (co\u00fbt d'une r\u00e9version) et implique \u00e9limination logique des distracteurs. Il s'agit surtout d'une question conceptuelle (qualitative) plut\u00f4t que d'un calcul \u2014 ce qui est acceptable pour ce domaine.\n\n4) Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont plausibles et s'appuient sur erreurs courantes (pens\u00e9e que le r\u00e9gime paiera apr\u00e8s coup, que la participante augmentera ses cotisations, ou que la prestation est diff\u00e9r\u00e9e). Ils ne sont pas absurdes. Un l\u00e9ger b\u00e9mol : l'option C est un peu moins vraisemblable juridiquement/actuariellement que A et B, mais globalement les choix forcent une bonne \u00e9limination.\n\n5) Pr\u00e9cision num\u00e9rique / computationnelle (1.0) : La question est conceptuelle et n'exige pas de donn\u00e9es num\u00e9riques. Dans ce contexte, il n'y a pas d'ambigu\u00eft\u00e9 ni d'hypoth\u00e8se cach\u00e9e. Crit\u00e8re pleinement satisfait.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario professionnel r\u00e9aliste et courant. Aucun \u00e9l\u00e9ment irr\u00e9aliste ou impossible.\n\n7) D\u00e9tection d'anti-mod\u00e8les (1.0) : Pas d'utilisation inappropri\u00e9e d'absolus (toujours/ jamais), les options ont longueur comparable et la bonne r\u00e9ponse n'est pas significativement plus longue. Aucune r\u00e9p\u00e9tition de pattern \u00e9vidente.\n\n8) Qualit\u00e9 de l'explication (0.95) : L'explication fournie est claire et p\u00e9dagogique : elle indique que le co\u00fbt d'une r\u00e9version \u00e0 100 % se traduit par une r\u00e9duction actuarielle imm\u00e9diate et explique bri\u00e8vement pourquoi les autres options sont incorrectes. On pourrait enrichir l\u00e9g\u00e8rement l'explication en donnant une phrase sur le m\u00e9canisme d'ajustement actuariel (ex. moyenne d'esp\u00e9rance de vie / primes implicites), mais l'explication est d\u00e9j\u00e0 suffisamment compl\u00e8te pour l'apprentissage.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.9) : L'\u00e9nonc\u00e9 est compr\u00e9hensible et professionnel. Remarque mineure : le texte transmis contenait des s\u00e9quences d'\u00e9chappement d'Unicode (ex. \"inchang\u0000e9es\") \u2014 dans la version finale destin\u00e9e \u00e0 l'examen, il faut s'assurer que les accents/characters s'affichent correctement. Autrement, formulation et orthographe sont bonnes.\n\nConclusion globale : la question est de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne. Elle couvre un concept pertinent, les distracteurs sont cr\u00e9dibles, l'explication est p\u00e9dagogique et la question est r\u00e9aliste. Les scores critiques d\u00e9passent les seuils indiqu\u00e9s ; je recommande d'approuver la question apr\u00e8s corrections mineures d'affichage/terminologie si n\u00e9cessaire.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.95,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2316,
+            "completion_tokens": 2381,
+            "total_tokens": 4697
+          }
+        },
+        "timestamp": "2026-01-07T17:59:46.990337"
+      }
+    },
+    {
+      "question_id": "q_0018",
+      "question": "Mathieu re\u00e7oit de son r\u00e9gime une valeur de rachat dont une partie d\u00e9passe la \u00ab valeur de transfert maximale \u00bb pr\u00e9vue par la Loi de l'imp\u00f4t sur le revenu. Quelle est la cons\u00e9quence fiscale pour la portion exc\u00e9dentaire et quelle option de l'imp\u00f4t est disponible si Mathieu a de la marge de cotisation REER ?",
+      "options": {
+        "A": "La portion exc\u00e9dentaire est consid\u00e9r\u00e9e comme un gain en capital imposable \u00e0 50 % et seulement la moiti\u00e9 est incluse; Mathieu pourrait donc cotiser cette moiti\u00e9 dans un REER s'il a de la marge.",
+        "B": "La portion exc\u00e9dentaire est imposable au moment du paiement; Mathieu peut cotiser ce montant dans un REER, mais la d\u00e9duction pourrait \u00eatre restreinte si le montant provient d'un transfert interr\u00e9gime.",
+        "C": "La portion exc\u00e9dentaire est imposable lorsqu'elle est re\u00e7ue; Mathieu peut cotiser ce montant dans un REER s'il dispose de droits de cotisation, afin de le reporter d'imp\u00f4t.",
+        "D": "La portion exc\u00e9dentaire est trait\u00e9e comme un transfert non imposable si elle est vers\u00e9e directement dans un autre r\u00e9gime enregistr\u00e9; Mathieu pourrait la transf\u00e9rer au REER s'il a des droits de cotisation."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Traitement fiscal des montants exc\u00e9dant la valeur de transfert maximale et possibilit\u00e9 de cotiser \u00e0 un REER",
+      "difficulty_notes": "Difficult\u00e9 li\u00e9e aux plafonds l\u00e9gaux et au fait que le transfert immobilis\u00e9 ne permet pas toujours de transf\u00e9rer la totalit\u00e9; il faut aussi tenir compte des droits de cotisation REER disponibles pour \u00e9viter des p\u00e9nalit\u00e9s.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Les transferts entre r\u00e9gimes enregistr\u00e9s sont souvent non imposables, donc un candidat peut penser qu'un transfert direct \u00e9vite l'imposition m\u00eame pour l'exc\u00e9dent."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La r\u00e8gle d'inclusion \u00e0 50 % des gains en capital est famili\u00e8re, ce qui peut conduire \u00e0 confondre traitement des gains en capital et celui d'un montant exc\u00e9dant une valeur de transfert maximale."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le lien entre provenance d'un montant et la possibilit\u00e9 de d\u00e9duction REER est subtil; un candidat peut retenir qu'une origine particuli\u00e8re limite la d\u00e9ductibilit\u00e9 sans conna\u00eetre l'exception exacte."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:50:10.404120",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. La portion qui d\u00e9passe la valeur de transfert maximale est incluse dans le revenu et imposable au moment de la r\u00e9ception de la valeur de rachat ; elle n'est pas trait\u00e9e comme un transfert non imposable. Si Mathieu a de la marge de cotisation REER, il peut cotiser ce montant dans son REER et obtenir une d\u00e9duction pour reporter l'imp\u00f4t, dans la limite de ses droits de cotisation. Ceci illustre le concept test\u00e9 : exc\u00e9dent imposable \u00e0 la r\u00e9ception et possibilit\u00e9 de neutraliser l'imp\u00f4t par une cotisation REER si des droits existent.\n\nPourquoi D est incorrecte: L'exc\u00e9dent n'est pas automatiquement trait\u00e9 comme un transfert non imposable vers un autre r\u00e9gime enregistr\u00e9.\nPourquoi A est incorrecte: L'exc\u00e9dent n'est pas un gain en capital imposable \u00e0 50 %, mais un revenu ordinaire imposable.\nPourquoi B est incorrecte: Il est faux d'affirmer qu'une d\u00e9duction REER serait sp\u00e9cifiquement restreinte parce que le montant provient d'un transfert interr\u00e9gime.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.975693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral\nLa question est bien cibl\u00e9e sur un point fiscal pr\u00e9cis et pertinent pour la r\u00e9glementation financi\u00e8re canadienne : le traitement fiscal d'une portion exc\u00e9dentaire d'une valeur de rachat par rapport \u00e0 la \u00ab valeur de transfert maximale \u00bb et l'option de cotisation REER. La formulation est en bon fran\u00e7ais et le niveau de difficult\u00e9 est appropri\u00e9 pour un examen r\u00e9glementaire (demande d'application d'une r\u00e8gle, non trivia). L'explication fournie pour la bonne r\u00e9ponse est correcte et p\u00e9dagogique.\nPoints forts\n- Pertinence et alignement : la question porte sur un concept fiscal r\u00e9aliste et utilis\u00e9 dans la pratique. Terminologie ad\u00e9quate et formulation professionnelle.\n- Niveau cognitif : exige une compr\u00e9hension concr\u00e8te des cons\u00e9quences fiscales et de l'option REER, donc application/raisonnement.\n- Distracteurs : plausibles et bas\u00e9s sur erreurs communes (confusion avec gain en capital, transfert non imposable, restrictions imaginaires sur la d\u00e9duction REER).\n- Sc\u00e9nario r\u00e9aliste : situation plausible (Mathieu re\u00e7oit une valeur de rachat) et contrainte pertinente (marge de cotisation REER).\n- Explication : la justification de la bonne r\u00e9ponse est claire et explique pourquoi les autres options sont incorrectes au moins bri\u00e8vement.\nPoints \u00e0 am\u00e9liorer / risques mineurs\n- Option B contient la formulation \u00ab transfert interr\u00e9gime \u00bb et l'affirmation selon laquelle la d\u00e9duction REER \u00ab pourrait \u00eatre restreinte \u00bb est vague : cela peut pr\u00eater \u00e0 confusion. Si l'intention est de cr\u00e9er un distracteur plausible, il serait pr\u00e9f\u00e9rable d'utiliser un motif d'erreur plus concret (p.ex. confusion avec r\u00e8gles de fractionnement, ou situation de retrait obligatoire).\n- Option D est r\u00e9aliste comme erreur commune, mais pourrait \u00eatre per\u00e7ue comme correcte dans certains contextes si elle n'est pas suffisamment pr\u00e9cise (p.ex. transferts directs entre certains r\u00e9gimes enregistr\u00e9s peuvent avoir des r\u00e8gles particuli\u00e8res). Pour \u00e9viter ambigu\u00eft\u00e9, il convient de pr\u00e9ciser le type de \u00ab autre r\u00e9gime enregistr\u00e9 \u00bb (RRSP, REER, autre r\u00e9gime de pension enregistr\u00e9, etc.).\n- L'explication pourrait gagner en pr\u00e9cision en mentionnant explicitement que la cotisation REER r\u00e9duit le revenu imposable pour l'ann\u00e9e de la cotisation dans la limite des droits de cotisation, et que sans marge de cotisation la possibilit\u00e9 de neutraliser l'imp\u00f4t est limit\u00e9e.\nConclusion\nLa question satisfait les exigences d'un examen de finance r\u00e9glementaire et peut \u00eatre approuv\u00e9e apr\u00e8s corrections mineures de pr\u00e9cision sur la formulation des distracteurs afin d'\u00e9liminer toute ambigu\u00eft\u00e9 potentielle.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2419,
+            "completion_tokens": 2250,
+            "total_tokens": 4669
+          }
+        },
+        "timestamp": "2026-01-07T17:59:49.715225"
+      }
+    },
+    {
+      "question_id": "q_0019",
+      "question": "Josie a 10 000 $ de droits de cotisation \u00e0 un REER pour l'ann\u00e9e. Elle cotise 3 000 $ \u00e0 un RPAC et son employeur verse une cotisation de 3 000 $ au m\u00eame RPAC. Combien de droits de cotisation REER lui restent-ils pour l'ann\u00e9e ?",
+      "options": {
+        "A": "4 000 $",
+        "B": "6 000 $",
+        "C": "10 000 $",
+        "D": "7 000 $"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Traitement des cotisations RPAC par rapport au plafond de cotisation REER",
+      "difficulty_notes": "Difficult\u00e9 due \u00e0 la n\u00e9cessit\u00e9 de reconna\u00eetre que les cotisations de l'employeur s'ajoutent aux cotisations du participant pour d\u00e9terminer l'utilisation du plafond REER.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Suppose que seule la cotisation salariale de 3 000 $ r\u00e9duit le plafond REER."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond le total utilis\u00e9 par les cotisations RPAC (6 000 $) avec le montant restant."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique une r\u00e8gle qui exon\u00e9rerait les cotisations RPAC du plafond REER, laissant le plafond intact."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:51:34.580534",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Les cotisations vers\u00e9es \u00e0 un RPAC, tant celles de l'employ\u00e9e que celles de l'employeur, sont prises en compte dans le calcul du pension adjustment et r\u00e9duisent le plafond de cotisation REER. Ainsi, les 3 000 $ de Josie plus les 3 000 $ de l'employeur diminuent ses droits de 6 000 $, laissant 4 000 $ de droits de cotisation REER pour l'ann\u00e9e. Pourquoi D est incorrecte: suppose \u00e0 tort que seule la cotisation de l'employ\u00e9e r\u00e9duit le plafond. Pourquoi B est incorrecte: confond le total des cotisations (6 000 $) avec les droits restants. Pourquoi C est incorrecte: suppose que les cotisations RPAC n'affectent pas le plafond REER, ce qui est faux.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.975693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est correcte et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle teste l'application d'une r\u00e8gle fiscale courante (les cotisations \u00e0 un r\u00e9gime de pension collectif r\u00e9duisent le plafond de cotisation REER via l'ajustement pour pension) et demande un calcul simple. Les options sont plausibles et refl\u00e8tent des erreurs courantes. D\u00e9tails par crit\u00e8re :\n\n1) Alignement du contenu (0.90) : La question utilise la terminologie pertinente (REER, cotisations, RPAC) et est clairement li\u00e9e \u00e0 la mati\u00e8re fiscale/pensions. Petite r\u00e9serve : l'abr\u00e9viation \"RPAC\" pourrait pr\u00eater \u00e0 confusion chez certains candidats si elle n'a pas \u00e9t\u00e9 d\u00e9finie auparavant dans le mat\u00e9riel ; sinon, l'alignement est tr\u00e8s bon.\n\n2) Calibration de la difficult\u00e9 (0.80) : Niveau examen raisonnable \u2014 n\u00e9cessite la connaissance que les cotisations d'employeur et d'employ\u00e9 r\u00e9duisent le plafond REER, puis un simple calcul. C'est relativement facile (question d'application en une \u00e9tape), mais adapt\u00e9 \u00e0 un QCM standard (60\u201390s).\n\n3) Ciblage cognitif (0.80) : La question demande l'application d'une r\u00e8gle et un calcul num\u00e9rique \u2014 elle \u00e9value des comp\u00e9tences d'application plut\u00f4t que de simple m\u00e9morisation. Le niveau cognitif est appropri\u00e9, quoique basique.\n\n4) Qualit\u00e9 des distracteurs (0.95) : Les distracteurs sont plausibles et repr\u00e9sentent erreurs courantes (confusion entre total et restant, ne compter que la cotisation de l'employ\u00e9e, ignorer l'effet). Ils ne sont ni absurdes ni incoh\u00e9rents.\n\n5) Pr\u00e9cision num\u00e9rique (0.90) : Tous les nombres n\u00e9cessaires sont fournis et le calcul est direct. Remarque m\u00e9thodologique : dans certains types de r\u00e9gimes (r\u00e9gimes \u00e0 prestations d\u00e9termin\u00e9es), l'ajustement pour pension n'est pas toujours \u00e9gal dollar pour dollar aux cotisations; la question suppose implicitement un r\u00e9gime o\u00f9 l'AP \u00e9quivaut ici \u00e0 la somme des cotisations, ce qui est raisonnable mais pourrait \u00eatre mentionn\u00e9 si l'on veut une pr\u00e9cision technique compl\u00e8te.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Sc\u00e9nario simple et r\u00e9aliste pour un employ\u00e9 cotisant \u00e0 un r\u00e9gime collectif.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d'anti-mod\u00e8le notable (pas de formulations pi\u00e9geuses, pas de mots absolus, pas de longueur de r\u00e9ponse aberrante).\n\n8) Qualit\u00e9 de l'explication (0.80) : L'explication fournie est correcte et p\u00e9dagogique (elle indique que les cotisations de l'employ\u00e9e et de l'employeur r\u00e9duisent le plafond et montre le calcul). Am\u00e9lioration possible : pr\u00e9ciser que l'effet se fait via l'ajustement pour pension et mentionner la nuance selon le type de r\u00e9gime (contribution-d\u00e9fini vs prestation-d\u00e9fini) pour \u00e9viter une interpr\u00e9tation trop g\u00e9n\u00e9rale.\n\n9) Clart\u00e9 (1.00) : La formulation est claire, correcte en fran\u00e7ais, et ne fait aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel \u00bb. La question est directement compr\u00e9hensible.\n\nConclusion : La question peut \u00eatre approuv\u00e9e telle quelle pour un QCM d'examen. Elle est claire, r\u00e9aliste et p\u00e9dagogique. Quelques am\u00e9liorations mineures propos\u00e9es ci\u2011dessous pourraient encore renforcer la pr\u00e9cision technique et l'accessibilit\u00e9 linguistique.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.8,
+          "clarity": 1.0,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2135,
+            "completion_tokens": 2589,
+            "total_tokens": 4724
+          }
+        },
+        "timestamp": "2026-01-07T18:00:00.169154"
+      }
+    },
+    {
+      "question_id": "q_0020",
+      "question": "Marc habite une province qui n'a pas adopt\u00e9 la l\u00e9gislation RPC requise et travaille pour un employeur du secteur provincial dont l'entreprise n'a pas mis en place de RPAC. Peut-il participer \u00e0 un RPAC ?",
+      "options": {
+        "A": "Il peut y participer si son employeur met en place un RPAC volontaire ou n\u00e9goci\u00e9 localement, m\u00eame si la province n'a pas adopt\u00e9 la l\u00e9gislation.",
+        "B": "Il peut participer s'il r\u00e9side dans une province ayant adopt\u00e9 la l\u00e9gislation, m\u00eame si son employeur provincial n'a pas mis en place de RPAC.",
+        "C": "Il peut \u00eatre admis si son secteur conclut une adh\u00e9sion collective ou si un RPAC f\u00e9d\u00e9ral est \u00e9tendu au secteur, malgr\u00e9 l'absence de loi provinciale.",
+        "D": "Non, il ne peut pas participer tant que sa province n'a pas adopt\u00e9 la l\u00e9gislation ou que son employeur/secteur n'est pas vis\u00e9 par un RPAC f\u00e9d\u00e9ral ou volontaire."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Admissibilit\u00e9 aux RPAC (crit\u00e8res territoriaux et l\u00e9gislatifs)",
+      "difficulty_notes": "La question exige de distinguer les trois voies d'admissibilit\u00e9 (territoires f\u00e9d\u00e9raux, employeurs f\u00e9d\u00e9raux participants, adoption provinciale), ce qui peut pr\u00eater \u00e0 confusion.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confond la possibilit\u00e9 d'un r\u00e9gime d'employeur volontaire avec l'exigence l\u00e9gislative provinciale; semble logique pour ceux qui pensent que l'accord interne suffit."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion entre crit\u00e8re de r\u00e9sidence et crit\u00e8re d'employeur/secteur; un candidat peut croire que la r\u00e9sidence seule ouvre l'acc\u00e8s."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement la notion d'adh\u00e9sion collective ou d'extension f\u00e9d\u00e9rale sans tenir compte que l'adoption provinciale ou la couverture formelle est requise."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:51:34.580534",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. La participation \u00e0 un RPAC exige un fondement l\u00e9gal et une mise en \u0153uvre visant l'employeur ou le secteur; sans adoption de la l\u00e9gislation provinciale ni r\u00e9gime mis en place par l'employeur/secteur (ou couverture f\u00e9d\u00e9rale/volontaire d\u00e9j\u00e0 en place), Marc ne peut pas \u00eatre inscrit. Le concept test\u00e9 est l'admissibilit\u00e9 territoriale et l\u00e9gislative: il faut soit la loi provinciale applicable, soit une couverture explicite du secteur par un RPAC existant pour permettre la participation.\nPourquoi A est incorrecte: elle suppose qu'un RPAC volontaire local peut \u00eatre offert malgr\u00e9 l'absence du cadre l\u00e9gal provincial, ce qui n'est pas suffisant pour l'inscription g\u00e9n\u00e9ralis\u00e9e. Pourquoi A est incorrecte: la r\u00e9sidence dans une province qui a adopt\u00e9 la loi ne conf\u00e8re pas l'acc\u00e8s si l'employeur/secteur n'est pas couvert. Pourquoi A est incorrecte: elle pr\u00e9sume qu'une adh\u00e9sion collective ou une extension f\u00e9d\u00e9rale s'applique automatiquement malgr\u00e9 l'absence de loi provinciale, alors que l'admission n\u00e9cessite que ces mesures existent et visent effectivement le secteur.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.976693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente pour l'\u00e9valuation des connaissances sur l'admissibilit\u00e9 et la port\u00e9e territoriale des r\u00e9gimes (RPAC) et convient \u00e0 un examen de finance r\u00e9glementaire canadienne. Elle teste la compr\u00e9hension des conditions l\u00e9gales et des m\u00e9canismes d'extension/adh\u00e9sion, utilise un sc\u00e9nario r\u00e9aliste et comporte des distracteurs plausibles fond\u00e9s sur des erreurs courantes. D\u00e9tails par crit\u00e8re :\n\n1) Alignement du contenu (0.90) : Le th\u00e8me (admissibilit\u00e9 en fonction de la l\u00e9gislation provinciale, de la mise en place par l'employeur/secteur ou d'une couverture f\u00e9d\u00e9rale/volontaire) est clairement en lien avec le programme r\u00e9glementaire. Le vocabulaire est appropri\u00e9.\n\n2) Calibration de la difficult\u00e9 (0.80) : Niveau d'examen appropri\u00e9 \u2014 le candidat doit appliquer des r\u00e8gles territoriales et distinguer fondement l\u00e9gal vs mesures volontaires. Ce n'est pas triviaux mais reste r\u00e9soluble en 60\u201390 s.\n\n3) Ciblage cognitif (0.80) : Teste l'application et l'analyse (exclusion d'options selon conditions l\u00e9gales). N\u00e9cessite un raisonnement, pas seulement recherche de mot-cl\u00e9.\n\n4) Qualit\u00e9 des distracteurs (0.85) : Les options A\u2013C sont plausibles et refl\u00e8tent erreurs communes (confusion entre r\u00e9sidence et couverture, pr\u00e9somption d'effet d'un RPAC volontaire, croyance en application automatique d'extensions f\u00e9d\u00e9rales). Elles ne sont pas absurdes et poussent \u00e0 l'\u00e9limination.\n\n5) Pr\u00e9cision num\u00e9rique (1.00) : Pas de contenu num\u00e9rique requis; aucune impr\u00e9cision li\u00e9e aux nombres.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Situation cr\u00e9dible et repr\u00e9sentative des enjeux r\u00e9els de mise en \u0153uvre de r\u00e9gimes selon la comp\u00e9tence provinciale/f\u00e9d\u00e9rale.\n\n7) D\u00e9tection d'anti-mod\u00e8les (0.70) : Quelques probl\u00e8mes mineurs \u2014 l'explication fournie contient des r\u00e9p\u00e9titions/erreurs d'\u00e9tiquetage (\u00ab Pourquoi A est incorrecte \u00bb r\u00e9p\u00e9t\u00e9 pour B et C), et il y a des s\u00e9quences d'\u00e9chappement Unicode visibles (\u0000) dans le texte fourni. Les options ne diff\u00e8rent pas excessivement en longueur, mais l'explication montre un anti-mod\u00e8le r\u00e9dactionnel \u00e0 corriger.\n\n8) Qualit\u00e9 de l'explication (0.80) : L'explication donne la bonne justification de fa\u00e7on p\u00e9dagogique (fondement l\u00e9gal requis et besoin d'une mesure visant explicitement l'employeur/secteur). Toutefois, elle souffre d'erreurs de libell\u00e9 (appeler \u00e0 tort chaque r\u00e9futation \"Pourquoi A est incorrecte\") et pourrait pr\u00e9ciser davantage les m\u00e9canismes (ex. : comment une extension f\u00e9d\u00e9rale op\u00e8re en pratique).\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.80) : Formulation globalement claire et professionnelle en fran\u00e7ais. Les s\u00e9quences d'\u00e9chappement Unicode et la r\u00e9p\u00e9tition dans l'explication nuisent l\u00e9g\u00e8rement \u00e0 la pr\u00e9sentation mais n'emp\u00eachent pas la compr\u00e9hension.\n\nConclusion : La question est approuvable pour usage en pr\u00e9paration aux examens, avec quelques corrections mineures recommand\u00e9es.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.7,
+          "explanation_quality": 0.8,
+          "clarity": 0.8,
+          "overall": 0.85,
+          "_token_usage": {
+            "prompt_tokens": 2382,
+            "completion_tokens": 2510,
+            "total_tokens": 4892
+          }
+        },
+        "timestamp": "2026-01-07T18:00:04.174651"
+      }
+    },
+    {
+      "question_id": "q_0022",
+      "question": "Un propri\u00e9taire de soci\u00e9t\u00e9 envisage de constituer un r\u00e9gime de retraite individuel (RRI) pour lui-m\u00eame \u00e0 l\u2019\u00e2ge de 60 ans. Pourquoi le plafond de cotisation \u00e0 un RRI pour cette personne serait-il plus \u00e9lev\u00e9 que le plafond de cotisation annuel d\u2019un REER ?",
+      "options": {
+        "A": "Parce que l\u2019actuaire inclut la valeur des ann\u00e9es de service rachet\u00e9es dans le calcul du plafond; \u00e0 60 ans, l\u2019achat de services pass\u00e9s permet de concentrer davantage de capital pour financer la prestation, ce qui ferait para\u00eetre le plafond plus \u00e9lev\u00e9.",
+        "B": "Parce que l\u2019actuaire calcule le plafond en capitalisant la prestation fond\u00e9e sur le salaire final ou la moyenne serr\u00e9e des derni\u00e8res ann\u00e9es; si l\u2019on suppose une projection salariale \u00e9lev\u00e9e pour la p\u00e9riode de capitalisation, le plafond appara\u00eet sup\u00e9rieur pour une cr\u00e9ation \u00e0 60 ans.",
+        "C": "Parce qu\u2019un actuaire \u00e9tablit le plafond du RRI en fonction de facteurs comme l\u2019\u00e2ge du titulaire et les services pass\u00e9s; plus la personne est \u00e2g\u00e9e \u00e0 la cr\u00e9ation, moins d\u2019ann\u00e9es sont n\u00e9cessaires pour capitaliser la prestation, ce qui augmente le plafond de cotisation.",
+        "D": "Parce que le plafond d\u2019un RRI tient compte des droits de cotisation REER report\u00e9s et des cotisations d\u00e9ductibles non utilis\u00e9es; en capitalisant ces droits accumul\u00e9s, l\u2019actuaire autoriserait un plafond plus \u00e9lev\u00e9 pour un participant cr\u00e9ant le r\u00e9gime \u00e0 60 ans."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Calcul actuariel et d\u00e9termination du plafond de cotisation pour un RRI (effet de l\u2019\u00e2ge et services pass\u00e9s)",
+      "difficulty_notes": "N\u00e9cessite de distinguer le plafond fixe du REER (18 %/plafond) et le plafond variable d\u2019un RRI bas\u00e9 sur un calcul actuariel li\u00e9 \u00e0 l\u2019\u00e2ge et aux services pass\u00e9s.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond les droits REER report\u00e9s avec la m\u00e9thode actuarielle du RRI; un candidat peut penser que cumuler les droits \u00e9l\u00e8ve directement le plafond."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Appuie\u2011se sur une hypoth\u00e8se de salaire \u00e9lev\u00e9e pour justifier un plafond plus grand; un candidat peut croire qu\u2019une projection salariale major\u00e9e augmente automatiquement le plafond."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "S\u2019appuie sur le concept r\u00e9el d\u2019achat de services pass\u00e9s; un candidat pourrait penser que racheter des ann\u00e9es augmente le plafond sans tenir compte des limites et conditions applicables."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:53:38.714470",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. L'actuaire fixe le plafond du RRI en capitalisant la prestation projet\u00e9e en fonction de l'\u00e2ge et des ann\u00e9es de service; \u00e0 60 ans il reste moins d'ann\u00e9es \u00e0 financer la rente, donc des cotisations annuelles plus \u00e9lev\u00e9es peuvent \u00eatre autoris\u00e9es pour atteindre la m\u00eame prestation. Cela illustre le concept test\u00e9: l'effet de l'\u00e2ge et des services pass\u00e9s sur le calcul actuariel du plafond de cotisation. Pourquoi D est incorrecte: Le plafond d'un RRI est d\u00e9termin\u00e9 par le calcul actuariel de la prestation \u00e0 financer, pas par la simple capitalisation des droits REER report\u00e9s. Pourquoi B est incorrecte: L'actuaire se base sur la prestation et la p\u00e9riode de financement plut\u00f4t que sur une projection salariale arbitraire pour gonfler le plafond. Pourquoi A est incorrecte: L'achat d'ann\u00e9es de service peut augmenter le plafond, mais ce n'est pas la raison g\u00e9n\u00e9rale expliquant pourquoi une cr\u00e9ation \u00e0 60 ans donne un plafond plus \u00e9lev\u00e9 \u2014 l'effet principal est l'\u00e2ge et la dur\u00e9e de capitalisation.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.977693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (en fran\u00e7ais):\n\n1) content_alignment (0.90) : La question est clairement ancr\u00e9e dans le domaine des r\u00e9gimes de retraite et utilise une terminologie actuarielle appropri\u00e9e (plafond, capitaliser la prestation, \u00e2ge, ann\u00e9es de service). Elle est pertinente pour le programme de finance r\u00e9glementaire canadienne sur les r\u00e9gimes de retraite. Aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb n'appara\u00eet.\n\n2) difficulty_calibration (0.80) : Le niveau est adapt\u00e9 \u00e0 un examen professionnel : la question exige une compr\u00e9hension conceptuelle de l'effet de l'\u00e2ge et de la p\u00e9riode de capitalisation sur le plafond d'un RRI. Ce n'est pas purement triviaux, mais reste accessible en 60\u201390 secondes. Elle pourrait \u00eatre un peu plus exigeante si l'on demandait un calcul num\u00e9rique ou un exemple chiffr\u00e9.\n\n3) cognitive_skill (0.85) : La question teste l'application et l'analyse \u2014 le candidat doit comprendre la logique actuarielle (moins d'ann\u00e9es pour capitaliser signifie cotisations annuelles plus \u00e9lev\u00e9es). C'est au-del\u00e0 du simple rappel de d\u00e9finition.\n\n4) distractor_quality (0.80) : Les distracteurs sont globalement plausibles et fond\u00e9s sur erreurs communes : A (achat d'ann\u00e9es de service), B (projection salariale) et D (droits REER report\u00e9s) sont des id\u00e9es que des candidats pourraient confondre avec la vraie raison. Aucun distracteur n'est manifestement absurde. Toutefois, B et D pourraient \u00eatre reformul\u00e9s pour \u00eatre plus pr\u00e9cis et distincts afin d'\u00e9viter des chevauchements d'argumentation.\n\n5) numerical_accuracy (0.90) : Pour une question conceptuelle, il n'y a pas d'exigence num\u00e9rique manquante. Aucune donn\u00e9e chiffr\u00e9e n'est requise et il n'y a pas d'ambigu\u00eft\u00e9 d'unit\u00e9. Si l'on voulait tester la comp\u00e9tence de calcul, il faudrait ajouter des montants et param\u00e8tres actuariels.\n\n6) scenario_realism (1.00) : La situation (propri\u00e9taire constituant un RRI \u00e0 60 ans) est cr\u00e9dible et professionnelle. Le contexte est r\u00e9aliste et directement pertinent aux pratiques canadiennes de r\u00e9gimes de retraite.\n\n7) anti_pattern_detection (0.90) : Il n'y a pas d'anti-mod\u00e8le majeur. Les options sont de longueurs comparables; pas d'absolus trompeurs. La bonne r\u00e9ponse n'est pas notablement plus longue ni plus verbeuse.\n\n8) explanation_quality (0.80) : L'explication fournie est correcte et p\u00e9dagogique : elle identifie l'effet cl\u00e9 (moins d'ann\u00e9es \u00e0 financer la rente \u2014 donc cotisations annuelles plus \u00e9lev\u00e9es) et explique bri\u00e8vement pourquoi A, B et D sont incorrects. Elle pourrait \u00eatre am\u00e9lior\u00e9e par une phrase explicative sur le m\u00e9canisme actuariel (par exemple : capital exig\u00e9 = valeur actuelle des prestations futures; plus courte p\u00e9riode = m\u00eame valeur atteignable par cotisations annuelles plus \u00e9lev\u00e9es).\n\n9) clarity (0.95) : Le libell\u00e9 est clair, professionnel et en fran\u00e7ais correct. Les formulations des options sont compr\u00e9hensibles. Aucune phrase interdite ni r\u00e9f\u00e9rence au \u00ab texte \u00bb.\n\nR\u00e9sum\u00e9 global : La question est de bonne qualit\u00e9, appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne, et peut \u00eatre approuv\u00e9e. Elle teste un point conceptuel important et les distracteurs sont plausibles. Quelques am\u00e9liorations mineures rendraient la question encore plus robuste p\u00e9dagogiquement.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.8,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "prompt_tokens": 2570,
+            "completion_tokens": 2427,
+            "total_tokens": 4997
+          }
+        },
+        "timestamp": "2026-01-07T18:00:17.658512"
+      }
+    },
+    {
+      "question_id": "q_0023",
+      "question": "\u00c0 la retraite, quel transfert permet au titulaire d\u2019un RRI de continuer \u00e0 diff\u00e9rer l\u2019imp\u00f4t sur ces avoirs jusqu\u2019\u00e0 l\u2019\u00e2ge de 71 ans ?",
+      "options": {
+        "A": "Transf\u00e9rer les avoirs du RRI dans un REER ordinaire afin de diff\u00e9rer l'imp\u00f4t jusqu'\u00e0 la limite de 71 ans",
+        "B": "Transf\u00e9rer les fonds pour acheter une rente viag\u00e8re ou les transf\u00e9rer dans un REER immobilis\u00e9 (ou un fonds de revenu viager).",
+        "C": "Retirer le capital du RRI puis cotiser le montant au REER personnel pour poursuivre le report d'imp\u00f4t jusqu'\u00e0 71 ans",
+        "D": "Transf\u00e9rer les avoirs du RRI dans un CELI par transfert direct pour conserver l'exemption d'imp\u00f4t jusqu'\u00e0 71 ans"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Options de d\u00e9caissement d\u2019un RRI et continuit\u00e9 du report d\u2019imp\u00f4t (rente viag\u00e8re, REER immobilis\u00e9, FRV)",
+      "difficulty_notes": "Demande de conna\u00eetre les solutions autoris\u00e9es pour conserver le report d\u2019imp\u00f4t; attention aux autres options non admissibles.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond le CELI et le REER/FRV : le CELI est connu comme v\u00e9hicule fiscal, donc un candidat pourrait croire qu'il prolonge le report d'imp\u00f4t."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement la r\u00e8gle de report aux REER sans tenir compte de l'obligation d'un compte immobilis\u00e9 pour les avoirs de RRI, rendant l'option plausible mais incompl\u00e8te."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Logique apparent : retrait puis recontribution pourrait sembler pr\u00e9server le report, mais ignore l'imposition au retrait et les limites de cotisation REER."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:53:38.714470",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Un titulaire d\u2019un RRI peut convertir ses avoirs en une rente viag\u00e8re ou transf\u00e9rer les fonds dans un REER immobilis\u00e9 (ou un fonds de revenu viager), ce qui maintient le statut enregistr\u00e9 et permet de diff\u00e9rer l\u2019imposition jusqu\u2019\u00e0 l\u2019\u00e2ge de conversion obligatoire (71 ans). Ces options sont des transferts directs \u00e0 l\u2019int\u00e9rieur de r\u00e9gimes enregistr\u00e9s, \u00e9vitant un retrait imposable imm\u00e9diat et illustrant le concept test\u00e9 sur la continuit\u00e9 du report d\u2019imp\u00f4t d\u2019un RRI. Pourquoi D est incorrecte: On ne peut pas transf\u00e9rer directement un RRI dans un CELI pour pr\u00e9server le report; un retrait d\u00e9clenche l'imp\u00f4t et le CELI d\u00e9pend des droits de cotisation. Pourquoi A est incorrecte: Les fonds d\u2019un RRI ne sont g\u00e9n\u00e9ralement pas transf\u00e9rables dans un REER ordinaire sans passer par un v\u00e9hicule immobilis\u00e9 ou une rente, donc ce n\u2019est pas la voie standard pour maintenir le report. Pourquoi C est incorrecte: Retirer le capital entra\u00eene l\u2019imposition imm\u00e9diate et la capacit\u00e9 de le recr\u00e9diter dans un REER est limit\u00e9e par les droits de cotisation, donc le report est perdu.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.978693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue pour un examen de finance r\u00e9glementaire canadienne. Elle porte sur un point pratique et fr\u00e9quent (les options de maintien du statut enregistr\u00e9 d\u2019un RRI \u00e0 la retraite) et utilise une terminologie professionnelle. La bonne r\u00e9ponse (B) est correcte et l\u2019explication fournie est p\u00e9dagogique, expliquant pourquoi B conserve le report d\u2019imp\u00f4t et pourquoi les autres options entra\u00eenent un d\u00e9clenchement de l\u2019imp\u00f4t ou ne sont pas ad\u00e9quates. \n\nD\u00e9tails par crit\u00e8re :\n- Alignement contenu (0.95) : Le sujet est clairement pertinent et utilise la terminologie attendue (RRI, REER immobilis\u00e9, rente viag\u00e8re, CELI). La formulation est en fran\u00e7ais correct. \n- Calibration difficult\u00e9 (0.85) : La question exige la connaissance et l\u2019application d\u2019une r\u00e8gle (continuit\u00e9 du statut enregistr\u00e9) plut\u00f4t qu\u2019un simple rep\u00e9rage de mot\u2011cl\u00e9 ; le niveau est adapt\u00e9 \u00e0 un examen et raisonnable en temps (\u224860\u201390 s). \n- Comp\u00e9tences cognitives (0.85) : Elle teste l\u2019application de r\u00e8gles r\u00e9glementaires et demande d\u2019exclure des options plausibles \u2014 demande donc raisonnement et non simple m\u00e9morisation. \n- Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (penser pouvoir transf\u00e9rer directement dans un REER/ CELI ou retirer puis recotiser). Ils sont grammaticalement coh\u00e9rents et d\u2019une longueur comparable. \n- Pr\u00e9cision num\u00e9rique (1.00) : La question n\u2019implique pas de calculs num\u00e9riques ; elle n\u2019introduit donc pas d\u2019ambigu\u00eft\u00e9s chiffr\u00e9es. \n- R\u00e9alisme du sc\u00e9nario (1.00) : Sc\u00e9nario conceptuel r\u00e9aliste et directement applicable en pratique professionnelle. \n- D\u00e9tection anti\u2011mod\u00e8les (0.90) : Pas d\u2019utilisation abusive d\u2019absolus, pas de r\u00e9p\u00e9tition probl\u00e9matique. L\u2019option B est plus longue mais pas au point d\u2019indiquer automatiquement la bonne r\u00e9ponse. \n- Qualit\u00e9 de l\u2019explication (0.90) : L\u2019explication justifie clairement pourquoi B est correcte et donne une br\u00e8ve raison pour laquelle les autres choix sont incorrects \u2014 utile p\u00e9dagogiquement. \n- Clart\u00e9 (0.95) : Libell\u00e9 clair et professionnel; aucune r\u00e9f\u00e9rence proscrite au \u00ab texte \u00bb ou \u00ab mat\u00e9riel \u00bb. \n\nPoints mineurs \u00e0 noter :\n- Il existe des diff\u00e9rences provinciales et terminologiques (LIRA, LIF, FRV, etc.). Le libell\u00e9 est correct dans l\u2019ensemble, mais un examen national doit rester attentif \u00e0 ces variantes. \n- L\u2019acronyme RRI n\u2019est pas universellement familier pour tous les candidats ; une br\u00e8ve d\u00e9finition dans le pr\u00e9ambule de la banque de questions (si applicable) am\u00e9liorerait l\u2019uniformit\u00e9.\n",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2324,
+            "completion_tokens": 2388,
+            "total_tokens": 4712
+          }
+        },
+        "timestamp": "2026-01-07T18:00:22.092408"
+      }
+    },
+    {
+      "question_id": "q_0025",
+      "question": "Un employeur met en place une convention de retraite (CR) pour un cadre sup\u00e9rieur qui pr\u00e9voit de devenir non\u2011r\u00e9sident du Canada au d\u00e9part. Quel avantage fiscal principal la CR peut\u2011elle offrir \u00e0 ce cadre lorsqu\u2019il re\u00e7oit ses prestations apr\u00e8s \u00eatre devenu non\u2011r\u00e9sident?",
+      "options": {
+        "A": "Les montants retenus \u00e0 la source au Canada peuvent \u00eatre compens\u00e9s par un cr\u00e9dit d'imp\u00f4t dans le pays de r\u00e9sidence; la CR offrirait donc un avantage en permettant au b\u00e9n\u00e9ficiaire de r\u00e9cup\u00e9rer en partie la retenue de 25 % via un cr\u00e9dit \u00e9tranger.",
+        "B": "Faire appliquer une convention fiscale Canada\u2011pays de r\u00e9sidence pour obtenir un taux r\u00e9duit de retenue : la CR permettrait de remplacer la retenue standard de 25 % par le taux inf\u00e9rieur pr\u00e9vu par le trait\u00e9.",
+        "C": "Les prestations vers\u00e9es \u00e0 un non\u2011r\u00e9sident sont assujetties \u00e0 la retenue d\u2019imp\u00f4t des non\u2011r\u00e9sidents de 25 %, cr\u00e9ant potentiellement un avantage par rapport \u00e0 l\u2019imposition au taux marginal canadien du b\u00e9n\u00e9ficiaire.",
+        "D": "Structurer les prestations de la CR comme un paiement forfaitaire de sortie imposable selon des r\u00e8gles de type capital plut\u00f4t que comme rente, permettant au non\u2011r\u00e9sident de b\u00e9n\u00e9ficier d'une imposition apparemment plus favorable que le taux marginal."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Retenue d\u2019imp\u00f4t \u00e0 la source pour non\u2011r\u00e9sidents et avantage fiscal d\u2019une convention de retraite",
+      "difficulty_notes": "N\u00e9cessite de comprendre la distinction entre l\u2019imposition au taux marginal du b\u00e9n\u00e9ficiaire et la retenue fixe pour non\u2011r\u00e9sidents; attention au fait que l\u2019avantage d\u00e9pend du statut de r\u00e9sidence et du r\u00e9gime d\u2019imposition effectif.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Les conventions fiscales peuvent r\u00e9duire la retenue \u00e0 la source, donc un candidat sachant cela jugerait plausible qu'un trait\u00e9 r\u00e9duise le pr\u00e9l\u00e8vement."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion fr\u00e9quente entre retenue \u00e0 la source et cr\u00e9dit pour imp\u00f4t \u00e9tranger : on pense que la retenue est syst\u00e9matiquement r\u00e9cup\u00e9rable par un cr\u00e9dit."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Beaucoup supposent que un paiement forfaitaire ou de capital est tax\u00e9 plus favorablement que des rentes, confondant la nature fiscale r\u00e9elle des prestations de retraite."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:55:31.216145",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Lorsqu\u2019un b\u00e9n\u00e9ficiaire devient non\u2011r\u00e9sident, les prestations de retraite payables depuis le Canada sont g\u00e9n\u00e9ralement assujetties \u00e0 une retenue d\u2019imp\u00f4t des non\u2011r\u00e9sidents de 25 %; une convention de retraite peut donc aboutir \u00e0 ce que le cadre subisse cette retenue fixe plut\u00f4t que d\u2019\u00eatre impos\u00e9 au taux marginal canadien qu\u2019il aurait pay\u00e9 en tant que r\u00e9sident, ce qui constitue l\u2019avantage fiscal principal. Ce point illustre le concept test\u00e9 : l\u2019impact de la retenue \u00e0 la source pour non\u2011r\u00e9sidents sur le traitement des prestations de retraite.\n\nPourquoi B est incorrecte: Un trait\u00e9 peut r\u00e9duire la retenue, mais la CR ne garantit pas automatiquement l\u2019application d\u2019un taux conventionnel, car cela d\u00e9pend du trait\u00e9 et des formalit\u00e9s de r\u00e9clamation.  \nPourquoi A est incorrecte: Le cr\u00e9dit d\u2019imp\u00f4t \u00e9tranger d\u00e9pend du pays de r\u00e9sidence et ne permet pas \u00e0 la CR de garantir la r\u00e9cup\u00e9ration de la retenue canadienne.  \nPourquoi D est incorrecte: La CR ne peut pas simplement requalifier des prestations en capital pour \u00e9viter la retenue; le caract\u00e8re imposable d\u00e9pend de la nature r\u00e9elle des paiements et des r\u00e8gles fiscales applicables.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.980055",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (en fran\u00e7ais):\n\nG\u00e9n\u00e9ral\nLa question est pertinente et bien cibl\u00e9e pour un examen de finance r\u00e9glementaire canadienne portant sur le traitement fiscal des prestations de retraite pour des non\u2011r\u00e9sidents. Le fran\u00e7ais est correct et il n'y a aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel \u00bb. Le libell\u00e9 et les options utilisent une terminologie fiscale appropri\u00e9e (retenue, convention fiscale, non\u2011r\u00e9sident, forfaitaire, rente).\n\nPar crit\u00e8re\n- Alignement du contenu (0.9) : La question est clairement dans le champ attendu (fiscalit\u00e9 des retraites / mobilit\u00e9 internationale). Elle utilise le vocabulaire attendu. Score \u00e9lev\u00e9.\n- Calibration de la difficult\u00e9 (0.8) : Niveau examen appropri\u00e9 : le candidat doit conna\u00eetre la r\u00e8gle g\u00e9n\u00e9rale (retenue de 25 %) et comparer cet effet \u00e0 l\u2019imposition en r\u00e9sidence et aux effets possibles d\u2019un trait\u00e9. Ce n\u2019est pas excessivement simple, mais reste r\u00e9alisable en 60\u201390 s pour un candidat pr\u00e9par\u00e9.\n- Comp\u00e9tences cognitives (0.8) : La question teste l\u2019application et l\u2019analyse (comparer cons\u00e9quences fiscales de r\u00e9sidence vs non\u2011r\u00e9sidence, comprendre r\u00f4le du trait\u00e9). Ce n\u2019est pas un calcul, mais exige raisonnement.\n- Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs fr\u00e9quentes (cr\u00e9dit d\u2019imp\u00f4t \u00e9tranger, application automatique des trait\u00e9s, requalification en capital). Aucune option n\u2019est absurde ; elles favorisent un vrai processus d\u2019\u00e9limination.\n- Pr\u00e9cision num\u00e9rique (1.0) : La valeur chiffr\u00e9e (25 %) est appropri\u00e9e et claire ; il n\u2019y a pas de calcul ambigu ni d\u2019hypoth\u00e8se cach\u00e9e.\n- R\u00e9alisme (1.0) : Sc\u00e9nario professionnel et cr\u00e9dible pour un cadre partant devenir non\u2011r\u00e9sident. Les limites pratiques (trait\u00e9s, formalit\u00e9s) sont bien \u00e9voqu\u00e9es.\n- Anti\u2011mod\u00e8les (0.9) : Pas d\u2019ant\u00e9c\u00e9dent \u00e9vident de biais (pas d\u2019absolu trompeur, options de longueur comparable). Les formulations sont distinctes sans \u00eatre seulement stylistiques.\n- Qualit\u00e9 de l\u2019explication (0.9) : L\u2019explication fournie identifie correctement la raison principale pour laquelle C est la bonne r\u00e9ponse et indique bri\u00e8vement pourquoi les autres options ne sont pas appropri\u00e9es. Elle pourrait \u00eatre un peu plus d\u00e9velopp\u00e9e (p. ex. pr\u00e9ciser que l\u2019application d\u2019un taux conventionnel requiert une demande/formalit\u00e9s), mais elle est suffisante et p\u00e9dagogique.\n- Clart\u00e9 (0.9) : La formulation est claire. Une petite am\u00e9lioration possible : expliciter \u00ab prestations payables depuis le Canada \u00bb si l\u2019on veut lever toute ambigu\u00eft\u00e9 sur la source des revenus.\n\nConclusion\nLa question est de haute qualit\u00e9 et peut \u00eatre utilis\u00e9e telle quelle en banque d\u2019examens. Elle r\u00e9pond aux exigences de pertinence, de r\u00e9alisme et de difficult\u00e9 pour un examen de finance r\u00e9glementaire au Canada.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2540,
+            "completion_tokens": 2232,
+            "total_tokens": 4772
+          }
+        },
+        "timestamp": "2026-01-07T18:00:31.742707"
+      }
+    },
+    {
+      "question_id": "q_0028",
+      "question": "Client de 68 ans envisage de convertir son REER \u00e0 l\u2019\u00e9ch\u00e9ance. Il h\u00e9site entre transf\u00e9rer les fonds dans un FERR ou acheter une rente tout de suite. Quelle est l\u2019avantage principal d\u2019un FERR par rapport \u00e0 une rente pour ce client ?",
+      "options": {
+        "A": "Un FERR facilite le fractionnement des revenus avec le conjoint pour optimiser l'imp\u00f4t sur les retraits, contrairement \u00e0 une rente imm\u00e9diate.",
+        "B": "Un FERR maintient la croissance \u00e0 l'abri de l'imp\u00f4t pendant que les placements restent enregistr\u00e9s, retardant l'imp\u00f4t sur les gains.",
+        "C": "Un FERR permet de transmettre le capital restant aux b\u00e9n\u00e9ficiaires au d\u00e9c\u00e8s, offrant plus de flexibilit\u00e9 successorale qu'une rente.",
+        "D": "Le titulaire conserve le contr\u00f4le de ses placements et la flexibilit\u00e9 des retraits (sous r\u00e9serve du retrait minimal)."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Avantages compar\u00e9s : FERR (RRIF) vs rente pour le financement de la retraite",
+      "difficulty_notes": "N\u00e9cessite peser flexibilit\u00e9 et contr\u00f4le contre la s\u00e9curit\u00e9 d\u2019un revenu garanti; attention aux risques d\u2019\u00e9puisement du capital si les retraits sont trop \u00e9lev\u00e9s.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Le report d'imp\u00f4t est une caract\u00e9ristique connue des comptes enregistr\u00e9s; un candidat peut croire que c'est l'avantage principal par rapport \u00e0 une rente."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le fractionnement de revenu est familier en retraite; on peut confondre la facilit\u00e9 de fractionner un FERR avec l'impossibilit\u00e9 de le faire avec une rente."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La possibilit\u00e9 de l\u00e9guer le solde d'un FERR est vraie; un candidat peut en d\u00e9duire \u00e0 tort que cela rend le FERR toujours pr\u00e9f\u00e9rable pour la planification successorale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:56:58.484036",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Un FERR laisse le titulaire conserver la propri\u00e9t\u00e9 et la gestion des placements et permet de choisir le montant et le calendrier des retraits (seul un retrait minimal est obligatoire), alors qu\u2019une rente imm\u00e9diate convertit le capital en paiements fixes et retire cette flexibilit\u00e9. C'est l'avantage comparatif cl\u00e9 test\u00e9 ici : le FERR offre contr\u00f4le et souplesse, la rente offre plut\u00f4t un revenu garanti. Pourquoi B est incorrecte: bien que la croissance reste \u00e0 l'abri de l'imp\u00f4t tant que les fonds sont enregistr\u00e9s, ce n'est pas l'avantage distinctif principal par rapport \u00e0 une rente. Pourquoi A est incorrecte: le fractionnement d\u00e9pend des r\u00e8gles fiscales et du type de revenu et n'est pas l'avantage exclusif du FERR. Pourquoi C est incorrecte: la transmission au d\u00e9c\u00e8s d\u00e9pend des modalit\u00e9s et certaines rentes proposent aussi des options de survivant, donc le FERR n'a pas automatiquement une sup\u00e9riorit\u00e9 successorale absolue.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.981738",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : la question est bien cibl\u00e9e, r\u00e9aliste et adapt\u00e9e \u00e0 des examens de finance de retraite canadiens. Elle utilise la terminologie appropri\u00e9e (REER, FERR, rente), pr\u00e9sente un sc\u00e9nario client r\u00e9aliste (68 ans \u00e0 la conversion) et \u00e9value une diff\u00e9rence cl\u00e9 entre deux choix de d\u00e9caissement. La bonne r\u00e9ponse (D) est correcte et l'explication fournie justifie ad\u00e9quatement pourquoi D est pr\u00e9f\u00e9r\u00e9e, tout en indiquant bri\u00e8vement pourquoi les autres options sont moins pertinentes.\n\nCommentaires par crit\u00e8re :\n- Alignement de contenu (0.90) : La question est clairement dans le champ des produits de retraite et de la planification fiscale. La terminologie est correcte et compr\u00e9hensible pour la cible. \n- Calibration de la difficult\u00e9 (0.80) : Niveau ad\u00e9quat pour un examen professionnel : il demande une compr\u00e9hension conceptuelle plut\u00f4t qu'un simple rep\u00e9rage de mot-cl\u00e9. C'est plut\u00f4t facile, mais acceptable pour un item de connaissance appliqu\u00e9e.\n- Comp\u00e9tences cognitives (0.80) : L'item teste l'application et l'analyse (contraste entre flexibilit\u00e9 et revenu garanti). Il n'exige pas de calcul, mais il force le candidat \u00e0 distinguer les avantages relatifs.\n- Qualit\u00e9 des distracteurs (0.88) : Les distracteurs sont plausibles et bas\u00e9s sur des confusions communes \u2014 par exemple, B (abri fiscal) et C (transmission au d\u00e9c\u00e8s) sont des id\u00e9es fr\u00e9quemment mal interpr\u00e9t\u00e9es. A est \u00e9galement cr\u00e9dible parce que le fractionnement de revenu est souvent discut\u00e9 dans ce contexte. Ils ne sont ni absurdes ni manifestement faux. Un l\u00e9ger point d'attention : A et B pourraient pr\u00eater \u00e0 controverse sans pr\u00e9cision (voir suggestions).\n- Pr\u00e9cision num\u00e9rique et computationnelle (1.00) : Aucun calcul requis ; il n'y a pas d'omissions num\u00e9riques ou d'ambigu\u00eft\u00e9s de ce type.\n- R\u00e9alisme du sc\u00e9nario (1.00) : Profil client et d\u00e9cision \u00e0 prendre sont tout \u00e0 fait r\u00e9alistes et courants en pratique.\n- D\u00e9tection des anti-mod\u00e8les (0.90) : Pas d'indicateur d'anti-mod\u00e8le fort (pas de mots absolus, pas de r\u00e9p\u00e9tition \u00e9vidente, options de longueur comparable). \n- Qualit\u00e9 de l'explication (0.90) : L'explication justifie clairement la bonne r\u00e9ponse et d\u00e9crit bri\u00e8vement pourquoi les autres options ne sont pas correctes. Elle aurait toutefois pu pr\u00e9ciser quelques nuances fiscales (p. ex. conditions du fractionnement, options de rente avec survivant) pour \u00eatre encore plus p\u00e9dagogique.\n- Clart\u00e9 et lisibilit\u00e9 (0.95) : Le fran\u00e7ais est correct et la question est bien formul\u00e9e ; la pr\u00e9sentation est concise et compr\u00e9hensible.\n\nPoints d'attention mineurs :\n- L'option A (fractionnement des revenus) est plausible mais impr\u00e9cise : certaines formes de revenus d'annuit\u00e9 ou de rente peuvent elles aussi \u00eatre admissibles au fractionnement (ou peuvent l'\u00eatre selon le type de produit et l'\u00e2ge). Sans pr\u00e9cision, certains candidats pourraient d\u00e9battre de son incorrectitude.\n- L'option B contient un \u00e9l\u00e9ment vrai (croissance \u00e0 l'abri de l'imp\u00f4t tant que les fonds restent enregistr\u00e9s) mais, comme indiqu\u00e9 dans l'explication, ce n'est pas l'avantage comparatif principal face \u00e0 une rente imm\u00e9diate \u2014 toutefois il faut veiller \u00e0 la formulation pour \u00e9viter la confusion.\n- L'option C est valable en apparence (le FERR permet en g\u00e9n\u00e9ral de d\u00e9signer un b\u00e9n\u00e9ficiaire et de transmettre un solde), mais certaines rentes offrent aussi des options de capital garanti/survivant ; la formulation actuelle est acceptable mais gagnerait \u00e0 \u00eatre plus pr\u00e9cise pour r\u00e9duire l'ambigu\u00eft\u00e9.\n\nConclusion : la question est approuvable telle quelle pour un examen de finance r\u00e9glementaire; elle est claire, r\u00e9aliste et p\u00e9dagogique. Quelques ajustements mineurs rendraient l'item encore plus robuste et r\u00e9duiraient la marge d'interpr\u00e9tation sur les distracteurs.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.88,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2310,
+            "completion_tokens": 2443,
+            "total_tokens": 4753
+          }
+        },
+        "timestamp": "2026-01-07T18:00:59.678330"
+      }
+    },
+    {
+      "question_id": "q_0029",
+      "question": "Un client aura 71 ans en d\u00e9cembre de l\u2019ann\u00e9e en cours et d\u00e9tient un REER. Quelle obligation doit-il respecter avant la fin de l\u2019ann\u00e9e de son 71e anniversaire ?",
+      "options": {
+        "A": "Retirer les fonds du REER et les cotiser au CELI avant la fin de l'ann\u00e9e o\u00f9 il aura 71 ans pour \u00e9viter la conversion obligatoire du r\u00e9gime enregistr\u00e9.",
+        "B": "Commencer \u00e0 retirer le montant minimum d'un FERR ou d'une rente admissible avant la fin de l'ann\u00e9e o\u00f9 il atteint 71 ans, pour respecter l'obligation de d\u00e9caissement.",
+        "C": "Convertir son REER en un FERR, acheter une rente admissible ou transf\u00e9rer les fonds dans un r\u00e9gime de pension admissible avant la fin de l\u2019ann\u00e9e o\u00f9 il atteint 71 ans.",
+        "D": "Convertir son REER en un FERR, acheter une rente admissible ou transf\u00e9rer les fonds dans un r\u00e9gime de pension admissible avant son 71e anniversaire."
+      },
+      "correct_answer": "C",
+      "concept_tested": "R\u00e8gle de conversion obligatoire des REER \u00e0 71 ans",
+      "difficulty_notes": "Peut pr\u00eater \u00e0 confusion avec l\u2019\u00e2ge de d\u00e9but des prestations de la SV; attention aux options de transfert (ex. RPA) et aux d\u00e9lais exacts.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confond la date limite exacte\u00a0: un candidat pourrait penser que la conversion doit \u00eatre faite avant l'anniversaire plut\u00f4t qu'avant la fin de l'ann\u00e9e civile."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond REER et CELI\u00a0: on peut croire \u00e0 tort qu'un retrait suivi d'une cotisation CELI satisfait la contrainte de conversion sans cons\u00e9quences fiscales ni limite de cotisation."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "M\u00e9lange deux obligations\u00a0: la conversion est exig\u00e9e, mais l'obligation de retrait minimum a des modalit\u00e9s de calendrier distinctes, ce qui pr\u00eate \u00e0 confusion."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:56:58.484036",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le titulaire doit, au plus tard le 31 d\u00e9cembre de l'ann\u00e9e o\u00f9 il atteint 71 ans, convertir son REER en un FERR, acheter une rente admissible ou transf\u00e9rer les fonds dans un r\u00e9gime de pension admissible afin de passer du r\u00e9gime d'\u00e9pargne \u00e0 un v\u00e9hicule de d\u00e9caissement. C'est l'application de la r\u00e8gle de conversion obligatoire des REER \u00e0 71 ans qui fixe la fin de l'ann\u00e9e du 71e anniversaire comme date limite. Pourquoi D est incorrecte: B impose la conversion avant le jour du 71e anniversaire, ce qui est trop t\u00f4t puisque la date limite est la fin de l'ann\u00e9e civile. Pourquoi A est incorrecte: Retirer les fonds et les cotiser au CELI ne supprime pas l'obligation de conversion et entra\u00eene des cons\u00e9quences fiscales et l'utilisation du droit de cotisation au CELI. Pourquoi B est incorrecte: L'obligation porte sur la conversion avant la fin de l'ann\u00e9e; les retraits minimums d'un FERR commencent l'ann\u00e9e suivant la conversion, et ne doivent pas n\u00e9cessairement commencer avant la date limite de conversion.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.981738",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question couvre un point fondamental et r\u00e9glementaire clair (obligation de conversion des REER \u00e0 71 ans), utilise la terminologie appropri\u00e9e en fran\u00e7ais (REER, FERR, rente admissible, r\u00e9gime de pension admissible) et propose des distracteurs plausibles bas\u00e9s sur des erreurs courantes. C\u00f4t\u00e9 points forts :\n- Alignement de fond excellent avec le contenu r\u00e9glementaire attendu pour la formation en finance canadienne.\n- Options plausibles et professionnelles ; les distracteurs repr\u00e9sentent des confusions typiques (timing, transferts vers CELI/TFSA, confusion entre conversion et d\u00e9caissement minimum).\n- Sc\u00e9nario r\u00e9aliste et bien formul\u00e9 (\u00e2ge et \u00e9ch\u00e9ance temporelle). \nPoints \u00e0 am\u00e9liorer :\n- Explication fournie dans l'\u00e9nonc\u00e9 contient des erreurs de formulation et des confusions (par exemple : l'explication indique \u00ab Pourquoi D est incorrecte: B impose... \u00bb, ce qui est une incoh\u00e9rence de r\u00e9f\u00e9rence ; la r\u00e9p\u00e9tition/expos\u00e9 des raisons pour B et D est confus). Cela nuit \u00e0 la valeur p\u00e9dagogique m\u00eame si la justification conceptuelle principale est correcte.\n- Il y a une l\u00e9g\u00e8re redondance/chevauchement s\u00e9mantique entre les options B et D (toutes deux portent sur le timing), ce qui pourrait favoriser l'\u00e9limination plut\u00f4t que tester pleinement la connaissance du candidat. \n- Le contenu textuel brut envoy\u00e9 contenait des s\u00e9quences d'\u00e9chappement unicode (par ex. \"\\u00e9\") \u2014 \u00e0 corriger pour l'affichage final.\n- L'explication aurait int\u00e9r\u00eat \u00e0 \u00eatre plus pr\u00e9cise et structur\u00e9e (\u00e9noncer la r\u00e8gle, expliquer la date limite, pr\u00e9ciser quand commencent les retraits minimums d'un FERR/FERR). \nConclusion : La question est globalement de bonne qualit\u00e9 et appropri\u00e9e pour la pr\u00e9paration aux examens ; elle m\u00e9rite d'\u00eatre approuv\u00e9e apr\u00e8s correction/clarification de l'explication et l\u00e9g\u00e8re am\u00e9lioration de la formulation pour \u00e9viter toute ambigu\u00eft\u00e9 d'interpr\u00e9tation.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.75,
+          "clarity": 0.9,
+          "overall": 0.86,
+          "_token_usage": {
+            "prompt_tokens": 2362,
+            "completion_tokens": 2574,
+            "total_tokens": 4936
+          }
+        },
+        "timestamp": "2026-01-07T18:01:03.098506"
+      }
+    },
+    {
+      "question_id": "q_0030",
+      "question": "Une personne \u00e0 faible revenu avant la retraite envisage des options pour maximiser son droit aux prestations gouvernementales (dont le SRG). Quelle strat\u00e9gie de d\u00e9caissement du REER est recommand\u00e9e pour cet objectif ?",
+      "options": {
+        "A": "Encaisser le REER avant l\u2019\u00e2ge de 65 ans afin de r\u00e9duire le revenu apr\u00e8s 65 et maximiser l\u2019admissibilit\u00e9 aux prestations et au SRG.",
+        "B": "Retirer progressivement le REER apr\u00e8s 65 ans pour lisser l'imp\u00f4t et r\u00e9duire l'impact fiscal, en supposant que cela pr\u00e9servera le SRG.",
+        "C": "Retirer des sommes du REER puis verser le montant au CELI apr\u00e8s 65 pour \u00e9viter l'imp\u00f4t futur et maintenir l'admissibilit\u00e9 au SRG.",
+        "D": "Convertir le REER en FERR \u00e0 65 puis prendre seulement le retrait minimal pour r\u00e9duire le revenu imposable et pr\u00e9server l'admissibilit\u00e9 au SRG."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Interaction entre d\u00e9caissements de REER et admissibilit\u00e9 aux prestations gouvernementales (SRG/SV)",
+      "difficulty_notes": "N\u00e9cessite \u00e9valuer l\u2019impact fiscal imm\u00e9diat vs gains d\u2019admissibilit\u00e9 aux prestations; d\u00e9pend du niveau de revenu et des besoins de tr\u00e9sorerie.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Semble logique car lisser l'imp\u00f4t r\u00e9duit les pics de revenu imposable; on peut penser \u00e0 tort que les prestations apr\u00e8s 65 seront pr\u00e9serv\u00e9es."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Plausible parce que convertir permet de r\u00e9partir les revenus; un candidat peut ignorer que les retraits minimaux et la conversion peuvent toujours affecter le SRG."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Appara\u00eet coh\u00e9rent : le CELI prot\u00e8ge les revenus futurs; on peut confondre la possibilit\u00e9 de transf\u00e9rer librement des montants entre comptes et les limites de cotisation."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T17:56:58.484036",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Encaisser le REER avant 65 transf\u00e8re le revenu imposable hors de la p\u00e9riode o\u00f9 le revenu est test\u00e9 pour le SRG; ainsi le revenu d\u00e9clar\u00e9 \u00e0 partir de 65 sera plus faible et l'admissibilit\u00e9 au SRG/aux prestations sera maximis\u00e9e. Attendre la conversion en FERR ou faire des retraits apr\u00e8s 65 risque d'entra\u00eener des retraits obligatoires et un revenu annuel plus \u00e9lev\u00e9 qui r\u00e9duit le SRG. Le concept test\u00e9 est l'interaction entre le moment des d\u00e9caissements imposables et le test de revenu qui d\u00e9termine le SRG.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:57:33.981738",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 et justification g\u00e9n\u00e9rale : la question est pertinente et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle porte sur l'interaction entre le moment des d\u00e9caissements d'un REER et l'admissibilit\u00e9 au SRG, un concept cl\u00e9 et r\u00e9aliste. La formulation est en fran\u00e7ais correct et les options utilisent la terminologie canadienne appropri\u00e9e (REER, FERR, SRG, CELI). D\u00e9tail par crit\u00e8re : \n\n1) Alignement du contenu (0.9) : La question est clairement align\u00e9e sur le domaine retraite / prestations gouvernementales et utilise la terminologie ad\u00e9quate. L\u00e9g\u00e8re retenue parce que l'option A, telle que formul\u00e9e, peut sembler prescriptive sans mentionner les cons\u00e9quences fiscales/\u00e9conomiques compl\u00e8tes (mais ce n'est pas un manquement de contenu). \n\n2) Calibration de la difficult\u00e9 (0.8) : La question demande une compr\u00e9hension et une application du principe de test de revenu pour le SRG. Le raisonnement requis est raisonnable pour le format QCM et se r\u00e9sout en temps (\u224860\u201390 s). Elle est plut\u00f4t de difficult\u00e9 moyenne; elle n'exige pas de calculs mais demande une interpr\u00e9tation, ce qui est appropri\u00e9 pour l'examen. \n\n3) Ciblage des comp\u00e9tences cognitives (0.8) : La question teste l'application et l'analyse conceptuelle (moment des retraits vs. test de revenu). Elle n'inclut pas de composante quantitative, mais le niveau cognitif est ad\u00e9quat pour l'objectif p\u00e9dagogique. \n\n4) Qualit\u00e9 des distracteurs (0.8) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (penser qu'on peut lisser l'imp\u00f4t apr\u00e8s 65 sans effet sur SRG, croire qu'on peut transf\u00e9rer fiscalement au CELI, ou qu'un FERR minimal \u00e9vite l'impact). Ils sont coh\u00e9rents en longueur et forme et ne sont pas manifestement absurdes. Une am\u00e9lioration possible : pr\u00e9ciser pourquoi certaines strat\u00e9gies \u00e9chouent (ex. cons\u00e9quences fiscales du retrait avant 65 ou perte de cotisation CELI) pour augmenter la valeur p\u00e9dagogique. \n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : Aucun nombre n'est requis pour r\u00e9pondre correctement; il n'y a donc pas d'erreur num\u00e9rique ou d'hypoth\u00e8se cach\u00e9e. \n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario r\u00e9aliste et professionnel : un client \u00e0 faible revenu pr\u00e9-retraite envisage ses options pour maximiser les prestations. \n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'absolus probl\u00e9matiques, pas de r\u00e9ponses r\u00e9p\u00e9titives ou patterns \u00e9vidents. La longueur des options est homog\u00e8ne. Un petit point d'attention : l'expression \"encaisser le REER\" pourrait \u00eatre interpr\u00e9t\u00e9e comme \u00ab tout retirer \u00bb plut\u00f4t que \u00ab retirer strat\u00e9giquement avant 65 \u00bb, ce qui peut introduire une lecture extr\u00eame. \n\n8) Qualit\u00e9 de l'explication (0.9) : L'explication fournie identifie correctement le m\u00e9canisme test\u00e9 (transf\u00e9rer le revenu imposable hors de la p\u00e9riode de test du SRG). Elle pourrait \u00eatre renforc\u00e9e en expliquant pourquoi chaque distracteur est incorrect (p. ex. co\u00fbt fiscal du retrait avant conversion ou impossibilit\u00e9 d'un transfert direct au CELI sans imposition). \n\n9) Clart\u00e9 et lisibilit\u00e9 (0.9) : La formulation est claire et professionnelle. Les seules imperfections sont stylistiques (dans la version fournie, des s\u00e9quences d'\u00e9chappement JSON apparaissent \\\\u2019) \u2014 ceci est un artefact du format et non du contenu. \n\nConclusion : la question est de bonne qualit\u00e9 et peut \u00eatre approuv\u00e9e pour un usage d'examen, \u00e0 condition de corriger la pr\u00e9sentation (retirer les s\u00e9quences d'\u00e9chappement) et, si souhait\u00e9, d'affiner l\u00e9g\u00e8rement le libell\u00e9 pour \u00e9viter une interpr\u00e9tation extr\u00eame d'\"encaisser\" et d'am\u00e9liorer l'explication p\u00e9dagogique en d\u00e9taillant pourquoi les autres options sont incorrectes.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2259,
+            "completion_tokens": 2533,
+            "total_tokens": 4792
+          }
+        },
+        "timestamp": "2026-01-07T18:01:10.846190"
+      }
+    }
+  ],
+  "total": 23,
+  "export_timestamp": "2026-01-07T18:02:47.153293"
+}

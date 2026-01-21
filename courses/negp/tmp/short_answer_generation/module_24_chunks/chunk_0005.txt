@@ -1,0 +1,92 @@
+ports. Ces derniers sont ajoutés parce qu’ils ont servi
+à gagner une partie du rendement des placements en portefeuille.
+EXEMPLE
+La valeur marchande d’un portefeuille est de 500 000 $ à la fin de mars et de 535 000 $ à la fin de juin.
+Posons comme hypothèse qu’au début d’avril, le propriétaire du portefeuille effectue un apport de 10 000 $ au
+portefeuille. Dans ce cas, le rendement en dollars s’élève à 25 000 $. Cependant, le taux de rendement n’est que
+de 4,90 %, puisque celui-ci a été calculé sur un montant de placement plus important.
+535000 $-500000 $-10000 $+0 $
+R =
+P 500000 $+ 10000 $
+25000 $
+=
+510000 $
+= 0,0490
+= 4,90 %
+Comme nous l’avons mentionné plus haut, l’équation 24.2 repose sur l’hypothèse que les apports sont encaissés
+au début de la période et que les retraits sont effectués à la fin de la période. Certains systèmes de présentation
+d’information sur les portefeuilles calculent les rendements à l’aide de cette hypothèse.
+En revanche, si les apports ont lieu plus tard au cours de la période ou que les retraits sont effectués plus tôt, cette
+méthode sous-estime le rendement réel. Par exemple, supposons que l’épargnant dans l’exemple 24.2 ait effectué
+son apport de 10 000 $ juste avant la fin de la période. Un taux de rendement de 5 % (au lieu de 4,90 %) aurait
+constitué une meilleure mesure du rendement réel du portefeuille, car les 25 000 $ ont été gagnés sur un montant
+de placement moins important (500 000 $ au lieu de 510 000 $).
+© CSI
+
+--- Page 10 ---
+24 • 10 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+Si un système de présentation d’information sur les portefeuilles peut calculer le rendement en tenant compte plus
+précisément du moment auquel les mouvements de fonds surviennent, il aura vraisemblablement recours à l’une
+des deux méthodes suivantes le rendement pondéré en fonction de la valeur ou le rendement pondéré dans le
+temps.
+RENDEMENT PONDÉRÉ EN FONCTION DE LA VALEUR EN DOLLARS
+Le rendement pondéré en fonction de la valeur constitue une mesure du rendement du portefeuille gagné par un
+investisseur. Selon cette mesure, le rendement est fonction du rendement des placements ainsi que du montant
+des mouvements de fonds et du moment auquel ils surviennent. L’OCRI oblige les courtiers en valeurs mobilières à
+communiquer les rendements annualisés à leurs clients en utilisant la méthode du rendement pondéré en fonction
+de la valeur.
+EXEMPLE
+La valeur du portefeuille (portefeuille A) d’un client est de 500 000 $ au 31 mars. En avril, cette valeur
+augmente de 8 %, ce qui la porte à 540 000 $ à la fin du mois. Le 30 avril, le client dépose 10 000 $; la valeur
+du portefeuille atteint ainsi 550 000 $. En mai, le portefeuille connaît un repli de 5 %. Au 31 mai, le portefeuille
+vaut donc 522 500 $. Le 31 mai, le client dépose un montant supplémentaire de 22 500 $, ce qui porte la valeur
+du portefeuille à 545 000 $. En juin, le portefeuille affiche une croissance de 10 %. Par conséquent, au 30 juin, la
+valeur du portefeuille s’élève à 599 500 $. Le tableau 24.1 présente un résumé de la valeur du portefeuille et des
+mouvements de fonds.
+Tableau 24.1 | Valeur et liquidités du portefeuille A
+Valeur du portefeuille avant Valeur du portefeuille après
+Date apports Apports apports
+31 mars − – 500 000 $
+30 avril 540 000 $ 10 000 $ 550 000 $
+31 mai 522 500 $ 22 500 $ 545 000 $
+30 juin 599 500 $ − –
+Remarque : Il n’est pas nécessaire de connaître les valeurs intermédiaires du portefeuille pour calculer le rendement pondéré en fonction
+de la valeur. Elles sont présentées ici parce qu’elles seront utilisées ultérieurement dans une comparaison et dans un exemple illustrant le
+calcul du rendement pondéré dans le temps.
+La première étape du calcul du rendement pondéré en fonction de la valeur consiste à établir le rapport entre la
+durée pendant laquelle les apports au portefeuille ont été faits (ou la durée pendant laquelle les montants ont
+été retirés du portefeuille) et la durée de la période de mesure du taux de rendement. Par exemple, le premier
+apport, de 10 000 $, effectué le 30 avril, a été investi pendant deux des trois mois, soit pendant les deux tiers de
+la période de mesure du rendement. Le deuxième apport, de 22 500 $, effectué le 31 mai, a été investi pendant
+un mois, soit pendant le tiers de la période.
+Le rendement pondéré en fonction de la valeur (RPV) correspond à la valeur qui permet de résoudre l’équation
+suivante :
+é
+ê500000$´(1+
+RPV)1ù
+ú +
+é
+ê10000$´(1+
+RPV)0,67ù
+ú +
+é
+ê22500$´(1+
+RPV)0,33ù
+ú = 599500$
+ë û ë û ë û
+Le rendement pondéré en fonction de la valeur est donc le taux de rendement interne (TRI), qui fait en sorte que la
+valeur du portefeuille au début de la période et tous les mouvements de fonds du portefeuille sont égaux à la valeur
+du portefeuille à la fin de la période. Par ailleurs, on peut formuler le problème de manière à trouver le rendement
+qui fait en sorte que la valeur au début de la période soit égale à la valeur à la fin de la période et à tous les
+© CSI
+
+--- Page 11 ---
+CHAPITRE 24 SUIVI ET ÉVALUATION DE LA PERFORMANCE DU PORTEFEUILLE 24 • 11
+mouvements de fonds du portefeuille. Il s’agit essentiellement d’un problème lié à la valeur-temps de l’argent dont
+la réponse correspond à un taux d’actualisation. Dans le cas présent, il s’agit du taux de rendement du portefeuille.
+Les taux de rendement interne sont largement utilisés dans diverses applications liées au placement. Par exemple,
+le rendement à l’échéance d’une obligation correspond au taux de rendement interne pour lequel le cours de
+l’obligation est égal à la valeur des coupons de l’obligation et à sa valeur à l’échéance. Toutefois, dans la plupart des
+cas, il n’est pas possible de trouver directement le taux de rendement interne. Il faut plutôt utiliser la méthode essai-
+erreur. Autrement dit, il s’agit de deviner le taux de rendement exact du portefeuille et d’entrer cette valeur dans
+la partie gauche de l’équation pour arriver au résultat. Si la valeur à la fin de la période e

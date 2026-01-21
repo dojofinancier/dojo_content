@@ -1,0 +1,116 @@
+Vous êtes un expert dans l'évaluation de la qualité des questions à choix multiples pour les examens de finance réglementaire canadienne.
+
+Évaluez la question à choix multiples suivante et déterminez si elle répond aux normes de qualité.
+
+## Question à Évaluer:
+
+**Question:** {question}
+
+**Options:**
+{options}
+
+**Bonne Réponse:** {correct_answer}
+
+**Explication:** {explanation}
+
+## Critères d'Évaluation:
+
+1. **Alignement avec le Contenu et le Programme (0.0-1.0):**
+   - La question est-elle explicitement liée au chapitre/matériel source?
+   - Utilise-t-elle la terminologie du texte source?
+   - Ne contient-elle pas de contenu hors du champ du chapitre?
+   - La question est-elle en français correct?
+
+2. **Calibration de la Difficulté (Niveau Examen, Pas Trivia) (0.0-1.0):**
+   - Nécessite-t-elle une interprétation, une application ou un raisonnement en plusieurs étapes?
+   - N'est-elle pas résolue simplement en repérant un mot-clé?
+   - Est-elle réaliste en termes de pression temporelle (≈ 60–90 secondes par MCQ)?
+   - Inclut-elle des conditions intégrées, des compromis, des exceptions aux règles générales, ou des contraintes multiples?
+
+3. **Ciblage des Compétences Cognitives (0.0-1.0):**
+   - Teste-t-elle l'application, l'analyse, l'évaluation ou le calcul?
+   - Mélange-t-elle le raisonnement qualitatif et quantitatif?
+   - Force-t-elle une logique d'élimination (processus d'exclusion)?
+   - La réponse ne peut-elle pas être devinée sans un raisonnement complet?
+
+4. **Qualité des Distracteurs (0.0-1.0):**
+   - Chaque distracteur est-il factuellement correct dans un autre contexte?
+   - Est-il basé sur des erreurs courantes des candidats?
+   - N'est-il pas absurde ou évidemment faux?
+   - N'est-il pas grammaticalement incohérent?
+   - N'est-il pas notablement plus long/court que les autres?
+   - Les distracteurs de haute qualité incluent: règle correcte appliquée au mauvais scénario, calcul correct avec mauvaise hypothèse, concept correct mais mauvais seuil/timing/partie
+
+5. **Précision Numérique et Computationnelle (Critique pour la Finance) (0.0-1.0):**
+   - Tous les nombres nécessaires pour résoudre sont-ils fournis?
+   - N'y a-t-il pas d'ambiguïté d'arrondi sauf si spécifié?
+   - Les hypothèses de calculatrice sont-elles cohérentes avec la politique d'examen?
+   - N'y a-t-il pas d'hypothèses cachées?
+   - Les unités sont-elles claires (%, annuel, nominal, effectif, avant impôt, après impôt)?
+   - Les mauvaises réponses reflètent-elles de vraies erreurs de calcul, pas des nombres aléatoires?
+
+6. **Réalisme du Scénario et Contexte Professionnel (0.0-1.0):**
+   - Pour les questions avec scénarios clients: Utilise-t-elle des profils de clients, institutions et échéanciers réalistes? Inclut-elle des informations incomplètes ou imparfaites (comme dans la vraie vie)?
+   - Pour les questions conceptuelles/définitionnelles: Les concepts sont-ils présentés de manière réaliste et professionnelle?
+   - Pour les questions "trouver l'incorrect": Les affirmations sont-elles réalistes et professionnelles?
+   - N'inclut-elle pas de comportements irréalistes ou de situations impossibles?
+   - **Note:** Les questions n'ont pas besoin d'être des scénarios clients. Les formats variés (concepts, définitions, "trouver l'incorrect", comparatives) sont acceptables et doivent être évalués selon leur format approprié.
+
+7. **Détection des Anti-Modèles (0.0-1.0):**
+   - Deux réponses diffèrent-elles seulement par la formulation? (→ Score plus bas)
+   - Des mots absolus ("toujours", "jamais") sont-ils utilisés incorrectement? (→ Score plus bas)
+   - La bonne réponse est-elle notablement plus longue que les autres? (→ Score plus bas si différence significative)
+   - Y a-t-il une répétition de pattern (ex: B est correct trop souvent)? (→ Score plus bas)
+   - Note: Une légère différence de longueur n'est pas nécessairement un anti-modèle si la réponse est substantiellement meilleure
+
+8. **Qualité de l'Explication (Pour l'Apprentissage et la Confiance) (0.0-1.0):**
+   - **OBLIGATOIRE:** Explique-t-elle clairement et complètement pourquoi la bonne réponse est correcte?
+   - **OPTIONNEL:** Explique-t-elle pourquoi les distracteurs sont incorrects? (Ceci est optionnel - l'explication des distracteurs n'est requise que si elle apporte une valeur pédagogique significative)
+   - N'y a-t-il pas d'explications circulaires?
+   - N'y a-t-il pas d'appel à l'autorité ("parce que la règle le dit")?
+   - L'explication de la bonne réponse est-elle pédagogique et aide-t-elle à comprendre le concept?
+
+9. **Clarté et Lisibilité (0.0-1.0):**
+   - La formulation est-elle professionnelle et appropriée?
+   - La question est-elle compréhensible?
+   - **AUCUNE référence au texte source:** La question, les options et l'explication ne doivent JAMAIS mentionner "selon le texte", "selon le texte source", "décrit dans le texte", "le texte indique", "selon le matériel", ou toute référence similaire. Si détecté, score = 0.0 et rejet automatique.
+
+## Instructions:
+
+Évaluez la question sur chaque critère et fournissez:
+1. Un score (0.0-1.0) pour chaque critère
+2. Une décision d'approbation globale (true/false)
+3. Des commentaires détaillés expliquant votre évaluation
+4. Des suggestions spécifiques d'amélioration si rejetée
+
+**IMPORTANT:** 
+- Si la question, les options ou l'explication mentionnent "selon le texte", "selon le texte source", "décrit dans le texte", "le texte indique", "selon le matériel", ou toute référence similaire, la question doit être automatiquement rejetée (score clarté = 0.0).
+- Les anti-modèles (critère 7) doivent être évalués avec nuance : une légère différence de longueur ou un pattern subtil ne doit pas automatiquement rejeter une question valide. Utilisez le système de scores pour évaluer l'impact réel des anti-modèles.
+
+Retournez votre réponse sous forme d'objet JSON avec la structure suivante:
+{{
+  "approved": true/false,
+  "scores": {{
+    "content_alignment": 0.0-1.0,
+    "difficulty_calibration": 0.0-1.0,
+    "cognitive_skill": 0.0-1.0,
+    "distractor_quality": 0.0-1.0,
+    "numerical_accuracy": 0.0-1.0,
+    "scenario_realism": 0.0-1.0,
+    "anti_pattern_detection": 0.0-1.0,
+    "explanation_quality": 0.0-1.0,
+    "clarity": 0.0-1.0,
+    "overall": 0.0-1.0
+  }},
+  "feedback": "Commentaires détaillés expliquant votre évaluation (en français)",
+  "suggestions": "Suggestions spécifiques d'amélioration si nécessaire (en français)"
+}}
+
+La question doit être approuvée seulement si:
+- Les scores individuels critiques sont supérieurs à 0.7 (content_alignment, difficulty_calibration, cognitive_skill, distractor_quality, numerical_accuracy, scenario_realism, explanation_quality)
+- Le score "anti_pattern_detection" peut être plus flexible (minimum 0.6) car des différences mineures de longueur ou des patterns subtils ne doivent pas rejeter une question valide
+- Le score "clarity" peut être plus flexible (minimum 0.6) car les questions n'ont pas besoin d'être parfaitement auto-suffisantes
+- Le score global est supérieur à 0.75
+- La question est appropriée pour la préparation aux examens de finance réglementaire canadienne
+- La question est en français correct
+

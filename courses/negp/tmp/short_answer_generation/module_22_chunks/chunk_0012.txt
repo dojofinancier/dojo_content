@@ -1,0 +1,70 @@
+si, si le rendement à l’échéance de toutes ses obligations baisse de 1 %, la valeur de son portefeuille augmentera
+d’environ 12 %. Cette stratégie comporte un risque si les taux montent au lieu de descendre : l’investisseur réalisera
+un rendement moindre que celui qu’il aurait obtenu s’il n’avait pas modifié son portefeuille.
+L’investisseur actif peut aussi miser sur ses anticipations de taux en négociant des obligations avec options
+enchâssées. S’il comprend la convexité négative de certaines émissions, il pourra tirer profit de l’incidence d’un
+changement de taux sur la valeur de ce type d’obligations.
+EXEMPLE
+Une obligation à cinq ans remboursable par anticipation au pair se négocie à 100,50 $ et rapporte un rendement
+de 6 %. Le rendement des obligations à cinq ans est de 5 %. L’appréciation de l’obligation remboursable est
+évidemment limitée par son option de remboursement par anticipation.
+Un investisseur croit que le rendement des obligations à cinq ans risque de passer de 5 % à 6 %. Il achète une
+obligation remboursable qui rapporte déjà 6 % plutôt qu’une obligation classique dont le rendement est de
+5 %. Son raisonnement est le suivant : la baisse de cours de l’obligation remboursable sera moindre que celle de
+l’obligation classique.
+Une autre stratégie de placement active consiste à exploiter la courbe de rendement. Si la courbe de rendement est
+ascendante et qu’on s’attend à ce que sa forme et son niveau demeurent inchangés, un investisseur peut acheter
+une obligation dont l’échéance dépasse de beaucoup son horizon de placement. Le cours de l’obligation devrait
+augmenter, car le rendement à l’échéance diminue au fil du temps.
+Pour illustrer ce concept, prenons cinq obligations portant intérêt à 6 %. Chacune de ces obligations à cinq ans
+sera, dans un an, une obligation à quatre ans, et dans deux ans, une obligation à trois ans, et ainsi de suite. Le
+tableau 22.10 récapitule ces obligations.
+Tableau 22.10 | Cinq obligations portant intérêt à 6 %
+Échéance Rendement à Cours actuel de Cours de l’obligation
+(nombre d’années) l’échéance (%) l’obligation* dans un an
+1 3,90 102,021 100,00
+2 4,50 102,809 102,021
+3 4,90 103,00 102,809
+4 5,25 102,64 103,00
+5 5,60 101,70 102,64
+* Au moyen d’une calculatrice Sharp EL738, on calcule le cours actuel de l’obligation à cinq ans au moyen des chiffres suivants : N = 5,
+I/Y = 5,60, PMT = 6, FV = 100, ce qui donne une PV de −101,70.
+© CSI
+
+--- Page 24 ---
+22 • 24 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+Si l’investisseur a un horizon de placement d’un an, il peut choisir l’une des cinq stratégies suivantes :
+Stratégie 1 Acheter l’obligation à cinq ans et la vendre un an plus tard.
+Stratégie 2 Acheter l’obligation à quatre ans et la vendre un an plus tard.
+Stratégie 3 Acheter l’obligation à trois ans et la vendre un an plus tard.
+Stratégie 4 Acheter l’obligation à deux ans et la vendre un an plus tard.
+Stratégie 5 Acheter l’obligation à un an et la conserver jusqu’à l’échéance.
+Par exemple, imaginons que nous sommes un an plus tard et que la forme et le niveau de la courbe de rendement
+n’ont pas changé. Selon la stratégie 1, l’obligation à 5 ans n’a maintenant plus que quatre ans avant d’arriver à
+échéance. Il s’agit donc d’une obligation à 4 ans assortie d’un cours de 102,64 et d’un rendement de 5,25 %. Le
+rendement total de la stratégie 1 se calcule comme suit : [(102,64 + 6) ÷ 101,70] − 1 = 6,82 %. Le résultat des autres
+stratégies figure au tableau 22.11.
+Tableau 22.11 | Rendement total de chacune des cinq stratégies
+Stratégie 1 2 3 4 5
+Rendement total (%) 6,82 6,20 5,64 5,07 3,90
+Si les taux avaient augmenté, la stratégie 1 aurait rapporté moins que 6,82 % et peut-être même moins que la
+stratégie 5 (l’achat d’une obligation à un an). En général, plus la pente de la courbe est forte au départ, plus les taux
+d’intérêt sont bas à la vente de l’obligation et plus le rendement de la stratégie est élevé.
+STRATÉGIE ACTIVE 2 : STRATÉGIES D’EXPLOITATION DE LA COURBE DE RENDEMENT
+Deux portefeuilles de même duration n’évolueront pas nécessairement de la même manière s’il se produit des
+déplacements non parallèles sur la courbe de rendement. La duration ne mesure que la sensibilité du cours d’une
+obligation à un déplacement parallèle. Une simple analyse du rendement à l’échéance, de la duration et de la
+convexité ne permettra pas d’obtenir une évaluation juste de la performance d’un portefeuille sur une période
+donnée. La performance relative d’un portefeuille dépend à la fois de l’ampleur de la variation de rendement et du
+type de mouvement qui s’exerce sur la courbe de rendement.
+Les stratégies d’exploitation de la courbe de rendement consistent à modeler un portefeuille d’obligations de
+manière à ce que les échéances choisies permettent de tirer parti des variations prévues de la courbe. Par exemple,
+un portefeuille ayant une duration donnée peut être élaboré de l’une des deux façons suivantes :
+• Un portefeuille de type bullet est composé d’une ou de plusieurs obligations de durations à peu près égales.
+• Un portefeuille de type barbell est composé d’une ou de plusieurs obligations de courtes durations combinées
+à une ou plusieurs obligations de longues durations. Il est bâti de manière à ce que la duration moyenne
+corresponde à celle du portefeuille de type bullet.
+En général, le portefeuille de type barbell comporte une plus grande convexité que celui de type bullet. Les
+mouvements qui s’exercent sur la courbe de rendement permettront de savoir quel portefeuille obtiendra le
+meilleur résultat.
+© CSI

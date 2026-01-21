@@ -1,0 +1,1446 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Votre cliente, Anne, a 62 ans, partira \u00e0 la retraite dans 3 ans et veut un portefeuille d\u2019obligations individuelles qui limite la volatilit\u00e9 des prix tout en fournissant des flux de tr\u00e9sorerie r\u00e9guliers pour remplacer son revenu de travail. Quelle strat\u00e9gie passive convient le mieux \u00e0 son objectif ?",
+      "options": {
+        "A": "Construire un barbell combinant court terme et longues \u00e9ch\u00e9ances pour capter rendements plus \u00e9lev\u00e9s.",
+        "B": "Concentrer le portefeuille sur une \u00e9ch\u00e9ance unique align\u00e9e sur la retraite pour synchroniser principal et revenu.",
+        "C": "Un \u00e9chelonnement (laddering) des \u00e9ch\u00e9ances pour r\u00e9partir les maturit\u00e9s et lisser les flux de tr\u00e9sorerie.",
+        "D": "Privil\u00e9gier obligations longues \u00e0 coupon \u00e9lev\u00e9 pour g\u00e9n\u00e9rer des flux plus \u00e9lev\u00e9s et augmenter le rendement courant."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Strat\u00e9gies passives pour titres d\u2019emprunt (\u00e9chelonnement) et gestion du risque de taux / r\u00e9investissement",
+      "difficulty_notes": "N\u00e9cessite de distinguer \u00e9chelonnement d\u2019autres strat\u00e9gies passives (concordance des flux ou immunisation) et d\u2019\u00e9valuer l\u2019objectif prioritaire (flux r\u00e9guliers vs couverture pr\u00e9cise d\u2019un passif).",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat peut confondre barbell et ladder: le barbell vise rendement en combinant courts et longs, semblant r\u00e9duire risque."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Aligner l\u2019\u00e9ch\u00e9ance para\u00eet logique pour couvrir un besoin pr\u00e9cis, mais n\u00e9glige les coupons r\u00e9guliers et la diversification des dates."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "On peut penser qu\u2019un coupon \u00e9lev\u00e9 compense le risque; toutefois, les longues \u00e9ch\u00e9ances restent sensibles aux variations de taux."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:23:41.191253",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Un \u00e9chelonnement r\u00e9partit les \u00e9ch\u00e9ances pour g\u00e9n\u00e9rer des flux r\u00e9guliers et r\u00e9duire la sensibilit\u00e9 globale du portefeuille aux variations de taux, ce qui limite la volatilit\u00e9 des prix autour de l'horizon de retraite. Il \u00e9tale aussi le risque de r\u00e9investissement en fournissant des obligations qui arrivent \u00e0 \u00e9ch\u00e9ance successivement, permettant de remplacer le revenu de travail sans concentrer le risque sur une seule date. C'est l'application directe d'une strat\u00e9gie passive qui privil\u00e9gie la stabilit\u00e9 des flux et la gestion du risque de taux.\n\nPourquoi A est incorrecte: Le barbell expose \u00e0 un risque de taux \u00e9lev\u00e9 via les longues \u00e9ch\u00e9ances et ne lisse pas autant les flux interm\u00e9diaires.\nPourquoi B est incorrecte: Se concentrer sur une seule \u00e9ch\u00e9ance cr\u00e9e un risque de timing et n'offre pas de flux r\u00e9guliers avant la date cible.\nPourquoi D est incorrecte: Les obligations longues \u00e0 coupon \u00e9lev\u00e9 augmentent le rendement courant mais accroissent la volatilit\u00e9 de prix et le risque de taux, contraire \u00e0 l'objectif de stabilit\u00e9.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.332920",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (en fran\u00e7ais):\n\nPoints forts\n- Pertinence du contenu : La question porte directement sur des strat\u00e9gies de gestion passive de portefeuille obligataire, sujet attendu dans un cours/examen de finance des placements et adapt\u00e9 au contexte de retraite. La terminologie (\u00ab barbell \u00bb, \u00ab laddering \u00bb, coupon \u00bb, \u00ab \u00e9ch\u00e9ance \u00bb) est appropri\u00e9e.\n- Sc\u00e9nario r\u00e9aliste : Profil client (62 ans, retraite dans 3 ans, objectif de flux r\u00e9guliers et limitation de la volatilit\u00e9) est cr\u00e9dible et bien cadr\u00e9.\n- Niveau cognitif : La question exige une application pratique et une prise de d\u00e9cision (pas un simple rep\u00e9rage de mot-cl\u00e9). Elle \u00e9value l'aptitude \u00e0 choisir une strat\u00e9gie en fonction d'objectifs multiples (flux r\u00e9guliers, faible volatilit\u00e9, horizon fixe).\n- Distracteurs de bonne qualit\u00e9 : Les options A, B et D sont des strat\u00e9gies/arguments plausibles dans d'autres contextes ; chacune repr\u00e9sente une confusion courante (barbell vs ladder vs bullet vs recherche de rendement courant), ce qui aide \u00e0 discriminer les candidats comp\u00e9tents.\n- Explication fournie : L'explication identifie clairement pourquoi C est correcte et donne br\u00e8ves justifications pour l'\u00e9limination des autres options.\n\nPoints \u00e0 am\u00e9liorer\n- Forme / langue : Quelques formulations mineures pourraient \u00eatre am\u00e9lior\u00e9es (ex. \u00ab Construire un barbell combinant court terme et longues \u00e9ch\u00e9ances \u00bb \u2192 \u00ab Construire un barbell combinant \u00e9ch\u00e9ances \u00e0 court terme et \u00e0 long terme \u00bb). Le texte est compr\u00e9hensible mais peut \u00eatre l\u00e9g\u00e8rement poli.\n- Pr\u00e9cision des termes : L'option B d\u00e9crit implicitement une strat\u00e9gie \u00ab bullet \u00bb (concentrer sur une \u00e9ch\u00e9ance unique). Pour \u00e9viter toute ambigu\u00eft\u00e9, il est utile d'employer le terme \u00ab bullet \u00bb si le programme l'utilise, ou de pr\u00e9ciser \u00ab concentrer le portefeuille sur une \u00e9ch\u00e9ance unique (strat\u00e9gie bullet) \u00bb. Cela aide \u00e0 harmoniser avec la terminologie d'examen.\n- Contrainte implicite : La question ne pr\u00e9cise pas la qualit\u00e9 de cr\u00e9dit souhait\u00e9e (gouvernement vs corporates), ni les consid\u00e9rations fiscales ou d'inflation. Pour un examen de finance r\u00e9glementaire canadienne, c'est acceptable si l'objectif est de tester la strat\u00e9gie d'\u00e9ch\u00e9ances, mais si l'intention \u00e9tait d'\u00e9valuer un choix global d'allocation, des \u00e9l\u00e9ments suppl\u00e9mentaires seraient n\u00e9cessaires.\n- Possibilit\u00e9 d'extension p\u00e9dagogique : L'explication pourrait \u00eatre enrichie en expliquant bri\u00e8vement le m\u00e9canisme par lequel le laddering r\u00e9duit la sensibilit\u00e9 aux taux (moyennisation des dur\u00e9es, mitigation du risque de r\u00e9investissement), et en mentionnant les compromis (ex. rendement potentiel inf\u00e9rieur \u00e0 une position concentr\u00e9e en obligations longues si la courbe est fortement ascendante).\n\nConclusion\nLa question est de bonne qualit\u00e9 pour un examen professionnel : claire, cible un niveau d'analyse/raisonnement pertinent, distrac\u00adtors cr\u00e9dibles, sc\u00e9nario r\u00e9aliste et explication utile. Elle peut \u00eatre approuv\u00e9e avec de petites am\u00e9liorations de formulation et d'enrichissement p\u00e9dagogique si souhait\u00e9.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2340,
+            "completion_tokens": 2065,
+            "total_tokens": 4405
+          }
+        },
+        "timestamp": "2026-01-08T06:41:30.869001"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un portefeuille obligataire a une duration modifi\u00e9e de 7,2. Si les taux d\u2019int\u00e9r\u00eat augmentent de 125 points de base, quelle est l\u2019\u00e9volution approximative en pourcentage du prix du portefeuille ?",
+      "options": {
+        "A": "Environ -8,1 % (duration utilis\u00e9e 6,48 au lieu de 7,2)",
+        "B": "Environ -9,2 % (utilisant la duration de Macaulay 7,36)",
+        "C": "Environ \u22129,0 % (variation approximative = \u22127,2 \u00d7 0,0125 = \u22120,09).",
+        "D": "Environ -8,6 % (convexit\u00e9 mod\u00e9r\u00e9e r\u00e9duit la perte estim\u00e9e)"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Duration modifi\u00e9e \u2014 sensibilit\u00e9 du prix obligataire aux variations de taux d\u2019int\u00e9r\u00eat (approximation lin\u00e9aire)",
+      "difficulty_notes": "Approximation lin\u00e9aire : pour de grands changements de taux, l\u2019erreur due \u00e0 la convexit\u00e9 devient significative; il faut aussi pr\u00e9ciser l\u2019unit\u00e9 de \u0394y (en d\u00e9cimales).",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Supposer une duration effective plus faible que la donn\u00e9e et recalculer la variation."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confondre duration de Macaulay et duration modifi\u00e9e, entra\u00eenant un l\u00e9ger ajustement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Appliquer une correction de convexit\u00e9 positive qui att\u00e9nue l'impact lin\u00e9aire sans recalcul exact."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:23:41.191253",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. La variation approximative du prix s'obtient par la formule \u0394P/P \u2248 \u2212(duration modifi\u00e9e) \u00d7 \u0394i. En rempla\u00e7ant, on a \u22127,2 \u00d7 0,0125 = \u22120,09, soit une baisse d'environ 9,0 %. Pourquoi A est incorrecte: Elle adopte sans justification une duration r\u00e9duite (6,48) qui sous-estime la sensibilit\u00e9. Pourquoi B est incorrecte: Elle confond la duration de Macaulay avec la duration modifi\u00e9e et n'applique pas la conversion n\u00e9cessaire. Pourquoi D est incorrecte: La convexit\u00e9 corrige l'approximation lin\u00e9aire mais ne permet pas d'obtenir arbitrairement \u22128,6 % sans calcul explicite de la convexit\u00e9.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.333920",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (en fran\u00e7ais) :\n\n1) Alignement avec le contenu (1.0) :\n- La question utilise la terminologie correcte (duration modifi\u00e9e, points de base) et requiert l'application directe de la formule \u0394P/P \u2248 \u2212(duration modifi\u00e9e) \u00d7 \u0394i. Elle est parfaitement align\u00e9e avec le contenu attendu pour un examen de finance obligataire.\n\n2) Calibration de la difficult\u00e9 (0.8) :\n- La question est essentiellement un calcul en une \u00e9tape (multiplication), raisonnable pour un QCM sous contrainte de temps (60\u201390 s). C'est adapt\u00e9 pour v\u00e9rifier la ma\u00eetrise du concept, mais ce n'est pas tr\u00e8s exigeant en raisonnement multi\u2011\u00e9tapes. D'o\u00f9 une note l\u00e9g\u00e8rement inf\u00e9rieure \u00e0 la perfection.\n\n3) Ciblage cognitif (0.9) :\n- Teste l'application pratique d'une formule quantitative (niveau d'application). Les distracteurs obligent \u00e0 reconna\u00eetre erreurs conceptuelles courantes (confusion Macaulay vs modifi\u00e9e, r\u00f4le de la convexit\u00e9). Bonne couverture cognitive.\n\n4) Qualit\u00e9 des distracteurs (0.9) :\n- Les trois distracteurs sont plausibles et correspondent \u00e0 erreurs courantes : r\u00e9duction non justifi\u00e9e de la duration (A), confusion Macaulay/modified (B), et \u00e9voquer la convexit\u00e9 sans calcul (D). Aucun distracteur n'est absurde et tous sont formul\u00e9s de mani\u00e8re professionnelle.\n\n5) Pr\u00e9cision num\u00e9rique (0.95) :\n- Toutes les valeurs n\u00e9cessaires sont fournies (duration modifi\u00e9e 7,2 ; hausse 125 pb = 0,0125). Le bon calcul est clair et arrondi correctement \u00e0 \u22129,0 %. L\u00e9g\u00e8re retenue car l'option B mentionne 7,36 sans source \u2014 acceptable comme distracteur mais pourrait d\u00e9router si un candidat cherche une justification num\u00e9rique.\n\n6) R\u00e9alisme professionnel (1.0) :\n- Sc\u00e9nario r\u00e9aliste et typique d'un examen sur la sensibilit\u00e9 des obligations. Pas d'\u00e9l\u00e9ments irr\u00e9alistes.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.9) :\n- Pas d'anti\u2011mod\u00e8le manifeste (absurdit\u00e9s, absolus, patterns \u00e9vidents). Les options ont des longueurs comparables ; aucune formulation trompeuse \u00e9vidente.\n\n8) Qualit\u00e9 de l'explication (0.9) :\n- L'explication fournie donne la formule correcte et justifie bri\u00e8vement pourquoi les autres options sont incorrectes. Elle pourrait \u00eatre l\u00e9g\u00e8rement \u00e9toff\u00e9e (ex. rappeler explicitement la conversion 125 pb \u2192 0,0125) mais elle est globalement p\u00e9dagogique et suffisante.\n\n9) Clart\u00e9 (0.95) :\n- La question et les options sont en bon fran\u00e7ais, compr\u00e9hensibles et professionnelles. Les quelques s\u00e9quences d'\u00e9chappement Unicode (\\u00e9 etc.) dans l'\u00e9nonc\u00e9 fourni sont un artefact technique du JSON initial ; dans la version finale destin\u00e9e aux candidats il faudrait les afficher correctement (\u00e9, etc.).\n\nConclusion g\u00e9n\u00e9rale :\n- La question est de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne. Elle est correcte, r\u00e9aliste, avec des distracteurs pertinents et une explication utile. La difficult\u00e9 est un peu basse si l'objectif est de tester un raisonnement multi\u2011\u00e9tapes, mais elle convient bien pour v\u00e9rifier la ma\u00eetrise d'un calcul fondamental de sensibilit\u00e9 obligataire.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2204,
+            "completion_tokens": 2260,
+            "total_tokens": 4464
+          }
+        },
+        "timestamp": "2026-01-08T06:41:29.715486"
+      }
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Un gouvernement augmente fortement ses emprunts pour financer des d\u00e9penses. Quel effet est le plus probable sur les taux d'int\u00e9r\u00eat \u00e0 long terme et pourquoi ?",
+      "options": {
+        "A": "Les taux \u00e0 long terme peuvent rester proches du niveau initial si l'\u00e9mission suppl\u00e9mentaire est absorb\u00e9e par une hausse de l'\u00e9pargne domestique et des d\u00e9p\u00f4ts bancaires, maintenant la demande pour les obligations et limitant la variation des rendements.",
+        "B": "Les taux d'int\u00e9r\u00eat \u00e0 long terme augmentent, car l'offre accrue de titres d'\u00c9tat fait baisser les prix des obligations, augmentant leurs rendements, et la dette suppl\u00e9mentaire peut accro\u00eetre la prime de risque exig\u00e9e par les investisseurs.",
+        "C": "Les taux d'int\u00e9r\u00eat \u00e0 long terme peuvent baisser si la banque centrale intervient en achetant massivement les nouvelles obligations pour stabiliser le march\u00e9, maintenant les prix \u00e9lev\u00e9s malgr\u00e9 l'augmentation de l'offre et limitant la hausse des rendements.",
+        "D": "Les taux d'int\u00e9r\u00eat \u00e0 long terme augmenteraient principalement parce que les anticipations d'inflation li\u00e9es au d\u00e9ficit augmentent, ce qui \u00e9l\u00e8ve la prime d'inflation exig\u00e9e par les investisseurs plut\u00f4t que la prime de risque souverain."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Effet de la politique budg\u00e9taire et de l'offre de titres d'emprunt publics sur les taux d'int\u00e9r\u00eat \u00e0 long terme et la prime de risque",
+      "difficulty_notes": "Exige de relier offre de titres, prix obligataires et rendement, ainsi que de reconna\u00eetre l'impact potentiel sur la prime de risque et l'interd\u00e9pendance des march\u00e9s financiers.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat peut retenir la logique des achats d'actifs (QE) qui soutiennent les prix obligataires et conclure que cela neutralise l'effet d'offre du gouvernement."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Cette option s'appuie sur l'hypoth\u00e8se plausible d'un ajustement de l'\u00e9pargne interne qui compenserait l'offre accrue, une pr\u00e9misse que certains candidats pourraient accepter sans la d\u00e9montrer."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La formulation confond l'effet par l'inflation anticip\u00e9e et celui de la prime de risque; un candidat peut privil\u00e9gier l'inflation comme explication dominante des rendements nominaux."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:25:31.453654",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Une forte augmentation des emprunts publics accro\u00eet l'offre de titres d'\u00c9tat, ce qui fait baisser leurs prix et, toutes choses \u00e9gales par ailleurs, augmente leurs rendements (taux \u00e0 long terme). Par ailleurs, une dette souveraine suppl\u00e9mentaire peut faire monter la prime de risque exig\u00e9e par les investisseurs, renfor\u00e7ant la hausse des taux ; c'est l'application directe du m\u00e9canisme offre/demande et de la prime de risque test\u00e9 ici. Pourquoi C est incorrecte: elle suppose une intervention massive de la banque centrale qui neutraliserait l'effet d'offre, un sc\u00e9nario possible mais sp\u00e9cifique et non l'explication la plus probable. Pourquoi A est incorrecte: elle suppose que l'\u00e9pargne domestique augmente imm\u00e9diatement pour absorber l'\u00e9mission, ce qui exige un ajustement significatif et n'est pas l'issue la plus vraisemblable. Pourquoi D est incorrecte: elle attribue principalement la hausse aux anticipations d'inflation alors que l'effet direct provient d'abord de l'offre accrue et de la prime souveraine, l'inflation attendue pouvant contribuer mais n'\u00e9tant pas la cause unique.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.335920",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue pour un examen de finance r\u00e9glementaire \u2014 elle cible un m\u00e9canisme \u00e9conomique central (offre accrue de titres souverains et effet sur les rendements) et propose des distracteurs plausibles qui refl\u00e8tent des erreurs ou des sc\u00e9narios alternatifs r\u00e9alistes. La formulation est en fran\u00e7ais correct et les options sont comparables en longueur et clart\u00e9. D\u00e9tail par crit\u00e8re :\n\n1) Alignement du contenu (0.9) : La question couvre un th\u00e8me attendu (financement public, march\u00e9s obligataires, prime souveraine). La terminologie est appropri\u00e9e. Elle n'est cependant pas explicitement rattach\u00e9e \u00e0 un chapitre pr\u00e9cis \u2014 ce qui n'est pas n\u00e9cessaire mais limite une note parfaite.\n\n2) Calibration de la difficult\u00e9 (0.9) : Niveau adapt\u00e9 examen \u2014 n\u00e9cessite compr\u00e9hension du m\u00e9canisme offre/demande sur le march\u00e9 obligataire, des r\u00f4les de la banque centrale et des anticipations inflationnistes. Temps de r\u00e9solution raisonnable (~60\u201390 s).\n\n3) Ciblage cognitif (0.9) : Teste l'application et l'analyse, pas un mot-cl\u00e9. Les candidats doivent raisonner et exclure des sc\u00e9narios plausibles.\n\n4) Qualit\u00e9 des distracteurs (0.9) : A, C et D sont plausibles et repr\u00e9sentent des erreurs fr\u00e9quentes ou des cas sp\u00e9cifiques (absorption par l'\u00e9pargne domestique, intervention de la banque centrale, inflation anticip\u00e9e). Ils sont bien formul\u00e9s et pertinents.\n\n5) Pr\u00e9cision num\u00e9rique (1.0) : La question est conceptuelle \u2014 aucune donn\u00e9e chiffr\u00e9e requise, donc pas de probl\u00e8mes num\u00e9riques ou d'unit\u00e9s manquantes.\n\n6) R\u00e9alisme (1.0) : Sc\u00e9nario r\u00e9aliste et professionnel. Les m\u00e9canismes \u00e9voqu\u00e9s sont ceux rencontr\u00e9s en pratique.\n\n7) Anti-mod\u00e8les (0.95) : Pas d'absolutisme excessif ni de duplication des r\u00e9ponses ; formulations distinctes et \u00e9quilibr\u00e9es. Aucune option manifestement plus longue ou plus courte.\n\n8) Qualit\u00e9 de l'explication (0.9) : L'explication fournie justifie clairement pourquoi B est correcte et pourquoi A/C/D sont moins bonnes. Elle pourrait toutefois renforcer la p\u00e9dagogie en explicitant davantage le m\u00e9canisme ceteris paribus et en mentionnant les circonstances o\u00f9 C ou A pourraient devenir vraies (ex. politique mon\u00e9taire non conventionnelle, capitaux \u00e9trangers).\n\n9) Clart\u00e9 (0.95) : Formulation claire et professionnelle en fran\u00e7ais. Aucun terme ambigu d\u00e9tect\u00e9.\n\nConclusion : La question est approuvable pour un examen de finance r\u00e9glementaire canadienne. Elle est p\u00e9dagogique, r\u00e9aliste et suffisamment discriminante.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2465,
+            "completion_tokens": 2293,
+            "total_tokens": 4758
+          }
+        },
+        "timestamp": "2026-01-08T06:42:03.419177"
+      }
+    },
+    {
+      "question_id": "q_0007",
+      "question": "Un client poss\u00e8de deux obligations de la m\u00eame entreprise, m\u00eame \u00e9ch\u00e9ance et m\u00eame cote : l'une est remboursable par anticipation (callable) et l'autre est non remboursable. Laquelle pr\u00e9sentera l'\u00e9cart de rendement le plus large par rapport aux obligations du gouvernement du Canada ?",
+      "options": {
+        "A": "L'obligation non remboursable aura un \u00e9cart de rendement plus large en raison de sa duration \u00e9lev\u00e9e.",
+        "B": "L'obligation remboursable par anticipation pr\u00e9sentera un \u00e9cart de rendement plus large.",
+        "C": "L'obligation remboursable montrera un \u00e9cart plus \u00e9troit car l'option r\u00e9duit la sensibilit\u00e9 au taux.",
+        "D": "Les deux obligations afficheront le m\u00eame \u00e9cart de rendement \u00e9tant donn\u00e9 leur m\u00eame cote et \u00e9ch\u00e9ance."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Effet des options ench\u00e2ss\u00e9es sur l'\u00e9cart de rendement (option profitant \u00e0 l'\u00e9metteur vs \u00e0 l'investisseur).",
+      "difficulty_notes": "Distinguer \u00e0 qui profite l'option (\u00e9metteur vs investisseur) est le point cl\u00e9; pi\u00e8ge courant : confondre l'effet d'une option avec son attrait apparent.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion entre duration et prime de cr\u00e9dit\u2009: on peut croire qu'une duration plus longue exige une prime plus \u00e9lev\u00e9e."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Application partielle de l'effet dur\u00e9e\u2009: on retient que moindre sensibilit\u00e9 implique moins de prime sans tenir compte du risque de remboursement."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Raisonnement fond\u00e9 sur la cote et l'\u00e9ch\u00e9ance identiques sans int\u00e9grer l'impact d'une option ench\u00e2ss\u00e9e sur la prime exig\u00e9e."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:27:09.557201",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Une obligation remboursable contient une option en faveur de l'\u00e9metteur qui augmente l'incertitude des flux et le risque de r\u00e9investissement pour l'investisseur, donc les investisseurs exigent un rendement suppl\u00e9mentaire; cela \u00e9largit l'\u00e9cart de rendement par rapport aux obligations du gouvernement. En somme, l'option ench\u00e2ss\u00e9e profitable \u00e0 l'\u00e9metteur accro\u00eet le risque pour l'investisseur et se traduit par un spread plus large pour l'obligation remboursable.\n\nPourquoi A est incorrecte: La duration plus \u00e9lev\u00e9e d'une obligation non remboursable n'efface pas l'impact du risque additionnel li\u00e9 \u00e0 l'option en faveur de l'\u00e9metteur sur le spread. \nPourquoi C est incorrecte: M\u00eame si l'option peut r\u00e9duire la sensibilit\u00e9 au taux dans certains sc\u00e9narios, elle augmente le risque pour l'investisseur et donc exige un spread plus \u00e9lev\u00e9, pas plus \u00e9troit. \nPourquoi D est incorrecte: La m\u00eame cote et \u00e9ch\u00e9ance ne neutralisent pas l'effet d'une option ench\u00e2ss\u00e9e qui modifie le profil de risque et le spread.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.336920",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question traite d'un concept central et r\u00e9aliste des march\u00e9s obligataires (effet d'une option de remboursement anticip\u00e9 sur le spread) et est correctement formul\u00e9e en fran\u00e7ais. La bonne r\u00e9ponse (B) est justifi\u00e9e et l'explication fournie est globalement correcte et p\u00e9dagogique. D\u00e9tails par crit\u00e8re :\n\n1) content_alignment (1.0) : La question est clairement li\u00e9e au programme standard sur les obligations et les options ench\u00e2ss\u00e9es ; la terminologie est appropri\u00e9e et en fran\u00e7ais correct. Aucun contenu hors champ.\n\n2) difficulty_calibration (0.8) : La question \u00e9value une compr\u00e9hension conceptuelle utile pour un examen de finance r\u00e9glementaire. Elle est plut\u00f4t de difficult\u00e9 mod\u00e9r\u00e9e (r\u00e9ponse attendue en 60\u201390 secondes) ; elle ne requiert pas de calculs complexes mais demande de comprendre l'impact d'une option sur le risque et le rendement.\n\n3) cognitive_skill (0.8) : L'item demande de l'application/raisonnement (comprendre pourquoi l'option modifie le spread) plut\u00f4t qu'une simple d\u00e9finition. Ce n'est pas multi-\u00e9tapes mais requiert plus qu'une reconnaissance de mot-cl\u00e9.\n\n4) distractor_quality (0.9) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (m\u00e9lange duration vs spread, confusion sur l'effet de l'option). Ils ne sont pas absurdes ni in\u00e9gaux en longueur significative.\n\n5) numerical_accuracy (1.0) : Aucun calcul chiffr\u00e9 n'est requis, et il n'y a pas d'hypoth\u00e8se num\u00e9rique cach\u00e9e. La formulation est suffisamment pr\u00e9cise pour une question conceptuelle.\n\n6) scenario_realism (1.0) : Sc\u00e9nario cr\u00e9dible et professionnel ; format acceptable pour un examen conceptuel.\n\n7) anti_pattern_detection (1.0) : Pas d'anti-mod\u00e8les \u00e9vidents (pas d'usage abusif de mots absolus, pas de r\u00e9ponse notablement plus longue, pas de duplication). Les options sont bien distinctes.\n\n8) explanation_quality (0.9) : L'explication justifie correctement pourquoi l'obligation remboursable exige un spread plus \u00e9lev\u00e9 (risque additionnel / risque de r\u00e9investissement). Elle explique aussi pourquoi les autres options sont incorrectes. L'explication pourrait \u00eatre \u00e9toff\u00e9e techniquement (mentionner la valeur de l'option pour l'\u00e9metteur, la compensation en rendement et l'effet sur la convexit\u00e9), mais elle est p\u00e9dagogique et suffisante.\n\n9) clarity (1.0) : Langage clair et compr\u00e9hensible. La question formule bien l'objet du comparatif (\u00e9cart de rendement vs obligations du gouvernement du Canada).\n\nConclusion : La question est appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne et peut \u00eatre approuv\u00e9e telle quelle, \u00e9ventuellement avec de petites am\u00e9liorations de pr\u00e9cision (voir suggestions).",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2316,
+            "completion_tokens": 2261,
+            "total_tokens": 4577
+          }
+        },
+        "timestamp": "2026-01-08T06:42:06.005444"
+      }
+    },
+    {
+      "question_id": "q_0008",
+      "question": "Une obligation d'entreprise se n\u00e9gocie au cours acheteur 114,500 $ (rendement 2,863 %) et au cours vendeur 114,800 $ (rendement 2,818 %). Quel est l'\u00e9cart de rendement entre l'offre et la demande, en points de base ?",
+      "options": {
+        "A": "0,262 % (\u00e9cart de prix 114,800 - 114,500).",
+        "B": "5 points de base (arrondi de 4,5 bps = 0,045 %).",
+        "C": "4,5 points de base (2,863 % \u2212 2,818 % = 0,045 %).",
+        "D": "-4,5 points de base (2,818 % - 2,863 % = -0,045 %)."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Calcul de l'\u00e9cart acheteur\u2011vendeur en rendement et lien avec le risque d'illiquidit\u00e9.",
+      "difficulty_notes": "N\u00e9cessite de calculer la diff\u00e9rence de rendement (et de convertir en points de base) plut\u00f4t que de comparer les cours en dollars; arrondissements possibles.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion dans l'ordre des rendements; soustrait vendeur\u2212acheteur."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Confond \u00e9cart de prix et \u00e9cart de rendement; calcul sur les cours."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Arrondi courant en bps; plausible si on simplifie la pr\u00e9cision."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:27:09.557201",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. L'\u00e9cart de rendement se calcule en soustrayant le rendement vendeur du rendement acheteur : 2,863 % \u2212 2,818 % = 0,045 %, soit 4,5 points de base. Cet \u00e9cart repr\u00e9sente le spread bid\u2011ask en rendement et refl\u00e8te le co\u00fbt li\u00e9 \u00e0 la liquidit\u00e9 et au risque de transaction. Pourquoi D est incorrecte: elle inverse l'ordre des rendements et donne un r\u00e9sultat n\u00e9gatif au lieu de l'\u00e9cart acheteur\u2212vendeur. Pourquoi A est incorrecte: elle confond l'\u00e9cart de prix avec l'\u00e9cart de rendement. Pourquoi B est incorrecte: elle arrondit 4,5 bps \u00e0 5 bps, mais l'\u00e9cart exact est 4,5 bps.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.336920",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente, claire et bien cibl\u00e9e pour un examen en finance des march\u00e9s (spread bid\u2011ask en rendement). Elle utilise la terminologie appropri\u00e9e en fran\u00e7ais et pr\u00e9sente des distracteurs plausibles bas\u00e9s sur des erreurs courantes (confusion prix vs rendement, signe inverse, arrondi). Le niveau de difficult\u00e9 est adapt\u00e9 \u00e0 une question d'examen (calcul simple mais n\u00e9cessitant connaissance des points de base). L'explication fournie est p\u00e9dagogique et explique correctement pourquoi la bonne r\u00e9ponse est C ainsi que pourquoi A et D sont incorrectes.\n\nPoints d\u00e9taill\u00e9s par crit\u00e8re :\n- Alignement contenu (1.0) : Sujet central en fixed income / march\u00e9s \u2014 conforme au programme attendu.\n- Calibration difficult\u00e9 (0.9) : Question simple mais non triviale ; peut se r\u00e9soudre en 60\u201390 s. Peut \u00eatre consid\u00e9r\u00e9e comme faible-moyen mais appropri\u00e9e pour un QCM d'examen.\n- Comp\u00e9tences cognitives (0.9) : Exige calcul et interpr\u00e9tation (conversion en points de base) \u2014 bonne mesure d'habilet\u00e9 quantitative.\n- Qualit\u00e9 des distracteurs (1.0) : Distracteurs cr\u00e9dibles refl\u00e9tant erreurs typiques (confusion prix/rendement, signe, arrondi). Tous sont grammaticalement corrects et plausibles.\n- Pr\u00e9cision num\u00e9rique (0.8) : Les donn\u00e9es n\u00e9cessaires sont fournies et les unit\u00e9s sont claires. Toutefois, il y a une incoh\u00e9rence mineure dans l'option B : elle affirme \u00ab 5 points de base (arrondi de 4,5 bps = 0,045 %) \u00bb. Si l'on arrondit \u00e0 5 pb, la valeur correspondante est 0,05 %, non 0,045 %. Cette erreur peut semer le doute chez quelques candidats.\n- R\u00e9alisme (1.0) : Sc\u00e9nario et terminologie tr\u00e8s r\u00e9alistes pour une situation de march\u00e9.\n- D\u00e9tection anti\u2011mod\u00e8les (0.9) : Pas d'utilisation d'absolus, pas d'indices \u00e9vidents sur la bonne r\u00e9ponse, longueur des options comparable. Pas de r\u00e9p\u00e9tition suspecte de patterns.\n- Qualit\u00e9 de l'explication (0.9) : L'explication identifie correctement la m\u00e9thode (soustraction des rendements) et justifie pourquoi les autres options sont incorrectes. Elle est p\u00e9dagogique. L\u00e9g\u00e8re faiblesse li\u00e9e \u00e0 l'incoh\u00e9rence num\u00e9rique de l'option B mentionn\u00e9e ci\u2011dessus.\n- Clart\u00e9 (1.0) : R\u00e9daction en fran\u00e7ais correct, question non ambigu\u00eb.\n\nConclusion : La question peut \u00eatre approuv\u00e9e pour usage en examen apr\u00e8s correction mineure de la pr\u00e9sentation num\u00e9rique de l'option B. Le score global \u00e9lev\u00e9 refl\u00e8te la solidit\u00e9 p\u00e9dagogique et la pertinence du QCM.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 1.0,
+          "numerical_accuracy": 0.8,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2195,
+            "completion_tokens": 2139,
+            "total_tokens": 4334
+          }
+        },
+        "timestamp": "2026-01-08T06:42:07.976313"
+      }
+    },
+    {
+      "question_id": "q_0009",
+      "question": "Quel effet une option d'encaissement par anticipation (put) int\u00e9gr\u00e9e \u00e0 une obligation a\u2011t\u2011elle g\u00e9n\u00e9ralement sur son \u00e9cart de rendement par rapport \u00e0 une obligation \u00e9quivalente sans option ?",
+      "options": {
+        "A": "Peu d'effet sur l'\u00e9cart si la probabilit\u00e9 d'exercice est faible, donc le rendement reste proche d'une obligation sans option.",
+        "B": "Augmente l'\u00e9cart de rendement car l'option cr\u00e9e un co\u00fbt suppl\u00e9mentaire pour l'\u00e9metteur qui exige une prime.",
+        "C": "R\u00e9duit surtout l'\u00e9cart sur les \u00e9missions de longue dur\u00e9e, l'avantage du put \u00e9tant amplifi\u00e9 par la volatilit\u00e9 des taux.",
+        "D": "Elle r\u00e9duit l'\u00e9cart de rendement (\u00e9ch\u00e9ance et cr\u00e9dit \u00e9gaux) parce que l'option profite \u00e0 l'investisseur."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Impact des options ench\u00e2ss\u00e9es profitant \u00e0 l'investisseur (put, conversion) sur l'\u00e9cart de rendement.",
+      "difficulty_notes": "Peut \u00eatre confondu avec d'autres options (call vs put vs conversion); il faut identifier correctement le b\u00e9n\u00e9ficiaire de l'option.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Semble logique: on confond le co\u00fbt pour l'\u00e9metteur avec la n\u00e9cessit\u00e9 d'offrir un rendement plus \u00e9lev\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique la condition d'exercice improbable comme justification pour n\u00e9gliger l'impact de l'option."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Base le raisonnement sur l'effet de la duration et de la volatilit\u00e9, en surappliquant ce facteur au cas g\u00e9n\u00e9ral."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:27:09.557201",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Un put int\u00e9gr\u00e9 donne au d\u00e9tenteur le droit de revendre l'obligation, r\u00e9duisant le risque de taux et de cr\u00e9dit pour l'investisseur; par cons\u00e9quent l'\u00e9metteur peut offrir un rendement inf\u00e9rieur, ce qui r\u00e9duit l'\u00e9cart de rendement par rapport \u00e0 une obligation sans option. Pourquoi B est incorrecte: L'option b\u00e9n\u00e9ficie \u00e0 l'investisseur, donc l'\u00e9metteur n'exige pas une prime sous forme de rendement plus \u00e9lev\u00e9 mais offre plut\u00f4t un rendement moindre. Pourquoi A est incorrecte: M\u00eame si l'exercice est peu probable, L'Option a une valeur positive qui tend \u00e0 r\u00e9duire le rendement exig\u00e9. Pourquoi C est incorrecte: L'effet existe \u00e0 toutes maturit\u00e9s; il n'est pas limit\u00e9 aux \u00e9missions longues, bien que la valeur du put varie avec la volatilit\u00e9 et la dur\u00e9e.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.337920",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur un concept cl\u00e9 (effet d'un put int\u00e9gr\u00e9 sur l'\u00e9cart de rendement), en fran\u00e7ais correct, et appropri\u00e9e pour un examen de finance r\u00e9glementaire. Elle utilise une terminologie correcte et teste la compr\u00e9hension conceptuelle plut\u00f4t que la simple m\u00e9morisation. D\u00e9tails par crit\u00e8re :\n\n1) Alignement du contenu (0.95) : La formulation se rapporte directement \u00e0 un sujet attendu (options int\u00e9gr\u00e9es aux obligations) et emploie le vocabulaire standard. Tr\u00e8s bonne ad\u00e9quation au programme.\n\n2) Calibration de la difficult\u00e9 (0.80) : Niveau adapt\u00e9 pour un QCM d'examen \u2014 n\u00e9cessite une compr\u00e9hension conceptuelle et une application simple, sans \u00eatre triviaux. Pas de r\u00e9solution arithm\u00e9tique lourde, temps de r\u00e9ponse r\u00e9aliste (~60 s).\n\n3) Ciblage des comp\u00e9tences cognitives (0.85) : La question exige application/raisonnement (identifier l'impact de l'option sur le rendement exig\u00e9). Elle favorise l'\u00e9limination logique des distracteurs.\n\n4) Qualit\u00e9 des distracteurs (0.80) : Les distracteurs sont en grande partie plausibles et reprennent des erreurs courantes (confusion sur qui b\u00e9n\u00e9ficie de l'option, r\u00f4le de la volatilit\u00e9/maturit\u00e9). B est volontairement contraire \u00e0 la bonne logique mais reste une erreur plausible pour les candidats faibles. A et C sont cr\u00e9dibles et exploitent des nuances r\u00e9elles, m\u00eame si C pourrait \u00eatre per\u00e7ue comme partiellement vraie par des candidats tr\u00e8s techniques.\n\n5) Pr\u00e9cision num\u00e9rique (1.00) : Pas de donn\u00e9es num\u00e9riques requises ; aucune hypoth\u00e8se cach\u00e9e ou ambigu\u00eft\u00e9 d'unit\u00e9. Crit\u00e8re parfaitement satisfait.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Concept pr\u00e9sent\u00e9 de fa\u00e7on professionnelle et r\u00e9aliste ; adapt\u00e9 au contexte d'examen et \u00e0 la pratique de march\u00e9.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d'absolutisme maladroit ni d'indices \u00e9vidents (aucun \u00ab toujours/ jamais \u00bb), pas de r\u00e9p\u00e9tition de motif probl\u00e9matique, et longueur des options comparable.\n\n8) Qualit\u00e9 de l'explication (0.90) : L'explication fournie est correcte et p\u00e9dagogique, elle explique pourquoi la bonne r\u00e9ponse est vraie et discute bri\u00e8vement les distracteurs. On pourrait enrichir l\u00e9g\u00e8rement la justification technique (m\u00e9canique et limites du put) mais l'explication est globalement satisfaisante.\n\n9) Clart\u00e9 (0.95) : Libell\u00e9 clair et fran\u00e7ais correct. Le terme \u00ab option d'encaissement par anticipation (put) \u00bb est compr\u00e9hensible ; on pourrait uniformiser la terminologie (voir suggestions) mais ce n'est pas un d\u00e9faut majeur.\n\nConclusion : Question de bonne qualit\u00e9, approuv\u00e9e pour usage dans un examen ou banque de questions de finance r\u00e9glementaire canadienne.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2284,
+            "completion_tokens": 2221,
+            "total_tokens": 4505
+          }
+        },
+        "timestamp": "2026-01-08T06:42:07.786865"
+      }
+    },
+    {
+      "question_id": "q_0010",
+      "question": "Un client d\u00e9tient deux obligations sans option ench\u00e2ss\u00e9e \u00e9mises par le m\u00eame gouvernement : une obligation \u00e0 5 % \u00e0 2 ans et une obligation \u00e0 5 % \u00e0 20 ans. Si les rendements augmentent instantan\u00e9ment de 5 % \u00e0 5,5 %, laquelle des deux obligations subira le plus grand pourcentage de baisse de cours ?",
+      "options": {
+        "A": "L'obligation \u00e0 2 ans perdra le plus en % car son prix est moins stable",
+        "B": "L'obligation \u00e0 20 ans subira la plus forte baisse en valeur absolue, pas en %",
+        "C": "L'obligation \u00e0 20 ans subira la plus grande baisse en pourcentage.",
+        "D": "Les deux baissent en % de mani\u00e8re \u00e9gale du fait du m\u00eame coupon"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Volatilit\u00e9 du cours des obligations en fonction du temps \u00e0 l\u2019\u00e9ch\u00e9ance (sensibilit\u00e9 prix\u2011rendement)",
+      "difficulty_notes": "N\u00e9cessite de distinguer changement en pourcentage versus changement en dollars et de savoir que la sensibilit\u00e9 augmente avec la dur\u00e9e/maturit\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond instabilit\u00e9 apparente du prix \u00e0 court terme avec sensibilit\u00e9 prix\u2011rendement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Vrai pour la baisse en monnaie (valeur absolue), mais ignore que la question porte sur le pourcentage."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Suppose que coupons identiques entra\u00eenent m\u00eames variations en %, en n\u00e9gligeant l'effet de la duration."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:29:03.853051",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Pour une m\u00eame coupon et un m\u00eame \u00e9metteur, l'obligation \u00e0 20 ans a une duration plus \u00e9lev\u00e9e et donc une sensibilit\u00e9 prix\u2011rendement plus grande; une hausse des rendements de 0,5 % entra\u00eene une plus forte baisse en pourcentage pour la 20 ans que pour la 2 ans. C'est l'application directe du concept de sensibilit\u00e9 prix\u2011rendement (duration) \u2014 maturit\u00e9 plus longue = volatilit\u00e9 de prix plus \u00e9lev\u00e9e. Pourquoi A est incorrecte: une obligation courte a en g\u00e9n\u00e9ral une duration plus faible et subira une plus petite baisse en % que la longue. Pourquoi B est incorrecte: la 20 ans subira bien souvent la plus grande baisse en valeur absolue, mais elle subira aussi la plus grande baisse en pourcentage en raison de sa duration sup\u00e9rieure. Pourquoi D est incorrecte: le m\u00eame coupon n'annule pas l'effet de la maturit\u00e9 sur la duration, donc les pourcentages de variation diff\u00e8rent.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.338920",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question teste correctement le concept de sensibilit\u00e9 prix\u2011rendement (duration) et est appropri\u00e9e pour un examen de finance r\u00e9glementaire. Elle est en fran\u00e7ais correct, les distracteurs sont plausibles et l'explication fournie est p\u00e9dagogique et compl\u00e8te.\n\nCommentaires d\u00e9taill\u00e9s par crit\u00e8re :\n- Alignement contenu (1.0) : La question est directement li\u00e9e au concept de duration/volatilit\u00e9 des obligations et utilise la terminologie attendue. Pas de contenu hors champ.\n- Calibration difficult\u00e9 (0.8) : Niveau adapt\u00e9 \u00e0 un examen professionnel : demande une application du concept plut\u00f4t qu'une simple d\u00e9finition. Ce n'est pas tr\u00e8s difficile (question conceptuelle plut\u00f4t que calcul long) \u2014 note l\u00e9g\u00e8rement r\u00e9duite pour ce caract\u00e8re plut\u00f4t standard.\n- Comp\u00e9tences cognitives (0.85) : Exige application et raisonnement (comparer maturit\u00e9s \u00e0 sensibilit\u00e9 \u00e9gale de coupon) \u2014 bon niveau cognitif pour un QCM. On pourrait augmenter la difficult\u00e9 en demandant un calcul num\u00e9rique.\n- Qualit\u00e9 des distracteurs (0.85) : Les distracteurs repr\u00e9sentent des erreurs plausibles (confusion dur\u00e9e/valeur absolue, effet du coupon). B est particuli\u00e8rement cr\u00e9dible. Quelques formulations pourraient \u00eatre am\u00e9lior\u00e9es (voir suggestions). \n- Pr\u00e9cision num\u00e9rique (0.9) : Les informations n\u00e9cessaires sont fournies (coupons, maturit\u00e9s, variation de rendement). L'\u00e9nonc\u00e9 est suffisamment pr\u00e9cis pour une question conceptuelle ; toutefois, il y a des hypoth\u00e8ses implicites (par ex. coupon annuel, rendement exprim\u00e9 en taux nominal annuel) qui sont courantes mais non explicit\u00e9es.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario simple et r\u00e9aliste. Contexte professionnel appropri\u00e9.\n- D\u00e9tection anti\u2011mod\u00e8les (0.9) : Pas d'anti\u2011mod\u00e8les majeurs. Les options sont de longueur et de style similaires. Aucun mot absolu probl\u00e9matique.\n- Qualit\u00e9 de l'explication (1.0) : L'explication justifie clairement pourquoi C est correcte et explique pourquoi les autres options sont incorrectes \u2014 p\u00e9dagogique et non circulaire.\n- Clart\u00e9 (0.95) : Formulation globalement claire et en bon fran\u00e7ais. Seule remarque mineure : l'expression \u00ab son prix est moins stable \u00bb (option A) est un peu vague et pourrait \u00eatre reformul\u00e9e.\n\nPoints d'attention mineurs :\n- L'\u00e9nonc\u00e9 suppose implicitement des coupons annuels et des rendements exprim\u00e9s en taux nominaux annuels ; bien que cela soit standard, une pr\u00e9cision pourrait \u00e9viter toute ambigu\u00eft\u00e9.\n- L'option B pourrait pr\u00eater \u00e0 confusion : elle dit que la 20 ans subira la plus forte baisse en valeur absolue mais \u00ab pas en % \u00bb \u2014 or dans la plupart des cas la plus grande baisse absolue co\u00efncide aussi avec la plus grande baisse en % quand on compare m\u00eames coupons/\u00e9metteur; la formulation vise \u00e0 tromper le candidat mais m\u00e9rite d'\u00eatre formul\u00e9e plus soigneusement pour \u00e9viter une contestation.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2250,
+            "completion_tokens": 2055,
+            "total_tokens": 4305
+          }
+        },
+        "timestamp": "2026-01-08T06:42:17.092035"
+      }
+    },
+    {
+      "question_id": "q_0012",
+      "question": "Une conseill\u00e8re anticipe une hausse de la volatilit\u00e9 des taux d\u2019int\u00e9r\u00eat. Quel effet devrait\u2011elle pr\u00e9voir sur les \u00e9carts de rendement relatifs des obligations remboursables par anticipation (call) et des obligations encaissables par anticipation (put) par rapport aux obligations gouvernementales ?",
+      "options": {
+        "A": "Les \u00e9carts des obligations remboursables (call) devraient s\u2019\u00e9largir, tandis que ceux des obligations encaissables (put) devraient se r\u00e9tr\u00e9cir.",
+        "B": "En p\u00e9riode de volatilit\u00e9 accrue, les \u00e9carts des obligations call se r\u00e9tr\u00e9ciraient avec la possibilit\u00e9 de refinancement, tandis que ceux des puts s'\u00e9largiraient.",
+        "C": "La volatilit\u00e9 accrue augmente la valeur du call, \u00e9largissant ses \u00e9carts, alors que les \u00e9carts des puts resteraient globalement stables en raison d'effets compensatoires.",
+        "D": "Une volatilit\u00e9 plus \u00e9lev\u00e9e accro\u00eet la prime des options pour l'\u00e9metteur et le d\u00e9tenteur, ce qui \u00e9largirait les \u00e9carts tant des obligations call que put."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Th\u00e9orie de la volatilit\u00e9 des taux d\u2019int\u00e9r\u00eat et effet des options ench\u00e2ss\u00e9es sur les \u00e9carts de rendement",
+      "difficulty_notes": "Demande de relier l\u2019effet de la volatilit\u00e9 aux d\u00e9tenteurs vs \u00e9metteurs d\u2019options ench\u00e2ss\u00e9es et d\u2019\u00e9viter la confusion avec les effets de cycle \u00e9conomique sur les \u00e9carts de cr\u00e9dit.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "S'appuie sur la vraie propri\u00e9t\u00e9 que la volatilit\u00e9 augmente la valeur des options, mais l'applique sym\u00e9triquement aux calls et puts."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond l'effet de refinancement de l'\u00e9metteur (impact sur le call) avec la valeur optionnelle li\u00e9e \u00e0 la volatilit\u00e9, rendant l'inf\u00e9rence plausible."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement la r\u00e8gle en supposant que d'autres m\u00e9canismes (convexit\u00e9, couverture) neutralisent l'effet sur les puts."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:29:03.852051",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Une hausse de la volatilit\u00e9 des taux augmente la valeur des options ench\u00e2ss\u00e9es : pour les obligations remboursables (call), cela accro\u00eet le risque d\u2019\u00eatre rappel\u00e9 quand les taux baissent, donc les investisseurs demandent une prime plus \u00e9lev\u00e9e et les \u00e9carts s\u2019\u00e9largissent. Pour les obligations encaissables (put), la volatilit\u00e9 renforce la protection du d\u00e9tenteur (possibilit\u00e9 de vendre au pair), r\u00e9duisant le risque de cr\u00e9dit de march\u00e9 et comprimant l\u2019\u00e9cart par rapport aux gouvernements. Ceci illustre la th\u00e9orie selon laquelle la volatilit\u00e9 augmente la prime des options mais avec des effets asym\u00e9triques selon qui d\u00e9tient le droit d\u2019exercer.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.339920",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement du contenu (0.90) : La question porte exactement sur un concept attendu en finance obligataire : l'effet de la volatilit\u00e9 des taux sur la valeur des options ench\u00e2ss\u00e9es et, secondairement, sur les \u00e9carts de rendement par rapport aux obligations gouvernementales. La terminologie est globalement correcte et pertinente. Petite r\u00e9serve linguistique : \u00ab obligations encaissables \u00bb est compr\u00e9hensible mais moins usit\u00e9 en fran\u00e7ais technique que \u00ab obligations rachetables \u00bb ou \u00ab putables \u00bb. Cela n'alt\u00e8re pas la validit\u00e9 du contenu.\n\n2) Calibration de la difficult\u00e9 (0.90) : La question exige une application conceptuelle (impact de la volatilit\u00e9 sur la valeur des options et cons\u00e9quences sur les spreads). Ce n'est pas une simple recherche de mot\u2011cl\u00e9 et le niveau est adapt\u00e9 \u00e0 un examen professionnel (\u2248 60\u201390 secondes).\n\n3) Ciblage des comp\u00e9tences cognitives (0.90) : Elle teste l'analyse et l'application de principes optionnels (effet de la volatilit\u00e9 sur l'acheteur vs l'\u00e9metteur). La r\u00e9ponse ne peut pas \u00eatre devin\u00e9e sans raisonnement.\n\n4) Qualit\u00e9 des distracteurs (0.80) : Les distracteurs sont plausibles et bas\u00e9s sur erreurs courantes (p. ex. confusion entre effet de volatilit\u00e9 et effet de refinancement, ou assertion que les deux spreads s'\u00e9largissent). Aucun choix n'est manifestement absurde. Toutefois, B et C se rapprochent conceptuellement (risque de confusion) ; on pourrait les reformuler pour qu'ils soient plus distincts.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.00) : Pas de valeurs num\u00e9riques n\u00e9cessaires ici ; il n'y a donc pas de probl\u00e8me li\u00e9 aux chiffres ou arrondis.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Sc\u00e9nario conceptuel r\u00e9aliste et professionnel \u2014 directement applicable au travail d'une conseill\u00e8re en rendement obligataire.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.90) : Pas d'absolus probl\u00e9matiques, pas de r\u00e9ponses seulement diff\u00e9rant par formulation mineure, longueur des options homog\u00e8ne. Pattern B/C ne cr\u00e9e pas de biais \u00e9vident.\n\n8) Qualit\u00e9 de l'explication (0.90) : L'explication fournie pour A est correcte et p\u00e9dagogique : la volatilit\u00e9 augmente la valeur des options ench\u00e2ss\u00e9es ; pour les calls, c'est un co\u00fbt additionnel pour l'investisseur (spread plus large), tandis que pour les puts la protection accrue permet \u00e0 l'investisseur d'accepter un rendement moindre (spread comprim\u00e9). L'explication pourrait toutefois pr\u00e9ciser plus nettement la logique \u00e9conomique derri\u00e8re la compression du spread put (investisseurs acceptent rendement inf\u00e9rieur car leur downside est limit\u00e9).\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.85) : Formulation claire et professionnelle dans l'ensemble. Comme indiqu\u00e9, le terme \u00ab encaissables \u00bb est acceptable mais moins habituel ; pr\u00e9f\u00e9rer \u00ab rachetables/putables \u00bb pour \u00e9viter toute confusion. Les options pourraient \u00eatre l\u00e9g\u00e8rement reformul\u00e9es pour gagner en concision et \u00e9viter des redondances.\n\nConclusion : la question est de bonne qualit\u00e9 et appropri\u00e9e pour un examen de finance r\u00e9glementaire au Canada. Elle satisfait les crit\u00e8res critiques et m\u00e9rite d'\u00eatre approuv\u00e9e avec quelques am\u00e9liorations mineures de formulation.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.85,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2327,
+            "completion_tokens": 2536,
+            "total_tokens": 4863
+          }
+        },
+        "timestamp": "2026-01-08T06:42:39.852856"
+      }
+    },
+    {
+      "question_id": "q_0013",
+      "question": "Un client anticipe une baisse notable des taux d\u2019int\u00e9r\u00eat et demande comment positionner son portefeuille obligataire pour maximiser les gains en capital. Quelle strat\u00e9gie devriez-vous recommander ?",
+      "options": {
+        "A": "Acheter des obligations index\u00e9es \u00e0 l'inflation \u00e0 \u00e9ch\u00e9ance longue pour augmenter la sensibilit\u00e9, en supposant que la baisse des taux nominaux se traduira par une hausse similaire des prix r\u00e9els.",
+        "B": "Privil\u00e9gier obligations longues \u00e0 coupon \u00e9lev\u00e9 pour capter les primes de coupon et amplifier l'effet de levier sur le prix si les taux chutent, en s'appuyant sur un rendement courant sup\u00e9rieur.",
+        "C": "Acheter des obligations \u00e0 court terme \u00e0 coupon \u00e9lev\u00e9 pour r\u00e9investir rapidement si les taux baissent, en misant sur le rendement \u00e9lev\u00e9 et la flexibilit\u00e9 de refinancement.",
+        "D": "Acheter des obligations \u00e0 \u00e9ch\u00e9ance longue et \u00e0 faible taux nominal (p. ex. obligations \u00e0 coupon faible ou z\u00e9ro) afin d\u2019augmenter la duration modifi\u00e9e du portefeuille."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Utilisation de la duration modifi\u00e9e pour positionner un portefeuille obligataire face \u00e0 une variation des taux d\u2019int\u00e9r\u00eat",
+      "difficulty_notes": "N\u00e9cessite de concilier rendement attendu et risque : plus grande sensibilit\u00e9 aux taux implique aussi plus de risque en cas de hausse des taux, ainsi que des implications de liquidit\u00e9 et de cr\u00e9dit.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond rendement courant et sensibilit\u00e9 prix; para\u00eet logique car offre flexibilit\u00e9 et revenus \u00e0 r\u00e9investir."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique la logique de la duration aux titres index\u00e9s en n\u00e9gligeant l\u2019impact de l\u2019indexation et des primes d\u2019inflation sur la r\u00e9action des prix."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Suppose qu\u2019un coupon \u00e9lev\u00e9 accro\u00eet la sensibilit\u00e9 prix; confond l\u2019effet des coupons sur le revenu avec la duration effective du titre."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:30:51.239055",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Les obligations \u00e0 \u00e9ch\u00e9ance longue et \u00e0 faible taux nominal ont une duration modifi\u00e9e plus \u00e9lev\u00e9e, donc leur prix augmente davantage pour une m\u00eame baisse des taux d\u2019int\u00e9r\u00eat, maximisant les gains en capital. Les coupons faibles ou nuls concentrent les flux vers l\u2019\u00e9ch\u00e9ance, augmentant la sensibilit\u00e9 du prix aux variations de rendement, ce qui illustre l\u2019utilisation de la duration modifi\u00e9e pour positionner un portefeuille. Pourquoi C est incorrecte: les obligations court terme r\u00e9agissent peu aux variations de taux et limitent les gains en capital. Pourquoi A est incorrecte: les titres index\u00e9s \u00e0 l\u2019inflation prot\u00e8gent le pouvoir d\u2019achat mais n\u2019augmentent pas la sensibilit\u00e9 aux taux nominaux comme le font les longues dur\u00e9es nominales. Pourquoi B est incorrecte: les obligations longues \u00e0 coupon \u00e9lev\u00e9 ont une duration plus faible que celles \u00e0 coupon faible, donc elles g\u00e9n\u00e8rent moins de gain de prix pour une baisse des taux.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.339920",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue pour un examen de finance fixed-income : elle met en sc\u00e8ne un client r\u00e9aliste, utilise la terminologie appropri\u00e9e (\u00e9ch\u00e9ance longue, coupon faible/z\u00e9ro, duration modifi\u00e9e) et requiert l'application du concept de duration pour choisir la strat\u00e9gie optimale. La bonne r\u00e9ponse (D) est correctement identifi\u00e9e et l'explication fournie est p\u00e9dagogique, expliquant pourquoi la duration est plus \u00e9lev\u00e9e pour les titres \u00e0 faible coupon et donc pourquoi ces titres b\u00e9n\u00e9ficient le plus d'une baisse des taux nominaux.\n\nPoints forts :\n- Alignement clair avec les notions r\u00e9glementaires et professionnelles sur la sensibilit\u00e9 des obligations aux variations de taux.\n- Niveau de difficult\u00e9 adapt\u00e9 : la question demande un raisonnement (relation coupon \u21c4 duration \u21c4 sensibilit\u00e9 au taux) et non la simple reconnaissance d'un mot-cl\u00e9.\n- Les distracteurs sont plausibles et repr\u00e9sentent erreurs courantes (confusion entre indexation inflation et sensibilit\u00e9 nominale ; id\u00e9e fausse que coupons \u00e9lev\u00e9s amplifient les gains de prix ; strat\u00e9gie court terme pour profiter d'un r\u00e9investissement rapide).\n- L'explication de la bonne r\u00e9ponse est compl\u00e8te et p\u00e9dagogique; elle explique le m\u00e9canisme (concentration des flux vers l\u2019\u00e9ch\u00e9ance, duration modifi\u00e9e plus \u00e9lev\u00e9e).\n\nPoints \u00e0 am\u00e9liorer (mineurs) :\n- L'option A pr\u00e9sume un lien entre baisse des taux nominaux et hausse des prix r\u00e9els pour les titres index\u00e9s : la formulation pourrait \u00eatre per\u00e7ue comme l\u00e9g\u00e8rement confuse pour certains candidats (r\u00e9els vs nominaux).\n- L'option B pourrait \u00eatre reformul\u00e9e pour \u00e9viter l'expression \u00ab amplifier l'effet de levier sur le prix \u00bb qui pourrait pr\u00eater \u00e0 interpr\u00e9tation ; il suffit d'indiquer que les coupons \u00e9lev\u00e9s r\u00e9duisent la duration comparativement aux coupons faibles.\n- L'option C est correcte d'un point de vue pratique pour la liquidit\u00e9 et la flexibilit\u00e9, mais elle est d\u00e9j\u00e0 un distracteur valable. Une petite reformulation pourrait la rendre moins ambigu\u00eb (ex. pr\u00e9ciser que le r\u00e9investissement rapide n'augmente pas le gain en capital li\u00e9 \u00e0 la baisse des taux).",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 1.0,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2382,
+            "completion_tokens": 1508,
+            "total_tokens": 3890
+          }
+        },
+        "timestamp": "2026-01-08T06:42:32.392752"
+      }
+    },
+    {
+      "question_id": "q_0017",
+      "question": "Un investisseur poss\u00e8de un portefeuille obligataire d\u2019une valeur de march\u00e9 de 200 000 $ et dont la duration modifi\u00e9e est 6,25. Si les rendements augmentent de 75 points de base, quelle est la variation approximative en dollars de la valeur du portefeuille ?",
+      "options": {
+        "A": "Baisse d\u2019environ 8 750 $",
+        "B": "Baisse d\u2019environ 9 375 $",
+        "C": "Baisse d\u2019environ 9 500 $",
+        "D": "Hausse d\u2019environ 9 375 $"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Duration en dollars (changement approximatif de cours = \u2212Duration modifi\u00e9e \u00d7 \u0394y \u00d7 VM)",
+      "difficulty_notes": "Exige la conversion correcte des points de base en d\u00e9cimal (75 pb = 0,0075) et l\u2019interpr\u00e9tation du signe n\u00e9gatif.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Arrondi du taux ou de la duration entra\u00eenant un \u00e9cart mineur dans le calcul."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Conversion incorrecte des points de base en d\u00e9cimal (ou confusion entre 0,0075 et 0,005)."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Magnitude calcul\u00e9e correctement mais signe interpr\u00e9t\u00e9 \u00e0 l\u2019envers par rapport \u00e0 l\u2019impact des taux."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:33:01.103530",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. On applique la formule approximative \u0394P \u2248 \u2212(duration modifi\u00e9e) \u00d7 \u0394y \u00d7 valeur de march\u00e9; ici \u22126,25 \u00d7 0,0075 \u00d7 200000 = \u22129 375, donc la valeur du portefeuille baisse d\u2019environ 9 375 $. Pourquoi C est incorrecte: 9 500 $ est trop \u00e9lev\u00e9 (erreur d'arrondi ou de multiplication). Pourquoi A est incorrecte: 8 750 $ est trop faible, ce qui sous-estime le produit. Pourquoi D est incorrecte: elle indique une hausse alors qu'une hausse des rendements provoque une baisse (signe n\u00e9gatif).",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.341833",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral: La question est bien construite, clairement formul\u00e9e en fran\u00e7ais, et teste correctement l\u2019application du concept de duration modifi\u00e9e pour estimer la variation de prix d\u2019un portefeuille obligataire. Les nombres fournis sont suffisants et non ambigus (200 000 $ ; duration modifi\u00e9e 6,25 ; hausse des rendements 75 pb = 0,0075). L\u2019explication fournie est correcte et p\u00e9dagogique (formule approximative \u0394P \u2248 \u2212MD \u00d7 \u0394y \u00d7 Valeur). D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu et le programme (1.0) : La question utilise la terminologie appropri\u00e9e (duration modifi\u00e9e, points de base) et rel\u00e8ve sans \u00e9quivoque du programme sur la sensibilit\u00e9 des obligations. La langue est correcte.\n\n2) Calibration de la difficult\u00e9 (0.80) : Niveau adapt\u00e9 \u00e0 un QCM d\u2019examen \u2014 demande un calcul simple mais pertinent. Ce n\u2019est pas tr\u00e8s complexe (op\u00e9ration arithm\u00e9tique unique), mais c\u2019est attendu pour ce type d\u2019exercice et raisonnable pour une dur\u00e9e d\u2019examen (~60\u201390 s).\n\n3) Ciblage des comp\u00e9tences cognitives (0.85) : Teste l\u2019application num\u00e9rique d\u2019un concept financier (quantitatif). N\u00e9cessite conversion de pb en d\u00e9cimal et multiplication ; emp\u00eache de deviner sans raisonnement.\n\n4) Qualit\u00e9 des distracteurs (0.95) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs communes (erreur d\u2019arrondi / multiplication pour 9 500 $ ; sous-estimation pour 8 750 $ ; erreur de signe pour l\u2019option D). Ils ne sont ni absurdes ni incoh\u00e9rents.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : Toutes les donn\u00e9es n\u00e9cessaires sont fournies ; la conversion 75 pb \u2192 0,0075 est implicite mais standard ; la r\u00e9ponse correcte et l\u2019explication montrent l\u2019op\u00e9ration exacte.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario professionnel et r\u00e9aliste pour un examen de finance de portefeuille.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d\u2019anti-mod\u00e8les notables (pas d\u2019\u00e9nonc\u00e9s absolus, pas de longueur excessive d\u2019une option, pas de pattern suspect). Les options sont homog\u00e8nes en forme et longueur.\n\n8) Qualit\u00e9 de l\u2019explication (1.0) : L\u2019explication montre la formule, calcule le produit et justifie le signe n\u00e9gatif ; elle explique aussi pourquoi les distracteurs sont incorrects de fa\u00e7on concise.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : \u00c9nonc\u00e9 et options clairs et lisibles. Aucune mention interdite (\u00ab selon le texte \u00bb etc.).\n\nConclusion: la question est approuvable telle quelle pour un examen de finance r\u00e9glementaire canadienne. Elle est p\u00e9dagogique et appropri\u00e9e pour tester la ma\u00eetrise de la duration modifi\u00e9e comme approximation de la sensibilit\u00e9 au taux.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.95,
+          "_token_usage": {
+            "prompt_tokens": 2122,
+            "completion_tokens": 1775,
+            "total_tokens": 3897
+          }
+        },
+        "timestamp": "2026-01-08T06:42:43.005893"
+      }
+    },
+    {
+      "question_id": "q_0018",
+      "question": "Pourquoi la duration modifi\u00e9e peut sous\u2011estimer la variation de prix lorsqu\u2019un rendement baisse et la surestimer lorsqu\u2019un rendement hausse ?",
+      "options": {
+        "A": "Parce que la duration modifi\u00e9e repose sur une approximation lin\u00e9aire valable pour de petits deltas et traite la variation de rendement en points absolus plut\u00f4t qu\u2019en proportion ; cette hypoth\u00e8se de petite variation conduit \u00e0 des \u00e9carts asym\u00e9triques pour grands mouvements.",
+        "B": "Parce que la duration modifi\u00e9e suppose une variation infinit\u00e9simale du rendement et n\u2019int\u00e8gre pas que la duration elle\u2011m\u00eame varie avec le taux ; cette variation de la duration change la sensibilit\u00e9 effective, provoquant des \u00e9carts asym\u00e9triques pour hausses et baisses.",
+        "C": "Parce qu\u2019on confond parfois la duration modifi\u00e9e avec la duration de Macaulay : la premi\u00e8re est une pente normalis\u00e9e mais, mal interpr\u00e9t\u00e9e comme dur\u00e9e moyenne des flux, elle omet la non\u2011lin\u00e9arit\u00e9 r\u00e9elle du prix, donnant des erreurs asym\u00e9triques quand les taux bougent.",
+        "D": "Parce que la duration modifi\u00e9e est une approximation lin\u00e9aire (la tangente) de la relation prix\u2011rendement et ignore la convexit\u00e9 (la courbure), ce qui cr\u00e9e des erreurs asym\u00e9triques : sous\u2011estimation pour une baisse des taux et surestimation pour une hausse."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Limites de la duration modifi\u00e9e et r\u00f4le de la convexit\u00e9 dans la relation prix\u2011rendement",
+      "difficulty_notes": "N\u00e9cessite de comprendre la distinction entre approximation lin\u00e9aire (duration) et la courbure r\u00e9elle (convexit\u00e9) et d\u2019anticiper l\u2019effet asym\u00e9trique sur les erreurs d\u2019estimation.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La confusion Macaulay vs modified est fr\u00e9quente; l'option para\u00eet technique et lie l\u00e9gitimement pente et dur\u00e9e moyenne, ce qui la rend cr\u00e9dible pour un candidat."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Met en avant un m\u00e9canisme r\u00e9el (la variation de la duration) qui affecte la sensibilit\u00e9 ; un candidat peut retenir cet effet partiel et l'identifier \u00e0 l'asym\u00e9trie."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Souligne la validit\u00e9 locale de l'approximation et l'importance de la taille du choc ; plausible pour ceux qui attribuent l'asym\u00e9trie \u00e0 l'\u00e9chelle du mouvement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:33:01.103530",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. La duration modifi\u00e9e fournit une approximation lin\u00e9aire (la pente/tangente) de la courbe prix\u2011rendement et n\u00e9glige la convexit\u00e9, c\u2019est\u2011\u00e0\u2011dire la courbure r\u00e9elle de la relation. Comme la courbe est convexe vers le haut, la tangente sous\u2011estime le gain de prix quand les taux baissent (le prix r\u00e9el est au\u2011dessus de la tangente) et surestime la perte quand les taux montent (le prix r\u00e9el est en dessous de la tangente), d'o\u00f9 l'asym\u00e9trie. Pourquoi C est incorrecte: confondre avec la duration de Macaulay ne capture pas que l'omission de la convexit\u00e9 est la cause directe de l'erreur asym\u00e9trique. Pourquoi B est incorrecte: la variation de la duration avec le taux existe mais n'explique pas l'asym\u00e9trie principale aussi directement que l'absence de convexit\u00e9. Pourquoi A est incorrecte: l'approximation pour petits deltas est vraie, mais l'asym\u00e9trie provient sp\u00e9cifiquement de l'ignorance de la convexit\u00e9, pas du choix d'exprimer le delta en points absolus plut\u00f4t qu'en proportion.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.342833",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nPoints forts\n- La question cible un concept fondamental et attendu en gestion de portefeuille et risque de taux : la limitation de l'approximation par la duration modifi\u00e9e et le r\u00f4le de la convexit\u00e9. Elle utilise une terminologie correcte (duration modifi\u00e9e, convexit\u00e9, tangente prix\u2011rendement) et est adapt\u00e9e au niveau d'examen r\u00e9glementaire.\n- Le niveau de difficult\u00e9 est appropri\u00e9 : il exige une compr\u00e9hension conceptuelle et une application qualitative (raisonnement en termes de courbure de la courbe prix\u2011rendement) plut\u00f4t qu'une simple reconnaissance de mot\u2011cl\u00e9.\n- Les distracteurs sont globalement plausibles et s'appuient sur erreurs conceptuelles courantes (approximation lin\u00e9aire, confusion avec Macaulay, variation de la duration), ce qui oblige le candidat \u00e0 raisonner.\n- L'explication de la bonne r\u00e9ponse (D) est correcte et p\u00e9dagogique : elle explique la tangente, la convexit\u00e9 positive et pourquoi cela produit une sous\u2011estimation du gain \u00e0 la baisse des taux et une surestimation de la perte \u00e0 la hausse.\n\nPoints \u00e0 am\u00e9liorer\n- Option B est proche d'une v\u00e9rit\u00e9 partielle : il est vrai que la duration varie avec le taux (et que la sensibilit\u00e9 effective change), mais la formulation actuelle peut pr\u00eater \u00e0 ambigu\u00eft\u00e9; un candidat bien pr\u00e9par\u00e9 doit pouvoir distinguer que le m\u00e9canisme principal de l'asym\u00e9trie est la convexit\u00e9. La distracteur B est n\u00e9anmoins utile car elle refl\u00e8te une erreur fr\u00e9quente.\n- L'option C mentionne la confusion avec la duration de Macaulay ; c'est plausible comme erreur mais sa formulation est un peu verbeuse et moins cibl\u00e9e que les autres, ce qui la rend l\u00e9g\u00e8rement moins homog\u00e8ne dans le style.\n- Il y a des s\u00e9quences d'\u00e9chappement d'Unicode (\u000e9, etc.) dans le texte fourni \u2014 ce n'est pas un probl\u00e8me conceptuel mais il faut s'assurer que l'affichage final pr\u00e9sente correctement tous les accents.\n\nConclusion\n- La question respecte les exigences p\u00e9dagogiques et professionnelles pour un examen de finance r\u00e9glementaire. Les crit\u00e8res critiques sont tous sup\u00e9rieurs \u00e0 0.7 et la note globale est \u00e9lev\u00e9e. Elle peut \u00eatre utilis\u00e9e en l'\u00e9tat apr\u00e8s de petites retouches de formulation pour homog\u00e9n\u00e9iser le style des options et corriger l'encodage des caract\u00e8res si n\u00e9cessaire.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 1.0,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.9555555555555556,
+          "_token_usage": {
+            "prompt_tokens": 2525,
+            "completion_tokens": 1788,
+            "total_tokens": 4313
+          }
+        },
+        "timestamp": "2026-01-08T06:43:07.149693"
+      }
+    },
+    {
+      "question_id": "q_0019",
+      "question": "Un client d\u00e9tient une obligation remboursable par anticipation dont le rendement du march\u00e9 a r\u00e9cemment chut\u00e9 sous un certain seuil. Quelle est l'incidence la plus probable sur la convexit\u00e9 de cette obligation et sur l'estimation de la variation de cours obtenue par la duration?",
+      "options": {
+        "A": "La convexit\u00e9 devient n\u00e9gative (ou requiert un ajustement n\u00e9gatif) et la duration tend \u00e0 surestimer la hausse de cours; il faut donc appliquer un rajustement n\u00e9gatif pour obtenir une estimation plus proche du cours r\u00e9el.",
+        "B": "La pr\u00e9sence de l'option d'appel r\u00e9duit la convexit\u00e9 effective, rendant la duration moins fiable; elle tend \u00e0 sous-estimer la baisse de cours quand les taux remontent, impliquant un rajustement positif pour la correction.",
+        "C": "L'option d'appel cr\u00e9e une asym\u00e9trie similaire \u00e0 une option d'achat, donnant une convexit\u00e9 apparemment positive; la duration peut alors sous-estimer la hausse de prix, justifiant un rajustement positif.",
+        "D": "La convexit\u00e9 diminue \u00e0 l'approche du seuil d'appel mais demeure positive; la duration lin\u00e9aire tend alors \u00e0 sous-estimer la hausse de prix, n\u00e9cessitant un rajustement positif pour corriger cette sous-estimation."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Effet des options ench\u00e2ss\u00e9es (obligation remboursable) sur la convexit\u00e9 et limites de la duration",
+      "difficulty_notes": "N\u00e9cessite de comprendre que l'option d'appel limite l'appr\u00e9ciation du prix et inverse la relation courante convexit\u00e9 positive \u2192 ajustement positif; confusion fr\u00e9quente sur le signe de l'ajustement.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Reconna\u00eet la r\u00e9duction de convexit\u00e9 li\u00e9e \u00e0 l'option mais suppose \u00e0 tort qu'elle reste positive et que la duration sous-estime la hausse."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique correctement l'id\u00e9e que l'option affecte la convexit\u00e9 mais \u00e9change le contexte des taux (hausse au lieu de baisse), changeant la direction de l'effet."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond l'effet d'une option d'appel avec celui d'autres options susceptibles d'augmenter la convexit\u00e9, menant \u00e0 une mauvaise conclusion sur l'ajustement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:35:21.412590",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Quand le rendement du march\u00e9 tombe sous le seuil d'appel l'\u00e9metteur a incitation \u00e0 rembourser, donc le prix de l'obligation se rapproche du prix d'appel et la convexit\u00e9 effective diminue (pouvant n\u00e9cessiter un ajustement n\u00e9gatif); le profil prix\u2013rendement est ainsi aplati/plafonn\u00e9. La duration, approximation lin\u00e9aire, tend \u00e0 surestimer la hausse de cours pour une baisse des taux, d'o\u00f9 la n\u00e9cessit\u00e9 d'un rajustement n\u00e9gatif pour obtenir une estimation plus fid\u00e8le \u2014 c'est l'effet typique des options ench\u00e2ss\u00e9es sur la sensibilit\u00e9 prix\u2013rendement.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.342833",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n- Alignement du contenu (1.0) : La question porte clairement sur un th\u00e8me attendu en finance obligataire (obligations remboursables par anticipation, convexit\u00e9, duration). La terminologie est appropri\u00e9e (convexit\u00e9, duration, option d'appel, rendement du march\u00e9) et la formulation est en bon fran\u00e7ais.\n\n- Calibration de la difficult\u00e9 (0.9) : La question exige une compr\u00e9hension conceptuelle et une application (effet de l'option d'appel sur le profil prix\u2013rendement et sur l'usage de la duration). Le niveau est adapt\u00e9 \u00e0 un examen r\u00e9glementaire. J'ai enlev\u00e9 un petit point car une partie des candidats tr\u00e8s avanc\u00e9s pourrait trouver la logique imm\u00e9diate ; n\u00e9anmoins la question reste de bonne difficult\u00e9 pour 60\u201390 s.\n\n- Comp\u00e9tences cognitives (1.0) : La question sollicite l'analyse et l'application d'un concept (effet d'une option embarqu\u00e9e sur convexit\u00e9 et l'approximation par duration) plut\u00f4t que la simple restitution de d\u00e9finition.\n\n- Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont plausibles et reposent sur des confusions courantes \u2014 par ex. inversion des effets de l'option en hausse vs baisse de taux \u2014 ce qui est bon. Cependant B et D se recoupent partiellement (les deux \u00e9voquent une fiabilit\u00e9 r\u00e9duite de la duration et un \u00ab rajustement \u00bb), ce qui rend la discrimination moins nette. Le distracteur C est un peu moins convaincant factuellement (affirme une convexit\u00e9 apparemment positive), mais reste une erreur plausible d'un candidat qui confond avec une option d'achat d\u00e9tenue par le porteur.\n\n- Pr\u00e9cision num\u00e9rique/compuationnelle (1.0) : La question est qualitative et n'exige pas de donn\u00e9es num\u00e9riques ; il n'y a donc pas d'ambigu\u00eft\u00e9s de valeurs, d'unit\u00e9s ou d'hypoth\u00e8ses cach\u00e9es.\n\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario r\u00e9aliste et professionnel \u2014 situation typique rencontr\u00e9e par un gestionnaire de portefeuille ou un conseiller en revenu fixe.\n\n- D\u00e9tection des anti-mod\u00e8les (0.8) : Pas de mots absolus probl\u00e9matiques, pas de r\u00e9p\u00e9tition \u00e9vidente de pattern. Quelques options sont proches en sens (B et D), ce qui amoindrit l\u00e9g\u00e8rement la robustesse de l'ensemble. Les longueurs des options sont comparables, donc pas d'indice \u00e9vident pour deviner.\n\n- Qualit\u00e9 de l'explication (1.0) : L'explication fournie pour la bonne r\u00e9ponse est claire et p\u00e9dagogique : elle d\u00e9crit le m\u00e9canisme (rendement dessous du seuil \u2192 incitation \u00e0 appeler \u2192 prix plafonn\u00e9 vers le prix d'appel \u2192 convexit\u00e9 effective diminue voire devient n\u00e9gative \u2192 duration lin\u00e9aire surestime la hausse de prix). Elle aide l'apprenant \u00e0 comprendre pourquoi un ajustement n\u00e9gatif est requis.\n\n- Clart\u00e9 et lisibilit\u00e9 (0.95) : \u00c9nonc\u00e9 et options sont lisibles et professionnels. Un tr\u00e8s petit ajustement orthographique/terminologique possible (par ex. pr\u00e9f\u00e9rer \u00ab ajustement \u00bb plut\u00f4t que \u00ab rajustement \u00bb pour l'uniformit\u00e9), mais cela n'affecte pas la compr\u00e9hensibilit\u00e9.\n\nConclusion : la question est globalement de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne. Elle couvre un concept important (effet des options int\u00e9gr\u00e9es sur convexit\u00e9 et limites de la duration), offre des distracteurs cr\u00e9dibles et fournit une explication p\u00e9dagogique. L'approbation est recommand\u00e9e avec quelques am\u00e9liorations mineures sugg\u00e9r\u00e9es ci\u2011dessous.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 1.0,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2336,
+            "completion_tokens": 2359,
+            "total_tokens": 4695
+          }
+        },
+        "timestamp": "2026-01-08T06:43:20.833285"
+      }
+    },
+    {
+      "question_id": "q_0020",
+      "question": "Une obligation a une duration modifi\u00e9e de 6,50 et une convexit\u00e9 de 50. Si son rendement diminue de 75 points de base (0,75 %), quel est approximativement son nouveau cours si son cours initial \u00e9tait de 100 $ (utilisez l'ajustement de convexit\u00e9)?",
+      "options": {
+        "A": "Environ 95,26 $ (baisse d\u2019environ 4,74 %).",
+        "B": "Environ 105,16 $ (hausse d\u2019environ 5,16 %).",
+        "C": "Environ 105,02 $ (hausse d\u2019environ 5,02 %).",
+        "D": "Environ 104,88 $ (hausse d\u2019environ 4,88 %)."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Calcul approximatif de la variation de prix d'une obligation en combinant duration et convexit\u00e9",
+      "difficulty_notes": "Exige d'appliquer correctement le signe de la duration (\u2212Duration\u00d7\u0394y) et d'ajouter l'ajustement convexit\u00e9; erreurs courantes sur la mise au carr\u00e9 de \u0394y et le facteur 1/2.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Calcul coh\u00e9rent si l\u2019on applique uniquement la duration modifi\u00e9e et omet l\u2019ajustement de convexit\u00e9."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Ressemble au bon calcul mais double l\u2019effet de la convexit\u00e9 en oubliant le facteur 1/2."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Plausible pour un candidat confondant le signe de \u0394y ou la convention de variation, entra\u00eenant une baisse au lieu d\u2019une hausse."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:35:21.412590",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. On utilise \u0394P/P \u2248 -Dur_mod \u00d7 \u0394y + 0,5 \u00d7 Convexit\u00e9 \u00d7 (\u0394y)^2; avec \u0394y = -0,0075, la partie duration donne -6,5\u00d7(-0,0075)=+4,875% et la convexit\u00e9 ajoute 0,5\u00d750\u00d7(0,0075)^2\u2248+0,1406%, soit \u2248+5,0156%, donc le cours \u2248100\u00d71,050156\u2248105,02 $. Cela montre que la convexit\u00e9 corrige la sous-estimation de la duration seule en ajoutant un petit ajustement positif.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.342833",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nG\u00e9n\u00e9ral : La question est bien formul\u00e9e en fran\u00e7ais professionnel et porte sur un calcul central en gestion obligataire (effet combin\u00e9 de la duration modifi\u00e9e et de la convexit\u00e9). Elle est directement pertinente pour le contenu attendu dans un examen de finance r\u00e9glementaire et utilise la terminologie appropri\u00e9e (duration modifi\u00e9e, convexit\u00e9, \u0394y). L'\u00e9nonc\u00e9 fournit les donn\u00e9es num\u00e9riques n\u00e9cessaires et la r\u00e9ponse correcte (C) est justifi\u00e9e par une explication claire et p\u00e9dagogique qui montre les \u00e9tapes de calcul et le raisonnement.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement au contenu (1.0) : La question correspond exactement aux notions enseign\u00e9es et emploie le vocabulaire attendu.\n- Calibration de la difficult\u00e9 (0.95) : Le niveau est appropri\u00e9 pour un QCM d'examen \u2014 il exige une application multi-\u00e9tapes (conversion de points de base en d\u00e9cimales, calcul duration + convexit\u00e9) mais reste r\u00e9alisable en 60\u201390 s. Tr\u00e8s l\u00e9g\u00e8rement en dessous du parfait car elle est purement calculatoire (pas d'\u00e9l\u00e9ment contextuel additionnel) mais c'est acceptable pour ce type de comp\u00e9tence.\n- Comp\u00e9tences cognitives (1.0) : Teste l'application quantitative et la compr\u00e9hension du r\u00f4le de la convexit\u00e9 (corriger la lin\u00e9arisation via la duration). La r\u00e9ponse ne peut \u00eatre devin\u00e9e sans calcul correct.\n- Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs typiques : erreur de signe/raisonnement (A), arrondis ou erreurs de calcul (B, D). D est pr\u00e9cis\u00e9ment le r\u00e9sultat si l'on oublie la convexit\u00e9 (duration seule). A est un distracteur moins fin (montre une baisse de prix) mais reste possible comme erreur de signe. Quelques distracteurs pourraient \u00eatre l\u00e9g\u00e8rement am\u00e9lior\u00e9s pour mieux repr\u00e9senter des erreurs de calcul plausibles suppl\u00e9mentaires (voir suggestions).\n- Pr\u00e9cision num\u00e9rique (1.0) : Toutes les valeurs n\u00e9cessaires sont pr\u00e9sentes. L'\u00e9nonc\u00e9 et l'explication utilisent \u0394y = 0,75 % = 0,0075 explicitement dans l'explication, \u00e9vitant l'ambigu\u00eft\u00e9 d'unit\u00e9. Les arrondis sont raisonnables et coh\u00e9rents.\n- R\u00e9alisme (1.0) : Sc\u00e9nario professionnellement pertinent ; calcul fr\u00e9quemment demand\u00e9 dans la pratique et dans les examens.\n- D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d'anti-mod\u00e8le majeur \u2014 les options sont de longueur comparable, aucun mot absolu probl\u00e9matique, pas de r\u00e9p\u00e9tition \u00e9vidente de pattern. Une l\u00e9g\u00e8re faiblesse est que A diff\u00e8re qualitativement (baisse) ce qui peut para\u00eetre moins plausible, mais ce n'est pas un anti-mod\u00e8le s\u00e9rieux.\n- Qualit\u00e9 de l'explication (1.0) : L'explication fournie est compl\u00e8te et p\u00e9dagogique : formule affich\u00e9e, substitution num\u00e9rique, s\u00e9paration claire des contributions duration et convexit\u00e9, et conclusion chiffr\u00e9e.\n- Clart\u00e9 et lisibilit\u00e9 (1.0) : \u00c9nonc\u00e9 clair en bon fran\u00e7ais, ponctuation et unit\u00e9s correctes.\n\nConclusion : La question est de haute qualit\u00e9 et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle peut \u00eatre utilis\u00e9e telle quelle en fournissant l'explication p\u00e9dagogique d\u00e9j\u00e0 donn\u00e9e.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.95,
+          "cognitive_skill": 1.0,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.98,
+          "_token_usage": {
+            "prompt_tokens": 2166,
+            "completion_tokens": 2704,
+            "total_tokens": 4870
+          }
+        },
+        "timestamp": "2026-01-08T06:43:17.120192"
+      }
+    },
+    {
+      "question_id": "q_0021",
+      "question": "Un conseiller anticipe une hausse des taux d'int\u00e9r\u00eat et souhaite ajuster le portefeuille obligataire d'un client en cons\u00e9quence. Quelle modification de la duration globale est appropri\u00e9e et par quelle m\u00e9thode pratique peut\u2011on l'obtenir?",
+      "options": {
+        "A": "R\u00e9duire la duration globale du portefeuille, par exemple en rempla\u00e7ant des obligations \u00e0 plus longue duration par des obligations \u00e0 plus courte duration ou en augmentant la proportion d'instruments \u00e0 court terme.",
+        "B": "R\u00e9duire la sensibilit\u00e9 du portefeuille en utilisant des swaps de taux d'int\u00e9r\u00eat, en recevant le taux fixe et en payant le flottant, pour ajuster l'exposition de march\u00e9 rapidement.",
+        "C": "Augmenter la duration globale en rempla\u00e7ant des obligations \u00e0 faible coupon par des titres \u00e0 coupon plus \u00e9lev\u00e9, afin de capter un revenu courant plus important face \u00e0 une anticipation de hausse des taux.",
+        "D": "R\u00e9duire la sensibilit\u00e9 en rempla\u00e7ant des obligations souveraines par des obligations corporates \u00e0 rendement sup\u00e9rieur, en estimant que le suppl\u00e9ment de rendement compensera la perte li\u00e9e \u00e0 une hausse des taux."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Strat\u00e9gie active d'exploitation des taux d'int\u00e9r\u00eat : ajustement de la duration selon les anticipations de taux",
+      "difficulty_notes": "Demande de relier l'anticipation des taux \u00e0 une action concr\u00e8te sur la composition du portefeuille; confusion possible entre r\u00e9duire la duration et modifier le cr\u00e9dit ou la liquidit\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "On voit le raisonnement: un coupon plus \u00e9lev\u00e9 accro\u00eet le revenu courant, ce qui semble compenser des pertes en cas de hausse, mais cela confond rendement et sensibilit\u00e9 (duration)."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les d\u00e9riv\u00e9s sont connus pour ajuster l'exposition; un candidat peut confondre la direction du swap (recevoir vs payer fixe) et estimer \u00e0 tort que recevoir le fixe diminue la duration."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "L'id\u00e9e d'un surplus de rendement comme \u00abcompensation\u00bb est plausible; toutefois, cela applique \u00e0 tort une logique de prime de cr\u00e9dit au r\u00e9glage de la sensibilit\u00e9 aux taux plut\u00f4t qu'\u00e0 la duration."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:35:21.412590",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. R\u00e9duire la duration diminue la sensibilit\u00e9 du portefeuille aux hausses de taux, car la variation de prix d'une obligation est proportionnelle \u00e0 sa duration; on obtient cela en rempla\u00e7ant des obligations \u00e0 longue duration par des obligations \u00e0 plus courte duration ou en augmentant la proportion d'instruments \u00e0 court terme. C'est l'application de la gestion active de la duration pour aligner l'exposition du portefeuille sur une anticipation de hausse des taux.\n\nPourquoi C est incorrecte: Les titres \u00e0 coupon plus \u00e9lev\u00e9 ont g\u00e9n\u00e9ralement une duration plus courte, donc remplacer des obligations \u00e0 faible coupon par des titres \u00e0 coupon \u00e9lev\u00e9 r\u00e9duirait, et non augmenterait, la duration. \nPourquoi B est incorrecte: Recevoir le taux fixe et payer le flottant augmente l'exposition au taux fixe (\u00e9quivalent \u00e0 accro\u00eetre la duration), donc cette position ne r\u00e9duit pas la sensibilit\u00e9 face \u00e0 une hausse des taux. \nPourquoi D est incorrecte: Remplacer des obligations souveraines par des corporates modifie le risque de cr\u00e9dit et le rendement mais n'abaisse pas n\u00e9cessairement la duration et ajoute un risque de cr\u00e9dit non li\u00e9 \u00e0 la sensibilit\u00e9 aux taux.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.343833",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nPoints forts\n- Alignement : La question porte clairement sur la duration et la gestion de l'exposition aux taux d'int\u00e9r\u00eat, un sujet central et attendu dans les examens de finance r\u00e9glementaire. La terminologie (duration, sensibilit\u00e9, obligations \u00e0 court/long terme, swaps, sovereign vs corporate) est appropri\u00e9e et en fran\u00e7ais correct.\n- Niveau : La question demande l'application d'un concept (r\u00e9duire la sensibilit\u00e9 en anticipant une hausse des taux) et la connaissance d'actions pratiques pour y parvenir \u2014 bon \u00e9quilibre entre connaissance conceptuelle et mise en pratique, r\u00e9alisable en 60\u201390 secondes.\n- Distracteurs : Les distracteurs sont plausibles et reproduisent des erreurs conceptuelles courantes (confusion sur l'effet des coupons sur la duration, confusion sur la direction d'une op\u00e9ration de swap, substitution cr\u00e9dit/rendement vs duration). Ils ne sont pas absurdes et forcent un raisonnement d'\u00e9limination.\n- R\u00e9alisme : Sc\u00e9nario professionnel et cr\u00e9dible pour un conseiller en gestion obligataire.\n- Explication : La justification fournie pour la bonne r\u00e9ponse est correcte et les commentaires sur B, C et D sont pertinents et p\u00e9dagogiques.\n\nPoints mineurs \u00e0 am\u00e9liorer\n- Option C contient une affirmation qui peut para\u00eetre tronqu\u00e9e ou maladroite : remplacer des obligations \u00e0 faible coupon par des titres \u00e0 coupon plus \u00e9lev\u00e9 r\u00e9duirait la duration, donc l'\u00e9nonc\u00e9 \u2014 qui dit augmenter la duration en faisant ce remplacement \u2014 repose sur une contradiction qui le rend facilement identifiable comme incorrect pour un candidat averti. En l'\u00e9tat, C reste un distracteur acceptable (pi\u00e8ge bas\u00e9 sur une confusion coupon/duration), mais la formulation pourrait \u00eatre affin\u00e9e pour \u00eatre un pi\u00e8ge moins manifestement contradictoire.\n- L'option B est techniquement correcte si on lit la structure du swap, mais pourrait pr\u00eater \u00e0 confusion si un candidat n'est pas \u00e0 l'aise avec la terminologie \"recevoir le fixe et payer le flottant\". C'est un bon distracteur mais demande une ma\u00eetrise des swaps; selon le niveau vis\u00e9, on peut vouloir remplacer par un distracteur plus directement li\u00e9 \u00e0 des outils plus communs (futures, ETFs) ou conserver tel quel si les swaps font partie du programme.\n- L'explication pourrait bri\u00e8vement mentionner d'autres moyens pratiques pour r\u00e9duire la duration (par ex. acheter des titres \u00e0 taux variable, utiliser futures obligations ou vendre des obligations \u00e0 longue \u00e9ch\u00e9ance) pour enrichir la port\u00e9e p\u00e9dagogique.\n\nConclusion\nLa question est de haute qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne : claire, r\u00e9aliste, testant l'application et munie de distracteurs plausibles. Elle m\u00e9rite approbation.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.96,
+          "_token_usage": {
+            "prompt_tokens": 2423,
+            "completion_tokens": 2273,
+            "total_tokens": 4696
+          }
+        },
+        "timestamp": "2026-01-08T06:43:12.197845"
+      }
+    },
+    {
+      "question_id": "q_0022",
+      "question": "Un investisseur augmente la duration modifi\u00e9e de son portefeuille de 8,4 \u00e0 12 en vendant des obligations de courte duration pour acheter des obligations de longue duration parce qu'il anticipe une baisse des taux. Quel est le principal risque associ\u00e9 \u00e0 cette modification ?",
+      "options": {
+        "A": "Si les taux d\u2019int\u00e9r\u00eat augmentent au lieu de baisser, la valeur du portefeuille diminuera davantage (pertes accrues) en raison de la sensibilit\u00e9 accrue aux taux.",
+        "B": "L'augmentation de la duration accro\u00eet le risque de liquidit\u00e9, car les obligations \u00e0 longue \u00e9ch\u00e9ance seraient moins n\u00e9goci\u00e9es et plus difficiles \u00e0 vendre rapidement sans perte.",
+        "C": "Augmenter la duration accro\u00eet le risque de r\u00e9investissement, car le portefeuille d\u00e9pendra davantage de flux futurs \u00e0 r\u00e9investir \u00e0 des taux incertains plut\u00f4t que de coupons actuels.",
+        "D": "L'allongement de la duration augmente le risque de cr\u00e9dit, car les obligations \u00e0 plus longue \u00e9ch\u00e9ance peuvent \u00eatre plus expos\u00e9es \u00e0 la d\u00e9t\u00e9rioration de la solvabilit\u00e9 des \u00e9metteurs."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Duration modifi\u00e9e \u2014 sensibilit\u00e9 aux taux d\u2019int\u00e9r\u00eat et risque de taux",
+      "difficulty_notes": "Demande de reconna\u00eetre le compromis rendement/risque li\u00e9 \u00e0 la duration; certains candidats confondent avec la convexit\u00e9 ou croient \u00e0 tort qu\u2019un rendement esp\u00e9r\u00e9 annule le risque.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion courante: certains pensent que d\u00e9placer l'exposition vers le long terme augmente le besoin de r\u00e9investir des flux futurs."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Raisonnement plausible: on associe souvent \u00e9ch\u00e9ance longue et exposition cr\u00e9dit accrue, d'o\u00f9 l'interpr\u00e9tation orient\u00e9e vers le risque de cr\u00e9dit."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Logique intuitive: les candidats peuvent supposer que les titres long terme sont moins liquides et pr\u00e9sentent donc un risque de revente."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:37:14.011880",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. En augmentant la duration modifi\u00e9e, le portefeuille devient plus sensible aux variations des taux; si les taux augmentent au lieu de baisser, la valeur des obligations chutera davantage, entra\u00eenant des pertes accrues. C'est pr\u00e9cis\u00e9ment le risque de taux que mesure la duration modifi\u00e9e \u2014 une duration plus \u00e9lev\u00e9e signifie plus de sensibilit\u00e9 du prix aux mouvements de taux. Pourquoi C est incorrecte: Augmenter la duration r\u00e9duit g\u00e9n\u00e9ralement le risque de r\u00e9investissement (les flux sont plus lointains), donc ce n'est pas le principal risque ici. Pourquoi D est incorrecte: La duration refl\u00e8te la sensibilit\u00e9 aux taux, pas directement la solvabilit\u00e9 des \u00e9metteurs, donc l'augmentation de la duration n'implique pas automatiquement un risque de cr\u00e9dit sup\u00e9rieur. Pourquoi B est incorrecte: La liquidit\u00e9 d\u00e9pend du march\u00e9 et de l'\u00e9mission sp\u00e9cifique mais n'est pas la cons\u00e9quence m\u00e9canique d'une duration plus longue; le risque dominant reste la sensibilit\u00e9 aux taux.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.343833",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur un concept fondamental (duration modifi\u00e9e et risque de taux) et formul\u00e9e en bon fran\u00e7ais. Elle est r\u00e9aliste et adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire canadienne. D\u00e9tails par crit\u00e8re :\n\n- Alignement du contenu (1.0) : La question utilise la terminologie correcte (\"duration modifi\u00e9e\") et reste strictement dans le p\u00e9rim\u00e8tre attendu d'un chapitre sur le risque de taux. \n\n- Calibration de la difficult\u00e9 (0.8) : La question demande une application directe d'un concept cl\u00e9 ; elle n'est pas tr\u00e8s complexe mais convient comme QCM d'examen pour tester la compr\u00e9hension essentielle. Elle peut \u00eatre r\u00e9solue rapidement (\u224860s), ce qui est acceptable. \n\n- Ciblage des comp\u00e9tences cognitives (0.8) : Elle teste l'application et l'analyse conceptuelle (comprendre l'effet de l'augmentation de la duration). Pas de calcul, mais le raisonnement est requis. \n\n- Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et repr\u00e9sentent des erreurs typiques des candidats (confusion entre risques). Ils ne sont pas absurdes et leur longueur est coh\u00e9rente. \n\n- Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : Les chiffres fournis (8,4 \u2192 12) sont clairs et n'introduisent pas d'ambigu\u00eft\u00e9 inutile ; aucun calcul cach\u00e9 n'est requis. \n\n- R\u00e9alisme du sc\u00e9nario (1.0) : La strat\u00e9gie d\u00e9crite (vendre obligations courtes pour acheter longues en anticipation d'une baisse des taux) est r\u00e9aliste et professionnelle. \n\n- D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d'usage de mots absolus probl\u00e9matiques, pas de pattern \u00e9vident dans la formulation des r\u00e9ponses, longueurs \u00e9quilibr\u00e9es. \n\n- Qualit\u00e9 de l'explication (0.85) : L'explication identifie correctement la raison pour laquelle A est correcte et explique bri\u00e8vement pourquoi C, D et B sont incorrectes \u2014 suffisante pour l'apprentissage, mais pourrait \u00eatre enrichie (voir suggestions). \n\n- Clart\u00e9 (1.0) : Formulation claire et professionnelle ; aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel \u00bb. \n\nConclusion : la question satisfait les normes de qualit\u00e9 et peut \u00eatre approuv\u00e9e pour usage d'examen. L'explication peut \u00eatre l\u00e9g\u00e8rement \u00e9toff\u00e9e pour renforcer l'effet p\u00e9dagogique, mais ce n'est pas n\u00e9cessaire pour approbation.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.85,
+          "clarity": 1.0,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2404,
+            "completion_tokens": 1867,
+            "total_tokens": 4271
+          }
+        },
+        "timestamp": "2026-01-08T06:43:29.959335"
+      }
+    },
+    {
+      "question_id": "q_0023",
+      "question": "Un investisseur ach\u00e8te aujourd\u2019hui une obligation \u00e0 5 ans au prix de 101,70 $ (coupon 6 %) et pr\u00e9voit la vendre dans un an si la courbe de rendement conserve la m\u00eame forme et le m\u00eame niveau; le cours dans un an serait de 102,64 $. Quel est le rendement total annuel attendu de cette strat\u00e9gie (arrondi au centi\u00e8me) ?",
+      "options": {
+        "A": "5,90 %",
+        "B": "6,82 %",
+        "C": "5,85 %",
+        "D": "0,92 %"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Exploitation de la courbe de rendement (roll\u2011down) \u2014 calcul du rendement total",
+      "difficulty_notes": "N\u00e9cessite d\u2019inclure le coupon dans le calcul du rendement total et d\u2019appliquer correctement la formule; risque d\u2019erreur d\u2019arrondi.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Calculer seulement le rendement du coupon (6 $ / prix d'achat) en omettant la variation du cours."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Ne retenir que l'appr\u00e9ciation du prix (102,64\u2212101,70) / 101,70 et oublier le coupon encaiss\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Diviser (prix de revente + coupon \u2212 prix d\u2019achat) par le prix de revente au lieu du prix d\u2019achat, confondant la base du rendement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:37:14.010880",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Le rendement total annualis\u00e9 = coupon re\u00e7u (6 $ pour une valeur nominale de 100 $) + la plus\u2011value (102,64 \u2212 101,70 = 0,94 $) = 6,94 $. Divisant par le prix d'achat 101,70 $ donne 6,94 / 101,70 = 0,06821 soit 6,82 % arrondi; cela illustre le roll\u2011down o\u00f9 on combine coupon et appr\u00e9ciation du prix attendu sur une courbe inchang\u00e9e. Pourquoi A est incorrecte: 5,90 % correspond seulement au rendement du coupon (6/101,70) et ignore la plus\u2011value. Pourquoi D est incorrecte: 0,92 % correspond seulement \u00e0 la plus\u2011value relative (0,94/101,70) sans inclure le coupon.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.344833",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue pour tester la compr\u00e9hension et l'application du rendement total d'une strat\u00e9gie de d\u00e9tention d'obligation (coupon + plus\u2011value attendue) dans un sc\u00e9nario de roll\u2011down. Le calcul demand\u00e9 est r\u00e9aliste et r\u00e9alisable en temps d'examen. Les distracteurs sont pertinents et refl\u00e8tent des erreurs typiques (ne prendre en compte que le coupon, ne prendre en compte que la plus\u2011value, ou calculer le coupon sur un mauvais d\u00e9nominateur). L'explication fournie justifie correctement la bonne r\u00e9ponse et explique au moins deux des distracteurs, ce qui est p\u00e9dagogique.\n\nCommentaires d\u00e9taill\u00e9s par crit\u00e8re :\n- Alignement contenu : La terminologie (coupon, plus\u2011value, prix, roll\u2011down implicite) est appropri\u00e9e pour un cours de titres \u00e0 revenu fixe. Note \u00e9lev\u00e9e car la question est en ligne avec le programme attendu.\n- Calibration de la difficult\u00e9 : Exercice de multi\u2011\u00e9tapes simple (addition coupon + gain en capital, division par prix d'achat) ; n\u00e9cessite un raisonnement mais reste r\u00e9aliste pour un QCM d'examen (\u224860 s).\n- Comp\u00e9tences cognitives : Teste l'application num\u00e9rique et le raisonnement, pas un simple rep\u00e9rage de mot\u2011cl\u00e9. Bonne exigence cognitive pour un examen r\u00e9glementaire.\n- Qualit\u00e9 des distracteurs : Excellente \u2014 chaque distracteur correspond \u00e0 une erreur de raisonnement plausible et calculable, ce qui force l'\u00e9limination.\n- Pr\u00e9cision num\u00e9rique : Les chiffres fournis permettent le calcul sans ambigu\u00eft\u00e9 majeure ; l'arrondi demand\u00e9 est indiqu\u00e9. Petite remarque sur l'hypoth\u00e8se implicite de valeur nominale = 100 et de fr\u00e9quence de coupon (voir suggestions ci\u2011dessous).\n- R\u00e9alisme : Sc\u00e9nario professionnel et courant (investisseur vend apr\u00e8s 1 an en supposant que la courbe reste inchang\u00e9e) \u2014 bon contexte pour le test.\n- Anti\u2011patterns : Pas d'indices \u00e9vidents (longueur des options similaire, pas d'absolus, pas de formulation redondante).\n- Qualit\u00e9 de l'explication : Clair et p\u00e9dagogique ; explique la m\u00e9thode et pourquoi certains distracteurs sont incorrects.\n- Clart\u00e9 : Formulation en fran\u00e7ais correcte. L'unique l\u00e9g\u00e8re source d'ambigu\u00eft\u00e9 est l'hypoth\u00e8se implicite sur le paiement du coupon (annuel) et la valeur nominale, mais cela n'emp\u00eache pas la r\u00e9solution.\n\nConclusion : La question respecte les normes de qualit\u00e9 et peut \u00eatre approuv\u00e9e pour inclusion dans un examen de finance r\u00e9glementaire apr\u00e8s application \u00e9ventuellement de petites clarifications (voir suggestions).",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 1.0,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2145,
+            "completion_tokens": 2105,
+            "total_tokens": 4250
+          }
+        },
+        "timestamp": "2026-01-08T06:43:43.133097"
+      }
+    },
+    {
+      "question_id": "q_0024",
+      "question": "Deux portefeuilles ont la m\u00eame duration modifi\u00e9e (4,27) : le portefeuille 'bullet' a une convexit\u00e9 de 21,77 et le portefeuille 'barbell' une convexit\u00e9 de 31,51. Pour un d\u00e9placement parall\u00e8le important des taux, lequel des deux portefeuilles devrait en th\u00e9orie mieux performer et pourquoi ?",
+      "options": {
+        "A": "Le portefeuille bullet, car sa concentration en \u00e9ch\u00e9ances moyennes r\u00e9duit l\u2019exposition aux mouvements extr\u00eames des taux, limitant th\u00e9oriquement la sensibilit\u00e9 non lin\u00e9aire.",
+        "B": "Le portefeuille bullet, car en pratique la concentration autour de la duration moyenne capte la dur\u00e9e effective et une prime de rendement suppos\u00e9e compenser la convexit\u00e9 sup\u00e9rieure.",
+        "C": "Le portefeuille barbell, car sa convexit\u00e9 plus \u00e9lev\u00e9e entra\u00eene une plus grande appr\u00e9ciation pour une baisse des taux et une moindre d\u00e9pr\u00e9ciation pour une hausse des taux.",
+        "D": "Les deux devraient avoir des performances proches, la m\u00eame duration modifi\u00e9e dictant la sensibilit\u00e9 principale, la convexit\u00e9 n'\u00e9tant pertinente que pour tr\u00e8s faibles variations de taux."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Convexit\u00e9 \u2014 impact sur la variation de prix pour des changements non lin\u00e9aires des taux d\u2019int\u00e9r\u00eat",
+      "difficulty_notes": "N\u00e9cessite de distinguer dur\u00e9e (sensibilit\u00e9 lin\u00e9aire) et convexit\u00e9 (effet non lin\u00e9aire); certains candidats pensent \u00e0 tort que m\u00eame dur\u00e9e implique m\u00eame performance pour tous les sc\u00e9narios.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Semble logique car la concentration autour de la duration moyenne est souvent per\u00e7ue comme r\u00e9duisant le risque de taux, d'o\u00f9 l'apparente sup\u00e9riorit\u00e9 du bullet."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Un candidat peut estimer qu'une prime de rendement ou l'alignement sur la duration compense la moindre convexit\u00e9, m\u00e9langeant rendement attendu et profil de convexit\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Appara\u00eet plausible car beaucoup associent d'abord la duration \u00e0 la sensibilit\u00e9 et per\u00e7oivent la convexit\u00e9 comme secondaire, surtout pour variations jug\u00e9es \u00abpetites\u00bb."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:37:14.011880",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Les deux portefeuilles ont la m\u00eame duration modifi\u00e9e (m\u00eame sensibilit\u00e9 lin\u00e9aire), mais la convexit\u00e9 capture l'effet non lin\u00e9aire de second ordre\u2009: un portefeuille avec convexit\u00e9 plus \u00e9lev\u00e9e (barbell) b\u00e9n\u00e9ficiera d'une plus grande appr\u00e9ciation pour une baisse des taux et d'une moindre d\u00e9pr\u00e9ciation pour une hausse des taux lors de d\u00e9placements parall\u00e8les importants. Ainsi, pour de grands mouvements de taux, le barbell devrait th\u00e9oriquement mieux performer gr\u00e2ce \u00e0 sa convexit\u00e9 sup\u00e9rieure qui amplifie les gains et att\u00e9nue les pertes par rapport au seul effet de la duration. Pourquoi A est incorrecte: la concentration autour d'\u00e9ch\u00e9ances moyennes n'emp\u00eache pas la moins bonne performance du bullet quand sa convexit\u00e9 est plus faible pour de grands mouvements de taux. Pourquoi B est incorrecte: invoquer une prime de rendement compensatoire est sp\u00e9culatif et ne compense pas m\u00e9caniquement la moindre convexit\u00e9 en cas de forts d\u00e9placements de taux. Pourquoi D est incorrecte: la convexit\u00e9 est pertinente au-del\u00e0 des variations infinit\u00e9simales et joue un r\u00f4le significatif pour des changements de taux importants, donc les performances peuvent diverger malgr\u00e9 la m\u00eame duration.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.345833",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Question de bonne qualit\u00e9, claire, pertinente pour un examen de finance (dur\u00e9e vs convexit\u00e9). Elle utilise la terminologie correcte (duration modifi\u00e9e, convexit\u00e9), ne fait pas r\u00e9f\u00e9rence \u00e0 un texte source et la bonne r\u00e9ponse (C) est bien justifi\u00e9e. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu (1.0) : La question porte directement sur des notions centrales de gestion obligataire (duration et convexit\u00e9) et emploie la terminologie attendue. Elle est en fran\u00e7ais correct.\n\n2) Calibration de la difficult\u00e9 (0.9) : Niveau adapt\u00e9 \u00e0 un examen professionnel : il exige une compr\u00e9hension conceptuelle (effet non lin\u00e9aire de la convexit\u00e9) plut\u00f4t qu'un simple rep\u00e9rage de mot-cl\u00e9. La dur\u00e9e estim\u00e9e pour r\u00e9pondre est raisonnable (~60 s). Un petit retrait car la comparaison est directe et ne n\u00e9cessite pas de calculs interm\u00e9diaires approfondis.\n\n3) Ciblage des comp\u00e9tences cognitives (1.0) : Teste l'application et l'\u00e9valuation de concepts financiers (analyse comparative) et emp\u00eache le choix par simple lecture superficielle.\n\n4) Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs communes (surestimer l'effet de la concentration d'\u00e9ch\u00e9ances, invoquer une prime non justifi\u00e9e, minimiser le r\u00f4le de la convexit\u00e9). Ils ne sont pas absurdes. L\u00e9g\u00e8re faiblesse : l'option B est un peu sp\u00e9culative et pourrait \u00eatre reformul\u00e9e pour \u00eatre plus cr\u00e9dible comme erreur courante.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : Les valeurs n\u00e9cessaires sont fournies et la question n'exige pas d'hypoth\u00e8ses cach\u00e9es. Les unit\u00e9s implicites (duration modifi\u00e9e; convexit\u00e9 en termes comparatifs) sont suffisantes pour ce type de question.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario conceptuel r\u00e9aliste pour la pratique de gestion de portefeuille obligataire. Pas d'\u00e9l\u00e9ments irr\u00e9alistes.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Aucun anti-mod\u00e8le apparent (pas de \u00ab toujours/jamais \u00bb, pas de formulation trompeuse entre options). Les options varient l\u00e9g\u00e8rement en longueur mais pas au point de trahir la bonne r\u00e9ponse.\n\n8) Qualit\u00e9 de l'explication (1.0) : L'explication fournie est claire, p\u00e9dagogique et pr\u00e9cise pourquoi C est correcte et pourquoi les autres sont incorrectes. Elle \u00e9vite l'appel \u00e0 l'autorit\u00e9 et donne un raisonnement m\u00e9canique (effet de second ordre de la convexit\u00e9).\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : Formulation professionnelle, compr\u00e9hensible et sans ambigu\u00eft\u00e9.\n\nConclusion : La question est approuv\u00e9e. Elle est adapt\u00e9e \u00e0 la pr\u00e9paration d'examens de finance r\u00e9glementaire canadienne et respecte les crit\u00e8res demand\u00e9s.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 1.0,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.97,
+          "_token_usage": {
+            "prompt_tokens": 2436,
+            "completion_tokens": 1622,
+            "total_tokens": 4058
+          }
+        },
+        "timestamp": "2026-01-08T06:43:36.903128"
+      }
+    },
+    {
+      "question_id": "q_0027",
+      "question": "Un conseiller anticipe une politique mon\u00e9taire expansionniste et une croissance \u00e9conomique plus forte que pr\u00e9vu. Quelle position active serait coh\u00e9rente pour profiter d\u2019un r\u00e9tr\u00e9cissement attendu des \u00e9carts de cr\u00e9dit entre obligations de soci\u00e9t\u00e9s et obligations du gouvernement du Canada \u00e0 court terme ?",
+      "options": {
+        "A": "Se d\u00e9partir d\u2019obligations du gouvernement du Canada \u00e0 deux ans et acheter des obligations de soci\u00e9t\u00e9s \u00e0 dix ans.",
+        "B": "Augmenter la pond\u00e9ration d\u2019obligations de soci\u00e9t\u00e9s \u00e0 deux ans tout en conservant l\u2019exposition aux obligations gouvernementales \u00e0 deux ans.",
+        "C": "Se d\u00e9partir d\u2019obligations provinciales \u00e0 deux ans et acheter des obligations de soci\u00e9t\u00e9s \u00e0 deux ans.",
+        "D": "Se d\u00e9partir d\u2019obligations du gouvernement du Canada \u00e0 deux ans et acheter des obligations de soci\u00e9t\u00e9s \u00e0 deux ans."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Arbitrage d\u2019\u00e9carts intermarch\u00e9 : exploiter l\u2019anticipation d\u2019un r\u00e9tr\u00e9cissement des \u00e9carts de cr\u00e9dit en ajustant la r\u00e9partition secteur/qualit\u00e9",
+      "difficulty_notes": "Demande d\u2019int\u00e9grer l\u2019analyse macro (politique mon\u00e9taire) \u00e0 la strat\u00e9gie sectorielle et de consid\u00e9rer simultan\u00e9ment la dur\u00e9e relative et le risque de cr\u00e9dit.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Le candidat peut confondre l\u2019effet sur les \u00e9carts entre obligations provinciales et f\u00e9d\u00e9rales, pensant que c\u00e9der provinciales lib\u00e8re du risque similaire aux f\u00e9d\u00e9rales."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "L\u2019id\u00e9e d\u2019augmenter le rendement en achetant corporate \u00e0 plus longue \u00e9ch\u00e9ance semble logique, mais m\u00e9lange terme et cr\u00e9dit pour capter un resserrement \u00e0 court terme."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut penser qu\u2019accro\u00eetre simplement la part corporative suffit, sans r\u00e9duire l\u2019exposition gouvernementale n\u00e9cessaire pour modifier effectivement les \u00e9carts."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:38:52.074159",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Vendre des obligations du gouvernement du Canada \u00e0 deux ans et acheter des obligations de soci\u00e9t\u00e9s \u00e0 deux ans permet d\u2019exposer le portefeuille au risque de cr\u00e9dit des entreprises tout en conservant la m\u00eame \u00e9ch\u00e9ance, ce qui capte directement un r\u00e9tr\u00e9cissement attendu des \u00e9carts de cr\u00e9dit \u00e0 court terme. C\u2019est un arbitrage intermarch\u00e9 classique : on ajuste la r\u00e9partition secteur/qualit\u00e9 \u00e0 m\u00eame maturit\u00e9 pour isoler l\u2019effet de la compression des spreads plut\u00f4t que d\u2019introduire du risque de dur\u00e9e. Pourquoi C est incorrecte: Se d\u00e9partir d\u2019obligations provinciales ne cible pas l\u2019arbitrage gouvernement\u2011vs\u2011soci\u00e9t\u00e9s attendu et change la r\u00e9f\u00e9rence de spread. Pourquoi A est incorrecte: Passer de 2 ans \u00e0 10 ans introduit du risque de duration et m\u00e9lange effets de taux et de cr\u00e9dit, donc n\u2019isole pas l\u2019arbitrage de spreads \u00e0 court terme. Pourquoi B est incorrecte: Ajouter des soci\u00e9t\u00e9s tout en conservant la m\u00eame exposition gouvernementale dilue l\u2019effet d\u2019arbitrage puisqu\u2019on ne r\u00e9duit pas l\u2019exposition gouvernementale \u00e0 remplacer.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.346833",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue pour un examen de finance r\u00e9glementaire canadienne. Elle \u00e9value correctement la capacit\u00e9 du candidat \u00e0 distinguer l\u2019effet de compression des \u00e9carts de cr\u00e9dit (spread) d\u2019un effet de duration/taux d\u2019int\u00e9r\u00eat, et la r\u00e9ponse correcte (D) est la plus logique et p\u00e9dagogique. D\u00e9tails par crit\u00e8re :\n\n1) content_alignment (0.9) : La question utilise la terminologie appropri\u00e9e (spreads de cr\u00e9dit, obligations du gouvernement du Canada, obligations de soci\u00e9t\u00e9, \u00e9ch\u00e9ance) et rel\u00e8ve clairement du programme de gestion obligataire/risque de cr\u00e9dit. Elle n'indique pas explicitement un chapitre mais reste parfaitement align\u00e9e avec le contenu attendu.\n\n2) difficulty_calibration (0.9) : Niveau adapt\u00e9 \u00e0 un examen professionnel \u2014 demande du raisonnement en plusieurs \u00e9tapes (isoler effet spread vs duration) et ne se r\u00e9sout pas par un seul mot\u2011cl\u00e9. Temps de r\u00e9ponse raisonnable (~60\u201390 s).\n\n3) cognitive_skill (0.9) : Teste application et analyse (conna\u00eetre l\u2019arbitrage intermarch\u00e9 et cons\u00e9quences sur le profil risque/rendement). N\u00e9cessite \u00e9limination logique des distracteurs.\n\n4) distractor_quality (0.9) : Les distracteurs sont plausibles et repr\u00e9sentent erreurs courantes (introduire risque de duration, diluer l\u2019arbitrage, confondre types d\u2019\u00e9metteurs). Aucun distracteur n\u2019est manifestement absurde ou grammaticalement invalide.\n\n5) numerical_accuracy (1.0) : Aucun nombre requis ; il n\u2019y a pas d\u2019hypoth\u00e8ses num\u00e9riques manquantes ou d\u2019unit\u00e9s ambigu\u00ebs. L\u2019absence de valeurs num\u00e9riques est acceptable pour ce type de question conceptuelle.\n\n6) scenario_realism (1.0) : Sc\u00e9nario professionnel et r\u00e9aliste \u2014 anticiper une politique mon\u00e9taire expansionniste et une croissance plus forte est une situation plausible. L\u2019horizon \u00ab court terme \u00bb et l\u2019utilisation d\u2019\u00e9ch\u00e9ances de 2 ans sont coh\u00e9rentes.\n\n7) anti_pattern_detection (0.95) : Pas d\u2019anti\u2011mod\u00e8le notable (les r\u00e9ponses diff\u00e8rent substantiellement, pas d\u2019absolus maladroits, longueur des options comparable). L\u00e9g\u00e8re attention : B pourrait \u00eatre interpr\u00e9t\u00e9e de deux fa\u00e7ons selon la lecture (\u00ab augmenter la pond\u00e9ration des soci\u00e9t\u00e9s \u00bb sans pr\u00e9ciser l\u2019origine des fonds), mais ce n\u2019est pas \u00e9liminatoire.\n\n8) explanation_quality (0.95) : L\u2019explication fournie est claire et p\u00e9dagogique : elle justifie pourquoi D isole l\u2019effet de compression des spreads en conservant la m\u00eame \u00e9ch\u00e9ance et explique pourquoi A et B sont probl\u00e9matiques. La justification pour C est correcte mais pourrait \u00eatre l\u00e9g\u00e8rement \u00e9toff\u00e9e (pourquoi les provinciales ne repr\u00e9sentent pas la r\u00e9f\u00e9rence gouvernementale souhait\u00e9e).\n\n9) clarity (0.95) : Formulation en fran\u00e7ais correct, question compr\u00e9hensible et concise. Remarque mineure : dans le texte fourni il y a des s\u00e9quences d\u2019\u00e9chappement d\u2019Unicode (ex. \"\u0000\") \u2014 cela semble \u00eatre un artefact d\u2019encodage, pas une erreur de contenu, et devrait \u00eatre nettoy\u00e9 avant publication.\n\nConclusion : La question satisfait les exigences p\u00e9dagogiques et de qualit\u00e9 pour un examen de finance r\u00e9glementaire. Elle peut \u00eatre approuv\u00e9e avec de petites am\u00e9liorations \u00e9ditoriales.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2363,
+            "completion_tokens": 2466,
+            "total_tokens": 4829
+          }
+        },
+        "timestamp": "2026-01-08T06:44:03.079526"
+      }
+    },
+    {
+      "question_id": "q_0028",
+      "question": "Un client d\u00e9tient principalement des obligations de soci\u00e9t\u00e9s \u00e0 \u00e9ch\u00e9ance courte et vous indique qu'il anticipe un ralentissement \u00e9conomique et un recul de la croissance au cours des 12 prochains mois. Quelle r\u00e9allocation obligataire conviendrait le mieux pour r\u00e9duire le risque de baisse li\u00e9 aux \u00e9carts de cr\u00e9dit ?",
+      "options": {
+        "A": "R\u00e9duire la duration en rempla\u00e7ant par des obligations de soci\u00e9t\u00e9s de meilleure qualit\u00e9 et \u00e0 \u00e9ch\u00e9ance plus courte pour limiter la volatilit\u00e9",
+        "B": "Vendre des obligations de soci\u00e9t\u00e9s et accro\u00eetre la part d\u2019obligations provinciales, pensant qu\u2019elles offrent la m\u00eame s\u00e9curit\u00e9 que les titres f\u00e9d\u00e9raux",
+        "C": "Vendre des obligations de soci\u00e9t\u00e9s et accro\u00eetre la part d\u2019obligations du gouvernement du Canada (r\u00e9duire l\u2019exposition au cr\u00e9dit).",
+        "D": "Vendre des obligations de soci\u00e9t\u00e9s et augmenter la position en liquidit\u00e9s \u00e0 tr\u00e8s court terme pour \u00e9viter les risques li\u00e9s aux \u00e9carts de cr\u00e9dit"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Arbitrage d\u2019\u00e9carts intermarch\u00e9 et comportement des \u00e9carts de cr\u00e9dit selon le cycle \u00e9conomique",
+      "difficulty_notes": "N\u00e9cessite de juger l\u2019impact des \u00e9carts de cr\u00e9dit sur les prix plut\u00f4t que de se focaliser uniquement sur le rendement nominal; compromis entre rendement et risque de cr\u00e9dit/dur\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la s\u00e9curit\u00e9 f\u00e9d\u00e9rale et provinciale; un candidat peut croire que les provinciales \u00e9liminent le risque de cr\u00e9dit comme les obligations f\u00e9d\u00e9rales."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "R\u00e9duire l\u2019exposition via des liquidit\u00e9s para\u00eet prudent; un candidat peut voir cela comme une solution simple, oubliant le risque de r\u00e9investissement et l\u2019inflation."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Raccourcir la duration et am\u00e9liorer la qualit\u00e9 semble r\u00e9duire le risque; un candidat peut supposer \u00e0 tort que cela neutralise totalement le risque d\u2019\u00e9largissement des \u00e9carts."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:40:37.958547",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. En p\u00e9riode de ralentissement, les \u00e9carts de cr\u00e9dit sur les obligations de soci\u00e9t\u00e9s tendent \u00e0 s'\u00e9largir en raison d'une hausse du risque de d\u00e9faut et d'une aversion au risque, ce qui g\u00e9n\u00e8re des pertes en capital pour les d\u00e9tenteurs d'obligations d'entreprise. Remplacer ces titres par des obligations du gouvernement du Canada r\u00e9duit directement l'exposition aux spreads de cr\u00e9dit, prot\u00e9geant le portefeuille contre l'\u00e9largissement des \u00e9carts (concept d'arbitrage d'\u00e9carts intermarch\u00e9). Pourquoi B est incorrecte: les obligations provinciales ont g\u00e9n\u00e9ralement plus de risque de cr\u00e9dit et des spreads plus larges que les titres f\u00e9d\u00e9raux, elles n'\u00e9liminent donc pas le risque d'\u00e9cart. Pourquoi D est incorrecte: la liquidit\u00e9 \u00e0 tr\u00e8s court terme \u00e9limine le risque d'\u00e9cart mais r\u00e9duit fortement le rendement, ce qui peut \u00eatre excessif pour un portefeuille obligataire. Pourquoi A est incorrecte: remplacer par des obligations de soci\u00e9t\u00e9s de meilleure qualit\u00e9 et plus courtes r\u00e9duit la duration mais conserve une exposition au risque de cr\u00e9dit, donc n'emp\u00eache pas l'impact d'un \u00e9largissement des spreads.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.347833",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : la question est bien formul\u00e9e, pertinente pour un examen de finance obligataire (risque de spread de cr\u00e9dit) et utilise une terminologie appropri\u00e9e en fran\u00e7ais. La bonne r\u00e9ponse (C) est logique et l'explication fournie est claire et p\u00e9dagogique. D\u00e9tail par crit\u00e8re :\n\n1) content_alignment (1.0) : Sujet explicitement li\u00e9 \u00e0 la gestion obligataire et au risque de cr\u00e9dit \u2014 alignement excellent avec le programme attendu. Le libell\u00e9 est en fran\u00e7ais correct (les caract\u00e8res Unicode affich\u00e9s proviennent du format du prompt, pas d'une erreur de contenu).\n\n2) difficulty_calibration (0.9) : Niveau adapt\u00e9 \u00e0 un examen r\u00e9glementaire \u2014 il exige interpr\u00e9tation et \u00e9limination des options, mais n'est pas excessivement complexe. Chronom\u00e9trage raisonnable (~60\u201390 s).\n\n3) cognitive_skill (0.9) : Teste l'application et l'analyse (comprendre l'impact d'un ralentissement sur les spreads et les allocations d\u00e9fensives). La r\u00e9ponse ne se devine pas sans raisonnement.\n\n4) distractor_quality (0.9) : Les distracteurs sont plausibles et fond\u00e9s sur des erreurs courantes (confusion entre qualit\u00e9 f\u00e9d\u00e9rale/provinciale, croyance qu'une dur\u00e9e plus courte suffit, choix de liquidit\u00e9). Aucun distracteur n'est absurde; ils favorisent une d\u00e9marche d'\u00e9limination.\n\n5) numerical_accuracy (1.0) : Pas de donn\u00e9es num\u00e9riques n\u00e9cessaires \u2014 ceci est appropri\u00e9 pour une question conceptuelle. Aucune hypoth\u00e8se num\u00e9rique cach\u00e9e.\n\n6) scenario_realism (1.0) : Sc\u00e9nario client r\u00e9aliste (portefeuille principalement en obligations de soci\u00e9t\u00e9s, horizon 12 mois, anticipation d'un ralentissement). Conditions r\u00e9alistes pour une d\u00e9cision de r\u00e9allocation.\n\n7) anti_pattern_detection (0.95) : Pas d'anti-mod\u00e8les majeurs (pas de termes absolus mal employ\u00e9s, longueur des options comparable, formulation distincte). L\u00e9g\u00e8re diff\u00e9rence de longueur sur B mais justifi\u00e9e contextuellement.\n\n8) explanation_quality (0.9) : L'explication identifie correctement pourquoi C est la meilleure option et explique pourquoi les autres sont inf\u00e9rieures \u2014 utile p\u00e9dagogiquement. On pourrait toutefois simplifier ou clarifier un terme technique mineur (\"arbitrage d'\u00e9carts intermarch\u00e9\").\n\n9) clarity (0.95) : Formulation claire et professionnelle. Une petite remarque technique : dans la version finale destin\u00e9e aux candidats, s'assurer que les accents/encodages s'affichent correctement.\n\nConclusion : Question solide et approvable pour un examen de finance r\u00e9glementaire canadienne.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2444,
+            "completion_tokens": 2289,
+            "total_tokens": 4733
+          }
+        },
+        "timestamp": "2026-01-08T06:44:12.789056"
+      }
+    },
+    {
+      "question_id": "q_0030",
+      "question": "Un conseiller doit reproduire un indice obligataire tr\u00e8s diversifi\u00e9 compos\u00e9 de titres peu liquides et veut minimiser l\u2019erreur de suivi : quelle m\u00e9thode d\u2019indexation convient le mieux ?",
+      "options": {
+        "A": "L\u2019\u00e9chantillonnage stratifi\u00e9 en s\u00e9lectionnant des titres repr\u00e9sentatifs par \u00e9metteur et \u00e9ch\u00e9ance.",
+        "B": "La m\u00e9thode de l\u2019optimisation (programmation math\u00e9matique pour minimiser l\u2019erreur de suivi).",
+        "C": "La gestion par tilting en surpond\u00e9rant segments liquides et titres repr\u00e9sentatifs pour limiter transactions.",
+        "D": "La r\u00e9plication synth\u00e9tique par swaps de rendement pour reproduire l\u2019indice tout en r\u00e9duisant le turnover."
+      },
+      "correct_answer": "B",
+      "concept_tested": "M\u00e9thode de l\u2019optimisation pour l\u2019indexation obligataire et r\u00e9duction de l\u2019erreur de suivi",
+      "difficulty_notes": "Exige de peser la complexit\u00e9 op\u00e9rationnelle et les co\u00fbts suppl\u00e9mentaires de l\u2019optimisation contre la r\u00e9duction potentielle de l\u2019erreur de suivi.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "M\u00e9thode r\u00e9elle de r\u00e9duction de co\u00fbt et de repr\u00e9sentativit\u00e9; un candidat peut la juger suffisante pour reproduire l\u2019indice."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La r\u00e9plication synth\u00e9tique r\u00e9duit le turnover et semble diminuer l\u2019erreur de suivi, mais n\u00e9glige contraintes de contrepartie et liquidit\u00e9 des obligations."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Surpond\u00e9rer la liquidit\u00e9 para\u00eet diminuer les transactions et l\u2019\u00e9cart, mais c\u2019est une solution partielle qui n\u2019optimise pas l\u2019erreur de suivi globale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:40:37.958547",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. L'optimisation utilise la programmation math\u00e9matique pour d\u00e9terminer des pond\u00e9rations qui minimisent directement l'erreur de suivi tout en int\u00e9grant contraintes de liquidit\u00e9, de poids et de co\u00fbts de transaction, ce qui est essentiel quand l'indice est tr\u00e8s diversifi\u00e9 et contient des titres peu liquides. La r\u00e9plication compl\u00e8te \u00e9tant impraticable dans ce cas, l'optimisation fournit une solution formelle et mesurable pour r\u00e9duire le tracking error. Le concept test\u00e9 est l'emploi d'algorithmes d'optimisation pour minimiser l'erreur de suivi dans des univers obligataires larges et illiquides.\n\nPourquoi A est incorrecte: L'\u00e9chantillonnage stratifi\u00e9 choisit des titres repr\u00e9sentatifs mais n'offre pas une minimisation formelle de l'erreur de suivi ni l'int\u00e9gration optimale des contraintes et co\u00fbts. \nPourquoi D est incorrecte: La r\u00e9plication synth\u00e9tique par swaps r\u00e9duit certains probl\u00e8mes de liquidit\u00e9 mais ajoute un risque de contrepartie et ne garantit pas la minimisation du tracking error pour un indice tr\u00e8s diversifi\u00e9. \nPourquoi C est incorrecte: Le tilting repose sur des ajustements heuristiques (sur/sous-pond\u00e9rations) plut\u00f4t que sur une optimisation math\u00e9matique visant explicitement \u00e0 minimiser l'erreur de suivi.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:40:58.348833",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle utilise une terminologie correcte (erreur de suivi, r\u00e9plication synth\u00e9tique, optimisation, \u00e9chantillonnage stratifi\u00e9, tilting) et pr\u00e9sente un sc\u00e9nario r\u00e9aliste (indice obligataire tr\u00e8s diversifi\u00e9 comportant des titres peu liquides). Le niveau de difficult\u00e9 est ad\u00e9quat : il exige que le candidat applique son raisonnement sur les m\u00e9thodes d'indexation et leurs compromis (liquidit\u00e9, co\u00fbt, tracking error). Les distracteurs sont plausibles et repr\u00e9sentent des r\u00e9ponses cr\u00e9dibles dans d'autres contextes, ce qui force un raisonnement d'\u00e9limination utile. L'explication fournie est claire et p\u00e9dagogique : elle indique pourquoi l'optimisation est pr\u00e9f\u00e9rable et mentionne bien les contraintes (liquidit\u00e9, co\u00fbts de transaction) ; elle explique aussi bri\u00e8vement pourquoi les autres options sont moins bonnes. Aucun \u00e9l\u00e9ment du contenu ne viole l'interdiction de renvoyer au \u00ab texte source \u00bb. Points mineurs \u00e0 noter :\n\n- Forme/pari\u00e9t\u00e9 des options : les formulations sont globalement correctes, mais on peut am\u00e9liorer la parall\u00e9lisme stylistique (par ex. uniformiser la structure grammaticale des options).\n- Terminologie : le terme anglais \u00ab tilting \u00bb appara\u00eet ; il est toutefois compr\u00e9hensible en contexte, mais on peut le franciser (ex. \u00ab gestion par sur/sous-pond\u00e9ration (tilting) \u00bb) pour plus de clart\u00e9.\n- L'explication pourrait \u00eatre l\u00e9g\u00e8rement \u00e9toff\u00e9e en pr\u00e9cisant que l'optimisation peut int\u00e9grer explicitement les co\u00fbts de transaction et les contraintes r\u00e9glementaires/limites de concentration, et en donnant un exemple concret de trade-off (r\u00e9duction de tracking error vs augmentation des co\u00fbts).",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2334,
+            "completion_tokens": 1876,
+            "total_tokens": 4210
+          }
+        },
+        "timestamp": "2026-01-08T06:44:20.057764"
+      }
+    }
+  ],
+  "total": 20,
+  "export_timestamp": "2026-01-08T06:46:10.072477"
+}

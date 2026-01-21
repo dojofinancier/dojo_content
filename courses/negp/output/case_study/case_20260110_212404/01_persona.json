@@ -1,0 +1,193 @@
+{
+  "case_id": "negp_cas_20260110_212437",
+  "generated_at": "2026-01-10T21:24:37.875600",
+  "model": "claude-sonnet-4-20250514",
+  "model_short": "Sonnet 4",
+  "theme": {
+    "name": "gestion_risques",
+    "description": "Assurance, gestion des risques, protection du patrimoine",
+    "chapters": [
+      20,
+      21,
+      22
+    ]
+  },
+  "client_type": "entrepreneur",
+  "persona": {
+    "persona": {
+      "primary_client": {
+        "first_name": "Marie-Claude",
+        "last_name": "Dubois",
+        "age": 52,
+        "occupation": "Propriétaire et PDG d'une entreprise de consultation en ingénierie",
+        "employer": "Dubois Ingénierie-Conseil Inc.",
+        "annual_income": 280000,
+        "employment_benefits": {
+          "pension_plan": null,
+          "stock_options": null,
+          "group_insurance": "Assurance collective de base pour elle et ses 12 employés"
+        }
+      },
+      "spouse": {
+        "first_name": "François",
+        "last_name": "Dubois",
+        "age": 54,
+        "occupation": "Directeur financier dans une PME manufacturière",
+        "annual_income": 95000
+      },
+      "children": [
+        {
+          "name": "Julien",
+          "age": 26,
+          "situation": "Ingénieur diplômé, travaille dans l'entreprise familiale depuis 2 ans"
+        },
+        {
+          "name": "Sarah",
+          "age": 23,
+          "situation": "Finit son MBA, intéressée par la gestion de l'entreprise familiale"
+        },
+        {
+          "name": "Thomas",
+          "age": 20,
+          "situation": "Étudiant en médecine, aucun intérêt pour l'entreprise"
+        }
+      ],
+      "marital_status": "Mariée",
+      "province": "Québec",
+      "residence": {
+        "type": "Maison unifamiliale",
+        "ownership": "Propriétaire",
+        "value": 650000,
+        "mortgage_balance": 180000
+      }
+    },
+    "financial_history": {
+      "wealth_origin": "A fondé son entreprise il y a 18 ans avec un associé qui a vendu ses parts en 2019. Croissance constante grâce aux contrats gouvernementaux et privés.",
+      "recent_events": [
+        "Rachat des parts de son associé pour 1,2M$ en 2019",
+        "Contrat majeur de 5 ans avec Hydro-Québec signé en 2022",
+        "Héritage de 400 000$ de sa mère décédée l'an dernier"
+      ],
+      "advisor_relationship": {
+        "duration_years": 8,
+        "context": "Rencontrée lors d'un séminaire sur la planification successorale pour entrepreneurs"
+      }
+    },
+    "objectives": {
+      "short_term": [
+        {
+          "description": "Optimiser la rémunération (salaire vs dividendes) pour minimiser l'impôt",
+          "target_amount": null,
+          "timeline": "Prochaine année fiscale"
+        },
+        {
+          "description": "Investir l'héritage de manière diversifiée",
+          "target_amount": 400000,
+          "timeline": "6-12 mois"
+        }
+      ],
+      "medium_term": [
+        {
+          "description": "Commencer le processus de transition de l'entreprise vers Julien et Sarah",
+          "target_amount": null,
+          "timeline": "5-7 ans"
+        },
+        {
+          "description": "Constituer un fonds d'études pour Thomas (médecine spécialisée)",
+          "target_amount": 150000,
+          "timeline": "5 ans"
+        }
+      ],
+      "long_term": [
+        {
+          "description": "Gel successoral de l'entreprise familiale",
+          "target_amount": null,
+          "timeline": "10 ans"
+        },
+        {
+          "description": "Assurer une retraite confortable avec 80% du revenu actuel",
+          "target_amount": 2500000,
+          "timeline": "13 ans (à 65 ans)"
+        }
+      ]
+    },
+    "concerns": [
+      {
+        "topic": "Volatilité du portefeuille",
+        "description": "Inquiète des fluctuations importantes du marché boursier après avoir vu son portefeuille perdre 15% en 2022. Se demande si elle devrait augmenter sa pondération en obligations.",
+        "related_chapters": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "topic": "Planification fiscale optimale",
+        "description": "Veut comprendre comment structurer ses revenus d'entreprise et ses investissements pour minimiser l'impôt, surtout avec l'héritage récent.",
+        "related_chapters": [
+          20,
+          21
+        ]
+      },
+      {
+        "topic": "Préparation de la relève",
+        "description": "Préoccupée par la façon de transférer équitablement l'entreprise à ses enfants tout en préservant sa valeur et en minimisant les impacts fiscaux.",
+        "related_chapters": [
+          20
+        ]
+      }
+    ],
+    "risk_profile": {
+      "risk_tolerance": "Modérément conservatrice avec une composante de croissance",
+      "risk_tolerance_score": 6,
+      "knowledge_level": "Intermédiaire - comprend les concepts de base mais veut approfondir",
+      "involvement_level": "Modérément impliquée - révise son portefeuille trimestriellement",
+      "emotional_reactions": "Tend à s'inquiéter lors de corrections majeures mais comprend l'importance de l'horizon à long terme"
+    },
+    "advisor_recommendations_context": [
+      {
+        "recommendation_topic": "Réallocation suite à l'héritage",
+        "context": "Analyser comment intégrer les 400 000$ dans sa stratégie globale en équilibrant croissance et protection du capital",
+        "related_chapters": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "recommendation_topic": "Stratégies obligataires",
+        "context": "Évaluer différentes stratégies d'obligations (échéance, duration, crédit) pour stabiliser le portefeuille tout en générant des revenus",
+        "related_chapters": [
+          21,
+          22
+        ]
+      },
+      {
+        "recommendation_topic": "Sélection d'actions pour la croissance",
+        "context": "Identifier des actions de qualité (valeur vs croissance) compatibles avec ses objectifs de transfert d'entreprise et de retraite",
+        "related_chapters": [
+          20
+        ]
+      }
+    ],
+    "narrative_hooks": [
+      "Héritage inattendu de 400 000$ à investir judicieusement",
+      "Deux enfants intéressés par la succession de l'entreprise familiale",
+      "Entreprise évaluée à environ 3,2M$ avec forte croissance récente",
+      "Mari proche de la retraite qui souhaite plus de sécurité dans les placements",
+      "Contrat majeur qui assure la stabilité des revenus pour les 3 prochaines années"
+    ]
+  },
+  "cost": {
+    "model": "claude-sonnet-4-20250514",
+    "input": "$0.0335",
+    "output": "$0.0274",
+    "embeddings": "$0.0000",
+    "total": "$0.0609"
+  },
+  "usage": {
+    "input_tokens": 11165,
+    "output_tokens": 1825,
+    "embedding_tokens": 0
+  }
+}

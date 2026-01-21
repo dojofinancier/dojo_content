@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Mme Tremblay souhaite établir une fiducie entre vifs au Québec pour le bénéfice de ses petits-enfants. Elle désire agir elle-même comme fiduciaire unique pour contrôler les investissements. Est-ce permis selon les règles applicables au Québec?",
+      "options": {
+        "A": "Oui, le constituant peut agir comme fiduciaire unique si la fiducie est révocable et qu'il conserve le droit de révoquer la fiducie en tout temps.",
+        "B": "Oui, le constituant peut être fiduciaire unique d'une fiducie entre vifs, contrairement à une fiducie testamentaire qui requiert un fiduciaire tiers.",
+        "C": "Non, au Québec, le constituant ou le bénéficiaire doit agir conjointement avec un fiduciaire qui n'est ni le constituant ni un bénéficiaire.",
+        "D": "Oui, mais seulement si les petits-enfants sont mineurs et que Mme Tremblay obtient une autorisation écrite de tous les parents des bénéficiaires."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Le Code civil du Québec impose qu'un fiduciaire indépendant (qui n'est ni le constituant ni un bénéficiaire) soit nommé conjointement lorsque le constituant ou un bénéficiaire souhaite agir comme fiduciaire. Mme Tremblay ne peut donc pas agir seule comme fiduciaire unique; elle doit nommer au moins un co-fiduciaire indépendant. Cette règle vise à protéger l'intégrité de la fiducie et à assurer une supervision objective de la gestion des biens.",
+      "concept_tested": "Règles particulières aux fiducies au Québec concernant la nomination des fiduciaires",
+      "difficulty_notes": "Cette règle est spécifique au Québec et diffère des règles de common law applicables dans les autres provinces canadiennes.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les règles sur la révocabilité des fiducies avec les règles sur la nomination des fiduciaires, pensant qu'une fiducie révocable permet plus de contrôle au constituant."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'une autorisation parentale ou le statut de mineur des bénéficiaires pourrait contourner l'exigence d'un fiduciaire indépendant au Québec."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que les règles diffèrent selon le type de fiducie (entre vifs vs testamentaire) alors que l'exigence d'un fiduciaire indépendant s'applique dans les deux cas au Québec."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:34:24.900021",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:34:46.220652",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs problèmes fondamentaux qui la rendent impropre à un examen de finance réglementaire canadienne:\n\n1. **Alignement avec le contenu (0.4):** La question porte sur le droit des fiducies du Québec selon le Code civil du Québec. Or, les examens de finance réglementaire canadienne (CSI, CIRO, ACVM) ne couvrent pas en détail les règles spécifiques des fiducies québécoises. Cette matière relève du droit civil provincial et non de la finance réglementaire fédérale. La question sort du cadre d'un examen de finance réglementaire.\n\n2. **Exactitude juridique douteuse (0.4):** L'explication affirme que \"le Code civil du Québec impose qu'un fiduciaire indépendant soit nommé conjointement lorsque le constituant ou un bénéficiaire souhaite agir comme fiduciaire.\" Cette interprétation est problématique. Le droit québécois n'interdit pas expressément au constituant d'agir comme fiduciaire unique. L'article 1298 C.c.Q. stipule que le fiduciaire doit agir avec prudence et diligence, mais ne l'empêche pas d'être le constituant. La bonne réponse semble donc basée sur une prémisse juridique incorrecte ou surinterpellée.\n\n3. **Qualité des distracteurs (0.5):** Les options présentent des confusions partielles mais ne reflètent pas des erreurs courantes bien ciblées:\n   - L'option A confond fiducie révocable et droit de rémunération du fiduciaire\n   - L'option B propose une distinction fiducie entre vifs/testamentaire qui n'est pas pertinente\n   - L'option D ajoute une condition (minorité et autorisation) non mentionnée dans la loi\n   Les distracteurs semblent artificiels plutôt que basés sur des incompréhensions courantes.\n\n4. **Explication insuffisante (0.5):** L'explication ne cite pas d'articles spécifiques du Code civil du Québec ni ne justifie adéquatement l'affirmation centrale. Elle fait appel à une justification par l'intention (\"vise à protéger\") sans démonstration juridique claire. Pour une question juridique, cette approche est insuffisante.\n\n5. **Calibration de difficulté (0.6):** La question est modérément difficile mais son application n'est pas appropriée à un examen de finance réglementaire.\n\n6. **Réalisme du scénario (0.7):** Le scénario est réaliste (Mme Tremblay établissant une fiducie), mais le contexte juridique (droit civil québécois) ne relève pas de la finance réglementaire.\n\n7. **Problème majeur:** Cette question devrait être évaluée comme étant **hors du champ d'application des examens de finance réglementaire canadienne**. Les examens de CSI, CIRO ou ACVM ne couvrent pas le droit civil québécois en profondeur.",
+        "scores": {
+          "content_alignment": 0.4,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.65,
+          "distractor_quality": 0.5,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.6,
+          "explanation_quality": 0.5,
+          "clarity": 0.65,
+          "overall": 0.6,
+          "_token_usage": {
+            "input_tokens": 2895,
+            "output_tokens": 1397
+          }
+        },
+        "timestamp": "2026-01-09T12:35:00.572852",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:35:00.794874",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

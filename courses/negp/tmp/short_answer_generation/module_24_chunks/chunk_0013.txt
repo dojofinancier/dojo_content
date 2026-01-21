@@ -1,0 +1,78 @@
+c’est-à-dire que les trois ont un rendement moyen
+supérieur au rendement moyen hors risque. Toutefois, si on compare leurs ratios, on se rend compte que le
+rendement ajusté en fonction du risque du Fonds d’actions canadiennes DEF excède celui du Fonds LMN et celui de
+l’indice. On constate également que le rendement ajusté en fonction du risque du Fonds LMN est inférieur à celui
+de l’indice.
+LE SAVIEZ-VOUS?
+La plupart des firmes de recherche, comme Morningstar, calculent les ratios de Sharpe des fonds
+communs de placement canadiens.
+RATIO DE TREYNOR
+Le ratio de Treynor, dont on dit aussi qu’il détermine la rentabilité par rapport à la volatilité, mesure le rendement
+excédentaire moyen par unité de risque systématique. Ce rendement excédentaire moyen y est défini exactement
+de la même manière que dans la méthode de l’alpha de Jensen : on soustrait le taux moyen de rendement sans
+risque du rendement moyen du portefeuille pour la totalité de la période d’évaluation. Comme avec l’alpha de
+Jensen, le risque est déterminé d’après le bêta du portefeuille. Le ratio de Treynor du portefeuille P, représenté par
+TP, est calculé comme il est indiqué dans l’équation 24.6.
+Équation 24.6 – Ratio de Treynor
+R - R
+T = P F
+P
+b
+P
+L’équation indique clairement la prime qui est associée à chaque unité de risque systématique assumée par le
+portefeuille pendant la période d’évaluation. Plus le résultat est élevé, meilleure est la performance du gestionnaire.
+Autrement dit, mieux vaut obtenir un ratio élevé, car cet outil de mesure est utilisé pour classer les portefeuilles.
+Par exemple, si le portefeuille P affiche une meilleure performance que le portefeuille Q (c.-à-d., T > T ), on peut
+P Q
+conclure que le gestionnaire du portefeuille P a obtenu de meilleurs résultats que celui du portefeuille Q pendant
+© CSI
+
+--- Page 24 ---
+24 • 24 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+la période d’évaluation. Par contre, on ne peut pas savoir si l’un ou l’autre des gestionnaires a surpassé le marché
+pendant cette même période.
+EXEMPLE
+Un analyste de fonds commun de placement a analysé le rendement ajusté en fonction du risque de trois fonds
+d’actions d’entreprises à forte capitalisation sur une période de sept ans. La première mesure que l’analyste a
+calculée est le ratio de Treynor. Aux fins du calcul, l’analyste a recueilli les données indiquées au tableau 24.7.
+Tableau 24.7 | Calcul du ratio de Treynor pour trois fonds d’actions
+Fonds ABC Fonds GHI Fonds JKL
+Rendement moyen 8,4 % 7,5 % 6,3 %
+Bêta 1,2 1,4 0,90
+Rendement moyen hors 2 % 2 % 2 %
+risque
+Ratio de Treynor 8,4 % − 2 % 7,5 % − 2 % 6,3 % − 2 %
+= 5,33 = 3,93 = 4,78
+1,2 1,4 0,90
+Selon les données compilées, le Fonds ABC présente le ratio de Treynor le plus élevé et a obtenu de meilleurs
+résultats que le Fonds JKL qui, à son tour, a obtenu un meilleur rendement que le Fonds GHI. Fait intéressant, bien
+que le Fonds GHI ait offert un rendement moyen plus élevé que le Fonds JKL, il présentait aussi un coefficient
+bêta beaucoup plus élevé. Il a donc moins bien performé que le Fonds JKL si on tient compte de l’ajustement en
+fonction du risque.
+Les méthodes Jensen et Treynor utilisent toutes les deux le coefficient bêta pour représenter le risque systématique.
+Elles arrivent aux mêmes conclusions quant à la performance d’un portefeuille par rapport à celle d’un portefeuille
+du marché. Quand le ratio de Treynor permet d’établir qu’un gestionnaire a surpassé le marché (c.-à-d., quand T >
+P
+T ), son alpha de Jensen sera positif et la conclusion sera la même. Dans la situation inverse, soit un alpha J négatif
+M P
+et T < T , la performance sera négative d’un côté comme de l’autre.
+P M
+Cependant, les résultats des méthodes de Jensen et de Treynor divergent lorsqu’il s’agit de classer les portefeuilles,
+parce qu’elles ne tiennent pas compte du risque d’une manière identique. L’alpha de Jensen mesure l’écart par
+rapport au modèle d’évaluation des actifs financiers uniquement dans l’optique du rendement. La méthode de
+Treynor divise essentiellement l’écart de rendement par le bêta. Il est donc possible que pour des portefeuilles
+présentant des niveaux de risque très différents, les classements selon Jensen et selon Treynor ne concordent pas.
+La méthode de Jensen est celle dont on se sert le plus souvent dans la pratique. Cela dit, bien des gens jugent celle
+de Treynor supérieure parce qu’elle distingue les gestionnaires d’après la majoration de valeur qu’ils procurent par
+rapport au marché, sur la base d’unités de risque. Cette conclusion revêt beaucoup d’importance pour qui suppose
+au départ que le résultat est le même pour tous les niveaux de risque.
+Les ratios de Sharpe et de Treynor donnent des classements identiques lorsque les portefeuilles évalués sont bien
+diversifiés. Dans le cas de portefeuilles moins diversifiés, les classements seront relativement différents puisque le
+risque total (σ) comprend le risque systématique (β) et le risque non systématique. Le ratio de Sharpe pénalise
+P P
+effectivement une faible diversification. Un portefeuille faiblement diversifié présentera un important risque non
+systématique et donc un risque total important par rapport au risque systématique. Le risque total important
+donnera lieu à un ratio de Sharpe plus faible par rapport au ratio de Treynor du portefeuille. D’autre part, le risque
+total d’un portefeuille pleinement diversifié sera égal à son risque systématique, et son ratio de Sharpe sera égal à
+son ratio de Treynor.
+© CSI

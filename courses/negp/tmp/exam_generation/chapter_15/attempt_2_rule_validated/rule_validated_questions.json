@@ -1,0 +1,165 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un client de 62 ans vous informe qu'il poss\u00e8de un REER de 450 000$, un compte conjoint avec son \u00e9pouse de 180 000$ et une r\u00e9sidence principale \u00e9valu\u00e9e \u00e0 600 000$. Il souhaite minimiser les frais d'homologation applicables \u00e0 sa succession. Quelle strat\u00e9gie serait la plus efficace pour r\u00e9duire ces frais?",
+      "options": {
+        "A": "Transf\u00e9rer la r\u00e9sidence principale dans une fiducie entre vifs, car les biens d\u00e9tenus en fiducie \u00e9vitent l'homologation tout en pr\u00e9servant l'exon\u00e9ration pour r\u00e9sidence principale.",
+        "B": "Convertir le compte conjoint en compte avec droit de survie, puisque ces comptes passent automatiquement au survivant sans \u00eatre inclus dans les actifs successoraux.",
+        "C": "D\u00e9signer son \u00e9pouse comme b\u00e9n\u00e9ficiaire directement sur le REER, car les actifs avec d\u00e9signation de b\u00e9n\u00e9ficiaire ne font pas partie de la succession soumise \u00e0 l'homologation.",
+        "D": "\u00c9tablir un testament notari\u00e9 au Qu\u00e9bec pour tous les actifs, car ce type de testament n'exige pas d'homologation et \u00e9limine ainsi tous les frais associ\u00e9s \u00e0 la succession."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La d\u00e9signation directe d'un b\u00e9n\u00e9ficiaire sur un REER permet \u00e0 l'actif de passer directement au b\u00e9n\u00e9ficiaire sans transiter par la succession. Les actifs qui ne font pas partie de la succession ne sont pas soumis aux frais d'homologation, qui sont calcul\u00e9s sur la valeur des biens successoraux. Dans ce cas, le REER repr\u00e9sente 450 000$, soit l'actif le plus important apr\u00e8s la r\u00e9sidence principale (qui b\u00e9n\u00e9ficie d\u00e9j\u00e0 d'une d\u00e9signation implicite par testament). Le compte conjoint passe g\u00e9n\u00e9ralement au conjoint survivant par droit de survie.",
+      "concept_tested": "Strat\u00e9gies de r\u00e9duction des frais d'homologation et d\u00e9signation de b\u00e9n\u00e9ficiaire",
+      "difficulty_notes": "Le candidat doit comprendre quels actifs sont soumis \u00e0 l'homologation versus ceux qui sont transf\u00e9r\u00e9s hors succession, et distinguer les comptes conjoints des d\u00e9signations de b\u00e9n\u00e9ficiaires.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond deux concepts valides : les fiducies peuvent \u00e9viter l'homologation, mais transf\u00e9rer la r\u00e9sidence fait perdre l'exon\u00e9ration fiscale et cr\u00e9e des co\u00fbts de transfert imm\u00e9diats importants."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique correctement le principe des comptes conjoints avec droit de survie, mais ne r\u00e9alise pas que le compte est d\u00e9j\u00e0 probablement conjoint et que le REER repr\u00e9sente l'actif le plus important \u00e0 prot\u00e9ger."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat conna\u00eet l'avantage du testament notari\u00e9 au Qu\u00e9bec, mais ne comprend pas que cela ne s'applique qu'au Qu\u00e9bec et que la d\u00e9signation de b\u00e9n\u00e9ficiaire reste plus efficace pour les REER."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:32:42.687879",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:32:43.328333",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les affirmations suivantes concernant les procurations dans le contexte de la planification successorale, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Une procuration perp\u00e9tuelle doit obligatoirement \u00eatre r\u00e9voqu\u00e9e par testament du mandant.",
+        "B": "Une procuration perp\u00e9tuelle prend fin automatiquement lorsque le mandant devient inapte mentalement.",
+        "C": "Une procuration ordinaire reste valide apr\u00e8s l'inaptitude du mandant si elle est notari\u00e9e.",
+        "D": "Le mandataire d'une procuration perp\u00e9tuelle peut prendre des d\u00e9cisions m\u00e9dicales pour le mandant."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'affirmation est incorrecte car une procuration perp\u00e9tuelle (ou continue) est pr\u00e9cis\u00e9ment con\u00e7ue pour survivre \u00e0 l'inaptitude du mandant, c'est sa caract\u00e9ristique distinctive principale. Contrairement \u00e0 une procuration ordinaire qui prend fin automatiquement lors de l'incapacit\u00e9 du mandant, la procuration perp\u00e9tuelle demeure en vigueur et permet au mandataire de continuer \u00e0 agir pour le compte du mandant devenu inapte. Cette caract\u00e9ristique en fait un outil essentiel de planification successorale pour assurer la gestion continue des affaires patrimoniales.",
+      "concept_tested": "Distinction entre procuration perp\u00e9tuelle et procuration ordinaire",
+      "difficulty_notes": "Le candidat doit distinguer les diff\u00e9rents types de procurations et comprendre leur utilit\u00e9 sp\u00e9cifique en cas d'incapacit\u00e9, un concept souvent confondu.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait croire que la forme notari\u00e9e d'une procuration ordinaire lui conf\u00e8re les caract\u00e9ristiques d'une procuration perp\u00e9tuelle, confondant la forme juridique avec l'effet juridique."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat peut confondre la procuration perp\u00e9tuelle pour la gestion des biens avec le mandat de protection qui couvre les soins de sant\u00e9, deux instruments juridiques distincts en planification successorale."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait penser que seul un acte formel comme le testament peut r\u00e9voquer une procuration perp\u00e9tuelle, ignorant que le mandant capable peut la r\u00e9voquer de diverses fa\u00e7ons conform\u00e9ment \u00e0 la loi."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:32:40.047526",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:32:43.328333",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Une conseill\u00e8re rencontre une cliente \u00e2g\u00e9e de 78 ans qui souhaite modifier ses placements pour donner acc\u00e8s \u00e0 son compte \u00e0 son petit-fils qui l'aide dans ses t\u00e2ches quotidiennes. Le petit-fils insiste pour \u00eatre pr\u00e9sent \u00e0 toutes les rencontres et r\u00e9pond souvent aux questions \u00e0 la place de sa grand-m\u00e8re. Quelle obligation de conformit\u00e9 la conseill\u00e8re doit-elle prioriser?",
+      "options": {
+        "A": "Proc\u00e9der avec les modifications demand\u00e9es apr\u00e8s avoir obtenu une procuration notari\u00e9e du petit-fils, car cela formalise l\u00e9galement son autorit\u00e9 pour agir au nom de sa grand-m\u00e8re dans les transactions financi\u00e8res.",
+        "B": "Demander une \u00e9valuation de la capacit\u00e9 mentale de la cliente par un m\u00e9decin avant de poursuivre, car l'\u00e2ge avanc\u00e9 et la d\u00e9pendance envers un tiers constituent des indicateurs d'incapacit\u00e9 \u00e0 g\u00e9rer ses finances.",
+        "C": "Accepter la pr\u00e9sence du petit-fils aux rencontres tout en documentant soigneusement les instructions de la cliente, car un membre de la famille peut l\u00e9gitimement assister une personne \u00e2g\u00e9e dans ses d\u00e9cisions financi\u00e8res.",
+        "D": "S'assurer de communiquer directement avec la cliente en priv\u00e9 pour \u00e9valuer si elle prend ses d\u00e9cisions de fa\u00e7on autonome et v\u00e9rifier s'il y a des signes de maltraitance financi\u00e8re envers une personne vuln\u00e9rable."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Dans ce sc\u00e9nario, plusieurs signaux d'alerte indiquent une potentielle maltraitance financi\u00e8re : le petit-fils qui contr\u00f4le la communication, r\u00e9pond \u00e0 la place de sa grand-m\u00e8re, et insiste pour \u00eatre pr\u00e9sent. Les r\u00e9formes ax\u00e9es sur le client exigent que les conseillers d\u00e9tectent les signes d'influence indue et prot\u00e8gent les clients vuln\u00e9rables. La conseill\u00e8re doit donc rencontrer la cliente seule pour v\u00e9rifier son autonomie d\u00e9cisionnelle et \u00e9valuer la situation avant de proc\u00e9der \u00e0 toute modification de compte. Cette approche respecte l'obligation de vigilance envers les personnes vuln\u00e9rables tout en permettant une \u00e9valuation appropri\u00e9e de la situation.",
+      "concept_tested": "Consid\u00e9rations de conformit\u00e9 avec les clients vuln\u00e9rables et d\u00e9tection de la maltraitance des personnes \u00e2g\u00e9es",
+      "difficulty_notes": "Le candidat doit reconna\u00eetre les signaux d'alarme de maltraitance potentielle et comprendre ses obligations de conformit\u00e9 envers les clients vuln\u00e9rables, au-del\u00e0 du simple traitement de la transaction demand\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'il suffit de documenter les instructions sans identifier les signaux d'alerte d'influence indue, n\u00e9gligeant l'obligation de d\u00e9tecter la maltraitance financi\u00e8re potentielle."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la formalisation l\u00e9gale d'une procuration avec l'obligation de v\u00e9rifier d'abord l'autonomie d\u00e9cisionnelle de la cliente et l'absence d'influence indue avant toute modification."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire qu'une \u00e9valuation m\u00e9dicale formelle est la premi\u00e8re \u00e9tape requise, alors que le conseiller doit d'abord \u00e9valuer directement l'autonomie d\u00e9cisionnelle et les signes de maltraitance avant d'escalader."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:32:43.281406",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:32:43.328333",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 3,
+  "timestamp": "2026-01-09T12:32:43.328333"
+}

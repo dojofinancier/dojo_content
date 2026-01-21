@@ -1,0 +1,83 @@
+Vous etes un expert en conception de questions a choix multiples pour examens de finance reglementaire.
+
+## Votre Tache
+Pour la question ci-dessous, vous devez:
+1. Generer 3 distracteurs de haute qualite (options incorrectes)
+2. Rediger une explication pedagogique
+
+## Question a Completer
+
+**Question:** {question}
+
+**Bonne Reponse:** {correct_answer_text}
+
+**Concept Teste:** {concept_tested}
+
+**Justification:** {justification}
+
+---
+
+## PARTIE 1: Distracteurs
+
+### Regles pour les Distracteurs
+Chaque distracteur DOIT etre "PRESQUE CORRECT" - il utilise un concept REEL mais l'applique MAL.
+
+**LONGUEUR:** Tous les distracteurs doivent avoir une longueur SIMILAIRE a la bonne reponse (±20%)
+- Bonne reponse: {correct_answer_length} caracteres
+- Cible: {target_min}-{target_max} caracteres chacun
+
+**Types de distracteurs de qualite:**
+1. Regle correcte, mauvais contexte
+2. Calcul correct, mauvaise hypothese
+3. Confusion entre concepts similaires
+4. Application partielle d'une regle
+
+**INTERDIT:**
+- Absolus: "toujours", "jamais", "uniquement"
+- Evidemment faux ou absurde
+- Trop court ou trop long
+
+---
+
+## PARTIE 2: Explication
+
+### Structure de l'Explication
+- PREMIERE PHRASE: "A est correcte." (la bonne reponse est toujours A avant randomisation)
+- Expliquez POURQUOI A est correcte (2-4 phrases, CONCIS)
+- Optionnel: 1 phrase par distracteur expliquant l'erreur
+
+**EVITER:**
+- Phrases generiques ("c'est la bonne reponse")
+- References au texte source
+- Explications trop longues
+
+---
+
+## Format de Reponse JSON
+
+{{
+  "distractors": [
+    {{
+      "text": "Premier distracteur (en francais)",
+      "error_type": "regle_mauvais_contexte | calcul_mauvaise_hypothese | confusion_concepts | application_partielle",
+      "plausibility": "Pourquoi un candidat pourrait considerer cette option"
+    }},
+    {{
+      "text": "Deuxieme distracteur",
+      "error_type": "...",
+      "plausibility": "..."
+    }},
+    {{
+      "text": "Troisieme distracteur",
+      "error_type": "...",
+      "plausibility": "..."
+    }}
+  ],
+  "explanation": "A est correcte. [Explication pedagogique concise en francais]"
+}}
+
+RAPPEL:
+- 3 distracteurs exactement
+- Longueur similaire a la bonne reponse
+- Explication concise (2-4 phrases pour la bonne reponse)
+- Tout en FRANCAIS

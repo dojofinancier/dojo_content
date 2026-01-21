@@ -1,0 +1,132 @@
+{
+  "questions": [
+    {
+      "question": "Am\u00e9lie (45 ans) pr\u00e9voit un cong\u00e9 sabbatique l\u2019an prochain et s\u2019attend \u00e0 un revenu imposable tr\u00e8s faible cette ann\u00e9e-l\u00e0. Elle dispose de 10 000 $ \u00e0 placer maintenant et h\u00e9site entre cotiser \u00e0 un REER ou \u00e0 un CELI. Hypoth\u00e8ses fournies : (1) une cotisation REER r\u00e9duit le revenu imposable de l\u2019ann\u00e9e de cotisation; (2) un retrait REER s\u2019ajoute au revenu imposable de l\u2019ann\u00e9e du retrait; (3) une cotisation CELI n\u2019est pas d\u00e9ductible; (4) les revenus et retraits d\u2019un CELI ne s\u2019ajoutent pas au revenu imposable. Si l\u2019objectif principal est de conserver une flexibilit\u00e9 pour financer le cong\u00e9 sabbatique tout en minimisant l\u2019imp\u00f4t payable au moment du retrait l\u2019an prochain, quelle recommandation est la PLUS appropri\u00e9e ?",
+      "options": {
+        "A": "Cotiser au CELI maintenant, car le retrait l\u2019an prochain ne s\u2019ajoutera pas \u00e0 son revenu imposable, ce qui favorise la flexibilit\u00e9 et limite l\u2019imp\u00f4t au retrait.",
+        "B": "Cotiser au REER maintenant, car les retraits d\u2019un REER sont trait\u00e9s comme des gains en capital et donc impos\u00e9s seulement \u00e0 50 %.",
+        "C": "Cotiser au CELI maintenant, car la cotisation au CELI r\u00e9duit le revenu imposable cette ann\u00e9e, ce qui maximise l\u2019avantage fiscal imm\u00e9diat.",
+        "D": "Cotiser au REER maintenant, car l\u2019\u00e9conomie d\u2019imp\u00f4t \u00e0 la cotisation rend g\u00e9n\u00e9ralement le retrait l\u2019an prochain non imposable si le revenu est faible."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le besoin central est de financer un cong\u00e9 sabbatique l\u2019an prochain (donc un retrait probable \u00e0 court terme) en minimisant l\u2019imp\u00f4t au moment du retrait. Avec un CELI, la cotisation n\u2019est pas d\u00e9ductible, mais le retrait ne s\u2019ajoute pas au revenu imposable. Cela r\u00e9pond directement \u00e0 l\u2019objectif : retirer l\u2019an prochain sans cr\u00e9er de revenu imposable additionnel.\n\nPourquoi D est incorrecte : Cotiser au REER procure souvent une d\u00e9duction imm\u00e9diate, mais le retrait REER s\u2019ajoute au revenu imposable de l\u2019ann\u00e9e du retrait. M\u00eame si Am\u00e9lie pr\u00e9voit un revenu faible l\u2019an prochain, le retrait n\u2019est pas \u00ab non imposable \u00bb; il demeure imposable (simplement potentiellement \u00e0 un taux marginal plus bas). Pour un besoin de liquidit\u00e9s \u00e0 court terme, le REER peut donc cr\u00e9er une facture fiscale au retrait.\n\nPourquoi B est incorrecte : Un retrait REER n\u2019est pas trait\u00e9 comme un gain en capital. Il est inclus comme revenu imposable ordinaire l\u2019ann\u00e9e du retrait. Confondre le traitement fiscal des retraits REER avec celui des gains en capital est une erreur courante.\n\nPourquoi C est incorrecte : La cotisation \u00e0 un CELI ne r\u00e9duit pas le revenu imposable; l\u2019avantage du CELI se situe plut\u00f4t dans l\u2019exon\u00e9ration d\u2019imp\u00f4t sur les revenus gagn\u00e9s et sur les retraits. Cette option attribue au CELI une caract\u00e9ristique de d\u00e9duction qui correspond plut\u00f4t au REER.",
+      "regeneration_metadata": {
+        "original_question_id": "q_0001",
+        "rejection_reason": "ai_validation_failed",
+        "regeneration_timestamp": "2026-01-06T06:27:55.531339",
+        "retry_count": 1,
+        "original_scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.55,
+          "cognitive_skill": 0.55,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.4,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.69,
+          "_token_usage": {
+            "prompt_tokens": 2199,
+            "completion_tokens": 1117,
+            "total_tokens": 3316
+          }
+        },
+        "token_usage": {
+          "prompt_tokens": 3771,
+          "completion_tokens": 708,
+          "total_tokens": 4479
+        }
+      },
+      "question_id": "q_0001",
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "1) Alignement contenu/programme: Tr\u00e8s bon. La question couvre un th\u00e8me central et typique des examens canadiens (comparaison REER vs CELI, d\u00e9ductibilit\u00e9, inclusion au revenu, fiscalit\u00e9 au retrait) avec une terminologie correcte et un fran\u00e7ais clair.\n\n2) Calibration de la difficult\u00e9: Niveau examen ad\u00e9quat. Le candidat doit relier l\u2019objectif (retrait \u00e0 court terme + minimisation de l\u2019imp\u00f4t au retrait) aux caract\u00e9ristiques fiscales des v\u00e9hicules. Ce n\u2019est pas du calcul, mais c\u2019est une application contextualis\u00e9e r\u00e9aliste en 60\u201390 secondes.\n\n3) Comp\u00e9tences cognitives: Bonne cible (application/\u00e9valuation). Le candidat doit analyser le besoin de liquidit\u00e9 \u00e0 court terme et l\u2019impact fiscal au moment du retrait, puis choisir l\u2019outil le plus flexible. La logique d\u2019\u00e9limination fonctionne bien gr\u00e2ce aux erreurs fiscales int\u00e9gr\u00e9es dans les distracteurs.\n\n4) Qualit\u00e9 des distracteurs: Globalement forte. B et C refl\u00e8tent des confusions fr\u00e9quentes (traitement en gains en capital, d\u00e9ductibilit\u00e9 du CELI). D est plausible car il s\u2019appuie sur une id\u00e9e vraie (taux marginal potentiellement plus bas au retrait) mais la pousse trop loin en concluant \u00ab non imposable \u00bb. Les distracteurs ne sont pas absurdes et restent coh\u00e9rents.\n\n5) Pr\u00e9cision num\u00e9rique/computationnelle: Excellent. Le montant de 10 000 $ sert au r\u00e9alisme mais n\u2019est pas n\u00e9cessaire au raisonnement; aucune ambigu\u00eft\u00e9 de calcul. Les hypoth\u00e8ses fiscales fournies sont suffisantes pour trancher.\n\n6) R\u00e9alisme du sc\u00e9nario: Tr\u00e8s r\u00e9aliste (cong\u00e9 sabbatique, revenu faible l\u2019an prochain, besoin de flexibilit\u00e9 \u00e0 court terme). Contexte client cr\u00e9dible.\n\n7) Anti-mod\u00e8les: Aucun d\u00e9tect\u00e9. Pas de formulations du type \u00ab selon le texte \u00bb. Pas de doublons de r\u00e9ponses. Pas d\u2019absolus mal employ\u00e9s. La bonne r\u00e9ponse n\u2019est pas manifestement la plus longue de fa\u00e7on suspecte.\n\n8) Qualit\u00e9 de l\u2019explication: Tr\u00e8s bonne. Elle justifie clairement A et explique pourquoi chaque distracteur est faux, en corrigeant pr\u00e9cis\u00e9ment les erreurs conceptuelles.\n\n9) Clart\u00e9/lisibilit\u00e9: Tr\u00e8s claire. Les hypoth\u00e8ses sont explicitement list\u00e9es, la question est bien cadr\u00e9e (objectif principal), et les options sont compr\u00e9hensibles.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.88,
+          "_token_usage": {
+            "prompt_tokens": 2353,
+            "completion_tokens": 849,
+            "total_tokens": 3202
+          }
+        },
+        "timestamp": "2026-01-06T06:29:20.717946"
+      }
+    },
+    {
+      "question": "Nadia (taux marginal \u00e9lev\u00e9) souhaite que les revenus de placement futurs soient impos\u00e9s entre les mains de son conjoint Marc (taux marginal plus faible), sans d\u00e9clencher les r\u00e8gles d\u2019attribution. Elle veut aussi \u00e9viter une perte de contr\u00f4le totale sur le capital. On vous rappelle la r\u00e8gle suivante : un pr\u00eat \u00e0 un conjoint peut \u00e9viter l\u2019attribution si (1) le pr\u00eat porte int\u00e9r\u00eat au moins au taux prescrit en vigueur au moment du pr\u00eat, (2) les int\u00e9r\u00eats sont pay\u00e9s au plus tard le 30 janvier de l\u2019ann\u00e9e suivante, chaque ann\u00e9e, et (3) le pr\u00eat est r\u00e9el et document\u00e9. Quelle structuration r\u00e9pond le mieux \u00e0 l\u2019objectif de Nadia ?",
+      "options": {
+        "A": "Transf\u00e9rer les placements \u00e0 Marc \u00e0 titre de don, puis demander \u00e0 Marc de lui remettre une partie des revenus au besoin au moyen de retraits p\u00e9riodiques.",
+        "B": "Cr\u00e9er un compte conjoint et y d\u00e9poser les placements de Nadia, en pr\u00e9voyant que Marc utilisera les revenus pour ses d\u00e9penses afin de r\u00e9duire l\u2019imp\u00f4t familial.",
+        "C": "Consentir \u00e0 Marc un pr\u00eat formel au taux prescrit en vigueur, exiger le paiement annuel des int\u00e9r\u00eats au plus tard le 30 janvier, et laisser Marc investir les fonds et d\u00e9clarer les revenus et gains sur ses d\u00e9clarations.",
+        "D": "Vendre les placements \u00e0 Marc \u00e0 leur juste valeur marchande, mais financer l\u2019achat avec un billet \u00e0 ordre sans int\u00e9r\u00eat afin de simplifier l\u2019administration et \u00e9viter des paiements d\u2019int\u00e9r\u00eats."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Le pr\u00eat au taux prescrit, r\u00e9el et document\u00e9, avec paiement ponctuel des int\u00e9r\u00eats (au plus tard le 30 janvier de l\u2019ann\u00e9e suivante, chaque ann\u00e9e), est une fa\u00e7on de faire en sorte que les revenus et gains g\u00e9n\u00e9r\u00e9s par les fonds investis par Marc soient impos\u00e9s \u00e0 Marc plut\u00f4t qu\u2019attribu\u00e9s \u00e0 Nadia. Cette structure r\u00e9pond aussi au besoin de Nadia de ne pas faire un transfert irr\u00e9vocable de capital : elle demeure cr\u00e9anci\u00e8re du pr\u00eat.\n\nA est incorrecte. Un don \u00e0 un conjoint constitue typiquement un transfert sans contrepartie qui d\u00e9clenche l\u2019attribution : les revenus et gains futurs sur les biens donn\u00e9s peuvent \u00eatre r\u00e9put\u00e9s appartenir au donateur aux fins de l\u2019imp\u00f4t. Le fait que Marc puisse \u00ab remettre \u00bb des montants \u00e0 Nadia ne corrige pas l\u2019attribution et ajoute m\u00eame un risque de mauvaise tra\u00e7abilit\u00e9.\n\nB est incorrecte. Un compte conjoint ne r\u00e8gle pas, \u00e0 lui seul, l\u2019attribution; l\u2019imposition suit g\u00e9n\u00e9ralement la provenance r\u00e9elle des fonds et la propri\u00e9t\u00e9 effective. Si Nadia apporte les placements, une part importante (voire la totalit\u00e9) du revenu peut rester imposable \u00e0 Nadia, surtout si la contribution de Marc au capital est limit\u00e9e ou nulle.\n\nD est incorrecte. Une vente \u00e0 la juste valeur marchande peut, dans certains cas, \u00eatre une voie pour \u00e9viter l\u2019attribution si elle est faite \u00e0 des conditions commerciales, mais financer la vente par un billet sans int\u00e9r\u00eat n\u2019est pas une condition de march\u00e9. L\u2019absence d\u2019int\u00e9r\u00eat revient \u00e0 conf\u00e9rer un avantage \u00e9conomique au conjoint et s\u2019apparente \u00e0 un transfert gratuit partiel, ce qui peut r\u00e9introduire l\u2019attribution ou, \u00e0 tout le moins, miner l\u2019argument qu\u2019il s\u2019agit d\u2019une transaction \u00e0 distance commerciale.",
+      "regeneration_metadata": {
+        "original_question_id": "q_0002",
+        "rejection_reason": "ai_validation_failed",
+        "regeneration_timestamp": "2026-01-06T06:28:13.175210",
+        "retry_count": 1,
+        "original_scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.7,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.8,
+          "anti_pattern_detection": 0.6,
+          "explanation_quality": 0.8,
+          "clarity": 0.65,
+          "overall": 0.73,
+          "_token_usage": {
+            "prompt_tokens": 2123,
+            "completion_tokens": 1162,
+            "total_tokens": 3285
+          }
+        },
+        "token_usage": {
+          "prompt_tokens": 3700,
+          "completion_tokens": 727,
+          "total_tokens": 4427
+        }
+      },
+      "question_id": "q_0002",
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "1) Alignement contenu/programme: Tr\u00e8s bon. La question porte sur les r\u00e8gles d\u2019attribution et l\u2019exception du pr\u00eat au taux prescrit (th\u00e8me classique en fiscalit\u00e9 personnelle canadienne appliqu\u00e9e \u00e0 la planification financi\u00e8re). La terminologie est appropri\u00e9e (taux prescrit, attribution, paiement des int\u00e9r\u00eats au 30 janvier, pr\u00eat r\u00e9el et document\u00e9). Fran\u00e7ais correct.\n\n2) Calibration de la difficult\u00e9: Niveau examen. Le candidat doit int\u00e9grer plusieurs contraintes (\u00e9viter attribution, d\u00e9placer l\u2019imposition, conserver un certain contr\u00f4le via cr\u00e9ance) et reconna\u00eetre la structure conforme (pr\u00eat au taux prescrit + paiement ponctuel). Ce n\u2019est pas du calcul, mais c\u2019est une application structur\u00e9e r\u00e9aliste en 60\u201390 secondes.\n\n3) Comp\u00e9tences cognitives: Bonne application/analyse. On doit comparer des m\u00e9canismes (don, compte conjoint, pr\u00eat, vente financ\u00e9e) et \u00e9valuer leur effet fiscal et de contr\u00f4le. La r\u00e9ponse n\u2019est pas purement \u00ab rep\u00e9rage de mot-cl\u00e9 \u00bb car il faut aussi appr\u00e9cier l\u2019objectif de contr\u00f4le du capital.\n\n4) Qualit\u00e9 des distracteurs: Globalement solides et plausibles.\n- A (don) refl\u00e8te une erreur fr\u00e9quente (croire qu\u2019un transfert au conjoint suffit \u00e0 fractionner).\n- B (compte conjoint) refl\u00e8te une confusion courante entre titularit\u00e9 bancaire et attribution/propri\u00e9t\u00e9 effective.\n- D (vente \u00e0 JVM mais billet sans int\u00e9r\u00eat) est un distracteur cr\u00e9dible car la \u00ab vente \u00e0 JVM \u00bb est parfois une voie, mais ici les modalit\u00e9s non commerciales (sans int\u00e9r\u00eat) minent l\u2019objectif.\nLes longueurs sont relativement comparables et aucun choix n\u2019est manifestement absurde.\n\n5) Pr\u00e9cision num\u00e9rique/computationnelle: Tr\u00e8s bon. Aucun calcul requis; les conditions num\u00e9riques pertinentes (taux prescrit, date du 30 janvier) sont explicitement fournies. Pas d\u2019ambigu\u00eft\u00e9 d\u2019unit\u00e9s.\n\n6) R\u00e9alisme du sc\u00e9nario: R\u00e9aliste pour un contexte de planification fiscale familiale (diff\u00e9rence de taux marginaux, objectif de fractionnement, souci de contr\u00f4le du capital). Les comportements et contraintes sont plausibles.\n\n7) Anti-mod\u00e8les: Aucun d\u00e9tect\u00e9. Pas de formulations quasi identiques, pas d\u2019absolus trompeurs, la bonne r\u00e9ponse n\u2019est pas \u00ab syst\u00e9matiquement \u00bb la plus longue de fa\u00e7on flagrante, et aucune r\u00e9f\u00e9rence interdite \u00e0 un texte source.\n\n8) Qualit\u00e9 de l\u2019explication: Bonne. Elle justifie clairement C et explique pourquoi chaque distracteur \u00e9choue, avec une logique fiscale coh\u00e9rente (attribution, propri\u00e9t\u00e9 effective, conditions commerciales). Pas d\u2019explication circulaire.\n\n9) Clart\u00e9/lisibilit\u00e9: Bonne. L\u2019\u00e9nonc\u00e9 rappelle la r\u00e8gle pertinente, ce qui rend la question autoportante. La demande (\u00ab Quelle structuration r\u00e9pond le mieux\u2026 \u00bb) est claire.\n\nPoint mineur: D pourrait \u00eatre discut\u00e9 plus finement selon le cadre exact (p. ex. vente \u00e0 JVM entre conjoints et modalit\u00e9s de financement), mais dans un contexte d\u2019examen, l\u2019intention du distracteur est claire: l\u2019absence d\u2019int\u00e9r\u00eat rend la transaction non commerciale et compromet l\u2019\u00e9vitement de l\u2019attribution.",
+        "scores": {
+          "content_alignment": 0.92,
+          "difficulty_calibration": 0.82,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.83,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.86,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.88,
+          "clarity": 0.86,
+          "overall": 0.87,
+          "_token_usage": {
+            "prompt_tokens": 2409,
+            "completion_tokens": 954,
+            "total_tokens": 3363
+          }
+        },
+        "timestamp": "2026-01-06T06:29:37.725441"
+      }
+    }
+  ],
+  "total": 2,
+  "export_timestamp": "2026-01-06T06:32:28.297448"
+}

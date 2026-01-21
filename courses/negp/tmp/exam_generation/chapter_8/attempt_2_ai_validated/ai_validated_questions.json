@@ -1,0 +1,83 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre Miller demande à son conseiller d'expliquer la différence entre une déduction fiscale et un crédit d'impôt. Quelle affirmation distingue le mieux ces deux mécanismes fiscaux?",
+      "options": {
+        "A": "Une déduction fiscale s'applique après le calcul de l'impôt pour réduire la facture finale, tandis qu'un crédit d'impôt réduit le revenu imposable avant le calcul.",
+        "B": "Une déduction fiscale et un crédit d'impôt réduisent tous deux le revenu imposable, mais la déduction s'applique avant et le crédit après les autres ajustements.",
+        "C": "Une déduction fiscale offre un avantage fixe indépendant du revenu, tandis qu'un crédit d'impôt varie selon le taux marginal d'imposition du contribuable.",
+        "D": "Une déduction fiscale réduit le revenu imposable avant le calcul de l'impôt, tandis qu'un crédit d'impôt réduit directement le montant d'impôt à payer après le calcul."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Une déduction fiscale réduit d'abord le revenu imposable (la base de calcul), ce qui signifie que l'économie d'impôt dépend du taux marginal du contribuable. Un crédit d'impôt s'applique après que l'impôt ait été calculé et réduit directement le montant à payer, dollar pour dollar. Par exemple, une déduction de 1000$ pour quelqu'un imposé à 40% économise 400$, tandis qu'un crédit de 1000$ économise toujours 1000$.",
+      "concept_tested": "Distinction entre déduction fiscale et crédit d'impôt",
+      "difficulty_notes": "Cette distinction fondamentale est souvent confondue par les clients. La compréhension de l'impact différentiel selon le taux marginal ajoute de la complexité.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce distracteur inverse les définitions de déduction et crédit d'impôt, une confusion fréquente chez les contribuables qui mélangent l'ordre d'application de ces mécanismes."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ce distracteur reconnaît correctement une séquence d'application, mais commet l'erreur d'affirmer que les deux mécanismes affectent le revenu imposable plutôt que de distinguer revenu imposable et impôt à payer."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Ce distracteur inverse correctement les caractéristiques d'avantage variable et fixe, mais les attribue aux mauvais mécanismes, ce qui peut tromper ceux qui connaissent partiellement la relation avec le taux marginal."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:19:42.172645",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:42.234907",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et bien alignée avec les normes d'examen en finance réglementaire canadienne. \n\n**Points forts:**\n\n1. **Alignement au contenu:** La distinction entre déductions fiscales et crédits d'impôt est un concept fondamental de la fiscalité canadienne, pertinent pour tous les examens de finance réglementaire (CSC, CFA, etc.). La terminologie est précise et conforme à la nomenclature fiscale canadienne.\n\n2. **Calibration de la difficulté:** La question ne peut pas être résolue par simple reconnaissance de mots-clés. Elle exige une compréhension nuancée de la mécanique fiscale : comprendre l'ordre d'application (avant vs après calcul) et l'impact différencié sur la facture fiscale. Le délai de résolution estimé (60-80 secondes) est approprié pour un examen standardisé.\n\n3. **Compétences cognitives ciblées:** La question teste l'application et l'analyse. Un candidat doit comprendre la séquence de calcul fiscal et évaluer l'impact relatif de chaque mécanisme. Le raisonnement par élimination est possible (p. ex., éliminer rapidement A car il inverse clairement les définitions).\n\n4. **Qualité des distracteurs:**\n   - **A:** Inverse complètement les définitions (crédit avant calcul, déduction après). C'est une erreur conceptuelle courante pour les novices et ne souffre pas d'une fausseté trop évidente.\n   - **B:** Mélange partiellement les concepts et introduit un timing différent pour chaque mécanisme. Les candidats qui confondent l'ordre d'application pourraient choisir cette option.\n   - **C:** Énonce une distinction partiellement vraie (les déductions donnent un avantage proportionnel au taux marginal) mais de manière incorrecte et moins distinctive. C'est une distinction réelle mais non la distinction primaire.\n\n5. **Précision numérique:** L'explication contient un exemple numérique concret (déduction de 1000$ à 40% = 400$ d'économie vs crédit de 1000$ = 1000$ d'économie). Ces chiffres sont exacts et illustrent efficacement la différence d'impact fiscal.\n\n6. **Réalisme du scénario:** Le scénario client (Pierre Miller demandant une explication à son conseiller) est réaliste et professionnel. C'est un dialogue courant dans la pratique de la planification financière.\n\n7. **Anti-modèles:** Aucun anti-modèle détecté. Les options varient en longueur de manière naturelle et non suspecte. La bonne réponse (D) est légèrement plus longue mais cela reflète une explication plus complète et non une manipulation d'indices visuels.\n\n8. **Qualité de l'explication:** L'explication clarifie complètement la bonne réponse en deux points essentiels : (1) la déduction s'applique au revenu imposable (avant impôt), et (2) le crédit s'applique à l'impôt lui-même (après calcul). L'exemple numérique renforce cette distinction de manière mémorable. L'explication n'explique pas spécifiquement pourquoi A, B et C sont incorrects, mais cela n'est pas nécessaire étant donné que la bonne réponse est suffisamment claire.\n\n9. **Clarté:** La question, les options et l'explication sont toutes rédigées en français correct, professionnel et sans référence à un matériel source. Aucun problème de lisibilité ni d'ambiguïté.\n\n**Points mineurs à noter:**\n\n- L'option C, bien qu'incorrecte, contient une vérité partiellement vraie (l'avantage d'une déduction dépend du taux marginal), ce qui pourrait créer une confusion supplémentaire pour certains candidats. Cependant, cette complexité n'est pas indésirable; elle renforce plutôt le niveau cognitif de la question.\n- L'explication pourrait théoriquement bénéficier d'une brève mention de pourquoi C est séduisant mais inexact (par exemple, « bien qu'une déduction offre en effet un avantage dépendant du taux marginal, cela ne distingue pas fondamentalement les deux mécanismes »). Cependant, ce niveau de détail n'est pas obligatoire.\n\n**Conclusion:** La question répond à tous les critères de qualité et devrait être approuvée sans modifications.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2886,
+            "output_tokens": 1336
+          }
+        },
+        "timestamp": "2026-01-09T12:19:56.332178",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 1,
+  "timestamp": "2026-01-09T12:19:56.332178",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

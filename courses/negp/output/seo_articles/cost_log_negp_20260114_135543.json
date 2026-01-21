@@ -1,0 +1,173 @@
+{
+  "tokens": {
+    "gpt5_nano_input": 0,
+    "gpt5_nano_output": 0,
+    "gpt5_mini_input": 57724,
+    "gpt5_mini_output": 21963,
+    "embedding": 119,
+    "total": 79806
+  },
+  "costs": {
+    "gpt5_nano_input": 0.0,
+    "gpt5_nano_output": 0.0,
+    "gpt5_nano_total": 0.0,
+    "gpt5_mini_input": 0.014431,
+    "gpt5_mini_output": 0.043926,
+    "gpt5_mini_total": 0.058357,
+    "embedding": 2.38e-06,
+    "total": 0.05835938
+  },
+  "api_calls": [
+    {
+      "timestamp": "2026-01-14T18:50:02.872177",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 30,
+      "output_tokens": 0,
+      "total_tokens": 30,
+      "context": {
+        "article_index": 6,
+        "keyword": "Interactions entre décaissement REER/FERR et récupération de la Sécurité de la vieillesse (SV)",
+        "course": "negp",
+        "module": 10
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:51:17.104380",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11893,
+      "output_tokens": 4820,
+      "total_tokens": 16713,
+      "context": {
+        "article_index": 6,
+        "keyword": "Interactions entre décaissement REER/FERR et récupération de la Sécurité de la vieillesse (SV)",
+        "course": "negp",
+        "module": 10,
+        "title": "Comprendre Interactions entre décaissement REER/FERR et récupération de la Sécurité de la vieillesse (SV) : Guide Complet pour Investisseurs",
+        "context_words": 6965
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:51:18.839383",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 16,
+      "output_tokens": 0,
+      "total_tokens": 16,
+      "context": {
+        "article_index": 7,
+        "keyword": "Conversion des REER en FERR et retraits minimums",
+        "course": "negp",
+        "module": 10
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:52:14.458826",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11864,
+      "output_tokens": 3713,
+      "total_tokens": 15577,
+      "context": {
+        "article_index": 7,
+        "keyword": "Conversion des REER en FERR et retraits minimums",
+        "course": "negp",
+        "module": 10,
+        "title": "Comprendre Conversion des REER en FERR et retraits minimums : Guide Complet pour Investisseurs",
+        "context_words": 6998
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:52:16.253912",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 32,
+      "output_tokens": 0,
+      "total_tokens": 32,
+      "context": {
+        "article_index": 8,
+        "keyword": "Arbitrage entre RAP (RAP), CELIAPP (FHSA) et contributions REER pour l'achat d'une première maison",
+        "course": "negp",
+        "module": 10
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:53:17.867511",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11814,
+      "output_tokens": 3944,
+      "total_tokens": 15758,
+      "context": {
+        "article_index": 8,
+        "keyword": "Arbitrage entre RAP (RAP), CELIAPP (FHSA) et contributions REER pour l'achat d'une première maison",
+        "course": "negp",
+        "module": 10,
+        "title": "Comprendre Arbitrage entre RAP (RAP), CELIAPP (FHSA) et contributions REER pour l'achat d'une première maison : Guide Complet pour Investisseurs",
+        "context_words": 6964
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:53:19.583711",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 19,
+      "output_tokens": 0,
+      "total_tokens": 19,
+      "context": {
+        "article_index": 9,
+        "keyword": "Fractionnement du revenu de retraite et REER de conjoint",
+        "course": "negp",
+        "module": 10
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:54:40.832377",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11915,
+      "output_tokens": 5385,
+      "total_tokens": 17300,
+      "context": {
+        "article_index": 9,
+        "keyword": "Fractionnement du revenu de retraite et REER de conjoint",
+        "course": "negp",
+        "module": 10,
+        "title": "Comprendre Fractionnement du revenu de retraite et REER de conjoint : Guide Complet pour Investisseurs",
+        "context_words": 7059
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:54:42.484590",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 22,
+      "output_tokens": 0,
+      "total_tokens": 22,
+      "context": {
+        "article_index": 10,
+        "keyword": "Désignation de bénéficiaire et conséquences fiscales au décès",
+        "course": "negp",
+        "module": 10
+      }
+    },
+    {
+      "timestamp": "2026-01-14T18:55:43.850200",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10238,
+      "output_tokens": 4101,
+      "total_tokens": 14339,
+      "context": {
+        "article_index": 10,
+        "keyword": "Désignation de bénéficiaire et conséquences fiscales au décès",
+        "course": "negp",
+        "module": 10,
+        "title": "Comprendre Désignation de bénéficiaire et conséquences fiscales au décès : Guide Complet pour Investisseurs",
+        "context_words": 6023
+      }
+    }
+  ],
+  "total_calls": 10
+}

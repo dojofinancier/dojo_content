@@ -1,0 +1,81 @@
+Il peut également être utile de tracer un schéma
+chronologique afin de bien suivre les versements et le moment où ils surviennent.
+Si 0 correspond à aujourd’hui, le schéma chronologique ressemblerait à celui-ci pour le problème que nous
+tentons de résoudre :
+0 ..............1 ................2 ..............3 ...............4 ..............5 ...............6 .............7 ................8 ..............9
+? 0 0 0 0 10 000 10 000 10 000 10 000 0
+La première étape consiste à trouver la valeur des versements périodiques différés comme s’ils commençaient
+aujourd’hui (l’équivalent de versements de début de période). La seconde consiste à trouver la valeur en date
+d’aujourd’hui de la valeur actualisée des versements de début de période déterminée à l’étape précédente.
+Le processus en deux étapes figure ci-dessous.
+A. Valeur actualisée des versements de début de période
+Il s’agit de quatre versements de 10 000 $ effectués dès le début de la première période. Les fonds investis
+rapporteront 7 %.
+Réglez la calculatrice au mode BGN, puis effectuez le calcul suivant :
+1. Saisissez 4, puis appuyez sur N pour obtenir 4
+2. Saisissez 7, puis appuyez sur I/Y pour obtenir 7
+3. Saisissez −10 000, puis appuyez sur PMT pour obtenir −10 000
+4. Saisissez 0, puis appuyez sur FV pour obtenir 0
+5. Appuyez sur COMP PV pour obtenir 36 243,16044
+© CSI
+
+--- Page 35 ---
+CHAPITRE 4 ÉVALUER LA SITUATION FINANCIÈRE ACTUELLE DU CLIENT 4 • 35
+EXEMPLE
+(suite)
+Par conséquent, dans cinq ans, Dev aura besoin de 36 243,16 $ pour payer quatre années d’études universitaires.
+B. Valeur actualisée, à la date du jour, de la valeur actualisée des versements de début de période
+Vous devez maintenant établir le montant que Dev devra investir aujourd’hui afin de disposer de 36 243,16 $
+dans cinq ans. Il s’agit là d’un calcul simple de valeur actualisée dans lequel la valeur capitalisée est 36 243,16 $.
+Remettez votre calculatrice en mode END, puis effectuez le calcul suivant :
+1. Saisissez 5, puis appuyez sur N pour obtenir 5
+2. Saisissez 7, puis appuyez sur I/Y pour obtenir 7
+3. Saisissez 0, puis appuyez sur PMT pour obtenir 0
+4. Saisissez 36 243,16044, puis appuyez sur FV pour obtenir 36 243,16044
+5. Appuyez sur COMP PV pour arriver à −25 840,8725
+Donc, si Dev investit aujourd’hui la somme de 25 840,87 $ à 7 %, il aura dans cinq ans 36 243,16 $. Cette somme
+permettra à l’étudiant d’effectuer un retrait de 10 000 $ l’an pendant quatre ans au début de chaque année
+universitaire pour couvrir ses droits de scolarité. Après le dernier retrait de 10 000 $, le solde du placement sera de zéro.
+VERSEMENTS INÉGAUX
+Jusqu’à présent, nous avons vu plusieurs exemples de versements périodiques où les montants sont égaux (constants).
+Il arrive toutefois qu’on doive calculer la valeur actualisée ou capitalisée d’une série de versements inégaux.
+Il est malheureusement impossible d’utiliser les fonctions de valeur temporelle de l’argent standards pour calculer
+la valeur actualisée et la valeur capitalisée de versements inégaux. Ces fonctions ne peuvent servir qu’à calculer des
+versements périodiques égaux. Pour calculer la valeur actualisée ou capitalisée d’une série de versements inégaux,
+vous devez calculer la valeur actualisée ou capitalisée de chacun des versements, pour ensuite les additionner.
+EXEMPLE
+Votre cliente Maria a un placement qui donne lieu à des rentrées de fonds de 1 000 $ à la fin de la 1re année, de
+2 000 $ à la fin de la 2e année et de 500 $ à la fin de la 3e année. Le taux d’intérêt annuel est de 10 %. Elle veut
+savoir quelle sera la valeur de son placement à la fin des trois ans.
+Vous pouvez calculer la valeur capitalisée de ces versements de la façon suivante :
+1. FV du versement de l’année 1 : 1 000 $ × 1,102 = 1 210 $
+2. FV du versement de l’année 2 : 2 000 $ × 1,102 = 1 210 $
+3. FV du versement de l’année 3 : 500 $ × 1,102 = 1 210 $
+4. Valeur capitalisée totale = 1 210 $ + 2 200 $ + 500 $ = 3 910 $
+La valeur capitalisée de ces versements à la fin de la 3e année est de 3 910 $.
+Vous pouvez calculer la valeur actualisée des versements ci-dessus de la façon suivante :
+1. PV du versement de l’année 1 : 1 000 $ ÷ 1,10 = 909,09 $
+2. PV du versement de l’année 2 : 2 000 $ ÷ 1,102 = 1 652,89 $
+3. PV du versement de l’année 3 : 500 $ ÷ 1,103 = 375,66 $
+4. Valeur actualisée totale = 909,09 $ + 1 652,89 $ + 375,66 $ = 2 937,64 $
+La valeur actualisée de ces versements est donc de 2 937,64 $.
+© CSI
+
+--- Page 36 ---
+4 • 36 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 1
+DÉTERMINATION DE LA DURÉE DE LA PÉRIODE, DU TAUX D’INTÉRÊT ET DU MONTANT
+DES PAIEMENTS
+Nous nous sommes concentrés jusqu’à présent sur le calcul de la valeur actualisée et de la valeur capitalisée.
+Toutefois, il peut arriver que les clients connaissent la valeur actualisée et la valeur capitalisée et vous demandent de
+trouver une autre valeur, comme le montant des apports, le taux d’intérêt ou le nombre d’années requises pour que
+la valeur actualisée fructifie et devienne la valeur capitalisée. Comme il a été mentionné précédemment, vous avez
+besoin d’au moins quatre variables du calcul relatif à la valeur temporelle de l’argent pour trouver la cinquième.
+La section suivante comprend des problèmes types que vous serez appelé à résoudre. La façon la plus simple de les
+résoudre consiste à utiliser les fonctions de valeur temporelle de l’argent de votre calculatrice.
+DÉTERMINATION DU NOMBRE DE PÉRIODES
+Dans certains cas, vous devrez trouver la durée (c.-à-d., le nombre d’années) nécessaire à l’atteinte d’une valeur
+capitalisée donnée. L’exemple suivant illustre deux situations qui exigent de déterminer le nombre de périodes.
+EXEMPLE
+Lucas, votre client, investit 10 000 $ à un taux d’intérêt de 10 % composé une fois l’an. Il souhaite savoir combien
+d’années il faudra pour que son placement atteigne 50 000 $. Dans ce cas, vous connaissez toutes les variables
+du calcul relatif à la valeur temporelle de l’argent, à l’exception de N. Vous pouvez facilement trouver cette

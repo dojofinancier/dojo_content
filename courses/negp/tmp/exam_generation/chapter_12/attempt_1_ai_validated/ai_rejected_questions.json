@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller en gestion de patrimoine explique à un nouveau client les sources de financement du Régime de pensions du Canada. Parmi les affirmations suivantes concernant le financement du RPC, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Le RPC est financé en partie à même les recettes fiscales générales du gouvernement fédéral.",
+        "B": "Le Régime de pensions du Canada est administré conjointement par les provinces participantes.",
+        "C": "Les employeurs contribuent une part égale à celle des employés, soit 5,95% du salaire total.",
+        "D": "Les cotisations au RPC sont investies exclusivement dans des obligations du gouvernement fédéral."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le RPC est un régime contributif autonome financé exclusivement par les cotisations obligatoires des employés, des employeurs et des travailleurs indépendants, ainsi que par les rendements des investissements réalisés par l'Office d'investissement du RPC. Contrairement à certains programmes sociaux, le RPC n'est jamais financé par les recettes fiscales générales du gouvernement fédéral. Cette structure de financement garantit la viabilité à long terme du régime et son indépendance vis-à-vis du budget gouvernemental.",
+      "concept_tested": "Sources de financement du RPC - régime contributif",
+      "difficulty_notes": "Cette question teste la capacité à identifier l'erreur parmi des affirmations qui peuvent sembler plausibles. La confusion vient du fait que d'autres programmes gouvernementaux utilisent les recettes fiscales.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le RPC avec l'ancien modèle de financement (pré-1997) où les fonds étaient prêtés aux provinces, ou croire que les fonds publics doivent être investis uniquement dans des titres gouvernementaux pour des raisons de sécurité."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le taux est correct (5,95% en 2024), mais un candidat pourrait oublier que ce taux s'applique seulement au salaire ouvrant droit à pension (entre le minimum et le maximum), et non au salaire total, créant ainsi une affirmation techniquement inexacte."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait savoir que les provinces ont un rôle dans les modifications du RPC (consentement d'au moins 2/3 des provinces représentant 2/3 de la population), mais confondre gouvernance/modifications avec administration quotidienne qui relève du fédéral."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:26:04.314808",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:26:25.509368",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente plusieurs faiblesses qui justifient son rejet. Bien que le contenu soit aligné avec les normes du RPC et la terminologie soit appropriée, la question souffre de problèmes significatifs:\n\n1. **Formulation ambiguë de la question (Critère 9 - Clarté):** La question demande l'affirmation « INCORRECTE » mais l'explication fournie affirme que l'option A est « correcte ». Cette contradiction majeure crée une confusion sur la réponse attendue. L'explication affirme « A est correcte », ce qui contredit la demande de l'affirmation INCORRECTE.\n\n2. **Qualité médiocre des distracteurs (Critère 4):** Les options B, C et D contiennent des erreurs factuelles graves qui les rendent évidentes à rejeter pour un candidat ayant étudié le matériel:\n   - Option B: Le RPC est administré par le Conseil du Trésor fédéral et l'Office d'investissement du RPC, pas par les provinces participantes de manière conjointe\n   - Option C: Les taux de cotisation actuels sont différents (5,95% est un chiffre ancré mais les candidats du CFP/CSC connaîtront les taux actuels)\n   - Option D: La déclaration est factuellement incorrecte - l'OIRPC investit dans un portefeuille diversifié, pas exclusivement en obligations fédérales\n\n3. **Niveau de difficulté insuffisant (Critère 2):** Avec trois options manifestement fausses et une subtile, la question devient un simple repérage plutôt qu'un test de compréhension. Un candidat peut éliminer B, C et D rapidement sans raisonnement approfondi.\n\n4. **Compétences cognitives faibles (Critère 3):** La question teste surtout la reconnaissance plutôt que l'application ou l'analyse. Elle ne force pas un raisonnement multicouche ni une logique d'élimination sophistiquée.\n\n5. **Incohérence de l'explication:** L'explication mentionne que « A est correcte » mais ne clarifie pas pourquoi c'est l'affirmation INCORRECTE cherchée. Cette formulation maladroite rend l'explication confuse malgré son contenu factuel.\n\n6. **Scenario peu réaliste pour la pratique (Critère 6):** L'introduction du conseiller en gestion de patrimoine expliquant le financement du RPC est générique et n'ajoute pas de contexte professionnel authentique.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.65,
+          "cognitive_skill": 0.6,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.75,
+          "anti_pattern_detection": 0.7,
+          "explanation_quality": 0.7,
+          "clarity": 0.8,
+          "overall": 0.71,
+          "_token_usage": {
+            "input_tokens": 2777,
+            "output_tokens": 1463
+          }
+        },
+        "timestamp": "2026-01-09T12:26:40.288574",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:26:43.643543",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

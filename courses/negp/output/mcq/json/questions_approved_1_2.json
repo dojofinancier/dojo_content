@@ -1,0 +1,1590 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Vous \u00e9valuez trois prospects : (A) un couple dont la r\u00e9sidence principale vaut 800 000 $ et qui d\u00e9tient 300 000 $ en placements non enregistr\u00e9s; (B) un entrepreneur ayant une participation non cot\u00e9e de 1,5 M$ et 200 000 $ en liquidit\u00e9s; (C) une personne seule d\u00e9tenant 1,1 M$ en placements liquides et 100 000 $ de dettes \u00e0 long terme. Lequel est consid\u00e9r\u00e9 comme client \u00e0 valeur nette \u00e9lev\u00e9e selon le crit\u00e8re d'actifs de placement ?",
+      "options": {
+        "A": "Le prospect B \u2014 comptabiliser la participation non cot\u00e9e (1,5 M$) plus 200 000 $ en liquidit\u00e9s donne 1,7 M$ d'actifs.",
+        "B": "Le prospect C \u2014 ses placements liquides nets atteignent 1 000 000 $ (1,1 M$ moins 100 000 $ de dettes).",
+        "C": "Le prospect C \u2014 si on ne d\u00e9duit pas la dette de 100 000 $, ses placements bruts de 1,1 M$ atteignent le seuil de 1 M$.",
+        "D": "Le prospect A \u2014 additionner la r\u00e9sidence principale (800 000 $) et 300 000 $ de placements donne 1,1 M$ d'actifs."
+      },
+      "correct_answer": "B",
+      "concept_tested": "D\u00e9finition de client \u00e0 valeur nette \u00e9lev\u00e9e (actifs de placement liquides, exclusions et d\u00e9duction des passifs)",
+      "difficulty_notes": "N\u00e9cessite d'exclure la r\u00e9sidence et les participations non liquides et de d\u00e9duire les passifs \u2014 pi\u00e8ge fr\u00e9quent si on additionne simplement les montants bruts.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "On peut croire qu'une participation priv\u00e9e constitue un actif de placement liquide, d'o\u00f9 1,7 M$."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Certains candidats incluent la r\u00e9sidence principale parmi les actifs de placement et atteignent 1,1 M$."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Un candidat pourrait omettre la d\u00e9duction des passifs et consid\u00e9rer les 1,1 M$ bruts comme suffisants."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:24:56.999989",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Les actifs de placement s'entendent des placements liquides nets (la r\u00e9sidence principale et les participations non liquides sont exclues) et il faut d\u00e9duire les dettes connexes; pour C, 1 100 000 $ de placements moins 100 000 $ de dettes = 1 000 000 $, donc le seuil est atteint. C'est l'application directe de la d\u00e9finition de client \u00e0 valeur nette \u00e9lev\u00e9e bas\u00e9e sur les actifs de placement nets.\n\nPourquoi A est incorrecte: La participation non cot\u00e9e est exclue des actifs de placement liquides, on ne peut pas additionner 1,5 M$ non liquide. \nPourquoi D est incorrecte: La r\u00e9sidence principale (800 000 $) est exclue des actifs de placement, donc on ne peut pas l'ajouter aux 300 000 $. \nPourquoi C est incorrecte: On doit d\u00e9duire la dette de 100 000 $ pour calculer les actifs de placement nets, donc 1,100,000 $ brut n'est pas retenu.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.344954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Question bien con\u00e7ue et adapt\u00e9e aux examens de finance r\u00e9glementaire canadienne. Elle teste correctement l'application de la d\u00e9finition d'un client \u00e0 valeur nette \u00e9lev\u00e9e bas\u00e9e sur les actifs de placement nets, inclut des profils r\u00e9alistes et des distracteurs p\u00e9dagogiquement pertinents, et fournit une explication compl\u00e8te. D\u00e9tail par crit\u00e8re :\n\n1) Alignement avec le contenu (1.0) : La question se rattache directement au concept r\u00e9glementaire pertinent (actifs de placement nets pour la d\u00e9finition de client \u00e0 valeur nette \u00e9lev\u00e9e) et emploie la terminologie attendue. La langue est correcte et il n'y a pas de r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou \u00ab mat\u00e9riel \u00bb. \n\n2) Calibration de la difficult\u00e9 (0.9) : Niveau appropri\u00e9 pour un examen : il faut conna\u00eetre l'exclusion de la r\u00e9sidence principale et des participations non cot\u00e9es, puis appliquer un calcul simple (d\u00e9duction de la dette). L'effort requis correspond bien \u00e0 la dur\u00e9e cible d'une question MCQ (\u2248 60\u201390 s). \n\n3) Ciblage des comp\u00e9tences cognitives (0.9) : La question exige application de r\u00e8gles + calcul num\u00e9rique (raisonnement en deux \u00e9tapes), pas seulement rep\u00e9rage d'un mot-cl\u00e9. \n\n4) Qualit\u00e9 des distracteurs (0.95) : Les distracteurs refl\u00e8tent des erreurs courantes (inclure participation non cot\u00e9e, ne pas d\u00e9duire la dette, inclure la r\u00e9sidence principale). Ils sont plausibles, factuellement fond\u00e9s dans des contextes erron\u00e9s, et semblent bien \u00e9quilibr\u00e9s. \n\n5) Pr\u00e9cision num\u00e9rique et calcul (1.0) : Toutes les valeurs n\u00e9cessaires sont fournies, le calcul est simple et sans ambigu\u00eft\u00e9 (1 100 000 $ - 100 000 $ = 1 000 000 $). Aucun probl\u00e8me d'arrondi ni d'unit\u00e9s. \n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Profils clients cr\u00e9dibles et r\u00e9alistes; information ni surabondante ni trop r\u00e9duite. \n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d'anti-mod\u00e8le significatif (aucune option ne diff\u00e8re seulement par formulation mineure, pas d'utilisation abusive de mots absolus, pas de pattern \u00e9vident dans le placement de la bonne r\u00e9ponse). L\u00e9g\u00e8re diff\u00e9rence de longueur entre options, mais pas probl\u00e9matique. \n\n8) Qualit\u00e9 de l'explication (1.0) : L'explication fournie est claire, p\u00e9dagogique, et pr\u00e9cise pourquoi la bonne r\u00e9ponse est correcte et pourquoi les autres sont incorrectes. Elle \u00e9vite l'appel \u00e0 l'autorit\u00e9 sans explication. \n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : Formulation claire en fran\u00e7ais correct. Petit b\u00e9mol : les options sont pr\u00e9sent\u00e9es comme un objet JSON avec s\u00e9quences d'\u00e9chappement (\u0000) dans l'exemple \u2014 ceci est un artefact de formatage et non une faiblesse conceptuelle, mais \u00e0 corriger pour la pr\u00e9sentation finale.\n\nConclusion : La question satisfait aux crit\u00e8res de qualit\u00e9 et peut \u00eatre approuv\u00e9e pour utilisation en pr\u00e9paration d'examen.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.96,
+          "_token_usage": {
+            "prompt_tokens": 2383,
+            "completion_tokens": 2122,
+            "total_tokens": 4505
+          }
+        },
+        "timestamp": "2026-01-07T11:41:57.574244"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Avant de r\u00e9f\u00e9rer un client \u00e0 valeur nette \u00e9lev\u00e9e \u00e0 un sp\u00e9cialiste (p. ex. fiscaliste ou gestionnaire de cr\u00e9dit), quelle d\u00e9marche r\u00e9glementaire le conseiller doit-il effectuer en priorit\u00e9 ?",
+      "options": {
+        "A": "Compl\u00e9ter la proc\u00e9dure KYC/KYP et documenter l'\u00e9valuation de la convenance (diligence raisonnable sur les besoins et la situation du client).",
+        "B": "Valider d'abord les caract\u00e9ristiques et frais des produits propos\u00e9s par le sp\u00e9cialiste pour s'assurer que la solution est compatible avec le profil du client.",
+        "C": "Confirmer la capacit\u00e9 d'emprunt et effectuer une analyse de cr\u00e9dit approfondie avant la r\u00e9f\u00e9rence \u00e0 un gestionnaire de cr\u00e9dit afin d'\u00e9valuer la solvabilit\u00e9.",
+        "D": "Obtenir les d\u00e9clarations fiscales et une analyse fiscale pr\u00e9liminaire avant de r\u00e9f\u00e9rer, pour \u00e9valuer les cons\u00e9quences fiscales potentielles."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Obligations de connaissance du client (KYC/KYP) et convenance avant recommandations ou r\u00e9f\u00e9rences",
+      "difficulty_notes": "Peut \u00eatre confondu avec des obligations de simple divulgation ou avec la seule formalit\u00e9 de la r\u00e9f\u00e9rence; ici l'accent est sur l'\u00e9valuation pr\u00e9alable de la convenance.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "On peut penser qu'il est important d'\u00e9valuer l'impact fiscal avant d'orienter le client vers un fiscaliste."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut juger prioritaire de v\u00e9rifier la solvabilit\u00e9 avant la r\u00e9f\u00e9rence, confondant analyse de cr\u00e9dit et \u00e9valuation globale du client."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait privil\u00e9gier l'examen des produits du sp\u00e9cialiste pour d\u00e9terminer l'ad\u00e9quation plut\u00f4t que d'\u00e9valuer d'abord la situation du client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:24:56.999989",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Avant toute r\u00e9f\u00e9rence, le conseiller doit compl\u00e9ter la proc\u00e9dure KYC/KYP et documenter l'\u00e9valuation de la convenance pour s'assurer que la recommandation ou la r\u00e9f\u00e9rence correspond aux objectifs, \u00e0 la tol\u00e9rance au risque, \u00e0 la situation financi\u00e8re et aux besoins du client. Cela refl\u00e8te l'obligation r\u00e9glementaire de connaissance du client et prot\u00e8ge contre des r\u00e9f\u00e9rences inappropri\u00e9es qui pourraient nuire au client. Pourquoi D est incorrecte: Obtenir des d\u00e9clarations fiscales et une analyse pr\u00e9liminaire saute l'\u00e9tape essentielle de connaissance et de convenance que le conseiller doit documenter avant de transf\u00e9rer le client \u00e0 un fiscaliste. Pourquoi C est incorrecte: Confirmer la capacit\u00e9 d'emprunt et faire une analyse de cr\u00e9dit sont des t\u00e2ches du sp\u00e9cialiste et ne remplacent pas l'obligation pr\u00e9alable du conseiller de r\u00e9aliser la KYC/KYP et l'\u00e9valuation de convenance. Pourquoi B est incorrecte: V\u00e9rifier d'abord les caract\u00e9ristiques et frais des produits suppose une solution pr\u00e9d\u00e9finie alors que le point de d\u00e9part doit \u00eatre l'\u00e9valuation KYC/KYP pour d\u00e9terminer le besoin r\u00e9el du client.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.345954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement du contenu (1.0) : La question porte clairement sur une exigence r\u00e9glementaire de pratique (KYC/KYP et \u00e9valuation de convenance) et emploie la terminologie pertinente. La formulation est bien adapt\u00e9e au domaine de la finance r\u00e9glementaire canadienne.\n\n2) Calibration de la difficult\u00e9 (0.8) : La question mesure essentiellement une obligation proc\u00e9durale fondamentale (priorit\u00e9 de la KYC/convenance avant toute r\u00e9f\u00e9rence). C'est une bonne question d'examen r\u00e9glementaire, r\u00e9aliste pour un contexte de certification, mais elle reste relativement factuelle et de difficult\u00e9 mod\u00e9r\u00e9e plut\u00f4t que fortement analytique.\n\n3) Ciblage des comp\u00e9tences cognitives (0.8) : La question exige l'application d'un principe r\u00e9glementaire \u00e0 une situation pratique (r\u00e9f\u00e9rence \u00e0 un sp\u00e9cialiste) \u2014 davantage qu'un simple rappel de d\u00e9finition. Elle n'implique pas de calculs ni de raisonnement en plusieurs \u00e9tapes complexes, mais teste un comportement professionnel attendu.\n\n4) Qualit\u00e9 des distracteurs (0.9) : Les trois distracteurs sont plausibles et repr\u00e9sentent des erreurs courantes (se focaliser sur le produit, effectuer des analyses r\u00e9serv\u00e9es au sp\u00e9cialiste, pr\u00e9sumer des informations fiscales). Ils ne sont pas aberrants et leur formulation est homog\u00e8ne.\n\n5) Pr\u00e9cision num\u00e9rique (1.0) : Aucun \u00e9l\u00e9ment num\u00e9rique requis ; crit\u00e8re satisfait.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : La situation est r\u00e9aliste et professionnelle \u2014 r\u00e9f\u00e9rer un client HNW \u00e0 un fiscaliste ou gestionnaire de cr\u00e9dit est courant, et la question refl\u00e8te bien les \u00e9tapes appropri\u00e9es.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'utilisation abusive d'absolus, pas de r\u00e9ponses r\u00e9p\u00e9titives, longueur des options \u00e9quilibr\u00e9e. Le seul point mineur est l'utilisation d'acronymes anglais (KYC/KYP) sans version fran\u00e7aise pleine, mais ce n'est pas un anti-mod\u00e8le majeur.\n\n8) Qualit\u00e9 de l'explication (0.9) : L'explication fournie est claire et p\u00e9dagogique : elle pr\u00e9cise pourquoi A est correcte et pourquoi B, C et D sont inappropri\u00e9es en tant que priorit\u00e9s. Elle ajoute de la valeur \u00e9ducative.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : Le fran\u00e7ais est correct et la question est compr\u00e9hensible. Remarque mineure : certains caract\u00e8res Unicode apparaissent dans l'exemple transmis (s\u00e9quences d'\u00e9chappement) \u2014 ceci rel\u00e8ve davantage de la transmission du fichier que du contenu p\u00e9dagogique.\n\nConclusion : La question est de bonne qualit\u00e9 et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle respecte les exigences essentielles (priorit\u00e9 KYC/convenance avant toute r\u00e9f\u00e9rence) et offre des distracteurs plausibles. Le score global (\u22480,92) montre qu'elle peut \u00eatre approuv\u00e9e telle quelle avec quelques am\u00e9liorations stylistiques possibles.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2355,
+            "completion_tokens": 2212,
+            "total_tokens": 4567
+          }
+        },
+        "timestamp": "2026-01-07T11:42:04.855456"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Quelle caract\u00e9ristique distingue typiquement une maison de courtage de plein exercice, int\u00e9gr\u00e9e \u00e0 une grande institution, dans la prestation de services aux clients \u00e0 valeur nette \u00e9lev\u00e9e ?",
+      "options": {
+        "A": "Elle met l'accent sur la fourniture de conseils fiscaux transfrontaliers et de structuration offshore pour r\u00e9duire l'imp\u00f4t, en s'appuyant sur des \u00e9quipes sp\u00e9cialis\u00e9es en fiscalit\u00e9 internationale.",
+        "B": "Elle propose une gestion discr\u00e9tionnaire fortement personnalis\u00e9e, ax\u00e9e sur l'allocation d'actifs et la gestion active, en privil\u00e9giant solutions d'investissement plut\u00f4t que la coordination de services bancaires et cr\u00e9dit.",
+        "C": "Elle privil\u00e9gie des strat\u00e9gies de trading fr\u00e9quent et des services d'ex\u00e9cution avanc\u00e9e pour optimiser les rendements \u00e0 court terme des clients fortun\u00e9s, en centralisant l'ex\u00e9cution et la recherche internes.",
+        "D": "Elle est structur\u00e9e pour offrir un large \u00e9ventail de produits et de services int\u00e9gr\u00e9s (par exemple cr\u00e9dits, tr\u00e9sorerie et services de banque priv\u00e9e) destin\u00e9s aux clients \u00e0 valeur nette \u00e9lev\u00e9e."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Canaux et mod\u00e8les d'affaires en gestion de patrimoine \u2014 r\u00f4le des maisons de courtage de plein exercice et services int\u00e9gr\u00e9s",
+      "difficulty_notes": "Demande de distinguer les services int\u00e9gr\u00e9s des mod\u00e8les plus restreints (robo\u2011conseillers, firmes sp\u00e9cialis\u00e9es); attention aux formulations g\u00e9n\u00e9rales sur 'service complet'.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les grandes institutions disposent d'\u00e9quipes d'ex\u00e9cution et de recherche; un candidat peut penser qu'elles mettent l'accent sur le trading actif pour les clients HNW."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La fiscalit\u00e9 internationale est un service r\u00e9el pour certains clients HNW; un candidat peut confondre ce service sp\u00e9cialis\u00e9 avec le r\u00f4le central d'une maison de courtage int\u00e9gr\u00e9e."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La gestion discr\u00e9tionnaire est un \u00e9l\u00e9ment cl\u00e9 pour les clients fortun\u00e9s; un candidat peut imaginer que l'accent est port\u00e9 uniquement sur les portefeuilles, n\u00e9gligeant l'int\u00e9gration multi-produits."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:24:56.999989",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Les maisons de courtage de plein exercice int\u00e9gr\u00e9es \u00e0 une grande institution offrent un guichet unique combinant produits de cr\u00e9dit, services de tr\u00e9sorerie et banque priv\u00e9e, ce qui permet de r\u00e9pondre aux besoins financiers complets et coordonn\u00e9s des clients \u00e0 valeur nette \u00e9lev\u00e9e. Ce mod\u00e8le d'affaires favorise l'int\u00e9gration et la personnalisation des solutions interconnect\u00e9es plut\u00f4t que la simple focalisation sur un seul type de service. Pourquoi C est incorrecte: Les strat\u00e9gies de trading fr\u00e9quent et l'ex\u00e9cution avanc\u00e9e rel\u00e8vent surtout de courtiers sp\u00e9cialis\u00e9s et ne d\u00e9crivent pas le r\u00f4le int\u00e9grateur d'une banque de plein exercice. Pourquoi A est incorrecte: Le conseil fiscal transfrontalier peut \u00eatre offert, mais ce n'est pas la caract\u00e9ristique distinctive principale d'une maison int\u00e9gr\u00e9e ax\u00e9e sur l'offre globale de produits bancaires et de cr\u00e9dit. Pourquoi B est incorrecte: Une gestion discr\u00e9tionnaire personnalis\u00e9e existe, mais elle met l'accent sur la gestion d'actifs plut\u00f4t que sur la coordination \u00e9largie des services bancaires et de cr\u00e9dit qui d\u00e9finit une maison de courtage de plein exercice int\u00e9gr\u00e9e.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.346954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e pour tester la compr\u00e9hension des mod\u00e8les de distribution de services aux clients fortun\u00e9s. Elle utilise une terminologie professionnelle et propose des distracteurs plausibles, ce qui favorise un vrai exercice d'\u00e9limination plut\u00f4t qu'une r\u00e9ponse par simple rep\u00e9rage de mot-cl\u00e9.\n\nPoints forts :\n- Alignement conceptuel : la question cible un concept pertinent (maison de courtage de plein exercice int\u00e9gr\u00e9e \u00e0 une grande institution) employant un vocabulaire professionnel appropri\u00e9.\n- Distracteurs de qualit\u00e9 : A, B et C sont plausibles dans diff\u00e9rents contextes et correspondent \u00e0 erreurs communes de candidats (confusion entre services fiscaux, gestion d'actifs discr\u00e9tionnaire et courtiers d'ex\u00e9cution).\n- R\u00e9alisme : le sc\u00e9nario conceptuel est professionnel et repr\u00e9sentatif des structures du march\u00e9 (banque int\u00e9gr\u00e9e offrant guichet unique).\n- Explication fournie : l'explication justifie correctement la bonne r\u00e9ponse et explique bri\u00e8vement pourquoi les autres options sont moins appropri\u00e9es.\n- Num\u00e9rique : non applicable ici (pas de calculs), trait\u00e9 correctement.\n\nPoints \u00e0 am\u00e9liorer :\n- Calibration de la difficult\u00e9 : la question est surtout de type reconnaissance/compr\u00e9hension ; pour un examen de niveau avanc\u00e9 on pourrait demander davantage d'application ou d'analyse (p. ex. ajouter un bref profil client et demander quelle offre r\u00e9pond le mieux \u00e0 ses besoins conflictuels) afin d'augmenter la charge cognitive.\n- Formulation et tonalit\u00e9 : l'option A utilise l'expression \u00ab structuration offshore pour r\u00e9duire l'imp\u00f4t \u00bb, qui peut para\u00eetre juridiquement charg\u00e9e et sugg\u00e9rer des pratiques controvers\u00e9es. Mieux vaudrait parler d'\u00ab optimisation fiscale transfrontali\u00e8re conforme \u00bb ou simplement \u00ab conseils fiscaux transfrontaliers \u00bb. De plus, le texte source des options contient des caract\u00e8res unicode \u00e9chapp\u00e9s (r\\u00e9duire, etc.) \u2014 s'assurer des accents corrects dans la version finale.\n- Explication des distracteurs : l'explication est correcte mais pourrait \u00eatre plus p\u00e9dagogique en pr\u00e9cisant, par exemple, que B (gestion discr\u00e9tionnaire) est une composante possible d'une maison int\u00e9gr\u00e9e mais ne d\u00e9crit pas la caract\u00e9ristique distinctive (l'int\u00e9gration multi-produits et la coordination bancaire/cr\u00e9dit).\n- Longueur des options : l\u00e9g\u00e8re variation de longueur entre options (A et B plus longues). Ce n'est pas r\u00e9dhibitoire mais id\u00e9alement les options devraient \u00eatre de longueur comparable pour \u00e9viter d'induire un biais involontaire.\n\nConclusion : la question est appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne, p\u00e9dagogique et approuvable apr\u00e8s petites r\u00e9visions (clarification d'un terme sensible et corrections d'encodage).",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.8,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2449,
+            "completion_tokens": 2166,
+            "total_tokens": 4615
+          }
+        },
+        "timestamp": "2026-01-07T11:42:00.386005"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Un client fortun\u00e9 retrait\u00e9 vous demande si la \u00ab banque priv\u00e9e \u00bb pourra lui fournir une solution d'assurance vie int\u00e9gr\u00e9e \u00e0 son mandat de gestion de patrimoine. Quelle r\u00e9ponse professionnelle donnez\u2011vous ?",
+      "options": {
+        "A": "La banque priv\u00e9e conseille et coordonne fr\u00e9quemment des solutions d'assurance vie en compl\u00e9ment du mandat, en les int\u00e9grant \u00e0 la planification successorale et fiscale, mais le contrat reste souvent d\u00e9tenu s\u00e9par\u00e9ment et administr\u00e9 via une filiale ou un partenaire sp\u00e9cialis\u00e9.",
+        "B": "Dans certains cas, la banque priv\u00e9e cr\u00e9e et administre des fiducies qui d\u00e9tiennent des polices d'assurance vie pour la planification successorale; on peut donc pr\u00e9senter l'assurance comme int\u00e9gr\u00e9e \u00e0 la strat\u00e9gie patrimoniale sans pour autant confondre contrat et gestion discr\u00e9tionnaire.",
+        "C": "La banque priv\u00e9e propose une gestion int\u00e9gr\u00e9e du patrimoine et peut inclure des solutions d'assurance vie directement dans le mandat discr\u00e9tionnaire, en regroupant gestion d'actifs, planification successorale et contrats assurantiels pr\u00e9sent\u00e9s via ses partenaires.",
+        "D": "La banque priv\u00e9e offre des services fiduciaires, de planification successorale, de gestion discr\u00e9tionnaire et des strat\u00e9gies philanthropiques, mais les produits d'assurance ne font g\u00e9n\u00e9ralement pas partie des services offerts directement dans la prestation de banque priv\u00e9e."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Produits et services typiques offerts par la banque priv\u00e9e (limites concernant les produits d'assurance)",
+      "difficulty_notes": "La difficult\u00e9 vient de l'exception r\u00e9glementaire : les banques peuvent poss\u00e9der des filiales d'assurance, ce qui peut pr\u00eater \u00e0 confusion sur la disponibilit\u00e9 directe des produits d'assurance au sein du service de banque priv\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la capacit\u00e9 de coordination avec l'id\u00e9e que la banque fournit et int\u00e8gre directement les contrats d'assurance dans le mandat discr\u00e9tionnaire."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Reconna\u00eet le r\u00f4le de conseil et de coordination, ce qui semble rapprocher l'assurance du mandat sans pr\u00e9ciser que le produit n'est g\u00e9n\u00e9ralement pas fourni directement par la banque priv\u00e9e."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "S'appuie sur la r\u00e9alit\u00e9 des fiducies d\u00e9tenues par la banque pour conclure que l'assurance fait partie du mandat, en appliquant une r\u00e8gle valide \u00e0 un contexte o\u00f9 le contrat reste distinct."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:27:02.501018",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. La banque priv\u00e9e fournit effectivement des services de planification successorale, de gestion discr\u00e9tionnaire et des services fiduciaires, mais les contrats d'assurance vie ne font g\u00e9n\u00e9ralement pas partie int\u00e9grante du mandat discr\u00e9tionnaire et sont plut\u00f4t offerts via des filiales ou partenaires et d\u00e9tenus/administr\u00e9s s\u00e9par\u00e9ment. Ce point souligne la limite importante test\u00e9e ici : distinguer les services-conseils et de gestion patrimoniale fournis directement par la banque priv\u00e9e des produits d'assurance qui sont souvent distribu\u00e9s et g\u00e9r\u00e9s en dehors du mandat de gestion.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.346954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nPoints forts\n- Pertinence : La question porte sur une distinction professionnelle importante et r\u00e9aliste (services-conseils/planification vs. produits d'assurance d\u00e9tenus et administr\u00e9s s\u00e9par\u00e9ment), ce qui correspond bien aux connaissances attendues en finance priv\u00e9e et r\u00e9glementation au Canada.\n- Langue : La formulation est en fran\u00e7ais correct et professionnelle, les options sont lisibles et le sc\u00e9nario client est cr\u00e9dible (client fortun\u00e9 retrait\u00e9 cherchant int\u00e9gration d'assurance dans le mandat).\n- Distracteurs : A et B sont plausibles et refl\u00e8tent des confusions courantes (coordination/conseil vs. d\u00e9tention via fiducie), C est un distracteur attractif pour ceux qui assimilent \u00abint\u00e9gration\u00bb \u00e0 \u00abinclusion directe dans le mandat\u00bb, et D est une r\u00e9ponse d\u00e9fendable.\n- Realisme et calibration : Niveau appropri\u00e9 pour un examen r\u00e9glementaire \u2014 demande compr\u00e9hension et jugement professionnel plut\u00f4t que simple rappel factuel.\n\nPoints \u00e0 am\u00e9liorer\n- Distinction fine des options : A et B sont proches conceptuellement et contiennent des formulations partiellement redondantes avec l'explication; cela peut rendre l'\u00e9limination plus bas\u00e9e sur nuances de style que sur compr\u00e9hension nette. Il faut s'assurer que chaque distracteur couvre une erreur conceptuelle distincte.\n- Pr\u00e9cision juridique/administrative : L'option C, telle que formul\u00e9e, pourrait \u00eatre interpr\u00e9t\u00e9e comme vraie dans certains cas institutionnels (certaines banques int\u00e8grent effectivement des solutions via filiales au sein d'un package). Il est pr\u00e9f\u00e9rable de pr\u00e9ciser le contexte (par ex. \u00abdans la plupart des banques priv\u00e9es canadiennes, \u2026\u00bb) ou d'\u00e9viter formulations trop cat\u00e9goriques qui pourraient contredire des pratiques institutionnelles vari\u00e9es.\n- Explication : L'explication fournie est correcte mais sommaire. Pour un usage p\u00e9dagogique, il serait utile d'ajouter pourquoi A, B et C sont incorrectes (courte justification pour chaque distracteur) afin d'aider les candidats \u00e0 consolider la distinction entre conseil/coordination, d\u00e9tention par fiducie, et inclusion directe dans un mandat discr\u00e9tionnaire.\n\nEn synth\u00e8se : La question est de bonne qualit\u00e9 pour un examen r\u00e9glementaire et peut \u00eatre approuv\u00e9e telle quelle, mais b\u00e9n\u00e9ficierait d'un l\u00e9ger affinage des options et d'une explication plus p\u00e9dagogique pour maximiser la valeur formative.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.8,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2391,
+            "completion_tokens": 2014,
+            "total_tokens": 4405
+          }
+        },
+        "timestamp": "2026-01-07T11:41:55.374695"
+      }
+    },
+    {
+      "question_id": "q_0007",
+      "question": "Un client \u00e0 valeur nette \u00e9lev\u00e9e souhaite une solution de planification familiale int\u00e9gr\u00e9e (gestion discr\u00e9tionnaire, planification successorale, services fiduciaires) et veut un interlocuteur principal capable d\u2019acc\u00e9der \u00e0 des sp\u00e9cialistes au besoin. Quel mod\u00e8le d\u2019affaires r\u00e9pond le mieux \u00e0 cette attente?",
+      "options": {
+        "A": "Un gestionnaire d\u00e9di\u00e9 au sein d'une banque qui d\u00e9l\u00e8gue \u00e0 partenaires externes sp\u00e9cialis\u00e9s plut\u00f4t que de s'appuyer sur une \u00e9quipe interne.",
+        "B": "Un mod\u00e8le de guichet unique avec un coordinateur externe qui orchestre des sp\u00e9cialistes sous contrat, sans \u00e9quipe interne d\u00e9di\u00e9e.",
+        "C": "Le mod\u00e8le enti\u00e8rement int\u00e9gr\u00e9 (gestion priv\u00e9e de patrimoine/banque priv\u00e9e) offrant une \u00e9quipe multidisciplinaire coordonn\u00e9e.",
+        "D": "Un r\u00e9seau multi-boutique offrant un interlocuteur principal qui oriente vers des sp\u00e9cialistes affili\u00e9s, plut\u00f4t qu'une \u00e9quipe coordonn\u00e9e en interne."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Canaux de distribution en gestion de patrimoine \u2014 mod\u00e8le int\u00e9gr\u00e9 et coordination d'\u00e9quipe",
+      "difficulty_notes": "Distinguer l\u2019int\u00e9gration r\u00e9elle d\u2019un simple r\u00e9seau de recommandations; certains acteurs semi\u2011int\u00e9gr\u00e9s offrent des services similaires mais sans la m\u00eame coordination institutionnelle.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Donne l'impression d'un interlocuteur central ayant acc\u00e8s \u00e0 experts, confondant coordination externe et int\u00e9gration interne."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Semble offrir un responsable unique et l'acc\u00e8s \u00e0 comp\u00e9tences vari\u00e9es, mais la d\u00e9l\u00e9gation externe remplace le pilotage multidisciplinaire interne."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Appara\u00eet comme une solution int\u00e9gr\u00e9e avec un point de contact, mais repose sur des affili\u00e9s externes plut\u00f4t que sur une \u00e9quipe multidisciplinaire interne."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:28:28.317345",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Un mod\u00e8le enti\u00e8rement int\u00e9gr\u00e9 (gestion priv\u00e9e/banque priv\u00e9e) fournit un interlocuteur principal appuy\u00e9 par une \u00e9quipe multidisciplinaire interne coordonn\u00e9e en gestion discr\u00e9tionnaire, planification successorale et services fiduciaires, garantissant acc\u00e8s direct aux sp\u00e9cialistes et responsabilit\u00e9 centralis\u00e9e. Cela illustre le concept des canaux de distribution int\u00e9gr\u00e9s, o\u00f9 la coordination d'\u00e9quipe interne optimise la gouvernance, la confidentialit\u00e9 et la r\u00e9activit\u00e9 pour un client \u00e0 valeur nette \u00e9lev\u00e9e. Pourquoi B est incorrecte: Un coordinateur externe sans \u00e9quipe interne d\u00e9di\u00e9e repose sur sp\u00e9cialistes sous contrat, offrant moins d'int\u00e9gration et de responsabilit\u00e9 centralis\u00e9e. Pourquoi A est incorrecte: Un gestionnaire qui d\u00e9l\u00e8gue surtout \u00e0 partenaires externes n'assure pas la m\u00eame coordination interne ni l'acc\u00e8s imm\u00e9diat \u00e0 sp\u00e9cialistes int\u00e9gr\u00e9s. Pourquoi D est incorrecte: Un r\u00e9seau multi-boutique oriente vers sp\u00e9cialistes affili\u00e9s mais manque d'une \u00e9quipe interne coordonn\u00e9e et d'une responsabilit\u00e9 client unifi\u00e9e.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.348954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e, r\u00e9aliste et adapt\u00e9e \u00e0 un examen sur les mod\u00e8les de distribution en gestion de patrimoine pour clients \u00e0 valeur nette \u00e9lev\u00e9e. Elle utilise un vocabulaire professionnel appropri\u00e9 et ne contient aucune r\u00e9f\u00e9rence probl\u00e9matique au \u00ab texte \u00bb ou \u00e0 une source externe.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement avec le contenu : La question traite directement des mod\u00e8les d\u2019affaires en gestion de patrimoine (int\u00e9gration interne vs recours \u00e0 des partenaires/externe/multi-boutique), ce qui est clairement pertinent pour le programme. La formulation est en bon fran\u00e7ais. (0.9)\n- Calibration de la difficult\u00e9 : Le niveau est appropri\u00e9 pour un examen professionnel \u2014 il exige de distinguer des mod\u00e8les proches et de comprendre leurs implications pour la coordination et la responsabilit\u00e9. Ce n\u2019est pas une question de simple rep\u00e9rage de mot-cl\u00e9, mais elle reste accessible en 60\u201390 secondes. (0.8)\n- Ciblage cognitif : La question sollicite l\u2019application et l\u2019analyse (comparer mod\u00e8les, \u00e9valuer lequel r\u00e9pond le mieux \u00e0 un besoin pr\u00e9cis). Elle favorise un raisonnement d\u2019\u00e9limination. (0.8)\n- Qualit\u00e9 des distracteurs : Les trois distracteurs sont plausibles et r\u00e9alistes; chacun repr\u00e9sente un mod\u00e8le qui pourrait \u00eatre correct dans d\u2019autres contextes, et refl\u00e8te des erreurs courantes de candidats (confondre \u00ab interlocuteur principal \u00bb avec int\u00e9gration r\u00e9elle, penser que coordination externe \u00e9quivaut \u00e0 int\u00e9gration, etc.). Longueurs et style sont coh\u00e9rents. (0.9)\n- Pr\u00e9cision num\u00e9rique : Aucun calcul n\u2019est requis ; il n\u2019y a donc pas de probl\u00e8me li\u00e9 aux nombres ou unit\u00e9s. (1.0)\n- R\u00e9alisme du sc\u00e9nario : Profil client et attentes (solution int\u00e9gr\u00e9e, interlocuteur principal, acc\u00e8s \u00e0 sp\u00e9cialistes) sont typiques et plausibles. (1.0)\n- D\u00e9tection des anti-mod\u00e8les : Pas d\u2019anti-mod\u00e8le significatif : pas d\u2019absolus, options homog\u00e8nes en longueur/complexit\u00e9, et la bonne r\u00e9ponse n\u2019est pas notablement plus longue. (0.9)\n- Qualit\u00e9 de l\u2019explication : L\u2019explication fournie justifie clairement pourquoi C est la meilleure r\u00e9ponse et explique bri\u00e8vement pourquoi les autres options sont inappropri\u00e9es pour ce besoin. Elle est p\u00e9dagogique et non circulaire. (0.9)\n- Clart\u00e9 : Question et options sont claires, professionnelles et exemptes d\u2019ambigu\u00eft\u00e9s majeures. (1.0)\n\nConclusion : La question est approuvable pour un examen de finance/gestion de patrimoine. Elle \u00e9value des connaissances pertinentes et la capacit\u00e9 d\u2019analyse du candidat de mani\u00e8re r\u00e9aliste.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2375,
+            "completion_tokens": 1651,
+            "total_tokens": 4026
+          }
+        },
+        "timestamp": "2026-01-07T11:42:20.221411"
+      }
+    },
+    {
+      "question_id": "q_0008",
+      "question": "Une firme r\u00e9serve ses comptes \u00e0 gestion distincte pour les clients dont l\u2019actif investi d\u00e9passe g\u00e9n\u00e9ralement 1\u20135 millions de dollars. \u00c0 quel type de fournisseur ce crit\u00e8re d\u2019acc\u00e8s est\u2011il le plus typique?",
+      "options": {
+        "A": "Les firmes monogames de gestion priv\u00e9e de portefeuille.",
+        "B": "Gestionnaires d'actifs institutionnels avec seuils \u00e9lev\u00e9s.",
+        "C": "Courtiers priv\u00e9s offrant comptes \u00e0 gestion s\u00e9par\u00e9e.",
+        "D": "Banques priv\u00e9es offrant des services de gestion discr\u00e9tionnaire."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Caract\u00e9ristiques des firmes monogames (gestion discr\u00e9tionnaire et seuils d\u2019admissibilit\u00e9)",
+      "difficulty_notes": "Les seuils varient selon la taille et la strat\u00e9gie de la firme; il faut ne pas confondre avec les services semi\u2011int\u00e9gr\u00e9s qui peuvent aussi imposer des seuils diff\u00e9rents.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les banques priv\u00e9es proposent la gestion discr\u00e9tionnaire, d'o\u00f9 la confusion avec des firmes monogames."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Les gestionnaires institutionnels exigent aussi des seuils \u00e9lev\u00e9s, mais ils g\u00e8rent surtout des mandats collectifs, pas monogames."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Les courtiers priv\u00e9s peuvent proposer des comptes s\u00e9par\u00e9s aux clients fortun\u00e9s, mais leur mod\u00e8le commercial diff\u00e8re des firmes monogames."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:28:28.317345",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Les firmes monogames se sp\u00e9cialisent dans la gestion discr\u00e9tionnaire pour clients fortun\u00e9s et imposent souvent des seuils d\u2019admissibilit\u00e9 \u00e9lev\u00e9s (1\u20135 M$) pour des comptes \u00e0 gestion distincte. Ce crit\u00e8re refl\u00e8te leur mod\u00e8le centr\u00e9 sur un petit nombre de clients patrimoniaux et la personnalisation des mandats, contrairement aux fournisseurs de masse ou institutionnels.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.348954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Points forts :\n- La question est professionnelle, r\u00e9aliste et directement pertinente pour un examen de finance r\u00e9glementaire (crit\u00e8re d\u2019acc\u00e8s aux comptes \u00e0 gestion distincte pour clients fortun\u00e9s).\n- La terminologie financi\u00e8re principale est correcte (actif investi, comptes \u00e0 gestion distincte, seuils 1\u20135 M$) et les unit\u00e9s sont claires. Le sc\u00e9nario est plausible et cr\u00e9dible.\n- Les distracteurs sont, dans l\u2019ensemble, plausibles et repr\u00e9sentent fournisseurs r\u00e9els, ce qui force un choix r\u00e9fl\u00e9chi plut\u00f4t qu\u2019un rep\u00e9rage m\u00e9canique d\u2019un mot-cl\u00e9.\n- L\u2019explication fournie justifie la r\u00e9ponse correcte de mani\u00e8re concise et p\u00e9dagogique.\nPoints \u00e0 am\u00e9liorer :\n- Le niveau cognitif est plut\u00f4t de reconnaissance/classement plut\u00f4t que d\u2019analyse multi-\u00e9tapes ; la question est donc plut\u00f4t d\u2019application basique. C\u2019est acceptable pour un QCM de certification mais elle n\u2019exige pas un raisonnement complexe.\n- Le terme \u00ab firmes monogames \u00bb peut \u00eatre ambigu pour certains candidats (ce n\u2019est pas l\u2019expression la plus r\u00e9pandue en fran\u00e7ais). Cela peut entra\u00eener de l\u2019incertitude et p\u00e9naliser des candidats familiers d\u2019autres vocabulaires (ex. \u00ab boutique de gestion priv\u00e9e \u00bb, \u00ab family office \u00bb).\n- L\u2019option C utilise l\u2019expression \u00ab comptes \u00e0 gestion s\u00e9par\u00e9e \u00bb alors que la question parle de \u00ab comptes \u00e0 gestion distincte \u00bb : inconsistence terminologique mineure qui pourrait distraire.\n- L\u2019explication pourrait \u00eatre enrichie en expliquant bri\u00e8vement pourquoi chaque distracteur est moins appropri\u00e9 (pour renforcer l\u2019apprentissage).",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.8,
+          "clarity": 0.8,
+          "overall": 0.85,
+          "_token_usage": {
+            "prompt_tokens": 2091,
+            "completion_tokens": 2112,
+            "total_tokens": 4203
+          }
+        },
+        "timestamp": "2026-01-07T11:42:27.282741"
+      }
+    },
+    {
+      "question_id": "q_0009",
+      "question": "Vous \u00eates conseiller dans une maison de courtage traditionnel qui souhaite attirer la client\u00e8le \u00e0 valeur nette \u00e9lev\u00e9e. Quelle strat\u00e9gie op\u00e9rationnelle d\u00e9crite est la plus coh\u00e9rente pour concentrer les ressources sur ces clients?",
+      "options": {
+        "A": "\u00c9liminer ou r\u00e9duire les comptes \u00e0 faibles soldes via la tarification et concentrer les efforts sur les clients d\u00e9tenant d\u2019importants actifs de placement.",
+        "B": "D\u00e9velopper produits exclusifs (fonds priv\u00e9s, investissements alternatifs) et les promouvoir aupr\u00e8s de tous clients pour attirer titulaires d\u2019actifs \u00e9lev\u00e9s.",
+        "C": "Augmenter les frais de tenue pour petits comptes et r\u00e9affecter les conseillers vers portefeuilles \u00e0 fort encours, tout en maintenant les comptes faibles en ligne.",
+        "D": "Externaliser la gestion des petits comptes vers une plateforme num\u00e9rique standard et consacrer les conseillers aux clients fortun\u00e9s en conservant la tarification actuelle."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Strat\u00e9gies commerciales des maisons de courtage traditionnel pour servir la client\u00e8le \u00e0 valeur nette \u00e9lev\u00e9e",
+      "difficulty_notes": "N\u00e9cessite de comprendre l\u2019impact op\u00e9rationnel et \u00e9thique des strat\u00e9gies tarifaires; attention aux compromis entre croissance du nombre de comptes et qualit\u00e9 du service.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Semble logique car combine revenus par frais et red\u00e9ploiement des conseillers, mais maintenir comptes faibles continue d\u2019exiger des ressources."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Plausible car la client\u00e8le fortun\u00e9e recherche acc\u00e8s \u00e0 produits alternatifs; confond toutefois le marketing produit avec une r\u00e9elle concentration op\u00e9rationnelle sur HNW."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Appara\u00eet pertinent pour r\u00e9duire co\u00fbts et focaliser les conseillers; plausible car la num\u00e9risation d\u00e9leste les op\u00e9rations, mais peut ne pas convenir \u00e0 une maison de courtage traditionnelle."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:28:28.317345",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. En \u00e9liminant ou en d\u00e9courageant les comptes \u00e0 faibles soldes par la tarification, la maison lib\u00e8re temps et co\u00fbts de maintien pour r\u00e9affecter conseillers et ressources aux clients d\u00e9tenant d\u2019importants actifs, qui offrent une rentabilit\u00e9 et des besoins de service sup\u00e9rieurs. Cette approche op\u00e9rationnelle correspond pr\u00e9cis\u00e9ment \u00e0 la strat\u00e9gie de concentration sur la client\u00e8le \u00e0 valeur nette \u00e9lev\u00e9e, en alignant co\u00fbts de service, allocation des conseillers et objectifs de marge. Pourquoi C est incorrecte: Maintenir les petits comptes en ligne malgr\u00e9 des frais plus \u00e9lev\u00e9s laisse le fardeau op\u00e9rationnel et limite la r\u00e9allocation effective des ressources. Pourquoi B est incorrecte: Promouvoir des produits exclusifs \u00e0 tous dilue le ciblage op\u00e9rationnel et ne garantit pas la concentration des ressources sur clients fortun\u00e9s. Pourquoi D est incorrecte: Externaliser r\u00e9duit les co\u00fbts de service mais conserver la tarification actuelle ne d\u00e9courage pas ni ne r\u00e9duit activement les comptes peu rentables, donc n'assure pas la r\u00e9affectation cibl\u00e9e des ressources.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.349954",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne. Elle teste une comp\u00e9tence op\u00e9rationnelle r\u00e9aliste (segmentation de la client\u00e8le et allocation des ressources) et exige un raisonnement d'application/analyse raisonnable dans le temps imparti. L'option correcte (A) est bien justifi\u00e9e et l'explication fournie explique clairement pourquoi A est pr\u00e9f\u00e9rable et pourquoi les autres options sont moins adapt\u00e9es.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement contenu (0.8) : La th\u00e9matique (strat\u00e9gie op\u00e9rationnelle pour client\u00e8le \u00e0 valeur nette \u00e9lev\u00e9e) est pertinente pour des chapitres sur segmentation, mod\u00e8le d'affaires et allocation des ressources. La question n'indique pas explicitement un chapitre source, mais utilise la terminologie attendue et reste dans le p\u00e9rim\u00e8tre professionnel.\n- Calibration difficult\u00e9 (0.8) : Niveau adapt\u00e9 \u2014 n\u00e9cessite interpr\u00e9tation et jugement (trade-offs entre tarification, externalisation et promotion de produits). Ce n'est pas du trivia et est r\u00e9aliste pour 60\u201390 secondes.\n- Comp\u00e9tences cognitives (0.8) : Teste application/\u00e9valuation plut\u00f4t que simple m\u00e9morisation. Exige d'\u00e9carter des distracteurs plausibles.\n- Qualit\u00e9 des distracteurs (0.8) : B, C et D sont plausibles et repr\u00e9sentent erreurs conceptuelles courantes. Toutefois C et D se recoupent partiellement (tous les deux traitent des petits comptes sans r\u00e9duire activement leur nombre), ce qui r\u00e9duit l\u00e9g\u00e8rement la distinction entre distracteurs.\n- Pr\u00e9cision num\u00e9rique (1.0) : Aucun calcul n'est requis et il n'y a pas d'ambigu\u00eft\u00e9 num\u00e9rique \u2014 ce crit\u00e8re est donc pleinement satisfait.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario professionnel et cr\u00e9dible pour une maison de courtage traditionnel souhaitant attirer la client\u00e8le HNW.\n- Anti-mod\u00e8les (0.8) : Pas d'absolu probl\u00e9matique ni d'indices \u00e9vidents. L\u00e9g\u00e8re similarit\u00e9 entre C et D qui pourrait \u00eatre corrig\u00e9e pour \u00e9viter chevauchement.\n- Qualit\u00e9 de l'explication (1.0) : L'explication de la bonne r\u00e9ponse est claire, p\u00e9dagogique et inclut raisons pour lesquelles les autres options sont moins appropri\u00e9es.\n- Clart\u00e9 et lisibilit\u00e9 (0.9) : Formulation en fran\u00e7ais correcte et claire. Quelques options pourraient \u00eatre pr\u00e9cis\u00e9es (par ex. \u00ab conserver la tarification actuelle \u00bb \u2014 pr\u00e9ciser ce que cela signifie en pratique) et l'usage d'entit\u00e9s (\u00ab conseiller dans une maison de courtage traditionnel \u00bb) pourrait \u00eatre clarifi\u00e9 selon le r\u00f4le attendu du candidat.\n\nConclusion : La question est approuvable telle quelle pour un examen, mais elle gagnerait \u00e0 \u00eatre l\u00e9g\u00e8rement retouch\u00e9e pour am\u00e9liorer la distinction entre distracteurs et pour int\u00e9grer, si souhait\u00e9, un rappel des contraintes r\u00e9glementaires ou de conformit\u00e9 qui p\u00e8sent sur des strat\u00e9gies visant \u00e0 \u00ab \u00e9liminer \u00bb des comptes peu rentables.",
+        "scores": {
+          "content_alignment": 0.8,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 1.0,
+          "clarity": 0.9,
+          "overall": 0.88,
+          "_token_usage": {
+            "prompt_tokens": 2324,
+            "completion_tokens": 2037,
+            "total_tokens": 4361
+          }
+        },
+        "timestamp": "2026-01-07T11:42:35.427333"
+      }
+    },
+    {
+      "question_id": "q_0010",
+      "question": "Un client baby\u2011boomer de 68 ans, dont l'hypoth\u00e8que est rembours\u00e9e et qui dispose d'un portefeuille liquide important, vous dit vouloir \u00ab utiliser son patrimoine pour donner du sens \u00e0 sa retraite \u00bb plut\u00f4t que d'accumuler davantage. Quelle devrait \u00eatre la recommandation principale du conseiller ?",
+      "options": {
+        "A": "Recommander de convertir la majeure partie du portefeuille en rentes imm\u00e9diates pour garantir un revenu stable et financer legs et philanthropie, en supposant que la s\u00e9curit\u00e9 de revenu prime sur flexibilit\u00e9 et liquidit\u00e9.",
+        "B": "\u00c9laborer un plan de revenu et de d\u00e9caissement personnalis\u00e9 qui aligne la strat\u00e9gie de placement sur les objectifs de vie du client (d\u00e9penses, legs, philanthropie) tout en maintenant liquidit\u00e9 et profil de risque appropri\u00e9s.",
+        "C": "Proposer de donner imm\u00e9diatement la majorit\u00e9 des actifs appr\u00e9ci\u00e9s par le biais d'un fonds conseill\u00e9 ou de dons en nature pour optimiser l'efficience fiscale et acc\u00e9l\u00e9rer la philanthropie, sans d'abord mod\u00e9liser l'impact sur le revenu retirable.",
+        "D": "Conseiller des retraits substantiels d\u00e8s maintenant pour financer donations et projets personnels, en supposant qu'un d\u00e9caissement rapide r\u00e9duira les imp\u00f4ts futurs et n'affectera pas la r\u00e9silience du portefeuille face \u00e0 l'esp\u00e9rance de vie."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Planification de la retraite ax\u00e9e sur la transition et alignement des placements avec les objectifs de vie (passage de l'accumulation au d\u00e9caissement)",
+      "difficulty_notes": "Exige de concilier besoins \u00e9motionnels et financiers : arbitrer entre revenus, liquidit\u00e9s pour courts besoins, allocation de risque et souhaits de legs/philanthropie.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La garantie de revenu est un objectif l\u00e9gitime en retraite; un candidat pourrait privil\u00e9gier la s\u00e9curit\u00e9 par rentes sans tenir compte des besoins de liquidit\u00e9 et de flexibilit\u00e9 pour donations ou legs."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Les avantages fiscaux des dons et des fonds conseill\u00e9s sont bien connus; un candidat pourrait voir cela comme la mani\u00e8re la plus directe de r\u00e9pondre au souhait philanthropique sans \u00e9valuer le plan de d\u00e9caissement."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat peut penser qu'il est pr\u00e9f\u00e9rable de d\u00e9penser et donner t\u00f4t pour r\u00e9duire l'imposition ult\u00e9rieure et profiter de la retraite, en sous-estimant le risque de long\u00e9vit\u00e9 et l'impact sur le revenu disponible."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:30:42.962352",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. \u00c9laborer un plan de revenu et de d\u00e9caissement personnalis\u00e9 permet d'aligner la strat\u00e9gie de placement sur les objectifs de vie du client (d\u00e9penses, legs, philanthropie) tout en maintenant la liquidit\u00e9 et le profil de risque n\u00e9cessaires pour g\u00e9rer la long\u00e9vit\u00e9 et les chocs de march\u00e9. C'est l'application du passage de l'accumulation au d\u00e9caissement : on doit mod\u00e9liser l'impact des dons et des retraits sur le revenu durable avant de prendre des d\u00e9cisions irr\u00e9versibles. Pourquoi A est incorrecte: La conversion massive en rentes imm\u00e9diates sacrifie flexibilit\u00e9 et liquidit\u00e9 et peut mal aligner le financement de legs/philanthropie sans \u00e9valuer d'abord les besoins. Pourquoi C est incorrecte: Donner imm\u00e9diatement la majorit\u00e9 des actifs sans mod\u00e9liser l'impact sur le revenu risque d'\u00e9puiser les ressources n\u00e9cessaires \u00e0 la retraite et d'entra\u00eener des inefficiences fiscales. Pourquoi D est incorrecte: Des retraits substantiels imm\u00e9diats peuvent compromettre la r\u00e9silience du portefeuille face \u00e0 l'esp\u00e9rance de vie et aux chocs de march\u00e9 et ne garantissent pas de meilleur r\u00e9sultat fiscal.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.349954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est bien con\u00e7ue pour un examen de finance ax\u00e9 sur la transition de l'accumulation au d\u00e9caissement. Le sc\u00e9nario est r\u00e9aliste (client baby\u2011boomer, 68 ans, hypoth\u00e8que rembours\u00e9e, portefeuille liquide important) et la bonne r\u00e9ponse (B) exige que le candidat applique des principes de planification du revenu de retraite plut\u00f4t que de se laisser guider par des solutions pr\u00e9sum\u00e9es. D\u00e9tails par crit\u00e8re :\n\n1) Content alignment (0.9) : La question utilise la terminologie appropri\u00e9e (plan de revenu, d\u00e9caissement, liquidit\u00e9, profil de risque) et est clairement li\u00e9e au th\u00e8me de la planification de la retraite. Aucune r\u00e9f\u00e9rence interdite (\u00ab selon le texte \u00bb etc.) n'est pr\u00e9sente. Score l\u00e9g\u00e8rement inf\u00e9rieur \u00e0 1.0 seulement parce que l'\u00e9nonc\u00e9 n'indique pas explicitement si l'objectif est de tester une politique r\u00e9glementaire sp\u00e9cifique, mais le contenu correspond bien au programme g\u00e9n\u00e9ral.\n\n2) Difficulty calibration (0.9) : Niveau adapt\u00e9 \u00e0 un examen professionnel \u2014 n\u00e9cessite jugement et mod\u00e9lisation conceptuelle (\u00e9viter d\u00e9cisions irr\u00e9versibles, \u00e9quilibrer legs/philanthropie et revenu durable). La question n'est pas triviale et peut \u00eatre trait\u00e9e en 60\u201390 secondes par un candidat pr\u00e9par\u00e9.\n\n3) Cognitive skill (0.9) : Teste l'application et l'\u00e9valuation \u2014 le candidat doit analyser le profil du client et choisir la recommandation la plus appropri\u00e9e; la r\u00e9ponse ne peut pas \u00eatre devin\u00e9e par simple rep\u00e9rage d'un mot\u2011cl\u00e9.\n\n4) Distractor quality (0.8) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (surutilisation de rentes, dons imm\u00e9diats sans mod\u00e9lisation, d\u00e9caissements agressifs). Toutefois, certains distracteurs sont un peu extr\u00eames ou formul\u00e9s de fa\u00e7on trop cat\u00e9gorique (\u00ab la majorit\u00e9 \u00bb, \u00ab sans d'abord mod\u00e9liser \u00bb) \u2014 ils restent toutefois cr\u00e9dibles comme erreurs possibles. Une l\u00e9g\u00e8re am\u00e9lioration des formulations rendrait ces distracteurs encore meilleurs.\n\n5) Numerical accuracy (1.0) : Pas de besoin de chiffres pour r\u00e9pondre correctement; toutes les informations fournies sont suffisantes pour \u00e9valuer l'approche recommand\u00e9e. Aucune hypoth\u00e8se num\u00e9rique cach\u00e9e ni ambigu\u00eft\u00e9 d'unit\u00e9s.\n\n6) Scenario realism (1.0) : Profil client r\u00e9aliste et informations intentionnellement incompl\u00e8tes, ce qui refl\u00e8te la pratique r\u00e9elle o\u00f9 le conseiller doit demander plus de pr\u00e9cisions et \u00e9laborer un plan personnalis\u00e9.\n\n7) Anti-pattern detection (0.9) : Pas d'anti\u2011mod\u00e8le significatif \u2014 la longueur des options est comparable, aucun absolu maladroit introduit de biais logique majeur, et la bonne r\u00e9ponse n'est pas notablement plus longue. Un petit point en moins car A/C/D contiennent des mots tr\u00e8s directifs (\u00ab recommander de convertir la majeure partie \u00bb, \u00ab proposer de donner imm\u00e9diatement la majorit\u00e9 \u00bb) \u2014 usage d'absolus mineur.\n\n8) Explanation quality (0.9) : L'explication fournie est claire et p\u00e9dagogique : elle identifie pourquoi B est pr\u00e9f\u00e9rable et explique bri\u00e8vement pourquoi A, C et D sont inad\u00e9quates. Elle pourrait \u00eatre enrichie par un exemple court de mod\u00e9lisation du revenu durable, mais pour un QCM la justification est satisfaisante.\n\n9) Clarity (0.9) : Langue fran\u00e7aise correcte et formulation professionnelle. Quelques s\u00e9quences d'encodage d'Unicode apparaissent dans l'expos\u00e9 (par ex. \"imm\u0000e9diates\") \u2014 ceci est probablement un artefact d'encodage mais ne g\u00eane pas substantiellement la compr\u00e9hension. Globalement l'\u00e9nonc\u00e9 est lisible et compr\u00e9hensible.\n\nConclusion : La question est approuv\u00e9e. Elle est adapt\u00e9e \u00e0 la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne et atteint les standards requis pour les crit\u00e8res critiques.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2491,
+            "completion_tokens": 2063,
+            "total_tokens": 4554
+          }
+        },
+        "timestamp": "2026-01-07T11:42:37.589834"
+      }
+    },
+    {
+      "question_id": "q_0011",
+      "question": "Un client vous demande d'organiser une r\u00e9union familiale pour discuter de sa planification successorale et veut que ses enfants aient acc\u00e8s \u00e0 ses relev\u00e9s et recommandations. Avant de partager des renseignements personnels, que devez\u2011vous faire ?",
+      "options": {
+        "A": "Fournir aux enfants un r\u00e9sum\u00e9 des recommandations et des extraits anonymis\u00e9s des relev\u00e9s, apr\u00e8s v\u00e9rification d'identit\u00e9 et en recommandant qu'ils consultent un conseiller ind\u00e9pendant pour juger de la convenance.",
+        "B": "Obtenir le consentement explicite du client pour toute divulgation, documenter cette autorisation et mettre \u00e0 jour le dossier KYC/KYP; \u00e9valuer la convenance des recommandations pour chaque participant.",
+        "C": "Demander aux h\u00e9ritiers pr\u00e9sents de signer une autorisation lors de la r\u00e9union pour recevoir les relev\u00e9s et recommandations, consigner cette signature et transmettre les documents apr\u00e8s v\u00e9rification d'identit\u00e9.",
+        "D": "Obtenir le consentement verbal du client lors de la r\u00e9union, prendre une note dans le dossier, v\u00e9rifier l'identit\u00e9 des participants et partager les relev\u00e9s et recommandations pour favoriser la transparence familiale."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Confidentialit\u00e9 client et obligations de KYC/KYP / \u00e9valuation de la convenance avant partage d'information",
+      "difficulty_notes": "Tension entre l'avantage pratique d'inclure la famille et les obligations r\u00e9glementaires de confidentialit\u00e9 et de convenance; n\u00e9cessit\u00e9 de documenter strictement les autorisations.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Semble respecter le principe du consentement et de la v\u00e9rification d'identit\u00e9, donnant l'impression d'une d\u00e9marche document\u00e9e et pratique pour un candidat."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Appara\u00eet formel (signature) et contr\u00f4l\u00e9 (v\u00e9rif. d'identit\u00e9), ce qui peut convaincre qu'un accord sign\u00e9 par les participants suffit pour divulguer des informations."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond anonymisation et consentement complet; para\u00eet prot\u00e9ger la vie priv\u00e9e tout en permettant le partage, ce qui peut sembler une solution \u00e9quilibr\u00e9e."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:30:42.962352",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Il faut obtenir le consentement explicite du client, documenter cette autorisation et mettre \u00e0 jour le dossier KYC/KYP avant de divulguer des renseignements personnels, et \u00e9valuer la convenance des recommandations pour chaque participant afin de s'assurer qu'elles sont appropri\u00e9es pour eux. Cela prot\u00e8ge la confidentialit\u00e9 du client et respecte les obligations de connaissance du client et d'\u00e9valuation de la convenance avant tout partage d'information. Pourquoi D est incorrecte: Le consentement verbal et une simple note ne remplacent pas une autorisation explicite et document\u00e9e ni l'\u00e9valuation pr\u00e9alable de convenance. Pourquoi C est incorrecte: Faire signer les h\u00e9ritiers sur place ne substitue pas l'autorisation explicite du client ni la mise \u00e0 jour et v\u00e9rification KYC/KYP requises. Pourquoi A est incorrecte: Les r\u00e9sum\u00e9s anonymis\u00e9s n'\u00e9vitent pas l'obligation d'obtenir le consentement explicite et d'\u00e9valuer la convenance avant toute divulgation.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.350954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est bien con\u00e7ue pour un examen de finance r\u00e9glementaire canadienne. Le sc\u00e9nario est r\u00e9aliste, la formulation est en bon fran\u00e7ais et le choix correct (B) refl\u00e8te des obligations professionnelles plausibles (consentement explicite, documentation, mise \u00e0 jour KYC/KYP, \u00e9valuation de la convenance). Les distracteurs sont pertinents et repr\u00e9sentent des erreurs courantes que ferait un praticien (consentement verbal, signatures des h\u00e9ritiers sur place, anonymisation sans consentement). D\u00e9tails par crit\u00e8re :\n\n- Content_alignment (0.9) : La question couvre clairement des notions attendues (confidentialit\u00e9, consentement, KYC/KYP, \u00e9valuation de convenance). Le libell\u00e9 utilise la terminologie attendue. Un petit point de retenue parce que la question ne cite pas explicitement la loi ou la r\u00e8gle pr\u00e9cise \u2014 ce n'est pas n\u00e9cessaire, mais pourrait renforcer l'alignement.\n\n- Difficulty_calibration (0.9) : Exige une prise de d\u00e9cision en plusieurs \u00e9tapes (consentement, documentation, mise \u00e0 jour du dossier, \u00e9valuation de convenance pour chaque participant). La r\u00e9solution n'est pas trivia le mot-cl\u00e9 et est r\u00e9aliste pour le temps imparti.\n\n- Cognitive_skill (0.9) : Teste l'application et l'\u00e9valuation plut\u00f4t que la simple m\u00e9morisation. Le candidat doit raisonner sur proc\u00e9dures et obligations.\n\n- Distractor_quality (0.9) : Les distracteurs sont plausibles et correspondent \u00e0 des erreurs fr\u00e9quentes. Ils sont similaires en longueur et en registre; aucun n'est manifestement absurde. Ils permettent une logique d'\u00e9limination valable.\n\n- Numerical_accuracy (1.0) : Crit\u00e8re peu applicable ici (pas de calculs) \u2014 aucun probl\u00e8me identifi\u00e9.\n\n- Scenario_realism (1.0) : Sc\u00e9nario cr\u00e9dible et professionnel, refl\u00e9tant une situation r\u00e9elle de travail.\n\n- Anti_pattern_detection (0.9) : Pas d'anti-mod\u00e8les majeurs. La bonne r\u00e9ponse n'est pas excessivement plus longue que les autres et il n'y a pas d'adverbes absolus probl\u00e9matiques. L\u00e9g\u00e8re variabilit\u00e9 de longueur mais justifi\u00e9e par le contenu.\n\n- Explanation_quality (0.9) : L'explication fournie est claire et p\u00e9dagogique \u2014 elle pr\u00e9cise pourquoi B est correcte et donne de br\u00e8ves raisons pour lesquelles C et D sont incorrectes. On pourrait n\u00e9anmoins \u00e9toffer l'explication avec quelques pr\u00e9cisions r\u00e9glementaires ou exemples concrets pour l'apprentissage.\n\n- Clarity (0.9) : Formulation claire et professionnelle en fran\u00e7ais. Les acronymes KYC/KYP sont courants; n\u00e9anmoins, pour des publics strictement francophones, une expansion (ex. \u00ab connaissance du client (KYC) / connaissance du produit (KYP) \u00bb) pourrait aider.\n\nConclusion : La question peut \u00eatre approuv\u00e9e telle quelle pour un examen. Elle respecte les standards de qualit\u00e9 et cible les comp\u00e9tences pertinentes.\n",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2380,
+            "completion_tokens": 1776,
+            "total_tokens": 4156
+          }
+        },
+        "timestamp": "2026-01-07T11:42:52.184202"
+      }
+    },
+    {
+      "question_id": "q_0012",
+      "question": "Quelle est la caract\u00e9ristique la plus typique qui distingue la g\u00e9n\u00e9ration du mill\u00e9naire de la g\u00e9n\u00e9ration des baby\u2011boomers en mati\u00e8re d'\u00e9pargne et de placement ?",
+      "options": {
+        "A": "Les mill\u00e9niaux sont g\u00e9n\u00e9ralement plus r\u00e9fractaires au risque, privil\u00e9gient des placements plus prudents souvent align\u00e9s sur des crit\u00e8res sociaux/environnementaux et doivent \u00e9pargner davantage par eux\u2011m\u00eames en l'absence fr\u00e9quente de r\u00e9gimes \u00e0 prestations d\u00e9termin\u00e9es, contrairement aux baby\u2011boomers qui ont eu plus de temps pour accumuler et rembourser leurs dettes.",
+        "B": "Les mill\u00e9niaux, b\u00e9n\u00e9ficiant d'un horizon de placement plus long et d'une familiarit\u00e9 technologique, privil\u00e9gient g\u00e9n\u00e9ralement des placements plus risqu\u00e9s comme start\u2011ups et cryptomonnaies via comptes non enregistr\u00e9s, misant sur une plus forte capitalisation \u00e0 long terme plut\u00f4t que sur la s\u00e9curit\u00e9 des baby\u2011boomers.",
+        "C": "Les mill\u00e9niaux privil\u00e9gient d'abord le CELI pour sa flexibilit\u00e9 et les retraits libres d'imp\u00f4t, d\u00e9ployant une strat\u00e9gie ax\u00e9e sur liquidit\u00e9s et placements \u00e0 court terme; cette approche confond toutefois l'optimisation fiscale \u00e0 long terme pour la retraite avec la gestion de la tr\u00e9sorerie imm\u00e9diate, contrairement aux baby\u2011boomers.",
+        "D": "Les mill\u00e9niaux privil\u00e9gient massivement les fonds indiciels et les solutions \u00e0 bas frais pour compenser revenus plus faibles, comptant sur l'effet de capitalisation et les comptes \u00e0 cotisations d\u00e9finies; cette hypoth\u00e8se surestime cependant l'acc\u00e8s \u00e0 la s\u00e9curit\u00e9 d'employeur et minimise l'impact des interruptions d'emploi."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Diff\u00e9rences d\u00e9mographiques influen\u00e7ant la tol\u00e9rance au risque et les strat\u00e9gies de planification de retraite (impact des r\u00e9gimes de retraite et de l'exp\u00e9rience d'emploi)",
+      "difficulty_notes": "N\u00e9cessite d'int\u00e9grer facteurs structurels (r\u00e9gimes de retraite, emploi) et pr\u00e9f\u00e9rences comportementales; il existe toutefois des variations individuelles significatives.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Le raisonnement s'appuie sur la r\u00e8gle r\u00e9elle selon laquelle un horizon plus long autorise plus de risque; un candidat peut trouver plausible que la g\u00e9n\u00e9ration plus jeune compense par des investissements \u00e0 forte croissance, mais il applique mal cette logique sans tenir compte de la pr\u00e9carit\u00e9 d'emploi et du manque d'accumulation d'actifs."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Cette option repose sur un calcul logique (bas co\u00fbts + capitalisation = accumulation) et sur l'observation r\u00e9elle d'un int\u00e9r\u00eat pour les ETF; un candidat peut la juger cr\u00e9dible, mais elle suppose \u00e0 tort une continuit\u00e9 d'emploi et une couverture collective que beaucoup de mill\u00e9niaux n'ont pas."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La distinction CELI/REER est un concept familier et cr\u00e9dible \u2014 un candidat peut penser que la pr\u00e9f\u00e9rence pour le CELI explique les comportements d'\u00e9pargne des jeunes \u2014 mais cette r\u00e9ponse m\u00e9lange optimisation fiscale \u00e0 long terme et besoins de liquidit\u00e9 \u00e0 court terme, produisant une confusion conceptuelle."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:30:42.962352",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Les mill\u00e9niaux ont en moyenne moins d'acc\u00e8s aux r\u00e9gimes \u00e0 prestations d\u00e9termin\u00e9es, plus d'instabilit\u00e9 d'emploi et des niveaux d'endettement qui les obligent \u00e0 \u00e9pargner davantage par eux\u2011m\u00eames et \u00e0 privil\u00e9gier souvent des placements prudents ou align\u00e9s sur des crit\u00e8res sociaux/environnementaux. Les baby\u2011boomers ont b\u00e9n\u00e9fici\u00e9 d'un horizon d'accumulation plus long et de r\u00e9gimes de retraite plus g\u00e9n\u00e9reux, ce qui a influenc\u00e9 une capacit\u00e9 et une tol\u00e9rance au risque diff\u00e9rentes. Cela illustre comment les r\u00e9gimes de retraite et l'exp\u00e9rience d'emploi fa\u00e7onnent la tol\u00e9rance au risque et les strat\u00e9gies d'\u00e9pargne (concept test\u00e9).",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.351954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire \u2014 elle porte sur une comparaison g\u00e9n\u00e9rationnelle pertinente pour le profilage des investisseurs, les options sont plausibles et non triviales, et l'explication fournie justifie la bonne r\u00e9ponse. D\u00e9tails par crit\u00e8re :\n\n- Alignement contenu (0.80) : La th\u00e9matique est pertinente pour le curriculum (profilage d'investisseur, incidence des r\u00e9gimes de retraite et de l'emploi sur l'\u00e9pargne). La formulation emploie une terminologie appropri\u00e9e et le fran\u00e7ais est correct. La seule r\u00e9serve est qu'elle n'est pas explicitement rattach\u00e9e \u00e0 un paragraphe pr\u00e9cis du mat\u00e9riel du cours (ce qui n'est pas obligatoire). \n\n- Calibration de la difficult\u00e9 (0.75) : Niveau adapt\u00e9 \u00e0 un examen professionnel ; question exige compr\u00e9hension et jugement plut\u00f4t que simple rep\u00e9rage de mot\u2011cl\u00e9. Elle reste accessible et r\u00e9soluble en temps d'examen (\u2248 60\u201390s). \n\n- Comp\u00e9tences cognitives (0.80) : La question teste l'analyse comparative et l'application de connaissances sur les r\u00e9gimes de retraite et la tol\u00e9rance au risque \u2014 ce qui rel\u00e8ve d'une comp\u00e9tence sup\u00e9rieure au simple rappel factuel. \n\n- Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont plausibles et repr\u00e9sentent des erreurs courantes ou des surextrapolations (ex. surestimation du go\u00fbt pour le risque, focalisation sur la liquidit\u00e9, hypoth\u00e8se d'acc\u00e8s facile aux plans employeur). Ils ne sont pas absurdes et sont grammaticalement coh\u00e9rents. \n\n- Pr\u00e9cision num\u00e9rique (0.90) : La question n'exige pas de calculs num\u00e9riques ; il n'y a donc pas d'erreurs li\u00e9es \u00e0 des valeurs chiffr\u00e9es ou \u00e0 des unit\u00e9s. \n\n- R\u00e9alisme du sc\u00e9nario (0.90) : Th\u00e9matique r\u00e9aliste et professionnelle ; compare des tendances observables au niveau des cohortes d'investisseurs et int\u00e8gre des facteurs plausibles (r\u00e9gimes de retraite, endettement, emploi). \n\n- D\u00e9tection anti\u2011mod\u00e8les (0.85) : Pas d'absolus probl\u00e9matiques tels que \"toujours/ jamais\". Une option utilise \"massivement\" (D) \u2014 terme fort mais pas disqualifiant. Les longueurs des options sont acceptables et comparables. \n\n- Qualit\u00e9 de l'explication (0.85) : L'explication justifie pourquoi A est correcte et situe les ph\u00e9nom\u00e8nes (acc\u00e8s moindre aux r\u00e9gimes \u00e0 prestations d\u00e9termin\u00e9es, instabilit\u00e9 d'emploi, endettement). Elle est p\u00e9dagogique; toutefois, elle pourrait \u00eatre renforc\u00e9e en expliquant bri\u00e8vement pourquoi chaque distracteur est incorrect. \n\n- Clart\u00e9 (0.90) : Formulation claire et professionnelle ; pas de r\u00e9f\u00e9rences interdites au \u00ab texte \u00bb. Quelques segments longs mais lisibles.\n\nConclusion : La question peut \u00eatre approuv\u00e9e telle quelle pour un examen. Elle remplit les crit\u00e8res de qualit\u00e9 et de r\u00e9alisme attendus, tout en restant un bon item d'\u00e9valuation des connaissances conceptuelles sur le profil d'investisseur par g\u00e9n\u00e9ration.",
+        "scores": {
+          "content_alignment": 0.8,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.84,
+          "_token_usage": {
+            "prompt_tokens": 2571,
+            "completion_tokens": 2408,
+            "total_tokens": 4979
+          }
+        },
+        "timestamp": "2026-01-07T11:43:01.656545"
+      }
+    },
+    {
+      "question_id": "q_0013",
+      "question": "Un client vous demande de remplacer ses fonds communs \u00e0 frais \u00e9lev\u00e9s par des FNB \u00e0 faible co\u00fbt pour r\u00e9duire ses frais. Quel sera l'effet le plus probable de cette migration sur la r\u00e9mun\u00e9ration des conseillers en gestion de patrimoine \u00e0 long terme ?",
+      "options": {
+        "A": "La r\u00e9mun\u00e9ration pourrait rester proche du niveau actuel si l'accroissement des actifs sous gestion compense la baisse des marges unitaires, pr\u00e9servant ainsi le revenu total.",
+        "B": "La r\u00e9mun\u00e9ration des conseillers diminuera probablement au fil du temps en raison de la baisse du ratio des frais de gestion (RFG) et de la pression sur les prix.",
+        "C": "La r\u00e9mun\u00e9ration restera stable car les FNB offrent des r\u00e9trocessions et frais de distribution similaires aux fonds communs, maintenant ainsi les commissions li\u00e9es aux produits.",
+        "D": "La r\u00e9mun\u00e9ration pourrait augmenter \u00e0 court terme si les conseillers passent \u00e0 un mod\u00e8le de frais fixes pour compenser la baisse des commissions sur produits \u00e0 gestion passive."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Impact des RFG et de la concurrence sur la r\u00e9mun\u00e9ration des conseillers",
+      "difficulty_notes": "Difficile parce qu'il faut distinguer l'effet sur les r\u00e9mun\u00e9rations li\u00e9es aux produits du revenu de conseil (p. ex. honoraires fixes ou comptes \u00e0 frais de gestion), et certaines structures (wrap/fee-based) peuvent att\u00e9nuer l'impact.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "S'appuie sur le fait r\u00e9el que certains conseillers adoptent des frais fixes pour compenser la perte de commissions; plausible car n\u00e9glige la pression concurrentielle et l'effet \u00e0 long terme."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la notion de r\u00e9trocession/distribution avec la structure globale des frais; cr\u00e9dible pour un candidat qui suppose que les pratiques de distribution demeurent identiques."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Logique arithm\u00e9tiquement (revenu = marge \u00d7 AUM) et plausible si l'on suppose une forte croissance des actifs, mais omet l'effet durable de la compression des RFG."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:32:28.627669",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Le remplacement de fonds communs co\u00fbteux par des FNB \u00e0 faible co\u00fbt r\u00e9duit le RFG moyen et diminue les commissions et r\u00e9trocessions attach\u00e9es aux produits, ce qui \u00e9rode progressivement la r\u00e9mun\u00e9ration li\u00e9e aux ventes de produits. La concurrence par les prix et la transparence des co\u00fbts conduisent \u00e0 une pression durable sur les honoraires, de sorte que la r\u00e9mun\u00e9ration des conseillers tendra \u00e0 diminuer \u00e0 long terme en raison de la baisse des marges unitaires \u2014 c'est l'effet direct de la r\u00e9duction des RFG et de la pression concurrentielle. Ceci illustre l'impact des RFG et de la concurrence sur la r\u00e9mun\u00e9ration des conseillers.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.351954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (en fran\u00e7ais):\n\nG\u00e9n\u00e9ral\n- La question est pertinente pour la formation en finance/gestion de patrimoine canadienne : elle utilise la terminologie appropri\u00e9e (FNB, RFG, r\u00e9trocessions) et traite d'un enjeu r\u00e9el \u2014 l'effet de la migration vers des produits \u00e0 bas frais sur la r\u00e9mun\u00e9ration des conseillers.\n\nContenu et alignement (0.9)\n- La question est bien cibl\u00e9e sur le th\u00e8me des frais et de la r\u00e9mun\u00e9ration des conseillers. Le vocabulaire est correct et professionnel. Le score n'est pas maximal uniquement parce que l'on ne sait pas si elle correspond strictement \u00e0 un chapitre pr\u00e9cis du mat\u00e9riel de cours \u2014 mais en soi elle est bien align\u00e9e avec le contenu attendu.\n\nCalibration de la difficult\u00e9 (0.75)\n- Le niveau est appropri\u00e9 pour un QCM d'examen r\u00e9glementaire mais reste plut\u00f4t \u00e9l\u00e9mentaire : le candidat doit appliquer une r\u00e8gle qualitative (frais plus bas \u2192 pression sur la r\u00e9mun\u00e9ration) plut\u00f4t qu'effectuer un raisonnement en plusieurs \u00e9tapes. C'est acceptable pour un QCM, mais ce n'est pas un item de difficult\u00e9 \u00e9lev\u00e9e.\n\nCiblage des comp\u00e9tences cognitives (0.8)\n- La question sollicite l'application et l'analyse conceptuelle (comprendre l'impact des RFG et des r\u00e9trocessions). Elle n'implique pas de calcul, mais exige une logique d'\u00e9limination raisonnable.\n\nQualit\u00e9 des distracteurs (0.9)\n- Les distracteurs sont plausibles et refl\u00e8tent des raisonnements que les candidats pourraient faire : A (compensation par AUM croissant), C (affirmation erron\u00e9e mais s\u00e9duisante sur la permanence des r\u00e9trocessions), D (changement de mod\u00e8le de r\u00e9mun\u00e9ration). Ils sont coh\u00e9rents, non absurdes, et de longueur comparable.\n\nPr\u00e9cision num\u00e9rique et computationnelle (0.85)\n- L'item est conceptuel et n'exige pas de donn\u00e9es num\u00e9riques. Il n'y a donc pas d'erreur num\u00e9rique manifeste ni d'ambigu\u00eft\u00e9 d'unit\u00e9s. Le score n'est pas maximal parce qu'un item purement qualitatif offre moins d'opportunit\u00e9s d'\u00e9valuer l'aptitude \u00e0 manipuler des chiffres \u2014 ce n'est pas une faiblesse en soi mais un choix p\u00e9dagogique.\n\nR\u00e9alit\u00e9 du sc\u00e9nario et contexte professionnel (1.0)\n- Le sc\u00e9nario est r\u00e9aliste et fr\u00e9quemment rencontr\u00e9 dans la pratique : un client demande de remplacer des fonds communs \u00e0 frais \u00e9lev\u00e9s par des FNB \u00e0 faible co\u00fbt. Le contexte est professionnel et appropri\u00e9.\n\nD\u00e9tection des anti-mod\u00e8les (0.9)\n- Il n'y a pas de formulations absolues inappropri\u00e9es, pas de r\u00e9p\u00e9tition de pattern \u00e9vident, et la bonne r\u00e9ponse n'est pas notablement plus longue. Les options sont distinctes et chacune pr\u00e9sente une logique diff\u00e9rente \u2014 bon niveau sur ce point.\n\nQualit\u00e9 de l'explication (0.9)\n- L'explication fournie pour la bonne r\u00e9ponse est claire et p\u00e9dagogique : elle mentionne la r\u00e9duction du RFG, la diminution des commissions/r\u00e9trocessions et la pression concurrentielle comme m\u00e9canismes entra\u00eenant une \u00e9rosion de la r\u00e9mun\u00e9ration. Pour atteindre l'excellence p\u00e9dagogique, il serait utile d'ajouter quelques phrases expliquant pourquoi les autres choix sont moins probables.\n\nClart\u00e9 et lisibilit\u00e9 (0.95)\n- La formulation est professionnelle et claire. Une remarque mineure : dans la question fournie les caract\u00e8res accentu\u00e9s apparaissent en \u00e9chappement unicode (p. ex. \"La r\\u00e9mun\\u00e9ration\"), mais c'est vraisemblablement un artefact d'encodage et non un probl\u00e8me de r\u00e9daction. Le fond est bien r\u00e9dig\u00e9 en fran\u00e7ais.\n\nPoints \u00e0 noter\n- L'\u00e9nonc\u00e9 ne fait aucune r\u00e9f\u00e9rence \u00e0 \"selon le texte\" ni \u00e0 une source documentaire, ce qui respecte la contrainte stricte \u00e9nonc\u00e9e.\n\nConclusion\n- L'item est de bonne qualit\u00e9, pertinent pour un examen de finance r\u00e9glementaire canadienne, et peut \u00eatre approuv\u00e9 tel quel. Il pourrait toutefois \u00eatre rendu plus robuste si l'on veut augmenter la difficult\u00e9 ou l'aspect \u00e9valuatif (voir suggestions ci\u2011dessous).",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 0.85,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.8833333333,
+          "_token_usage": {
+            "prompt_tokens": 2265,
+            "completion_tokens": 2546,
+            "total_tokens": 4811
+          }
+        },
+        "timestamp": "2026-01-07T11:43:08.156470"
+      }
+    },
+    {
+      "question_id": "q_0014",
+      "question": "Votre firme veut offrir la n\u00e9gociation de contrats \u00e0 terme sur cryptomonnaie. Quelle exigence r\u00e9glementaire IIROC sp\u00e9cifique devez-vous pr\u00e9voir avant de lancer ces op\u00e9rations ?",
+      "options": {
+        "A": "Mettre en place des obligations accrues de divulgation client et de formation des courtiers, en priorisant les contr\u00f4les op\u00e9rationnels plut\u00f4t que l'ajustement des niveaux de marge pour contrats \u00e0 terme.",
+        "B": "Faire enregistrer la plateforme comme bourse de valeurs et obtenir une reconnaissance f\u00e9d\u00e9rale similaire aux march\u00e9s traditionnels avant de lancer des contrats \u00e0 terme sur cryptomonnaie.",
+        "C": "Appliquer les r\u00e8gles de s\u00e9gr\u00e9gation des avoirs clients pr\u00e9vues pour les titres traditionnels aux contrats \u00e0 terme sur cryptomonnaie, en tenant s\u00e9par\u00e9ment tous les actifs num\u00e9riques re\u00e7us.",
+        "D": "Imposer des marges sup\u00e9rieures pour les contrats \u00e0 terme sur cryptomonnaie et appliquer des mesures de conformit\u00e9 additionnelles pour les plateformes de n\u00e9gociation de cryptomonnaie."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Exigences r\u00e9glementaires applicables aux op\u00e9rations en cryptomonnaie",
+      "difficulty_notes": "Difficile car il faut conna\u00eetre la r\u00e9ponse r\u00e9glementaire pr\u00e9cise (marges accrues et conformit\u00e9) et la distinguer des r\u00e9ponses institutionnelles non r\u00e9glementaires (p. ex. interdiction d'achat par carte de cr\u00e9dit).",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La s\u00e9gr\u00e9gation des avoirs est une exigence bien connue pour prot\u00e9ger les clients; on pourrait croire qu'elle s'applique de la m\u00eame fa\u00e7on aux contrats \u00e0 terme crypto."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La reconnaissance des bourses est habituelle pour les march\u00e9s traditionnels; un candidat peut confondre cette exigence d'enregistrement avec les obligations sp\u00e9cifiques d'IIROC."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Renforcer la divulgation et la formation est une r\u00e9ponse plausible; un candidat pourrait estimer \u00e0 tort que ces mesures seules suffisent sans revoir les marges."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:32:28.627669",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. IIROC demande aux courtiers qui offrent des contrats \u00e0 terme sur cryptomonnaie de pr\u00e9voir des marges sup\u00e9rieures et des mesures de conformit\u00e9 additionnelles pour compenser la volatilit\u00e9, les risques de liquidit\u00e9 et les risques op\u00e9rationnels propres aux actifs num\u00e9riques. Ce choix refl\u00e8te le principe test\u00e9 : les exigences r\u00e9glementaires sp\u00e9cifiques aux cryptomonnaies insistent d'abord sur des exigences de marge et des contr\u00f4les renforc\u00e9s avant le lancement des op\u00e9rations.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.351954",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement bien construite, pertinente pour un examen de finance r\u00e9glementaire canadienne et cibl\u00e9e sur un point r\u00e9glementaire r\u00e9aliste (mesures de marge et contr\u00f4les additionnels pour contrats \u00e0 terme sur cryptomonnaie). Elle est formul\u00e9e en fran\u00e7ais correct et les distracteurs sont plausibles. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu et le programme (0.9) : La question cible un th\u00e8me attendu (exigences IIROC li\u00e9es aux actifs num\u00e9riques) et utilise une terminologie appropri\u00e9e (marges, conformit\u00e9, s\u00e9gr\u00e9gation). Pas de r\u00e9f\u00e9rence interdite au \u00ab texte source \u00bb. Un tout petit b\u00e9mol : la formulation pourrait pr\u00e9ciser le cadre IIROC (courtiers/dealers) pour plus de pr\u00e9cision p\u00e9dagogique.\n\n2) Calibration de la difficult\u00e9 (0.8) : Niveau examen raisonnable \u2014 connaissance r\u00e9glementaire appliqu\u00e9e. La question est plut\u00f4t de type reconnaissance/recall appliqu\u00e9 que raisonnement multi-\u00e9tapes; niveau appropri\u00e9 pour un QCM, mais ce n\u2019est pas un item tr\u00e8s complexe.\n\n3) Ciblage des comp\u00e9tences cognitives (0.75) : L\u2019item teste l\u2019application d\u2019une exigence r\u00e9glementaire et n\u00e9cessite d\u2019\u00e9valuer plausibilit\u00e9 des options, mais n\u2019exige pas de raisonnement quantitatif ou raisonnement multi-\u00e9tapes pouss\u00e9. C\u2019est suffisant pour un examen r\u00e9glementaire mais ce n\u2019est pas un niveau d\u2019analyse ou d\u2019\u00e9valuation profond.\n\n4) Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont cr\u00e9dibles et s\u2019appuient sur confusions courantes (divulgation/formation vs marges, enregistrement comme bourse, s\u00e9gr\u00e9gation d\u2019actifs), ils ne sont pas absurdes ni incoh\u00e9rents. Ils pourraient \u00eatre l\u00e9g\u00e8rement affin\u00e9s pour \u00eatre tous de longueur et de style parfaitement \u00e9quivalents.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : Aucun calcul requis ; crit\u00e8re pleinement satisfait.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Situation tr\u00e8s r\u00e9aliste pour une firme souhaitant offrir des contrats \u00e0 terme sur cryptomonnaie. Le libell\u00e9 est professionnel et refl\u00e8te les pr\u00e9occupations pratiques (volatilit\u00e9, liquidit\u00e9, risques op\u00e9rationnels).\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Aucune utilisation probl\u00e9matique d\u2019absolus, pas de r\u00e9p\u00e9tition de patron suspect, longueur des options globalement \u00e9quilibr\u00e9e. D est un peu plus d\u00e9taill\u00e9e mais pas excessivement.\n\n8) Qualit\u00e9 de l\u2019explication (0.9) : L\u2019explication fournie justifie clairement pourquoi D est correcte (marges plus \u00e9lev\u00e9es et contr\u00f4les renforc\u00e9s en raison de volatilit\u00e9/liquidit\u00e9/risques op\u00e9rationnels). Id\u00e9alement, pour la valeur p\u00e9dagogique, l\u2019explication pourrait signaler bri\u00e8vement pourquoi A, B et C sont incorrectes ou moins appropri\u00e9es.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.9) : Texte clair et compr\u00e9hensible ; quelques s\u00e9quences d\u2019\u00e9chappement d\u2019Unicode visibles dans l\u2019exemple (\\u00e9, etc.) semblent \u00eatre un artefact de formatage plut\u00f4t qu\u2019une erreur de langue et doivent \u00eatre corrig\u00e9es avant diffusion.\n\nConclusion : L\u2019item est approuv\u00e9. Il est adapt\u00e9 \u00e0 la pr\u00e9paration d\u2019examens de finance r\u00e9glementaire au Canada, en particulier pour \u00e9valuer la connaissance des exigences prudentielles li\u00e9es aux produits crypto. L\u2019\u00e9chelle de difficult\u00e9s et la qualit\u00e9 p\u00e9dagogique sont bonnes, avec quelques am\u00e9liorations mineures possibles.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2251,
+            "completion_tokens": 2596,
+            "total_tokens": 4847
+          }
+        },
+        "timestamp": "2026-01-07T11:43:10.932786"
+      }
+    },
+    {
+      "question_id": "q_0016",
+      "question": "Vous planifiez une s\u00e9rie de publications sur les r\u00e9seaux sociaux, pr\u00e9par\u00e9es pour attirer de jeunes clients potentiels. Quelle est l'action que vous devez obligatoirement accomplir avant diffusion?",
+      "options": {
+        "A": "Faire valider le contenu par le service juridique externe avant diffusion et archiver selon besoin.",
+        "B": "Faire approuver le contenu par la firme et veiller \u00e0 son archivage conforme aux politiques internes.",
+        "C": "Obtenir l'approbation du service marketing, puis publier et stocker les posts sur la plateforme interne.",
+        "D": "Programmer la diffusion apr\u00e8s approbation orale du responsable conformit\u00e9 et conserver des copies locales pour tra\u00e7abilit\u00e9."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Conformit\u00e9 des communications clients \u2014 approbation et archivage des m\u00e9dias sociaux",
+      "difficulty_notes": "Exige de combiner connaissance des exigences de conformit\u00e9 des communications \u00e9lectroniques et de la pratique r\u00e9elle (marketing vs contr\u00f4le), et de distinguer approbation/archivage comme obligations distinctes.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Le candidat peut penser qu'un avis juridique externe remplace l'approbation interne et que l'archivage peut \u00eatre ad hoc."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Approbation marketing et stockage interne semblent appropri\u00e9s, mais ils peuvent omettre les exigences formelles de conformit\u00e9 et d'archivage."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Une approbation verbale et des copies locales paraissent pratiques, mais elles confondent preuve formelle d'approbation et syst\u00e8mes d'archivage r\u00e9glementaires."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:34:21.168412",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. La firme doit approuver tout contenu destin\u00e9 \u00e0 attirer des clients potentiels et veiller \u00e0 son archivage conforme afin d'assurer la conformit\u00e9 r\u00e9glementaire et la tra\u00e7abilit\u00e9 des communications. Ce principe rel\u00e8ve de la conformit\u00e9 des communications clients : approbation pr\u00e9alable par la firme et conservation selon les politiques internes garantissent responsabilit\u00e9 et preuve en cas de contr\u00f4le. Pourquoi A est incorrecte: S'en remettre uniquement \u00e0 un avis juridique externe et archiver 'selon besoin' ne satisfait pas l'obligation d'approbation formelle et de tenue des dossiers par la firme. Pourquoi D est incorrecte: Une approbation orale et des copies locales ne garantissent pas l'approbation document\u00e9e ni l'archivage centralis\u00e9 requis par les politiques internes.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.353954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est claire, r\u00e9aliste et pertinente pour un examen de conformit\u00e9 en finance au Canada. Elle teste l'application d'une r\u00e8gle de conformit\u00e9 (approbation pr\u00e9alable par la firme et archivage conforme) dans un contexte courant (publications destin\u00e9es \u00e0 attirer de jeunes clients). Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (se fier uniquement \u00e0 un avis juridique externe, se fier au marketing, ou accepter une approbation orale non document\u00e9e). D\u00e9tails par crit\u00e8re :\n\n- Alignement du contenu (0.90) : La question utilise une terminologie appropri\u00e9e (\u00ab firme \u00bb, \u00ab archivage \u00bb, \u00ab approbation \u00bb) et se rattache clairement au type de r\u00e8glementation et de pratiques couvertes en conformit\u00e9 des communications. Elle est bien cibl\u00e9e sur le domaine attendu.\n\n- Calibration de la difficult\u00e9 (0.80) : C\u2019est une question d\u2019application plut\u00f4t que de simple reconnaissance de mot-cl\u00e9 ; toutefois la solution est relativement directe pour un candidat ayant \u00e9tudi\u00e9 la mati\u00e8re. Le niveau est adapt\u00e9 \u00e0 un examen professionnel mais n\u2019est pas tr\u00e8s difficile.\n\n- Ciblage des comp\u00e9tences cognitives (0.80) : La question demande d\u2019appliquer une r\u00e8gle \u00e0 un sc\u00e9nario pratique, ce qui rel\u00e8ve de l\u2019application/raisonnement. Elle n\u2019exige pas de raisonnement en de tr\u00e8s nombreuses \u00e9tapes, mais la logique d\u2019exclusion est utile.\n\n- Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont cr\u00e9dibles, de longueur comparable, et correspondent \u00e0 erreurs plausibles que commettent des candidats : confondre approbation juridique externe et approbation de la firme, consid\u00e9rer l\u2019approbation marketing suffisante, ou accepter une approbation orale. Cela rend la question discriminante.\n\n- Pr\u00e9cision num\u00e9rique (1.00) : Crit\u00e8re non applicable pour une question conceptuelle ; aucun nombre n\u2019est requis et il n\u2019y a pas d\u2019ambigu\u00eft\u00e9 num\u00e9rique.\n\n- R\u00e9alisme du sc\u00e9nario (1.00) : Sc\u00e9nario tr\u00e8s r\u00e9aliste pour la pratique professionnelle (r\u00e9seaux sociaux, ciblage de jeunes clients, exigences d\u2019archivage et d\u2019approbation). Informations fournies suffisantes pour r\u00e9pondre.\n\n- D\u00e9tection des anti-mod\u00e8les (0.90) : Les options ne diff\u00e8rent pas seulement par formulation superficielle ; il n\u2019y a pas d\u2019usage probl\u00e9matique d\u2019absolus, et la bonne r\u00e9ponse n\u2019est pas manifestement plus longue. Le risque de pattern (par ex. toujours B) n\u2019est pas significatif ici.\n\n- Qualit\u00e9 de l\u2019explication (0.80) : L\u2019explication fournie pour la bonne r\u00e9ponse est correcte et p\u00e9dagogique. Elle justifie pourquoi B est correcte et donne des raisons pour A et D. Elle pourrait toutefois expliquer pourquoi C est incorrect afin d\u2019am\u00e9liorer la valeur p\u00e9dagogique.\n\n- Clart\u00e9 et lisibilit\u00e9 (0.90) : La formulation est professionnelle et le fran\u00e7ais est correct. Les options sont compr\u00e9hensibles et bien construites.\n\nConclusion : La question satisfait les normes de qualit\u00e9 requises pour approbation. Elle est appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.8,
+          "clarity": 0.9,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2169,
+            "completion_tokens": 2240,
+            "total_tokens": 4409
+          }
+        },
+        "timestamp": "2026-01-07T11:43:21.014567"
+      }
+    },
+    {
+      "question_id": "q_0018",
+      "question": "Un client vous demande si les caisses de cr\u00e9dit et les banques sont r\u00e9gies par les m\u00eames autorit\u00e9s; quelle affirmation d\u00e9crit le mieux la r\u00e9partition des pouvoirs r\u00e9glementaires?",
+      "options": {
+        "A": "Les banques et les caisses sont supervis\u00e9es par des autorit\u00e9s f\u00e9d\u00e9rales et provinciales; les banques rel\u00e8vent du f\u00e9d\u00e9ral mais les provinces conservent aussi des pouvoirs de surveillance.",
+        "B": "Les caisses de cr\u00e9dit sont constitu\u00e9es et r\u00e9glement\u00e9es au niveau provincial, mais si elles offrent des services interprovinciaux elles doivent se conformer \u00e0 certaines exigences f\u00e9d\u00e9rales.",
+        "C": "Les banques sont r\u00e9glement\u00e9es principalement au niveau f\u00e9d\u00e9ral; les caisses de cr\u00e9dit et les caisses Desjardins sont constitu\u00e9es et r\u00e9glement\u00e9es au niveau provincial.",
+        "D": "Les banques sont r\u00e9gies par des lois f\u00e9d\u00e9rales, tandis que les caisses de cr\u00e9dit rel\u00e8vent de chartes provinciales; toutefois, certaines r\u00e8gles f\u00e9d\u00e9rales comme la LCB/FT s\u2019appliquent aux deux."
+      },
+      "correct_answer": "C",
+      "concept_tested": "R\u00e9partition f\u00e9d\u00e9rale/ provinciale de la r\u00e9glementation des institutions financi\u00e8res",
+      "difficulty_notes": "Difficult\u00e9 li\u00e9e aux exceptions (activit\u00e9s bancaires men\u00e9es par filiales pouvant \u00eatre provinciales) et au besoin de distinguer l'entit\u00e9 (banque) de ses filiales/activit\u00e9s.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la primaut\u00e9 f\u00e9d\u00e9rale avec la pr\u00e9sence de comp\u00e9tences provinciales; un candidat peut se rappeler des r\u00f4les provinciaux et penser \u00e0 une supervision partag\u00e9e."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Sugg\u00e8re qu'une activit\u00e9 interprovinciale entra\u00eene automatiquement une r\u00e9glementation f\u00e9d\u00e9rale, ce qui para\u00eet logique mais simplifie la r\u00e9alit\u00e9 juridique."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise une r\u00e8gle f\u00e9d\u00e9rale r\u00e9elle (LCB/FT) pour laisser entendre une supervision f\u00e9d\u00e9rale g\u00e9n\u00e9rale, une association plausible mais hors contexte pour la r\u00e9partition des pouvoirs."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:34:21.168412",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Les banques canadiennes sont constitu\u00e9es et r\u00e9glement\u00e9es principalement au niveau f\u00e9d\u00e9ral, tandis que les caisses de cr\u00e9dit et les caisses Desjardins sont cr\u00e9\u00e9es et supervis\u00e9es sous des chartes provinciales. Cela illustre la r\u00e9partition f\u00e9d\u00e9rale/provinciale : constitution et supervision prudente des banques = f\u00e9d\u00e9ral, des caisses de cr\u00e9dit = provincial. Pourquoi A est incorrecte: Elle sugg\u00e8re \u00e0 tort que les provinces exercent une surveillance \u00e9quivalente sur les banques f\u00e9d\u00e9rales. Pourquoi B est incorrecte: Elle laisse entendre qu'une activit\u00e9 interprovinciale entra\u00eene automatiquement une constitution ou supervision f\u00e9d\u00e9rale, ce qui n'est pas le cas. Pourquoi D est incorrecte: Bien que certaines r\u00e8gles f\u00e9d\u00e9rales (p.ex. dispositions anti-blanchiment) puissent s'appliquer \u00e0 des institutions provinciales, cela ne change pas le fait que les caisses sont constitu\u00e9es et r\u00e9gul\u00e9es principalement au niveau provincial, donc la formulation peut pr\u00eater \u00e0 confusion.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.354954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne. Elle porte sur un point fondamental et fr\u00e9quent (r\u00e9partition des comp\u00e9tences f\u00e9d\u00e9rales/provinciales pour les banques et les caisses), les options sont plausibles et les distracteurs exploitent des confusions courantes. L'\u00e9nonc\u00e9 est en fran\u00e7ais correct et r\u00e9aliste (un client demande une clarification). D\u00e9tails par crit\u00e8re :\n\n1) Alignement du contenu (0.95) : La question est directement pertinente au programme r\u00e8glementaire \u2014 terminologie ad\u00e9quate et pas de hors-sujet. Petite r\u00e9serve : on peut pr\u00e9f\u00e9rer \u00ab coop\u00e9ratives de cr\u00e9dit \u00bb comme variante terminologique selon le mat\u00e9riel, mais ce n'est pas un probl\u00e8me majeur.\n\n2) Calibration de la difficult\u00e9 (0.75) : C'est surtout une question de connaissance factuelle plut\u00f4t que d'un raisonnement multi-\u00e9tapes. Pour un examen r\u00e8glementaire, ce niveau de difficult\u00e9 est acceptable (question de base essentielle), mais elle ne sollicite pas des comp\u00e9tences d'analyse profonde.\n\n3) Ciblage des comp\u00e9tences cognitives (0.80) : La question exige un raisonnement d'\u00e9limination (comparer nuances entre f\u00e9d\u00e9ral/provincial et exceptions), pas uniquement du par-c\u0153ur. Toutefois elle reste relativement factuelle.\n\n4) Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont plausibles et repr\u00e9sentent des erreurs communes (surestimer le r\u00f4le provincial pour les banques, confondre activit\u00e9 interprovinciale et incorporation f\u00e9d\u00e9rale, m\u00e9langer application de r\u00e8gles f\u00e9d\u00e9rales et niveau de charte). Aucun distracteur n'est manifestement absurde.\n\n5) Pr\u00e9cision num\u00e9rique et calcul (1.00) : Non applicable ici (aucun calcul requis) \u2014 aucune erreur li\u00e9e aux nombres.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Tr\u00e8s r\u00e9aliste : question pos\u00e9e comme une demande client, format appropri\u00e9.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d'anti-mod\u00e8le notable \u2014 longueur des options comparable, pas de mots absolus trompeurs, la bonne r\u00e9ponse n'est pas anormalement plus longue.\n\n8) Qualit\u00e9 de l'explication (0.85) : L'explication fournie justifie correctement la r\u00e9ponse C et explique pourquoi A et B sont incorrectes; pour D elle signale la confusion possible mais pourrait pr\u00e9ciser davantage en citant un exemple concret (p.ex. que certaines r\u00e8gles f\u00e9d\u00e9rales s'appliquent m\u00eame aux entit\u00e9s provinciales sans changer leur charte). Une explication plus pr\u00e9cise renforcerait l'apprentissage.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : \u00c9nonc\u00e9 clair, fran\u00e7ais correct. Attention mineure aux s\u00e9quences d'\u00e9chappement d'Unicode dans la version fournie (\\u00e9 etc.) \u2014 s'assurer que l'affichage final pr\u00e9sente les accents normalement.\n\nConclusion : La question peut \u00eatre utilis\u00e9e en l'\u00e9tat dans un examen de finance r\u00e9glementaire. Elle est p\u00e9dagogique et conforme aux exigences. Quelques am\u00e9liorations mineures permettraient d'augmenter sa valeur formative.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.85,
+          "clarity": 0.95,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2405,
+            "completion_tokens": 2535,
+            "total_tokens": 4940
+          }
+        },
+        "timestamp": "2026-01-07T11:43:42.387909"
+      }
+    },
+    {
+      "question_id": "q_0022",
+      "question": "Un client dirige une entreprise et d\u00e9tient une position fortement concentr\u00e9e en actions de sa soci\u00e9t\u00e9; il vous demande comment r\u00e9duire le risque et structurer ses revenus futurs. Quelle comp\u00e9tence technique du conseiller est la plus directement pertinente pour traiter cette situation?",
+      "options": {
+        "A": "Pr\u00e9coniser la vente significative des actions de la soci\u00e9t\u00e9 pour diversifier le portefeuille et structurer des revenus r\u00e9currents par r\u00e9allocation imm\u00e9diate des liquidit\u00e9s.",
+        "B": "Utiliser principalement l'assurance vie pour capturer la valeur des actions concentr\u00e9es et cr\u00e9er des revenus successoraux, en s'appuyant sur des liquidit\u00e9s d'assurance plut\u00f4t que sur diversification active.",
+        "C": "Mettre en place une strat\u00e9gie de couverture par options (puts) pour neutraliser le risque de march\u00e9 \u00e0 court terme et g\u00e9n\u00e9rer un flux de primes sans modifier la structure patrimoniale.",
+        "D": "Employer des techniques de gestion du risque avanc\u00e9es pour \u00e9tablir un plan int\u00e9gr\u00e9 de pr\u00e9servation du patrimoine (incluant la gestion des positions concentr\u00e9es en actions)."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Gestion avanc\u00e9e du risque / planification de pr\u00e9servation du patrimoine",
+      "difficulty_notes": "Difficile parce que l\u2019enjeu m\u00e9lange risque de portefeuille, fiscalit\u00e9 et conversion de revenus; il faut distinguer la comp\u00e9tence sp\u00e9cifique de gestion du risque d\u2019autres comp\u00e9tences voisines (p. ex. planification fiscale ou allocation d\u2019actifs).",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La diversification par cession est une r\u00e8gle connue pour r\u00e9duire la concentration; un candidat peut la pr\u00e9f\u00e9rer comme solution simple sans int\u00e9grer fiscalit\u00e9, contr\u00f4le ou plan patrimonial."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La couverture options est une technique r\u00e9elle pour r\u00e9duire la volatilit\u00e9 et produire revenus; elle peut s\u00e9duire car elle para\u00eet rapide, mais elle n'aborde pas la planification patrimoniale globale."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "L'assurance vie est une solution courante en planification successorale; un candidat peut la voir comme un substitut simple \u00e0 la diversification, confondant protection successorale et gestion de position concentr\u00e9e."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:37:45.337241",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Un plan int\u00e9gr\u00e9 de pr\u00e9servation du patrimoine utilisant des techniques avanc\u00e9es de gestion du risque permet d'aborder simultan\u00e9ment la diversification, la fiscalit\u00e9, la liquidit\u00e9 et la structuration des revenus pour une position fortement concentr\u00e9e. C'est la comp\u00e9tence la plus directement pertinente car elle englobe l'\u00e9valuation du risque, la conception de solutions (ventes \u00e9chelonn\u00e9es, couvertures adapt\u00e9es, transferts et optimisation fiscale) et la planification successorale n\u00e9cessaires pour r\u00e9duire le risque et s\u00e9curiser des revenus futurs. Pourquoi A est incorrecte: Proposer une vente significative imm\u00e9diatement est trop prescriptif car cela n\u00e9glige souvent les cons\u00e9quences fiscales, le timing et la n\u00e9cessit\u00e9 d'une strat\u00e9gie int\u00e9gr\u00e9e. Pourquoi C est incorrecte: La couverture par options prot\u00e8ge le risque de march\u00e9 \u00e0 court terme mais ne remplace pas une strat\u00e9gie globale de diversification et de structuration p\u00e9renne des revenus. Pourquoi B est incorrecte: S'appuyer principalement sur l'assurance vie peut aider en planification successorale mais ne traite pas \u00e0 lui seul la diversification, la liquidit\u00e9 et les contraintes fiscales d'une position concentr\u00e9e.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.356954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue, r\u00e9aliste et adapt\u00e9e \u00e0 un examen de finance/planification patrimoniale. Elle demande au candidat d'identifier la comp\u00e9tence technique la plus pertinente pour traiter une position fortement concentr\u00e9e en actions d'une soci\u00e9t\u00e9 d\u00e9tenue par le client \u2014 ce qui exige un jugement professionnel et une compr\u00e9hension des solutions disponibles. Les options propos\u00e9es sont plausibles dans un contexte professionnel et les distracteurs sont cr\u00e9dibles, ce qui oblige le candidat \u00e0 raisonner plut\u00f4t qu'\u00e0 deviner.\n\nCommentaires par crit\u00e8re :\n- Alignement du contenu (0.90) : La th\u00e9matique (positions concentr\u00e9es, diversification, structuration des revenus, planification patrimoniale) est clairement au c\u0153ur des comp\u00e9tences d'un conseiller en gestion de patrimoine. La question utilise une terminologie professionnelle pertinente et est en fran\u00e7ais correct. Je n'ai pas pu v\u00e9rifier la correspondance avec un chapitre pr\u00e9cis, mais le contenu est typique du programme vis\u00e9.\n\n- Calibration de la difficult\u00e9 (0.90) : La question exige une \u00e9valuation comparative des approches (vente imm\u00e9diate vs couverture vs assurance vs plan int\u00e9gr\u00e9), ce qui demande un raisonnement en plusieurs \u00e9tapes et correspond bien au niveau examen (60\u201390s). Elle n'est pas de type mot-cl\u00e9 simple.\n\n- Ciblage des comp\u00e9tences cognitives (0.90) : Elle teste l'analyse et l'\u00e9valuation plut\u00f4t que la simple m\u00e9morisation \u2014 bonne \u00e9valuation des comp\u00e9tences cognitives exig\u00e9es.\n\n- Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont plausibles et repr\u00e9sentatifs d'erreurs ou de biais professionnels (trop prescriptif, trop focalis\u00e9 sur un seul instrument, protection \u00e0 court terme seulement). Ils sont r\u00e9alistes et non absurdes. L'\u00e9quilibre de formulation est globalement bon, bien que D soit un peu plus long.\n\n- Pr\u00e9cision num\u00e9rique/computationnelle (1.00) : Question conceptuelle ne n\u00e9cessitant pas de donn\u00e9es num\u00e9riques \u2014 crit\u00e8re respect\u00e9 (absence d'ambigu\u00eft\u00e9 num\u00e9rique appropri\u00e9e).\n\n- R\u00e9alisme du sc\u00e9nario (1.00) : Sc\u00e9nario client tr\u00e8s r\u00e9aliste et courant (chef d'entreprise avec concentration en actions) \u2014 informations fournies suffisantes pour choisir la comp\u00e9tence la plus pertinente.\n\n- D\u00e9tection des anti-mod\u00e8les (0.90) : Aucun mot absolu mal employ\u00e9, pas de r\u00e9p\u00e9tition \u00e9vidente de patterns nuisibles. L'option D est plus longue que les autres, mais sa longueur s'explique par le contenu. Pas d'erreur majeure d\u00e9tect\u00e9e.\n\n- Qualit\u00e9 de l'explication (0.90) : L'explication fournie est claire et p\u00e9dagogique : elle justifie pourquoi D est pr\u00e9f\u00e9rable et pourquoi A, B et C sont insuffisants seuls. Elle aide \u00e0 la compr\u00e9hension conceptuelle sans se limiter \u00e0 une autorit\u00e9 aveugle.\n\n- Clart\u00e9 et lisibilit\u00e9 (0.95) : R\u00e9daction en bon fran\u00e7ais. Options compr\u00e9hensibles. Petit b\u00e9mol : certains accents/encodages dans l'\u00e9nonc\u00e9 original (s\u00e9quences Unicode) doivent \u00eatre propres dans la version finale, mais le sens demeure clair.\n\nPoints faibles mineurs :\n- D est plus long que les autres options; bien que justifi\u00e9, cela peut parfois attirer l'\u0153il comme option-candidate (biais de longueur).\n- L'\u00e9nonc\u00e9 pourrait pr\u00e9ciser l\u00e9g\u00e8rement l'objectif du client (horizon temporel, app\u00e9tence au risque) pour complexifier la d\u00e9cision si l'on souhaite \u00e9lever la difficult\u00e9.\n\nConclusion : La question est de bonne qualit\u00e9 et peut \u00eatre approuv\u00e9e pour un examen de finance r\u00e9glementaire/planification patrimoniale au Canada. Elle \u00e9value correctement la comp\u00e9tence technique attendue et fournit une explication p\u00e9dagogique utile.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2388,
+            "completion_tokens": 2057,
+            "total_tokens": 4445
+          }
+        },
+        "timestamp": "2026-01-07T11:44:07.188671"
+      }
+    },
+    {
+      "question_id": "q_0023",
+      "question": "Une cliente commence par confier une petite portion de ses actifs et augmente progressivement la part g\u00e9r\u00e9e par vous \u00e0 mesure qu\u2019elle vous fait confiance. Quelle qualit\u00e9 non technique est la plus importante pour favoriser ce type d\u2019\u00e9volution de la relation client?",
+      "options": {
+        "A": "Insister sur la conformit\u00e9 r\u00e9glementaire et la documentation d\u00e9taill\u00e9e pour d\u00e9montrer professionnalisme et s\u00e9curit\u00e9 des actifs.",
+        "B": "Mettre en avant des performances pass\u00e9es et des rapports r\u00e9guliers pour rassurer le client sur la comp\u00e9tence.",
+        "C": "Cultiver une relation amicale et des interactions sociales r\u00e9guli\u00e8res pour cr\u00e9er un lien personnel et encourager la d\u00e9l\u00e9gation d'actifs.",
+        "D": "Gagner et maintenir la confiance du client gr\u00e2ce \u00e0 l\u2019honn\u00eatet\u00e9, l\u2019int\u00e9grit\u00e9 et de bonnes aptitudes \u00e0 la communication."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Savoir-\u00eatre : confiance, honn\u00eatet\u00e9 et communication",
+      "difficulty_notes": "Difficile car il faut privil\u00e9gier les qualit\u00e9s relationnelles plut\u00f4t que les comp\u00e9tences techniques, m\u00eame si les deux contribuent \u00e0 la fid\u00e9lisation.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La transparence sur les r\u00e9sultats et la fr\u00e9quence des rapports para\u00eet rassurante, mais n\u00e9glige l'\u00e9thique et l'int\u00e9grit\u00e9 n\u00e9cessaires."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La conformit\u00e9 montre du s\u00e9rieux et prot\u00e8ge le client, ce qui semble s\u00e9curisant, mais cela n'\u00e9quivaut pas \u00e0 \u00e9tablir une confiance personnelle continue."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un lien personnel peut faciliter la proximit\u00e9, et un candidat pourrait le voir comme essentiel \u00e0 la confiance, alors qu'il ne remplace pas l'honn\u00eatet\u00e9 et la transparence professionnelle."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:37:45.337241",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Gagner et maintenir la confiance par l\u2019honn\u00eatet\u00e9, l\u2019int\u00e9grit\u00e9 et une communication claire r\u00e9duit l\u2019incertitude du client et l\u2019encourage \u00e0 augmenter graduellement les actifs confi\u00e9s. Ces qualit\u00e9s non techniques cr\u00e9ent une cr\u00e9dibilit\u00e9 durable et facilitent une relation progressive bas\u00e9e sur la transparence et la fiabilit\u00e9. Pourquoi B est incorrecte: Les performances pass\u00e9es peuvent rassurer ponctuellement mais n'\u00e9tablissent pas durablement la confiance ni la transparence requises. Pourquoi A est incorrecte: La conformit\u00e9 et la documentation d\u00e9montrent le s\u00e9rieux, mais sans honn\u00eatet\u00e9 et communication elles ne suffisent pas \u00e0 faire cro\u00eetre la confiance personnelle du client. Pourquoi C est incorrecte: Une relation amicale peut favoriser le contact, mais les liens sociaux seuls ne garantissent pas la confiance professionnelle n\u00e9cessaire pour que le client augmente ses actifs confi\u00e9s.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.356954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est globalement de bonne qualit\u00e9 pour un examen portant sur la gestion de la relation client en finance r\u00e9glementaire. Le libell\u00e9 est en fran\u00e7ais correct, la situation est r\u00e9aliste et les distracteurs sont plausibles et professionnels. L'explication fournie pour la bonne r\u00e9ponse est claire et p\u00e9dagogique.\n\nCommentaires d\u00e9taill\u00e9s par crit\u00e8re :\n- content_alignment (0.90) : La question traite d'une comp\u00e9tence comportementale cruciale en gestion de patrimoine (instauration de confiance), ce qui correspond au domaine couvert par les modules de conformit\u00e9 et de relation client en finance. Le vocabulaire est appropri\u00e9. Score l\u00e9g\u00e8rement inf\u00e9rieur \u00e0 1.0 car on ne sait pas le chapitre exact d'origine, mais la question reste bien align\u00e9e sur le programme attendu.\n- difficulty_calibration (0.75) : Le niveau est adapt\u00e9 \u00e0 un QCM d'examen professionnel (demande une \u00e9valuation/hi\u00e9rarchisation de qualit\u00e9s). Cependant, la r\u00e9solution repose principalement sur le bon jugement plut\u00f4t que sur un raisonnement multi-\u00e9tapes approfondi; elle est donc plut\u00f4t de difficult\u00e9 mod\u00e9r\u00e9e. Le temps de r\u00e9ponse estim\u00e9 (\u2264 90 s) est r\u00e9aliste.\n- cognitive_skill (0.80) : La question fait appel \u00e0 l'\u00e9valuation et \u00e0 l'analyse (comparaison des qualit\u00e9s non techniques) et permet une \u00e9limination raisonn\u00e9e des distracteurs. Elle ne requiert pas de calcul ni d'analyse quantitative, mais mobilise une comp\u00e9tence professionnelle cl\u00e9 (jugement \u00e9thique et communication).\n- distractor_quality (0.90) : Les trois distracteurs sont plausibles et repr\u00e9sentatifs d'erreurs de raisonnement courantes (confondre rassurance technique/performance/socialisation avec confiance professionnelle durable). Ils ne sont pas absurdes et sont formul\u00e9s de fa\u00e7on coh\u00e9rente et similaire en longueur. Cela permet une \u00e9limination progressive.\n- numerical_accuracy (1.00) : Crit\u00e8re non applicable (aucun calcul requis) \u2014 la question ne d\u00e9pend d'aucune donn\u00e9e num\u00e9rique et n'introduit pas d'ambigu\u00eft\u00e9 chiffr\u00e9e.\n- scenario_realism (1.00) : Sc\u00e9nario tr\u00e8s r\u00e9aliste : cliente qui augmente progressivement les actifs confi\u00e9s au fil du temps. Informations fournies sont coh\u00e9rentes avec la pratique professionnelle r\u00e9elle.\n- anti_pattern_detection (0.90) : Pas d'anti-mod\u00e8les majeurs : pas d'usage d'absolus, pas de doublons de r\u00e9ponses proches en formulation, longueur des options comparable. L\u00e9g\u00e8re r\u00e9p\u00e9tition d'id\u00e9e (s\u00e9curit\u00e9/professionnalisme entre A et D), mais c'est acceptable ici.\n- explanation_quality (0.90) : L'explication indique clairement pourquoi D est correcte et donne des raisons pour lesquelles A, B et C sont insuffisantes. Elle est p\u00e9dagogique et utile pour l'apprentissage; on pourrait toutefois pr\u00e9ciser plus les limites de B et A de fa\u00e7on plus nuanc\u00e9e.\n- clarity (1.00) : Formulation concise, pas d'ambigu\u00eft\u00e9, aucune r\u00e9f\u00e9rence interdite au mat\u00e9riel source. Facilement compr\u00e9hensible.\n\nConclusion : La question peut \u00eatre utilis\u00e9e dans un examen pr\u00e9paratoire en finance r\u00e9glementaire canadienne. Elle respecte les exigences de clart\u00e9, r\u00e9alisme et qualit\u00e9 p\u00e9dagogique et pr\u00e9sente des distracteurs efficaces.\n",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2308,
+            "completion_tokens": 2231,
+            "total_tokens": 4539
+          }
+        },
+        "timestamp": "2026-01-07T11:44:23.768744"
+      }
+    },
+    {
+      "question_id": "q_0024",
+      "question": "Vous identifiez un besoin client qui d\u00e9passe votre expertise technique (p. ex. planification successorale complexe). Quelle est l\u2019action professionnelle appropri\u00e9e?",
+      "options": {
+        "A": "Coordonner et int\u00e9grer les recommandations d\u2019un avocat en prenant en charge la mise en \u0153uvre pour le client.",
+        "B": "R\u00e9f\u00e9rer le client \u00e0 un fiscaliste pour optimiser les d\u00e9ductions et r\u00e9duire l\u2019imp\u00f4t avant la transmission du patrimoine.",
+        "C": "Travailler avec ou diriger le client vers un expert interne ou externe poss\u00e9dant cette comp\u00e9tence sp\u00e9cifique.",
+        "D": "Proposer un mod\u00e8le successoral interne adaptable, puis consulter un expert pour valider les points techniques sp\u00e9cifiques."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Coordination avec des experts / obligation professionnelle de diriger vers des sp\u00e9cialistes",
+      "difficulty_notes": "Difficile car il peut y avoir une tentation \u00e0 conserver le mandat complet; il faut reconna\u00eetre les limites et prioriser l\u2019int\u00e9r\u00eat du client en cherchant un expert appropri\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat peut penser qu\u2019une optimisation fiscale imm\u00e9diate est prioritaire, mais la succession requiert souvent un sp\u00e9cialiste en droit successoral."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cela para\u00eet professionnel et conserve la relation client, mais confond coordination avec l\u2019ex\u00e9cution d\u2019actes qui peuvent relever d\u2019un sp\u00e9cialiste."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "L\u2019approche par mod\u00e8le semble efficace et pragmatique, mais elle applique partiellement la d\u00e9marche sans impliquer l\u2019expert d\u00e8s le d\u00e9part."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:37:45.337241",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Diriger le client vers un expert interne ou externe garantit que le client re\u00e7oit des conseils techniques sp\u00e9cialis\u00e9s et prot\u00e8ge votre responsabilit\u00e9 professionnelle en \u00e9vitant de donner des recommandations au\u2011del\u00e0 de votre comp\u00e9tence. Cela permet \u00e9galement de coordonner les interventions entre le conseiller et le sp\u00e9cialiste pour assurer coh\u00e9rence et conformit\u00e9 aux exigences r\u00e9glementaires. Pourquoi B est incorrecte: R\u00e9f\u00e9rer seulement \u00e0 un fiscaliste suppose que le besoin est purement fiscal et n\u00e9glige d'autres comp\u00e9tences n\u00e9cessaires (juridique, successoral). Pourquoi A est incorrecte: Prendre en charge la mise en \u0153uvre des recommandations juridiques peut vous placer hors de votre champ de comp\u00e9tence et de vos obligations professionnelles; votre r\u00f4le est de coordonner, pas d'ex\u00e9cuter des actes r\u00e9serv\u00e9s. Pourquoi D est incorrecte: Proposer d'abord un mod\u00e8le interne avant de consulter un expert expose le client \u00e0 des conseils inappropri\u00e9s; il faut impliquer le sp\u00e9cialiste d\u00e8s la conception.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.357954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue pour un examen de finance r\u00e9glementaire canadienne. Elle teste la comp\u00e9tence professionnelle (limites de comp\u00e9tence, obligation de r\u00e9f\u00e9rer, coordination interprofessionnelle) dans un contexte r\u00e9aliste (planification successorale complexe). Les formulations sont professionnelles et les distracteurs sont cr\u00e9dibles et bas\u00e9s sur erreurs courantes. D\u00e9tails par crit\u00e8re :\n\n1) Alignement au contenu (0.90) : La th\u00e9matique (g\u00e9rer un besoin client au\u2011del\u00e0 de sa comp\u00e9tence) est pertinente pour les modules sur conduite professionnelle, comp\u00e9tence et obligations de diligence. La terminologie est appropri\u00e9e et en fran\u00e7ais correct. Score l\u00e9g\u00e8rement <1 car on ne peut pas v\u00e9rifier la correspondance mot\u2011\u00e0\u2011mot avec un chapitre pr\u00e9cis, mais la couverture conceptuelle est forte.\n\n2) Calibration de la difficult\u00e9 (0.80) : La question exige un jugement professionnel et non la simple rep\u00e9rage d'un mot\u2011cl\u00e9 \u2014 bonne calibration pour un MCQ d\u2019examen. Elle reste r\u00e9alisable en 60\u201390 secondes. Note l\u00e9g\u00e8rement r\u00e9duite car le sc\u00e9nario est bref ; un peu plus de contexte pourrait augmenter la profondeur sans nuire au temps.\n\n3) Ciblage cognitif (0.80) : Teste l'application et l'\u00e9valuation (savoir quand r\u00e9f\u00e9rer, coordonner). La r\u00e9ponse exige raisonnement et \u00e9limination des options inappropri\u00e9es, donc bon niveau cognitif pour l'examen.\n\n4) Qualit\u00e9 des distracteurs (0.85) : A, B et D sont plausibles et refl\u00e8tent des erreurs courantes (sur\u2011confiance, focalisation fiscale, intervention pr\u00e9matur\u00e9e sans expertise). Ils sont grammaticalement corrects et similaires en longueur. L\u00e9g\u00e8re r\u00e9serve : A et D pourraient \u00eatre per\u00e7ues proches (coordination vs mod\u00e8le interne + consultation), mais elles restent distinguables.\n\n5) Pr\u00e9cision num\u00e9rique (1.00) : Crit\u00e8re non applicable aux items non num\u00e9riques ; la question n'introduit aucune ambigu\u00eft\u00e9 chiffr\u00e9e ou hypoth\u00e8se cach\u00e9e.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Tr\u00e8s r\u00e9aliste \u2014 la planification successorale complexe est un exemple classique o\u00f9 la comp\u00e9tence doit \u00eatre \u00e9valu\u00e9e et des renvois effectu\u00e9s. Le format client/sc\u00e9nario est plausible.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.90) : Pas d'absolus impropres, pas de r\u00e9p\u00e9tition de pattern, longueur des options comparable et la meilleure r\u00e9ponse n'est pas identifiable par une caract\u00e9ristique superficielle. L\u00e9g\u00e8re p\u00e9nalisation pour la proximit\u00e9 conceptuelle entre A et D.\n\n8) Qualit\u00e9 de l'explication (0.95) : L'explication fournie justifie clairement pourquoi C est correcte et explique pourquoi A, B et D sont inappropri\u00e9es \u2014 p\u00e9dagogique et utile pour l'apprentissage. Petite r\u00e9serve : on pourrait pr\u00e9ciser davantage les obligations r\u00e9glementaires ou les exemples concrets d'actes r\u00e9serv\u00e9s.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.90) : Formulation claire et professionnelle. Remarque mineure : le bloc d'options dans l'exemple contient des s\u00e9quences d'\u00e9chappement (JSON) \u2014 cela semble \u00eatre un artefact de formatage et devrait \u00eatre corrig\u00e9 dans la version finale distribu\u00e9e aux candidats.\n\nConclusion : Les scores satisfont les seuils requis et la question est approuv\u00e9e pour usage en pr\u00e9paration/examen dans le domaine vis\u00e9.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.9,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2256,
+            "completion_tokens": 2095,
+            "total_tokens": 4351
+          }
+        },
+        "timestamp": "2026-01-07T11:44:30.249587"
+      }
+    },
+    {
+      "question_id": "q_0025",
+      "question": "Un client retrait\u00e9 vous appelle inquiet apr\u00e8s une forte volatilit\u00e9 du march\u00e9 et dit envisager de transf\u00e9rer ses comptes parce qu\u2019il ne vous \u00ab sent \u00bb plus. Quelle est la meilleure premi\u00e8re action \u00e0 poser?",
+      "options": {
+        "A": "Notifier imm\u00e9diatement le service conformit\u00e9 et proposer de geler temporairement tout mouvement sur le compte pendant que l\u2019\u00e9quipe examine la convenance des placements, puis revenir vers le client avec une recommandation formelle.",
+        "B": "Envoyer rapidement au client un rapport chiffr\u00e9 et une analyse de sc\u00e9narios par courriel, en expliquant l\u2019impact de la volatilit\u00e9, puis proposer un rendez\u2011vous pour discuter des options apr\u00e8s qu\u2019il ait examin\u00e9 les chiffres.",
+        "C": "Accepter de r\u00e9duire l\u2019exposition en vendant une part significative des actifs risqu\u00e9s pour aligner imm\u00e9diatement le portefeuille sur l\u2019aversion au risque du client, puis planifier une r\u00e9vision pour documenter la d\u00e9cision.",
+        "D": "Le contacter rapidement, exprimer de l\u2019empathie, expliquer clairement l\u2019impact de la volatilit\u00e9 sur son portefeuille et proposer un examen concret (r\u00e9\u00e9quilibrage ou ajustement de la tol\u00e9rance au risque) avec des solutions alternatives."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Communication client / maintien de la relation (empathie, transparence, gestion de crise)",
+      "difficulty_notes": "Difficile car il faut combiner comp\u00e9tences relationnelles (calmer le client) et techniques (proposer ajustements appropri\u00e9s) sans c\u00e9der \u00e0 des r\u00e9actions impulsives comme la vente excessive.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Met l'accent sur la transparence et l'information quantitative, ce qui semble professionnel, mais retarde l'interaction humaine et l'expression d'empathie imm\u00e9diate que le client attend."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Appuie l'alignement du portefeuille sur le profil de risque exprim\u00e9, une d\u00e9marche compr\u00e9hensible; toutefois elle sacrifie une discussion pr\u00e9alable sur les cons\u00e9quences et les alternatives."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Mobiliser la conformit\u00e9 para\u00eet prudent et structur\u00e9e, surtout en cas de risques r\u00e9glementaires, mais cela politise la situation et \u00e9vite d'abord l'approche relationnelle attendue par le client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:39:29.623395",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Contacter rapidement le client et exprimer de l\u2019empathie permet d\u2019apaiser son anxi\u00e9t\u00e9, de r\u00e9tablir la confiance et d\u2019expliquer clairement l\u2019impact de la volatilit\u00e9 sur son portefeuille avant toute d\u00e9cision h\u00e2tive. Proposer un examen concret (r\u00e9\u00e9quilibrage ou ajustement de la tol\u00e9rance au risque) donne des options actionnables et r\u00e9pond au concept test\u00e9 de communication et maintien de la relation en assurant la convenance des mesures. Pourquoi B est incorrecte: Envoyer seulement des chiffres par courriel retarde la r\u00e9ponse empathique dont a besoin un client inquiet et peut aggraver son m\u00e9contentement. Pourquoi C est incorrecte: Vendre massivement sans discussion risque une d\u00e9cision impulsive non document\u00e9e et potentiellement inappropri\u00e9e par rapport au profil du client. Pourquoi A est incorrecte: Geler le compte et escalader imm\u00e9diatement est disproportionn\u00e9 sans signes de malversation et prive le client d\u2019une r\u00e9ponse humaine imm\u00e9diate.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.358954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est bien con\u00e7ue pour tester des comp\u00e9tences de communication client, de maintien de la relation et d'\u00e9valuation de la convenance \u2014 des th\u00e8mes pertinents pour les examens de finance r\u00e9glementaire canadiens. Le sc\u00e9nario est r\u00e9aliste (client retrait\u00e9 inquiet apr\u00e8s volatilit\u00e9), les options pr\u00e9sentent des choix plausibles et la bonne r\u00e9ponse (D) est clairement la meilleure pratique. D\u00e9tails par crit\u00e8re :\n\n1) Alignement du contenu (0.90) : La question utilise la terminologie appropri\u00e9e et correspond au type de contenu demand\u00e9 dans la r\u00e9glementation et la pratique commerciale (convenance, communication, prise en charge d\u2019un client inquiet). Aucun \u00e9l\u00e9ment hors sujet apparent.\n\n2) Calibration de la difficult\u00e9 (0.80) : Niveau adapt\u00e9 \u00e0 un examen professionnel : l'\u00e9tudiant doit appliquer des principes et choisir la meilleure premi\u00e8re action. Ce n'est pas trivial mais reste r\u00e9alisable en 60\u201390 secondes. La difficult\u00e9 pourrait \u00eatre l\u00e9g\u00e8rement augment\u00e9e par l'int\u00e9gration d'\u00e9l\u00e9ments contradictoires ou d'une contrainte temporelle.\n\n3) Comp\u00e9tences cognitives (0.90) : La question requiert application et \u00e9valuation (comparer options et juger d'une r\u00e9ponse). Elle oblige \u00e0 exclure des r\u00e9ponses inappropri\u00e9es par raisonnement.\n\n4) Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont cr\u00e9dibles et refl\u00e8tent des erreurs courantes (escalade pr\u00e9matur\u00e9e, r\u00e9ponse uniquement quantitative, ajustement h\u00e2tif sans discussion). Ils ne sont pas absurdes. Remarque mineure : B est un peu plus court et A/C l\u00e9g\u00e8rement plus verbeux ; uniformiser la longueur am\u00e9liorerait l'\u00e9quit\u00e9.\n\n5) Pr\u00e9cision num\u00e9rique (1.00) : Non applicable ici car aucun calcul n'est n\u00e9cessaire ; la question n'exige aucune donn\u00e9e num\u00e9rique manquante.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Tr\u00e8s bon r\u00e9alisme \u2014 profil du client, cause de l'inqui\u00e9tude et actions propos\u00e9es refl\u00e8tent des situations professionnelles courantes.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.90) : Pas de mots absolus probl\u00e9matiques, les options diff\u00e8rent par contenu et non uniquement par formulation. L\u00e9g\u00e8re variation de longueur des options mais sans biais manifeste.\n\n8) Qualit\u00e9 de l'explication (0.85) : L'explication justifie correctement pourquoi D est pr\u00e9f\u00e9rable et explique bri\u00e8vement pourquoi les autres sont moins appropri\u00e9es. Pour une valeur p\u00e9dagogique accrue, l'explication pourrait rappeler l'importance de documenter la conversation et d'obtenir le consentement du client avant toute modification de portefeuille.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : Formulation professionnelle et claire en fran\u00e7ais. Pas de r\u00e9f\u00e9rence interdite \u00e0 un \u00ab texte \u00bb ou mat\u00e9riel source.\n\nConclusion : La question est appropri\u00e9e et peut \u00eatre approuv\u00e9e pour un examen de finance r\u00e9glementaire. Elle remplit les crit\u00e8res essentiels avec seulement des am\u00e9liorations cosm\u00e9tiques recommand\u00e9es.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.85,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2401,
+            "completion_tokens": 2110,
+            "total_tokens": 4511
+          }
+        },
+        "timestamp": "2026-01-07T11:44:31.476891"
+      }
+    },
+    {
+      "question_id": "q_0027",
+      "question": "Un client vous demande un accompagnement en transition de carri\u00e8re, domaine dans lequel vous n\u2019avez pas de formation. Quelle d\u00e9marche est appropri\u00e9e?",
+      "options": {
+        "A": "R\u00e9f\u00e9rer \u00e0 un sp\u00e9cialiste en transition de carri\u00e8re tout en poursuivant vos services financiers de mani\u00e8re distincte, en proposant au client une synth\u00e8se des recommandations \u00e0 int\u00e9grer par lui-m\u00eame plut\u00f4t qu'une coordination active.",
+        "B": "Offrir un accompagnement de transition limit\u00e9 aux aspects financiers et proposer des outils pratiques (tests de carri\u00e8re, bilans), en retardant la r\u00e9f\u00e9rence \u00e0 un sp\u00e9cialiste et en consultant un tiers si des besoins psychologiques apparaissent.",
+        "C": "Proposer de suivre une formation courte en coaching de carri\u00e8re, commencer \u00e0 accompagner le client sur des objectifs professionnels simples, et coordonner ult\u00e9rieurement avec un psychologue ou un coach certifi\u00e9 pour les situations complexes.",
+        "D": "Reconna\u00eetre vos limites, r\u00e9f\u00e9rer le client \u00e0 un sp\u00e9cialiste qualifi\u00e9 (accompagnateur, psychologue ou coach de carri\u00e8re) et coordonner, si n\u00e9cessaire, les services pour int\u00e9grer la planification financi\u00e8re."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Limites de comp\u00e9tence et obligations de r\u00e9f\u00e9rence / coordination de services",
+      "difficulty_notes": "Complexit\u00e9 : \u00e9quilibrer le d\u00e9sir d\u2019\u00e9largir l\u2019offre de services et l\u2019obligation de ne pas pratiquer hors de sa comp\u00e9tence; n\u00e9cessit\u00e9 d\u2019une coordination efficace.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Sugg\u00e8re l'utilisation d'outils d'\u00e9valuation courants et la prise en charge partielle, ce qui para\u00eet pragmatique mais omet l'obligation de r\u00e9f\u00e9rer rapidement lorsque l'expertise fait d\u00e9faut."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Appuie l'id\u00e9e de mont\u00e9e en comp\u00e9tence rapide avant d'intervenir, une strat\u00e9gie cr\u00e9dible pour certains sujets, mais suppose \u00e0 tort qu'une formation br\u00e8ve suffit pour exercer en toute s\u00e9curit\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Met en avant la s\u00e9paration des comp\u00e9tences et la fourniture d'un r\u00e9sum\u00e9 pratique, ce qui semble professionnel, mais confond la simple transmission d'information avec l'obligation de coordonner les services quand n\u00e9cessaire."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:39:29.623395",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Cette option reconna\u00eet vos limites professionnelles, oriente le client vers un sp\u00e9cialiste qualifi\u00e9 (accompagnateur, psychologue ou coach de carri\u00e8re) et pr\u00e9voit la coordination n\u00e9cessaire pour int\u00e9grer la planification financi\u00e8re. Elle respecte le principe de comp\u00e9tence et de protection du client en r\u00e9f\u00e9rant quand la demande d\u00e9passe votre expertise, tout en assurant la continuit\u00e9 des conseils financiers.\nPourquoi B est incorrecte: Elle retarde la r\u00e9f\u00e9rence et propose d'intervenir sur des aspects pour lesquels vous n'\u00eates pas form\u00e9, ce qui expose le client \u00e0 des conseils inappropri\u00e9s.\nPourquoi C est incorrecte: Commencer \u00e0 accompagner apr\u00e8s une formation courte signifie agir avant d'avoir la comp\u00e9tence ad\u00e9quate et risque de retarder la r\u00e9f\u00e9rence n\u00e9cessaire.\nPourquoi A est incorrecte: R\u00e9f\u00e9rer sans coordination active cr\u00e9e un cloisonnement qui peut nuire \u00e0 l'int\u00e9gration coh\u00e9rente des recommandations de carri\u00e8re et des conseils financiers.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.359954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est bien construite pour tester la comp\u00e9tence professionnelle et l'\u00e9thique dans un contexte de conseil financier \u2014 elle demande au candidat de reconna\u00eetre ses limites, d'appliquer le principe de comp\u00e9tence et de choisir une d\u00e9marche protectrice pour le client. Les distracteurs sont plausibles et refl\u00e8tent des erreurs de jugement courantes (retarder la r\u00e9f\u00e9rence, agir apr\u00e8s formation insuffisante, cloisonnement sans coordination). Le libell\u00e9 est en fran\u00e7ais correct et le sc\u00e9nario est r\u00e9aliste pour un examen de finance r\u00e9glementaire.\n\nCommentaires d\u00e9taill\u00e9s par crit\u00e8re :\n- Alignement de contenu (0.9) : La question correspond clairement au th\u00e8me \u00ab comp\u00e9tences professionnelles / limites de pratique / protection du client \u00bb. Elle utilise une terminologie appropri\u00e9e. Faible retenue : on ignore l'alignement exact avec un chapitre pr\u00e9cis, mais le th\u00e8me est pertinent.\n- Calibration de la difficult\u00e9 (0.9) : Niveau adapt\u00e9 \u00e0 un examen : demande jugement professionnel et application d'un principe plut\u00f4t que un simple rep\u00e9rage de mot-cl\u00e9. Temps de r\u00e9solution raisonnable.\n- Comp\u00e9tences cognitives (0.9) : Teste l'\u00e9valuation et la prise de d\u00e9cision professionnelle (niveau appliqu\u00e9/analytique). Le candidat doit \u00e9liminer les options plausibles via raisonnement.\n- Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont globalement bons et plausibles. Ils refl\u00e8tent des erreurs r\u00e9alistes. Remarque mineure : quelques options (notamment A et C) pourraient \u00eatre l\u00e9g\u00e8rement rapproch\u00e9es en formulation, ce qui peut r\u00e9duire la distinctivit\u00e9 pour certains candidats.\n- Pr\u00e9cision num\u00e9rique (1.0) : Crit\u00e8re non applicable ici (aucun calcul requis) \u2014 aucun probl\u00e8me d\u00e9tect\u00e9.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Tr\u00e8s r\u00e9aliste, information ad\u00e9quate et contexte professionnel cr\u00e9dible.\n- D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'absolus ou formulations trompeuses, pas de pattern \u00e9vident favorisant une option. Longueurs des options similaires. Aucune mention interdite (\u00ab selon le texte \u00bb) d\u00e9tect\u00e9e.\n- Qualit\u00e9 de l'explication (0.9) : L'explication fournie justifie correctement la bonne r\u00e9ponse (reconnaissance des limites, r\u00e9f\u00e9rence, coordination). Les justifications des distracteurs sont br\u00e8ves mais utiles. Pour \u00eatre plus p\u00e9dagogique, l'explication pourrait rappeler des bonnes pratiques concr\u00e8tes (obtention du consentement du client, documentation du renvoi, limites de la coordination).\n- Clart\u00e9 et lisibilit\u00e9 (0.95) : Formulation professionnelle claire. Petit b\u00e9mol technique : dans la version fournie, certaines s\u00e9quences Unicode sont \u00e9chapp\u00e9es (ex. \"R\u0000e9f\u0000e9rer\"); cela semble \u00eatre un artefact d'encodage et non une erreur de contenu, mais il faut corriger l'encodage avant publication.\n\nConclusion : La question est adapt\u00e9e et apte \u00e0 l'usage en pr\u00e9paration d'examen de finance r\u00e9glementaire canadienne. Elle devrait \u00eatre approuv\u00e9e apr\u00e8s correction mineure d'encodage et, si souhait\u00e9, un enrichissement l\u00e9ger de l'explication p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2405,
+            "completion_tokens": 2085,
+            "total_tokens": 4490
+          }
+        },
+        "timestamp": "2026-01-07T11:44:43.869572"
+      }
+    },
+    {
+      "question_id": "q_0028",
+      "question": "Un client baby\u2011boomer de 67 ans tient \u00e0 conserver le contr\u00f4le de ses d\u00e9cisions financi\u00e8res mais reconna\u00eet qu'il a besoin de soutien pour rester motiv\u00e9 et appliquer son plan de retraite. Quelle est l'approche la plus appropri\u00e9e pour vous, en tant que conseiller?",
+      "options": {
+        "A": "Proposer un accompagnement comportemental structur\u00e9 (rappels, objectifs mensuels) et progresser vers la prise de d\u00e9cision partag\u00e9e si la motivation baisse, en consignant les actions sans pr\u00e9ciser les comp\u00e9tences externes.",
+        "B": "Offrir un accompagnement direct uniquement si vous poss\u00e9dez la comp\u00e9tence; sinon r\u00e9f\u00e9rer le client \u00e0 un accompagnateur tiers et clarifier/documenter la port\u00e9e et les responsabilit\u00e9s respectives.",
+        "C": "Recommander la mise en place d'une procuration financi\u00e8re pour qu'un proche g\u00e8re les d\u00e9cisions op\u00e9rationnelles \u00e0 la demande, tout en conservant le client comme r\u00e9f\u00e9rent principal et en documentant l'entente.",
+        "D": "Proposer un mandat de gestion discr\u00e9tionnaire limit\u00e9 pour ex\u00e9cuter le plan et soutenir l'engagement, en d\u00e9finissant des seuils d'autorisation et en documentant la r\u00e9partition des d\u00e9cisions."
+      },
+      "correct_answer": "B",
+      "concept_tested": "R\u00f4le de l'accompagnement personnel et gestion du p\u00e9rim\u00e8tre du conseil",
+      "difficulty_notes": "N\u00e9cessite de concilier la pr\u00e9f\u00e9rence d'autonomie du client, l'\u00e9valuation des comp\u00e9tences du conseiller et les obligations de transparence/documentation.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Utilise un dispositif d'accompagnement r\u00e9el (rappels, objectifs) et la documentation, mais omet la condition cl\u00e9 de comp\u00e9tence ou le renvoi \u00e0 un accompagnateur tiers appropri\u00e9."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La procuration est un outil l\u00e9gal connu pour faciliter l'ex\u00e9cution, donc un candidat peut penser qu'elle stabilise l'ex\u00e9cution du plan, mais elle c\u00e8de de facto l'autorit\u00e9 que le client souhaite garder."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la gestion discr\u00e9tionnaire (pouvoir d'action) et l'accompagnement motivationnel; para\u00eet structur\u00e9 et professionnel, mais modifie le degr\u00e9 de contr\u00f4le du client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:41:09.884829",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Elle propose d'offrir l'accompagnement direct uniquement si le conseiller poss\u00e8de la comp\u00e9tence et, sinon, de r\u00e9f\u00e9rer le client \u00e0 un accompagnateur tiers en clarifiant et documentant la port\u00e9e et les responsabilit\u00e9s, ce qui prot\u00e8ge le client et le conseiller. Cette approche respecte l'autonomie du client tout en assurant un soutien adapt\u00e9 et une tra\u00e7abilit\u00e9 des r\u00f4les, et illustre la gestion appropri\u00e9e du p\u00e9rim\u00e8tre du conseil. Pourquoi A est incorrecte: Elle ne pr\u00e9cise pas la n\u00e9cessit\u00e9 de clarifier les comp\u00e9tences externes et peut laisser un flou sur la r\u00e9partition des responsabilit\u00e9s. Pourquoi C est incorrecte: La procuration d\u00e9l\u00e8gue le contr\u00f4le op\u00e9rationnel et risque d'enlever l'autonomie que souhaite conserver le client. Pourquoi D est incorrecte: Un mandat discr\u00e9tionnaire transf\u00e8re des d\u00e9cisions au gestionnaire, en contradiction avec le souhait du client de garder le contr\u00f4le.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.360954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue pour un examen de finance r\u00e9glementaire ax\u00e9 sur la relation conseiller\u2011client et la d\u00e9limitation du p\u00e9rim\u00e8tre de comp\u00e9tence. Elle utilise une situation r\u00e9aliste (client baby\u2011boomer souhaitant conserver le contr\u00f4le mais ayant besoin de soutien), demande une application du raisonnement professionnel et propose des distracteurs plausibles. L'\u00e9nonc\u00e9 et les options sont en fran\u00e7ais correct et n'ont aucune r\u00e9f\u00e9rence \u00e0 un \u00ab texte source \u00bb. Avantages :\n- Excellente ad\u00e9quation au domaine professionnel (comp\u00e9tences, r\u00e9f\u00e9rer, documenter). \n- Niveau de difficult\u00e9 appropri\u00e9 : n\u00e9cessite jugement et raisonnement, pas seulement rep\u00e9rage d'un mot\u2011cl\u00e9.\n- Distracteurs cr\u00e9dibles (coaching comportemental, procuration, mandat discr\u00e9tionnaire) \u2014 tous pourraient \u00eatrecorrects dans d'autres contextes, ce qui force l'analyse.\n- Explication fournie justifie la bonne r\u00e9ponse et explique bri\u00e8vement pourquoi les autres options sont moins adapt\u00e9es.\nPoints mineurs \u00e0 am\u00e9liorer :\n- L'option A est un peu vague sur la documentation et la clarification des comp\u00e9tences externes : cela la rend artificiellement faible plut\u00f4t que clairement incorrecte. \n- Le terme \u00ab accompagnateur tiers \u00bb (B) pourrait \u00eatre pr\u00e9cis\u00e9 (coach comportemental, sp\u00e9cialiste en accompagnement, planificateur, etc.) pour \u00e9viter l'ambigu\u00eft\u00e9 sur le type de comp\u00e9tences requises.\n- L'explication pourrait bri\u00e8vement indiquer dans quelles circonstances C ou D pourraient devenir appropri\u00e9es (par ex. perte d'autonomie future, volont\u00e9 explicite de d\u00e9l\u00e9gation), ce qui renforcerait l'apprentissage.\n- Petite variation stylistique entre les options (vocabulaire : \u00ab accompagnement comportemental \u00bb vs \u00ab accompagnateur tiers \u00bb vs \u00ab mandat de gestion discr\u00e9tionnaire \u00bb) \u2014 pas r\u00e9dhibitoire, mais uniformiser le registre peut am\u00e9liorer la lisibilit\u00e9.\nConclusion : la question est appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne et peut \u00eatre approuv\u00e9e apr\u00e8s de l\u00e9g\u00e8res am\u00e9liorations de formulation pour accro\u00eetre la clart\u00e9 des distracteurs et enrichir l'explication p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2400,
+            "completion_tokens": 1837,
+            "total_tokens": 4237
+          }
+        },
+        "timestamp": "2026-01-07T11:44:49.557499"
+      }
+    },
+    {
+      "question_id": "q_0029",
+      "question": "Lors de la collecte d'informations pour \u00e9valuer la convenance d'un client fortun\u00e9, quelle exigence d\u00e9passe le remplissage du formulaire \u00ab Bien conna\u00eetre son client \u00bb?",
+      "options": {
+        "A": "S'appuyer principalement sur un score de tol\u00e9rance au risque quantitatif tir\u00e9 de questionnaires standardis\u00e9s et d'indicateurs financiers historiques pour d\u00e9terminer la convenance.",
+        "B": "Recueillir une analyse fiscale d\u00e9taill\u00e9e et recommander une structure d'optimisation fiscale pour minimiser l'imp\u00f4t futur, en faisant de la fiscalit\u00e9 le principal crit\u00e8re de convenance.",
+        "C": "Recueillir des donn\u00e9es qualitatives pour cerner les aspirations profondes et les comportements financiers du client (\u00e9motions, tol\u00e9rance au risque ancr\u00e9e, objectifs de vie).",
+        "D": "\u00c9valuer la convenance en mod\u00e9lisant sc\u00e9narios financiers reposant principalement sur la performance historique moyenne des actifs et sur hypoth\u00e8ses de rendement constantes pour mesurer capacit\u00e9 future."
+      },
+      "correct_answer": "C",
+      "concept_tested": "KYC/KYP approfondi et \u00e9valuation de la convenance",
+      "difficulty_notes": "Peut \u00eatre difficile de distinguer quelles informations qualitatives sont n\u00e9cessaires et comment les documenter sans empi\u00e9ter sur la vie priv\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La fiscalit\u00e9 est un enjeu central pour les clients fortun\u00e9s; un candidat peut donc penser qu'optimiser la structure fiscale suffit \u00e0 \u00e9tablir la convenance."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les scores standardis\u00e9s et donn\u00e9es historiques paraissent objectifs et mesurables, ce qui peut convaincre qu'ils remplacent les entretiens qualitatifs."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "La mod\u00e9lisation et les projections chiffr\u00e9es sont famili\u00e8res aux praticiens; un candidat peut ainsi privil\u00e9gier des hypoth\u00e8ses historiques comme base d'\u00e9valuation."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:41:09.884829",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. L'Option C indique que l'\u00e9valuation de convenance doit inclure des informations qualitatives (aspirations, comportements \u00e9motionnels, tol\u00e9rance au risque ancr\u00e9e) parce que ces \u00e9l\u00e9ments influencent les pr\u00e9f\u00e9rences de placement et la r\u00e9action du client aux pertes, ce qui ne se mesure pas seulement par un formulaire. Cela correspond au principe KYC/KYP approfondi : adapter les recommandations au profil global du client (objectifs, horizon, comportement) et pas uniquement \u00e0 des donn\u00e9es factuelles ou chiffr\u00e9es. Pourquoi B est incorrecte: La focalisation sur une optimisation fiscale d\u00e9taill\u00e9e rel\u00e8ve du conseil fiscal sp\u00e9cialis\u00e9 et ne remplace pas l'analyse de convenance centr\u00e9e sur objectifs et tol\u00e9rance. Pourquoi A est incorrecte: S'appuyer principalement sur un score quantitatif ignore les facteurs comportementaux et contextuels cruciaux chez les clients fortun\u00e9s. Pourquoi D est incorrecte: Mod\u00e9liser uniquement sur performances historiques et rendements constants n\u00e9glige la variabilit\u00e9 des march\u00e9s et la capacit\u00e9 r\u00e9elle du client \u00e0 absorber des pertes futures.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.360954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e pour tester la compr\u00e9hension du concept de convenance (suitability/KYC-KYP) appliqu\u00e9 aux clients fortun\u00e9s. Elle est en fran\u00e7ais correct, r\u00e9aliste et adapt\u00e9e \u00e0 la pr\u00e9paration des examens de finance r\u00e9glementaire. Les distracteurs sont plausibles et refl\u00e8tent des erreurs conceptuelles courantes. L'explication fournie est p\u00e9dagogique et justifie correctement pourquoi C est la meilleure r\u00e9ponse tout en indiquant bri\u00e8vement pourquoi les autres options sont inappropri\u00e9es.\n\nCommentaires d\u00e9taill\u00e9s par crit\u00e8re :\n- Alignement avec le contenu (0.9) : La question cible clairement un th\u00e8me central des obligations li\u00e9es \u00e0 l'\u00e9valuation de la convenance. Elle utilise la terminologie appropri\u00e9e (convenance, tol\u00e9rance au risque, KYC/KYP approfondi). Le score n'est pas maximal uniquement parce que l'\u00e9nonc\u00e9 n'indique pas explicitement un chapitre ou une politique pr\u00e9cise (ce qui n'est pas n\u00e9cessaire mais pourrait renforcer le lien au programme si souhait\u00e9).\n- Calibration de la difficult\u00e9 (0.8) : Niveau examen ad\u00e9quat \u2014 il exige une application conceptuelle plut\u00f4t qu'un simple rep\u00e9rage de mot-cl\u00e9. Cependant, la question reste de difficult\u00e9 moyenne; un ajout de contexte (profil client concret ou contrainte conflictuelle) pourrait augmenter la profondeur d'analyse exig\u00e9e.\n- Ciblage des comp\u00e9tences cognitives (0.8) : La question teste l'application et l'analyse (distinction entre approches quant/qual). Elle n'exige pas de calcul, ce qui est acceptable pour ce type de comp\u00e9tence. Pour monter en gamme cognitive on pourrait demander une justification ou une hi\u00e9rarchisation des \u00e9l\u00e9ments d'information.\n- Qualit\u00e9 des distracteurs (0.9) : A, B et D sont plausibles et repr\u00e9sentent des erreurs de raisonnement fr\u00e9quentes (surconfiance aux scores quantitatifs; confondre conseil fiscal avec \u00e9valuation de convenance; exc\u00e8s de confiance sur performances pass\u00e9es). Ils sont bien construits et non absurdes. Petite note : B est un peu plus longue et tr\u00e8s sp\u00e9cifique, mais reste cr\u00e9dible.\n- Pr\u00e9cision num\u00e9rique/computationnelle (1.0) : Aucun calcul demand\u00e9 ; il n'y a donc pas d'erreur num\u00e9rique ou d'ambigu\u00eft\u00e9 li\u00e9e aux unit\u00e9s. Perfectible uniquement si l'on introduit des \u00e9l\u00e9ments chiffr\u00e9s dans une version future.\n- R\u00e9alisme et contexte professionnel (0.9) : Le contexte (client fortun\u00e9, approches qualitatives vs quantitatives) est r\u00e9aliste et professionnel. La formulation refl\u00e8te des pratiques observables en conseil patrimonial. Le score n'est pas maximal car l'absence d'un micro-sc\u00e9nario limite le r\u00e9alisme situationnel pour un examen plus avanc\u00e9.\n- D\u00e9tection des anti-mod\u00e8les (0.9) : Il n'y a pas d'utilisation incorrecte de mots absolus, ni d'options presque identiques. Les diff\u00e9rences de longueur sont mineures et justifi\u00e9es par le contenu. Pas de pattern \u00e9vident favorisant syst\u00e9matiquement une position de r\u00e9ponse.\n- Qualit\u00e9 de l'explication (0.95) : L'explication indique clairement pourquoi C est correcte et donne un bref motif pour l'\u00e9limination des autres options. Elle est p\u00e9dagogique et non circulaire. L\u00e9g\u00e8re am\u00e9lioration possible en pr\u00e9cisant davantage pourquoi telle pratique (ex. score quantitatif) est insuffisante dans des cas concrets.\n- Clart\u00e9 et lisibilit\u00e9 (0.9) : Texte clair et professionnel. Remarque mineure : dans la version donn\u00e9e, certaines lettres accentu\u00e9es apparaissent sous forme d'\u00e9chappement Unicode (par ex. \"\\u00e9\") \u2014 cela semble \u00eatre un artefact de formatage JSON et non une faille de contenu, mais il faut s'assurer que la version finale affich\u00e9e aux candidats pr\u00e9sente correctement les caract\u00e8res accentu\u00e9s.\n\nConclusion : La question est approuv\u00e9e. Elle est appropri\u00e9e pour des examens de finance r\u00e9glementaire canadienne, bien calibr\u00e9e et p\u00e9dagogique. Le score global (0.89) d\u00e9passe le seuil requis.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.9,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2346,
+            "completion_tokens": 2082,
+            "total_tokens": 4428
+          }
+        },
+        "timestamp": "2026-01-07T11:44:58.399114"
+      }
+    },
+    {
+      "question_id": "q_0030",
+      "question": "Apr\u00e8s approbation du plan patrimonial d'un client complexe, quel \u00e9l\u00e9ment doit figurer imp\u00e9rativement dans l'\u00e9nonc\u00e9 de politique de placement (\u00e9crit s\u00e9par\u00e9ment ou int\u00e9gr\u00e9) ?",
+      "options": {
+        "A": "L'objectif de rendement chiffr\u00e9, horizon de liquidit\u00e9 et seuils de tol\u00e9rance aux pertes pour guider les choix de placement et la s\u00e9lection des titres.",
+        "B": "Un indice de r\u00e9f\u00e9rence, tol\u00e9rance au tracking error et proc\u00e9dures de mesure de performance pour \u00e9valuer le g\u00e9rant et l'impl\u00e9mentation.",
+        "C": "La r\u00e9partition d'actifs cible avec le compromis risque\u2011rendement souhaitable, contraintes pertinentes et les r\u00e8gles de r\u00e9\u00e9quilibrage/ex\u00e9cution.",
+        "D": "Les directives successorales, procurations, d\u00e9signation de b\u00e9n\u00e9ficiaires et indications fiscales li\u00e9es \u00e0 la transmission du patrimoine pour conformit\u00e9 juridique/fiscale."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Objectif et contenu d'un \u00e9nonc\u00e9 de politique de placement (IPS)",
+      "difficulty_notes": "Exige de distinguer le contenu de l'IPS du plan financier global et d'identifier les \u00e9l\u00e9ments op\u00e9rationnels indispensables (r\u00e9\u00e9quilibrage, contraintes).",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Met l'accent sur rendement, horizon et tol\u00e9rance au risque, \u00e9l\u00e9ments r\u00e9els mais omet la r\u00e9partition d'actifs cible et les r\u00e8gles de r\u00e9\u00e9quilibrage."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Utilise de vrais concepts de suivi et de mesure, ce qui peut sembler central, mais confond l'IPS avec un mandat de performance plut\u00f4t que la r\u00e9partition et les contraintes."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Contient des \u00e9l\u00e9ments l\u00e9gaux et fiscaux pertinents pour un plan patrimonial, mais ceux-ci rel\u00e8vent des documents successoraux, pas du contenu essentiel d'un IPS d'investissement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T11:41:09.884829",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Elle identifie l'\u00e9l\u00e9ment imp\u00e9ratif d'un IPS : la r\u00e9partition d'actifs cible avec le compromis risque\u2011rendement, les contraintes pertinentes et les r\u00e8gles de r\u00e9\u00e9quilibrage/ex\u00e9cution, car ces \u00e9l\u00e9ments traduisent les objectifs patrimoniaux en d\u00e9cisions d'allocation et en proc\u00e9dures op\u00e9rationnelles claires. Un IPS doit fixer cette structure et ces r\u00e8gles pour assurer coh\u00e9rence, gestion du risque et discipline d'ex\u00e9cution apr\u00e8s approbation du plan patrimonial. Pourquoi A est incorrecte: L'Option A privil\u00e9gie un objectif de rendement chiffr\u00e9 et des seuils de perte, qui sont des d\u00e9tails ou des pr\u00e9f\u00e9rences mais pas l'\u00e9l\u00e9ment central obligatoire d'un IPS. Pourquoi B est incorrecte: L'Option C traite d'indices de r\u00e9f\u00e9rence et de mesures de performance, utiles pour l'\u00e9valuation mais distincts de l'\u00e9nonc\u00e9 imp\u00e9ratif sur l'allocation et les r\u00e8gles d'ex\u00e9cution. Pourquoi D est incorrecte: L'Option D rel\u00e8ve des directives successorales et fiscales, qui sont des documents juridiques distincts et non le contenu obligatoire d'un IPS.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T11:41:27.361954",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nG\u00e9n\u00e9ral\nLa question est pertinente, r\u00e9aliste et bien cibl\u00e9e pour un examen de finance/gestion de patrimoine : elle \u00e9value la connaissance concr\u00e8te du contenu attendu d'un \u00e9nonc\u00e9 de politique de placement (IPS) apr\u00e8s l'approbation d'un plan patrimonial. La formulation est en bon fran\u00e7ais et les options sont plausibles et \u00e9quilibr\u00e9es.\n\nCrit\u00e8res d\u00e9taill\u00e9s\n1) Alignement du contenu (0.90) : La question utilise la terminologie appropri\u00e9e (IPS, r\u00e9partition d'actifs, contraintes, r\u00e8gles de r\u00e9\u00e9quilibrage) et reste dans le champ attendu d'un cours ou module sur la planification patrimoniale et la gouvernance des investissements.\n\n2) Calibration de la difficult\u00e9 (0.80) : Niveau d'examen adapt\u00e9 \u2014 le candidat doit distinguer l'\u00e9l\u00e9ment central et obligatoire d'un IPS face \u00e0 d'autres \u00e9l\u00e9ments pertinents mais non imp\u00e9ratifs. Ce n'est pas du simple rep\u00e9rage d'un mot-cl\u00e9, mais la difficult\u00e9 reste raisonnable pour 60\u201390 secondes.\n\n3) Comp\u00e9tences cognitives (0.85) : La question sollicite l'application et l'analyse (raisonnement sur ce qui doit imp\u00e9rativement figurer dans un IPS). Aucun calcul n'est requis, ce qui est coh\u00e9rent pour ce th\u00e8me.\n\n4) Qualit\u00e9 des distracteurs (0.90) : Les distracteurs (A, B, D) sont plausibles dans d'autres contextes et refl\u00e8tent des erreurs typiques de candidats (confusion entre \u00e9l\u00e9ments d'IPS et documents juridiques, focalisation sur performance plut\u00f4t que gouvernance d'allocation). Ils sont grammaticalement corrects et de longueur comparable.\n\n5) Pr\u00e9cision num\u00e9rique (1.00) : Aucun calcul requis \u2014 crit\u00e8re rempli.\n\n6) R\u00e9alisme (0.90) : Sc\u00e9nario conceptuel r\u00e9aliste. Les \u00e9l\u00e9ments propos\u00e9s sont ceux rencontr\u00e9s en pratique et la question est professionnelle.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.85) : Aucune r\u00e9ponse ne se diff\u00e9rencie uniquement par une reformulation triviale. Les options sont distinctes et de longueur comparable. Un b\u00e9mol : l'explication fournie contient une erreur de r\u00e9f\u00e9rence (voir point suivant) \u2014 cela ne diminue pas fortement la qualit\u00e9 de l'item mais n\u00e9cessite correction.\n\n8) Qualit\u00e9 de l'explication (0.75) : L'explication justifie correctement pourquoi C est la meilleure r\u00e9ponse et donne des motifs pour rejeter A et D. Toutefois :\n- Il y a une erreur de libell\u00e9 dans l'explication : la phrase \u00ab Pourquoi B est incorrecte: L'Option C traite d'indices... \u00bb contient une r\u00e9f\u00e9rence erron\u00e9e (il faut dire \u00ab L'Option B \u00bb). Ce type d'erreur nuit \u00e0 la cr\u00e9dibilit\u00e9 p\u00e9dagogique. \n- L'argumentation pourrait \u00eatre l\u00e9g\u00e8rement approfondie pour mieux expliquer en quoi certains \u00e9l\u00e9ments (ex. objectifs de rendement chiffr\u00e9s) peuvent appara\u00eetre dans un IPS mais ne constituent pas l'\u00e9l\u00e9ment \u00ab imp\u00e9ratif \u00bb demand\u00e9.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.90) : Formulation professionnelle et claire; les options sont compr\u00e9hensibles. Les caract\u00e8res unicode apparaissent correctement d\u00e9cod\u00e9s dans l'\u00e9nonc\u00e9 fourni.\n\nConclusion\nL'item est de bonne qualit\u00e9 et appropri\u00e9 pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne. Il m\u00e9rite approbation apr\u00e8s correction mineure de l'explication.\n",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.75,
+          "clarity": 0.9,
+          "overall": 0.87,
+          "_token_usage": {
+            "prompt_tokens": 2361,
+            "completion_tokens": 2407,
+            "total_tokens": 4768
+          }
+        },
+        "timestamp": "2026-01-07T11:45:07.062269"
+      }
+    }
+  ],
+  "total": 22,
+  "export_timestamp": "2026-01-07T11:46:23.169716"
+}

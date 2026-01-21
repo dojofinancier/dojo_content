@@ -1,0 +1,400 @@
+{
+  "case_id": "negp_cas_20260110_204745",
+  "generated_at": "2026-01-10T20:48:35.010621",
+  "model": "claude-sonnet-4-20250514",
+  "model_short": "Sonnet 4",
+  "persona_file": "C:\\Users\\User\\Desktop\\DF_Pro_Content\\courses\\negp\\output\\case_study\\case_20260110_204709\\01_persona.json",
+  "chapters": [
+    17,
+    18,
+    19
+  ],
+  "financial_profile": {
+    "investment_policy_statement": {
+      "return_requirements": {
+        "minimum": 0.04,
+        "maximum": 0.07,
+        "target": 0.055,
+        "rationale": "Objectif de générer 2000$ de revenus mensuels supplémentaires, tout en préservant le capital pour les voyages annuels et la planification successorale"
+      },
+      "risk_profile": {
+        "max_annual_loss_tolerance": 0.12,
+        "risk_tolerance_description": "Modérément conservatrice - accepte les fluctuations normales mais devient anxieuse lors de corrections supérieures à 15%",
+        "time_to_recover_tolerance": "2-3 ans maximum"
+      },
+      "investment_horizons": [
+        {
+          "objective": "Revenus supplémentaires",
+          "horizon_years": 15,
+          "priority": "Élevée"
+        },
+        {
+          "objective": "Voyages en Europe",
+          "horizon_years": 7,
+          "priority": "Élevée"
+        },
+        {
+          "objective": "Planification successorale",
+          "horizon_years": 20,
+          "priority": "Moyenne"
+        }
+      ],
+      "liquidity_needs": {
+        "emergency_fund_months": 6,
+        "upcoming_major_expenses": [
+          {
+            "description": "Soins de santé privés pour Robert",
+            "amount": 50000,
+            "timeline": "Immédiat"
+          },
+          {
+            "description": "Voyage Europe annuel",
+            "amount": 15000,
+            "timeline": "Annuel"
+          }
+        ]
+      },
+      "tax_situation": {
+        "marginal_rate_employment": 0.48,
+        "marginal_rate_interest": 0.48,
+        "marginal_rate_dividends_canadian": 0.31,
+        "marginal_rate_dividends_foreign": 0.48,
+        "marginal_rate_capital_gains": 0.24
+      }
+    },
+    "portfolio": {
+      "total_investable_assets": 1847500,
+      "accounts": [
+        {
+          "type": "REER",
+          "owner": "Marie-Claire",
+          "balance": 485000,
+          "contribution_room": 0,
+          "holdings": [
+            {
+              "name": "Fonds équilibré conservateur Harmonie",
+              "category": "Équilibré conservateur",
+              "value": 285000,
+              "percentage": 0.588
+            },
+            {
+              "name": "FNB obligations gouvernement canadien (TGB)",
+              "category": "Titres à revenu fixe",
+              "value": 125000,
+              "percentage": 0.258
+            },
+            {
+              "name": "FNB dividendes canadiens (VDY)",
+              "category": "Actions canadiennes",
+              "value": 75000,
+              "percentage": 0.154
+            }
+          ]
+        },
+        {
+          "type": "REER",
+          "owner": "Robert",
+          "balance": 415000,
+          "contribution_room": 0,
+          "holdings": [
+            {
+              "name": "Fonds d'obligations corporatives Plus",
+              "category": "Titres à revenu fixe",
+              "value": 245000,
+              "percentage": 0.59
+            },
+            {
+              "name": "Fonds d'actions canadiennes Valeur",
+              "category": "Actions canadiennes",
+              "value": 105000,
+              "percentage": 0.253
+            },
+            {
+              "name": "CPG 3 ans",
+              "category": "Espèces et quasi-espèces",
+              "value": 65000,
+              "percentage": 0.157
+            }
+          ]
+        },
+        {
+          "type": "CELI",
+          "owner": "Marie-Claire",
+          "balance": 88000,
+          "contribution_room": 6500,
+          "holdings": [
+            {
+              "name": "FNB ESG mondial (VESG)",
+              "category": "Actions internationales",
+              "value": 55000,
+              "percentage": 0.625
+            },
+            {
+              "name": "Dépôt à terme haute liquidité",
+              "category": "Espèces et quasi-espèces",
+              "value": 33000,
+              "percentage": 0.375
+            }
+          ]
+        },
+        {
+          "type": "CELI",
+          "owner": "Robert",
+          "balance": 81500,
+          "contribution_room": 6500,
+          "holdings": [
+            {
+              "name": "FNB marché monétaire (VSB)",
+              "category": "Espèces et quasi-espèces",
+              "value": 81500,
+              "percentage": 1.0
+            }
+          ]
+        },
+        {
+          "type": "Compte non enregistré",
+          "owner": "Conjoint",
+          "balance": 778000,
+          "contribution_room": null,
+          "holdings": [
+            {
+              "name": "Liquidités - héritage et vente chalet",
+              "category": "Espèces et quasi-espèces",
+              "value": 665000,
+              "percentage": 0.854
+            },
+            {
+              "name": "Actions Bell Canada (BCE)",
+              "category": "Actions canadiennes",
+              "value": 45000,
+              "percentage": 0.058
+            },
+            {
+              "name": "FNB REIT canadiens (VRE)",
+              "category": "Alternatifs",
+              "value": 35000,
+              "percentage": 0.045
+            },
+            {
+              "name": "Obligations épargne Canada",
+              "category": "Titres à revenu fixe",
+              "value": 33000,
+              "percentage": 0.042
+            }
+          ]
+        }
+      ],
+      "strategic_allocation": {
+        "cash": 0.15,
+        "fixed_income": 0.4,
+        "canadian_equity": 0.25,
+        "us_equity": 0.1,
+        "international_equity": 0.08,
+        "alternatives": 0.02
+      },
+      "tactical_allocation": {
+        "cash": 0.42,
+        "fixed_income": 0.24,
+        "canadian_equity": 0.18,
+        "us_equity": 0.08,
+        "international_equity": 0.06,
+        "alternatives": 0.02
+      }
+    },
+    "fund_performance_data": [
+      {
+        "fund_name": "Fonds équilibré conservateur Harmonie",
+        "benchmark": "Indice composite 30% actions / 70% obligations",
+        "return_1y": 0.067,
+        "return_3y": 0.045,
+        "return_5y": 0.052,
+        "std_dev_3y": 0.089,
+        "beta_3y": 0.72,
+        "r_squared": 0.91
+      },
+      {
+        "fund_name": "Fonds d'obligations corporatives Plus",
+        "benchmark": "Indice obligations corporatives FTSE Canada",
+        "return_1y": 0.041,
+        "return_3y": 0.028,
+        "return_5y": 0.035,
+        "std_dev_3y": 0.058,
+        "beta_3y": 0.95,
+        "r_squared": 0.87
+      },
+      {
+        "fund_name": "Fonds d'actions canadiennes Valeur",
+        "benchmark": "S&P/TSX Capped Composite",
+        "return_1y": 0.124,
+        "return_3y": 0.081,
+        "return_5y": 0.075,
+        "std_dev_3y": 0.165,
+        "beta_3y": 1.08,
+        "r_squared": 0.82
+      },
+      {
+        "fund_name": "FNB dividendes canadiens (VDY)",
+        "benchmark": "FTSE Canada High Dividend Yield Index",
+        "return_1y": 0.098,
+        "return_3y": 0.072,
+        "return_5y": 0.069,
+        "std_dev_3y": 0.142,
+        "beta_3y": 0.85,
+        "r_squared": 0.94
+      },
+      {
+        "fund_name": "FNB ESG mondial (VESG)",
+        "benchmark": "FTSE Developed All Cap Choice Index",
+        "return_1y": 0.156,
+        "return_3y": 0.089,
+        "return_5y": null,
+        "std_dev_3y": 0.178,
+        "beta_3y": 1.02,
+        "r_squared": 0.88
+      }
+    ],
+    "contribution_history": [
+      {
+        "date": "2023-03-15",
+        "portfolio_value_before": 1082500,
+        "contribution": 380000,
+        "portfolio_value_after": 1462500
+      },
+      {
+        "date": "2024-09-12",
+        "portfolio_value_before": 1562500,
+        "contribution": 285000,
+        "portfolio_value_after": 1847500
+      }
+    ],
+    "other_assets": {
+      "real_estate": [
+        {
+          "description": "Résidence principale - Brossard",
+          "value": 650000,
+          "mortgage_balance": 0,
+          "ownership": "Conjoint"
+        }
+      ],
+      "business_interests": [],
+      "other": [
+        {
+          "description": "Véhicules (2)",
+          "value": 35000
+        },
+        {
+          "description": "Meubles et biens personnels",
+          "value": 45000
+        }
+      ]
+    },
+    "liabilities": [
+      {
+        "type": "Marge de crédit personnelle",
+        "balance": 12000,
+        "interest_rate": 0.055,
+        "payment": 200,
+        "remaining_term": "Variable"
+      }
+    ],
+    "net_worth_summary": {
+      "total_assets": 2577500,
+      "total_liabilities": 12000,
+      "net_worth": 2565500
+    },
+    "advisor_recommendations": [
+      {
+        "topic": "Intégration de FNB ESG dans le portefeuille",
+        "recommendation": "Investir graduellement 150 000$ des liquidités dans des FNB ESG diversifiés pour aligner les investissements avec les valeurs environnementales de Marie-Claire",
+        "rationale": "Permet de répondre aux préoccupations ESG tout en maintenant une diversification appropriée et des frais raisonnables",
+        "related_chapters": [
+          17
+        ],
+        "priority": "Moyenne"
+      },
+      {
+        "topic": "Diversification internationale progressive",
+        "recommendation": "Augmenter l'exposition internationale de 6% à 15% sur 12 mois via des FNB de marchés développés et émergents",
+        "rationale": "Améliore la diversification du portefeuille et réduit la concentration sur le marché canadien, tout en respectant le profil de risque modérément conservateur",
+        "related_chapters": [
+          18
+        ],
+        "priority": "Élevée"
+      },
+      {
+        "topic": "Optimisation de la répartition d'actifs",
+        "recommendation": "Réduire progressivement les liquidités de 42% à 15% en investissant dans un portefeuille équilibré générant des revenus",
+        "rationale": "Les liquidités importantes ne génèrent pas les revenus nécessaires pour atteindre l'objectif de 2000$ mensuels supplémentaires",
+        "related_chapters": [
+          19
+        ],
+        "priority": "Élevée"
+      },
+      {
+        "topic": "Utilisation d'un robot-conseiller pour une portion du portefeuille",
+        "recommendation": "Allouer 100 000$ à un robot-conseiller pour tester cette approche sur une portion non critique du portefeuille",
+        "rationale": "Permet d'expérimenter avec la technologie suggérée par son fils Marc tout en limitant l'exposition",
+        "related_chapters": [
+          17
+        ],
+        "priority": "Faible"
+      }
+    ],
+    "client_discussion_points": [
+      {
+        "topic": "Impact de l'investissement ESG sur les rendements",
+        "client_question": "Est-ce que choisir des investissements ESG va réduire mes rendements et compromettre mes objectifs de revenus de retraite?",
+        "related_chapters": [
+          17
+        ]
+      },
+      {
+        "topic": "Risques de change avec diversification internationale",
+        "client_question": "Si j'investis dans des marchés internationaux, comment les fluctuations du dollar canadien vont-elles affecter mon portefeuille?",
+        "related_chapters": [
+          18
+        ]
+      },
+      {
+        "topic": "Stratégie de rééquilibrage avec les liquidités importantes",
+        "client_question": "Comment devrais-je investir progressivement mes 665 000$ en liquidités pour éviter d'investir tout au mauvais moment?",
+        "related_chapters": [
+          19
+        ]
+      }
+    ],
+    "calculation_data": {
+      "description": "Données supplémentaires pour permettre des calculs dans les MCQ",
+      "risk_free_rate": 0.035,
+      "market_return": 0.072,
+      "specific_fund_data": {
+        "portfolio_beta": 0.78,
+        "portfolio_correlation_market": 0.89,
+        "rebalancing_threshold": 0.05,
+        "transaction_costs": 0.002
+      }
+    }
+  },
+  "validation": {
+    "passed": false,
+    "issues": [
+      "Account 'REER' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'REER' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'CELI' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'CELI' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'Compte non enregistré' holdings percentages sum to 1.0%, should be ~100%"
+    ]
+  },
+  "cost": {
+    "model": "claude-sonnet-4-20250514",
+    "input": "$0.0339",
+    "output": "$0.0543",
+    "embeddings": "$0.0000",
+    "total": "$0.0882"
+  },
+  "usage": {
+    "input_tokens": 11290,
+    "output_tokens": 3622,
+    "embedding_tokens": 0
+  }
+}

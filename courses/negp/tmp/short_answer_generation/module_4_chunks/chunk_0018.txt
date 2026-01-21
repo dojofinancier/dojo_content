@@ -1,0 +1,88 @@
+ur que son placement atteigne 50 000 $. Dans ce cas, vous connaissez toutes les variables
+du calcul relatif à la valeur temporelle de l’argent, à l’exception de N. Vous pouvez facilement trouver cette valeur
+de la façon suivante :
+1. Saisissez 10, puis appuyez sur I/Y pour obtenir 10
+2. Saisissez −10 000, puis appuyez sur PV pour obtenir −10 000
+3. Saisissez 0, puis appuyez sur PMT pour obtenir 0
+4. Saisissez 50 000, puis appuyez sur FV pour obtenir 50 000
+5. Appuyez sur COMP n pour obtenir 16,88631703
+Lucas doit donc attendre 16,89 ans avant que son placement atteigne 50 000 $.
+Hannah, une autre cliente, investit 15 000 $ par an dans une rente à un taux de 10 % composé une fois l’an.
+Elle souhaite savoir combien de temps il lui faudra pour accumuler 200 000 $. Encore une fois, vous connaissez
+toutes les variables, à l’exception de N, y compris le montant des versements périodiques. Vous pouvez résoudre
+ce problème comme suit :
+1. Saisissez 10, puis appuyez sur I/Y pour obtenir 10
+2. Saisissez 0, puis appuyez sur PV pour obtenir 0
+3. Saisissez −15 000, puis appuyez sur PMT pour obtenir −15 000
+4. Saisissez 200 000, puis appuyez sur FV pour obtenir 200 000
+5. Appuyez sur COMP N pour obtenir 8,889898877
+En conséquence, Hannah devra attendre près de neuf ans (précisément 8,89 ans) pour accumuler 200 000 $.
+DÉTERMINATION DU TAUX D’INTÉRÊT
+Dans certains cas, vous devrez trouver le taux de rendement requis pour qu’un placement atteigne une valeur
+capitalisée donnée. L’exemple suivant illustre deux situations nécessitant le calcul du taux d’intérêt.
+© CSI
+
+--- Page 37 ---
+CHAPITRE 4 ÉVALUER LA SITUATION FINANCIÈRE ACTUELLE DU CLIENT 4 • 37
+EXEMPLE
+Votre cliente Daisy a actuellement 50 000 $ dans son portefeuille et souhaite avoir 300 000 $ dans 20 ans.
+Quel est le taux de rendement moyen à réaliser pour atteindre cet objectif? Connaissant toutes les variables, à
+l’exception du taux d’intérêt, vous pouvez résoudre ce problème comme suit :
+1. Saisissez 20, puis appuyez sur N pour obtenir 20
+2. Saisissez −50 000, puis appuyez sur PV pour obtenir −50 000
+3. Saisissez 0, puis appuyez sur PMT pour obtenir 0
+4. Saisissez 300 000, puis appuyez sur FV pour obtenir 300 000
+5. Appuyez sur COMP I/Y pour obtenir 9,372354773
+Daisy doit donc réaliser un rendement annuel moyen de 9,37 % pour atteindre son objectif. Selon la tolérance au
+risque de Daisy, ce rendement n’est peut-être pas réaliste, étant donné la corrélation historique entre le risque et le
+rendement. En tant que son conseiller, vous devrez peut-être lui dire que son rendement souhaité est incompatible
+avec sa tolérance au risque. Elle devra sans doute modérer ses attentes ou rajuster sa tolérance au risque.
+Étudions maintenant la situation de Victor, un client qui souhaite cotiser 18 000 $ par an à son REER. Victor veut
+se retrouver avec un million de dollars dans 20 ans. Quel taux de rendement Victor doit-il réaliser pour atteindre
+cet objectif? Ici encore, connaissant toutes les variables à l’exception du taux d’intérêt, vous pouvez résoudre ce
+problème comme suit :
+1. Saisissez 20, puis appuyez sur N pour obtenir 20
+2. Saisissez 0, puis appuyez sur PV pour obtenir 0
+3. Saisissez −18 000, puis appuyez sur PMT pour obtenir −18 000
+4. Saisissez 1 000 000, puis appuyez sur FV pour obtenir 1 000 000
+5. Appuyez sur COMP I/Y pour obtenir 9,731186210
+Victor doit donc réaliser un taux de rendement de 9,73 % par année pendant 20 ans pour accumuler un million
+de dollars. Tout comme Daisy, Victor devra très probablement tolérer un niveau de risque relativement élevé pour
+réaliser ce rendement.
+DÉTERMINATION DU MONTANT DES VERSEMENTS
+Dans certaines situations, vous devrez trouver le montant des versements périodiques à effectuer pour obtenir une
+valeur capitalisée donnée, compte tenu du taux de rendement et du nombre de périodes.
+EXEMPLE
+Véronique, une cliente, a un compte REER valant 100 000 $ aujourd’hui. Elle souhaite connaître le montant
+qu’elle devra y cotiser chaque année pour qu’il atteigne deux millions de dollars dans 25 ans. Le rendement
+annuel prévu est de 8 %. Connaissant toutes les variables sauf le montant des cotisations, vous pouvez résoudre
+ce problème comme suit :
+1. Saisissez 25, puis appuyez sur N pour obtenir 25
+2. Saisissez 8, puis appuyez sur I/Y pour obtenir 8
+3. Saisissez −100 000, puis appuyez sur PV pour obtenir −100 000
+4. Saisissez 2 000 000, puis appuyez sur FV pour obtenir 2 000 000
+5. Appuyez sur COMP PMT pour obtenir −17 989,6802
+Véronique devra donc cotiser 17 989,68 $ par année pour accumuler deux millions de dollars en 25 ans.
+© CSI
+
+--- Page 38 ---
+4 • 38 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 1
+PRÊTS ET PRÊTS HYPOTHÉCAIRES
+Emprunter de l’argent pour atteindre des objectifs personnels est une stratégie communément adoptée par les
+épargnants. Par exemple, la plupart des gens n’ont pas l’argent comptant nécessaire à l’achat d’une maison. Ils
+doivent obtenir un financement pour combler l’écart entre le prix d’achat et la mise de fonds dont ils disposent. Que
+vos clients contractent un prêt pour un achat important ou pour leur entreprise, il est important qu’ils comprennent
+les conditions générales du prêteur.
+PRÊTS PERSONNELS
+Les calculs relatifs à la valeur temporelle de l’argent peuvent servir à déterminer les versements sur un prêt
+personnel, l’intérêt perçu et le solde dû.
+EXEMPLE
+Ella, une cliente, veut emprunter aujourd’hui 5 000 $ auprès de sa banque et convient de rembourser le montant
+en versements annuels égaux au cours des cinq prochaines années. La banque impute un taux annuel de 12 %.
+Ella veut connaître la valeur de chaque versement annuel. Vous pouvez calculer le montant comme suit :
+1. Saisissez 5, puis appuyez sur N pour obtenir 5
+2. Saisissez 12, puis appuyez sur I/Y pour obtenir 12
+3. Saisissez 5 000, puis appuyez sur PV pour obtenir 5 000
+4. Saisissez 0, puis appuyez sur FV pour obtenir 0
+5. Appuyez sur COMP PMT pour obtenir −1 387,04866
+Ella doit donc effectuer un versement annuel de

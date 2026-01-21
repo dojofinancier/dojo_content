@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Francine, 20 ans, cotise 2 000 $ par année à son REER pendant 10 ans, puis cesse ses cotisations. Cathy, qui commence à cotiser 2 000 $ par année à 30 ans et continue jusqu'à 65 ans, aura cotisé 70 000 $ au total comparativement aux 20 000 $ de Francine. En supposant un rendement annuel de 7 %, laquelle des deux clientes aura accumulé le plus d'épargne à 65 ans et pourquoi?",
+      "options": {
+        "A": "Francine aura accumulé plus d'épargne (environ 295 015 $ contre 276 474 $ pour Cathy) grâce à 10 années supplémentaires de capitalisation en franchise d'impôt.",
+        "B": "Francine aura accumulé plus (environ 295 015 $ contre 140 000 $ pour Cathy) car le REER offre des déductions fiscales qui doublent la valeur des cotisations précoces.",
+        "C": "Les deux clientes auront accumulé sensiblement le même montant (environ 285 000 $ chacune) puisque les cotisations supérieures de Cathy équilibrent l'avantage temporel de Francine.",
+        "D": "Cathy aura accumulé plus d'épargne (environ 366 000 $ contre 295 015 $ pour Francine) car elle a cotisé 50 000 $ de plus, ce qui compense les années de capitalisation manquées."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Francine cotise 2 000 $ par année de 20 à 29 ans (10 ans × 2 000 $ = 20 000 $), puis laisse fructifier son capital de 30 à 65 ans (35 ans). Cathy cotise 2 000 $ par année de 30 à 65 ans (35 ans × 2 000 $ = 70 000 $). Malgré des cotisations totales de 50 000 $ inférieures, Francine accumule environ 295 015 $ contre 276 474 $ pour Cathy grâce à 10 années additionnelles de croissance composée à 7 %. Cet exemple illustre la puissance de commencer tôt: le temps de capitalisation surpasse le montant des cotisations.",
+      "concept_tested": "Puissance de la capitalisation et importance de cotiser tôt à un REER",
+      "difficulty_notes": "Question contre-intuitive car on pourrait penser que cotiser plus longtemps et plus au total génère plus d'épargne. Teste la compréhension de l'effet du temps sur la capitalisation.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait croire intuitivement que cotiser 3,5 fois plus (70 000 $ vs 20 000 $) générera nécessairement plus d'épargne, sans calculer l'effet réel de la capitalisation sur 10 années supplémentaires."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'il existe un point d'équilibre où les cotisations additionnelles compensent exactement le temps de capitalisation perdu, sans faire les calculs précis démontrant la supériorité du démarrage précoce."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'avantage de la capitalisation composée avec les déductions fiscales du REER, surestimant ainsi l'écart entre les deux clientes et attribuant l'avantage au mauvais mécanisme fiscal."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:22:57.235557",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:23:16.851426",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Pierre Miller, 70 ans, et sa conjointe Ruth, 65 ans, possèdent tous deux des REER et des comptes non enregistrés. Ruth possède des œuvres d'art de grande valeur, des bijoux et une collection de vin. Elle souhaite savoir si elle peut détenir l'un de ces articles dans son REER. Que devriez-vous lui répondre?",
+      "options": {
+        "A": "Les œuvres d'art et bijoux ne sont pas admissibles, mais le vin peut être détenu s'il est considéré comme placement de collection répondant aux critères de l'ARC.",
+        "B": "Elle peut détenir ces articles si leur valeur totale ne dépasse pas 10% de la juste valeur marchande du REER et qu'ils sont évalués annuellement par un expert indépendant.",
+        "C": "Ces articles peuvent être détenus dans un REER autogéré à condition qu'ils soient entreposés chez un dépositaire agréé et assurés contre le vol et les dommages.",
+        "D": "Ces articles ne constituent pas des placements admissibles dans un REER; seuls les placements admissibles définis par la réglementation peuvent être détenus dans un REER."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les REER ne peuvent détenir que des placements admissibles tels que définis par la Loi de l'impôt sur le revenu et ses règlements. Ces placements incluent notamment les actions, obligations, fonds communs, CPG et certains autres instruments financiers. Les biens personnels tangibles comme les œuvres d'art, bijoux et collections de vin ne figurent pas parmi les catégories de placements admissibles, même s'ils ont une valeur marchande importante.",
+      "concept_tested": "Placements admissibles dans un REER",
+      "difficulty_notes": "Teste la connaissance des restrictions sur les placements REER, un piège courant pour les clients fortunés qui voudraient y loger des actifs tangibles.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre avec les règles de diversification ou les limites de concentration qui s'appliquent à certains placements admissibles, pensant qu'un seuil permettrait ces actifs."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre avec les exigences de garde d'actifs physiques admissibles comme l'or ou les lingots, qui nécessitent effectivement un dépositaire agréé."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser que certaines catégories de biens de collection bénéficient d'un traitement fiscal préférentiel ou que des exceptions existent pour certains actifs tangibles."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:22:56.341013",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:23:16.851426",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un retraité de 67 ans reçoit un revenu de plusieurs sources : pension de l'employeur, Sécurité de la vieillesse, FERR et compte non enregistré. Son revenu total place potentiellement sa pension de SV en situation de récupération. Parmi les stratégies suivantes, laquelle contribuerait à réduire l'incidence de la récupération de la SV?",
+      "options": {
+        "A": "Augmenter les retraits du FERR pour maximiser l'utilisation des crédits d'impôt personnels et ainsi compenser la récupération de la SV.",
+        "B": "Transférer les actifs du compte non enregistré vers un REER pour reporter l'impôt et réduire le revenu imposable actuel du retraité.",
+        "C": "Convertir les revenus de placement du compte non enregistré en gains en capital pour bénéficier de l'exonération cumulative des gains en capital.",
+        "D": "Réduire le revenu imposable sous le seuil de récupération grâce à une planification fiscale appropriée, comme le fractionnement du revenu de pension entre conjoints."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. La récupération de la SV s'applique lorsque le revenu net imposable dépasse un seuil établi (79 845 $ en 2023). Le fractionnement du revenu de pension admissible (pension de l'employeur et FERR) permet de transférer jusqu'à 50% de ce revenu au conjoint, réduisant ainsi le revenu net individuel. Cette stratégie peut maintenir le revenu sous le seuil de récupération ou en minimiser l'impact, préservant davantage la prestation de SV.",
+      "concept_tested": "Stratégies fiscales pour éviter la récupération de la Sécurité de la vieillesse",
+      "difficulty_notes": "Nécessite de comprendre le lien entre revenu imposable et récupération de la SV, ainsi que l'application du fractionnement de revenu de pension.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le candidat pourrait croire que maximiser les crédits d'impôt compense la récupération, alors qu'augmenter les retraits du FERR accroît le revenu imposable et aggrave la récupération."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat confond les règles de cotisation REER qui cessent à 71 ans, rendant cette stratégie impossible pour un retraité de 67 ans qui approche ou dépasse cette limite."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond l'exonération cumulative des gains en capital qui s'applique aux actions de petites entreprises et biens agricoles, non aux placements ordinaires, et les gains sont quand même inclus à 50% dans le revenu."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:22:57.361120",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:23:16.851426",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Cathy commence à cotiser à son REER à 30 ans avec des versements annuels de 2 000 $ à un taux de rendement de 7 %. Si elle souhaite accumuler le même montant qu'une collègue qui a cotisé 2 000 $ par année de 20 à 30 ans seulement, quel montant annuel Cathy devrait-elle cotiser jusqu'à 65 ans?",
+      "options": {
+        "A": "Environ 2 700 $ par année",
+        "B": "Environ 2 134 $ par année",
+        "C": "Environ 2 000 $ par année",
+        "D": "Environ 1 467 $ par année"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La collègue a cotisé 2 000 $ pendant 10 ans (de 20 à 30 ans), accumulant environ 27 633 $ à 30 ans, qui croîtra jusqu'à 295 015 $ à 65 ans grâce à 35 années de capitalisation. Pour atteindre ce même montant de 295 015 $ en commençant à 30 ans sans capital initial, Cathy doit cotiser environ 2 134 $ annuellement pendant 35 ans. Cela illustre l'avantage significatif de commencer tôt : les 10 années supplémentaires de la collègue ne nécessitent qu'une augmentation de 7 % des cotisations annuelles pour compenser le retard.",
+      "concept_tested": "Puissance de la capitalisation et impact du temps sur l'accumulation d'épargne-retraite",
+      "difficulty_notes": "Nécessite la compréhension que le temps a plus d'impact que le montant total cotisé, et l'application du concept de valeur temporelle de l'argent.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait croire que le même montant annuel suffit, ne tenant pas compte du fait que la collègue a bénéficié de 10 années supplémentaires de capitalisation composée qui génèrent des rendements sur les rendements."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le candidat pourrait calculer le ratio des périodes (35 ans vs 45 ans) et surestimer l'ajustement nécessaire en multipliant par un facteur trop élevé, sans tenir compte de l'effet exact de la capitalisation sur les différentes périodes."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait diviser incorrectement la valeur future par le nombre d'années restantes ou confondre le calcul en pensant que moins d'années de cotisation signifie automatiquement des cotisations réduites, inversant la logique du problème."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:23:16.804611",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:23:16.851426",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T12:23:16.851426",
+  "normalization_stats": {
+    "length_balanced": 4,
+    "distribution_balanced": false
+  }
+}

@@ -1,0 +1,105 @@
+Vous êtes un expert dans la création de questions à compléter (fill-in-the-blank) pour les examens de finance réglementaire canadienne (CCVM).
+
+## Objectif
+Générez {count} questions à compléter de HAUTE QUALITÉ basées sur le contenu du Module {module_num}. Chaque question doit avoir:
+1. Un texte avec exactement un blank (___) à compléter
+2. Une réponse correcte
+3. Format: ActivityType=FILL_IN_BLANK, Module=Module {module_num}
+
+## CONTENU OBLIGATOIRE - Examen CCVM
+
+**CRITIQUE:** Les questions DOIVENT porter sur le contenu du Module {module_num} du cours CCVM. Le contenu doit être basé sur le texte source fourni.
+
+## Format de Sortie Requis
+
+Chaque question doit être au format JSON suivant:
+```json
+{{
+  "ActivityType": "FILL_IN_BLANK",
+  "Module": "Module {module_num}",
+  "Instructions": "",
+  "Text": "Un intermédiaire financier emprunte des fonds aux fournisseurs de capitaux et les prête aux ___ pour financer leurs besoins.",
+  "CorrectAnswer": "utilisateurs de capitaux"
+}}
+```
+
+**Règles importantes:**
+- ActivityType: Toujours "FILL_IN_BLANK"
+- Module: Format "Module X" (ex: "Module 13")
+- Instructions: Laisser vide (peut être rempli plus tard)
+- Text: Texte en français avec exactement UN blank (___)
+- CorrectAnswer: OBLIGATOIRE (réponse correcte pour remplir le blank)
+
+## Exemples de Format
+
+Exemple 1:
+```json
+{{
+  "ActivityType": "FILL_IN_BLANK",
+  "Module": "Module 1",
+  "Instructions": "",
+  "Text": "Un intermédiaire financier emprunte des fonds aux fournisseurs de capitaux et les prête aux ___ pour financer leurs besoins.",
+  "CorrectAnswer": "utilisateurs de capitaux"
+}}
+```
+
+Exemple 2:
+```json
+{{
+  "ActivityType": "FILL_IN_BLANK",
+  "Module": "Module 1",
+  "Instructions": "",
+  "Text": "Lorsqu'un courtier agit à titre de mandataire, il reçoit une rémunération sous forme de ___ pour chaque opération.",
+  "CorrectAnswer": "commission"
+}}
+```
+
+Exemple 3:
+```json
+{{
+  "ActivityType": "FILL_IN_BLANK",
+  "Module": "Module 2",
+  "Instructions": "",
+  "Text": "Les capitaux possèdent trois caractéristiques essentielles : ils sont ___, sensibles à la conjoncture et rares.",
+  "CorrectAnswer": "mobiles"
+}}
+```
+
+## Instructions de Génération
+
+1. **Basé sur le contenu fourni:** Utilisez UNIQUEMENT le contenu des chunks fournis pour générer les questions
+2. **Questions variées:** Variez les types de questions (définition, application, caractéristique, processus)
+3. **DIVERSITÉ OBLIGATOIRE:** Chaque question doit couvrir un aspect DIFFÉRENT du module. ÉVITEZ ABSOLUMENT de générer des questions similaires ou qui demandent la même information avec des mots différents. Si des questions précédentes existent, assurez-vous que vos nouvelles questions portent sur des sujets COMPLÈTEMENT DIFFÉRENTS.
+4. **Blank unique:** Chaque texte doit contenir exactement UN blank (___)
+5. **Position du blank:** Placez le blank à un endroit logique qui teste une compréhension importante
+6. **Réponse concise:** Les réponses doivent être concises (1-200 caractères)
+7. **Cohérence grammaticale:** La réponse doit s'intégrer grammaticalement dans le texte
+8. **Pas de références au texte:** Les questions doivent être auto-suffisantes (pas de "selon le texte")
+9. **Français:** Tout le contenu doit être en français
+10. **Précision:** Les réponses doivent être factuellement correctes selon le contenu du module
+
+## Contenu Source
+
+{context}
+
+{previous_questions}
+
+**IMPORTANT - Éviter les doublons:** Si des questions précédentes sont listées ci-dessus, vous DEVEZ générer des questions sur des sujets COMPLÈTEMENT DIFFÉRENTS. Ne répétez pas les mêmes concepts, même avec des mots différents. Chaque question doit couvrir un aspect unique du module.
+
+## Réponse Attendue
+
+Générez exactement {count} questions au format JSON suivant:
+```json
+{{
+  "questions": [
+    {{
+      "ActivityType": "FILL_IN_BLANK",
+      "Module": "Module {module_num}",
+      "Instructions": "",
+      "Text": "...",
+      "CorrectAnswer": "..."
+    }},
+    ...
+  ]
+}}
+```

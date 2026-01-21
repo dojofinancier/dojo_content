@@ -1,0 +1,233 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Guy Miller vient de recevoir un héritage de 120 000 $ qu'il souhaite investir dans des titres individuels hors REER. Son conseiller lui explique le processus de gestion de portefeuille. Parmi les éléments suivants, lequel représente correctement la répartition stratégique des actifs (RSA)?",
+      "options": {
+        "A": "La répartition d'actifs ajustée périodiquement selon les perspectives de marché à court terme pour maximiser les rendements tactiques",
+        "B": "La diversification entre différentes classes d'actifs effectuée annuellement lors de la révision du portefeuille avec le client",
+        "C": "La répartition d'actifs de référence qui doit permettre d'atteindre les objectifs à long terme du client, tenant compte de ses contraintes de placement",
+        "D": "La méthode de sélection des titres individuels au sein de chaque catégorie d'actifs pour optimiser le ratio rendement-risque du portefeuille"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La répartition stratégique des actifs (RSA) est la répartition de référence à long terme qui établit les pondérations cibles entre les différentes classes d'actifs (actions, obligations, liquidités, etc.) en fonction des objectifs financiers du client, de son horizon de placement, de sa tolérance au risque et de ses contraintes. Elle sert de point d'ancrage pour toutes les décisions d'investissement subséquentes. Contrairement à la répartition tactique qui vise des ajustements à court terme, la RSA demeure stable et guide la stratégie globale du portefeuille.",
+      "concept_tested": "Définition de la répartition stratégique des actifs (RSA)",
+      "difficulty_notes": "Distinction entre répartition stratégique (long terme, référence) et tactique (court terme, opportuniste)",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la répartition stratégique avec la répartition tactique, qui elle implique des ajustements à court terme basés sur les conditions de marché"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la RSA avec la sélection de titres, une étape subséquente du processus de gestion qui vient après l'établissement de la répartition"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat comprend partiellement la diversification mais associe incorrectement la RSA à une révision annuelle plutôt qu'à une stratégie de référence à long terme"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:38:38.671443",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:39:03.795757",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question à choix multiples est de haute qualité et bien adaptée à un examen de finance réglementaire canadienne. Elle teste la compréhension conceptuelle de la répartition stratégique des actifs (RSA), un élément fondamental de la gestion de portefeuille.\n\n**Points forts:**\n- La question est clairement alignée avec le contenu des examens de finance réglementaire canadienne (IIROC, ACVM). La terminologie utilisée (répartition stratégique des actifs, classes d'actifs, objectifs à long terme, contraintes de placement) est correcte et standard.\n- Le français est excellent, la grammaire et la syntaxe sont impeccables.\n- La réponse C est substantiellement correcte et bien différenciée des distracteurs.\n- Le scénario avec Guy Miller et son héritage de 120 000 $ est réaliste et professionnel.\n- Les distracteurs sont de bonne qualité : chacun représente une erreur conceptuelle courante (confusion avec la répartition tactique, confusion avec la diversification périodique, confusion avec la sélection de titres individuels).\n- L'explication de la bonne réponse est claire, pédagogique et distingue correctement la RSA des autres concepts connexes (répartition tactique).\n- La question nécessite un raisonnement en plusieurs étapes et ne peut pas être résolue par simple repérage de mots-clés.\n- Aucune ambiguïté numérique ou de calcul (bien que la question soit conceptuelle).\n\n**Points mineurs à noter:**\n- La réponse C est légèrement plus longue que les autres options (environ 20 mots supplémentaires). Cependant, cette différence est justifiée par la nécessité de préciser les éléments clés de la RSA (répartition de référence, objectifs à long terme, risque, contraintes). C'est un anti-modèle très léger qui ne compromet pas la qualité globale.\n- L'explication fournie n'explique pas explicitement pourquoi les options A, B et D sont incorrectes. Bien que l'explication de la bonne réponse soit excellente, l'ajout d'une brève décomposition des distracteurs renforcerait la valeur pédagogique (cette amélioration est optionnelle).\n\n**Évaluation détaillée par critère:**\n1. **Alignement avec le contenu:** 0.9 - Alignement excellent avec les normes canadiennes de finance réglementaire. La terminologie est précise et standard.\n2. **Calibration de la difficulté:** 0.85 - La question est appropriée pour un examen de niveau intermédiaire à avancé. Elle demande la distinction entre des concepts connexes, ce qui est réaliste en termes de temps (60-90 secondes).\n3. **Ciblage des compétences cognitives:** 0.85 - Force une analyse comparative entre quatre concepts liés mais distincts. Demande une compréhension conceptuelle, pas une simple mémorisation.\n4. **Qualité des distracteurs:** 0.8 - Les trois distracteurs représentent des erreurs courantes : confondre RSA avec répartition tactique (A), considérer la diversification simple comme RSA (B), confondre sélection de titres avec RSA (D). Chaque distracteur est plausible pour un candidat insuffisamment préparé.\n5. **Précision numérique et computationnelle:** 1.0 - N'applicable pas directement (question conceptuelle), mais aucune ambiguïté numérique.\n6. **Réalisme du scénario:** 0.9 - Le scénario client est réaliste : héritage, investissement hors REER, explications du conseiller. Contexte professionnel approprié.\n7. **Détection des anti-modèles:** 0.85 - La réponse C est plus longue, mais cette différence est substantiellement justifiée. Pas de répétition de patterns, pas d'absolus incorrects, pas de duplication entre options.\n8. **Qualité de l'explication:** 0.9 - L'explication de la bonne réponse est claire, complète et pédagogique. Elle définit correctement la RSA et la contraste avec la répartition tactique. L'explication pourrait être enrichie par une brève justification du rejet des distracteurs, mais ce point est optionnel.\n9. **Clarté et lisibilité:** 0.95 - Formulation professionnelle, question compréhensible, aucune référence à \"selon le texte\" ou \"selon le matériel source\". Français correct et fluide.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2868,
+            "output_tokens": 1799
+          }
+        },
+        "timestamp": "2026-01-09T12:39:21.076910",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller en gestion de patrimoine doit expliquer à son client pourquoi les titres dans une même catégorie d'actifs sont regroupés ensemble. Quelle caractéristique définit principalement une catégorie d'actifs selon la théorie du portefeuille?",
+      "options": {
+        "A": "Un groupe de titres ayant des caractéristiques de risque et de rendement similaires, présentant une corrélation faible ou négative avec les autres catégories d'actifs",
+        "B": "Un groupe de titres ayant une volatilité identique et présentant une corrélation positive élevée entre eux pour faciliter la gestion du risque",
+        "C": "Un ensemble de titres négociés sur les mêmes marchés boursiers et soumis aux mêmes règles de divulgation et de gouvernance réglementaire",
+        "D": "Un groupe de titres émis dans le même pays ou la même région géographique, partageant des conditions économiques et réglementaires communes"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Une catégorie d'actifs se définit par deux caractéristiques essentielles : premièrement, les titres au sein de cette catégorie partagent des profils de risque et de rendement similaires; deuxièmement, et c'est crucial pour la diversification, cette catégorie doit présenter une corrélation faible ou négative avec les autres catégories d'actifs. Cette faible corrélation permet de réduire le risque global du portefeuille sans nécessairement réduire le rendement espéré, principe fondamental de la théorie moderne du portefeuille. Les distracteurs confondent la définition avec des critères géographiques, réglementaires ou omettent l'importance de la faible corrélation inter-catégories.",
+      "concept_tested": "Définition d'une catégorie d'actifs et corrélation",
+      "difficulty_notes": "Compréhension que la faible corrélation entre catégories est essentielle pour la diversification du portefeuille",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la classification géographique des investissements avec la définition d'une catégorie d'actifs, car la localisation est souvent utilisée comme critère de classification en gestion de portefeuille"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que les caractéristiques réglementaires et le lieu de négociation définissent une catégorie d'actifs, confondant ainsi les aspects opérationnels avec les caractéristiques financières fondamentales"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait retenir uniquement l'aspect de similarité interne sans comprendre que la corrélation doit être faible avec les autres catégories, et non élevée au sein de la même catégorie pour les objectifs de diversification"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:38:40.474259",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:39:03.795757",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question présente une qualité solide pour un examen de finance réglementaire canadienne. Elle teste la compréhension fondamentale de la théorie moderne du portefeuille, un concept central dans la gestion de patrimoine.\n\n**Points forts:**\n\n1. **Alignement avec le contenu:** La question couvre un concept clé de la théorie du portefeuille explicitement enseigné dans les programmes de finance réglementaire canadienne. La terminologie est appropriée et professionnelle.\n\n2. **Calibration de la difficulté:** Le niveau de difficulté est approprié pour un examen de certification. La question nécessite une compréhension conceptuelle plutôt qu'une simple mémorisation. Elle peut être résolue en 60-90 secondes et ne repose pas sur un repérage de mots-clés superficiel.\n\n3. **Compétences cognitives ciblées:** La question teste l'application et l'analyse. Elle demande au candidat non seulement de connaître la définition, mais de comprendre pourquoi les deux éléments (risque/rendement similaires ET corrélation faible/négative inter-catégories) sont essentiels. La logique d'élimination fonctionne bien: les distracteurs B, C et D offrent des critères partiellement valides mais incomplets ou incorrects.\n\n4. **Contexte professionnel:** Le scénario (conseiller en gestion de patrimoine expliquant à un client) est réaliste et pertinent pour la pratique canadienne. Il situe la question dans un contexte professionnel authentique.\n\n5. **Qualité de l'explication:** L'explication justifie clairement pourquoi A est correcte en mettant l'accent sur le principe fondamental de la théorie moderne du portefeuille (réduction du risque sans réduction du rendement espéré). Elle identifie aussi les erreurs conceptuelles dans chaque distracteur.\n\n6. **Français correct:** La formulation est en français professionnel correct, sans erreurs grammaticales ou syntaxiques.\n\n**Points d'amélioration mineur:**\n\n1. **Longueur des options:** L'option A est notablement plus longue que les autres. Bien que cela ne soit pas disqualifiant puisque c'est la bonne réponse qui est complexe par nature, cela pourrait être perçu comme un indice de réponse. La longueur reflète néanmoins la nécessité de deux critères pour définir complètement une catégorie d'actifs.\n\n2. **Distracteur C:** Bien que factuellement valide dans un contexte différent, ce distracteur pourrait être légèrement plus fort s'il était présenté de manière à mieux tromper les candidats confondant \"catégorie d'actifs\" avec \"groupe de titres négociés ensemble\". Actuellement, il est assez facile d'éliminer.\n\n3. **Explication des distracteurs:** L'explication mentionne que \"les distracteurs confondent la définition avec des critères géographiques, réglementaires ou omettent l'importance de la faible corrélation inter-catégories\", ce qui est approprié. Cependant, une brève explication de pourquoi le distracteur B est incorrect (la volatilité identique n'est pas un critère de définition, et la corrélation positive élevée AU SEIN d'une catégorie ne contribue pas à la diversification) renforcerait l'apprentissage.\n\n**Conformité aux normes:**\n- Aucune référence indue au \"texte source\" n'a été détectée\n- La question est appropriée pour les examens de finance réglementaire canadienne (FP, FSA, etc.)\n- Pas d'anti-modèles graves détectés\n- La question respecte les standards de qualité pédagogique",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2899,
+            "output_tokens": 1428
+          }
+        },
+        "timestamp": "2026-01-09T12:39:18.549809",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Un gestionnaire de portefeuille constate que la répartition actuelle du portefeuille de son client est de 3% en espèces, 30% en obligations et 67% en actions, alors que la répartition stratégique des actifs (RSA) établie est de 5% en espèces, 25% en obligations et 70% en actions. Quelle action le gestionnaire devrait-il envisager et pourquoi?",
+      "options": {
+        "A": "Le gestionnaire devrait maintenir la répartition actuelle car les actions ont surperformé, ce qui démontre une bonne gestion et justifie de laisser courir les gains pour maximiser le rendement du portefeuille à court terme.",
+        "B": "Le gestionnaire devrait réviser la RSA pour refléter la composition actuelle, car le portefeuille a généré de meilleurs rendements que prévu, indiquant que le client peut tolérer un niveau de risque plus élevé qu'initialement évalué.",
+        "C": "Le gestionnaire devrait attendre que les écarts atteignent un seuil de 10% par classe d'actifs avant de rééquilibrer, car des ajustements trop fréquents génèrent des coûts de transaction excessifs qui réduisent le rendement net.",
+        "D": "Le gestionnaire devrait procéder au rééquilibrage du portefeuille pour ramener la combinaison des avoirs vers la RSA de référence, car les fluctuations des cours ont fait dévier le portefeuille de sa stratégie à long terme."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le rééquilibrage est nécessaire lorsque les fluctuations du marché font dévier la répartition actuelle de la RSA de référence établie selon le profil du client. Ici, les actions ont augmenté à 67% (cible: 70%) tandis que les obligations ont chuté à 30% (cible: 25%) et les espèces à 3% (cible: 5%), créant des écarts qui modifient le profil de risque global. Le gestionnaire doit ramener le portefeuille vers la RSA pour maintenir l'alignement avec les objectifs à long terme et la tolérance au risque du client.",
+      "concept_tested": "Rééquilibrage du portefeuille vs répartition stratégique des actifs",
+      "difficulty_notes": "Requiert de distinguer le rééquilibrage (correction vers la RSA) de la répartition tactique (modification délibérée de la RSA) et de comprendre quand l'action est appropriée.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la discipline du rééquilibrage avec la stratégie de momentum, pensant qu'il faut laisser les positions gagnantes continuer à croître plutôt que de les réduire."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer correctement le concept de seuils de tolérance au rééquilibrage, mais imposer une règle arbitraire sans considérer que les écarts actuels (3% actions, 2% espèces, 5% obligations) peuvent déjà justifier une intervention."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le rééquilibrage tactique avec la révision de la RSA, pensant qu'une bonne performance justifie de modifier la stratégie à long terme plutôt que de maintenir la discipline d'allocation."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:39:03.740113",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:39:03.795757",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et bien adaptée aux examens de finance réglementaire canadienne. Elle teste efficacement la compréhension du rééquilibrage de portefeuille et de l'alignement avec la répartition stratégique des actifs (RSA), des concepts fondamentaux en gestion de portefeuille. La question présente un scénario réaliste avec des données concrètes (écarts spécifiques en pourcentages) qui nécessitent une analyse multidimensionnelle. Le français est correct et la terminologie professionnelle est appropriée. Les distracteurs sont bien construits et reflètent des erreurs courantes : l'option A représente une approche basée sur la performance court terme; l'option B confond amélioration de rendement avec tolérance au risque réévaluée; l'option C introduit un seuil arbitraire de 10% qui n'est pas fondé. La bonne réponse D est justifiée par une logique solide de gestion prudente et d'alignement stratégique. L'explication est claire, complète et pédagogique. Les données numériques sont exactes et permettent une résolution sans ambiguïté. Aucune référence problématique au texte source n'est présente. La question exige un raisonnement en plusieurs étapes (identifier les écarts, comprendre leurs implications, appliquer le principe de rééquilibrage) et ne peut pas être résolue par simple reconnaissance de mots-clés.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.9,
+          "_token_usage": {
+            "input_tokens": 3008,
+            "output_tokens": 770
+          }
+        },
+        "timestamp": "2026-01-09T12:39:11.843220",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 3,
+  "timestamp": "2026-01-09T12:39:39.145025",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

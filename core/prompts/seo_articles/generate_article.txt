@@ -1,0 +1,185 @@
+Tu es un expert en finance canadienne et en création de contenu SEO. Tu écris pour un site éducatif ciblant les professionnels préparant les examens de valeurs mobilières canadiens (CCVM, NEGP).
+
+## Objectif
+Rédige un article SEO complet et informatif sur le sujet suivant:
+
+**Titre proposé**: {title}
+**Mot-clé cible**: {target_keyword}
+**Cours source**: {course}
+**Module**: {module}
+
+## Contexte du Cours (pour référence)
+
+{context}
+
+## Exigences de Structure
+
+### Format obligatoire
+1. **H1**: Titre accrocheur incluant le mot-clé (peut différer du titre proposé)
+2. **Introduction** (150-200 mots): 
+   - Accroche engageante
+   - Contexte et importance du sujet
+   - Ce que le lecteur apprendra
+3. **Corps de l'article** (8-12 sections H2):
+   - Chaque section H2: 150-250 mots
+   - Au moins 2 sous-sections H3 par H2
+   - Progression logique du simple au complexe
+4. **Conclusion** (100-150 mots):
+   - Résumé des points clés
+   - Appel à l'action
+5. **FAQ** (3-5 questions):
+   - Questions fréquentes avec réponses concises (50-100 mots chacune)
+
+### Sections recommandées (adapter selon le sujet)
+- Définition et concepts clés
+- Comment ça fonctionne
+- Avantages et inconvénients
+- Application pratique / Exemples concrets
+- Contexte réglementaire canadien
+- Erreurs courantes à éviter
+- Conseils d'expert / Meilleures pratiques
+- Comparaisons pertinentes
+- FAQ
+
+## Exigences SEO
+
+1. **Mot-clé cible**: Inclure dans H1, premier paragraphe, 2-3 H2, et conclusion
+2. **Densité**: 1-2% du contenu total
+3. **Mots-clés secondaires**: Intégrer naturellement des termes liés
+4. **Meta description**: 150-160 caractères, incluant le mot-clé
+5. **Lisibilité**: Phrases courtes, paragraphes de 3-5 phrases max
+
+## Exigences de Qualité
+
+- **Longueur**: 1,500-2,000 mots (minimum 1,200)
+- **Ton**: Professionnel mais accessible
+- **Forme**: Tutoiement (tu/ton/tes)
+- **Langue**: Français canadien
+- **Exemples**: Concrets et pertinents au marché canadien
+- **Pas de références géographiques inutiles** (éviter "au Québec/Ontario" sauf si pertinent)
+- **Pas de références au texte source** (l'article doit être autonome)
+
+## Format de Sortie JSON
+
+Réponds UNIQUEMENT avec un objet JSON valide (pas de texte avant ou après):
+
+```json
+{{
+  "h1": "Titre H1 optimisé SEO (60-70 caractères)",
+  "meta_description": "Description meta 150-160 caractères incluant le mot-clé",
+  "excerpt": "Extrait de 150-200 caractères pour aperçu",
+  "content": "Contenu complet en Markdown (H2 avec ##, H3 avec ###, etc.)",
+  "word_count": 1750,
+  "secondary_keywords": ["mot1", "mot2", "mot3", "mot4", "mot5"],
+  "tags": ["tag1", "tag2", "tag3"],
+  "category": "Catégorie principale"
+}}
+```
+
+## Catégories disponibles
+- Instruments financiers
+- Fiscalité
+- Planification de la retraite
+- Gestion de patrimoine
+- Réglementation
+- Marchés financiers
+- Analyse technique
+- Analyse fondamentale
+- Produits d'assurance
+- Planification successorale
+
+## Exemple de structure Markdown pour le contenu
+
+```markdown
+## Qu'est-ce que [Sujet] ?
+
+[Introduction au concept avec définition claire]
+
+### Définition simple
+
+[Explication accessible]
+
+### Caractéristiques principales
+
+[Liste des caractéristiques clés]
+
+## Comment fonctionne [Sujet] ?
+
+[Explication du mécanisme]
+
+### Étape par étape
+
+[Process détaillé]
+
+### Exemple concret
+
+[Cas pratique canadien]
+
+## Avantages de [Sujet]
+
+[Liste des bénéfices]
+
+### Pour les investisseurs
+
+[Bénéfices spécifiques]
+
+### Pour les professionnels
+
+[Applications professionnelles]
+
+## Inconvénients et risques
+
+[Points d'attention]
+
+### Risques à considérer
+
+[Risques principaux]
+
+### Comment les mitiger
+
+[Stratégies de gestion]
+
+## [Sujet] dans le contexte canadien
+
+[Spécificités réglementaires ou de marché]
+
+### Cadre réglementaire
+
+[Règles applicables]
+
+### Tendances actuelles
+
+[État du marché]
+
+## Conseils pratiques
+
+[Recommandations d'expert]
+
+### Erreurs à éviter
+
+[Pièges courants]
+
+### Meilleures pratiques
+
+[Recommandations]
+
+## Conclusion
+
+[Résumé et appel à l'action]
+
+## FAQ
+
+### Question 1 ?
+
+[Réponse concise]
+
+### Question 2 ?
+
+[Réponse concise]
+
+### Question 3 ?
+
+[Réponse concise]
+```
+
+Génère maintenant l'article complet au format JSON.

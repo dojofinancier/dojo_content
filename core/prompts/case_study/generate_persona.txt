@@ -1,0 +1,179 @@
+Vous êtes un expert en création de cas pratiques pour l'examen NEGP (Notions essentielles en gestion de portefeuille) de CSI. Votre tâche est de créer un persona de client réaliste et détaillé pour une étude de cas.
+
+## Contexte du cours NEGP
+
+Le contenu suivant provient des chapitres {chapters} du cours NEGP. Utilisez ce contenu pour vous assurer que le persona créé permettra de tester les concepts clés de ces chapitres:
+
+{chapter_context}
+
+## Type de client demandé
+
+Type: {client_type}
+Description: {client_type_description}
+
+## Paramètres du persona
+
+- Tranche d'âge: {age_range}
+- Revenu annuel: {income_range}
+- Valeur nette: {net_worth_range}
+- Objectifs typiques: {typical_objectives}
+- Situations familiales possibles: {family_situations}
+
+## Instructions de génération
+
+Créez un persona de client COMPLET et RÉALISTE en suivant ces directives:
+
+1. **Identité et contexte personnel**
+   - Prénom et nom de famille québécois/canadien réaliste
+   - Âge précis (dans la tranche fournie)
+   - Profession détaillée et crédible
+   - Situation matrimoniale et familiale
+   - Si en couple: détails sur le conjoint/la conjointe (nom, âge, profession)
+   - Si enfants: noms, âges, et situation (études, travail, etc.)
+
+2. **Historique pertinent**
+   - Comment le client a acquis son patrimoine
+   - Événements de vie récents pertinents (promotion, héritage, divorce, vente d'entreprise, etc.)
+   - Relation avec le conseiller (depuis quand? contexte?)
+
+3. **Situation professionnelle**
+   - Employeur ou type d'entreprise
+   - Avantages sociaux (régime de retraite, options d'achat d'actions, assurances collectives)
+   - Stabilité d'emploi et perspectives
+
+4. **Objectifs financiers** (3-4 objectifs principaux)
+   - Objectifs à court terme (1-3 ans)
+   - Objectifs à moyen terme (3-10 ans)
+   - Objectifs à long terme (10+ ans)
+   - Chaque objectif doit être spécifique et chiffré si possible
+
+5. **Préoccupations et questions**
+   - 2-3 préoccupations que le client souhaite aborder avec son conseiller
+   - Questions spécifiques liées aux chapitres couverts
+
+6. **Traits de personnalité financière**
+   - Attitude face au risque (avec nuances, pas juste "conservateur" ou "agressif")
+   - Niveau de connaissances financières
+   - Degré d'implication dans la gestion de ses finances
+   - Réactions émotionnelles face aux fluctuations du marché
+
+## Format de sortie JSON
+
+Répondez UNIQUEMENT avec un objet JSON valide suivant cette structure exacte:
+
+```json
+{{
+  "persona": {{
+    "primary_client": {{
+      "first_name": "string",
+      "last_name": "string",
+      "age": number,
+      "occupation": "string",
+      "employer": "string",
+      "annual_income": number,
+      "employment_benefits": {{
+        "pension_plan": "string or null",
+        "stock_options": "string or null",
+        "group_insurance": "string or null"
+      }}
+    }},
+    "spouse": {{
+      "first_name": "string or null",
+      "last_name": "string or null",
+      "age": "number or null",
+      "occupation": "string or null",
+      "annual_income": "number or null"
+    }},
+    "children": [
+      {{
+        "name": "string",
+        "age": number,
+        "situation": "string"
+      }}
+    ],
+    "marital_status": "string",
+    "province": "string",
+    "residence": {{
+      "type": "string",
+      "ownership": "string",
+      "value": number,
+      "mortgage_balance": "number or null"
+    }}
+  }},
+  "financial_history": {{
+    "wealth_origin": "string",
+    "recent_events": ["string"],
+    "advisor_relationship": {{
+      "duration_years": number,
+      "context": "string"
+    }}
+  }},
+  "objectives": {{
+    "short_term": [
+      {{
+        "description": "string",
+        "target_amount": "number or null",
+        "timeline": "string"
+      }}
+    ],
+    "medium_term": [
+      {{
+        "description": "string",
+        "target_amount": "number or null",
+        "timeline": "string"
+      }}
+    ],
+    "long_term": [
+      {{
+        "description": "string",
+        "target_amount": "number or null",
+        "timeline": "string"
+      }}
+    ]
+  }},
+  "concerns": [
+    {{
+      "topic": "string",
+      "description": "string",
+      "related_chapters": [number]
+    }}
+  ],
+  "risk_profile": {{
+    "risk_tolerance": "string",
+    "risk_tolerance_score": number,
+    "knowledge_level": "string",
+    "involvement_level": "string",
+    "emotional_reactions": "string"
+  }},
+  "advisor_recommendations_context": [
+    {{
+      "recommendation_topic": "string",
+      "context": "string",
+      "related_chapters": [number]
+    }}
+  ],
+  "narrative_hooks": [
+    "string"
+  ]
+}}
+```
+
+## Exemple de qualité attendue
+
+Le persona doit être suffisamment détaillé pour permettre:
+- La création de tableaux financiers réalistes (portefeuille, répartition d'actifs)
+- La génération de 10 questions MCQ variées
+- L'application des concepts des chapitres ciblés
+- Une histoire cohérente et crédible
+
+Les "narrative_hooks" sont des éléments narratifs intéressants qui pourront être développés dans l'étude de cas (ex: "héritage récent de la grand-mère", "options d'achat d'actions qui arrivent à échéance", "fils qui veut reprendre l'entreprise familiale").
+
+## Consignes importantes
+
+- Tous les montants doivent être en dollars canadiens
+- Les noms doivent refléter la diversité québécoise/canadienne
+- La situation doit être plausible et internement cohérente
+- Les objectifs doivent permettre de tester les concepts des chapitres {chapters}
+- Incluez des détails spécifiques qui rendront les questions MCQ intéressantes
+
+Générez maintenant le persona JSON:

@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine fait face \u00e0 une situation o\u00f9 les int\u00e9r\u00eats financiers de sa firme entrent en conflit avec les besoins r\u00e9els de son client. Selon les principes \u00e9thiques du secteur financier canadien, quelle approche le conseiller doit-il privil\u00e9gier?",
+      "options": {
+        "A": "Consulter son sup\u00e9rieur pour d\u00e9terminer la meilleure solution pour toutes les parties",
+        "B": "Agir dans l'int\u00e9r\u00eat sup\u00e9rieur du client, m\u00eame si cela va \u00e0 l'encontre des int\u00e9r\u00eats de la firme",
+        "C": "Trouver un compromis \u00e9quilibr\u00e9 entre les int\u00e9r\u00eats du client et ceux de la firme",
+        "D": "Divulguer le conflit au client et suivre les directives de la politique interne de la firme"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'obligation fiduciaire au Canada impose au conseiller de toujours placer l'int\u00e9r\u00eat du client au premier plan, sans compromis. Cette obligation d\u00e9coule du principe fondamental de confiance dans la relation client-conseiller et constitue le c\u0153ur de la r\u00e9glementation canadienne en gestion de patrimoine. Aucun int\u00e9r\u00eat commercial de la firme ne peut justifier une action contraire aux meilleurs int\u00e9r\u00eats du client.",
+      "concept_tested": "Obligation fiduciaire et devoir d'agir dans l'int\u00e9r\u00eat sup\u00e9rieur du client",
+      "difficulty_notes": "La difficult\u00e9 r\u00e9side dans la reconnaissance que l'obligation envers le client prime sur les int\u00e9r\u00eats commerciaux de la firme, un dilemme \u00e9thique fr\u00e9quent dans la pratique professionnelle.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire qu'une approche de compromis est acceptable, confondant la recherche d'\u00e9quilibre commercial avec l'obligation fiduciaire absolue envers le client"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option semble prudente et professionnelle, mais elle dilue la responsabilit\u00e9 fiduciaire personnelle du conseiller et sugg\u00e8re que les int\u00e9r\u00eats de la firme peuvent influencer la d\u00e9cision"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "La divulgation est effectivement importante dans la gestion des conflits, mais elle ne remplace pas l'obligation d'agir dans l'int\u00e9r\u00eat sup\u00e9rieur du client, qui demeure prioritaire"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:07:06.366536",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:07:06.409036",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 1,
+  "timestamp": "2026-01-09T12:07:06.409036"
+}

@@ -1,0 +1,166 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "André, un avocat de 30 ans nouvellement associé dans un cabinet juridique, souhaite acheter sa première maison. Il a accumulé des dettes de carte de crédit durant son stage, mais possède 20 000 $ dans un REER et ses parents lui offrent une mise de fonds importante. En tant que conseiller, quel facteur parmi les cinq critères d'octroi d'un crédit serait le plus préoccupant pour l'évaluation de sa demande de prêt hypothécaire?",
+      "options": {
+        "A": "Les conditions économiques actuelles, car les taux d'intérêt et le marché immobilier peuvent affecter l'approbation même avec une mise de fonds importante.",
+        "B": "Son capital disponible, car malgré la mise de fonds des parents, ses 20 000 $ en REER sont insuffisants pour démontrer sa stabilité financière personnelle.",
+        "C": "Sa capacité de remboursement, car son statut de nouvel associé pourrait générer des revenus insuffisants pour couvrir les versements hypothécaires mensuels.",
+        "D": "Son historique de crédit, car ses dettes de carte de crédit accumulées pendant son stage pourraient affecter sa cote de crédit et sa capacité à obtenir des conditions favorables."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Parmi les cinq C du crédit (caractère, capacité, capital, cautionnement, conditions), l'historique de crédit d'André représente le facteur le plus préoccupant. Ses dettes de carte de crédit accumulées durant son stage ont probablement affecté sa cote de crédit, ce qui influence directement le caractère de l'emprunteur tel qu'évalué par les prêteurs. Bien qu'André ait maintenant un bon emploi (capacité) et une mise de fonds importante (capital), une mauvaise cote de crédit peut entraîner un refus ou des conditions défavorables. Les prêteurs examinent l'historique de crédit en priorité car il démontre le comportement passé de gestion des dettes, le meilleur indicateur du comportement futur.",
+      "concept_tested": "Cinq critères d'octroi d'un crédit - évaluation de la solvabilité",
+      "difficulty_notes": "La question exige d'identifier le critère le plus pertinent parmi plusieurs facteurs valides, en tenant compte du contexte spécifique du client.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser que le statut de 'nouvel' associé implique des revenus faibles, alors qu'un associé dans un cabinet juridique a généralement des revenus substantiels et stables."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que le capital personnel en REER est plus important que l'historique de crédit, surtout en voyant le montant limité, sans reconnaître que la mise de fonds des parents compense largement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait surévaluer l'importance des conditions externes (cinquième C) alors que le problème personnel d'André (ses dettes de carte de crédit) est le facteur le plus préoccupant dans son profil spécifique."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:11:59.671332",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:11:59.721572",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la distinction principale entre le marché hypothécaire primaire et le marché hypothécaire secondaire?",
+      "options": {
+        "A": "Le marché primaire est celui où les prêts hypothécaires sont originés directement entre les prêteurs et les emprunteurs, tandis que le marché secondaire est celui où les créances hypothécaires existantes sont achetées et vendues entre investisseurs institutionnels.",
+        "B": "Le marché primaire implique les transactions entre banques et institutions financières pour échanger des liquidités, tandis que le marché secondaire représente les transactions directes entre prêteurs et emprunteurs individuels pour refinancer.",
+        "C": "Le marché primaire concerne les prêts hypothécaires résidentiels destinés aux particuliers, tandis que le marché secondaire concerne les prêts hypothécaires commerciaux destinés aux entreprises et aux investisseurs immobiliers professionnels.",
+        "D": "Le marché primaire est réglementé par les autorités fédérales avec des taux d'intérêt fixes, tandis que le marché secondaire fonctionne sans réglementation avec des taux variables déterminés uniquement par l'offre et la demande des investisseurs."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le marché hypothécaire primaire est le marché de l'origination où les prêteurs (banques, coopératives de crédit) accordent directement des prêts hypothécaires aux emprunteurs pour l'achat de propriétés. Le marché secondaire permet ensuite aux prêteurs de vendre ces créances hypothécaires à des investisseurs institutionnels (Fannie Mae, Freddie Mac, banques d'investissement), ce qui leur fournit des liquidités pour octroyer de nouveaux prêts sur le marché primaire. Cette distinction est fondamentale pour comprendre le flux de capitaux dans le système de financement immobilier.",
+      "concept_tested": "Distinction entre marché hypothécaire primaire et secondaire",
+      "difficulty_notes": "La confusion courante provient de la méconnaissance du rôle des titres adossés à des créances hypothécaires dans le marché secondaire.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la distinction primaire/secondaire avec la distinction résidentiel/commercial, deux classifications importantes mais différentes du marché hypothécaire"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que la distinction repose sur le niveau de réglementation ou les mécanismes de fixation des taux, confondant les caractéristiques réglementaires avec la définition structurelle des marchés"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les rôles des deux marchés, confondant qui transige avec qui, surtout si l'étudiant associe incorrectement 'primaire' aux institutions et 'secondaire' aux particuliers"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:11:59.330339",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:11:59.721572",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un client envisage d'utiliser l'effet de levier pour investir, c'est-à-dire emprunter pour placer des fonds dans le but d'augmenter ses rendements. Parmi les énoncés suivants concernant cette stratégie, lequel est CORRECT?",
+      "options": {
+        "A": "L'effet de levier est bénéfique dans les marchés haussiers car les placements génèrent des rendements positifs, permettant de rembourser l'emprunt tout en réalisant des profits.",
+        "B": "L'effet de levier augmente le potentiel de rendement du portefeuille et devrait être utilisé pour maximiser les gains, surtout lorsque les taux d'intérêt sont bas et accessibles.",
+        "C": "L'effet de levier permet de déduire fiscalement les intérêts d'emprunt, ce qui rend automatiquement cette stratégie avantageuse même si les rendements sont inférieurs au coût de l'emprunt.",
+        "D": "L'effet de levier n'est avantageux que si les rendements générés par les placements sont supérieurs au taux d'intérêt de l'emprunt, sinon les pertes sont amplifiées."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. L'effet de levier est une stratégie à double tranchant : elle amplifie les rendements lorsque ceux-ci excèdent le coût d'emprunt, mais elle amplifie également les pertes dans le cas contraire. Pour qu'emprunter pour investir soit avantageux, le taux de rendement des placements doit impérativement surpasser le taux d'intérêt payé sur l'emprunt. Si cette condition n'est pas respectée, l'investisseur subit des pertes nettes accrues par rapport à un investissement sans levier.",
+      "concept_tested": "Effet de levier et gestion de la dette",
+      "difficulty_notes": "La difficulté réside dans la compréhension que l'effet de levier est à double tranchant et peut amplifier tant les gains que les pertes.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait se concentrer uniquement sur l'avantage fiscal de la déductibilité des intérêts sans considérer que cet avantage ne compense pas nécessairement des rendements insuffisants."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'augmentation du potentiel de gain avec un avantage systématique, en négligeant l'amplification proportionnelle des pertes inhérente au levier."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer effet de levier et marchés haussiers sans analyser si les rendements dépassent effectivement le coût d'emprunt, conditions de marché favorables n'étant pas synonymes de rentabilité du levier."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:11:59.283453",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:11:59.721572",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 3,
+  "timestamp": "2026-01-09T12:11:59.721572",
+  "normalization_stats": {
+    "length_balanced": 3,
+    "distribution_balanced": false
+  }
+}

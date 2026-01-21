@@ -1,0 +1,65 @@
+ille indique le pourcentage de changement approximatif de la valeur du
+portefeuille découlant d’une variation de rendement de 100 points de base dans une même direction pour toutes les
+obligations qui le composent. En d’autres termes, si le rendement de l’obligation à deux ans portant intérêt à 5 %
+payable semestriellement tombe de 100 points de base pour s’établir à 4 %, et qu’au même moment, le rendement
+de l’obligation à 10 ans ne portant pas intérêt tombe aussi de 100 points de base pour s’établir à 5 %, la valeur du
+marché du portefeuille augmentera d’environ 4,67 %.
+DURATION EN DOLLARS
+La duration modifiée sert à déterminer le pourcentage approximatif de changement de cours d’une obligation ou
+d’un portefeuille d’obligations. Il est cependant parfois utile de savoir à quoi correspond ce changement en dollars
+de la valeur d’une obligation ou d’un portefeuille pour une variation de rendement donnée.
+Si on connaît la duration modifiée d’une obligation ou d’un portefeuille d’obligations, l’équation 22.5 peut servir à
+en calculer la duration en dollars pour une variation de rendement de 100 points de base.
+Équation 22.5 – Changement approximatif de cours en dollars
+Changement approximatif de cours en dollars = −Duration modifiée × ∆ y × VM
+Où :
+VM = la valeur du marché de l’obligation ou du portefeuille
+© CSI
+
+--- Page 18 ---
+22 • 18 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+EXEMPLE
+La duration modifiée de l’obligation à 10 ans portant intérêt à 5 % payable semestriellement et offrant un
+rendement de 5 % est de 7,80. On peut calculer la duration en dollars de l’obligation par tranche de 100 $ de
+valeur nominale en remplaçant le terme VM de l’équation 22.5 par le cours du titre. Ainsi, pour une hausse de
+rendement de 50 points de base, de 5 % à 5,5 %, nous pouvons estimer une baisse du cours de l’obligation de
+3,90 $, cours, lequel s’établira à 96,10 $, comme suit :
+Changement approximatif de cours en dollars = −7,80 × (0,005) × 100 $ = −3,90 $
+Supposons qu’un investisseur détient pour 50 000 $ de valeur nominale de l’obligation et qu’il veut savoir quelle
+sera la baisse de valeur de sa position en cas de hausse de rendement de son titre de 50 points de base. Pour
+connaître la réponse, il faut multiplier par 500 la duration en dollars de 3,90 $ par tranche de 100 $ de valeur
+nominale, 500 étant le nombre de tranches de 100 $ de valeur nominale détenues. Il est également possible
+d’introduire directement dans l’équation 22.5 la valeur du marché de l’obligation, qui est de 50 000 $ (puisque
+son cours est de 100 $) :
+Changement approximatif de cours en dollars = −7,80 × (0,005) × 50 000 $ = −1 950 $
+En cas de hausse de rendement de l’obligation de 50 points de base, de 5 % à 5,5 %, l’investisseur peut s’attendre
+à voir la valeur du marché de sa position baisser d’environ 1 950 $.
+On peut suivre la même méthode que dans l’exemple précédent pour calculer la duration en dollars d’un portefeuille
+d’obligations. Autrement dit, on peut utiliser la valeur du marché du portefeuille pour savoir de combien il augmentera
+ou diminuera à la suite d’une variation de rendement donnée de toutes les obligations qui le composent.
+LA DURATION EN TANT QUE POURCENTAGE DE CHANGEMENT APPROXIMATIF DE COURS
+Nous avons bien précisé que la duration modifiée, la duration d’un portefeuille et la duration en dollars ne sont
+que des mesures approximatives de la volatilité d’une obligation ou d’un portefeuille d’obligations. Ce caractère
+approximatif devient évident si on compare les tableaux 22.6 et 22.9.
+Ainsi, au tableau 22.6, le pourcentage réel de changement de cours de l’obligation portant intérêt à 5 % payable
+semestriellement à 10 ans est de 8,18 % si son rendement baisse de 5 % à 4 %. En revanche, au tableau 22.9, la
+duration modifiée de l’obligation 5 % à 10 ans est de 7,8 % lorsque son rendement est de 5 %. En d’autres termes,
+la duration modifiée sous-estime le pourcentage réel de changement de cours en cas de baisse de rendement. En
+parcourant rapidement les tableaux 22.6 et 22.9, on peut constater l’exactitude de cette affirmation dans tous les cas.
+Que se produit-il en cas de hausse de rendement, à 6 % par exemple? Compte tenu de la duration modifiée, on peut
+anticiper une baisse de cours de l’obligation de 7,8 %, mais on sait, d’après le tableau 22.6, que le cours ne diminue
+en réalité que de 7,44 %. On peut donc en déduire qu’en cas de hausse de rendement, la duration modifiée surestime
+le pourcentage réel de changement de cours.
+La duration modifiée ne tient pas compte de ce manque de symétrie des changements de cours exprimés en
+pourcentage. Comme nous l’avons illustré, l’évaluation des changements à l’aide de cette donnée produit des
+pourcentages de changements de cours symétriques en cas de hausse ou de baisse de rendement.
+LE SAVIEZ-VOUS?
+Le calcul de la duration modifiée mène à une sous-estimation du pourcentage réel de changement
+de cours en cas de baisse de rendement et à une surestimation de ce pourcentage en cas de hausse.
+Le nouveau cours prévu par la duration modifiée se trouve donc à être sous-estimé dans les deux cas.
+Par exemple, si le rendement d’une obligation 5 % à 10 ans diminue à 4 %, le calcul de la duration
+modifiée prévoit une hausse de cours à 107,79 $. En réalité, le cours augmente à 108,18 $. De même, si le
+rendement de l’obligation augmente à 6 %, le calcul de la duration modifiée prévoit une baisse de cours
+à 92,21 $ alors que le cours diminue en réalité à 92,56 $. Dans les deux cas, le cours prévu selon le calcul
+de la duration modifiée est inférieur au cours réel.
+© CSI

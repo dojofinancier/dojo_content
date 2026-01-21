@@ -1,0 +1,101 @@
+# ERCI Course Configuration
+# Examen réglementaire canadien sur les investissements (CIRE)
+
+course:
+  id: erci
+  name: "Examen réglementaire canadien sur les investissements"
+  name_en: "Canadian Investment Regulatory Exam"
+  acronym_fr: ERCI
+  acronym_en: CIRE
+  language: fr
+  regulator: OCRI/CIRO
+
+exam:
+  duration_minutes: 120
+  total_questions: 110
+  format: multiple_choice
+  attempts_allowed: 3
+  passing_score: null  # Not specified in syllabus
+
+syllabus:
+  version: "Janvier 2025"
+  source_file: "source/syllabus/Appendix-1-Canadian-Investment-Regulatory-Exam-CIRE-Syllabus-FR.pdf"
+  total_elements: 9
+  total_sub_elements: 99
+
+# Exam weight distribution (questions per element)
+exam_weights:
+  element_1: 11  # Aperçu du cadre de réglementation
+  element_2: 11  # Relations avec les clients potentiels
+  element_3: 17  # Étendue des relations avec les clients
+  element_4: 6   # Traitement des plaintes des clients
+  element_5: 9   # Analyse du marché et des sociétés
+  element_6: 13  # Intégrité du marché, exécution et règlement
+  element_7: 21  # Titres, produits gérés et fonds communs
+  element_8: 6   # Dérivés
+  element_9: 16  # Conflits d'intérêts et déontologie
+
+# Priority sources for PrimaryStore
+priority_sources:
+  tier_a:
+    - domain: "ciro.ca"
+      description: "CIRO - Organisme canadien de réglementation des investissements"
+    - domain: "ocri.ca"
+      description: "OCRI - Site français"
+    - domain: "lautorite.qc.ca"
+      description: "AMF - Autorité des marchés financiers"
+    - domain: "securities-administrators.ca"
+      description: "ACVM/CSA - Autorités canadiennes en valeurs mobilières"
+    - domain: "laws-lois.justice.gc.ca"
+      description: "Lois du Canada"
+    - domain: "fintrac-canafe.gc.ca"
+      description: "CANAFE - Lutte anti-blanchiment"
+
+  tier_b:
+    - domain: "csi.ca"
+      description: "CSI - Institut canadien des valeurs mobilières"
+    - domain: "fcpi.ca"
+      description: "FCPI - Fonds canadien de protection des investisseurs"
+    - domain: "osfi-bsif.gc.ca"
+      description: "BSIF - Bureau du surintendant des institutions financières"
+    - domain: "bankofcanada.ca"
+      description: "Banque du Canada"
+    - domain: "obsi.ca"
+      description: "OSBI - Ombudsman des services bancaires"
+
+# Note generation settings
+notes:
+  language: fr
+  format: comprehensive_prose
+  cognitive_levels_integrated: true
+  examples_required: true
+  min_word_count: 1500
+  max_word_count: 4000
+  target_word_count: 2500
+
+# PrimaryStore settings
+primary_store:
+  queries_per_element: 12
+  top_results_per_query: 10
+  max_sources_per_element: 8
+  auto_approve_threshold: 80
+  needs_review_threshold: 60
+  chunk_size_chars: 1000
+  chunk_overlap_chars: 150
+
+# Downstream content settings
+downstream:
+  mcq:
+    target_per_element: 15
+    difficulty_distribution:
+      easy: 0.3
+      medium: 0.5
+      hard: 0.2
+
+  flashcards:
+    target_per_element: 20
+    include_formulas: true
+
+  practice_exam:
+    questions_per_exam: 110
+    time_limit_minutes: 120

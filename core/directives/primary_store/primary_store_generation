@@ -1,0 +1,305 @@
+# ERCI/CIRE PrimaryStore Build Plan (Element-First Ingestion Pipeline)
+
+## Context (for the developer)
+We are building a **reliable “PrimaryStore” knowledge base** to support an exam-prep course for the **Canadian Investment Regulatory Exam (CIRE / ERCI)**.
+
+There is **no single official textbook**, so our strategy is to build our own trusted corpus by:
+1) taking **each syllabus learning element** (e.g., 1.6, 2.3, …),
+2) finding the **best web sources** that explain that element,
+3) ingesting those sources into **Supabase + pgvector** with **versioning, traceability, and reliability scoring**.
+
+This PrimaryStore will be used downstream by existing content-generation workflows (flashcards, MCQs, practice exams, etc.). The key requirement is that the store is **auditable** (we can show which sources support each element) and **maintainable** (we can refresh and re-version sources over time).
+
+> Important principle: **Perplexity Search API is used only for URL discovery**.  
+> The actual “source text” we embed comes only from **deterministically downloaded HTML/PDF** allowed by those URLs (fetch → extract → normalize → chunk → embed).
+
+---
+
+## 1) High-level approach
+
+### 1.1 Element-First (LO-First) Discovery
+Instead of scraping a few regulatory sites and hoping coverage is complete, we:
+1) parse the syllabus into a list of **learning elements**
+2) run targeted web search for each element
+3) select and score candidate sources
+4) ingest selected sources and map them back to the element
+
+Outcome: **coverage is guaranteed** + we keep an “evidence pack” per element.
+
+### 1.2 Reliability Tiers
+We classify sources to guide trust and downstream QC:
+
+- **Tier A (Authority)**: regulator / legal sources (CIRO/OCRI, CSA/ACVM, AMF, Justice Laws)
+- **Tier B (Reference)**: CCVM/CSC + NEGP (pedagogical references), recognized industry associations (e.g., FCPI)
+- **Tier C (Support)**: universities, reputable publishers, expert explainers (used only as supplemental)
+
+Governance rule (for later QC, not required for ingestion logic):
+- if an element is about **rules / deadlines / formal obligations**, we aim for **≥1 Tier A** source OR multiple independent sources + review flag.
+
+---
+
+## 2) Components
+
+### 2.1 Perplexity Search API (Discovery Only)
+- Input: search queries (strings)
+- Output: ranked candidate URLs (title/snippet/rank)
+- Pricing: **$5 / 1000 requests**, no token charges
+- We do **not** store Perplexity’s generated text as the source of truth—only the URLs.
+
+### 2.2 Deterministic Ingestion (for URLs we approve)
+For each approved URL:
+1) download raw HTML/PDF
+2) extract main text
+3) normalize
+4) chunk
+5) embed + upsert into pgvector
+6) version with hash/history
+
+---
+
+## 3) Data model (Supabase tables)
+
+### 3.1 `syllabus_elements`
+All syllabus items (sub-elements like 1.1 … 9.12).
+
+Fields:
+- `element_id` (e.g., "1.6")
+- `section_id` (e.g., "1")
+- `title`
+- `description` (if available)
+- `keywords` (array)
+- `language` ("fr" / "en")
+- `weight` (optional)
+- `cognitive_level` (optional)
+- `status` ("todo" | "in_progress" | "covered" | "needs_review")
+
+### 3.2 `search_queries`
+All generated queries per element (for auditability/reproducibility).
+- `id`
+- `element_id`
+- `query`
+- `language`
+- `created_at`
+
+### 3.3 `source_candidates`
+Perplexity results (candidates not yet ingested).
+- `id`
+- `element_id`
+- `query_id`
+- `url`
+- `title`
+- `snippet`
+- `rank`
+- `found_at`
+- `provider` ("perplexity")
+
+### 3.4 `sources`
+Approved sources (canonicalized and scored).
+- `source_id`
+- `canonical_url`
+- `domain`
+- `title`
+- `tier` ("A"|"B"|"C")
+- `source_type` ("pdf"|"html")
+- `language`
+- `jurisdiction` (optional)
+- `reliability_score` (0–100)
+- `status` ("approved"|"needs_review"|"rejected")
+- `first_seen_at`
+- `last_fetched_at`
+
+### 3.5 `documents`
+A specific downloaded version of a `source`.
+- `document_id`
+- `source_id`
+- `retrieved_at`
+- `content_hash` (sha256)
+- `raw_path` (object storage path or filesystem path)
+- `extracted_text_path` (or text field if small)
+- `http_status`
+- `etag` / `last_modified` (if available)
+- `version` (int)
+
+### 3.6 `chunks`
+Embedding-ready chunks.
+- `chunk_id`
+- `document_id`
+- `source_id`
+- `element_id` (optional if mapped at chunk level)
+- `chunk_index`
+- `text`
+- `metadata` (jsonb: section_path, volatility_tags, etc.)
+- `embedding` (vector)
+- `token_count` (optional)
+
+### 3.7 `element_sources`
+“Evidence pack” mapping: which sources cover which element.
+- `id`
+- `element_id`
+- `source_id`
+- `coverage_score` (0–100)
+- `notes` (optional)
+- `created_at`
+
+---
+
+## 4) Reliability scoring rubric (0–100)
+
+Used to decide what gets auto-approved vs reviewed.
+
+### 4.1 Suggested criteria (0–5 each, weighted)
+1) **Authority (highest weight)**
+   - 5: laws/regulators/SRO
+   - 4: recognized associations / major banks (education)
+   - 3: academia / reputable publishers
+   - 2: mainstream media / expert blogs
+   - 0–1: forums / unattributed
+
+2) **Traceability**
+   - clear author/org, visible update date, references to official docs
+
+3) **Recency**
+   - higher weight if topic is volatile (rules/deadlines/thresholds)
+
+4) **Stability**
+   - PDF > dynamic page; stable canonical URL
+
+5) **Cross-source consistency**
+   - contradictions → flag for review
+
+### 4.2 Automatic decisions
+- `score >= 80` → `approved`
+- `60–79` → `needs_review` (can ingest but flagged)
+- `< 60` → `rejected`
+
+---
+
+## 5) Step-by-step ingestion pipeline
+
+### Step 0 — Parse syllabus (Appendix 1)
+- Input: Appendix 1 PDF
+- Output: `syllabus_elements` populated (all sub-elements)
+
+Deliverable: complete list of `element_id` + text + initial keywords.
+
+### Step 1 — Generate search queries per element
+For each `element_id`, generate ~6–12 queries in FR (EN later).
+
+Patterns:
+- `"${exact_term} ${concept} Canada"`
+- `"site:${official_domain} ${keywords}"`
+- `"${concept} guidance PDF"`
+- `"${acronym} meaning Canada regulation"`
+
+Store in `search_queries`.
+
+### Step 2 — Discover URL candidates (Perplexity Search API)
+For each `search_query`:
+- call Perplexity Search API
+- store top N results (e.g., N=10) into `source_candidates`
+
+Dedup:
+- canonicalize URL (strip tracking params, normalize trailing slashes)
+- unique index on canonical URL.
+
+### Step 3 — Pre-filter candidates
+Auto-reject:
+- domains you never want (forums, reddit, quora, etc.) unless explicitly allowed
+- login walls / error pages / dead links
+- exact duplicates
+
+Prefer:
+- official domains, institutions, associations
+- PDF/guidance/FAQ pages
+
+### Step 4 — Score reliability + select sources
+For each remaining candidate:
+- compute `reliability_score`
+- assign `tier` (based on domain allowlist + heuristics)
+- select max per element:
+  - keep up to **30 candidates** (history)
+  - promote up to **8 sources** into `sources` as the evidence pack
+
+### Step 5 — Deterministic ingestion (fetch → hash → version → extract)
+For each selected `source`:
+1) **Fetch** raw HTML/PDF
+2) **Hash** sha256(raw)
+3) **Versioning**
+   - if hash unchanged: skip re-embedding
+   - if new: create new `documents.version++`
+4) **Extract**
+   - HTML: main content extraction (Readability/trafilatura/unstructured)
+   - PDF: text extraction
+5) **Normalize**
+   - cleanup whitespace
+   - preserve headings/sections where possible
+
+### Step 6 — Chunk + embed
+- chunk by headings (H2/H3) if available, else by length
+- recommended chunk size: **700–1600 chars** with **100–200 overlap**
+- minimal metadata per chunk:
+  - `source_id`, `document_id`, `canonical_url`, `retrieved_at`, `tier`, `language`
+  - `element_id` if mapped
+  - `section_path` (best effort)
+- upsert into `chunks` + embedding vector.
+
+### Step 7 — Coverage scoring for the element
+For each `element_id` compute `coverage_score` using:
+- keyword hits + semantic similarity
+- diversity of tiers (A/B/C)
+- amount of relevant text
+Write into `element_sources`, then set:
+- `syllabus_elements.status = covered` if score >= threshold (e.g., 80)
+- else `needs_review`
+
+---
+
+## 6) Volatile facts handling (recommended)
+Create `volatile_facts_registry` to avoid baking changing numbers into derived content:
+- tax rates, thresholds, deadlines, org names that change
+
+Pipeline:
+- detect volatility via regex during normalize/chunk
+- tag chunks with `volatility_tags`
+- optionally require Tier A source or higher refresh frequency for volatile elements
+
+---
+
+## 7) Recommended defaults (start configuration)
+- `queries_per_element`: 10 (FR)
+- `top_results_per_query`: 10
+- `max_sources_per_element`: 8
+- `auto_approve_threshold`: 80
+- `needs_review_threshold`: 60
+- `chunk_size_chars`: 700–1600
+- `overlap_chars`: 100–200
+- Refresh cadence:
+  - Tier A (rules/procedures): quarterly
+  - Tier B (concept references like CCVM/NEGP): annually
+  - “news/update” pages: monthly
+
+---
+
+## 8) Developer deliverables
+1) Syllabus parser → populate `syllabus_elements`
+2) Query generator → populate `search_queries`
+3) Perplexity Search API integration → populate `source_candidates`
+4) URL canonicalization + dedup + reliability scoring → populate `sources`
+5) Deterministic fetch/extract/versioning pipeline → populate `documents`
+6) Chunking + embeddings upsert → populate `chunks` (pgvector)
+7) Element coverage computation → populate `element_sources` + update `syllabus_elements.status`
+8) Logging & metrics:
+   - #queries sent, #candidates found, #sources approved, %covered, #needs_review
+
+---
+
+## 9) Definition of Done
+PrimaryStore ingestion is “done” when:
+- 100% of `syllabus_elements` are `covered` or `needs_review`
+- every element has an evidence pack (≥3 sources), and ideally ≥1 Tier A for regulatory elements
+- all sources are versioned (hash + history)
+- store supports:
+  - retrieval by `element_id`
+  - semantic retrieval via pgvector embeddings
+
+---

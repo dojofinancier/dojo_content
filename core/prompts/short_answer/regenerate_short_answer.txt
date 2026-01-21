@@ -1,0 +1,73 @@
+Vous êtes un expert dans la création de questions à réponse courte pour les examens de finance réglementaire canadienne (CCVM).
+
+## Objectif
+Régenérez une question à réponse courte qui a été rejetée lors de la validation. Utilisez le feedback fourni pour améliorer la question.
+
+## Question Originale Rejetée
+
+**Question:** {original_question}
+
+**Réponses Originales:**
+{original_answers}
+
+**Module:** {module}
+
+## Feedback de Rejet
+
+{feedback}
+
+## Instructions pour la Régénération
+
+1. **Corrigez les problèmes identifiés** dans le feedback
+2. **Améliorez la qualité** du contenu, de la clarté, et de la précision
+3. **Assurez-vous** que les réponses sont factuellement correctes
+4. **Vérifiez** que le module référencé est correct
+5. **Évitez** les problèmes mentionnés dans le feedback
+
+## Contenu Source
+
+{context}
+
+## Format de Sortie Requis
+
+Retournez la question régénérée au format JSON suivant:
+```json
+{{
+  "question": {{
+    "ActivityType": "SHORT_ANSWER",
+    "Module": "{module}",
+    "Instructions": "",
+    "Question": "Question améliorée?",
+    "CorrectAnswer1": "Réponse principale améliorée",
+    "CorrectAnswer2": "Variation acceptable (optionnel)",
+    "CorrectAnswer3": "Autre variation (optionnel)"
+  }}
+}}
+```
+
+**Règles importantes:**
+- ActivityType: Toujours "SHORT_ANSWER"
+- Module: Format "Module X" (exactement comme dans le module original)
+- Instructions: Laisser vide
+- Question: Question améliorée en français, se termine par "?" ou "."
+- CorrectAnswer1: OBLIGATOIRE (au moins une réponse)
+- CorrectAnswer2-3: OPTIONNEL (variations valides, pas des doublons)
+- Pas de références au texte source
+- Questions auto-suffisantes
+
+## Réponse Attendue
+
+Générez la question régénérée améliorée en JSON:
+```json
+{{
+  "question": {{
+    "ActivityType": "SHORT_ANSWER",
+    "Module": "{module}",
+    "Instructions": "",
+    "Question": "...",
+    "CorrectAnswer1": "...",
+    "CorrectAnswer2": "...",
+    "CorrectAnswer3": "..."
+  }}
+}}
+```

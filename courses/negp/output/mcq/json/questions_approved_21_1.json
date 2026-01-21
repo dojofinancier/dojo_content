@@ -1,0 +1,1158 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0003",
+      "question": "Quelle est l'interpr\u00e9tation la plus appropri\u00e9e d'une courbe de rendement invers\u00e9e sur le march\u00e9 obligataire ?",
+      "options": {
+        "A": "Les taux \u00e0 court terme sont sup\u00e9rieurs aux taux \u00e0 long terme, ce qui refl\u00e8te l'anticipation d'une baisse des taux futurs et signale souvent un risque accru de ralentissement \u00e9conomique ou de r\u00e9cession.",
+        "B": "Une courbe invers\u00e9e refl\u00e8te une diminution de la prime de terme et une confiance accrue dans la solvabilit\u00e9 long terme des emprunteurs, sugg\u00e9rant une am\u00e9lioration du profil cr\u00e9dit \u00e0 long terme plut\u00f4t qu'un signal de ralentissement.",
+        "C": "Une courbe invers\u00e9e signifie que les taux \u00e0 court terme ont \u00e9t\u00e9 relev\u00e9s par la banque centrale, refl\u00e9tant des anticipations d'inflation persistante et une politique mon\u00e9taire restrictive plut\u00f4t qu'une attente de baisse.",
+        "D": "Une courbe invers\u00e9e r\u00e9sulte d'un afflux vers les obligations long terme (flight to quality) qui fait chuter leurs rendements, indiquant une forte demande pour duration plut\u00f4t que n\u00e9cessairement une anticipation de baisse des taux."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Structure par terme des taux d'int\u00e9r\u00eat et interpr\u00e9tation des formes de la courbe de rendement.",
+      "difficulty_notes": "Pi\u00e8ge fr\u00e9quent : confondre inversion (court > long) avec courbe plate ou normale; d'autres facteurs (offre/demande, politique mon\u00e9taire) peuvent provoquer des inversions temporaires.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la cause principale : les rel\u00e8vements de politique rapprochent les taux courts, ce qui para\u00eet logique pour expliquer une inversion m\u00eame si l'interpr\u00e9tation ignore l'attente de taux futurs plus bas."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Met en avant la demande pour les obligations longues comme m\u00e9canisme r\u00e9el de baisse des rendements, ce qui est plausible mais omet que ces flux refl\u00e8tent souvent des attentes de baisse des taux et de ralentissement."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique correctement le concept de prime de terme mais dans le mauvais sens : penser qu'une courbe invers\u00e9e signale une meilleure solvabilit\u00e9 est tentant mais n\u00e9glige l'effet d'anticipation macro\u00e9conomique."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T05:44:34.840881",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Une courbe de rendement invers\u00e9e signifie que les taux \u00e0 court terme sont plus \u00e9lev\u00e9s que les taux \u00e0 long terme, ce qui refl\u00e8te que le march\u00e9 anticipe des baisses de taux futures en raison d'un affaiblissement de l'activit\u00e9 \u00e9conomique. Historiquement, ce profil pr\u00e9c\u00e8de souvent un ralentissement ou une r\u00e9cession, et c'est une application directe de la structure par terme des taux o\u00f9 les anticipations des investisseurs d\u00e9terminent les rendements. Pourquoi C est incorrecte: elle attribue l'inversion principalement \u00e0 une politique mon\u00e9taire restrictive et \u00e0 une inflation persistante, alors que l'inversion traduit surtout l'attente de taux plus bas futurs. Pourquoi D est incorrecte: un flight to quality peut abaisser les rendements long terme mais n'enl\u00e8ve pas que l'interpr\u00e9tation dominante reste l'anticipation de baisse des taux et de ralentissement. Pourquoi B est incorrecte: une baisse de la prime de terme ou une am\u00e9lioration de la solvabilit\u00e9 peut contribuer, mais n'explique pas l'inversion consid\u00e9r\u00e9e majoritairement comme un signal macro\u00e9conomique de ralentissement.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.428667",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e en fran\u00e7ais et teste une connaissance conceptuelle importante et courante en finance de march\u00e9 (interpr\u00e9tation d'une courbe de rendement invers\u00e9e). Elle est appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. D\u00e9tails par crit\u00e8re :\n\n- Alignement avec le contenu : La terminologie est correcte (courbe de rendement invers\u00e9e, taux court/long terme) et la question reste dans le champ habituel d'un chapitre sur la structure par terme et les march\u00e9s obligataires. Aucun \u00e9l\u00e9ment ne fait r\u00e9f\u00e9rence \u00e0 un \"texte source\". (Score \u00e9lev\u00e9)\n\n- Calibration de la difficult\u00e9 : La question exige une interpr\u00e9tation qualitative plut\u00f4t qu'un calcul ; elle est de difficult\u00e9 mod\u00e9r\u00e9e \u00e0 facile pour un candidat pr\u00e9par\u00e9, ce qui est acceptable pour un MCQ de certification. (Score l\u00e9g\u00e8rement r\u00e9duit parce qu'elle est relativement directe.)\n\n- Comp\u00e9tences cognitives : Elle teste l'analyse et l'interpr\u00e9tation (pas seulement la m\u00e9moire) et permet d'\u00e9liminer des distracteurs plausibles. Ce n'est pas un raisonnement multi-\u00e9tapes complexe, mais il y a r\u00e9flexion n\u00e9cessaire. \n\n- Qualit\u00e9 des distracteurs : Les trois distracteurs sont plausibles et repr\u00e9sentent des erreurs ou nuances courantes (prime de terme, r\u00f4le de la banque centrale, flight to quality). Ils ne sont pas absurdes et fournissent un bon test d'\u00e9limination.\n\n- Pr\u00e9cision num\u00e9rique : Question conceptuelle \u2014 aucune donn\u00e9e num\u00e9rique requise, donc pas de probl\u00e8me de pr\u00e9cision. \n\n- R\u00e9alisme : Sc\u00e9nario conceptuel r\u00e9aliste et professionnel. \n\n- Anti-mod\u00e8les : Pas d'usage d'absolus probl\u00e9matiques, pas de longueur anormale des r\u00e9ponses, pas de formulations presque identiques menant \u00e0 l'ambigu\u00eft\u00e9. \n\n- Qualit\u00e9 de l'explication : L'explication fournie justifie clairement pourquoi A est correcte et donne des commentaires succincts sur pourquoi B/C/D sont incorrectes. Elle pourrait toutefois mentionner la nuance que d'autres facteurs (prime de terme, flight to quality, d\u00e9cisions de politique mon\u00e9taire) peuvent contribuer \u00e0 une inversion sans en \u00eatre l'explication dominante. \n\n- Clart\u00e9 : Formulation claire et correcte en fran\u00e7ais.\n\nPoints mineurs \u00e0 noter :\n- La r\u00e9ponse C n'est pas totalement fausse dans l'absolu : la hausse des taux courts due \u00e0 une banque centrale stricte peut produire une inversion si les anticipations de long terme s'ajustent diff\u00e9remment. Cependant, la formulation de C la pr\u00e9sente comme l'interpr\u00e9tation principale (inflation persistante plut\u00f4t qu'anticipation de baisse), ce qui la rend moins correcte que A. Cette nuance est mentionn\u00e9e dans l'explication, mais un candidat tr\u00e8s pointilleux pourrait d\u00e9battre du degr\u00e9 de correction de C.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2429,
+            "completion_tokens": 1942,
+            "total_tokens": 4371
+          }
+        },
+        "timestamp": "2026-01-08T06:03:37.925715"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Un client d\u00e9tient une obligation d'entreprise remboursable par anticipation. Lorsqu'un cours de march\u00e9 affiche un rendement pour cette obligation, que repr\u00e9sente ce rendement le plus souvent ?",
+      "options": {
+        "A": "Le rendement jusqu'\u00e0 la date et au prix de remboursement anticip\u00e9 pr\u00e9sum\u00e9s (rendement \u00e0 l'appel).",
+        "B": "Le rendement refl\u00e8te le rendement jusqu'\u00e0 la date de remboursement anticip\u00e9 la plus \u00e9loign\u00e9e pr\u00e9vue par l'\u00e9metteur.",
+        "C": "Le rendement refl\u00e8te le rendement total attendu en supposant le r\u00e9investissement des coupons au taux du march\u00e9.",
+        "D": "Le rendement correspond au rendement jusqu'\u00e0 \u00e9ch\u00e9ance, en supposant qu'aucun remboursement anticip\u00e9 n'ait lieu."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Options ench\u00e2ss\u00e9es dans les obligations et mesure du rendement (rendement \u00e0 l'\u00e9ch\u00e9ance vs rendement \u00e0 l'appel).",
+      "difficulty_notes": "Pi\u00e8ge fr\u00e9quent entre rendement \u00e0 l'\u00e9ch\u00e9ance et rendement \u00e0 l'appel; complications si plusieurs dates d'appel existent ou si l'on doit retenir le rendement le plus d\u00e9favorable (yield to worst).",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond le rendement \u00e0 l'appel et le rendement \u00e0 l'\u00e9ch\u00e9ance en supposant l'absence d'appel."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement la notion de date d'appel mais choisit la date la plus \u00e9loign\u00e9e plut\u00f4t que la pr\u00e9sum\u00e9e."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Suppose une hypoth\u00e8se de r\u00e9investissement courante qui alt\u00e8re l'interpr\u00e9tation du rendement cot\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T05:46:03.389099",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Pour une obligation remboursable par anticipation, les cours du march\u00e9 indiquent le plus souvent le rendement \u00e0 l'appel \u2014 c.-\u00e0-d. le rendement en supposant que l'\u00e9metteur exercera l'option de remboursement \u00e0 la date et au prix d'appel attendus \u2014 parce que l'option change le calendrier et les montants des flux de tr\u00e9sorerie pour l'investisseur. Ceci illustre le concept test\u00e9 : une option ench\u00e2ss\u00e9e fait souvent pr\u00e9valoir le rendement \u00e0 l'appel sur le rendement \u00e0 l'\u00e9ch\u00e9ance lorsqu'on mesure le rendement effectif.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.428667",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 et justification des \u00e9valuations par crit\u00e8re :\n\n1) content_alignment (1.0) : La question porte clairement sur le comportement des rendements affich\u00e9s pour les obligations remboursables par anticipation (callable bonds), un th\u00e8me attendu en finance obligataire. La terminologie est appropri\u00e9e et la formulation est en bon fran\u00e7ais.\n\n2) difficulty_calibration (0.9) : Niveau adapt\u00e9 \u00e0 un examen professionnel \u2014 exige la connaissance du concept (rendement \u00e0 l'appel vs rendement \u00e0 l'\u00e9ch\u00e9ance) et de la pratique de march\u00e9. Ce n'est pas un simple pi\u00e8ge de mot-cl\u00e9 mais reste accessible en 60\u201390 secondes.\n\n3) cognitive_skill (0.9) : Teste l'application de connaissances conceptuelles (comprendre quel rendement les cours refl\u00e8tent en pratique) \u2014 davantage d'analyse que de simple rappel. Pas de calcul requis, ce qui est acceptable pour cet objectif.\n\n4) distractor_quality (0.9) : Les distracteurs (B, C, D) sont plausibles et repr\u00e9sentent confusions courantes : choix de la mauvaise date de call, confusion avec le r\u00e9investissement des coupons, ou prise pour le rendement \u00e0 l'\u00e9ch\u00e9ance. Ils ne sont pas absurdes et sont de longueur comparable.\n\n5) numerical_accuracy (1.0) : Question conceptuelle \u2014 aucune donn\u00e9e num\u00e9rique requise. Il n'y a pas d'hypoth\u00e8se cach\u00e9e ni d'ambigu\u00eft\u00e9 li\u00e9e aux unit\u00e9s ou aux arrondis.\n\n6) scenario_realism (1.0) : Sc\u00e9nario conceptuel r\u00e9aliste et professionnel ; il refl\u00e8te une pratique de march\u00e9 vraie et pertinente pour des candidats en finance r\u00e9glementaire.\n\n7) anti_pattern_detection (0.9) : Pas d'anti-mod\u00e8les s\u00e9rieux. Les options diff\u00e8rent substantiellement par le contenu conceptuel, il n'y a pas d'absolus trompeurs (\u00ab toujours/ jamais \u00bb) ni de r\u00e9p\u00e9tition de sch\u00e9mas suspects. La longueur d'A est l\u00e9g\u00e8rement plus grande mais justifi\u00e9e.\n\n8) explanation_quality (0.9) : L'explication fournie est correcte et p\u00e9dagogique : elle identifie pourquoi A est correcte (march\u00e9 affiche g\u00e9n\u00e9ralement rendement \u00e0 l'appel parce que l'option modifie les flux). L'explication pourrait encore gagner en valeur p\u00e9dagogique en explicitant pourquoi B, C et D sont incorrects, mais elle remplit l'exigence minimale.\n\n9) clarity (1.0) : Formulation claire, professionnelle et enti\u00e8rement en fran\u00e7ais correct. Aucune r\u00e9f\u00e9rence interdite \u00e0 \u00ab le texte \u00bb ou \u00ab le mat\u00e9riel \u00bb.\n\nGlobal : Les scores d\u00e9passent les seuils requis pour approbation. La question est bien adapt\u00e9e aux objectifs d'un examen de finance r\u00e9glementaire canadienne.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.9444444444,
+          "_token_usage": {
+            "prompt_tokens": 2202,
+            "completion_tokens": 2240,
+            "total_tokens": 4442
+          }
+        },
+        "timestamp": "2026-01-08T06:03:36.079418"
+      }
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Un investisseur recherche la meilleure protection sur les actifs d'une soci\u00e9t\u00e9 en cas de faillite. Parmi les cat\u00e9gories suivantes, laquelle d\u00e9tient la priorit\u00e9 la plus \u00e9lev\u00e9e sur l'actif de l'\u00e9metteur ?",
+      "options": {
+        "A": "Cr\u00e9ances privil\u00e9gi\u00e9es fiscales et salaires (rang prioritaire limit\u00e9 par la loi en faillite)",
+        "B": "Engagements hypoth\u00e9caires de premier rang (titres garantis par des immobilisations).",
+        "C": "Obligations garanties par cr\u00e9ances (titres adoss\u00e9s \u00e0 flux de tr\u00e9sorerie d'exploitation)",
+        "D": "Dette senior non garantie (rang contractuel \u00e9lev\u00e9 sur paiements, pas de gage sur actifs)"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Ordre de priorit\u00e9 dans la structure du capital d'une soci\u00e9t\u00e9.",
+      "difficulty_notes": "N\u00e9cessite de distinguer entre dettes garanties (diff\u00e9rents niveaux de s\u00fbret\u00e9) et dettes non garanties; certaines dettes garanties peuvent aussi \u00eatre prioritaires mais pas devant une hypoth\u00e8que de premier rang.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la s\u00fbret\u00e9 r\u00e9elle sur immobilisations avec des titres adoss\u00e9s \u00e0 cr\u00e9ances, qui sont garantis par flux mais pas par immobilisations"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique correctement la notion de dette senior mais omet que l'absence de gage r\u00e9duit la priorit\u00e9 sur les actifs en faillite"
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise une vraie priorit\u00e9 l\u00e9gale pour imp\u00f4ts et salaires, mais leur rang est limit\u00e9 et ne supplante pas forc\u00e9ment une hypoth\u00e8que de premier rang"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T05:46:03.389099",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Les engagements hypoth\u00e9caires de premier rang sont des cr\u00e9ances garanties par un gage sur des actifs sp\u00e9cifiques; en faillite, le produit de la vente de ces actifs est affect\u00e9 en priorit\u00e9 au remboursement de ces cr\u00e9anciers. Cela leur conf\u00e8re la priorit\u00e9 la plus \u00e9lev\u00e9e dans la structure du capital par rapport aux autres cat\u00e9gories. Pourquoi C est incorrecte: Les obligations garanties par cr\u00e9ances sont adoss\u00e9es \u00e0 des flux ou actifs sp\u00e9cifiques mais n'ont pas n\u00e9cessairement un gage de premier rang sur les m\u00eames immobilisations. Pourquoi D est incorrecte: La dette senior non garantie n'a pas de nantissement sur les actifs, donc elle est subordonn\u00e9e aux cr\u00e9anciers garantis de premier rang. Pourquoi A est incorrecte: Les cr\u00e9ances privil\u00e9gi\u00e9es (fiscales et salaires) ont une priorit\u00e9 statutaire limit\u00e9e et sont satisfaites apr\u00e8s les cr\u00e9anciers garantis de premier rang sur les actifs.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.429667",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente pour un examen de finance r\u00e9glementaire canadienne et teste un concept fondamental (priorit\u00e9 des cr\u00e9anciers en cas de faillite). La formulation est en fran\u00e7ais correct et l'explication fournie justifie clairement la bonne r\u00e9ponse et explique bri\u00e8vement pourquoi les autres options sont incorrectes. D\u00e9tail par crit\u00e8re :\n\n- content_alignment (1.0) : Le sujet (priorit\u00e9 des cr\u00e9ances garanties vs non garanties vs cr\u00e9ances privil\u00e9gi\u00e9es) est directement pertinent au programme; la terminologie employ\u00e9e est famili\u00e8re et appropri\u00e9e.\n\n- difficulty_calibration (0.8) : La question exige de conna\u00eetre l'ordre de priorit\u00e9 \u2014 essentiellement une application de r\u00e8gle \u2014 elle est adapt\u00e9e pour un QCM d'examen (r\u00e9ponse attendue en ~60s). Ce n'est pas tr\u00e8s difficile (plut\u00f4t niveau fondamentaux/interm\u00e9diaire), mais c'est appropri\u00e9 pour tester la ma\u00eetrise des concepts de rang de cr\u00e9ance.\n\n- cognitive_skill (0.75) : Le QCM exige plus que du simple rep\u00e9rage d'un mot-cl\u00e9 puisqu'il faut comparer cat\u00e9gories de cr\u00e9anciers et comprendre la nature du gage ; toutefois il reste principalement de la connaissance conceptuelle et de l'\u00e9limination plut\u00f4t qu'un raisonnement multi-\u00e9tapes complexe.\n\n- distractor_quality (0.9) : Les distracteurs sont plausibles et factuellement d\u00e9fendables dans d'autres contextes (p. ex. cr\u00e9ances privil\u00e9gi\u00e9es ont priorit\u00e9 statutaire limit\u00e9e, dette senior a priorit\u00e9 contractuelle mais pas de gage). L'option C est l\u00e9g\u00e8rement ambigu\u00eb (voir remarque ci\u2011dessous) mais reste un distracteur valable.\n\n- numerical_accuracy (1.0) : Aucun calcul n'est requis et il n'y a pas d'incoh\u00e9rence num\u00e9rique ou d'hypoth\u00e8se cach\u00e9e.\n\n- scenario_realism (1.0) : Le sc\u00e9nario conceptuel est r\u00e9aliste et professionnel \u2014 ce type de question est courant dans la formation et la pratique.\n\n- anti_pattern_detection (0.95) : Il n'y a pas d'anti\u2011mod\u00e8le manifeste (pas d'absolus probl\u00e9matiques, pas d'options quasiment identiques, longueur des options raisonnablement \u00e9quilibr\u00e9e, pas d'appel \u00e0 une autorit\u00e9). La courte diff\u00e9rence de longueur entre options n'affecte pas la validit\u00e9.\n\n- explanation_quality (0.9) : L'explication justifie bien pourquoi B est correcte et donne une courte raison pour chaque distracteur. Pour une valeur p\u00e9dagogique suppl\u00e9mentaire on pourrait pr\u00e9ciser certains cas limites (p. ex. m\u00e9canismes de titrisation, s\u00fbret\u00e9s de rangs multiples, particularit\u00e9s canadiennes). L'explication n'appelle pas \u00e0 une autorit\u00e9 sans justification.\n\n- clarity (0.9) : Formulation claire et compr\u00e9hensible. Petit b\u00e9mol : l'option C est un peu vague (\u00ab obligations garanties par cr\u00e9ances \u00bb / \u00ab titres adoss\u00e9s \u00e0 flux de tr\u00e9sorerie d'exploitation \u00bb) et pourrait pr\u00eater \u00e0 interpr\u00e9tation selon la structure du montage (SPV, nantissement r\u00e9el ou affectation de flux).\n\nConclusion : La question est de bonne qualit\u00e9 et peut \u00eatre approuv\u00e9e pour usage en examen ou banque de questions apr\u00e8s de l\u00e9g\u00e8res am\u00e9liorations destin\u00e9es \u00e0 lever l'ambigu\u00eft\u00e9 de l'option C et \u00e0 enrichir l'explication p\u00e9dagogique si souhait\u00e9.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2231,
+            "completion_tokens": 2338,
+            "total_tokens": 4569
+          }
+        },
+        "timestamp": "2026-01-08T06:04:08.339300"
+      }
+    },
+    {
+      "question_id": "q_0008",
+      "question": "Quelle caract\u00e9ristique distingue le mieux une obligation d'une d\u00e9benture ?",
+      "options": {
+        "A": "Pr\u00e9senter une obligation comme un titre qui a priorit\u00e9 en faillite parce qu'elle est adoss\u00e9e \u00e0 une s\u00fbret\u00e9 r\u00e9elle, alors qu'une d\u00e9benture serait souvent subordonn\u00e9e aux autres cr\u00e9anciers.",
+        "B": "Affirmer qu'une obligation est garantie par des actifs sp\u00e9cifiques, en ignorant que certaines d\u00e9bentures peuvent \u00eatre assorties de garanties flottantes ou de clauses partielles selon la documentation.",
+        "C": "Pr\u00e9tendre que la diff\u00e9rence tient au traitement fiscal des coupons, soutenant que l'obligation b\u00e9n\u00e9ficie d'un r\u00e9gime fiscal sp\u00e9cifique tandis que la d\u00e9benture serait impos\u00e9e diff\u00e9remment.",
+        "D": "Une obligation est garantie par des biens mat\u00e9riels sp\u00e9cifiques, tandis qu'une d\u00e9benture n'est pas garantie par des biens mat\u00e9riels et repose sur la solvabilit\u00e9 de l'\u00e9metteur."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Diff\u00e9rence entre obligation garantie et d\u00e9benture non garantie",
+      "difficulty_notes": "Pi\u00e8ge fr\u00e9quent : le langage courant utilise \u00ab obligation \u00bb pour les deux, ce qui peut masquer l'existence r\u00e9elle ou non d'une garantie mat\u00e9rielle.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond priorit\u00e9 de rang et existence de s\u00fbret\u00e9\u00a0; le raisonnement sur la priorit\u00e9 para\u00eet logique et repose sur un concept r\u00e9el de classement des cr\u00e9anciers."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique correctement l'id\u00e9e de garantie aux obligations mais oublie l'exception selon laquelle des d\u00e9bentures peuvent comporter des s\u00fbret\u00e9s limit\u00e9es ou charges flottantes."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Transf\u00e8re une r\u00e8gle fiscale r\u00e9elle (diff\u00e9rents traitements de revenus) au mauvais domaine\u00a0; plausible pour un candidat qui confond traitement comptable/fiscal et nature de la s\u00fbret\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T05:47:47.797469",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Une obligation est g\u00e9n\u00e9ralement un titre de cr\u00e9ance garanti par des biens sp\u00e9cifiques (s\u00fbret\u00e9 r\u00e9elle) donnant aux porteurs un droit sur ces actifs en cas d'insolvabilit\u00e9, tandis qu'une d\u00e9benture repose sur la solvabilit\u00e9 g\u00e9n\u00e9rale de l'\u00e9metteur et n'est pas garantie par des actifs particuliers. Cette distinction correspond au concept test\u00e9 : obligation = garantie mat\u00e9rielle et priorit\u00e9, d\u00e9benture = non garantie et d\u00e9pendance \u00e0 la solvabilit\u00e9. Pourquoi A est incorrecte: elle confond absence de garantie et subordination \u2014 une d\u00e9benture est non garantie mais n'est pas automatiquement subordonn\u00e9e. Pourquoi B est incorrecte: m\u00eame si certaines d\u00e9bentures peuvent comporter garanties partielles ou flottantes, la diff\u00e9rence fondamentale reste la pr\u00e9sence d'une garantie sp\u00e9cifique pour l'obligation. Pourquoi C est incorrecte: la distinction porte sur la s\u00fbret\u00e9 et la priorit\u00e9 des cr\u00e9anciers, pas sur un traitement fiscal diff\u00e9rent des coupons.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.430667",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est claire, r\u00e9dig\u00e9e en fran\u00e7ais correct, pertinente pour un examen de finance et teste une diff\u00e9rence conceptuelle fondamentale entre deux types de titres de cr\u00e9ance. Elle n'utilise pas de r\u00e9f\u00e9rence au \u00ab texte \u00bb ou \u00e0 un mat\u00e9riel source, respecte les exigences formelles et l'explication fournie est p\u00e9dagogique. D\u00e9tail par crit\u00e8re :\n\n1) Alignement avec le contenu et le programme (1.00) : La question utilise la terminologie appropri\u00e9e (obligation, d\u00e9benture, s\u00fbret\u00e9 r\u00e9elle, solvabilit\u00e9) et rel\u00e8ve clairement du programme de titres de cr\u00e9ance.\n\n2) Calibration de la difficult\u00e9 (0.80) : Il s'agit d'une question de connaissance/concept de base \u2014 adapt\u00e9e \u00e0 un examen r\u00e9glementaire pour tester des notions fondamentales. Elle n'exige pas de raisonnement multi-\u00e9tapes, ce qui est acceptable pour un item de niveau fondamental; je l'ai donc not\u00e9e l\u00e9g\u00e8rement au-dessus de la simple m\u00e9morisation car les distracteurs exigent un minimum d'analyse.\n\n3) Ciblage des comp\u00e9tences cognitives (0.80) : L'item teste surtout la compr\u00e9hension et la capacit\u00e9 d'exclusion plut\u00f4t que des habilet\u00e9s d'application complexes. C'est appropri\u00e9 pour v\u00e9rifier la ma\u00eetrise d'un concept cl\u00e9.\n\n4) Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont plausibles et repr\u00e9sentent des erreurs courantes (confusion garantie vs subordination, garanties partielles, fausse piste fiscale). Ils sont professionnels et non absurdes. Un petit b\u00e9mol : A et D recoupent fortement la m\u00eame id\u00e9e (priorit\u00e9 et garantie) \u2014 mais A commet une erreur distincte (confusion avec subordination), ce qui reste un distracteur p\u00e9dagogique valable.\n\n5) Pr\u00e9cision num\u00e9rique / computationnelle (1.00) : Crit\u00e8re peu pertinent ici (pas de calcul), mais l'item ne contient pas d'ambigu\u00eft\u00e9 li\u00e9e aux nombres ni d'hypoth\u00e8ses manquantes.\n\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (1.00) : Concept r\u00e9aliste et pertinent pour la pratique; formulation professionnelle.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.90) : Pas d'utilisation abusive de mots absolus, pas de r\u00e9p\u00e9tition \u00e9vidente de patterns ni de formulations trompeuses. Les longueurs des options sont comparables. Quelques recoupements existent entre options (A/D), mais pas au point de constituer un anti-mod\u00e8le lourd.\n\n8) Qualit\u00e9 de l'explication (0.95) : L'explication justifie clairement la bonne r\u00e9ponse et indique pourquoi les autres options sont incorrectes; elle est p\u00e9dagogique et non circulaire. On pourrait cependant ajouter une courte nuance (voir suggestions).\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.00) : Tr\u00e8s bonne r\u00e9daction; la question est compr\u00e9hensible en \u2248 60\u201390 secondes.\n\nConclusion : L'item est apte \u00e0 \u00eatre utilis\u00e9 dans un examen de finance r\u00e9glementaire canadienne. Il est correct, clair et p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 1.0,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2358,
+            "completion_tokens": 2394,
+            "total_tokens": 4752
+          }
+        },
+        "timestamp": "2026-01-08T06:04:15.741894"
+      }
+    },
+    {
+      "question_id": "q_0009",
+      "question": "Un investisseur ach\u00e8te une obligation \u00e0 coupons d\u00e9tach\u00e9s (titre \u00e0 coupon z\u00e9ro) dans un compte non enregistr\u00e9. Comment doit-il d\u00e9clarer le rendement aux fins de l'imp\u00f4t canadien ?",
+      "options": {
+        "A": "Le rendement est impos\u00e9 comme gain en capital \u00e0 l'\u00e9ch\u00e9ance puisque aucun int\u00e9r\u00eat n'est vers\u00e9 avant la maturit\u00e9.",
+        "B": "Le rendement est impos\u00e9 comme revenu d'int\u00e9r\u00eat annuel pr\u00e9sum\u00e9 (accrual) et non comme un gain en capital.",
+        "C": "Le rendement se d\u00e9clare comme int\u00e9r\u00eat calcul\u00e9 annuellement au taux nominal du coupon, m\u00eame si l'obligation est z\u00e9ro.",
+        "D": "Le rendement est d\u00e9clar\u00e9 comme int\u00e9r\u00eat seulement \u00e0 l'\u00e9ch\u00e9ance, l'accrual \u00e9tant r\u00e9serv\u00e9 aux comptes enregistr\u00e9s."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Traitement fiscal des obligations \u00e0 coupons d\u00e9tach\u00e9s (imposition comme int\u00e9r\u00eat)",
+      "difficulty_notes": "Confusion possible entre traitement des z\u00e9ro-coupons (imposition comme int\u00e9r\u00eat courant) et la taxation des gains en capital; il faut aussi distinguer les comptes enregistr\u00e9s des comptes non enregistr\u00e9s.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion entre absence de flux de tr\u00e9sorerie et nature du revenu; l'absence d'int\u00e9r\u00eats semble indiquer un gain \u00e0 l'\u00e9ch\u00e9ance."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Transpose \u00e0 tort une r\u00e8gle li\u00e9e aux comptes enregistr\u00e9s; sait qu'il existe une diff\u00e9rence entre r\u00e9gimes mais applique le mauvais contexte."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Raisonnement de calcul plausible (annualiser via un taux observable) mais suppose \u00e0 tort un taux nominal applicable au z\u00e9ro-coupon."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T05:47:47.797469",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Les obligations \u00e0 coupons d\u00e9tach\u00e9s (z\u00e9ro-coupon) sont \u00e9mises \u00e0 escompte, et le rendement correspond \u00e0 de l\u2019int\u00e9r\u00eat contractuel accumul\u00e9 (original issue discount) qui doit \u00eatre imput\u00e9 et impos\u00e9 chaque ann\u00e9e dans un compte non enregistr\u00e9, m\u00eame si aucun coupon n\u2019est vers\u00e9 avant la maturit\u00e9. Cela refl\u00e8te que le gain provient d\u2019un int\u00e9r\u00eat accumul\u00e9 et non d\u2019une plus\u2011value de capital, d\u2019o\u00f9 le traitement fiscal comme revenu d\u2019int\u00e9r\u00eat annuel plut\u00f4t que comme gain en capital.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.431667",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question porte clairement sur un concept fiscal canadien pertinent (traitement fiscal des obligations z\u00e9ro\u2011coupon dans un compte non enregistr\u00e9) et est formul\u00e9e en bon fran\u00e7ais. La bonne r\u00e9ponse (B) est correcte : le rendement correspond \u00e0 de l\u2019int\u00e9r\u00eat contractuel accumul\u00e9 (original issue discount) et doit \u00eatre inclus dans le revenu comme int\u00e9r\u00eat annuellement dans un compte non enregistr\u00e9. Les options propos\u00e9es refl\u00e8tent des erreurs communes, ce qui en fait une question utile pour l\u2019examen.\n\nD\u00e9tails par crit\u00e8re :\n- content_alignment (1.0) : La question est directement li\u00e9e \u00e0 la mati\u00e8re fiscale pertinente et utilise une terminologie appropri\u00e9e (obligation z\u00e9ro\u2011coupon / coupon d\u00e9tach\u00e9 / compte non enregistr\u00e9). Pas de r\u00e9f\u00e9rence \u00e0 un texte source probl\u00e9matique.\n- difficulty_calibration (0.8) : Niveau ad\u00e9quat pour un examen r\u00e9glementaire : connaissance technique requise mais accessible en 60\u201390 secondes. Il s\u2019agit surtout d\u2019un rappel appliqu\u00e9 d\u2019une r\u00e8gle fiscale plut\u00f4t que d\u2019un raisonnement multi\u2011\u00e9tapes complexe, d\u2019o\u00f9 un score l\u00e9g\u00e8rement inf\u00e9rieur au maximum.\n- cognitive_skill (0.8) : Teste l\u2019application d\u2019un principe fiscal (inclure OID comme revenu) plut\u00f4t qu\u2019un simple vocabulaire ; permet \u00e9limination logique des distracteurs. Pas d\u2019op\u00e9ration quantitative complexe, donc pas un score maximal en comp\u00e9tences cognitives plus \u00e9lev\u00e9es.\n- distractor_quality (0.75) : Les distracteurs A et D sont plausibles et refl\u00e8tent des erreurs fr\u00e9quentes (confusion entre revenu d\u2019int\u00e9r\u00eat et gain en capital ; confusion entre comptes enregistr\u00e9s et non enregistr\u00e9s). Le distracteur C est maladroit (parle de \u00ab taux nominal du coupon \u00bb pour une obligation z\u00e9ro\u2011coupon, contradiction qui le rend moins cr\u00e9dible). Globalement correct mais possibilit\u00e9 d\u2019am\u00e9lioration pour rendre les distracteurs plus coh\u00e9rents et tous plausibles.\n- numerical_accuracy (1.0) : Pas de donn\u00e9es num\u00e9riques requises ; aucune information chiffr\u00e9e ambigu\u00eb ou hypoth\u00e8se cach\u00e9e. La question pr\u00e9cise le type de compte (non enregistr\u00e9), ce qui est la donn\u00e9e pertinente.\n- scenario_realism (1.0) : Sc\u00e9nario simple et r\u00e9aliste, conforme aux situations professionnelles et \u00e0 la r\u00e9glementation fiscale canadienne.\n- anti_pattern_detection (0.9) : Pas d\u2019utilisation probl\u00e9matique de termes absolus dans la bonne r\u00e9ponse. Une l\u00e9g\u00e8re absolue appara\u00eet dans D (\u00ab seulement \u00e0 l\u2019\u00e9ch\u00e9ance, l\u2019accrual \u00e9tant r\u00e9serv\u00e9 aux comptes enregistr\u00e9s \u00bb) mais c\u2019est intentionnellement erron\u00e9 et constitue un distracteur plausible. Les longueurs des options sont comparables et il n\u2019y a pas de r\u00e9p\u00e9tition de patterns \u00e9vidente.\n- explanation_quality (0.9) : L\u2019explication fournie est correcte et p\u00e9dagogique : elle identifie l\u2019OID/\u00ab int\u00e9r\u00eat accumul\u00e9 \u00bb et explique la logique fiscale (imposition comme revenu d\u2019int\u00e9r\u00eat annuel plut\u00f4t que comme gain en capital). Elle pourrait toutefois donner une phrase suppl\u00e9mentaire pour pr\u00e9ciser que, dans un compte enregistr\u00e9, l\u2019imp\u00f4t est diff\u00e9r\u00e9, ce qui expliquerait mieux pourquoi D est incorrect.\n- clarity (1.0) : Formulation claire et professionnelle en fran\u00e7ais ; la question est compr\u00e9hensible et sans ambigu\u00eft\u00e9.\n\nConclusion : La question est globale\u00adment bonne pour un examen de finance r\u00e9glementaire canadienne et peut \u00eatre approuv\u00e9e. Les am\u00e9liorations recommand\u00e9es sont mineures (voir suggestions).",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2242,
+            "completion_tokens": 2192,
+            "total_tokens": 4434
+          }
+        },
+        "timestamp": "2026-01-08T06:04:25.179513"
+      }
+    },
+    {
+      "question_id": "q_0011",
+      "question": "Une ORR a un taux d'int\u00e9r\u00eat r\u00e9el de 4 % et le ratio d'indexation (IPC courant / IPC de base) est de 1,03. Quel est le paiement d'int\u00e9r\u00eat semiannuel par tranche de 100 $ de valeur nominale ?",
+      "options": {
+        "A": "4,12 $ par tranche de 100 $ de valeur nominale.",
+        "B": "1,94 $ par tranche de 100 $ de valeur nominale.",
+        "C": "2,06 $ par tranche de 100 $ de valeur nominale.",
+        "D": "2,00 $ par tranche de 100 $ de valeur nominale."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Calcul du paiement d'int\u00e9r\u00eat nominal semestriel d'une obligation \u00e0 rendement r\u00e9el",
+      "difficulty_notes": "N\u00e9cessite d'appliquer d'abord le facteur d'indexation au capital puis d'utiliser le demi-taux semestriel; erreur fr\u00e9quente : appliquer le taux au capital non rajust\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Calcule 2% (0,04/2) sur 100 sans appliquer l'indexation."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Applique le taux annuel (0,04\u00d7103) au lieu du paiement semestriel."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Divise l'assiette index\u00e9e (100/1,03) puis applique 2%, inversant l'indexation."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T05:51:13.968181",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le coupon r\u00e9el de 4 % s'applique au capital index\u00e9: 100 $ \u00d7 1,03 = 103 $; le paiement annuel est 0,04 \u00d7 103 = 4,12 $, donc le paiement semiannuel est 4,12 \u00f7 2 = 2,06 $. Pour une obligation \u00e0 rendement r\u00e9el, on calcule d'abord le principal ajust\u00e9 pour l'inflation, puis on applique le taux r\u00e9el et on divise par le nombre de p\u00e9riodes de coupon (2 ici). \n\nPourquoi D est incorrecte: 2,00 $ ignore l'indexation et applique 4 % sur 100 $ puis divise par deux. Pourquoi D est incorrecte: 4,12 $ est le montant annuel sur le principal index\u00e9, pas le paiement semiannuel. Pourquoi D est incorrecte: 1,94 $ sous-estime le paiement et ne refl\u00e8te pas l'application du taux r\u00e9el au principal ajust\u00e9.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.431667",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue pour tester la compr\u00e9hension de l\u2019application d\u2019un taux r\u00e9el \u00e0 un principal index\u00e9 et le calcul du paiement de coupon semiannuel. Elle utilise la terminologie appropri\u00e9e (ratio d'indexation, IPC, principal index\u00e9) et les nombres fournis suffisent pour un calcul clair et sans ambigu\u00eft\u00e9. D\u00e9tail par crit\u00e8re :\n\n1) Alignement avec le contenu : Tr\u00e8s bon alignement. Le vocabulaire et l'approche correspondent aux notions attendues sur les obligations \u00e0 rendement r\u00e9el (indexation du principal puis application du taux r\u00e9el). La formulation est en bon fran\u00e7ais.\n\n2) Calibration de la difficult\u00e9 : Niveau appropri\u00e9 pour un QCM d'examen r\u00e9glementaire \u2014 n\u00e9cessite une op\u00e9ration en plusieurs \u00e9tapes (indexation du principal, application du taux, division par le nombre de paiements) mais reste faisable en 60\u201390 secondes.\n\n3) Ciblage des comp\u00e9tences cognitives : Teste l'application et le calcul, et exige de comprendre l'ordre op\u00e9rationnel (indexer d'abord, puis appliquer le taux). Le raisonnement complet emp\u00eache la simple devinette.\n\n4) Qualit\u00e9 des distracteurs : Les distracteurs sont plausibles et correspondent \u00e0 erreurs courantes (ignorer l'indexation \u2192 2,00 $ ; confondre paiement annuel et semiannuel \u2192 4,12 $ ; autre erreur num\u00e9rique \u2192 1,94 $). Ils ne sont pas absurdes et aident \u00e0 discriminer les candidats.\n\n5) Pr\u00e9cision num\u00e9rique : Les informations n\u00e9cessaires sont fournies et le calcul est exact. Aucun probl\u00e8me d'arrondi ou d'hypoth\u00e8se cach\u00e9e.\n\n6) R\u00e9alisme du sc\u00e9nario : Concept r\u00e9aliste et professionnel (obligation index\u00e9e sur l'IPC). Convient au contexte d'examen financier r\u00e9glementaire canadien.\n\n7) D\u00e9tection des anti-mod\u00e8les : Pas d'anti-mod\u00e8le significatif. Les options sont de longueur comparable et il n'y a pas d'utilisation d'adverbes absolus ou d'autres pi\u00e8ges formels.\n\n8) Qualit\u00e9 de l'explication : L'explication donne la m\u00e9thode correcte (indexer le principal, appliquer le taux r\u00e9el, diviser par 2) et identifie pourquoi la bonne r\u00e9ponse est correcte. Elle explique aussi pourquoi D est incorrecte; toutefois la section fournie r\u00e9p\u00e9tait plusieurs fois \"Pourquoi D est incorrecte\" \u2013 ce n'est pas bloquant mais pourrait \u00eatre all\u00e9g\u00e9e.\n\n9) Clart\u00e9 : La question est claire et compr\u00e9hensible. Une l\u00e9g\u00e8re am\u00e9lioration possible : d\u00e9finir bri\u00e8vement l'acronyme ORR si le public ne l'a pas d\u00e9j\u00e0 rencontr\u00e9.\n\nConclusion : La question r\u00e9pond aux normes de qualit\u00e9 et convient pour la pr\u00e9paration aux examens de finance r\u00e9glementaire. Elle peut \u00eatre approuv\u00e9e telle quelle, avec quelques am\u00e9liorations mineures sugg\u00e9r\u00e9es ci\u2011dessous.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.95,
+          "_token_usage": {
+            "prompt_tokens": 2190,
+            "completion_tokens": 2037,
+            "total_tokens": 4227
+          }
+        },
+        "timestamp": "2026-01-08T06:04:39.511615"
+      }
+    },
+    {
+      "question_id": "q_0012",
+      "question": "Un titre adoss\u00e9 \u00e0 des cr\u00e9ances hypoth\u00e9caires (TACH) est cot\u00e9 \u00e0 102 $ par tranche de 100 $ de valeur nominale; le facteur de bloc est 0,95623. Quel est le co\u00fbt r\u00e9el du titre (sans int\u00e9r\u00eat couru) par tranche de 100 $ ?",
+      "options": {
+        "A": "95,62 $ par tranche de 100 $ de valeur nominale (arrondi au cent).",
+        "B": "101,04 $ par tranche de 100 $ de valeur nominale (arrondi au cent).",
+        "C": "97,54 $ par tranche de 100 $ de valeur nominale (arrondi au cent).",
+        "D": "106,64 $ par tranche de 100 $ de valeur nominale (arrondi au cent)."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Application du facteur de bloc pour convertir un prix cot\u00e9 en co\u00fbt r\u00e9el d'un TACH",
+      "difficulty_notes": "Risque de confusion entre prix cot\u00e9 et valeur \u00e9conomique apr\u00e8s application du facteur; attention \u00e0 l'arrondi et \u00e0 l'exclusion de l'int\u00e9r\u00eat couru.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Confusion entre multiplication et division du facteur de bloc; calcul logique mais inverse."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Soustraction du facteur de bloc au prix cot\u00e9 au lieu de multiplier; erreur arithm\u00e9tique plausible."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Application du facteur de bloc \u00e0 la valeur faciale (100 $) plut\u00f4t qu'au prix cot\u00e9; raisonnement partiel plausible."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T05:51:13.952533",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le co\u00fbt r\u00e9el s'obtient en appliquant le facteur de bloc au prix cot\u00e9 : 102 \u00d7 0,95623 = 97,53546, soit 97,54 $ par tranche de 100 $ (arr.). C'est l'application directe du concept que le facteur de bloc convertit le prix cot\u00e9 par 100 $ de nominal en co\u00fbt effectif selon le principal en souffrance. Pourquoi D est incorrecte: 106,64 provient de diviser par le facteur (erreur inverse). Pourquoi B est incorrecte: 101,04 ne tient pas correctement compte du facteur de bloc (erreur d'application). Pourquoi A est incorrecte: 95,62 correspond au facteur\u00d7100 sans appliquer le prix cot\u00e9 de 102 (on a omis le prix cot\u00e9).",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.432668",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur un concept clair et pertinent pour la finance des titres adoss\u00e9s \u00e0 des cr\u00e9ances hypoth\u00e9caires (TACH). La formulation est correcte en fran\u00e7ais, les donn\u00e9es num\u00e9riques n\u00e9cessaires sont fournies, l'arrondi est indiqu\u00e9 et les distracteurs sont plausibles \u2014 la question convient \u00e0 un examen r\u00e9glementaire.\n\nCommentaires d\u00e9taill\u00e9s par crit\u00e8re :\n- Alignement du contenu (1.0) : Terminologie appropri\u00e9e (\u00ab TACH \u00bb, \u00ab facteur de bloc \u00bb, \u00ab valeur nominale \u00bb). Directement pertinente aux pratiques de tarification des TACH.\n- Calibration de la difficult\u00e9 (0.8) : Question de difficult\u00e9 faible \u00e0 mod\u00e9r\u00e9e \u2014 elle exige l'application d'une r\u00e8gle en un seul calcul (prix c\u00f4t\u00e9 \u00d7 facteur de bloc). Cela est conforme au format MCQ et au temps imparti (\u224860\u201390 s), mais la r\u00e9solution rel\u00e8ve d'une seule op\u00e9ration plut\u00f4t que d'un raisonnement multi-\u00e9tapes approfondi.\n- Comp\u00e9tences cognitives (0.8) : Teste une comp\u00e9tence de calcul/application pratique ; niveau acceptable pour un examen r\u00e9glementaire, mais n'entra\u00eene pas d'analyse complexe.\n- Qualit\u00e9 des distracteurs (0.9) : Les distracteurs refl\u00e8tent des erreurs courantes (omission du prix c\u00f4t\u00e9, inversion de l'op\u00e9ration, utilisation du facteur seul). Ils sont plausibles et non absurdes.\n- Pr\u00e9cision num\u00e9rique (1.0) : Tous les nombres n\u00e9cessaires sont fournis, l'arrondi est pr\u00e9cis\u00e9, et il n'y a pas d'ambigu\u00eft\u00e9s concernant les unit\u00e9s. Le calcul correct est 102 \u00d7 0,95623 = 97,53546 \u2192 97,54 $.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario et notion pr\u00e9sent\u00e9s de fa\u00e7on professionnelle et r\u00e9aliste pour un contexte d'examen en finance r\u00e9glementaire.\n- D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d'anti-mod\u00e8les \u00e9vidents (pas d'options identiques rephras\u00e9es, pas de mots absolus, longueur des options coh\u00e9rente). Le seul l\u00e9ger point est que l'explication de B est un peu vague mais cela n'affecte pas la validit\u00e9.\n- Qualit\u00e9 de l'explication (0.9) : L'explication fournie est correcte et p\u00e9dagogique (montre l'application directe du facteur de bloc). Elle pourrait \u00eatre un peu plus explicite sur la nature exacte des erreurs menant aux distracteurs B et A pour renforcer l'apprentissage.\n- Clart\u00e9 et lisibilit\u00e9 (1.0) : Formulation claire et professionnelle en fran\u00e7ais; aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou \u00ab mat\u00e9riel \u00bb. \n\nConclusion : La question est approuvable pour usage d'examen. Elle est pr\u00e9cise, r\u00e9aliste et p\u00e9dagogiquement utile. Pour des banques d'examen cherchant davantage de diversit\u00e9, on peut proposer des variantes plus complexes (voir suggestions).",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2185,
+            "completion_tokens": 1989,
+            "total_tokens": 4174
+          }
+        },
+        "timestamp": "2026-01-08T06:04:41.697722"
+      }
+    },
+    {
+      "question_id": "q_0013",
+      "question": "Un client souhaite investir dans une \u00e9mission de titres hypoth\u00e9caires commerciaux structur\u00e9e en tranches s\u00e9quentielles. Quelle tranche re\u00e7oit en priorit\u00e9 les remboursements anticip\u00e9s de capital et quelle est la logique de ce m\u00e9canisme ?",
+      "options": {
+        "A": "Les remboursements anticip\u00e9s sont dirig\u00e9s d'abord vers la tranche affichant le coupon le plus \u00e9lev\u00e9 afin de compenser le risque de taux; une fois son principal ajust\u00e9 rembours\u00e9, les autres tranches re\u00e7oivent ensuite les flux.",
+        "B": "Les remboursements anticip\u00e9s ciblent d'abord la tranche ayant la plus courte WAL (maturit\u00e9 moyenne), car r\u00e9duire rapidement sa duration limite le risque de r\u00e9investissement; ensuite les fonds se reportent aux autres tranches.",
+        "C": "La premi\u00e8re tranche (tranche de premier rang) re\u00e7oit d\u2019abord les remboursements anticip\u00e9s de capital ; une fois son capital rembours\u00e9, la tranche suivante commence \u00e0 recevoir les remboursements, et ainsi de suite.",
+        "D": "Les remboursements anticip\u00e9s sont r\u00e9partis au prorata entre toutes les tranches selon l'encours, de sorte que chaque tranche re\u00e7oit sa part proportionnelle du principal jusqu'\u00e0 l'amortissement total."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Structure de tranchage des titres adoss\u00e9s \u00e0 des cr\u00e9ances hypoth\u00e9caires commerciales (waterfall s\u00e9quentiel des remboursements de capital)",
+      "difficulty_notes": "N\u00e9cessite de comprendre le m\u00e9canisme de waterfall : confusion possible avec des structures pro rata o\u00f9 les remboursements seraient r\u00e9partis proportionnellement entre tranches.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre une structure s\u00e9quentielle avec une allocation pro rata, ou penser aux \u00e9missions o\u00f9 le principal est effectivement partag\u00e9 proportionnellement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut associer priorit\u00e9 aux flux au niveau du coupon (pr\u00e9f\u00e9rence pour rendement) et confondre la priorit\u00e9 des int\u00e9r\u00eats avec la priorit\u00e9 des remboursements de capital."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Un candidat pourrait raisonner en termes de duration/WAL et supposer que r\u00e9duire la WAL priorise cette tranche, appliquant une logique quantitative inappropri\u00e9e \u00e0 une s\u00e9quence de paiements."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T05:53:16.809240",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Dans une structure s\u00e9quentielle, les remboursements anticip\u00e9s de capital sont affect\u00e9s en priorit\u00e9 \u00e0 la premi\u00e8re tranche (senior) jusqu'\u00e0 remboursement int\u00e9gral de son principal, puis les pr\u00e9paiements se reportent \u00e0 la tranche suivante, et ainsi de suite. Ce waterfall s\u00e9quentiel r\u00e9duit l'exposition des tranches sup\u00e9rieures au risque de cr\u00e9dit et d'amortissement en acc\u00e9l\u00e9rant leur remboursement, tandis que les tranches subordonn\u00e9es supportent d'abord le risque r\u00e9siduel. Pourquoi D est incorrecte: l'allocation pro rata d\u00e9crit une r\u00e9partition proportionnelle permanente, pas le m\u00e9canisme s\u00e9quentiel par rang. Pourquoi A est incorrecte: orienter les pr\u00e9paiements vers le coupon le plus \u00e9lev\u00e9 confond priorit\u00e9 de capital et r\u00e9mun\u00e9ration, ce qui n'est pas la r\u00e8gle s\u00e9quentielle. Pourquoi B est incorrecte: cibler la tranche \u00e0 plus courte WAL rel\u00e8ve d'une logique de duration/r\u00e9investissement, pas du waterfall s\u00e9quentiel bas\u00e9 sur le rang de remboursement.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.433072",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente, bien cibl\u00e9e sur le m\u00e9canisme d'allocation s\u00e9quentielle des pr\u00e9paiements dans une \u00e9mission structur\u00e9e en tranches, et convient pour des examens de finance r\u00e9glementaire. Elle utilise la terminologie appropri\u00e9e (tranche, remboursements anticip\u00e9s, waterfall s\u00e9quentiel) et les distracteurs repr\u00e9sentent des erreurs plausibles de candidats. D\u00e9tails par crit\u00e8re :\n\n1) Alignement du contenu (1.0) : La question est directement li\u00e9e au sujet attendu (titres hypoth\u00e9caires commerciaux structur\u00e9s, allocation s\u00e9quentielle). Le libell\u00e9 est en fran\u00e7ais correct (les caract\u00e8res \u00e9chapp\u00e9s dans l'exemple sont manifestement un artefact d'encodage). \n\n2) Calibration de la difficult\u00e9 (0.8) : Niveau plut\u00f4t basique \u2014 il s'agit d'un concept fondamental (m\u00e9thode s\u00e9quentielle) et exige principalement une connaissance conceptuelle plut\u00f4t qu'un raisonnement multi-\u00e9tapes. Adapt\u00e9e pour un examen de connaissances r\u00e9glementaires, mais pas tr\u00e8s difficile. \n\n3) Comp\u00e9tences cognitives (0.8) : Teste la compr\u00e9hension et l'application d'un m\u00e9canisme (waterfall s\u00e9quentiel). N'implique pas de calculs mais demande d'exclure des erreurs conceptuelles, ce qui est raisonnable pour un QCM. \n\n4) Qualit\u00e9 des distracteurs (0.9) : Les trois distracteurs sont plausibles et illustrent des confusions courantes (priorit\u00e9 li\u00e9e au coupon, logique WAL, r\u00e9partition pro rata). Aucun n'est manifestement absurde ; ils favorisent un raisonnement d'\u00e9limination. \n\n5) Pr\u00e9cision num\u00e9rique (1.0) : Question conceptuelle sans nombres \u2014 aucun probl\u00e8me d'ambigu\u00eft\u00e9 num\u00e9rique ou d'hypoth\u00e8se cach\u00e9e. \n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario professionnel et r\u00e9aliste (client investissant dans une \u00e9mission structur\u00e9e). \n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'anti-mod\u00e8les \u00e9vidents (pas d'absolus incorrects, pas de r\u00e9p\u00e9tition de formulation trompeuse, longueur des options comparable). Aucun \u00e9l\u00e9ment reliant la question \u00e0 un \u00ab texte source \u00bb \u2014 respect de la contrainte explicite sur les r\u00e9f\u00e9rences au texte. \n\n8) Qualit\u00e9 de l'explication (0.9) : L'explication fournie est claire et p\u00e9dagogique : elle d\u00e9finit le m\u00e9canisme s\u00e9quentiel et explique bri\u00e8vement pourquoi les autres options sont incorrectes. Elle pourrait toutefois pr\u00e9ciser le r\u00f4le de la subordination/du risque de cr\u00e9dit pour renforcer la p\u00e9dagogie. \n\n9) Clart\u00e9 et lisibilit\u00e9 (0.9) : Formulation professionnelle et compr\u00e9hensible. Remarque mineure : dans l'exemple fourni, des s\u00e9quences d'\u00e9chappement d'Unicode apparaissent (p. ex. \"remboursements anticip\\u00e9s\"); cela doit \u00eatre rendu en accents latins pour la version finale. \n\nConclusion : La question est approuvable pour un banc d'examen de finance r\u00e9glementaire canadienne. Elle est fiable, p\u00e9dagogique et correctement construite pour mesurer la connaissance du m\u00e9canisme s\u00e9quentiel d'allocation de capital.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2395,
+            "completion_tokens": 2104,
+            "total_tokens": 4499
+          }
+        },
+        "timestamp": "2026-01-08T06:04:57.321619"
+      }
+    },
+    {
+      "question_id": "q_0015",
+      "question": "Une cliente vous demande pourquoi les obligations prorogeables au gr\u00e9 de l'\u00e9metteur offrent g\u00e9n\u00e9ralement un rendement sup\u00e9rieur \u00e0 des obligations d'\u00e9ch\u00e9ance comparable. Que lui r\u00e9pondez\u2011vous ?",
+      "options": {
+        "A": "Parce que l\u2019option de prorogation est souvent confondue avec une option d\u2019appel de l\u2019\u00e9metteur : elle imposerait un risque de remboursement anticip\u00e9, justifiant selon le march\u00e9 une prime de rendement.",
+        "B": "Parce que la possibilit\u00e9 de proroger l\u2019\u00e9ch\u00e9ance accro\u00eet le risque de cr\u00e9dit \u00e0 plus long terme pour l\u2019investisseur, de sorte que les pr\u00eateurs exigent un rendement sup\u00e9rieur pour compenser ce risque.",
+        "C": "Parce que la prorogation autorise l\u2019\u00e9metteur \u00e0 repousser le remboursement en p\u00e9riodes de taux bas, cr\u00e9ant une incertitude de flux de tr\u00e9sorerie et obligeant le march\u00e9 \u00e0 exiger une prime.",
+        "D": "Parce que le droit de l\u2019\u00e9metteur de proroger l\u2019\u00e9ch\u00e9ance impose \u00e0 l\u2019investisseur un risque d\u2019extension (et de r\u00e9investissement/dur\u00e9e) d\u00e9favorable, exigeant une prime de rendement."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Caract\u00e9ristique et risques des obligations prorogeables au gr\u00e9 de l'\u00e9metteur (compensation du march\u00e9 pour l'option d'\u00e9metteur)",
+      "difficulty_notes": "Il faut distinguer prorogation (extension par l\u2019\u00e9metteur) d\u2019une option d\u2019appel classique; la prime d\u00e9pend aussi des conditions de march\u00e9 et de la fr\u00e9quence des p\u00e9riodes de prorogation.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confondre prorogation et appel est courant; un candidat peut assimiler les deux types d\u2019option et conclure \u00e0 tort \u00e0 un risque de remboursement anticip\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement l\u2019id\u00e9e d\u2019incertitude de flux : un candidat peut retenir le report du principal comme source de prime sans mentionner le risque d\u2019extension/r\u00e9investissement sp\u00e9cifique."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Attribuer la prime au risque de cr\u00e9dit est une application erron\u00e9e d\u2019un concept r\u00e9el; un candidat peut penser que un horizon prolong\u00e9 augmente m\u00e9caniquement le risque de d\u00e9faut."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T05:53:16.809240",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. L'option de proroger l'\u00e9ch\u00e9ance permet \u00e0 l'\u00e9metteur d'allonger la dur\u00e9e du remboursement, ce qui expose l'investisseur \u00e0 un risque d'extension (et donc de r\u00e9investissement \u00e0 des taux potentiellement moins favorables). Le march\u00e9 exige donc une prime de rendement pour compenser cette Option d'\u00e9metteur d\u00e9favorable, ce qui correspond \u00e0 la caract\u00e9ristique et au risque test\u00e9s.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.434073",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur un concept pertinent en finance obligataire (obligations prorogeables/extendibles) et formul\u00e9e en bon fran\u00e7ais. La bonne r\u00e9ponse (D) est correcte et l'explication fournie identifie le bon m\u00e9canisme : l'option de prorogation impose \u00e0 l'investisseur un risque d'extension et de r\u00e9investissement d\u00e9favorable, ce qui justifie une prime de rendement. D\u00e9tail par crit\u00e8re :\n\n- Alignement du contenu (1.0) : Le sujet est clairement issu du domaine attendu (risques des options d'\u00e9metteur vs investisseur). La terminologie est appropri\u00e9e et pas hors sujet.\n\n- Calibration de la difficult\u00e9 (0.8) : Niveau adapt\u00e9 pour un examen r\u00e9glementaire : demande une compr\u00e9hension conceptuelle (raisonnement), mais reste accessible (r\u00e9ponse en ~60\u201390 s). Ce n'est pas trop trivial mais non excessivement complexe.\n\n- Ciblage des comp\u00e9tences cognitives (0.8) : La question exige plus que de la m\u00e9morisation : il faut identifier le type de risque et le relier au rendement exig\u00e9. Elle teste l'analyse conceptuelle plut\u00f4t que des calculs.\n\n- Qualit\u00e9 des distracteurs (0.8) : Les distracteurs sont globalement plausibles et refl\u00e8tent des erreurs courantes (confusion d'options, mauvaise attribution du risque). Toutefois, C contient une inversion conceptuelle (un \u00e9metteur prolongerait typiquement en p\u00e9riode de taux \u00e9lev\u00e9s, pas bas), ce qui la rend moins cr\u00e9dible que les autres. A et B sont de bonne qualit\u00e9 en tant que pi\u00e8ges cognitifs.\n\n- Pr\u00e9cision num\u00e9rique (1.0) : Aucun calcul chiffr\u00e9 requis et il n'y a pas d'ambigu\u00eft\u00e9 num\u00e9rique ni d'hypoth\u00e8se cach\u00e9e. Ceci est correct pour une question conceptuelle.\n\n- R\u00e9alisme du sc\u00e9nario (1.0) : Question r\u00e9aliste \u2014 conversation plausible avec une cliente. Le format est professionnel.\n\n- D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'utilisation abusive de mots absolus, pas de r\u00e9ponses identiques d\u00e9guis\u00e9es, ni de longueurs tr\u00e8s disproportionn\u00e9es. L\u00e9g\u00e8re diff\u00e9rence de formulation entre options mais sans biais majeur.\n\n- Qualit\u00e9 de l'explication (0.9) : L'explication indique clairement pourquoi D est correct (risque d'extension/r\u00e9investissement). Elle pourrait \u00eatre enrichie en expliquant bri\u00e8vement pourquoi les autres options sont incorrectes, mais la justification exig\u00e9e figure.\n\n- Clart\u00e9 (1.0) : Formulation claire, professionnelle et sans r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou \u00ab mat\u00e9riel \u00bb. La question et les options sont compr\u00e9hensibles.\n\nConclusion : La question est conforme aux normes de qualit\u00e9 et appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne. Elle peut \u00eatre accept\u00e9e telle quelle, avec quelques petites am\u00e9liorations sugg\u00e9r\u00e9es ci\u2011dessous pour maximiser la valeur p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2308,
+            "completion_tokens": 2447,
+            "total_tokens": 4755
+          }
+        },
+        "timestamp": "2026-01-08T06:05:19.757625"
+      }
+    },
+    {
+      "question_id": "q_0018",
+      "question": "Lors d'une n\u00e9gociation d'obligations sur le march\u00e9 hors cote canadien, quel \u00e9l\u00e9ment refl\u00e8te le degr\u00e9 de liquidit\u00e9 et influence directement le co\u00fbt pour l'investisseur?",
+      "options": {
+        "A": "La taille minimale d'ordre requise pour ex\u00e9cuter une transaction hors cote.",
+        "B": "Le volume d'\u00e9changes quotidien de l'obligation sur le march\u00e9 hors cote.",
+        "C": "L'\u00e9cart entre le cours acheteur et le cours vendeur (bid-ask spread).",
+        "D": "Le rendement \u00e0 maturit\u00e9 affich\u00e9 par le teneur de march\u00e9 pour l'obligation."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Liquidit\u00e9 des titres / spread acheteur-vendeur",
+      "difficulty_notes": "N\u00e9cessite savoir que le march\u00e9 obligataire est principalement hors cote et que la liquidit\u00e9 varie selon la taille de l'\u00e9mission, si l'\u00e9mission est de r\u00e9f\u00e9rence (nouvelle) ou ancienne.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le volume est un indicateur courant de liquidit\u00e9, donc un candidat peut le confondre avec le co\u00fbt de transaction."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Le rendement refl\u00e8te le co\u00fbt/risque attendu et peut \u00eatre per\u00e7u \u00e0 tort comme mesurant directement la liquidit\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La taille minimale affecte la capacit\u00e9 \u00e0 trader et donc peut influencer le co\u00fbt, mais n'est pas la mesure directe de liquidit\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T05:54:52.670867",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. L'\u00e9cart entre le cours acheteur et le cours vendeur (bid-ask spread) mesure la diff\u00e9rence imm\u00e9diate entre le prix auquel un investisseur peut vendre et le prix auquel il peut acheter, et constitue le co\u00fbt implicite de la transaction. Un spread large indique une faible liquidit\u00e9 et augmente directement le co\u00fbt effectif pour l'investisseur, ce qui correspond au concept test\u00e9 (liquidit\u00e9 des titres). Pourquoi B est incorrecte: Le volume d'\u00e9changes indique l'activit\u00e9 mais ne refl\u00e8te pas aussi directement le co\u00fbt d'ex\u00e9cution imm\u00e9diat que le spread. Pourquoi D est incorrecte: Le rendement affich\u00e9 traduit la r\u00e9mun\u00e9ration du titre, pas le co\u00fbt de transaction li\u00e9 \u00e0 la liquidit\u00e9. Pourquoi A est incorrecte: La taille minimale d'ordre peut limiter l'acc\u00e8s mais n'affecte pas directement le co\u00fbt par unit\u00e9 comme le spread.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.435073",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est claire, r\u00e9aliste et directement pertinente pour la compr\u00e9hension de la liquidit\u00e9 sur le march\u00e9 hors cote des obligations. La bonne r\u00e9ponse (C) est correcte et l'explication fournie est p\u00e9dagogique et appropri\u00e9e. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu (1.0) : La question utilise la terminologie pertinente (bid-ask spread, liquidit\u00e9, march\u00e9 hors cote) et s'ins\u00e8re clairement dans le domaine attendu pour un examen de finance r\u00e9glementaire canadienne. Aucun \u00e9l\u00e9ment hors-sujet n'est pr\u00e9sent.\n\n2) Calibration de la difficult\u00e9 (0.8) : La question teste une connaissance conceptuelle fondamentale plut\u00f4t qu'un raisonnement multi-\u00e9tapes. Pour un examen r\u00e9glementaire, ce niveau est acceptable (concept de base mais important). Elle est r\u00e9alisable en 60\u201390 secondes. Pour la rendre plus exigeante, on pourrait exiger une interpr\u00e9tation suppl\u00e9mentaire ou un calcul de co\u00fbt effectif impliquant le spread.\n\n3) Ciblage des comp\u00e9tences cognitives (0.8) : La question v\u00e9rifie la compr\u00e9hension et l'application du concept de liquidit\u00e9. Elle ne demande pas d'op\u00e9ration num\u00e9rique, mais force une logique d'\u00e9limination entre notions proches (volume, rendement, taille minimale). C'est un bon test d'application/analyse de niveau fondamental.\n\n4) Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et non absurdes. Chacun peut sembler correct pour un candidat inattentif : le volume (B) est li\u00e9 \u00e0 la liquidit\u00e9, la taille d'ordre (A) affecte l'acc\u00e8s, et le rendement affich\u00e9 (D) concerne le rendement du titre. Ils exploitent erreurs courantes. Les formulations sont \u00e9quilibr\u00e9es.\n\n5) Pr\u00e9cision num\u00e9rique (1.0) : La question ne n\u00e9cessite pas de donn\u00e9es num\u00e9riques ; il n'y a donc pas d'erreur ou d'ambigu\u00eft\u00e9 concernant des valeurs, des unit\u00e9s ou des hypoth\u00e8ses cach\u00e9es.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Le sc\u00e9nario (n\u00e9gociation d'obligations sur le march\u00e9 hors cote canadien) est r\u00e9aliste et professionnel. Il refl\u00e8te une situation courante dans la pratique des march\u00e9s des capitaux.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Il n'y a pas de formulations trompeuses, d'absolus incorrects, ni de diff\u00e9rences r\u00e9dhibitoires entre options. Les options sont distinctes conceptuellement.\n\n8) Qualit\u00e9 de l'explication (0.9) : L'explication justifie correctement pourquoi C est la bonne r\u00e9ponse et donne des raisons succinctes pour l'\u00e9limination des autres options. Elle est p\u00e9dagogique. Elle pourrait \u00eatre l\u00e9g\u00e8rement \u00e9toff\u00e9e (ex. exemples chiffr\u00e9s) pour l'apprentissage mais est suffisante.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : La formulation est professionnelle, compr\u00e9hensible et en bon fran\u00e7ais. Aucune r\u00e9f\u00e9rence interdite au \u00ab texte source \u00bb n'est pr\u00e9sente.\n\nConclusion : La question satisfait les exigences d'un MCQ de formation r\u00e9glementaire. Elle est approuvable pour inclusion dans une banque d'examens, \u00e9ventuellement en l'\u00e9tat ou apr\u00e8s de l\u00e9g\u00e8res am\u00e9liorations pour augmenter la difficult\u00e9 si souhait\u00e9.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2184,
+            "completion_tokens": 2167,
+            "total_tokens": 4351
+          }
+        },
+        "timestamp": "2026-01-08T06:05:40.746547"
+      }
+    },
+    {
+      "question_id": "q_0019",
+      "question": "Un client de 68 ans souhaite vendre une obligation et vous demande de lui recommander une firme-conseil pour ex\u00e9cution. Quel crit\u00e8re devrait \u00eatre prioris\u00e9 pour maximiser la rapidit\u00e9 d'ex\u00e9cution et l'acc\u00e8s \u00e0 des prix comp\u00e9titifs?",
+      "options": {
+        "A": "Privil\u00e9gier une firme disposant d\u2019un important pupitre institutionnel et d\u2019un large stock de titres avec un syst\u00e8me de n\u00e9gociation exclusif.",
+        "B": "Privil\u00e9gier une firme ayant une large client\u00e8le de d\u00e9tail et une plateforme de n\u00e9gociation \u00e9lectronique pour maximiser l\u2019acc\u00e8s aux acheteurs potentiels.",
+        "C": "S\u00e9lectionner une firme reconnue pour sa conformit\u00e9 et ses rapports transparents, car la gouvernance r\u00e9duit les risques r\u00e9glementaires lors de la vente.",
+        "D": "Choisir une firme offrant les frais de courtage les plus bas et une plateforme \u00e9lectronique multilat\u00e9rale pour minimiser le co\u00fbt d\u2019ex\u00e9cution."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Capacit\u00e9s de n\u00e9gociation des firmes (pupitre institutionnel vs sans pupitre institutionnel).",
+      "difficulty_notes": "Difficile car la taille de la firme n\u2019est pas l\u2019unique facteur \u2014 les petites firmes peuvent obtenir de bonnes offres via des courtiers principaux; les grandes op\u00e9rations exigent parfois confirmation t\u00e9l\u00e9phonique.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Les frais bas semblent r\u00e9duire le co\u00fbt total; un candidat peut supposer que cela garantit vitesse et meilleur prix, en n\u00e9gligeant l\u2019inventaire."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat peut croire qu\u2019un vaste r\u00e9seau de clients de d\u00e9tail \u00e9quivaut \u00e0 liquidit\u00e9 institutionnelle, confondant port\u00e9e commerciale et pupitre d\u2019inventaire."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La conformit\u00e9 est pertinente; un candidat peut la prioriser pour limiter les risques, sans tenir compte qu\u2019elle n\u2019am\u00e9liore pas n\u00e9cessairement vitesse ni acc\u00e8s au stock de titres."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T05:56:40.452304",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Une firme disposant d\u2019un important pupitre institutionnel et d\u2019un large stock peut prendre la contrepartie en interne et fournir imm\u00e9diatement de la liquidit\u00e9, ce qui acc\u00e9l\u00e8re l\u2019ex\u00e9cution et limite le glissement de prix. Cela correspond au concept test\u00e9 : les pupitres institutionnels avec inventaire offrent un meilleur acc\u00e8s \u00e0 acheteurs institutionnels et \u00e0 des prix plus comp\u00e9titifs que des plateformes sans inventaire. Pourquoi D est incorrecte: Les frais bas et une plateforme multilat\u00e9rale r\u00e9duisent le co\u00fbt mais n\u2019assurent pas la liquidit\u00e9 imm\u00e9diate ni la rapidit\u00e9 d\u2019ex\u00e9cution d\u2019un pupitre avec inventaire. Pourquoi B est incorrecte: Une large client\u00e8le de d\u00e9tail am\u00e9liore la diffusion mais n\u2019offre pas n\u00e9cessairement la liquidit\u00e9 institutionnelle requise pour une ex\u00e9cution rapide d\u2019obligations. Pourquoi C est incorrecte: La conformit\u00e9 et la transparence r\u00e9duisent le risque r\u00e9glementaire mais n\u2019augmentent pas directement la vitesse d\u2019ex\u00e9cution ni l\u2019acc\u00e8s \u00e0 des prix comp\u00e9titifs au moment de la vente.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.436073",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e, r\u00e9aliste et pertinente pour des examens portant sur l'ex\u00e9cution de titres \u00e0 revenu fixe. Elle cible correctement le concept de liquidit\u00e9 et du r\u00f4le des pupitres institutionnels disposant d'inventaire, et l'option A est d\u00e9fendable comme la meilleure r\u00e9ponse. D\u00e9tails par crit\u00e8re :\n\n- Alignement avec le contenu (0.9) : La question utilise une terminologie appropri\u00e9e (pupitre institutionnel, inventaire, liquidit\u00e9, plateforme \u00e9lectronique) et est clairement li\u00e9e aux notions d'ex\u00e9cution et d'acc\u00e8s au prix. Le niveau de liaison au programme est \u00e9lev\u00e9. Un petit point de retenue car le libell\u00e9 ne situe pas explicitement le type d'obligation (gouvernementale, municipale, corporate), ce qui peut modifier l'analyse dans des cas extr\u00eames.\n\n- Calibration de la difficult\u00e9 (0.7) : La question exige du raisonnement appliqu\u00e9 plut\u00f4t qu'un rappel factuel, mais reste relativement directe et peut \u00eatre r\u00e9solue en une seule \u00e9tape de raisonnement (identifier le crit\u00e8re pour vitesse/liquidit\u00e9). Pour un examen de niveau avanc\u00e9, elle est plut\u00f4t de difficult\u00e9 moyenne.\n\n- Ciblage des comp\u00e9tences cognitives (0.75) : Elle teste l'application et la capacit\u00e9 d'\u00e9valuer des options professionnelles. Elle requiert une logique d'\u00e9limination raisonnable. Elle ne combine pas d'\u00e9l\u00e9ments quantitatifs ni d'analyse multi-\u00e9tapes pouss\u00e9e, d'o\u00f9 la note mod\u00e9r\u00e9e.\n\n- Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et reposent sur des erreurs de raisonnement courantes (confondre co\u00fbt et liquidit\u00e9, surestimer la profondeur du d\u00e9tail, privil\u00e9gier la conformit\u00e9 au d\u00e9triment de l'ex\u00e9cution). Ils ne sont pas absurdes et concurrencent efficacement la bonne r\u00e9ponse.\n\n- Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : Aucun calcul n'est requis et il n'y a pas d'informations num\u00e9riques manquantes. Crit\u00e8re pleinement satisfait.\n\n- R\u00e9alisme du sc\u00e9nario (1.0) : Profil client (\u00e2ge, intention de vente) et options propos\u00e9es sont professionnels et cr\u00e9dibles. Le sc\u00e9nario refl\u00e8te une situation rencontr\u00e9e en pratique.\n\n- D\u00e9tection des anti-mod\u00e8les (0.9) : Les options sont de longueur et de style comparables; il n'y a pas d'absolus inad\u00e9quats ni de formulations trompeuses \u00e9videntes. Un l\u00e9ger risque : l'option A est un peu plus cibl\u00e9e, mais pas de probl\u00e8me majeur.\n\n- Qualit\u00e9 de l'explication (0.95) : L'explication fournie justifie clairement pourquoi A est correcte et donne de bonnes raisons pour rejeter B, C et D. P\u00e9dagogiquement utile. Un petit ajout possible serait d'indiquer des exceptions (par ex. tr\u00e8s grosse taille de vente) pour montrer les limites de la r\u00e8gle.\n\n- Clart\u00e9 et lisibilit\u00e9 (1.0) : Phraseologie correcte, fran\u00e7ais de qualit\u00e9, pas de r\u00e9f\u00e9rence interdite \u00e0 un texte source.\n\nConclusion : La question est globalement solide et apte \u00e0 l'usage en pr\u00e9paration d'examens de finance r\u00e9glementaire canadienne. Elle remplit les exigences d'acceptation sp\u00e9cifi\u00e9es.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.7,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 1.0,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2355,
+            "completion_tokens": 1815,
+            "total_tokens": 4170
+          }
+        },
+        "timestamp": "2026-01-08T06:05:45.658370"
+      }
+    },
+    {
+      "question_id": "q_0021",
+      "question": "Un investisseur individuel demande quelles donn\u00e9es de march\u00e9 il peut obtenir en pratique pour des obligations. Quelle information peut\u2011il g\u00e9n\u00e9ralement obtenir aupr\u00e8s de son conseiller?",
+      "options": {
+        "A": "Les volumes et la profondeur des ordres publi\u00e9s pour cette obligation",
+        "B": "Le prix auquel le courtier est pr\u00eat \u00e0 acheter ou \u00e0 vendre le titre.",
+        "C": "La fourchette de prix observ\u00e9e entre deux courtiers pour le titre",
+        "D": "Le dernier cours public publi\u00e9 pour l'obligation sur un site"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Transparence et acc\u00e8s \u00e0 l\u2019information sur le march\u00e9 hors cote des titres d\u2019emprunt pour investisseurs individuels.",
+      "difficulty_notes": "Confusion fr\u00e9quente avec les march\u00e9s boursiers o\u00f9 les donn\u00e9es sont publiques; certains conseillers peuvent fournir du contexte de march\u00e9, mais pas la transparence en temps r\u00e9el disponible sur les bourses.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les investisseurs voient des \"derniers cours\" pour les actions et supposent la m\u00eame disponibilit\u00e9 pour les obligations."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le concept de fourchette (bid\u2011ask) est r\u00e9el, mais l'investisseur individuel n'acc\u00e8de pas \u00e0 une fourchette march\u00e9 inter\u2011courtiers compl\u00e8te."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La profondeur et les volumes sont visibles sur march\u00e9s centralis\u00e9s; confondre ces obligations OTC avec des titres cot\u00e9s rend l'option plausible."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T05:56:40.452304",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. En pratique, un investisseur individuel peut obtenir de son conseiller la cotation indiquant le prix auquel le courtier est pr\u00eat \u00e0 acheter ou \u00e0 vendre l'obligation, car le march\u00e9 obligataire se n\u00e9gocie principalement de gr\u00e9 \u00e0 gr\u00e9 et les conseillers transmettent des offres/devis de dealers. Cela illustre la transparence limit\u00e9e des prix publics pour les obligations et l'absence d'un carnet d'ordres centralis\u00e9 pour la plupart des titres d'emprunt. Pourquoi D est incorrecte: Il n'existe pas toujours de \"dernier cours public\" fiable ou centralis\u00e9 pour de nombreuses obligations. Pourquoi C est incorrecte: Les fourchettes inter-courtiers ne sont pas habituellement accessibles aux clients de d\u00e9tail, qui re\u00e7oivent la cotation du courtier. Pourquoi A est incorrecte: Les volumes et la profondeur d'ordres ne sont g\u00e9n\u00e9ralement pas publi\u00e9s pour la plupart des obligations comme ils le sont sur les march\u00e9s boursiers centralis\u00e9s.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.437532",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente, r\u00e9aliste et bien formul\u00e9e pour un examen de finance r\u00e9glementaire canadienne portant sur la transparence et la structure des march\u00e9s obligataires. Le choix correct (B) est justifi\u00e9 et les distracteurs sont plausibles et p\u00e9dagogiques. D\u00e9tails par crit\u00e8re :\n\n- Alignement du contenu (1.0) : Le th\u00e8me (donn\u00e9es de march\u00e9 disponibles pour les obligations) est directement pertinent aux connaissances attendues dans un cours/proc\u00e9dure sur les march\u00e9s obligataires OTC. Le fran\u00e7ais est correct.\n\n- Calibration de la difficult\u00e9 (0.8) : La question teste une connaissance pratique importante, mais elle rel\u00e8ve davantage de la compr\u00e9hension/du rappel appliqu\u00e9 que d'un raisonnement multi\u2011\u00e9tapes approfondi. C'est n\u00e9anmoins adapt\u00e9 \u00e0 l'examen (niveau professionnel) si l'objectif est v\u00e9rifier la compr\u00e9hension du caract\u00e8re OTC du march\u00e9 obligataire.\n\n- Ciblage des comp\u00e9tences cognitives (0.8) : Elle demande d'appliquer une r\u00e8gle de march\u00e9 (qui fournit quelle information) plut\u00f4t que de calculer ou d'analyser des nombres ; elle sollicite un raisonnement d'\u00e9limination raisonnable.\n\n- Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (confusion avec march\u00e9s centralis\u00e9s, attentes de \u00ab carnet d'ordres \u00bb ou de \u00ab dernier cours \u00bb). Aucun distracteur n'est absurde ou grammaticalement incorrect.\n\n- Pr\u00e9cision num\u00e9rique (1.0) : Pas de donn\u00e9es num\u00e9riques requises, donc aucune erreur ni ambigu\u00eft\u00e9 de calcul.\n\n- R\u00e9alisme (1.0) : Le sc\u00e9nario est professionnel et fid\u00e8le \u00e0 la pratique (investisseur de d\u00e9tail demandant \u00e0 son conseiller). La formulation \u00ab g\u00e9n\u00e9ralement obtenir \u00bb reconna\u00eet les exceptions.\n\n- D\u00e9tection des anti\u2011mod\u00e8les (0.95) : Aucune diff\u00e9rence de longueur ou formulation trompeuse notable entre options ; la r\u00e9ponse correcte n'est pas manifestement plus longue. Pas d'usage inappropri\u00e9 de mots absolus.\n\n- Qualit\u00e9 de l'explication (0.9) : L'explication fournie est claire, p\u00e9dagogique et explique pourquoi B est correct ainsi que pourquoi les autres options sont incorrectes au niveau conceptuel. Elle n'appelle pas une autorit\u00e9 externe ni ne se contente d'une phrase circulaire.\n\n- Clart\u00e9 (0.95) : Texte compr\u00e9hensible et professionnel ; seules de tr\u00e8s l\u00e9g\u00e8res am\u00e9liorations possibles (voir suggestions).",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2187,
+            "completion_tokens": 1977,
+            "total_tokens": 4164
+          }
+        },
+        "timestamp": "2026-01-08T06:05:53.293181"
+      }
+    },
+    {
+      "question_id": "q_0022",
+      "question": "Un client titulaire d\u2019un compte \u00e0 commission veut acheter une obligation par votre interm\u00e9diaire. Comment le courtage que vous percevez affecte-t-il le prix affich\u00e9 au client et les cours acheteur/vendeur?",
+      "options": {
+        "A": "Le courtage est factur\u00e9 s\u00e9par\u00e9ment comme une commission sur la transaction; le prix affich\u00e9 correspond aux cours acheteur/vendeur du pupitre et la commission figure sur la facture, les cotations publi\u00e9es restent celles du march\u00e9 pour le client.",
+        "B": "Le conseiller ajoute le courtage au prix d'achat pay\u00e9 par le client, mais il laisse inchang\u00e9s les cours acheteur/vendeur publi\u00e9s, en ajustant uniquement le montant pay\u00e9 par le client \u00e0 l'achat ; \u00e0 la vente il transmet le prix du pupitre sans d\u00e9duction explicite du courtage.",
+        "C": "Le conseiller ajoute le courtage au prix auquel il ach\u00e8te aupr\u00e8s du pupitre des op\u00e9rations (revend le titre au client \u00e0 un prix plus \u00e9lev\u00e9) ; au contraire, en cas de vente il d\u00e9duit le courtage du prix pay\u00e9 au client, ce qui accro\u00eet le cours vendeur et r\u00e9duit le cours acheteur pour le client.",
+        "D": "Le courtage est int\u00e9gr\u00e9 au prix mais r\u00e9parti de fa\u00e7on sym\u00e9trique sur les deux c\u00f4t\u00e9s : le conseiller augmente le prix demand\u00e9 pour l'achat et diminue le prix offert pour la vente en montant identique, de sorte que chaque cours est ajust\u00e9 de la moiti\u00e9 du courtage."
+      },
+      "correct_answer": "C",
+      "concept_tested": "M\u00e9canique des comptes \u00e0 commission et incidence du courtage sur les cours bid/ask",
+      "difficulty_notes": "N\u00e9cessite de conna\u00eetre la diff\u00e9rence entre pratique du pupitre des op\u00e9rations et r\u00f4le du conseiller; pi\u00e8ge courant : confondre frais s\u00e9par\u00e9s versus int\u00e9gr\u00e9s au prix.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ressemble \u00e0 la pratique o\u00f9 des frais apparaissent distincts sur le relev\u00e9; un candidat peut confondre facturation s\u00e9par\u00e9e et int\u00e9gration du courtage dans le prix appliqu\u00e9 au client."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Partiellement plausible car on sait que les pratiques diff\u00e8rent selon les comptes; un candidat peut retenir que seul le paiement client est ajust\u00e9 \u00e0 l'achat et n\u00e9gliger l'effet sym\u00e9trique \u00e0 la vente."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Utilise une hypoth\u00e8se num\u00e9rique s\u00e9duisante (r\u00e9partition \u00e9gale du co\u00fbt) ; un candidat peut trouver ce calcul logique m\u00eame si la pratique r\u00e9elle n'impose pas une division strictement sym\u00e9trique."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T05:58:51.043635",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Dans un compte \u00e0 commission, le courtier int\u00e8gre le courtage au prix appliqu\u00e9 au client : il revend l\u2019obligation \u00e0 un prix major\u00e9 lorsqu\u2019il vend au client et, inversement, il d\u00e9duit le courtage du montant pay\u00e9 au client lors d\u2019une vente. Ce m\u00e9canisme modifie les cours acheteur/vendeur pr\u00e9sent\u00e9s au client (cours demand\u00e9 plus \u00e9lev\u00e9 pour l'achat et cours offert plus faible pour la vente), ce qui illustre la m\u00e9canique des comptes \u00e0 commission et son effet sur le bid/ask.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.437532",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question porte sur un concept fondamental (comptes \u00e0 commission / m\u00e9canisme de markup/markdown) et est appropri\u00e9e pour un examen de finance r\u00e9glementaire. Le libell\u00e9 est en fran\u00e7ais correct et l'explication fournie pour la bonne r\u00e9ponse (C) est pertinente et p\u00e9dagogique. D\u00e9tails par crit\u00e8re :\n\n1) Alignement contenu (0.90) : La question utilise la terminologie pertinente (compte \u00e0 commission, courtage, cours acheteur/vendeur) et traite d'un sujet attendu dans la pr\u00e9paration r\u00e9glementaire. Tr\u00e8s bon alignement.\n\n2) Calibration de la difficult\u00e9 (0.80) : Niveau d'examen appropri\u00e9 \u2014 demande compr\u00e9hension du m\u00e9canisme plut\u00f4t qu'un simple rappel. Ce n'est pas excessivement complexe, mais n\u00e9cessite plus qu'une simple reconnaissance de mot\u2011cl\u00e9.\n\n3) Ciblage des comp\u00e9tences cognitives (0.80) : La question teste l'application et l'analyse (comprendre comment le courtage est int\u00e9gr\u00e9 et son effet sur bid/ask). Ce n'est pas un calcul, mais le raisonnement requis est adapt\u00e9 au niveau attendu.\n\n4) Qualit\u00e9 des distracteurs (0.75) : Les distracteurs sont globalement plausibles et bas\u00e9s sur erreurs fr\u00e9quentes (par ex. facturation s\u00e9par\u00e9e, ajout sans ajustement sym\u00e9trique). Cependant certaines options (B, D) sont r\u00e9dig\u00e9es de fa\u00e7on maladroite ou ambigu\u00eb, ce qui affaiblit l\u00e9g\u00e8rement leur qualit\u00e9 comme pi\u00e8ges \u00e9quilibr\u00e9s.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.00) : La question n'exige aucun calcul ; il n'y a donc pas d'ambigu\u00eft\u00e9 num\u00e9rique ou d'hypoth\u00e8ses cach\u00e9es. Aucun probl\u00e8me sur ce crit\u00e8re.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Sc\u00e9nario professionnel r\u00e9aliste et courant pour un conseiller qui ex\u00e9cute des op\u00e9rations pour un client en compte \u00e0 commission.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.90) : Aucune faille \u00e9vidente du type \u00abtoujours/jamais\u00bb, ni r\u00e9p\u00e9tition flagrante de pattern. La longueur varie l\u00e9g\u00e8rement entre options, mais pas au point de trahir la bonne r\u00e9ponse. Option C n'est pas notablement plus longue.\n\n8) Qualit\u00e9 de l'explication (0.90) : L'explication fournie est correcte et p\u00e9dagogique : elle explique pourquoi le courtier applique markup/markdown et l'effet sur les cours client. Elle pourrait cependant pr\u00e9ciser la terminologie (markup/markdown vs commission s\u00e9par\u00e9e) pour renforcer l'apprentissage.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.80) : Globalement clair et en bon fran\u00e7ais. Quelques formulations des options sont un peu lourdes ou ambigu\u00ebs (par ex. \u00abpupitre des op\u00e9rations\u00bb, \u00abaccro\u00eet le cours vendeur et r\u00e9duit le cours acheteur pour le client\u00bb \u2014 risque de confusion terminologique si le candidat n'est pas vigilant).",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.8,
+          "overall": 0.87,
+          "_token_usage": {
+            "prompt_tokens": 2407,
+            "completion_tokens": 1882,
+            "total_tokens": 4289
+          }
+        },
+        "timestamp": "2026-01-08T06:06:10.596430"
+      }
+    },
+    {
+      "question_id": "q_0025",
+      "question": "Une cliente de 62 ans recherche un placement de 6 mois pour la partie en esp\u00e8ces de son portefeuille, avec capital garanti et risque minimal. Quel type de titre conviendrait le mieux ?",
+      "options": {
+        "A": "Papier commercial d'une grande entreprise \u00e0 six mois, rendement sup\u00e9rieur mais sans garantie.",
+        "B": "Certificat de d\u00e9p\u00f4t n\u00e9gociable \u00e0 six mois \u00e9mis par une banque \u00e9trang\u00e8re, expos\u00e9 au risque de change.",
+        "C": "Un titre du march\u00e9 mon\u00e9taire, par exemple un bon du Tr\u00e9sor (terme d'un an ou moins).",
+        "D": "Fonds du march\u00e9 mon\u00e9taire ouvert, offre liquidit\u00e9 et faible volatilit\u00e9 mais pas de garantie formelle."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Titres du march\u00e9 mon\u00e9taire (dur\u00e9e, profil risque/rendement).",
+      "difficulty_notes": "Difficult\u00e9 li\u00e9e au compromis rendement vs s\u00e9curit\u00e9 et aux produits apparent\u00e9s (acceptations bancaires, papier commercial) qui ont des profils de risque l\u00e9g\u00e8rement diff\u00e9rents.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Instrument du march\u00e9 mon\u00e9taire \u00e0 court terme; un candidat peut supposer que la courte \u00e9ch\u00e9ance suffit pour la s\u00e9curit\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Vise la pr\u00e9servation du capital et la liquidit\u00e9, mais n'offre pas la garantie explicite que cherche la cliente."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Produit bancaire \u00e0 court terme et liquide, mais l'\u00e9mission \u00e9trang\u00e8re introduit un risque de change inadapt\u00e9 \u00e0 une garantie de capital."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:00:38.739887",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Les titres du march\u00e9 mon\u00e9taire, comme un bon du Tr\u00e9sor \u00e0 court terme (\u2264 1 an), offrent pr\u00e9servation du capital, tr\u00e8s faible risque de cr\u00e9dit et sensibilit\u00e9 limit\u00e9e aux variations de taux, ce qui correspond pr\u00e9cis\u00e9ment \u00e0 un horizon de 6 mois avec risque minimal. Leur courte dur\u00e9e et grande liquidit\u00e9 en font le choix appropri\u00e9 pour la composante en esp\u00e8ces du portefeuille, illustrant le principe que les instruments du march\u00e9 mon\u00e9taire sont con\u00e7us pour s\u00e9curit\u00e9 et liquidit\u00e9 plut\u00f4t que rendement \u00e9lev\u00e9.\nPourquoi A est incorrecte: Le papier commercial offre un rendement sup\u00e9rieur mais n'a pas de garantie gouvernementale et pr\u00e9sente un risque de cr\u00e9dit plus \u00e9lev\u00e9.\nPourquoi D est incorrecte: Un fonds du march\u00e9 mon\u00e9taire apporte liquidit\u00e9 et faible volatilit\u00e9 mais n'offre pas de garantie formelle du capital.\nPourquoi B est incorrecte: Un certificat de d\u00e9p\u00f4t \u00e9tranger expose le capital au risque de change et \u00e0 des protections r\u00e9glementaires potentiellement moindres.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.439533",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e, r\u00e9aliste et adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire. Elle utilise une mise en situation cliente plausible (62 ans, horizon 6 mois, composante en esp\u00e8ces) et les options propos\u00e9es sont pertinentes et plausibles. L'option correcte (titres du march\u00e9 mon\u00e9taire / bons du Tr\u00e9sor) est d\u00e9fendable et l'explication fournie est p\u00e9dagogique et justifie clairement le choix ainsi que l'\u00e9limination des distracteurs.\n\nCommentaires par crit\u00e8re :\n- Alignement du contenu (1.0) : La question rel\u00e8ve clairement des connaissances sur les instruments de tr\u00e9sorerie/march\u00e9 mon\u00e9taire et de la conservation du capital \u2014 domaine attendu pour la formation r\u00e9glementaire. Le vocabulaire est appropri\u00e9 en fran\u00e7ais.\n- Calibration de la difficult\u00e9 (0.8) : La question est plut\u00f4t \u00e9l\u00e9mentaire et peut se r\u00e9soudre rapidement par un candidat form\u00e9. Pour un examen de base/licence, c'est acceptable ; pour un examen plus avanc\u00e9 cela serait trop simple. Le niveau est coh\u00e9rent avec une question sur la composante \u00ab en esp\u00e8ces \u00bb d'un portefeuille.\n- Ciblage des comp\u00e9tences cognitives (0.75) : La question teste l'application pratique d'un principe (choix d'instrument selon horizon et risque). Ce n'est pas un raisonnement multi-\u00e9tapes ni un calcul, mais elle oblige \u00e0 comparer risques/liquidit\u00e9/garantie \u2014 comp\u00e9tence pertinente. Pour am\u00e9liorer l'exigence cognitive, on pourrait introduire un compromis (rendement vs garantie) ou un montant/contrainte suppl\u00e9mentaire.\n- Qualit\u00e9 des distracteurs (0.95) : Les distracteurs sont r\u00e9alistes et repr\u00e9sentent erreurs communes : papier commercial (rendement vs risque), CD \u00e9tranger (risque de change), fonds du march\u00e9 mon\u00e9taire (liquidit\u00e9 mais pas garantie formelle). Ils sont homog\u00e8nes en longueur et plausibles.\n- Pr\u00e9cision num\u00e9rique (1.0) : Les informations n\u00e9cessaires (horizon = 6 mois) sont fournies. Il n'y a pas d'ambigu\u00ef\u00e9 num\u00e9rique ni d'hypoth\u00e8se cach\u00e9e.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Profil client, horizon et contrainte \u00ab capital garanti/risque minimal \u00bb sont cr\u00e9dibles et fr\u00e9quents en pratique professionnelle.\n- D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d'absolus maladroits, pas de doublons ou formulations trompeuses entre options. Les options sont \u00e9quilibr\u00e9es.\n- Qualit\u00e9 de l'explication (0.90) : L'explication de la bonne r\u00e9ponse est claire et p\u00e9dagogique et les justifications des distracteurs sont utiles. Une petite am\u00e9lioration : pr\u00e9ciser que les bons du Tr\u00e9sor sont soutenus par la solvabilit\u00e9 de l'\u00c9tat et que la conservation du capital est assur\u00e9e si tenue jusqu'\u00e0 maturit\u00e9.\n- Clart\u00e9 et lisibilit\u00e9 (0.90) : Le fran\u00e7ais est correct. Quelques formulations pourraient \u00eatre affin\u00e9es (voir suggestions). Aucun renvoi interdit \u00e0 un \u00ab texte source \u00bb n'est pr\u00e9sent.\n\nPoints d'attention :\n- La phrase \u00ab capital garanti \u00bb peut pr\u00eater \u00e0 interpr\u00e9tation : certains candidats entendront \u00ab garantie formelle \u00bb (ex. GIC avec assurance CDIC au Canada) alors que d'autres comprennent \u00ab pr\u00e9servation du capital via s\u00e9curit\u00e9 de cr\u00e9dit \u00e9lev\u00e9e \u00bb (ex. bons du Tr\u00e9sor). L'\u00e9nonc\u00e9 et/ou l'une des options pourrait pr\u00e9ciser si l'on entend \u00ab garantie officielle/assurance \u00bb ou \u00ab risque de cr\u00e9dit insignifiant \u00bb, afin d'\u00e9viter une ambigu\u00eft\u00e9 s\u00e9mantique.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2273,
+            "completion_tokens": 2399,
+            "total_tokens": 4672
+          }
+        },
+        "timestamp": "2026-01-08T06:06:30.607784"
+      }
+    },
+    {
+      "question_id": "q_0026",
+      "question": "Un client d\u00e9tient une obligation \u00e0 coupon \u00e9lev\u00e9 et les taux d'int\u00e9r\u00eat du march\u00e9 diminuent. Quel risque devient imm\u00e9diatement plus important pour le rendement futur de ce client ?",
+      "options": {
+        "A": "Le risque de cr\u00e9dit li\u00e9 \u00e0 l'\u00e9metteur",
+        "B": "Le risque de sensibilit\u00e9 du prix",
+        "C": "Le risque de r\u00e9investissement.",
+        "D": "Le risque de remboursement anticip\u00e9"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Risque de r\u00e9investissement des coupons obligataires.",
+      "difficulty_notes": "Confusion possible avec le risque de taux (prix) \u2014 ici l'enjeu porte sur le rendement futur des coupons, et non sur la variation du prix de l'obligation.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "On confond souvent la sensibilit\u00e9 du prix (duration) avec l'impact sur le r\u00e9investissement des coupons."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Pour des obligations rachetables, la baisse des taux augmente le risque d'appel, ce qui peut r\u00e9duire les revenus futurs."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Certains estiment que la baisse des taux signale une d\u00e9t\u00e9rioration \u00e9conomique et un risque de cr\u00e9dit accru, lien indirect pour les coupons."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:00:38.739887",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Lorsque les taux du march\u00e9 diminuent, les coupons \u00e9lev\u00e9s re\u00e7us devront \u00eatre r\u00e9investis \u00e0 des taux plus bas, ce qui r\u00e9duit le rendement futur attendu du client ; c'est pr\u00e9cis\u00e9ment le risque de r\u00e9investissement. Le concept test\u00e9 est que la baisse des taux affecte imm\u00e9diatement le rendement futur via le taux auquel les flux de coupons peuvent \u00eatre replac\u00e9s.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.439533",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire. Elle teste correctement la compr\u00e9hension du risque de r\u00e9investissement dans le contexte d'une obligation \u00e0 coupon \u00e9lev\u00e9 lorsque les taux baissent. Les options propos\u00e9es sont plausibles et les distracteurs sont pertinents, ce qui force les candidats \u00e0 raisonner plut\u00f4t qu'\u00e0 deviner par \u00e9limination automatique. L'explication fournie pour la bonne r\u00e9ponse est correcte et p\u00e9dagogique.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement du contenu (1.0) : La question cible clairement un concept fondamental des march\u00e9s obligataires (risque de r\u00e9investissement) et utilise une terminologie appropri\u00e9e. La formulation est en fran\u00e7ais correct.\n- Calibration de la difficult\u00e9 (0.8) : La question v\u00e9rifie la connaissance conceptuelle plut\u00f4t que des calculs complexes. Elle est adapt\u00e9e au format QCM (dur\u00e9e de r\u00e9solution r\u00e9aliste \u2248 60\u201390 s). Elle est plut\u00f4t de difficult\u00e9 faible \u00e0 moyenne \u2014 appropri\u00e9e pour tester la connaissance de base plut\u00f4t qu'une application multi-\u00e9tapes plus avanc\u00e9e.\n- Comp\u00e9tences cognitives (0.8) : Le candidat doit appliquer la compr\u00e9hension du lien entre coupon \u00e9lev\u00e9 et taux de r\u00e9investissement ; il y a un raisonnement conceptuel, mais pas de calcul num\u00e9rique. Niveau : application/explication plut\u00f4t qu'analyse quantitative pouss\u00e9e.\n- Qualit\u00e9 des distracteurs (0.9) : Tous les distracteurs sont plausibles dans d'autres contextes (risque de cr\u00e9dit, risque de prix/duration, risque de remboursement anticip\u00e9). Ils ciblent erreurs communes, donc efficaces comme distracteurs.\n- Pr\u00e9cision num\u00e9rique (1.0) : Aucune donn\u00e9e chiffr\u00e9e n'est n\u00e9cessaire ; il n'y a pas d'ambigu\u00eft\u00e9s ni d'hypoth\u00e8ses cach\u00e9es. Le format est coh\u00e9rent pour une question conceptuelle.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario simple mais r\u00e9aliste \u2014 un investisseur avec une obligation \u00e0 coupon \u00e9lev\u00e9 et une baisse des taux. Les implications pr\u00e9sent\u00e9es sont professionnelles et plausibles.\n- D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'utilisation d'expressions absolues ou de formulations ambigu\u00ebs, pas de pattern probl\u00e9matique dans la position des r\u00e9ponses, et les options sont de longueur comparable.\n- Qualit\u00e9 de l'explication (0.9) : L'explication de la bonne r\u00e9ponse est claire et p\u00e9dagogique (explique pourquoi la baisse des taux r\u00e9duit le rendement futur via le r\u00e9investissement des coupons). On pourrait toutefois am\u00e9liorer l'apprentissage en explicitant pourquoi les autres choix sont incorrects.\n- Clart\u00e9 et lisibilit\u00e9 (0.95) : Formulation claire en fran\u00e7ais. Une petite am\u00e9lioration stylistique possible pour l'option B (par exemple \u00ab risque de sensibilit\u00e9 aux taux d'int\u00e9r\u00eat (risque de prix) \u00bb) mais c'est mineur.\n\nConclusion : La question est approuvable telle quelle pour un examen de finance r\u00e9glementaire. Elle remplit les exigences critiques de qualit\u00e9 et d'ad\u00e9quation au programme.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2041,
+            "completion_tokens": 1779,
+            "total_tokens": 3820
+          }
+        },
+        "timestamp": "2026-01-08T06:06:42.625038"
+      }
+    },
+    {
+      "question_id": "q_0029",
+      "question": "Un analyste pr\u00e9pare des \u00e9tats financiers pr\u00e9visionnels couvrant plusieurs exercices pour \u00e9valuer une soci\u00e9t\u00e9. Quelle est la limite principale li\u00e9e \u00e0 l\u2019allongement de l\u2019horizon de pr\u00e9vision ?",
+      "options": {
+        "A": "L'incertitude vient de l'absence de donn\u00e9es historiques suffisantes au-del\u00e0 de quelques ann\u00e9es.",
+        "B": "Les estimations deviennent moins fiables \u00e0 mesure que l\u2019horizon de pr\u00e9vision s\u2019allonge.",
+        "C": "L'incertitude provient des changements r\u00e9glementaires impr\u00e9visibles affectant la rentabilit\u00e9 future.",
+        "D": "Les hypoth\u00e8ses de croissance cumul\u00e9es conduisent \u00e0 une sur\u00e9valuation syst\u00e9matique des flux projet\u00e9s."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Limites des \u00e9tats financiers pr\u00e9visionnels et incertitude des projections",
+      "difficulty_notes": "Exige de distinguer la limitation fondamentale des pr\u00e9visions (incertitude croissante) d\u2019autres limites comme les erreurs de mod\u00e9lisation ou les biais d\u2019analyste.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat peut estimer qu'un manque de donn\u00e9es pass\u00e9es rend les projections moins cr\u00e9dibles."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Met l'accent sur l'effet des hypoth\u00e8ses num\u00e9riques, une explication num\u00e9rique souvent retenue par les \u00e9tudiants."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les risques r\u00e9glementaires sont r\u00e9els, donc un candidat peut croire qu'ils constituent la limite principale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T06:02:50.964892",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Plus l'horizon de pr\u00e9vision s'allonge, plus l'incertitude sur les variables cl\u00e9s (ventes, marges, taux, comportement du march\u00e9) augmente, rendant les estimations moins fiables et sensibles aux petites variations d'hypoth\u00e8ses. Cela illustre la limite fondamentale des \u00e9tats financiers pr\u00e9visionnels : l'erreur et la dispersion des sc\u00e9narios s'accumulent avec le temps, r\u00e9duisant la confiance dans les projections lointaines. Pourquoi A est incorrecte: Le manque d'historique peut compliquer les estimations, mais la principale limite vient de l'accroissement inh\u00e9rent de l'incertitude avec le temps. Pourquoi D est incorrecte: Les hypoth\u00e8ses cumul\u00e9es peuvent biaiser les flux projet\u00e9s, mais le probl\u00e8me dominant est la d\u00e9t\u00e9rioration g\u00e9n\u00e9rale de la fiabilit\u00e9, pas une sur\u00e9valuation syst\u00e9matique obligatoire. Pourquoi C est incorrecte: Les changements r\u00e9glementaires cr\u00e9ent de l'incertitude, mais ils ne constituent qu'une des nombreuses sources d'erreur et ne sont pas la cause principale li\u00e9e \u00e0 l'allongement de l'horizon.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T06:03:06.440533",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral\nLa question est claire, en fran\u00e7ais correct, directement pertinente pour l'\u00e9valuation des limites des \u00e9tats financiers pr\u00e9visionnels et adapt\u00e9e \u00e0 la pr\u00e9paration d'examens de finance r\u00e9glementaire. La bonne r\u00e9ponse (B) est factuelle et la justification fournie est p\u00e9dagogique : elle explique correctement que l'incertitude augmente avec l'horizon et pourquoi cela r\u00e9duit la fiabilit\u00e9 des projections lointaines.\nPoints forts\n- Contenu pertinent et professionnel pour le domaine (projection financi\u00e8re, gestion du risque li\u00e9 \u00e0 l'horizon). \n- Formulation et vocabulaire appropri\u00e9s en fran\u00e7ais.\n- Distracteurs plausibles et cr\u00e9dibles : A, C et D sont tous des sources d'erreur potentielles dans un autre contexte, ce qui rend l'\u00e9limination logique possible mais exigeant un raisonnement (bonne qualit\u00e9 p\u00e9dagogique).\n- Absence de chiffres ou \u00e9l\u00e9ments num\u00e9riques ambigus (crit\u00e8re num\u00e9rique respect\u00e9 par d\u00e9faut).\n- Explication p\u00e9dagogique qui justifie la bonne r\u00e9ponse et explique sommairement pourquoi les autres options sont moins pertinentes.\nAspects \u00e0 am\u00e9liorer / observations mineures\n- Niveau de difficult\u00e9 : il s'agit d'une question de compr\u00e9hension/raisonnement simple (niveau interm\u00e9diaire). Pour un examen de niveau \u00e9lev\u00e9, la question est appropri\u00e9e mais peu exigeante en termes d'analyse multi-\u00e9tapes. \n- Option D est formul\u00e9e de fa\u00e7on trop cat\u00e9gorique (\u00ab sur\u00e9valuation syst\u00e9matique \u00bb) : elle pourrait induire une r\u00e9ponse n\u00e9gative imm\u00e9diate parce que le mot \u00ab syst\u00e9matique \u00bb est fort. Cela r\u00e9duit l\u00e9g\u00e8rement la qualit\u00e9 du distracteur (mais il demeure plausible comme erreur courante). \n- Option A contient l'expression \u00ab au-del\u00e0 de quelques ann\u00e9es \u00bb qui est vague ; la critique donn\u00e9e dans l'explication (A est secondaire) est correcte, mais la formulation pourrait \u00eatre affin\u00e9e pour \u00e9viter l'ambigu\u00eft\u00e9 temporelle.\n- L'explication est bonne mais pourrait gagner \u00e0 illustrer bri\u00e8vement (ex. mentionner la dispersion croissante des sc\u00e9narios ou l'augmentation de la sensibilit\u00e9 aux petites variations d'hypoth\u00e8ses) pour renforcer la compr\u00e9hension.\nConclusion\nLa question remplit les crit\u00e8res de qualit\u00e9 et peut \u00eatre approuv\u00e9e pour usage en pr\u00e9paration d'examens. Elle est claire, r\u00e9aliste et p\u00e9dagogique. Quelques retouches mineures rendraient les distracteurs encore meilleurs et augmenteraient l\u00e9g\u00e8rement la difficult\u00e9 cognitive si souhait\u00e9.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 1.0,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2286,
+            "completion_tokens": 2133,
+            "total_tokens": 4419
+          }
+        },
+        "timestamp": "2026-01-08T06:07:04.097017"
+      }
+    }
+  ],
+  "total": 16,
+  "export_timestamp": "2026-01-08T06:10:12.544628"
+}

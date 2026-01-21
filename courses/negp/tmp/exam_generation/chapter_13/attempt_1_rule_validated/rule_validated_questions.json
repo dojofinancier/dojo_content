@@ -1,0 +1,165 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre Miller, 70 ans, et Ruth, 65 ans, planifient leur retraite avec des actifs diversifi\u00e9s incluant des r\u00e9gimes d'\u00c9tat, des portefeuilles de placements et deux propri\u00e9t\u00e9s. Ils souhaitent maximiser leur revenu tout en laissant une succession importante. Avec une esp\u00e9rance de vie potentielle de 30 \u00e0 35 ans \u00e0 la retraite, quel risque principal devrait \u00eatre au c\u0153ur de leur strat\u00e9gie de planification?",
+      "options": {
+        "A": "Le risque d'inflation \u00e9rodant le pouvoir d'achat sur le long terme",
+        "B": "Le risque de succession inad\u00e9quate compromettant l'h\u00e9ritage familial",
+        "C": "Le risque de long\u00e9vit\u00e9, soit le risque de survivre \u00e0 ses actifs de retraite",
+        "D": "Le risque de march\u00e9 li\u00e9 \u00e0 la volatilit\u00e9 des portefeuilles de placements"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Avec une esp\u00e9rance de vie combin\u00e9e pouvant s'\u00e9tendre sur 30 \u00e0 35 ans, le risque de long\u00e9vit\u00e9 constitue la menace principale pour Pierre et Ruth. Ce risque signifie qu'ils pourraient \u00e9puiser leurs actifs avant leur d\u00e9c\u00e8s, compromettant \u00e0 la fois leur s\u00e9curit\u00e9 financi\u00e8re et leur objectif successoral. Une retraite de cette dur\u00e9e n\u00e9cessite une strat\u00e9gie robuste int\u00e9grant des sources de revenus viagers garantis et une gestion prudente du taux de retrait pour \u00e9viter l'\u00e9puisement pr\u00e9matur\u00e9 du capital.",
+      "concept_tested": "Risque de long\u00e9vit\u00e9 en planification de retraite",
+      "difficulty_notes": "Requiert de comprendre que la dur\u00e9e prolong\u00e9e de la retraite moderne cr\u00e9e un risque distinct des autres risques financiers.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait se concentrer sur les actifs mentionn\u00e9s (portefeuilles de placements) et penser que leur volatilit\u00e9 est le risque principal, sans consid\u00e9rer l'horizon temporel exceptionnel de 30-35 ans"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait privil\u00e9gier l'objectif de succession mentionn\u00e9 dans la question, mais cet objectif est secondaire face au besoin primordial d'assurer un revenu viager suffisant"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "L'inflation est effectivement un risque important sur 30-35 ans, mais elle repr\u00e9sente un facteur aggravant du risque de long\u00e9vit\u00e9 plut\u00f4t que le risque principal \u00e0 g\u00e9rer dans ce contexte"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:27:54.892231",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:27:57.191340",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les affirmations suivantes concernant la planification de la retraite au Canada, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les r\u00e9gimes de pension agr\u00e9\u00e9s collectifs (RPAC) sont accessibles \u00e0 tous les travailleurs canadiens",
+        "B": "La majorit\u00e9 des Canadiens \u00e0 l'aube de la retraite b\u00e9n\u00e9ficient d'un r\u00e9gime de retraite d'employeur",
+        "C": "Le taux de cotisation au R\u00e9gime de pensions du Canada couvre les besoins de retraite de base",
+        "D": "La plupart des travailleurs canadiens maximisent annuellement leurs droits de cotisation REER"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Cette affirmation est incorrecte car elle contredit la r\u00e9alit\u00e9 statistique: environ la moiti\u00e9 des Canadiens approchant la retraite n'ont pas acc\u00e8s \u00e0 un r\u00e9gime de retraite d'employeur. Cette situation r\u00e9v\u00e8le une lacune importante dans la pr\u00e9paration \u00e0 la retraite au Canada. De plus, seulement un tiers des contribuables cotisent \u00e0 un REER chaque ann\u00e9e, ce qui aggrave le d\u00e9ficit d'\u00e9pargne-retraite pour une proportion significative de la population.",
+      "concept_tested": "\u00c9tat de pr\u00e9paration \u00e0 la retraite des Canadiens",
+      "difficulty_notes": "Question pi\u00e8ge testant la connaissance des statistiques r\u00e9elles sur la pr\u00e9paration \u00e0 la retraite versus les perceptions communes.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre l'intention l\u00e9gislative des RPAC (\u00e9largir l'acc\u00e8s aux r\u00e9gimes de retraite) avec leur disponibilit\u00e9 r\u00e9elle, qui reste limit\u00e9e selon les provinces et les employeurs participants"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire que le RPC, \u00e9tant un r\u00e9gime public obligatoire, suffit pour la retraite, alors qu'il ne remplace qu'environ 25% du revenu moyen et n\u00e9cessite une \u00e9pargne compl\u00e9mentaire"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait surestimer l'utilisation des REER en raison de leur omnipr\u00e9sence dans le discours financier, ignorant que seulement un tiers des contribuables y cotisent effectivement chaque ann\u00e9e"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:27:54.265454",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:27:57.191340",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Quelle distinction caract\u00e9rise le mieux l'\u00e9volution de l'approche en planification de retraite pour les conseillers en gestion de patrimoine?",
+      "options": {
+        "A": "Le passage d'un accompagnement uniquement vers la retraite \u00e0 une planification englobant les services aux retrait\u00e9s actuels avec une approche personnalis\u00e9e ax\u00e9e sur les \u00e9tapes de vie",
+        "B": "L'\u00e9volution d'une planification standardis\u00e9e vers une approche segment\u00e9e selon l'\u00e2ge avec services diff\u00e9renci\u00e9s pour pr\u00e9-retrait\u00e9s et retrait\u00e9s",
+        "C": "Le passage d'une approche bas\u00e9e sur l'accumulation d'actifs \u00e0 une strat\u00e9gie centr\u00e9e sur la d\u00e9cumulation optimale avec gestion fiscale int\u00e9gr\u00e9e",
+        "D": "La transition d'un mod\u00e8le transactionnel vers un mod\u00e8le relationnel continu incluant la gestion des revenus de retraite et l'optimisation fiscale"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. L'\u00e9volution majeure en planification de retraite repr\u00e9sente un \u00e9largissement significatif du r\u00f4le du conseiller : historiquement concentr\u00e9s sur l'accumulation d'actifs en vue de la retraite, les conseillers accompagnent maintenant aussi les clients d\u00e9j\u00e0 retrait\u00e9s. Cette approche moderne reconna\u00eet que la retraite n'est plus un objectif final simple (loisirs et voyages), mais une p\u00e9riode de vie complexe n\u00e9cessitant une personnalisation selon les transitions individuelles, les dynamiques familiales et les pr\u00e9occupations de sant\u00e9 \u00e9volutives.",
+      "concept_tested": "\u00c9volution de l'approche de planification de retraite",
+      "difficulty_notes": "Exige de comprendre que la planification de retraite d\u00e9passe les aspects purement financiers pour inclure les dimensions \u00e9motionnelles et les \u00e9tapes de vie.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette \u00e9volution repr\u00e9sente effectivement un changement important en planification de retraite, mais elle concerne davantage les strat\u00e9gies techniques de gestion d'actifs plut\u00f4t que l'\u00e9volution globale de l'approche client qui int\u00e8gre maintenant tous les aspects de vie du retrait\u00e9"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ce changement vers un mod\u00e8le relationnel est r\u00e9el et important, mais cette option se concentre principalement sur les aspects financiers (revenus et fiscalit\u00e9) sans capturer l'ampleur compl\u00e8te de l'approche personnalis\u00e9e moderne qui englobe les \u00e9tapes de vie et dimensions non-financi\u00e8res"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "La segmentation par \u00e2ge repr\u00e9sente une am\u00e9lioration de service, mais cette approche reste trop simpliste compar\u00e9e \u00e0 la planification moderne qui personnalise selon les transitions de vie individuelles plut\u00f4t que selon des cat\u00e9gories d'\u00e2ge pr\u00e9d\u00e9finies"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:27:57.117282",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:27:57.191340",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 3,
+  "timestamp": "2026-01-09T12:27:57.191340"
+}

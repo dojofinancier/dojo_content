@@ -1,0 +1,308 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de portefeuille utilise un système qui analyse des données historiques de marché pour identifier des tendances et faire des prédictions sur les mouvements futurs des prix. Le système s'améliore automatiquement à mesure qu'il traite de nouvelles données sans nécessiter de reprogrammation. Quel type de technologie ce système utilise-t-il?",
+      "options": {
+        "A": "Un système expert basé sur des règles prédéfinies, qui applique une logique conditionnelle programmée par des experts pour analyser les données de marché et générer des recommandations d'investissement automatisées.",
+        "B": "L'apprentissage automatique, un sous-domaine de l'intelligence artificielle qui permet aux algorithmes d'apprendre et de s'améliorer avec l'expérience en s'appuyant sur des données sans programmation explicite.",
+        "C": "L'intelligence artificielle générale, qui reproduit la capacité cognitive humaine complète pour comprendre et résoudre n'importe quel problème financier de manière autonome sans intervention humaine ni données d'entraînement.",
+        "D": "L'exploration de données (data mining), une technique d'analyse statistique qui examine de grands volumes de données historiques pour découvrir des patterns cachés et des corrélations utiles à la prise de décision."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'apprentissage automatique (machine learning) se caractérise précisément par sa capacité à apprendre automatiquement à partir de données et à améliorer ses performances au fil du temps sans nécessiter de reprogrammation explicite. Le système décrit présente ces deux caractéristiques clés : il analyse des données historiques pour faire des prédictions et s'améliore automatiquement avec de nouvelles données. C'est un sous-domaine de l'intelligence artificielle qui distingue cette approche des systèmes traditionnels nécessitant une programmation manuelle des règles.",
+      "concept_tested": "Définition et caractéristiques de l'apprentissage automatique (machine learning)",
+      "difficulty_notes": "Distinguer l'apprentissage automatique de l'IA générale et de la programmation traditionnelle requiert une compréhension précise des définitions.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le data mining analyse aussi des données historiques pour identifier des tendances, mais il ne s'améliore pas automatiquement avec de nouvelles données sans reprogrammation, contrairement à l'apprentissage automatique."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Les systèmes experts peuvent analyser des données et faire des prédictions, mais ils nécessitent une programmation explicite des règles et ne s'améliorent pas automatiquement avec l'expérience."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "L'IA est mentionnée dans la bonne réponse, mais l'IA générale n'existe pas encore et le système décrit utilise spécifiquement l'apprentissage automatique, un sous-domaine plus restreint de l'IA."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:36:11.285004",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:36:28.326715",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et appropriée pour un examen de finance réglementaire canadienne. Elle évalue la compréhension des technologies d'IA et d'apprentissage automatique, un sujet relevant dans le contexte réglementaire moderne (ACVM, AMF, normes de gouvernance). La question est bien formulée en français avec une terminologie correcte et professionnelle.\n\n**Alignement du contenu (0.85):** La question aborde les technologies d'IA/ML, pertinentes aux examens de finance réglementaire canadienne. Cependant, sans accès au chapitre source exact, on suppose que ce contenu est couvert dans les sections sur la technologie et la gestion de portefeuille.\n\n**Calibration de la difficulté (0.80):** La question nécessite une analyse comparative des technologies et une application du raisonnement pour distinguer le machine learning des alternatives. Elle ne peut pas être résolue en 60-90 secondes par un candidat non préparé, mais est résolvable pour ceux qui comprennent les concepts clés. La formulation du scénario est claire et directe.\n\n**Compétences cognitives (0.82):** La question teste l'application et la discrimination entre concepts similaires (systèmes experts vs ML vs IA générale vs data mining). Elle force une logique d'élimination raisonnée. Les candidats doivent identifier les caractéristiques clés du ML (apprentissage automatique sans reprogrammation) plutôt que de reconnaître simplement un mot-clé.\n\n**Qualité des distracteurs (0.78):** Les distracteurs sont généralement de bonne qualité. L'option A (systèmes experts) est factuellement correcte mais s'applique à un mauvais scénario - c'est une confusion courante et pertinente. L'option C (IA générale) inclut des affirmations excessives (\"capacité cognitive humaine complète\") ce qui le rend moins raffiné comme distracteur. L'option D (data mining) est correcte mais incomplète - le data mining est une technique d'analyse, pas d'apprentissage automatique. Ces distracteurs reflètent des confusions réalistes mais l'option C pourrait être plus subtile.\n\n**Précision numérique (1.0):** Cette question conceptuelle n'implique pas de calculs numériques. Aucune ambiguïté numérique n'est présente. Score maximal approprié.\n\n**Réalisme du scénario (0.85):** Le scénario d'un gestionnaire de portefeuille utilisant des systèmes d'analyse prédictive est réaliste et directement pertinent à la finance canadienne. Les détails sur l'amélioration automatique et l'absence de reprogrammation sont des caractéristiques authentiques du ML en finance. Bien que ce ne soit pas un scénario client complexe, le format conceptuel est professionnel et approprié.\n\n**Détection des anti-modèles (0.82):** Les options varient légèrement en longueur, la réponse B étant plus concise que A et C. Cependant, la longueur de B correspond à sa nature - elle fournit une explication directe sans surcharge. Les options ne diffèrent pas seulement par la formulation; elles proposent des concepts distincts. Aucun mot absolu inapproprié. Pattern acceptable.\n\n**Qualité de l'explication (0.88):** L'explication justifie correctement pourquoi B est correcte en identifiant les deux caractéristiques clés du ML mentionnées dans le scénario: (1) apprentissage à partir de données et (2) amélioration sans reprogrammation. L'explication contraste également avec l'approche des systèmes traditionnels. La réponse aurait pu bénéficier d'une explication brève de pourquoi A (systèmes experts) est incorrect - c'est une confusion courante en finance. L'absence de cette clarification réduit légèrement le score.\n\n**Clarté et lisibilité (0.90):** La question est formulée clairement avec une introduction contextuelle appropriée. Le français est correct et professionnel. Les options sont lisibles et bien structurées. Aucune référence au texte source n'est présente. La terminologie est appropriée aux examens canadiens.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.82,
+          "distractor_quality": 0.78,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.82,
+          "explanation_quality": 0.88,
+          "clarity": 0.9,
+          "overall": 0.84,
+          "_token_usage": {
+            "input_tokens": 2927,
+            "output_tokens": 1737
+          }
+        },
+        "timestamp": "2026-01-09T12:36:46.832266",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en placement utilise une plateforme qui génère automatiquement des recommandations de portefeuille basées sur le profil de risque du client, sans intervention humaine directe dans le processus de sélection des titres. Quel type de service cette plateforme représente-t-elle?",
+      "options": {
+        "A": "Un service de gestion discrétionnaire",
+        "B": "Un système de négociation automatisée",
+        "C": "Un service de robot-conseiller",
+        "D": "Un service de courtage en ligne"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les robots-conseillers sont des plateformes technologiques qui utilisent des algorithmes pour automatiser le processus de conseil en placement et la gestion de portefeuille. Contrairement à la gestion discrétionnaire traditionnelle où un gestionnaire humain prend les décisions, les robots-conseillers génèrent automatiquement des recommandations personnalisées basées sur le profil de risque et les objectifs du client, sans intervention humaine directe dans la sélection des titres. Cette automatisation distingue les robots-conseillers des autres services financiers numériques.",
+      "concept_tested": "Services de robots-conseillers et technologie financière (fintech)",
+      "difficulty_notes": "Le candidat doit distinguer les robots-conseillers des autres formes de technologie financière comme l'intelligence artificielle générale ou les outils d'analyse de données.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'automatisation algorithmique avec la gestion discrétionnaire, car les deux impliquent des décisions de placement prises sans consultation préalable du client pour chaque transaction, mais la gestion discrétionnaire requiert une intervention humaine directe."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait associer la plateforme numérique à un simple courtage en ligne, ne reconnaissant que l'aspect technologique sans identifier la composante d'automatisation des recommandations par algorithmes qui caractérise les robots-conseillers."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'automatisation des recommandations de portefeuille avec les systèmes de négociation automatisée (algorithmic trading), qui exécutent automatiquement des ordres boursiers selon des paramètres prédéfinis, mais ne fournissent pas de recommandations basées sur le profil client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:37:15.104569",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:37:15.589743",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question évalue efficacement la compréhension des services de robot-conseiller, un concept clé dans la réglementation financière canadienne moderne. La question est bien structurée et pertinente pour les examens de conformité.\n\n**Points forts:**\n- Alignement excellent avec le contenu: La question traite directement de la classification des services de placement et utilise la terminologie appropriée des robots-conseillers.\n- Français correct et professionnel: La formulation est claire et utilise un registre approprié pour un examen de finance réglementaire.\n- Distracteurs de qualité raisonnable: Les options A (gestion discrétionnaire), B (négociation automatisée) et D (courtage en ligne) représentent des services connexes mais distincts. Ce sont des erreurs plausibles que les candidats pourraient faire s'ils ne comprennent pas bien les nuances.\n- Scénario réaliste: La description du fonctionnement automatisé sans intervention humaine directe reflète fidèlement la réalité des robots-conseillers.\n- Explication claire: L'explication distingue correctement les robots-conseillers de la gestion discrétionnaire traditionnelle et explique le mécanisme d'automatisation.\n- Pas de références à un texte source: La question respecte les directives en n'incluant aucune référence à un texte ou matériel source.\n\n**Domaines de légère amélioration:**\n- Difficulté de calibration (0.75): La question est relativement directe - un candidat qui comprend la définition de base des robots-conseillers peut identifier rapidement la bonne réponse. La question teste principalement la reconnaissance de concepts plutôt qu'une analyse complexe ou une application nuancée. Pour un examen, c'est acceptable, mais la question pourrait être légèrement plus exigeante cognitamment.\n- Compétences cognitives (0.7): La question teste surtout la compréhension/reconnaissance de définitions plutôt que l'application, l'analyse ou l'évaluation. Elle ne nécessite pas de raisonnement en plusieurs étapes complexes.\n- Qualité des distracteurs (0.8): Bien que les distracteurs soient plausibles, ils pourraient être améliorés. Par exemple, l'option A (gestion discrétionnaire) est une distinction très importante et bien comprise; les candidats ayant étudié pourraient éliminer cette option facilement. L'option D (courtage en ligne) est moins directement liée. Les distracteurs pourraient mieux exploiter les erreurs conceptuelles courantes.\n\n**Précision numérique:** N/A - Pas applicable, il s'agit d'une question conceptuelle sans calculs.\n\n**Anti-modèles:** Aucun détecté. Les options ont des longueurs similaires et cohérentes, la bonne réponse n'est pas indûment longue, et il n'y a pas de répétition de patterns ou d'utilisation inappropriée de mots absolus.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.83,
+          "_token_usage": {
+            "input_tokens": 2733,
+            "output_tokens": 1412
+          }
+        },
+        "timestamp": "2026-01-09T12:37:30.100927",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Sophie, une investisseuse de 45 ans, souhaite investir dans un FNB qui sélectionne ses titres en fonction de facteurs comme la volatilité, le momentum et la valeur plutôt que simplement répliquer un indice pondéré par la capitalisation boursière. Quel type de FNB correspond à cette approche?",
+      "options": {
+        "A": "Un FNB à gestion active",
+        "B": "Un FNB à bêta intelligent",
+        "C": "Un FNB pondéré équitablement",
+        "D": "Un FNB indiciel traditionnel"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les FNB à bêta intelligent (smart beta) utilisent des règles systématiques basées sur des facteurs boursiers spécifiques comme la volatilité, le momentum, la valeur ou la qualité pour sélectionner et pondérer les titres. Contrairement aux FNB indiciels traditionnels qui répliquent passivement un indice pondéré par la capitalisation boursière, les FNB à bêta intelligent cherchent à capturer des primes de risque spécifiques tout en maintenant une approche règles-based. Cette stratégie factorielle systématique se situe entre la gestion indicielle passive et la gestion active discrétionnaire.",
+      "concept_tested": "FNB à bêta intelligent et facteurs boursiers",
+      "difficulty_notes": "La difficulté réside dans la distinction entre les FNB indiciels traditionnels, les FNB gérés activement et les FNB à bêta intelligent qui représentent une approche hybride.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait confondre les deux types de FNB, sachant que les FNB indiciels sont les plus courants et qu'ils suivent également des indices boursiers, sans distinguer la méthode de pondération utilisée"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait penser qu'utiliser des facteurs pour sélectionner des titres équivaut à une gestion active, car il y a une sélection qui va au-delà de la simple réplication d'indice, sans reconnaître que le bêta intelligent suit des règles systématiques"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait associer l'utilisation de facteurs alternatifs à une pondération équitable des titres, pensant qu'éviter la capitalisation boursière signifie donner un poids égal à chaque titre"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:37:15.081617",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:37:15.594774",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et répond aux normes d'examen de finance réglementaire canadienne. Elle teste efficacement la compréhension des FNB à bêta intelligent (smart beta) par rapport aux autres stratégies de gestion de portefeuille. La question utilise un scénario client réaliste avec un profil (Sophie, 45 ans) et une situation d'investissement concrète. La formulation est claire et professionnelle. L'explication de la bonne réponse est complète et pédagogique, expliquant clairement la distinction entre le bêta intelligent, la gestion active discrétionnaire et l'indexation passive. Les distracteurs sont pertinents et basés sur des concepts connexes réalistes qui pourraient tromper les candidats mal préparés. La question requiert une compréhension nuancée des stratégies d'investissement et ne peut être résolue par simple reconnaissance de mots-clés.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2782,
+            "output_tokens": 623
+          }
+        },
+        "timestamp": "2026-01-09T12:37:22.989985",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en placement explique à son client les caractéristiques des FNB à bêta intelligent par rapport aux FNB indiciels traditionnels. Quelle affirmation décrit le mieux la distinction entre ces deux types de produits?",
+      "options": {
+        "A": "Les FNB à bêta intelligent offrent une gestion active discrétionnaire où le gestionnaire sélectionne les titres selon son jugement, alors que les FNB indiciels traditionnels suivent une approche passive sans intervention humaine dans la sélection.",
+        "B": "Les FNB à bêta intelligent détiennent exclusivement des produits dérivés pour répliquer la performance d'un indice, tandis que les FNB indiciels traditionnels investissent directement dans les titres sous-jacents de l'indice de référence.",
+        "C": "Les FNB à bêta intelligent génèrent automatiquement des rendements supérieurs grâce à leur rééquilibrage fréquent, contrairement aux FNB indiciels traditionnels qui maintiennent une allocation statique sans ajustements périodiques.",
+        "D": "Les FNB à bêta intelligent utilisent des facteurs boursiers spécifiques pour sélectionner et pondérer les titres, contrairement aux FNB indiciels traditionnels qui répliquent passivement un indice pondéré selon la capitalisation boursière."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les FNB à bêta intelligent (smart beta) utilisent des approches systématiques basées sur des facteurs boursiers spécifiques comme la valeur, le momentum, la qualité ou la faible volatilité pour sélectionner et pondérer les titres. En revanche, les FNB indiciels traditionnels répliquent passivement un indice de référence en respectant sa pondération par capitalisation boursière, sans critères de sélection additionnels. Cette distinction fondamentale positionne les FNB à bêta intelligent entre la gestion passive pure et la gestion active discrétionnaire.",
+      "concept_tested": "Distinction entre FNB à bêta intelligent et FNB indiciels traditionnels",
+      "difficulty_notes": "La difficulté réside dans la compréhension nuancée entre deux approches de gestion passive qui diffèrent par leur méthodologie de construction de portefeuille, et non par leur objectif de suivre un indice.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les FNB à bêta intelligent avec les FNB activement gérés, car les deux s'écartent de la simple réplication indicielle, sans comprendre que le bêta intelligent reste une approche systématique basée sur des règles."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer l'innovation des FNB à bêta intelligent à l'utilisation de produits dérivés, confondant la stratégie de construction du portefeuille avec les méthodes de réplication synthétique utilisées par certains FNB."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le rééquilibrage systématique des FNB à bêta intelligent garantit une surperformance, sans comprendre que ces produits visent à capturer des primes de risque spécifiques sans promesse de rendements supérieurs garantis."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:37:55.915852",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:37:55.960779",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et répond bien aux normes d'examen de finance réglementaire canadienne. Elle traite d'un concept fondamental (FNB à bêta intelligent vs FNB indiciels) qui est central aux examens de titre boursier canadiens (CSC, PFS, etc.). La formulation est professionnelle et en français correct, sans aucune référence au texte source détectée.\n\nPoints forts:\n1. CONTENU: La question cible précisément la distinction conceptuelle entre le bêta intelligent et la réplication indiciell traditionnelle, concepts essentiels en gestion de placements.\n2. DIFFICULTÉ: Bien calibrée pour un examen de niveau titre. Elle nécessite une compréhension nuancée des approches d'investissement (passive vs smart beta vs active) plutôt qu'une simple mémorisation. Le temps de résolution estimé (75-90 secondes) est approprié.\n3. COMPÉTENCES COGNITIVES: La question force l'analyse et la discrimination entre des approches similaires mais distinctes. Elle demande une application de la connaissance conceptuelle.\n4. DISTRACTEURS: Tous les distracteurs sont plausibles et basés sur des erreurs courantes:\n   - Option A: confond gestion active discrétionnaire avec bêta intelligent (erreur commune)\n   - Option B: affirme un modèle de réplication par dérivés (incorrect pour les FNB smart beta)\n   - Option C: promet des rendements supérieurs automatiques et confond rééquilibrage avec approche factorielle\n5. SCÉNARIO: Le contexte (conseiller expliquant à un client) est professionnel et réaliste.\n6. EXPLICATION: L'explication fournie est pédagogique, claire et positionne correctement le smart beta entre l'approche passive et active.\n\nPoints mineurs à noter:\n- L'option D est légèrement plus longue que les autres (mais cette différence est justifiée par la spécificité du concept et ne crée pas de biais de sélection)\n- Aucune ambiguïté détectée dans la formulation\n- Pas de référence au texte source\n- Français correct et professionnel tout au long",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.88,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.92,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.93,
+          "clarity": 0.96,
+          "overall": 0.9,
+          "_token_usage": {
+            "input_tokens": 2962,
+            "output_tokens": 961
+          }
+        },
+        "timestamp": "2026-01-09T12:38:06.561495",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total": 4,
+  "attempt": 3,
+  "timestamp": "2026-01-09T12:38:06.605779",
+  "api": "claude"
+}

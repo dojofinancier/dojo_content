@@ -1,0 +1,1518 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Andr\u00e9, 30 ans, a 20 000 $ de REER, 15 000 $ de dettes de carte de cr\u00e9dit et ses parents lui offrent une mise de fonds importante. Quelle serait la mesure imm\u00e9diate la plus efficace pour am\u00e9liorer son admissibilit\u00e9 \u00e0 un pr\u00eat hypoth\u00e9caire?",
+      "options": {
+        "A": "Retirer 20 000 $ du REER pour rembourser la carte et r\u00e9duire les paiements mensuels, am\u00e9liorant ainsi sa capacit\u00e9 d\u2019emprunt \u00e0 court terme.",
+        "B": "Accepter la mise de fonds parentale comme seule solution car augmenterait la mise et r\u00e9duirait le ratio pr\u00eat\u2011valeur, am\u00e9liorant l\u2019admissibilit\u00e9.",
+        "C": "Rembourser ou r\u00e9duire significativement ses dettes de carte de cr\u00e9dit pour abaisser ses obligations mensuelles et am\u00e9liorer sa cote de cr\u00e9dit.",
+        "D": "Consolider la dette de carte en pr\u00eat personnel \u00e0 taux plus bas pour r\u00e9duire les paiements mensuels et am\u00e9liorer le ratio d\u2019endettement aux yeux du pr\u00eateur."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Impact de la dette \u00e0 la consommation sur la capacit\u00e9 d'emprunt (coefficients d'amortissement brut/total de la dette, capacit\u00e9 et cote de cr\u00e9dit).",
+      "difficulty_notes": "N\u00e9cessite hi\u00e9rarchiser entre options (utiliser REER via un HBP, accepter une aide parentale, ou rembourser la dette); l'impact sur les ratios d'endettement et la cote de cr\u00e9dit peut \u00eatre sous-estim\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat peut penser qu'utiliser des actifs liquides pour \u00e9liminer la dette r\u00e9duit imm\u00e9diatement le DTI et aide l'admissibilit\u00e9, sans tenir compte des imp\u00f4ts et pertes d'actif."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Il est plausible de croire qu\u2019un apport plus \u00e9lev\u00e9 compense la dette \u00e9lev\u00e9e, confondant l\u2019effet du LTV avec l\u2019impact des obligations mensuelles sur la capacit\u00e9 d\u2019emprunt."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La consolidation peut effectivement abaisser les paiements, donc sembler am\u00e9liorer le DTI, mais oublie que les pr\u00eateurs examinent la nature de la dette et l'historique de cr\u00e9dit."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:03:00.093531",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Rembourser ou r\u00e9duire significativement les dettes de carte de cr\u00e9dit abaisse imm\u00e9diatement les paiements mensuels et le ratio d'endettement, tout en contribuant \u00e0 am\u00e9liorer la cote de cr\u00e9dit, ce qui augmente l'admissibilit\u00e9 au pr\u00eat hypoth\u00e9caire. C'est la mesure la plus efficace \u00e0 court terme parce qu'elle agit directement sur les coefficients que les pr\u00eateurs utilisent (service de la dette/ratios brut et total). Pourquoi A est incorrecte: Retirer des REER entra\u00eene imp\u00f4ts et possibles p\u00e9nalit\u00e9s et r\u00e9duit l'\u00e9pargne\u2011retraite sans garantie d'une am\u00e9lioration nette apr\u00e8s imp\u00f4t. Pourquoi B est incorrecte: Une mise de fonds parentale r\u00e9duit le ratio pr\u00eat\u2011valeur mais ne diminue pas les obligations mensuelles li\u00e9es \u00e0 la dette de consommation, donc n'am\u00e9liore pas suffisamment le ratio d'endettement. Pourquoi D est incorrecte: La consolidation peut r\u00e9duire les paiements si le taux est plus bas, mais d\u00e9pend des conditions et n'est pas automatiquement plus efficace que le remboursement direct des cartes pour am\u00e9liorer la capacit\u00e9 d'emprunt.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.904859",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Question pertinente et bien formul\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Le sc\u00e9nario est r\u00e9aliste (profil client simple mais cr\u00e9dible) et la probl\u00e9matique \u2014 quelle mesure imm\u00e9diate am\u00e9liore le plus l\u2019admissibilit\u00e9 hypoth\u00e9caire \u2014 oblige le candidat \u00e0 r\u00e9fl\u00e9chir aux effets sur les obligations mensuelles, le ratio d\u2019endettement et la cote de cr\u00e9dit. La bonne r\u00e9ponse (C) est logique et p\u00e9dagogiquement utile. D\u00e9tails par crit\u00e8re :\n\n1) content_alignment (0.90) : La question porte directement sur l\u2019admissibilit\u00e9 au pr\u00eat et les ratios d\u2019endettement, qui sont des notions centrales pour un examen hypoth\u00e9caire/financier. La terminologie utilis\u00e9e est appropri\u00e9e et en fran\u00e7ais correct.\n\n2) difficulty_calibration (0.90) : Niveau adapt\u00e9 \u00e0 un examen professionnel : il exige raisonnement et hi\u00e9rarchisation des priorit\u00e9s (impact imm\u00e9diat vs effets secondaires). Temps de r\u00e9solution r\u00e9aliste (~60\u201390 s).\n\n3) cognitive_skill (0.90) : Teste application/\u00e9valuation \u2014 le candidat doit analyser l\u2019impact des diff\u00e9rentes options sur les paiements mensuels, la dette et la cote de cr\u00e9dit. La logique d\u2019\u00e9limination s\u2019applique bien.\n\n4) distractor_quality (0.80) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (penser qu\u2019une mise de fonds r\u00e9sout tout, supposer qu\u2019une consolidation est toujours meilleure, envisager retirer des REER sans prendre en compte cons\u00e9quences). Toutefois, un point d\u2019ambigu\u00eft\u00e9 r\u00e9el : au Canada le R\u00e9gime d\u2019acc\u00e8s \u00e0 la propri\u00e9t\u00e9 (RAP/HBP) permet le retrait sans imp\u00f4t si les conditions sont respect\u00e9es \u2014 cette r\u00e9alit\u00e9 att\u00e9nue la fausse \u00e9vidence d\u2019A et devrait \u00eatre prise en compte dans l\u2019\u00e9nonc\u00e9 ou l\u2019explication.\n\n5) numerical_accuracy (0.90) : Les montants fournis (20 000 $ REER, 15 000 $ dettes carte) sont suffisaires pour \u00e9valuer qualitativement la situation; il n\u2019y a pas d\u2019ambigu\u00eft\u00e9 num\u00e9rique bloquante. Le fait qu\u2019aucun calcul d\u00e9taill\u00e9 ne soit requis est coh\u00e9rent avec l\u2019objectif de la question.\n\n6) scenario_realism (0.95) : Profil tr\u00e8s r\u00e9aliste et typique d\u2019un jeune acheteur. L\u2019information fournie est r\u00e9aliste et volontairement limit\u00e9e (comme dans la pratique), ce qui est appropri\u00e9 pour tester jugement professionnel.\n\n7) anti_pattern_detection (0.95) : Pas d\u2019anti\u2011mod\u00e8les majeurs : options de longueur comparable, pas d\u2019absolus trompeurs, formulation claire. Le bon choix n\u2019est pas identifiable par un indice de forme.\n\n8) explanation_quality (0.80) : L\u2019explication fournie justifie correctement pourquoi C est la meilleure mesure imm\u00e9diate et donne raisons pour lesquelles A, B et D sont moins bonnes. Toutefois, elle n\u00e9glige de mentionner le RAP/HBP (Home Buyers' Plan) qui, dans le contexte canadien, peut rendre A plus viable si les conditions sont r\u00e9unies \u2014 omission qui r\u00e9duit la qualit\u00e9 p\u00e9dagogique et pourrait induire en erreur. L\u2019explication de D pourrait aussi d\u00e9velopper la condition \u00ab d\u00e9pend des conditions \u00bb (dur\u00e9e, taux, co\u00fbt total).\n\n9) clarity (0.95) : Formulation claire et professionnelle en fran\u00e7ais. Aucun terme techniquement incorrect. Remarque mineure : le JSON d\u2019origine contenait des s\u00e9quences d\u2019\u00e9chappement Unicode mais cela n\u2019affecte pas la compr\u00e9hension de la question elle\u2011m\u00eame.\n\nConclusion : la question est approuv\u00e9e. Elle remplit les exigences p\u00e9dagogiques et d\u2019examen, mais gagnerait \u00e0 lever l\u2019ambigu\u00eft\u00e9 li\u00e9e au retrait des REER (RAP/HBP) et \u00e0 pr\u00e9ciser quelques nuances dans les distracteurs/explication.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.8,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2387,
+            "completion_tokens": 2672,
+            "total_tokens": 5059
+          }
+        },
+        "timestamp": "2026-01-07T14:21:19.564531"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un client ach\u00e8te une maison \u00e0 500 000 $ et verse une mise de fonds de 50 000 $. Quel est le ratio pr\u00eat/valeur (LTV) et quelles sont les cons\u00e9quences imm\u00e9diates li\u00e9es \u00e0 ce LTV?",
+      "options": {
+        "A": "Ratio pr\u00eat/valeur = 90 %; cela exige toutefois souvent une garantie additionnelle plut\u00f4t que l'assurance hypoth\u00e9caire si le bien est consid\u00e9r\u00e9 comme investissement locatif.",
+        "B": "Ratio pr\u00eat/valeur = 90 %; cela implique g\u00e9n\u00e9ralement un taux d'int\u00e9r\u00eat major\u00e9 plut\u00f4t que l'assurance hypoth\u00e9caire pour une mise de fonds inf\u00e9rieure \u00e0 20 %.",
+        "C": "Ratio pr\u00eat/valeur = 94 %; cela pourrait n\u00e9cessiter une assurance hypoth\u00e9caire si le pr\u00eateur capitalise des frais ou si des co\u00fbts d'acquisition augmentent le montant emprunt\u00e9.",
+        "D": "Ratio pr\u00eat/valeur = 90 %; cela entra\u00eene g\u00e9n\u00e9ralement l'obligation de recourir \u00e0 l'assurance hypoth\u00e9caire pour une mise de fonds inf\u00e9rieure \u00e0 20 %."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Calcul et interpr\u00e9tation du ratio pr\u00eat/valeur (LTV) et seuils li\u00e9s \u00e0 l'assurance hypoth\u00e9caire.",
+      "difficulty_notes": "Pi\u00e8ge fr\u00e9quent entre pourcentage de mise de fonds et LTV; n\u00e9cessite savoir que LTV = montant du pr\u00eat / valeur de la propri\u00e9t\u00e9 et conna\u00eetre le seuil de 80 % pour l'assurance.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond l'impact du LTV sur le taux d'int\u00e9r\u00eat avec l'obligation d'assurance; le candidat sait qu'un LTV \u00e9lev\u00e9 augmente le risque et le co\u00fbt."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Applique un calcul alternatif en incluant frais ou co\u00fbts d'acquisition dans le montant financ\u00e9, ce qui est une hypoth\u00e8se fr\u00e9quente mais incorrecte ici."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Transf\u00e8re une r\u00e8gle li\u00e9e aux pr\u00eats pour investissement (garanties diff\u00e9rentes) au contexte d'un achat r\u00e9sidentiel standard, cr\u00e9ant une confusion contextuelle."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:03:00.093531",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Le pr\u00eat est de 500 000 $ \u2212 50 000 $ = 450 000 $, donc le LTV = 450 000 / 500 000 = 90 %. Au Canada, une mise de fonds < 20 % (LTV > 80 %) entra\u00eene g\u00e9n\u00e9ralement l'obligation de souscrire une assurance pr\u00eat hypoth\u00e9caire pour prot\u00e9ger le pr\u00eateur, donc ici l'assurance sera g\u00e9n\u00e9ralement requise. Pourquoi B est incorrecte: elle confond la pratique habituelle en affirmant qu'on applique plut\u00f4t un taux major\u00e9 au lieu de l'assurance, ce qui n'est pas la r\u00e9ponse usuelle pour un LTV \u00e9lev\u00e9. Pourquoi C est incorrecte: le calcul LTV indiqu\u00e9 (94 %) est faux et la capitalisation de frais n'alt\u00e8re pas le LTV de base sans \u00e9l\u00e9ments suppl\u00e9mentaires. Pourquoi A est incorrecte: elle affirme qu'une garantie additionnelle remplace l'assurance pour un bien locatif, alors que l'assurance hypoth\u00e9caire demeure la cons\u00e9quence courante pour une mise de fonds <20 % et d\u00e9pend du type de pr\u00eat et des exigences du pr\u00eateur.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.905947",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : la question est pertinente, bien formul\u00e9e et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Le calcul du LTV est clair et les cons\u00e9quences r\u00e9glementaires (obligation d'assurance pr\u00eat hypoth\u00e9caire pour une mise de fonds < 20 %) sont correctement test\u00e9es. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu et le programme (1.0) : la question utilise la terminologie attendue (LTV, mise de fonds, assurance pr\u00eat hypoth\u00e9caire) et reste dans le champ du contenu r\u00e9glementaire/mortgage lending. Le fran\u00e7ais est correct.\n\n2) Calibration de la difficult\u00e9 (0.8) : la question exige un calcul simple (450 000 \u00f7 500 000) et l'application d'une r\u00e8gle (seuil de 20 %). C'est appropri\u00e9 pour un QCM d'examen mais reste plut\u00f4t de difficult\u00e9 faible \u00e0 mod\u00e9r\u00e9e \u2014 convenable pour tester une comp\u00e9tence fondamentale.\n\n3) Ciblage des comp\u00e9tences cognitives (0.9) : la question m\u00e9lange calcul num\u00e9rique et application d'une r\u00e8gle r\u00e9glementaire \u2014 elle va au-del\u00e0 d'une simple lecture et n\u00e9cessite raisonnement et connaissance contextuelle.\n\n4) Qualit\u00e9 des distracteurs (0.8) : les distracteurs sont globalement plausibles et refl\u00e8tent des erreurs courantes (mauvais calcul, confusion entre majoration de taux et assurance). Toutefois, l'option A est moins cr\u00e9dible factuellement et C combine un mauvais calcul avec une remarque sur la capitalisation des frais qui peut pr\u00eater \u00e0 confusion. Dans l'ensemble, les distracteurs sont acceptables mais pourraient \u00eatre am\u00e9lior\u00e9s pour \u00eatre tous de haute qualit\u00e9 p\u00e9dagogique.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : tous les nombres n\u00e9cessaires sont fournis et sans ambigu\u00eft\u00e9 ; le calcul LTV est direct et correctement expliqu\u00e9 dans l'explication fournie.\n\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (1.0) : sc\u00e9nario r\u00e9aliste et courant (achat de r\u00e9sidence, mise de fonds), sans informations irr\u00e9alistes ni omissions critiques pour le point test\u00e9.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.8) : pas d'anti-mod\u00e8les majeurs. On note que trois options indiquent 90 % et une seule 94 % \u2014 cela pourrait r\u00e9duire l\u00e9g\u00e8rement la diversit\u00e9 des distracteurs mais n'introduit pas de biais \u00e9vident. Les formulations sont d'une longueur comparable et il n'y a pas d'absolus trompeurs.\n\n8) Qualit\u00e9 de l'explication (0.9) : l'explication fournie pour la bonne r\u00e9ponse est claire, p\u00e9dagogique et justifie aussi bri\u00e8vement pourquoi les autres options sont incorrectes. Elle pourrait \u00eatre l\u00e9g\u00e8rement \u00e9toff\u00e9e pour pr\u00e9ciser les exceptions ou conditions (p. ex. types de pr\u00eats, propri\u00e9t\u00e9s de placement) mais reste tr\u00e8s utile.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : formulation claire, langage professionnel, pas de r\u00e9f\u00e9rence inappropri\u00e9e au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel \u00bb. La question est compr\u00e9hensible et directement r\u00e9soluble.\n\nConclusion : la question est approuvable pour un examen de finance r\u00e9glementaire canadienne. Les points d'am\u00e9lioration portent surtout sur la finesse des distracteurs et la pr\u00e9cision contextuelle (voir suggestions ci\u2011dessous).",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2416,
+            "completion_tokens": 2465,
+            "total_tokens": 4881
+          }
+        },
+        "timestamp": "2026-01-07T14:21:16.973390"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Un client vous demande si la carte de cr\u00e9dit d\u2019un grand d\u00e9taillant est pr\u00e9f\u00e9rable pour ses achats fr\u00e9quents chez ce d\u00e9taillant plut\u00f4t qu\u2019une carte bancaire r\u00e9compenses g\u00e9n\u00e9rale. Quelle caract\u00e9ristique principale diff\u00e9rencie g\u00e9n\u00e9ralement les cartes de d\u00e9taillants des cartes \u00e9mises par des institutions financi\u00e8res ?",
+      "options": {
+        "A": "Les cartes de d\u00e9taillants ont g\u00e9n\u00e9ralement des taux d\u2019int\u00e9r\u00eat sur soldes impay\u00e9s beaucoup plus \u00e9lev\u00e9s, une acceptation limit\u00e9e chez d\u2019autres commer\u00e7ants et leurs avantages sont souvent utilisables uniquement chez le d\u00e9taillant \u00e9metteur.",
+        "B": "Les cartes de d\u00e9taillants sont souvent \u00e9mises en partenariat avec une banque, proposent des remises cibl\u00e9es et des offres de financement promotionnel; de ce fait, on pourrait penser qu\u2019elles offrent des taux et une acceptation similaires aux cartes bancaires.",
+        "C": "Les cartes de d\u00e9taillants comportent fr\u00e9quemment des frais annuels r\u00e9duits et promotions, mais r\u00e9percuteraient ces co\u00fbts par des frais de transaction et des protections client moindres par rapport aux cartes bancaires g\u00e9n\u00e9rales.",
+        "D": "Les cartes de d\u00e9taillants seraient structur\u00e9es pour g\u00e9n\u00e9rer des revenus par les ventes et programmes de fid\u00e9lit\u00e9 plut\u00f4t que par l\u2019int\u00e9r\u00eat, si bien que l\u2019on pourrait pr\u00e9sumer qu\u2019elles appliquent des taux d\u2019int\u00e9r\u00eat inf\u00e9rieurs et des avantages comparables aux cartes bancaires."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Diff\u00e9rences entre cartes de cr\u00e9dit de d\u00e9taillants et cartes \u00e9mises par institutions financi\u00e8res",
+      "difficulty_notes": "N\u00e9cessite de peser l\u2019attractivit\u00e9 des r\u00e9compenses face au co\u00fbt du cr\u00e9dit; certaines cartes co\u2011marqu\u00e9es peuvent att\u00e9nuer l\u2019acceptation limit\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les partenariats banque-d\u00e9taillant et les promotions visibles peuvent amener un candidat \u00e0 confondre l\u2019\u00e9metteur r\u00e9el avec l\u2019uniformit\u00e9 des conditions tarifaires et d\u2019acceptation."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "On conna\u00eet les promotions et faibles frais d\u2019entr\u00e9e; un candidat peut donc supposer que le manque d\u2019autres services ou protections compense ces offres, sans consid\u00e9rer les taux d\u2019int\u00e9r\u00eat et l\u2019acceptation."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "La logique que le d\u00e9taillant gagne via fid\u00e9lit\u00e9 et ventes est vraie, ce qui peut conduire \u00e0 l\u2019hypoth\u00e8se erron\u00e9e que cela r\u00e9duit la n\u00e9cessit\u00e9 de marges d\u2019int\u00e9r\u00eat et aligne les conditions sur celles des banques."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:05:10.884319",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Les cartes de d\u00e9taillants ont souvent des taux d'int\u00e9r\u00eat sur soldes impay\u00e9s plus \u00e9lev\u00e9s, sont accept\u00e9es principalement chez le m\u00eame d\u00e9taillant et leurs r\u00e9compenses sont fr\u00e9quemment utilisables uniquement chez l'\u00e9metteur; c'est la caract\u00e9ristique distinctive essentielle. Cela refl\u00e8te un mod\u00e8le commercial centr\u00e9 sur la fid\u00e9lisation et le financement des ventes plut\u00f4t que sur une acceptation large et des programmes universels typiques des cartes bancaires. Pourquoi B est incorrecte: Elle minimise les limites d'acceptation et les taux plus \u00e9lev\u00e9s malgr\u00e9 le r\u00f4le fr\u00e9quent d'une banque partenaire. Pourquoi C est incorrecte: Elle g\u00e9n\u00e9ralise des frais et protections moindres alors que la diff\u00e9rence principale porte sur l'acceptation et les taux, pas syst\u00e9matiquement sur ces frais ou garanties. Pourquoi D est incorrecte: Elle suppose des taux inf\u00e9rieurs et avantages comparables, ce qui contredit la r\u00e9alit\u00e9 habituelle de taux plus \u00e9lev\u00e9s et d'avantages restreints des cartes de d\u00e9taillants.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.906948",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne. Elle est claire, r\u00e9aliste, utilise une terminologie appropri\u00e9e en fran\u00e7ais et l'explication fournie est p\u00e9dagogique. Points forts :\n- Alignement et r\u00e9alisme : Le sujet (diff\u00e9rences entre cartes de d\u00e9taillants et cartes bancaires r\u00e9compenses) est pertinent pour la formation en cr\u00e9dit et protection du consommateur; le contexte (un client demande conseil) est cr\u00e9dible.\n- Clart\u00e9 et langue : Formulation correcte en fran\u00e7ais, pas de r\u00e9f\u00e9rence \u00e0 un \u00ab texte source \u00bb ou \u00e0 une autorit\u00e9 externe.\n- Explication : L'item correct (A) est expliqu\u00e9 clairement ; les distracteurs sont comment\u00e9s succinctement, ce qui aide l'apprentissage.\n- Qualit\u00e9 num\u00e9rique : Aucun nombre requis, pas d'ambigu\u00eft\u00e9 li\u00e9e aux calculs.\nPoints \u00e0 am\u00e9liorer :\n- Calibration de la difficult\u00e9 : La question est essentiellement de reconnaissance/connaissance et demande peu de raisonnement en plusieurs \u00e9tapes ; pour un examen de niveau sup\u00e9rieur, elle peut para\u00eetre trop simple. Toutefois, elle reste appropri\u00e9e comme item de base pour tester des connaissances fondamentales.\n- Distracteurs : Les options B, C et D sont plausibles mais in\u00e9gales en qualit\u00e9. C introduit une affirmation sur les protections et les \u00ab frais de transaction \u00bb qui est trop g\u00e9n\u00e9rale et potentiellement trompeuse ; D pr\u00e9sente une affirmation fausse mais suffisamment st\u00e9r\u00e9otyp\u00e9e pour \u00eatre un distracteur utile. Les longueurs des options varient l\u00e9g\u00e8rement (A et B sont plus longues), ce qui peut instaurer un biais mineur.\n- Pr\u00e9cision des formulations : Certaines formulations (p. ex. \u00ab accep\u00adtation limit\u00e9e chez d\u2019autres commer\u00e7ants \u00bb) sont correctes en g\u00e9n\u00e9ral mais pourraient \u00eatre nuanc\u00e9es en mentionnant que certaines cartes de d\u00e9taillants sont co\u2011marqu\u00e9es et accept\u00e9es plus largement.\nConclusion : La question peut \u00eatre approuv\u00e9e telle quelle pour un examen comportant des items de niveaux vari\u00e9s, mais elle gagnerait \u00e0 \u00eatre l\u00e9g\u00e8rement r\u00e9vis\u00e9e pour renforcer l'\u00e9quit\u00e9 des distracteurs et, si souhait\u00e9, augmenter la difficult\u00e9 par l\u00e9ger enrichissement du contexte.\n",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2518,
+            "completion_tokens": 1986,
+            "total_tokens": 4504
+          }
+        },
+        "timestamp": "2026-01-07T14:21:11.280588"
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Un client retire 5 000 $ d\u2019une marge de cr\u00e9dit non garantie au taux pr\u00e9f\u00e9rentiel de 3,20 % plus une majoration de 2,00 % (taux annuel 5,20 %) et rembourse int\u00e9gralement 5 jours plus tard. Quel est le montant approximatif des int\u00e9r\u00eats qu\u2019il doit payer pour ces 5 jours ?",
+      "options": {
+        "A": "Environ 35,62 $ d'int\u00e9r\u00eats.",
+        "B": "Environ 21,67 $ d'int\u00e9r\u00eats.",
+        "C": "Environ 3,61 $ d'int\u00e9r\u00eats.",
+        "D": "Environ 3,56 $ d\u2019int\u00e9r\u00eats."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Calcul des int\u00e9r\u00eats simples sur une marge de cr\u00e9dit (jours d\u2019utilisation, convention 365 jours)",
+      "difficulty_notes": "Exige l\u2019application de la formule jour/365 et l\u2019attention au petit montant et \u00e0 l\u2019arrondi.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise la convention 360 jours (pratique bancaire), modifiant l\u00e9g\u00e8rement le prorata."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Calcule l'int\u00e9r\u00eat comme s'il s'agissait d'un mois complet (division par 12) au lieu de jours."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Erreur d'\u00e9chelle du taux (0,52 au lieu de 0,052), produisant un montant \u224810\u00d7 sup\u00e9rieur."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:05:10.884319",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Calcul rapide : int\u00e9r\u00eats = 5 000 \u00d7 0,052 \u00d7 (5/365) \u2248 3,5616 $, soit environ 3,56 $; on utilise l'int\u00e9r\u00eat simple proportionnel au nombre de jours et la convention de 365 jours. Cela illustre le concept test\u00e9 : calcul des int\u00e9r\u00eats sur une marge pour une courte p\u00e9riode avec la convention 365 jours.\n\nPourquoi C est incorrecte: Il correspond \u00e0 l'utilisation d'une ann\u00e9e de 360 jours (5000\u00d70,052\u00d75/360 \u2248 3,61 $) au lieu de 365 jours. \nPourquoi B est incorrecte: Il refl\u00e8te un calcul sur ~30 jours (5000\u00d70,052\u00d730/365 \u2248 21,67 $) au lieu des 5 jours r\u00e9els. \nPourquoi A est incorrecte: Il surestime la dur\u00e9e (\u224850 jours) ou la p\u00e9riode utilis\u00e9e, donnant ~35,62 $ au lieu des 5 jours r\u00e9els.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.907948",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nPoints forts\n- Alignement au contenu : La question est clairement pertinente pour la finance personnelle/bancaire et utilise la terminologie appropri\u00e9e (taux pr\u00e9f\u00e9rentiel + majoration, marge de cr\u00e9dit, int\u00e9r\u00eat simple), donc elle s'int\u00e8gre bien \u00e0 un examen de finance r\u00e9glementaire canadienne. (score \u00e9lev\u00e9)\n- R\u00e9alisme : Sc\u00e9nario cr\u00e9dible (retrait sur marge, remboursement apr\u00e8s quelques jours). (score \u00e9lev\u00e9)\n- Distracteurs : Les trois distracteurs sont plausibles et repr\u00e9sentent des erreurs typiques (utiliser une ann\u00e9e de 360 jours, confondre 5 jours avec ~30 jours, surestimer la dur\u00e9e). Ils sont num\u00e9riquement proches de la bonne r\u00e9ponse quand des hypoth\u00e8ses diff\u00e9rentes sont utilis\u00e9es \u2014 bonne qualit\u00e9 p\u00e9dagogique. (score \u00e9lev\u00e9)\n- Explication : L'explication fournie est claire et p\u00e9dagogique : elle montre le calcul, pr\u00e9cise la convention (365) et explique pourquoi les autres options proviennent d'erreurs typiques. (score \u00e9lev\u00e9)\n\nAspects \u00e0 am\u00e9liorer\n- Hypoth\u00e8se implicite de comptage des jours : La seule faiblesse pratique est que la question ne mentionne pas explicitement dans l'\u00e9nonc\u00e9 quelle convention de comptage des jours utiliser (360 ou 365). La correction et l'explication utilisent 365, mais un candidat pourrait valablement utiliser 360 et choisir l'option C. Ceci cr\u00e9e une ambigu\u00eft\u00e9 mineure qui affecte la pr\u00e9cision num\u00e9rique et la clart\u00e9. (impact mod\u00e9r\u00e9 \u2014 score l\u00e9g\u00e8rement r\u00e9duit pour numerical_accuracy et clarity)\n- Niveau de difficult\u00e9 : La question est essentiellement un calcul arithm\u00e9tique simple (int\u00e9r\u00eat simple proportionnel aux jours). C'est appropri\u00e9 pour un QCM mais ne sollicite pas un raisonnement multi-\u00e9tapes complexe; c'est acceptable si l'intention est d'\u00e9valuer des comp\u00e9tences de calcul rapide, mais ce n'est pas une question de niveau \u00e9lev\u00e9. (score mod\u00e9r\u00e9 pour difficulty_calibration / cognitive_skill)\n\nConclusion\n- Globalement, la question est de bonne qualit\u00e9 pour un examen r\u00e9glementaire : r\u00e9aliste, p\u00e9dagogique et avec des distracteurs pertinents. L'ambigu\u00eft\u00e9 principale est l'absence d'une indication explicite de la convention de comptage des jours dans l'\u00e9nonc\u00e9. En corrigeant ce petit point, la question serait excellente.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 0.75,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.9,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2231,
+            "completion_tokens": 2171,
+            "total_tokens": 4402
+          }
+        },
+        "timestamp": "2026-01-07T14:21:05.497818"
+      }
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Un client a sign\u00e9 une promesse d\u2019achat conditionnelle pour une nouvelle maison et attend la vente garantie de sa r\u00e9sidence actuelle pour la mise de fonds. Quel type de pr\u00eat \u00e0 court terme conviendrait normalement pour financer la mise de fonds en attendant la vente ?",
+      "options": {
+        "A": "Un pr\u00eat relais adoss\u00e9 \u00e0 l'hypoth\u00e8que de la nouvelle propri\u00e9t\u00e9, permettant d'int\u00e9grer la mise de fonds au financement d'achat en attendant la vente de l'ancienne; l'acceptation d\u00e9pendra de l'\u00e9valuation.",
+        "B": "Utiliser une marge de cr\u00e9dit hypoth\u00e9caire sur la r\u00e9sidence actuelle, garantie par l'hypoth\u00e8que, pour avancer la mise de fonds en attendant la vente; les banques demandent \u00e9valuation et preuve de vente \u00e0 venir.",
+        "C": "Un cr\u00e9dit\u2011relais (pr\u00eat remboursable \u00e0 vue) r\u00e9serv\u00e9 aux clients attendant le produit de la vente garantie de leur bien, g\u00e9n\u00e9ralement soutenu par une lettre d\u2019engagement et une copie du contrat de vente ferme.",
+        "D": "Un pr\u00eat personnel \u00e0 court terme, soutenu par un cosignataire, pour avancer la mise de fonds en attendant la vente; ce recours peut couvrir de faibles montants mais n'offre pas la garantie li\u00e9e \u00e0 une vente immobili\u00e8re."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Caract\u00e9ristiques et conditions d\u2019octroi d\u2019un cr\u00e9dit\u2011relais (pr\u00eat remboursable \u00e0 vue)",
+      "difficulty_notes": "Peut pr\u00eater \u00e0 confusion avec d\u2019autres pr\u00eats \u00e0 court terme; attention aux exigences documentaires et aux conditions de vente ferme.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Appuie un concept r\u00e9el (acc\u00e8s \u00e0 la valeur nette via marge) mais confond une ligne de cr\u00e9dit hypoth\u00e9caire avec le cr\u00e9dit\u2011relais sp\u00e9cifique au produit de la vente."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Le pr\u00eat personnel existe et peut \u00eatre rapide avec cosignataire, mais il ne correspond pas au m\u00e9canisme habituel pour financer une mise de fonds garantie par la vente d'un bien."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ressemble \u00e0 un cr\u00e9dit\u2011relais mais transpose le gage sur la nouvelle acquisition; applique partiellement le concept sans tenir compte des exigences typiques li\u00e9es \u00e0 la vente garantie."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:05:10.884319",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Un cr\u00e9dit\u2011relais (pr\u00eat remboursable \u00e0 vue) est pr\u00e9cis\u00e9ment con\u00e7u pour avancer la mise de fonds en attendant le produit de la vente de la r\u00e9sidence actuelle; il est souvent accord\u00e9 sur pr\u00e9sentation d\u2019une lettre d\u2019engagement et d\u2019une copie du contrat de vente ferme et rembours\u00e9 \u00e0 la cl\u00f4ture de cette vente. Cela illustre le concept test\u00e9 : produit de financement \u00e0 court terme sp\u00e9cifiquement li\u00e9 \u00e0 une vente immobili\u00e8re future et conditionn\u00e9 par une documentation de vente. Pourquoi B est incorrecte: Une marge de cr\u00e9dit hypoth\u00e9caire peut fournir des liquidit\u00e9s mais n'est pas le pr\u00eat relais standard li\u00e9 formellement \u00e0 la vente garantie et aux m\u00eames conditions de remboursement \u00e0 vue. Pourquoi D est incorrecte: Un pr\u00eat personnel avec cosignataire n'est pas structur\u00e9 pour \u00eatre rembours\u00e9 par le produit d'une vente immobili\u00e8re ni s\u00e9curis\u00e9 par la lettre d'engagement de vente. Pourquoi A est incorrecte: Un pr\u00eat adoss\u00e9 \u00e0 l'hypoth\u00e8que de la nouvelle propri\u00e9t\u00e9 d\u00e9crit un montage diff\u00e9rent et ne correspond pas \u00e0 la d\u00e9finition du cr\u00e9dit\u2011relais remboursable \u00e0 vue li\u00e9 \u00e0 la vente de l'ancienne r\u00e9sidence.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.908948",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "\u00c9valuation d\u00e9taill\u00e9e par crit\u00e8re (en fran\u00e7ais) :\n\n1) Alignement avec le contenu et le programme (0.95) : La question porte directement sur un produit de financement courant dans le domaine hypoth\u00e9caire (cr\u00e9dit\u2011relais / pr\u00eat relais) et emploie une terminologie appropri\u00e9e en fran\u00e7ais (promesse d\u2019achat conditionnelle, mise de fonds, marge de cr\u00e9dit hypoth\u00e9caire). Le libell\u00e9 est professionnel et pertinent pour le programme d\u2019examen.\n\n2) Calibration de la difficult\u00e9 (0.80) : Il s\u2019agit d\u2019un item de niveau connaissance/application r\u00e9aliste pour un examen r\u00e9glementaire. La question demande d\u2019identifier le produit le plus adapt\u00e9 \u00e0 une situation courante plut\u00f4t qu\u2019un simple rep\u00e9rage de mot\u2011cl\u00e9, mais elle reste plut\u00f4t focalis\u00e9e sur la reconnaissance d\u2019un concept plut\u00f4t que sur un raisonnement multi\u2011\u00e9tapes approfondi.\n\n3) Ciblage des comp\u00e9tences cognitives (0.80) : L\u2019exercice teste l\u2019application de connaissances \u00e0 un cas client (niveau \u00ab appliquer \u00bb) et favorise l\u2019\u00e9limination logique des distracteurs plausibles. Il n\u2019implique pas de calcul, mais cela est acceptable pour le concept test\u00e9.\n\n4) Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (confusion entre marge HELOC et pr\u00eat relais, pr\u00eat personnel comme solution ad hoc, financement adoss\u00e9 \u00e0 la nouvelle hypoth\u00e8que). Ils ne sont pas manifestement absurdes et sont formul\u00e9s de fa\u00e7on professionnelle. Un l\u00e9ger point d\u2019am\u00e9lioration : l\u2019option A peut pr\u00eater \u00e0 confusion car certains m\u00e9canismes mixtes existent; sa formulation actuelle peut \u00eatre clarifi\u00e9e.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.00) : La question est conceptuelle et ne requiert aucun calcul. Aucun manque ou ambigu\u00eft\u00e9 num\u00e9rique n\u2019est pr\u00e9sent.\n\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (1.00) : Le sc\u00e9nario (promesse conditionnelle, attente du produit de la vente pour la mise de fonds) est courant et r\u00e9aliste. Les documents \u00e9voqu\u00e9s (contrat de vente, lettre d\u2019engagement) sont pertinents.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.90) : Aucune des r\u00e9ponses ne se diff\u00e9rencie de fa\u00e7on \u00e9vidente par la longueur ou par une formulation qui trahirait syst\u00e9matiquement la bonne r\u00e9ponse. Les formulations sont distinctes sans \u00eatre tautologiques. Il n\u2019y a pas d\u2019emploi abusif d\u2019adverbes absolus.\n\n8) Qualit\u00e9 de l\u2019explication (0.90) : L\u2019explication fournie est claire et p\u00e9dagogique : elle d\u00e9finit le cr\u00e9dit\u2011relais et explique bri\u00e8vement pourquoi les autres options sont moins appropri\u00e9es. Pour un usage p\u00e9dagogique, on pourrait ajouter une phrase sur les conditions usuelles (ex. exigence de valeur nette suffisante, dur\u00e9e courte, frais et int\u00e9r\u00eats souvent plus \u00e9lev\u00e9s) afin d\u2019am\u00e9liorer la compr\u00e9hension.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : Formulation en fran\u00e7ais correcte, lisible et professionnelle. Les termes techniques sont utilis\u00e9s correctement.\n\nSynth\u00e8se : La question est adapt\u00e9e \u00e0 la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne. Elle est r\u00e9aliste, bien formul\u00e9e et p\u00e9dagogique. Quelques am\u00e9liorations mineures rendraient l\u2019item encore plus solide, en particulier pour \u00e9viter toute ambigu\u00eft\u00e9 dans l\u2019option A et pour enrichir l\u00e9g\u00e8rement l\u2019explication p\u00e9dagogique.\n",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2470,
+            "completion_tokens": 2288,
+            "total_tokens": 4758
+          }
+        },
+        "timestamp": "2026-01-07T14:21:39.800042"
+      }
+    },
+    {
+      "question_id": "q_0007",
+      "question": "Lucie demande une marge de cr\u00e9dit hypoth\u00e9caire. Elle travaille par contrats intermittents dans le cin\u00e9ma (p\u00e9riodes de ch\u00f4mage possibles), a un bon salaire global, aucun autre endettement, un dossier de cr\u00e9dit impeccable et 40 % de valeur nette sur sa maison. Selon l\u2019analyse fond\u00e9e sur les \u00ab cinq crit\u00e8res \u00bb pour l\u2019octroi de cr\u00e9dit, quel facteur a le plus aid\u00e9 \u00e0 obtenir l\u2019approbation ?",
+      "options": {
+        "A": "Le dossier de cr\u00e9dit impeccable prouve sa solvabilit\u00e9 malgr\u00e9 les contrats intermittents.",
+        "B": "Le revenu annuel \u00e9lev\u00e9 de Lucie rassure le pr\u00eateur malgr\u00e9 l'emploi intermittent.",
+        "C": "La caution (garantie) \u2014 la valeur nette de la maison apport\u00e9e comme garantie.",
+        "D": "L'absence d'autres dettes et un faible ratio d'endettement r\u00e9duisent le risque per\u00e7u."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Les cinq crit\u00e8res d\u2019octroi de cr\u00e9dit \u2014 caution/garantie",
+      "difficulty_notes": "Difficile parce que plusieurs crit\u00e8res (capacit\u00e9, cr\u00e9dit, capital) sont favorables; il faut identifier que l\u2019\u00e9l\u00e9ment cl\u00e9 permettant d\u2019approuver un pr\u00eat malgr\u00e9 l\u2019instabilit\u00e9 d\u2019emploi est la garantie r\u00e9elle (caution).",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat peut estimer qu'un salaire \u00e9lev\u00e9 compense l'irr\u00e9gularit\u00e9 d'emploi et r\u00e9duit le risque."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "On peut penser qu'une historique de cr\u00e9dit irr\u00e9prochable suffit \u00e0 assurer le remboursement."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Un candidat pourrait croire qu'un faible endettement compense l'instabilit\u00e9 des revenus aux yeux du pr\u00eateur."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:06:41.959965",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. La garantie apport\u00e9e par la maison (40 % de valeur nette) r\u00e9duit fortement le risque de perte pour le pr\u00eateur et compense l'incertitude li\u00e9e aux contrats intermittents, ce qui est d\u00e9terminant pour l'approbation d'une marge hypoth\u00e9caire. Dans le cadre des \u00ab cinq crit\u00e8res \u00bb, la caution/garantie est le crit\u00e8re qui prot\u00e8ge directement le pr\u00eateur en cas de d\u00e9faut, donc ici c'est le facteur principal ayant permis l'acceptation.\n\nPourquoi B est incorrecte: Un revenu \u00e9lev\u00e9 aide, mais l'emploi intermittent cr\u00e9e une instabilit\u00e9 que le seul revenu ne suffit pas \u00e0 neutraliser.\nPourquoi A est incorrecte: Un dossier de cr\u00e9dit impeccable t\u00e9moigne de la bonne gestion pass\u00e9e, mais n'offre pas de protection mat\u00e9rielle contre une baisse de revenu comme le fait une garantie.\nPourquoi D est incorrecte: L'absence d'autres dettes r\u00e9duit le risque global, mais n'apporte pas l'assurance de recouvrement qu'offre une forte valeur nette sur la propri\u00e9t\u00e9.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.908948",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue, r\u00e9aliste et adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire. Elle oblige le candidat \u00e0 appliquer les \u00ab cinq crit\u00e8res \u00bb d\u2019octroi de cr\u00e9dit et \u00e0 raisonner sur quel crit\u00e8re compense le mieux l\u2019instabilit\u00e9 de l\u2019emploi. Les distracteurs sont plausibles et refl\u00e8tent des erreurs de raisonnement courantes. L\u2019explication fournie est claire et p\u00e9dagogique. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu et le programme (0.90) :\n- La question utilise la terminologie attendue (revenu, dossier de cr\u00e9dit, garantie, ratio d\u2019endettement). Elle est directement li\u00e9e \u00e0 l\u2019analyse des crit\u00e8res d\u2019octroi de cr\u00e9dit et reste dans le champ du programme.\n- Petite r\u00e9serve : on pourrait pr\u00e9ciser ou nommer explicitement les \u00ab cinq crit\u00e8res \u00bb dans le mat\u00e9riel de r\u00e9f\u00e9rence, mais la formulation actuelle est acceptable.\n\n2) Calibration de la difficult\u00e9 (0.85) :\n- Niveau appropri\u00e9 pour examen : le candidat doit comparer et hi\u00e9rarchiser des crit\u00e8res plut\u00f4t que rep\u00e9rer un mot-cl\u00e9. Temps de r\u00e9solution raisonnable (60\u201390 s).\n- La difficult\u00e9 est moyenne ; pour un niveau plus \u00e9lev\u00e9, on pourrait introduire un compromis additionnel (par ex. moins d\u2019\u00e9quit\u00e9, ou un historique de d\u00e9fauts mineurs).\n\n3) Ciblage des comp\u00e9tences cognitives (0.80) :\n- La question demande application et analyse (\u00e9valuer quel crit\u00e8re att\u00e9nue le plus le risque). Elle favorise la logique d\u2019\u00e9limination.\n- Ne sollicite pas de calcul complexe, ce qui est coh\u00e9rent pour cette th\u00e9matique.\n\n4) Qualit\u00e9 des distracteurs (0.90) :\n- Tous les distracteurs sont plausibles dans un autre contexte (un bon dossier de cr\u00e9dit, un revenu \u00e9lev\u00e9, faible endettement peuvent chacun aider). Ils ciblent des erreurs de jugement fr\u00e9quentes.\n- Longueur et style des options sont coh\u00e9rents.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.00) :\n- Les informations num\u00e9riques n\u00e9cessaires (40 % de valeur nette) sont fournies et suffisantes pour trancher. Aucune ambigu\u00eft\u00e9 de calcul ou d\u2019unit\u00e9.\n\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (1.00) :\n- Profil r\u00e9aliste (travail par contrats intermittents dans le cin\u00e9ma). Situation cr\u00e9dible et directement pertinente aux d\u00e9cisions de cr\u00e9dit hypoth\u00e9caire.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.90) :\n- Les options sont distinctes conceptuellement (pas de duplications mineures). Aucun usage inappropri\u00e9 de mots absolus. Pas de pattern \u00e9vident favorisant une option particuli\u00e8re.\n\n8) Qualit\u00e9 de l\u2019explication (0.95) :\n- L\u2019explication justifie clairement pourquoi la garantie est d\u00e9terminante et explique succinctement pourquoi les autres options sont moins d\u00e9cisives. P\u00e9dagogique et non circulaire.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) :\n- Fran\u00e7ais correct, formulation claire et professionnelle. La r\u00e9f\u00e9rence aux \u00ab cinq crit\u00e8res \u00bb est acceptable et compr\u00e9hensible sans faire r\u00e9f\u00e9rence \u00e0 un document externe.\n\nConclusion : La question satisfait les exigences d\u2019un examen de finance r\u00e9glementaire canadienne et peut \u00eatre approuv\u00e9e telle quelle, avec quelques am\u00e9liorations sugg\u00e9r\u00e9es ci\u2011dessous pour renforcer encore la qualit\u00e9 p\u00e9dagogique et la rigueur.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2287,
+            "completion_tokens": 2095,
+            "total_tokens": 4382
+          }
+        },
+        "timestamp": "2026-01-07T14:21:48.180860"
+      }
+    },
+    {
+      "question_id": "q_0013",
+      "question": "Un client ach\u00e8te une maison au prix de 950 000 $ et offre une mise de fonds de 15 % du prix d'achat. Quel est le montant minimal de mise de fonds exig\u00e9 et quel type de pr\u00eat hypoth\u00e9caire sera requis ?",
+      "options": {
+        "A": "Mise de fonds minimale 70 000 $; comme 15 % < 20 %, il s'agit d'un pr\u00eat \u00e0 RPV \u00e9lev\u00e9 n\u00e9cessitant une assurance pr\u00eat hypoth\u00e9caire.",
+        "B": "Mise de fonds minimale 47 500 $; appliquer 5 % sur la totalit\u00e9 (950 000 $) au lieu du calcul progressif; 15 % < 20 %, pr\u00eat assur\u00e9.",
+        "C": "Mise de fonds minimale 142 500 $; comme 15 % < 20 %, il s'agit d'un pr\u00eat \u00e0 RPV \u00e9lev\u00e9 n\u00e9cessitant une assurance pr\u00eat hypoth\u00e9caire.",
+        "D": "Mise de fonds minimale 70 000 $; en appliquant un seuil de 10 % pour le RPV, 15 % serait conventionnel et le pr\u00eat ne requiert pas d'assurance."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Mise de fonds minimale selon le prix d'achat et exigence d'assurance pour RPV \u00e9lev\u00e9",
+      "difficulty_notes": "Exige d'appliquer la r\u00e8gle par tranches de prix et de distinguer le seuil de 20 % qui d\u00e9termine la n\u00e9cessit\u00e9 d'assurance.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Appliquer 15 % du prix total est une erreur de calcul courante qui donne un montant plausible mais non conforme au calcul progressif."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Confusion entre le taux minimal applicable et la m\u00e9thode progressive; plausible pour quelqu'un qui retient seulement le palier de 5 %."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confondre le seuil d'assurance (10 % vs 20 %) est courant et conduit \u00e0 classer \u00e0 tort le pr\u00eat comme non assur\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:11:02.889080",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Le calcul progressif s'applique : 5 % sur les premiers 500 000 $ (25 000 $) + 10 % sur les 450 000 $ restants (45 000 $) = 70 000 $ de mise de fonds minimale. Comme cette mise de fonds repr\u00e9sente moins de 20 % du prix d'achat, il s'agit d'un pr\u00eat \u00e0 ratio pr\u00eat\u2011valeur \u00e9lev\u00e9 (RPV \u00e9lev\u00e9) qui n\u00e9cessite une assurance pr\u00eat hypoth\u00e9caire. Pourquoi C est incorrecte: C applique 15 % sur le prix total (142 500 $) au lieu du calcul progressif. Pourquoi B est incorrecte: B applique 5 % sur la totalit\u00e9 (47 500 $), ce qui ignore la tranche \u00e0 10 % au\u2011del\u00e0 de 500 000 $. Pourquoi D est incorrecte: D a le bon montant mais se trompe en pr\u00e9tendant qu'un seuil de 10 % rendrait le pr\u00eat conventionnel alors que le seuil pour \u00e9viter l'assurance est 20 %.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.912948",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue pour un examen de finance r\u00e9glementaire canadienne. Elle demande une application multi-\u00e9tape (calcul progressif de la mise de fonds) et la connaissance d'un seuil r\u00e9glementaire (20 % pour \u00e9viter l'assurance hypoth\u00e9caire), ce qui correspond \u00e0 un niveau d'examen appropri\u00e9. D\u00e9tail par crit\u00e8re :\n\n1) Alignement du contenu (1.0) : La question traite explicitement des r\u00e8gles canadiennes de mise de fonds et d'assurance hypoth\u00e9caire (ratio pr\u00eat\u2011valeur). La terminologie est appropri\u00e9e et la formulation est en fran\u00e7ais correct.\n\n2) Calibration de la difficult\u00e9 (0.9) : La question n\u00e9cessite un raisonnement en plusieurs \u00e9tapes et la connaissance d'une r\u00e8gle relative au seuil de 20 %. La difficult\u00e9 est bien calibr\u00e9e pour un QCM (\u2248 60\u201390 s). J'ai retenu 0,9 et non 1,0 car certains candidats familiaris\u00e9s pourraient la r\u00e9soudre tr\u00e8s rapidement si la r\u00e8gle est m\u00e9moris\u00e9e.\n\n3) Ciblage des comp\u00e9tences cognitives (1.0) : Le QCM exige \u00e0 la fois un calcul et une application de r\u00e8gle \u2014 bon test des comp\u00e9tences analytiques et quantitatives.\n\n4) Qualit\u00e9 des distracteurs (0.95) : Les distracteurs sont plausibles et repr\u00e9sentent des erreurs courantes (appliquer 5 % \u00e0 la totalit\u00e9, appliquer 15 % \u00e0 la totalit\u00e9, confondre le seuil pour assurance). Ils ne sont pas absurdes et aident le candidat \u00e0 effectuer un raisonnement d'\u00e9limination. L\u00e9g\u00e8re r\u00e9serve : la longueur des options est in\u00e9gale mais cela n'entrave pas la qualit\u00e9.\n\n5) Pr\u00e9cision num\u00e9rique (1.0) : Tous les nombres n\u00e9cessaires sont fournis, le calcul progressif est trait\u00e9 correctement et il n'y a pas d'ambigu\u00eft\u00e9 d'arrondi. Le sc\u00e9nario reste sous le seuil d'un million de dollars, donc la r\u00e8gle s'applique correctement.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario client r\u00e9aliste et professionnel, pas d'informations manquantes importantes.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.95) : Aucune erreur d'anti\u2011mod\u00e8le majeure. Les options ne se distinguent pas par un style manifestement r\u00e9v\u00e9lateur ; la formulation est vari\u00e9e mais acceptable.\n\n8) Qualit\u00e9 de l'explication (1.0) : L'explication fournie est claire, p\u00e9dagogique et justifie compl\u00e8tement la bonne r\u00e9ponse tout en expliquant pourquoi les autres options sont incorrectes.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : La formulation est compr\u00e9hensible et professionnelle. Remarque mineure : l'abr\u00e9viation \u00ab RPV \u00bb est compr\u00e9hensible mais il peut \u00eatre utile de pr\u00e9ciser \u00ab ratio pr\u00eat\u2011valeur (RPV) \u00bb dans le libell\u00e9 si l'examen accueille des candidats moins familiers de l'abr\u00e9viation.\n\nConclusion : question approuv\u00e9e. Elle remplit les exigences p\u00e9dagogiques et r\u00e9glementaires pour un QCM en finance r\u00e9glementaire canadienne et peut \u00eatre utilis\u00e9e telle quelle dans une banque de questions apr\u00e8s corrections mineures typographiques (voir suggestions).",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 1.0,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.97,
+          "_token_usage": {
+            "prompt_tokens": 2363,
+            "completion_tokens": 2096,
+            "total_tokens": 4459
+          }
+        },
+        "timestamp": "2026-01-07T14:22:21.030512"
+      }
+    },
+    {
+      "question_id": "q_0014",
+      "question": "Un investisseur ach\u00e8te des titres adoss\u00e9s \u00e0 des cr\u00e9ances hypoth\u00e9caires LNH garantis par la SCHL. Quelle est la principale exposition au risque qui distingue ces titres des obligations d'\u00c9tat ?",
+      "options": {
+        "A": "Risque de taux d'int\u00e9r\u00eat traditionnel : sensibilit\u00e9 aux variations de taux qui modifie la valeur marchande et la dur\u00e9e du titre, compar\u00e9e \u00e0 celle des obligations d'\u00c9tat.",
+        "B": "Risque de remboursement anticip\u00e9 (pr\u00e9paiement) et risque de r\u00e9investissement entra\u00eenant des flux de tr\u00e9sorerie impr\u00e9visibles, malgr\u00e9 la garantie de paiement par la SCHL.",
+        "C": "Risque de liquidit\u00e9 \u00e0 la revente sur le march\u00e9 secondaire : prix plus volatils et spread plus larges en p\u00e9riode de stress, en raison d'une base d'investisseurs et d'une n\u00e9gociabilit\u00e9 moindres.",
+        "D": "Risque op\u00e9rationnel li\u00e9 au service des pr\u00eats : retards de collecte ou erreurs de servicer pouvant alt\u00e9rer le calendrier des paiements, ind\u00e9pendamment de la garantie formelle de la SCHL."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Risque de pr\u00e9paiement et r\u00e9investissement des titres adoss\u00e9s \u00e0 des cr\u00e9ances hypoth\u00e9caires",
+      "difficulty_notes": "N\u00e9cessite de distinguer la garantie de cr\u00e9dit (SCHL) de l'existence d'un risque li\u00e9 aux flux et \u00e0 la dur\u00e9e caus\u00e9 par les pr\u00e9paiements.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la sensibilit\u00e9 classique aux taux des obligations avec l'exposition sp\u00e9cifique des TACH, ce qui para\u00eet logique pour qui raisonne en termes de duration."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Met l'accent sur la composante liquidit\u00e9, r\u00e9elle en situation de march\u00e9 tendu, mais omet que le risque cl\u00e9 des TACH reste les flux incertains dus aux pr\u00e9paiements."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise un vrai risque (performances du servicer) mais l'applique comme principale distinction, n\u00e9gligeant que la variabilit\u00e9 des flux vient surtout des pr\u00e9paiements."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:11:02.889080",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Ces titres adoss\u00e9s \u00e0 des cr\u00e9ances hypoth\u00e9caires comportent un risque de remboursement anticip\u00e9 parce que les emprunteurs peuvent refinancer ou rembourser par anticipation, ce qui fait entrer du principal plus t\u00f4t que pr\u00e9vu et cr\u00e9e un risque de r\u00e9investissement et des flux de tr\u00e9sorerie impr\u00e9visibles malgr\u00e9 la garantie de paiement de la SCHL. C'est pr\u00e9cis\u00e9ment le concept test\u00e9 : la variabilit\u00e9 du calendrier des paiements (pr\u00e9payements) distingue ces titres des obligations d'\u00c9tat qui ont des flux contractuels plus pr\u00e9visibles.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.913617",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente pour un examen de finance r\u00e9glementaire canadienne et cible correctement le risque distinctif des titres adoss\u00e9s \u00e0 des cr\u00e9ances hypoth\u00e9caires assur\u00e9s par la SCHL (le risque de remboursement anticip\u00e9 / pr\u00e9paiement). La formulation est globalement professionnelle, les distracteurs sont plausibles et bien construits, et l'explication fournie justifie clairement pourquoi la r\u00e9ponse B est correcte.\n\nRemarques d\u00e9taill\u00e9es par crit\u00e8re :\n- Alignement contenu : La th\u00e9matique (MBS assur\u00e9s par la SCHL vs obligations d'\u00c9tat) est parfaitement align\u00e9e avec le programme ; la terminologie est ad\u00e9quate. Note l\u00e9g\u00e8rement r\u00e9duite \u00e0 cause de l'acronyme \"LNH\" qui peut pr\u00eater \u00e0 confusion en fran\u00e7ais (LNH est habituellement interpr\u00e9t\u00e9 autrement), mais le sens reste compr\u00e9hensible.\n- Calibration de la difficult\u00e9 : Niveau adapt\u00e9 (conceptuel, pas pure m\u00e9morisation d'un chiffre). La question est plut\u00f4t de reconnaissance d'un concept cl\u00e9 (pr\u00e9paiement) plut\u00f4t que d'un raisonnement multi-\u00e9tapes pouss\u00e9 ; convenable pour un QCM d'examen mais pas tr\u00e8s \u00e9lev\u00e9 en complexit\u00e9.\n- Comp\u00e9tences cognitives : Elle sollicite compr\u00e9hension et application conceptuelle (savoir distinguer types de risques). Pas d'op\u00e9ration quantitative exig\u00e9e \u2014 coh\u00e9rent avec l'objectif p\u00e9dagogique.\n- Qualit\u00e9 des distracteurs : Toutes les options sont cr\u00e9dibles et refl\u00e8tent des erreurs ou confusions courantes (taux d'int\u00e9r\u00eat, liquidit\u00e9, risque op\u00e9rationnel). Aucun distracteur absurde ou involontairement \u00e9limin\u00e9.\n- Pr\u00e9cision num\u00e9rique : Pas de donn\u00e9es chiffr\u00e9es requises ; l'absence de nombres est coh\u00e9rente avec le format et ne pr\u00e9sente pas d'ambigu\u00eft\u00e9.\n- R\u00e9alisme du sc\u00e9nario : Sc\u00e9nario succinct mais r\u00e9aliste et professionnel ; la comparaison avec les obligations d'\u00c9tat est pertinente.\n- Anti-mod\u00e8les : Pas d'absolus trompeurs, pas de pattern \u00e9vident entre options ; longueur des options comparable.\n- Qualit\u00e9 de l'explication : L'explication justifie la s\u00e9lection de B et rappelle le m\u00e9canisme (pr\u00e9payement -> flux impr\u00e9visibles / risque de r\u00e9investissement) ; utile p\u00e9dagogiquement. Elle pourrait toutefois \u00eatre enrichie en expliquant bri\u00e8vement pourquoi les autres options sont moins pertinentes.\n- Clart\u00e9 : Formulation globalement claire en fran\u00e7ais ; encodage des caract\u00e8res accentu\u00e9s (dans l'exemple fourni) peut \u00eatre un artefact technique. L'acronyme \"LNH\" est ambigu dans le contexte francophone et devrait \u00eatre clarifi\u00e9 pour \u00e9viter toute confusion.\n\nConclusion : La question peut \u00eatre approuv\u00e9e telle quelle, avec quelques petites am\u00e9liorations recommand\u00e9es pour la clart\u00e9 et la valeur p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.85,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2300,
+            "completion_tokens": 2203,
+            "total_tokens": 4503
+          }
+        },
+        "timestamp": "2026-01-07T14:22:37.082632"
+      }
+    },
+    {
+      "question_id": "q_0015",
+      "question": "Un acheteur propose une mise de fonds de 18 % pour l'achat d'un logement au prix de 1 200 000 $. Peut-il obtenir une assurance pr\u00eat hypoth\u00e9caire pour financer cet achat ?",
+      "options": {
+        "A": "Non \u2014 la r\u00e8gle de 20 % peut \u00eatre adapt\u00e9e si un coemprunteur apporte un revenu suffisant; avec garantie ou cosignataire, 18 % serait parfois tol\u00e9r\u00e9e.",
+        "B": "Oui \u2014 18 % de 1 200 000 $ est 216 000 $, ce qui r\u00e9duirait le pr\u00eat sous 1 000 000 $ et permettrait selon cette logique l'acc\u00e8s \u00e0 l'assurance.",
+        "C": "Non \u2014 pour un prix d'achat de 1 000 000 $ ou plus, la mise de fonds minimale exig\u00e9e est de 20 %, donc 18 % n'est pas admissible \u00e0 l'assurance.",
+        "D": "Oui \u2014 certains pr\u00eateurs priv\u00e9s acceptent 18 % car la r\u00e8gle des 20 % vise l'assurance f\u00e9d\u00e9rale; l'acheteur pourrait donc \u00e9viter l'exigence d'assurance publique."
+      },
+      "correct_answer": "C",
+      "concept_tested": "R\u00e8gle de mise de fonds minimale pour les pr\u00eats assurables selon la tranche de prix",
+      "difficulty_notes": "Pi\u00e8ge courant : confondre le seuil g\u00e9n\u00e9ral de 20 % avec les r\u00e8gles sp\u00e9cifiques par tranches de prix; ici la tranche \u22651 000 000 $ impose 20 %.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confond assurance f\u00e9d\u00e9rale et possibilit\u00e9s de financement priv\u00e9 : un candidat peut penser que l'assurance n'est requise qu'avec des pr\u00eateurs publics."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Fait un calcul correct du montant mais suppose \u00e0 tort que le seuil s'applique au montant emprunt\u00e9 plut\u00f4t qu'au prix d'achat."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement l'\u00e9valuation du risque (revenu, cosignataire) comme justification pour d\u00e9roger \u00e0 la r\u00e8gle fixe li\u00e9e au prix d'achat."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:11:02.889080",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Pour un prix d'achat de 1 000 000 $ ou plus, l'assurance pr\u00eat hypoth\u00e9caire f\u00e9d\u00e9rale exige une mise de fonds minimale de 20 %, donc une mise de fonds de 18 % sur 1 200 000 $ ne permet pas d'obtenir cette assurance. Cela illustre la r\u00e8gle de mise de fonds minimale selon la tranche de prix qui d\u00e9termine l'admissibilit\u00e9 \u00e0 l'assurance.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.913617",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Synth\u00e8se g\u00e9n\u00e9rale : la question est pertinente, r\u00e9aliste et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle cible une r\u00e8gle sp\u00e9cifique et importante (mise de fonds minimale pour l'assurance pr\u00eat hypoth\u00e9caire sur les logements de 1 M$ et plus) et combine un calcul simple avec l'application d'un crit\u00e8re r\u00e9glementaire, ce qui en fait une bonne question de niveau examen.\n\nPoints forts :\n- Contenu et terminologie appropri\u00e9s \u00e0 la mati\u00e8re (mise de fonds, assurance pr\u00eat hypoth\u00e9caire, seuil de 1 000 000 $).\n- Les nombres n\u00e9cessaires sont fournis et coh\u00e9rents (1 200 000 $, 18 % = 216 000 $, pr\u00eat = 984 000 $).\n- Sc\u00e9nario r\u00e9aliste et repr\u00e9sentatif de situations professionnelles.\n- Distracteurs plausibles : ils refl\u00e8tent des erreurs ou des raisonnements erron\u00e9s que les candidats pourraient commettre (confusion entre montant du pr\u00eat et prix d'achat, r\u00f4le des coemprunteurs/garants, diff\u00e9rence public/priv\u00e9).\n- Explication fournie pour la bonne r\u00e9ponse (C) est correcte dans l'essentiel : elle rappelle la r\u00e8gle cl\u00e9 reliant le seuil de prix d'achat et la mise de fonds minimale.\n\nPoints \u00e0 am\u00e9liorer / \u00e9l\u00e9ments mineurs :\n- L'explication est br\u00e8ve et pourrait \u00eatre plus p\u00e9dagogique en pr\u00e9cisant le calcul et en expliquant pourquoi les autres choix sont incorrects (par exemple montrer 1 200 000 $ \u00d7 18 % = 216 000 $ \u2192 pr\u00eat = 984 000 $, et pr\u00e9ciser que l'exigence se base sur le prix d'achat, pas sur le montant du pr\u00eat).\n- L'option A laisse entendre qu'un coemprunteur, une garantie ou un cosignataire peuvent \u00ab adapter \u00bb la r\u00e8gle de 20 % : ceci risque d'introduire une confusion et pourrait \u00eatre reformul\u00e9 pour \u00eatre clairement faux mais plausiblement motiv\u00e9 (p. ex. indiquer une pratique erron\u00e9e fr\u00e9quemment \u00e9voqu\u00e9e par des candidats).\n- La longueur des options est diverse (A est plus longue). Ce n'est pas r\u00e9dhibitoire ici, mais id\u00e9alement les choix devraient \u00eatre plus homog\u00e8nes en longueur et en style pour \u00e9viter tout biais perceptuel.\n- L'option B utilise correctement le calcul mais applique une logique erron\u00e9e (penser que le crit\u00e8re porte sur le montant du pr\u00eat plut\u00f4t que sur le prix d'achat) \u2014 c'est une bonne distracteur, mais l'explication devrait pointer cette erreur de raisonnement.\n\nConclusion : la question est de bonne qualit\u00e9 et approuvable pour usage en pr\u00e9paration d'examen, sous r\u00e9serve d'am\u00e9liorations mineures de l'explication et d'un l\u00e9ger \u00e9quilibrage du style des options.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.8,
+          "clarity": 0.9,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2258,
+            "completion_tokens": 2251,
+            "total_tokens": 4509
+          }
+        },
+        "timestamp": "2026-01-07T14:22:51.539076"
+      }
+    },
+    {
+      "question_id": "q_0016",
+      "question": "Clara souhaite acheter un condo. Donn\u00e9es : versement hypoth\u00e9caire mensuel pr\u00e9vu 2 200 $, imp\u00f4ts fonciers 250 $/mois, frais de chauffage 150 $/mois, charges de copropri\u00e9t\u00e9 200 $/mois (la banque retient 50 %), revenu brut mensuel 9 000 $. Elle a aussi une mensualit\u00e9 de voiture de 350 $ et deux facilit\u00e9s renouvelables inutilis\u00e9es : carte de cr\u00e9dit avec limite 8 000 $ et marge de cr\u00e9dit avec limite 30 000 $. Le paiement minimal retenu pour ces facilit\u00e9s est de 3 % de la limite. Calculer son coefficient d'ATD et dire si, en se basant sur un seuil maximal de 40 %, elle serait admissible \u00e0 un nouveau pr\u00eat. (R\u00e9ponse concise demand\u00e9e.)",
+      "options": {
+        "A": "ATD = 38,1 %; en appliquant 1 % comme paiement minimal aux facilit\u00e9s, elle serait admissible.",
+        "B": "ATD = 40,2 %; en appliquant une retenue de 50 % aux facilit\u00e9s renouvelables, elle d\u00e9passerait 40 %.",
+        "C": "ATD = 30,0 %; en retenant seulement les charges de logement (GDS), elle serait admissible.",
+        "D": "Coefficient d'ATD = 46,6 %; non, elle d\u00e9passe le seuil de 40 % et ne serait pas admissible."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Calcul du coefficient d'amortissement total de la dette (ATD), incluant paiements hypoth\u00e9caires, frais de logement et paiements minimaux des facilit\u00e9s renouvelables (3 % des limites).",
+      "difficulty_notes": "N\u00e9cessite d'inclure 50 % des charges de copropri\u00e9t\u00e9 et d'appliquer la r\u00e8gle de 3 % sur les limites des facilit\u00e9s renouvelables m\u00eame si elles sont inutilis\u00e9es.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confond GDS (charges logement seules) avec ATD/TDS; calcule uniquement le volet logement et conclut admissibilit\u00e9."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Utilise un taux de paiement minimal (1 %) plus bas que le 3 % r\u00e9glementaire, r\u00e9duisant artificiellement l'ATD."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Applique incorrectement la r\u00e8gle de retenue de 50 % (valable aux charges de copropri\u00e9t\u00e9 ici) aux facilit\u00e9s, modifiant les minimas retenus."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:12:52.167743",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Le calcul de l'ATD inclut le versement hypoth\u00e9caire et les frais de logement retenus (2 200 + 250 + 150 + 100 = 2 700 $), la mensualit\u00e9 de voiture (350 $) et les paiements minimaux des facilit\u00e9s renouvelables (3 % de 8 000 $ = 240 $ et 3 % de 30 000 $ = 900 $, soit 1 140 $). Total des dettes = 2 700 + 350 + 1 140 = 4 190 $, donc ATD = 4 190 / 9 000 = 46,6 %, elle d\u00e9passe 40 % et ne serait pas admissible. Pourquoi C est incorrecte: l'option ne retient que les charges de logement (GDS) et ignore les autres dettes, sous-estimant l'ATD. Pourquoi A est incorrecte: elle applique 1 % aux facilit\u00e9s au lieu des 3 % exig\u00e9s, ce qui r\u00e9duit artificiellement l'ATD. Pourquoi B est incorrecte: elle confond la retenue de 50 % (qui s'applique aux charges de copropri\u00e9t\u00e9) avec une retenue sur les facilit\u00e9s renouvelables, modifiant incorrectement le calcul.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.914618",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Question de bonne qualit\u00e9 et adapt\u00e9e aux examens de finance r\u00e9glementaire canadiens. Elle exige un raisonnement multi\u2011\u00e9tapes r\u00e9aliste (calcul des composantes du service de la dette, application des retenues sur charges et calcul des paiements minimaux des facilit\u00e9s), les distracteurs sont plausibles et bas\u00e9s sur erreurs courantes, et l'explication fournit le calcul complet justifiant la bonne r\u00e9ponse.\n\nCommentaires d\u00e9taill\u00e9s par crit\u00e8re :\n- content_alignment (0.95) : La question utilise la terminologie appropri\u00e9e (ATD, retenue de 50 % sur charges de copropri\u00e9t\u00e9, paiements minimaux \u00e0 3 % des limites) et correspond au contenu attendu d'un chapitre sur la qualification hypoth\u00e9caire. Elle est en fran\u00e7ais correct. Petite r\u00e9serve : l'acronyme GDS appara\u00eet dans une option, sans d\u00e9finition dans l'\u00e9nonc\u00e9 \u2014 acceptable pour un public d'examen mais \u00e0 noter.\n- difficulty_calibration (0.95) : Niveau bien calibr\u00e9 pour un QCM d'examen (n\u00e9cessite plusieurs \u00e9tapes et des conversions simples). La charge de travail est raisonnable pour 60\u201390 s. \n- cognitive_skill (1.00) : Teste le calcul, l'analyse et l'application de r\u00e8gles pratiques (quelle composante inclure), donc comp\u00e9tences cognitives appropri\u00e9es.\n- distractor_quality (0.95) : Les distracteurs sont cr\u00e9dibles, refl\u00e8tent des erreurs fr\u00e9quentes (utiliser 1 % au lieu de 3 %, retenir seulement GDS, mal appliquer la retenue de 50 %), et ne sont pas absurdes. Longueur et style des options sont comparables.\n- numerical_accuracy (1.00) : Toutes les donn\u00e9es n\u00e9cessaires sont pr\u00e9sentes; calculs dans l'explication sont corrects (2 700 $ de frais de logement retenus, +350 $ voiture +1 140 $ paiements minimaux = 4 190 $ ; 4 190/9 000 = 46,6 %). Aucun arrondi ambigu n'est utilis\u00e9.\n- scenario_realism (1.00) : Profil et montants sont r\u00e9alistes; r\u00e8gles appliqu\u00e9es (retenue partielle des charges de condo, paiement minimal des facilit\u00e9s) refl\u00e8tent pratiques courantes des pr\u00eateurs.\n- anti_pattern_detection (0.90) : Pas d'anti\u2011mod\u00e8les majeurs. Les options ne diff\u00e8rent pas par des seule nuances typographiques significatives. L\u00e9g\u00e8re remarque : l'option C introduit l'acronyme GDS \u2014 acceptable mais pourrait l\u00e9g\u00e8rement favoriser ceux familiaris\u00e9s avec la terminologie.\n- explanation_quality (0.95) : L'explication est claire, calcule \u00e9tape par \u00e9tape et explique pourquoi les autres options sont erron\u00e9es \u2014 p\u00e9dagogique et non circulaire.\n- clarity (0.90) : Formulation globalement claire et professionnelle. Petite ambigu\u00eft\u00e9 potentielle : \u00ab la banque retient 50 % \u00bb \u2014 il serait plus explicite de pr\u00e9ciser \u00ab la banque ne retient que 50 % des charges de copropri\u00e9t\u00e9 pour le calcul \u00bb. Aussi, l'\u00e9nonc\u00e9 JSON montr\u00e9 contenait des \u00e9chappements de caract\u00e8res (par ex. \"facilit\u0000\u00e9s\") \u2014 pr\u00e9sumer que c'est un artefact d'encodage et non du texte final.\n\nConclusion : La question est approuv\u00e9e. Elle r\u00e9pond aux crit\u00e8res critiques (alignement, difficult\u00e9, comp\u00e9tences, distracteurs, exactitude num\u00e9rique, r\u00e9alisme, qualit\u00e9 d'explication) et est adapt\u00e9e \u00e0 la pr\u00e9paration aux examens de finance r\u00e9glementaire canadiens.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.95,
+          "cognitive_skill": 1.0,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.9,
+          "overall": 0.96,
+          "_token_usage": {
+            "prompt_tokens": 2446,
+            "completion_tokens": 2468,
+            "total_tokens": 4914
+          }
+        },
+        "timestamp": "2026-01-07T14:22:51.386923"
+      }
+    },
+    {
+      "question_id": "q_0017",
+      "question": "Marc veut utiliser 30 000 $ offerts par son p\u00e8re comme mise de fonds. La banque demande des documents suppl\u00e9mentaires avant d'accepter ces fonds comme mise de fonds admissible. Quel document essentiel doit-il fournir pour que le don soit accept\u00e9 sans \u00eatre trait\u00e9 comme une dette ?",
+      "options": {
+        "A": "Une lettre de pr\u00eat sign\u00e9e pr\u00e9cisant que le parent pr\u00eate les 30 000 $ et les modalit\u00e9s de remboursement, jointe \u00e0 une preuve de provenance des fonds.",
+        "B": "Un relev\u00e9 bancaire montrant le transfert des 30 000 $ et une lettre de l'acheteur confirmant qu'il accepte ces fonds comme mise de fonds.",
+        "C": "Un affidavit notari\u00e9 du p\u00e8re indiquant son intention de faire un don, accompagn\u00e9 d'un relev\u00e9 bancaire prouvant l'origine des 30 000 $.",
+        "D": "Une lettre de don sign\u00e9e confirmant que les fonds constituent un don et qu'ils n'ont pas \u00e0 \u00eatre rembours\u00e9s, accompagn\u00e9e d'une preuve de provenance des fonds."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Exigences relatives aux sources de la mise de fonds : distinction entre fonds pr\u00eat\u00e9s et dons, et documentation requise pour les dons familiaux.",
+      "difficulty_notes": "Pi\u00e8ge courant : une simple preuve de d\u00e9p\u00f4t n'est pas suffisante; il faut une lettre explicitant que le don n'est pas remboursable et souvent des relev\u00e9s prouvant l'origine des fonds.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser qu'un document formel d\u00e9crivant le transfert et ses conditions suffit, confondant preuve de transfert et preuve de don."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait estimer qu'un acte notari\u00e9 d'intention et un relev\u00e9 bancaire constituent une preuve formelle, croyant que l'intention notari\u00e9e remplace la lettre de non-remboursement."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire qu'une preuve de transfert plus l'acceptation de l'acheteur \u00e9tablissent la nature des fonds, en confondant preuve de r\u00e9ception et attestation du donateur."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:12:52.167743",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. La banque demande une lettre de don sign\u00e9e du parent confirmant que les 30 000 $ sont un don non remboursable, accompagn\u00e9e d'une preuve de provenance, afin de s'assurer que ces fonds ne constituent pas une dette qui augmenterait le passif de l'emprunteur. Cette documentation permet au pr\u00eateur de distinguer un don (qui r\u00e9duit le besoin de financement) d'un pr\u00eat familial qui repr\u00e9senterait un engagement de remboursement et augmenterait le risque de cr\u00e9dit. \nPourquoi A est incorrecte: A d\u00e9crit une lettre de pr\u00eat avec modalit\u00e9s de remboursement, ce qui cr\u00e9e une dette et emp\u00eache l'acceptation des fonds comme mise de fonds non remboursable. \nPourquoi C est incorrecte: Un affidavit seul n'est g\u00e9n\u00e9ralement pas \u00e9quivalent \u00e0 la lettre de don formelle exig\u00e9e par les pr\u00eateurs pour attester de l'absence d'obligation de remboursement. \nPourquoi B est incorrecte: Un relev\u00e9 bancaire et une lettre de l'acheteur n'\u00e9tablissent pas que le parent a renonc\u00e9 \u00e0 tout droit de remboursement et n'apportent pas la d\u00e9claration formelle requise du donateur.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.914618",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e, r\u00e9aliste et directement applicable au domaine du financement hypoth\u00e9caire au Canada. Elle utilise une formulation en fran\u00e7ais correcte (\u00e0 l'exception d'artefacts d'encodage Unicode dans la version fournie) et emploie la terminologie attendue (lettre de don / preuve de provenance / mise de fonds non remboursable). D\u00e9tails par crit\u00e8re :\n\n- Alignement du contenu (1.0) : La question correspond clairement \u00e0 la mati\u00e8re r\u00e9glementaire sur les documents exig\u00e9s par les pr\u00eateurs pour accepter un don comme mise de fonds. Le libell\u00e9 est appropri\u00e9.\n\n- Calibration de la difficult\u00e9 (0.8) : Il s'agit d'une question de niveau connaissance/application \u2014 plut\u00f4t directe. Pour un examen r\u00e9glementaire, ce type de question est pertinent, mais elle est relativement simple (rappel d'une exigence documentaire). Le niveau est acceptable pour un QCM mais n'exige pas un raisonnement complexe.\n\n- Ciblage des comp\u00e9tences cognitives (0.8) : La question teste l'application d'une r\u00e8gle pratique (quelle documentation est requise) et permet l'\u00e9limination logique des distracteurs. Ce n'est pas un exercice analytique multi-\u00e9tapes, mais cela reste une comp\u00e9tence utile et v\u00e9rifiable.\n\n- Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et repr\u00e9sentent des erreurs courantes (lettre de pr\u00eat confondue avec don, preuve de provenance seule, affidavit vs lettre de don). Ils ne sont pas absurdes et peuvent pi\u00e9ger des candidats insuffisamment pr\u00e9cis.\n\n- Pr\u00e9cision num\u00e9rique (1.0) : Le montant est fourni et n'introduit aucune ambigu\u00eft\u00e9 de calcul. Aucun \u00e9l\u00e9ment num\u00e9rique manquant.\n\n- R\u00e9alisme du sc\u00e9nario (1.0) : Le sc\u00e9nario est tout \u00e0 fait r\u00e9aliste et refl\u00e8te une situation fr\u00e9quente en demandes de pr\u00eat hypoth\u00e9caire.\n\n- D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'anti-mod\u00e8les majeurs. Les options sont de longueurs comparables et il n'y a pas d'utilisation inappropri\u00e9e de termes absolus. L\u00e9g\u00e8re variation de longueur mais justifi\u00e9e.\n\n- Qualit\u00e9 de l'explication (0.9) : L'explication fournie justifie bien pourquoi la lettre de don+preuve d'origine est requise et explique succinctement pourquoi A, B et C sont incorrectes. Elle est p\u00e9dagogique et non circulaire.\n\n- Clart\u00e9 et lisibilit\u00e9 (0.9) : Le fran\u00e7ais est clair et professionnel. \u00c0 noter : la repr\u00e9sentation des caract\u00e8res accentu\u00e9s dans l'\u00e9nonc\u00e9 fourni contient des s\u00e9quences d'\u00e9chappement Unicode (p. ex. \"\\u00e9\"). Dans une version finale pour examen, ces artefacts doivent \u00eatre rendus correctement en caract\u00e8res accentu\u00e9s.\n\nConclusion : La question respecte les normes de qualit\u00e9 et est appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne. Elle peut \u00eatre utilis\u00e9e telle quelle apr\u00e8s correction de l'encodage des caract\u00e8res si n\u00e9cessaire.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.88,
+          "_token_usage": {
+            "prompt_tokens": 2367,
+            "completion_tokens": 1761,
+            "total_tokens": 4128
+          }
+        },
+        "timestamp": "2026-01-07T14:22:50.288315"
+      }
+    },
+    {
+      "question_id": "q_0018",
+      "question": "Sophie ach\u00e8te une maison au prix de 1 200 000 $. Quelle mise de fonds minimale s'applique et la demande peut\u2011elle \u00eatre assur\u00e9e par un programme d'assurance pr\u00eat hypoth\u00e9caire ?",
+      "options": {
+        "A": "Mise de fonds minimale de 10 % (120 000 $) et la demande peut \u00eatre assur\u00e9e par le programme d'assurance pr\u00eat hypoth\u00e9caire.",
+        "B": "Mise de fonds minimale de 20 % (240 000 $) et le pr\u00eat n'est pas admissible \u00e0 l'assurance pr\u00eat hypoth\u00e9caire.",
+        "C": "Mise de fonds minimale de 20 % (240 000 $) et le pr\u00eat serait assurable si le ratio pr\u00eat\u2011valeur est inf\u00e9rieur \u00e0 80 %.",
+        "D": "Mise de fonds minimale de 25 % (300 000 $) et la demande peut \u00eatre assur\u00e9e si la mise d\u00e9passe 20 %."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Seuil de 1 million de dollars pour l'assurance hypoth\u00e9caire : pr\u00eats > 1 M$ exigent au moins 20 % de mise de fonds et ne sont pas assurables.",
+      "difficulty_notes": "Peut induire en erreur en faisant appliquer les taux \u00e9chelonn\u00e9s (5 % / 10 %) jusqu'\u00e0 1 M$; ici le seuil >1 M$ impose directement 20 %.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la r\u00e8gle de 5/10 % applicable aux portions jusqu'\u00e0 1 M$ avec l'exigence pour les pr\u00eats > 1 M$."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique correctement le concept de ratio pr\u00eat\u2011valeur mais inverse la condition d'assurabilit\u00e9 li\u00e9e au montant du pr\u00eat."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Calcul de la mise de fonds plausible, mais suppose \u00e0 tort qu'une mise >20 % rend un pr\u00eat > 1 M$ assur eligible."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:12:52.167743",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Pour les pr\u00eats exc\u00e9dant 1 000 000 $, l'assurance pr\u00eat hypoth\u00e9caire n'est pas offerte; la mise de fonds minimale exig\u00e9e pour cet achat de 1 200 000 $ est donc 20 %, soit 240 000 $, et le pr\u00eat ne peut pas \u00eatre assur\u00e9. Pourquoi A est incorrecte: A affirme \u00e0 tort qu'un achat >1 M$ peut \u00eatre assur\u00e9 avec 10 % de mise de fonds. Pourquoi C est incorrecte: C donne correctement 20 % mais suppose \u00e0 tort que le pr\u00eat serait assurable si le ratio pr\u00eat\u2011valeur <80 %, ce qui contrevient \u00e0 l'interdiction pour les pr\u00eats >1 M$. Pourquoi D est incorrecte: D propose une exigence de 25 % ou l'assurance si la mise d\u00e9passe 20 %, alors qu'en r\u00e9alit\u00e9 les pr\u00eats >1 M$ ne sont pas assurables quelles que soient les mises sup\u00e9rieures \u00e0 20 %.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.915617",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement avec le contenu et le programme (1.0) : La question porte directement sur une r\u00e8gle r\u00e9glementaire et pratique cl\u00e9 (assurabilit\u00e9 des pr\u00eats hypoth\u00e9caires et exigence minimale de mise de fonds pour les achats > $1 000 000). La terminologie est appropri\u00e9e et la formulation est en fran\u00e7ais correct.\n\n2) Calibration de la difficult\u00e9 (0.9) : Niveau adapt\u00e9 \u00e0 un examen r\u00e9glementaire : le candidat doit conna\u00eetre la r\u00e8gle sp\u00e9cifique (pr\u00eats > $1 M non assurables) et effectuer un calcul simple (20 % de $1 200 000). Ce n'est pas excessivement trivial mais reste r\u00e9alisable en 60\u201390 secondes. Point retir\u00e9 l\u00e9g\u00e8rement parce que la r\u00e9solution est en grande partie m\u00e9moire + calcul \u00e9l\u00e9mentaire plut\u00f4t qu'un raisonnement multi\u2011\u00e9tapes complexe.\n\n3) Ciblage des comp\u00e9tences cognitives (0.9) : Teste l'application d'une r\u00e8gle normative et un calcul num\u00e9rique; exige d'\u00e9liminer des distracteurs plausibles. Il ne requiert pas d'analyse longue, mais mobilise des comp\u00e9tences pertinentes pour l'examen.\n\n4) Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs typiques : A confond avec le seuil de mise de fonds pour montants plus bas; C applique la logique LTV sans tenir compte de l'interdiction > $1 M; D invente un seuil de 25 %. Ils sont factuellement coh\u00e9rents dans d'autres contextes et n'ont pas de formulations absurde.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : Tous les nombres n\u00e9cessaires sont fournis; calcul clair (20 % de $1 200 000 = $240 000); pas d'ambigu\u00eft\u00e9 d'unit\u00e9s ni d'arrondis.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario simple et professionnel \u2014 achat r\u00e9sidentiel au Canada \u2014 parfaitement r\u00e9aliste et pertinent pour la pratique.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.95) : Pas d'utilisation de mots absolus incorrects, pas de r\u00e9p\u00e9tition suspecte, et les options ont des longueurs comparables. Un l\u00e9ger point en moins car la formulation de C et B partage la m\u00eame valeur num\u00e9rique (20 %) ce qui peut cr\u00e9er un pattern mineur, mais c'est intentionnel pour tester la r\u00e8gle d'assurabilit\u00e9 et acceptable.\n\n8) Qualit\u00e9 de l'explication (0.9) : L'explication fournie justifie correctement la r\u00e9ponse (interdiction d'assurance pour pr\u00eats > $1 M) et explique bri\u00e8vement pourquoi chaque distracteur est incorrect. Elle est p\u00e9dagogique et suffisante pour la correction. L\u00e9g\u00e8re retenue car l'explication pourrait inclure la r\u00e9f\u00e9rence explicite \u00e0 la r\u00e8gle (ex. seuil de $1 000 000) et pourquoi A et D sont irr\u00e9alistes dans ce contexte.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : Formulation claire, pas de r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb, bonne grammaire et lisibilit\u00e9.\n\nSynth\u00e8se : La question est bien construite, pertinente et r\u00e9pond aux normes pour un QCM d'examen en finance r\u00e9glementaire canadienne. Elle teste un point r\u00e8glementaire-cl\u00e9 et comporte des distracteurs p\u00e9dagogiques.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.95,
+          "_token_usage": {
+            "prompt_tokens": 2295,
+            "completion_tokens": 1771,
+            "total_tokens": 4066
+          }
+        },
+        "timestamp": "2026-01-07T14:22:53.422167"
+      }
+    },
+    {
+      "question_id": "q_0020",
+      "question": "La banque offre \u00e0 B\u00e9atrice un taux hypoth\u00e9caire de 4,00 %. Selon la simulation de crise, \u00e0 quel taux admissible minimal doit-elle pouvoir se qualifier pour obtenir le pr\u00eat ?",
+      "options": {
+        "A": "5,50 % (taux de l\u2019emprunteur + 1,50 %, soit 4,00 % + 1,50 %)",
+        "B": "5,25 % (plancher r\u00e9glementaire pour la simulation de crise)",
+        "C": "6,00 % (taux de l\u2019emprunteur + 2,00 %, soit 4,00 % + 2,00 %).",
+        "D": "7,25 % (5,25 % + marge r\u00e9glementaire de 2,00 % appliqu\u00e9e)"
+      },
+      "correct_answer": "C",
+      "concept_tested": "R\u00e8gle de la simulation de crise (stress test) : qualifier au taux le plus \u00e9lev\u00e9 entre 5,25 % et taux offert + 2,00 %",
+      "difficulty_notes": "Peut pr\u00eater \u00e0 confusion avec l\u2019exigence fixe de 5,25 %; il faut comparer correctement les deux options et conna\u00eetre l\u2019exception pour les renouvellements si l\u2019emprunteur ne change pas d\u2019institution.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Appuie sur le plancher r\u00e9glementaire de 5,25 % sans comparer au taux offert + 2,00 %"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Effectue correctement l\u2019addition mais utilise une marge de 1,50 % au lieu de 2,00 %"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond l\u2019application cumulative du plancher 5,25 % et du suppl\u00e9ment de 2,00 %, en les additionnant"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:14:39.653253",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. La banque doit qualifier B\u00e9atrice au taux le plus \u00e9lev\u00e9 entre le plancher r\u00e9glementaire de 5,25 % et le taux offert major\u00e9 de 2,00 %; ici 4,00 % + 2,00 % = 6,00 %, donc le taux de qualification minimal est 6,00 %. Cela illustre la r\u00e8gle de la simulation de crise (stress test) qui prot\u00e8ge contre une sous-estimation du co\u00fbt futur du cr\u00e9dit.\n\nPourquoi B est incorrecte: 5,25 % est le plancher mais il est inf\u00e9rieur \u00e0 6,00 % dans ce cas, donc non retenu.\nPourquoi A est incorrecte: 5,50 % correspondrait \u00e0 une majoration de 1,50 %, alors que la r\u00e8gle exige +2,00 % au taux offert.\nPourquoi D est incorrecte: 7,25 % r\u00e9sulte d'une addition erron\u00e9e (5,25 % + 2,00 %) qui m\u00e9lange le plancher et la marge au lieu d'utiliser le taux offert + 2,00 %.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.916617",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral: Question solide et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Points forts :\n- Alignement clair avec le th\u00e8me r\u00e9glementaire (simulation de crise / \"stress test\"); terminologie correcte et pertinente.\n- Calcul direct mais conceptuel (choisir le maximum entre le plancher r\u00e9glementaire et le taux offert + majoration), ce qui \u00e9value l'application d'une r\u00e8gle importante.\n- Distracteurs bien construits et plausibles \u2014 ils refl\u00e8tent des erreurs fr\u00e9quentes (appliquer +1,50 %, retenir le plancher sans comparer, ou combiner incorrectement plancher et marge), ce qui favorise une v\u00e9ritable logique d'\u00e9limination.\n- Donn\u00e9es num\u00e9riques compl\u00e8tes et non ambigu\u00ebs (unit\u00e9s en % clairement indiqu\u00e9es). Aucun arrondi ou hypoth\u00e8se cach\u00e9e.\n- Sc\u00e9nario r\u00e9aliste et pr\u00e9sentation en fran\u00e7ais correct.\n- L'explication fournie est claire, p\u00e9dagogique et justifie pourquoi la r\u00e9ponse C est correcte; les distracteurs sont aussi bri\u00e8vement expliqu\u00e9s.\n\nAspects mineurs \u00e0 consid\u00e9rer :\n- Difficult\u00e9 : question relativement simple (application directe d'une r\u00e8gle + petit calcul). Pour un examen de niveau avanc\u00e9, elle conviendrait mieux comme question de base ou dans une section consacr\u00e9e aux fondamentaux.\n- La formulation \u00ab taux admissible minimal \u00bb est compr\u00e9hensible, mais on pourrait pr\u00e9ciser \u00ab taux de qualification \u00bb ou \u00ab taux de qualification minimal utilis\u00e9 pour \u00e9valuer la capacit\u00e9 d'emprunt \u00bb pour \u00e9liminer toute ambigu\u00eft\u00e9 terminologique pour certains candidats.\n- Pour une clart\u00e9 compl\u00e8te, pr\u00e9ciser si tous les taux sont annuels et si la majoration est en points de pourcentage absolus (ici oui, mais expliciter peut aider).",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2256,
+            "completion_tokens": 1519,
+            "total_tokens": 3775
+          }
+        },
+        "timestamp": "2026-01-07T14:23:14.523508"
+      }
+    },
+    {
+      "question_id": "q_0022",
+      "question": "Client : Marie choisit un pr\u00eat hypoth\u00e9caire \u00e0 taux variable avec mensualit\u00e9s fixes. Que se passe-t-il imm\u00e9diatement pour la part du paiement affect\u00e9e au capital lorsque les taux d\u2019int\u00e9r\u00eat baissent?",
+      "options": {
+        "A": "La part du paiement affect\u00e9e au capital reste constante, seule la dur\u00e9e d'amortissement se r\u00e9ajuste.",
+        "B": "La part du paiement au capital augmente, mais les mensualit\u00e9s sont recalcul\u00e9es pour conserver la dur\u00e9e.",
+        "C": "La part du paiement affect\u00e9e aux int\u00e9r\u00eats augmente, car on calcule les int\u00e9r\u00eats sur le capital initial du pr\u00eat.",
+        "D": "La part du paiement affect\u00e9e au capital augmente, r\u00e9duisant le solde du pr\u00eat plus rapidement."
+      },
+      "correct_answer": "D",
+      "concept_tested": "M\u00e9canique d\u2019amortissement d\u2019un pr\u00eat hypoth\u00e9caire \u00e0 taux variable (int\u00e9r\u00eats calcul\u00e9s sur solde d\u00e9croissant).",
+      "difficulty_notes": "N\u00e9cessite de comprendre l\u2019effet inverse quand les taux augmentent (moins de capital rembours\u00e9) et les mesures possibles (prolongation de l\u2019amortissement ou conversion forc\u00e9e).",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion avec les pr\u00eats \u00e0 principal constant o\u00f9 la part du capital ne varie pas, applicable \u00e0 un autre type d'amortissement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Certains contrats ajustent la mensualit\u00e9 pour maintenir la dur\u00e9e ; le candidat transpose cette pratique au cas courant des mensualit\u00e9s fixes."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Erreur de calcul hypoth\u00e9tique : confondre int\u00e9r\u00eats sur capital initial avec int\u00e9r\u00eats sur solde d\u00e9croissant, ce qui inverse l'effet attendu."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:16:42.675903",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Avec un pr\u00eat \u00e0 taux variable et des mensualit\u00e9s fixes, une baisse du taux r\u00e9duit imm\u00e9diatement la part des int\u00e9r\u00eats calcul\u00e9s sur le solde courant, donc la proportion du paiement affect\u00e9e au capital augmente. En cons\u00e9quence le solde du pr\u00eat diminue plus rapidement tant que les mensualit\u00e9s restent constantes, ce qui illustre l'amortissement sur un solde d\u00e9croissant.\n\nPourquoi A est incorrecte: La part au capital n'est pas constante sous mensualit\u00e9s fixes; elle varie quand le taux change.\nPourquoi B est incorrecte: Cette option suppose un recalcul des mensualit\u00e9s pour conserver la dur\u00e9e, ce qui n'est pas le m\u00e9canisme standard des mensualit\u00e9s fixes o\u00f9 c'est la composition capital/int\u00e9r\u00eat qui change.\nPourquoi C est incorrecte: Une baisse du taux r\u00e9duit la portion int\u00e9r\u00eats (calcul\u00e9e sur le solde), elle ne l'augmente pas.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.917617",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Ad\u00e9quation au contenu (1.0) : La question traite d'un concept fondamental en pr\u00eats hypoth\u00e9caires (pr\u00eat \u00e0 taux variable avec mensualit\u00e9s fixes). La terminologie utilis\u00e9e est correcte et pertinente pour un examen de finance r\u00e9glementaire. La formulation est en fran\u00e7ais professionnel.\n\n2) Calibration de la difficult\u00e9 (0.8) : La question demande une compr\u00e9hension conceptuelle (comment la composition capital/int\u00e9r\u00eats change quand le taux baisse) plut\u00f4t qu'un simple rappel. Elle est appropri\u00e9e pour un QCM d'examen (r\u00e9ponse attendue en 60\u201390 secondes pour un candidat pr\u00e9par\u00e9). Elle n'est pas excessivement complexe mais n'est pas non plus triviale.\n\n3) Comp\u00e9tences cognitives (0.9) : La question exige une application et un raisonnement qualitatif (comprendre l'impact imm\u00e9diat d'une baisse de taux sur la ventilation paiement). Elle teste la compr\u00e9hension plut\u00f4t que la m\u00e9moire factuelle seule.\n\n4) Qualit\u00e9 des distracteurs (0.8) : Les distracteurs sont, pour la plupart, plausibles et repr\u00e9sentent des erreurs courantes (par ex. croire que la part au capital reste constante ou que le pr\u00eateur recalcule les mensualit\u00e9s automatiquement). Le distracteur C est moins plausible (affirme l'inverse effectif) et pourrait \u00eatre am\u00e9lior\u00e9 pour \u00eatre plus cr\u00e9dible, mais aucun distracteur n'est absurde ou grammaticalement incorrect.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : La question est conceptuelle et ne n\u00e9cessite pas de donn\u00e9es num\u00e9riques. Il n'y a pas d'hypoth\u00e8ses cach\u00e9es ni d'ambigu\u00eft\u00e9 d'unit\u00e9s.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Le sc\u00e9nario client (Marie) est r\u00e9aliste et directement applicable \u00e0 la pratique professionnelle.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Pas de formulations trompeuses, d'absolus inappropri\u00e9s ou d'options qui diff\u00e8rent uniquement par tournure. Les longueurs d'options sont comparables. Aucun pattern suspect \u00e9vident.\n\n8) Qualit\u00e9 de l'explication (1.0) : L'explication fournie est claire et p\u00e9dagogique : elle explique le m\u00e9canisme (baisse du taux \u2192 baisse des int\u00e9r\u00eats calcul\u00e9s \u2192 hausse de la part du paiement affect\u00e9e au capital \u2192 solde diminue plus vite) et indique pourquoi les autres options sont incorrectes.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : La question et les options sont formul\u00e9es clairement en fran\u00e7ais professionnel. (Remarque mineure : dans l'\u00e9nonc\u00e9 fourni apparaissent des encodages Unicode \u00e9chapp\u00e9s comme \"\\u00e9\", probablement dus au format d'export \u2014 cela n'affecte pas le fond mais il est pr\u00e9f\u00e9rable de corriger l'encodage pour la version finale.)\n\nConclusion : La question est adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire canadienne. Elle est correcte, bien cibl\u00e9e et p\u00e9dagogique. Elle peut \u00eatre utilis\u00e9e telle quelle apr\u00e8s une correction mineure d'encodage si n\u00e9cessaire.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2242,
+            "completion_tokens": 1970,
+            "total_tokens": 4212
+          }
+        },
+        "timestamp": "2026-01-07T14:23:20.691599"
+      }
+    },
+    {
+      "question_id": "q_0023",
+      "question": "Clients : Omar et Lina ach\u00e8tent une maison de 650 000 $ avec une mise de fonds de 32 500 $ (5 %). Calculez la prime d\u2019assurance hypoth\u00e9caire SCHL (payable en une fois ou int\u00e9gr\u00e9e au pr\u00eat).",
+      "options": {
+        "A": "Prime calcul\u00e9e sur le prix: 650 000 $ \u00d7 4,00 % = 26 000 $",
+        "B": "Prime int\u00e9gr\u00e9e: 25 729 $ (calcul sur pr\u00eat major\u00e9)",
+        "C": "24 700 $ (montant du pr\u00eat 617 500 $ \u00d7 prime 4,00 %).",
+        "D": "Prime sur la mise de fonds: 32 500 $ \u00d7 4,00 % = 1 300 $"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Calcul de la prime d\u2019assurance de pr\u00eat hypoth\u00e9caire SCHL selon le pourcentage de mise de fonds et application sur le montant du pr\u00eat.",
+      "difficulty_notes": "Exige de d\u00e9terminer d\u2019abord le montant du pr\u00eat puis d\u2019appliquer le bon taux de prime; pi\u00e8ge fr\u00e9quent : appliquer le pourcentage \u00e0 la valeur de la propri\u00e9t\u00e9 au lieu du montant du pr\u00eat.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Applique correctement le taux de 4,00 % mais confond la base, en taxant le prix d'achat au lieu du montant du pr\u00eat."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Calcule la prime comme si elle \u00e9tait int\u00e9gr\u00e9e au pr\u00eat; m\u00e9thode valide mais diff\u00e9rente de la prime unique demand\u00e9e."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la base assur\u00e9e avec la mise de fonds; applique le taux de prime sur le d\u00e9p\u00f4t plut\u00f4t que sur le pr\u00eat assur\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:16:42.675903",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. La prime SCHL se calcule en pourcentage selon la mise de fonds mais s'applique au montant du pr\u00eat (prix d'achat moins la mise de fonds) : 650 000 $ \u2212 32 500 $ = 617 500 $, puis 617 500 $ \u00d7 4,00 % = 24 700 $. C'est l'application directe du concept test\u00e9 : taux de prime li\u00e9 \u00e0 la mise de fonds, calcul\u00e9 sur le pr\u00eat.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.917617",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est bien construite pour tester la comp\u00e9tence pratique de calcul de la prime d\u2019assurance hypoth\u00e9caire (SCHL) et convient \u00e0 une \u00e9valuation de niveau examen. Elle est en fran\u00e7ais correct, r\u00e9aliste et les chiffres fournis suffisent pour obtenir la bonne r\u00e9ponse par un raisonnement en deux \u00e9tapes (calculer le montant du pr\u00eat puis appliquer le taux de prime). D\u00e9tails par crit\u00e8re :\n\n- Alignement avec le contenu : Excellent. La formulation et le concept test\u00e9 (prime appliqu\u00e9e au montant du pr\u00eat) sont corrects et clairement li\u00e9s au domaine vis\u00e9.\n\n- Calibration de la difficult\u00e9 : Bonne. La question exige une application en deux \u00e9tapes mais reste adapt\u00e9e au temps allou\u00e9 pour un QCM (\u2248 60\u201390 s). Ce n\u2019est pas du simple rep\u00e9rage de mot-cl\u00e9, mais ce n\u2019est pas non plus excessivement complexe.\n\n- Ciblage des comp\u00e9tences cognitives : Ad\u00e9quat. Elle teste une application num\u00e9rique concr\u00e8te (calcul) et implique un raisonnement num\u00e9rique s\u00e9quentiel. Le niveau cognitif est appropri\u00e9 pour un examen professionnel.\n\n- Qualit\u00e9 des distracteurs : Bonne. Les distracteurs repr\u00e9sentent des erreurs plausibles (calculer la prime sur le prix d\u2019achat, calculer sur la mise de fonds, proposer un montant li\u00e9 \u00e0 l\u2019int\u00e9gration de la prime) ; ils ne sont pas absurdes. Quelques distracteurs auraient pu \u00eatre l\u00e9g\u00e8rement mieux libell\u00e9s mais restent valides.\n\n- Pr\u00e9cision num\u00e9rique : Tr\u00e8s bonne. Tous les nombres n\u00e9cessaires sont pr\u00e9sents et coh\u00e9rents ; le calcul m\u00e8ne sans ambigu\u00eft\u00e9 \u00e0 24 700 $. L\u2019\u00e9nonc\u00e9 n\u2019indique pas explicitement le tableau des taux, mais l\u2019option correcte et l\u2019explication font clairement appara\u00eetre le taux de 4,00 %, ce qui est acceptable dans le contexte d\u2019un examen o\u00f9 le candidat doit conna\u00eetre la relation taux/mise de fonds.\n\n- R\u00e9alisme du sc\u00e9nario : Excellent. Montants et contexte client (achat immobilier, mise de fonds) sont plausibles et professionnels.\n\n- D\u00e9tection des anti-mod\u00e8les : Faible pr\u00e9sence d\u2019anti-mod\u00e8les. Une l\u00e9g\u00e8re diff\u00e9rence de longueur de formulation existe (B plus longue) mais sans effet perturbateur notable. Les options sont distinctes et testent des erreurs typiques.\n\n- Qualit\u00e9 de l\u2019explication : Bonne. L\u2019explication indique clairement la m\u00e9thode (prix \u2212 mise de fonds = pr\u00eat ; appliquer le taux) et montre le calcul menant \u00e0 la bonne r\u00e9ponse. L\u2019explication pourrait n\u00e9anmoins \u00eatre enrichie par une br\u00e8ve justification sur pourquoi les autres options sont incorrectes.\n\n- Clart\u00e9 : Tr\u00e8s bonne. \u00c9nonc\u00e9 et options sont compr\u00e9hensibles et bien formul\u00e9s.\n\nConclusion : La question satisfait les exigences de qualit\u00e9 pour un QCM de finance r\u00e9glementaire canadienne et peut \u00eatre approuv\u00e9e pour l\u2019utilisation en examen ou pr\u00e9paration d\u2019examen.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.8833333333,
+          "_token_usage": {
+            "prompt_tokens": 2146,
+            "completion_tokens": 2250,
+            "total_tokens": 4396
+          }
+        },
+        "timestamp": "2026-01-07T14:23:26.189686"
+      }
+    },
+    {
+      "question_id": "q_0025",
+      "question": "Client ach\u00e8te une maison au prix de 500 000 $ et dispose d\u00e9j\u00e0 d\u2019une mise de fonds de 5 %. Combien d\u2019argent liquide minimum doit-il pr\u00e9voir en plus de la mise de fonds pour les frais de cl\u00f4ture selon les recommandations usuelles?",
+      "options": {
+        "A": "Pr\u00e9voir 1 % du prix d'achat, soit 5 000 $.",
+        "B": "Estimer 3 % du prix d'achat pour frais, soit 15 000 $.",
+        "C": "Pr\u00e9voir 2 % mais ajouter 1 500 $ pour taxes et notaire.",
+        "D": "Au minimum 2 % du prix d\u2019achat, soit 10 000 $."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Planification des frais de cl\u00f4ture (estimation des co\u00fbts suppl\u00e9mentaires \u00e0 la cl\u00f4ture)",
+      "difficulty_notes": "N\u00e9cessite de distinguer la mise de fonds (5 %) des frais de cl\u00f4ture (2\u20135 %) et d\u2019appliquer le pourcentage au prix d\u2019achat; pi\u00e8ge fr\u00e9quent : additionner les pourcentages au lieu de calculer le montant des frais s\u00e9par\u00e9ment.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Semble \u00e9conomiquement attractif et le calcul est correct, mais suppose \u00e0 tort qu'1 % suffit."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Reprend une valeur m\u00e9diane plausible de la fourchette 2\u20135 %, mais oublie que le minimum recommand\u00e9 est 2 %."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Combine correctement co\u00fbts en % et frais fixes (notaire/taxes), mais introduit un montant fixe en plus du minimum recommand\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:18:19.660930",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. La recommandation courante est de pr\u00e9voir environ 2 % du prix d'achat pour les frais de cl\u00f4ture; sur 500 000 $, cela correspond \u00e0 10 000 $ en plus de la mise de fonds de 5 %. Cette r\u00e8gle pratique couvre les frais usuels (\u00e9valuation, assurances, frais administratifs, ajustements) et sert \u00e0 planifier des liquidit\u00e9s suffisantes \u00e0 la cl\u00f4ture.\n\nPourquoi A est incorrecte: 1 % (5 000 $) sous-estime g\u00e9n\u00e9ralement les frais r\u00e9els et risque de laisser l'acheteur sans liquidit\u00e9s suffisantes.\nPourquoi B est incorrecte: 3 % (15 000 $) surestime la provision n\u00e9cessaire pour la plupart des transactions standard.\nPourquoi C est incorrecte: proposer 2 % plus 1 500 $ ajoute un montant fixe non standard et risque de double-compter des \u00e9l\u00e9ments normalement inclus dans l'estimation globale de ~2 %.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.918617",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : la question est globalement adapt\u00e9e \u00e0 un examen de finance immobili\u00e8re/r\u00e8glementaire canadienne. Le sc\u00e9nario est r\u00e9aliste (achat d'une maison, calcul d'un pourcentage de frais de cl\u00f4ture) et les options propos\u00e9es sont plausibles et bien calibr\u00e9es pour tester la connaissance d'une r\u00e8gle pratique (pr\u00e9voir \u22482 %). L'explication fournie identifie correctement la bonne option et explique succinctement pourquoi les autres sont moins appropri\u00e9es.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement contenu (0.90) : la question porte clairement sur une pratique courante en financement immobilier (pr\u00e9vision des frais de cl\u00f4ture), terme et contexte appropri\u00e9s ; formulation en fran\u00e7ais correcte. \n- Calibration difficult\u00e9 (0.75) : difficult\u00e9 mod\u00e9r\u00e9e \u2014 il s'agit d'appliquer une r\u00e8gle empirique puis de calculer 2 % de 500 000 $. C'est simple mais pertinent pour un examen de niveau r\u00e9glementaire ; toutefois ce n'est pas un item de haut niveau cognitif, ce qui justifie un score l\u00e9g\u00e8rement inf\u00e9rieur \u00e0 l'excellent. \n- Comp\u00e9tences test\u00e9es (0.80) : m\u00e9lange d'application d'une r\u00e8gle pratique et d'un calcul simple ; le candidat doit conna\u00eetre la r\u00e8gle (2 %) et effectuer le calcul. Bon exercice d'application mais peu d'analyse multi-\u00e9tapes. \n- Qualit\u00e9 des distracteurs (0.75) : A et B sont des distracteurs plausibles (sous-estimation / surestimation). Le distracteur C est moins bien formul\u00e9 (introduit un ajout fixe de 1 500 $ sans donner le total), ce qui cr\u00e9e une l\u00e9g\u00e8re incoh\u00e9rence de pr\u00e9sentation par rapport aux autres options. Dans l'ensemble, les distracteurs sont raisonnables mais C pourrait \u00eatre am\u00e9lior\u00e9. \n- Pr\u00e9cision num\u00e9rique (0.80) : tous les nombres n\u00e9cessaires sont fournis pour obtenir la bonne r\u00e9ponse; le calcul est direct. Cependant C est ambigu\u00eb (ne donne pas le total) et peut cr\u00e9er une h\u00e9sitation inutile. \n- R\u00e9alisme du sc\u00e9nario (0.90) : situation r\u00e9aliste et repr\u00e9sentative des conseils pratiques donn\u00e9s aux acheteurs. \n- Anti-mod\u00e8les (0.80) : pas de mots absolus probl\u00e9matiques ; l\u00e9g\u00e8re diff\u00e9rence de longueur pour C mais sans effet majeur. Aucune r\u00e9p\u00e9tition manifeste de pattern nuisible. \n- Qualit\u00e9 de l'explication (0.80) : l'explication identifie pourquoi D est correcte et donne une justification p\u00e9dagogique (r\u00e8gle pratique de ~2 % couvrant divers frais). Les commentaires sur les distracteurs sont bri\u00e8vement utiles. L'explication pourrait \u00eatre enrichie par une liste plus pr\u00e9cise des types de frais inclus et une mention que c'est une r\u00e8gle empirique variant selon la province/transaction. \n- Clart\u00e9 et lisibilit\u00e9 (0.85) : formulation claire, fran\u00e7ais appropri\u00e9. Quelques \u00e9l\u00e9ments mineurs : les cha\u00eenes encod\u00e9es (par ex. \"Pr\u0000e9voir\") proviennent d'un encodage mais leur contenu est compr\u00e9hensible ; il est recommand\u00e9 de normaliser l'encodage pour \u00e9viter d'\u00e9ventuelles anomalies d'affichage.\n\nConclusion : la question peut \u00eatre approuv\u00e9e pour usage en pr\u00e9paration d'examen. Elle est r\u00e9aliste, compr\u00e9hensible et p\u00e9dagogique, avec des distracteurs globalement pertinents. Quelques am\u00e9liorations mineures rendraient l'item plus net et plus professionnel.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 0.8,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.8,
+          "clarity": 0.85,
+          "overall": 0.82,
+          "_token_usage": {
+            "prompt_tokens": 2200,
+            "completion_tokens": 2420,
+            "total_tokens": 4620
+          }
+        },
+        "timestamp": "2026-01-07T14:23:53.065704"
+      }
+    },
+    {
+      "question_id": "q_0026",
+      "question": "Un client a une mensualit\u00e9 hypoth\u00e9caire ordinaire de 1 200 $. Selon l\u2019option de remboursement acc\u00e9l\u00e9r\u00e9 toutes les deux semaines, quel serait le montant de chaque versement et combien de paiements seraient effectu\u00e9s par ann\u00e9e?",
+      "options": {
+        "A": "Versement de 600 $ chaque deux semaines, avec 25 paiements par ann\u00e9e",
+        "B": "Versement de 600 $ chaque deux semaines, avec 24 paiements par ann\u00e9e.",
+        "C": "Versement de 46,15 $ chaque deux semaines, avec 26 paiements par ann\u00e9e",
+        "D": "Versement de 600 $ chaque deux semaines, avec 26 paiements par ann\u00e9e."
+      },
+      "correct_answer": "D",
+      "concept_tested": "M\u00e9canique des remboursements acc\u00e9l\u00e9r\u00e9s (conversion d\u2019une mensualit\u00e9 en paiements acc\u00e9l\u00e9r\u00e9s toutes les deux semaines)",
+      "difficulty_notes": "Exige de conna\u00eetre la r\u00e8gle de conversion (mensualit\u00e9 \u00f7 2 et 26 paiements/an) plut\u00f4t que de confondre avec le plan bimensuel ordinaire ou la simple division par 12/24.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond le paiement bimensuel avec le paiement semi\u2011mensuel (24 versements), une erreur courante."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Division math\u00e9matique plausible (1 200 \u00f7 26) mais applique le mauvais point de d\u00e9part pour la mensualit\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Garde le bon montant par versement mais estime incorrectement le nombre annuel de paiements (erreur d'arrondi/comptage)."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:18:19.660930",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. En option acc\u00e9l\u00e9r\u00e9e toutes les deux semaines on paie la moiti\u00e9 de la mensualit\u00e9 \u00e0 chaque versement, soit 1 200 $ \u00f7 2 = 600 $ par versement. Il y a 52 semaines dans l\u2019ann\u00e9e, donc 52 \u00f7 2 = 26 paiements par ann\u00e9e, ce qui entra\u00eene un paiement annuel suppl\u00e9mentaire et acc\u00e9l\u00e8re l\u2019amortissement. Pourquoi B est incorrecte: B confond avec les paiements semi-mensuels (2 fois par mois = 24 paiements). Pourquoi C est incorrecte: 46,15 $ r\u00e9sulte d\u2019une division incorrecte (1 200 $ \u00f7 26) au lieu de prendre la moiti\u00e9 de la mensualit\u00e9. Pourquoi A est incorrecte: 25 paiements est faux parce qu\u2019une ann\u00e9e compte 26 p\u00e9riodes de deux semaines (52 semaines \u00f7 2).",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.919617",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 global : La question est pertinente, r\u00e9aliste et convient pour la pr\u00e9paration \u00e0 des examens de finance r\u00e9glementaire. Elle teste une compr\u00e9hension pratique de la diff\u00e9rence entre paiements semi-mensuels et paiements acc\u00e9l\u00e9r\u00e9s toutes les deux semaines (bihebdomadaires) et n\u00e9cessite une br\u00e8ve application num\u00e9rique, ce qui est appropri\u00e9 pour un QCM d'examen.\n\nD\u00e9tail par crit\u00e8re :\n- Alignement du contenu (0.9) : La formulation emploie la terminologie attendue (\u00ab mensualit\u00e9 \u00bb, \u00ab acc\u00e9l\u00e9r\u00e9 toutes les deux semaines \u00bb). Le sujet est clairement pertinent pour la mati\u00e8re sur les modalit\u00e9s de remboursement hypoth\u00e9caire. \n- Calibration de la difficult\u00e9 (0.9) : Le niveau est ad\u00e9quat pour un QCM d'examen : une interpr\u00e9tation et un calcul rapides (\u2248 60 s). Ce n'est pas du trivia mais non plus excessivement complexe. \n- Ciblage cognitif (0.9) : La question exige une application pratique (diviser la mensualit\u00e9 et conna\u00eetre le nombre de p\u00e9riodes dans l'ann\u00e9e) et permet d'\u00e9liminer des options par raisonnement. \n- Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (confusion avec semi-mensuel = 24 paiements, division incorrecte 1 200 \u00f7 26). Aucun distracteur n'est absurde. \n- Pr\u00e9cision num\u00e9rique (0.9) : Les nombres n\u00e9cessaires sont fournis et non ambigus; l'explication associe correctement 52 semaines \u2192 26 paiements. \n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario r\u00e9aliste et professionnel (montant de mensualit\u00e9 cr\u00e9dible, choix d'option de remboursement usuel). \n- D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'utilisation d'absolus trompeurs ni de formulation dupliqu\u00e9e probl\u00e9matique. Trois options utilisent 600 $ (volontaire et p\u00e9dagogique) \u2014 acceptable ici car cela refl\u00e8te deux types d'erreurs (mauvais nombre de paiements). \n- Qualit\u00e9 de l'explication (1.0) : L'explication fournie est claire, p\u00e9dagogique, et justifie pourquoi la bonne r\u00e9ponse est correcte et pourquoi les autres sont incorrectes. \n- Clart\u00e9 et lisibilit\u00e9 (0.95) : Formulation en bon fran\u00e7ais, compr\u00e9hensible. Seul point mineur : l'encodage JSON des options (s\u00e9quences d'\u00e9chappement) n'est pas pertinent pour l'\u00e9nonc\u00e9 final du QCM mais n'affecte pas la qualit\u00e9 p\u00e9dagogique.\n\nConclusion : La question peut \u00eatre approuv\u00e9e telle quelle pour un examen de finance r\u00e9glementaire canadienne. Elle respecte les crit\u00e8res essentiels et l'explication renforce l'apprentissage.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2196,
+            "completion_tokens": 2078,
+            "total_tokens": 4274
+          }
+        },
+        "timestamp": "2026-01-07T14:23:54.668804"
+      }
+    },
+    {
+      "question_id": "q_0027",
+      "question": "Un client demande s\u2019il doit payer la commission du courtier hypoth\u00e9caire qui l\u2019aide \u00e0 obtenir un pr\u00eat r\u00e9sidentiel. Quelle est la r\u00e9ponse la plus pr\u00e9cise?",
+      "options": {
+        "A": "Le client peut couvrir indirectement la commission si elle est int\u00e9gr\u00e9e aux frais ou au taux du pr\u00eat.",
+        "B": "L'emprunteur paie parfois des frais d'ouverture qui couvreraient la commission du courtier, selon l'arrangement.",
+        "C": "Non, la commission est g\u00e9n\u00e9ralement vers\u00e9e par l\u2019\u00e9tablissement de cr\u00e9dit et non par l\u2019emprunteur.",
+        "D": "Le courtier peut demander une r\u00e9mun\u00e9ration directement \u00e0 l'emprunteur si cette entente est divulgu\u00e9e et accept\u00e9e."
+      },
+      "correct_answer": "C",
+      "concept_tested": "R\u00e9mun\u00e9ration des courtiers hypoth\u00e9caires (pratiques courantes de paiement des commissions)",
+      "difficulty_notes": "Peut pr\u00eater \u00e0 confusion car certains arrangements exceptionnels existent; il faut retenir la pratique g\u00e9n\u00e9rale selon laquelle le pr\u00eateur paie la commission.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Confond paiement direct avec co\u00fbts indirects: le pr\u00eat peut inclure des frais ou un taux plus \u00e9lev\u00e9."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "S'appuie sur la r\u00e8gle de divulgation et consentement, mais n\u00e9glige la pratique courante de paiement par le pr\u00eateur."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond frais d'ouverture ou frais de dossier avec la commission de courtage proprement dite."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:18:19.660930",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Dans la pratique courante au Canada, la commission du courtier hypoth\u00e9caire est g\u00e9n\u00e9ralement vers\u00e9e par l\u2019\u00e9tablissement de cr\u00e9dit qui r\u00e9mun\u00e8re le courtier pour avoir trouv\u00e9 et pr\u00e9sent\u00e9 l\u2019emprunteur. C\u2019est la r\u00e8gle g\u00e9n\u00e9rale vis\u00e9e par le concept test\u00e9 sur les pratiques de r\u00e9mun\u00e9ration des courtiers. Pourquoi A est incorrecte: Bien que la r\u00e9mun\u00e9ration puisse parfois se retrouver indirectement dans le taux ou certains frais, dire que le client paie la commission est une g\u00e9n\u00e9ralisation inexacte. Pourquoi D est incorrecte: Le paiement direct par l'emprunteur n'est pas la pratique usuelle et exigerait une entente explicite et une divulgation, donc ce n'est pas la norme. Pourquoi B est incorrecte: Les frais d'ouverture sont des frais distincts et ne remplacent pas normalement la commission vers\u00e9e par le pr\u00eateur.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.919617",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (en fran\u00e7ais)\n\n1) Alignement avec le contenu et le programme (1.0)\n- La question porte directement sur la pratique de r\u00e9mun\u00e9ration des courtiers hypoth\u00e9caires, un sujet attendu dans la formation en finance/march\u00e9 hypoth\u00e9caire au Canada. La terminologie est appropri\u00e9e et la formulation en fran\u00e7ais est correcte.\n\n2) Calibration de la difficult\u00e9 (0.8)\n- La question \u00e9value une connaissance professionnelle courante plut\u00f4t qu'un calcul complexe. Elle est adapt\u00e9e au format d'examen (dur\u00e9e de r\u00e9solution courte) mais reste r\u00e9aliste: le candidat doit distinguer la pratique usuelle des exceptions. La difficult\u00e9 pourrait \u00eatre l\u00e9g\u00e8rement augment\u00e9e si l'on souhaite tester un raisonnement plus pouss\u00e9, mais pour un QCM factuel de r\u00e9glementation/pratique, le niveau est acceptable.\n\n3) Ciblage des comp\u00e9tences cognitives (0.75)\n- Le niveau cognitif requis est principalement de type connaissance et application (savoir-faire professionnel) plut\u00f4t que analyse multistep ou calcul. La formulation force un raisonnement d'\u00e9limination (comprendre la pratique g\u00e9n\u00e9rale et les exceptions), donc le test n'est pas purement par c\u0153ur. N\u00e9anmoins, ce n'est pas une question d'analyse profonde.\n\n4) Qualit\u00e9 des distracteurs (0.9)\n- Les trois distracteurs sont plausibles et repr\u00e9sentent erreurs ou confusions courantes des candidats (paiement indirect via taux/frais, frais d'ouverture, possibilit\u00e9 d'entente directe). Ils sont grammaticalement corrects et de longueur comparable, donc difficiles sans connaissance r\u00e9elle.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0)\n- Pas de nombres requis; crit\u00e8re rempli (absence d'ambigu\u00eft\u00e9 num\u00e9rique).\n\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (1.0)\n- Sc\u00e9nario tr\u00e8s r\u00e9aliste (question d'un client). Les options et la bonne r\u00e9ponse refl\u00e8tent fid\u00e8lement les pratiques canadiennes courantes.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9)\n- Pas d'utilisation probl\u00e9matique de mots absolus ; l'option correcte emploie \"g\u00e9n\u00e9ralement\", ce qui est appropri\u00e9. Les options ne diff\u00e8rent pas seulement par formulation mineure et aucune n'est manifestement plus longue/plus courte. On note toutefois un l\u00e9ger chevauchement conceptuel entre A et B (les deux \u00e9voquent des m\u00e9canismes indirects), mais ce chevauchement est mineur et n'affecte pas la validit\u00e9 globale.\n\n8) Qualit\u00e9 de l'explication (0.85)\n- L'explication fournie est correcte et p\u00e9dagogique : elle affirme la pratique courante et donne des raisons pour lesquelles les autres options sont inappropri\u00e9es. Elle pourrait \u00eatre enrichie par une br\u00e8ve mention des exceptions concr\u00e8tes (par ex. cas o\u00f9 le courtier est r\u00e9mun\u00e9r\u00e9 par l'emprunteur) et rappeler l'obligation de divulgation lorsque le paiement direct existe.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0)\n- La question et les options sont bien r\u00e9dig\u00e9es en fran\u00e7ais et compr\u00e9hensibles. Elles ne contiennent pas de r\u00e9f\u00e9rence au \u00ab texte \u00bb ou similaire (ce qui provoquerait rejet automatique).\n\nSynth\u00e8se\n- Question globalement de bonne qualit\u00e9 pour un examen sur les pratiques de r\u00e9mun\u00e9ration des courtiers hypoth\u00e9caires au Canada. Elle est claire, r\u00e9aliste, avec des distracteurs pertinents et une bonne explication. Le seul point mineur est le niveau cognitif (plut\u00f4t basique) \u2014 ce n'est pas une faiblesse en soi si l'objectif est de v\u00e9rifier la connaissance de la pratique usuelle.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.85,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2246,
+            "completion_tokens": 2560,
+            "total_tokens": 4806
+          }
+        },
+        "timestamp": "2026-01-07T14:24:06.969241"
+      }
+    },
+    {
+      "question_id": "q_0028",
+      "question": "Antoine poss\u00e8de une maison \u00e9valu\u00e9e \u00e0 500 000 $ et libre d\u2019hypoth\u00e8que. Il souhaite obtenir une marge de cr\u00e9dit hypoth\u00e9caire pour emprunter 80 000 $ tout en gardant acc\u00e8s \u00e0 l\u2019\u00e9quit\u00e9 restante. Quelle est la limite maximale qu\u2019on peut lui accorder sous forme de marge de cr\u00e9dit seule, et quelle est la limite combin\u00e9e maximale (marge + pr\u00eat hypoth\u00e9caire) sur sa propri\u00e9t\u00e9 ?",
+      "options": {
+        "A": "Marge de cr\u00e9dit maximale 65 % de la valeur, soit 325 000 $; limite combin\u00e9e 85 % de la valeur, soit 425 000 $.",
+        "B": "Marge de cr\u00e9dit maximale : 65 % de la valeur, soit 325 000 $; limite combin\u00e9e maximale : 80 % de la valeur, soit 400 000 $.",
+        "C": "Marge de cr\u00e9dit maximale 80 % de la valeur, soit 400 000 $; limite combin\u00e9e maximale 80 % de la valeur, soit 400 000 $.",
+        "D": "Permettre une marge cr\u00e9dit jusqu\u2019\u00e0 75 % de la valeur, soit 375 000 $; limite combin\u00e9e \u00e0 80 % de la valeur, soit 400 000 $."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Limites de la marge de cr\u00e9dit hypoth\u00e9caire (HELOC) : 65 % pour la HELOC, 80 % maximum combin\u00e9.",
+      "difficulty_notes": "Peut pr\u00eater \u00e0 confusion entre le plafond combin\u00e9 de 80 % et la limite sp\u00e9cifique de 65 % pour la portion HELOC; certains confondent aussi les pourcentages applicables selon la structure.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Confusion entre diff\u00e9rents plafonds pratiqu\u00e9s par certains pr\u00eateurs ou erreur en supposant un taux HELOC plus \u00e9lev\u00e9 que la r\u00e8gle r\u00e9glementaire."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique correctement le pourcentage HELOC mais surestime la limite combin\u00e9e en confondant avec plafonds plus permissifs vus dans d'autres produits."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond le plafond combin\u00e9 (80 %) avec la limite sp\u00e9cifique de la HELOC, supposant que la marge seule peut atteindre le m\u00eame niveau."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:20:11.153051",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. La HELOC (marge de cr\u00e9dit hypoth\u00e9caire) est g\u00e9n\u00e9ralement plafonn\u00e9e \u00e0 65 % de la valeur de la propri\u00e9t\u00e9, soit 65 % \u00d7 500 000 $ = 325 000 $, ce qui permet d\u2019emprunter 80 000 $ tout en gardant l\u2019acc\u00e8s au reste de l\u2019\u00e9quit\u00e9. La limite combin\u00e9e (marge + pr\u00eat hypoth\u00e9caire) ne peut d\u00e9passer 80 % de la valeur, soit 80 % \u00d7 500 000 $ = 400 000 $, ce qui confirme l\u2019Option B. Pourquoi D est incorrecte: elle propose une HELOC \u00e0 75 % (375 000 $), d\u00e9passant la limite individuelle de 65 %. Pourquoi A est incorrecte: elle \u00e9l\u00e8ve la limite combin\u00e9e \u00e0 85 % (425 000 $), alors que le maximum combin\u00e9 est 80 %. Pourquoi C est incorrecte: elle confond la HELOC et la limite combin\u00e9e en donnant 80 % pour la HELOC seule, ce qui d\u00e9passe la limite HELOC individuelle de 65 %.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.920617",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est de bonne qualit\u00e9 et adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire canadienne. Elle \u00e9value correctement la compr\u00e9hension des limites courantes de marge de cr\u00e9dit hypoth\u00e9caire (HELOC) et de la limite combin\u00e9e (LTV), exige un calcul simple et une diff\u00e9renciation conceptuelle utile. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu (0.90) : La question utilise la terminologie appropri\u00e9e (marge de cr\u00e9dit hypoth\u00e9caire / HELOC, limite combin\u00e9e) et reste dans le champ habituel du programme sur financement hypoth\u00e9caire et LTV. La formulation est en fran\u00e7ais correct. Score l\u00e9g\u00e8rement inf\u00e9rieur \u00e0 1.0 seulement parce que la question pr\u00e9sume des r\u00e8gles \u00abg\u00e9n\u00e9rales\u00bb (65 % HELOC / 80 % combin\u00e9) sans pr\u00e9ciser que ce sont des plafonds habituels et non des lois universelles.\n\n2) Calibration de la difficult\u00e9 (0.80) : Niveau appropri\u00e9 pour un QCM d\u2019examen \u2014 n\u00e9cessite une double application de pourcentages et compr\u00e9hension conceptuelle, r\u00e9alisable en 60\u201390 secondes. Ce n\u2019est pas tr\u00e8s complexe (pas de sc\u00e9narios multiples ou exceptions), d\u2019o\u00f9 un score pas maximal.\n\n3) Ciblage des comp\u00e9tences cognitives (0.85) : Teste le calcul et l\u2019application conceptuelle (distinction HELOC vs limite combin\u00e9e). Permet logique d\u2019\u00e9limination. Ne sollicite pas d\u2019analyse tr\u00e8s approfondie mais reste pertinent.\n\n4) Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont plausibles et refl\u00e8tent erreurs communes (confondre HELOC avec limite combin\u00e9e; proposer 75 % ou 85 %). Ils sont homog\u00e8nes en longueur et cr\u00e9dibles dans un contexte d\u2019examen.\n\n5) Pr\u00e9cision num\u00e9rique (1.00) : Tous les chiffres n\u00e9cessaires sont fournis; calculs faciles et corrects. Aucune ambigu\u00eft\u00e9 d\u2019arrondi.\n\n6) R\u00e9alisme du sc\u00e9nario (0.95) : Profil r\u00e9aliste (maison 500 000 $, libre d\u2019hypoth\u00e8que) et montants plausibles. L\u2019\u00e9nonc\u00e9 est professionnel et utile pour des candidats apprenant les limites de financement.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d\u2019anti-mod\u00e8le significatif (pas d\u2019absolus imprudents, pas de mauvaise longueur notable, pas de r\u00e9p\u00e9tition de motifs). L\u2019option correcte n\u2019est pas notablement plus longue.\n\n8) Qualit\u00e9 de l\u2019explication (0.95) : L\u2019explication fournie est claire, p\u00e9dagogique et explique pourquoi B est correcte et pourquoi les autres options sont incorrectes. Elle n\u2019est pas circulaire. Un l\u00e9ger ajustement pourrait ajouter une phrase expliquant que la limite HELOC est un plafond d\u2019acc\u00e8s \u00e0 l\u2019\u00e9quit\u00e9 (ind\u00e9pendant du montant effectivement retir\u00e9).\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.90) : Fran\u00e7ais correct, question compr\u00e9hensible. Petite r\u00e9serve : les options dans l\u2019exemple sont fournies avec des s\u00e9quences d\u2019\u00e9chappement JSON (p. ex. \\u00e9) \u2014 ceci est un artefact d\u2019encodage qui devrait \u00eatre corrig\u00e9 dans la version finale pr\u00e9sent\u00e9e aux candidats.\n\nConclusion : La question r\u00e9pond aux normes de qualit\u00e9 exig\u00e9es et peut \u00eatre approuv\u00e9e pour usage en pr\u00e9paration/examen, sous r\u00e9serve des petites am\u00e9liorations sugg\u00e9r\u00e9es ci\u2011dessous.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.95,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2380,
+            "completion_tokens": 2261,
+            "total_tokens": 4641
+          }
+        },
+        "timestamp": "2026-01-07T14:24:25.674724"
+      }
+    },
+    {
+      "question_id": "q_0029",
+      "question": "Un client veut rembourser int\u00e9gralement un pr\u00eat hypoth\u00e9caire ferm\u00e9 avant la fin du terme. Quelle m\u00e9thode d\u00e9crit le mieux la p\u00e9nalit\u00e9 habituellement appliqu\u00e9e par le pr\u00eateur ?",
+      "options": {
+        "A": "La p\u00e9nalit\u00e9 est g\u00e9n\u00e9ralement le montant le plus \u00e9lev\u00e9 entre trois mois d\u2019int\u00e9r\u00eats et le montant correspondant \u00e0 l\u2019\u00e9cart de taux d\u2019int\u00e9r\u00eat (IRD).",
+        "B": "La p\u00e9nalit\u00e9 est souvent fix\u00e9e \u00e0 six mois d\u2019int\u00e9r\u00eats pour compenser la perte de revenus, sauf si l\u2019\u00e9cart de taux d\u2019int\u00e9r\u00eat entre les pr\u00eats est sup\u00e9rieur.",
+        "C": "La p\u00e9nalit\u00e9 correspond \u00e0 l\u2019\u00e9cart de taux multipli\u00e9 par la dur\u00e9e restante du pr\u00eat, afin de compenser l\u2019ensemble des int\u00e9r\u00eats futurs perdus.",
+        "D": "Calculer la p\u00e9nalit\u00e9 comme le montant le plus bas entre trois mois d\u2019int\u00e9r\u00eats et la diff\u00e9rence entre le taux du march\u00e9 et le taux du pr\u00eat."
+      },
+      "correct_answer": "A",
+      "concept_tested": "R\u00e8gle de calcul des p\u00e9nalit\u00e9s de remboursement anticip\u00e9 pour pr\u00eats hypoth\u00e9caires ferm\u00e9s (trois mois d\u2019int\u00e9r\u00eats vs IRD).",
+      "difficulty_notes": "Difficile car il faut distinguer pr\u00eats ouverts (sans p\u00e9nalit\u00e9) des pr\u00eats ferm\u00e9s et comprendre que la p\u00e9nalit\u00e9 est un choix entre deux m\u00e9thodes, non une formule unique.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat peut confondre min/max et croire que la r\u00e8gle vise \u00e0 limiter la charge du client en retenant le montant le plus bas."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Certaines pratiques historiques ou clauses varient; un candidat peut se souvenir de six mois plut\u00f4t que de la comparaison avec l\u2019IRD."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Semble logique pour qui pense compenser tous les int\u00e9r\u00eats futurs; le raisonnement calcule l\u2019IRD sur la dur\u00e9e enti\u00e8re au lieu de la m\u00e9thode r\u00e9glementaire."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:20:11.153051",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Les pr\u00eateurs appliquent habituellement la p\u00e9nalit\u00e9 la plus \u00e9lev\u00e9e entre trois mois d\u2019int\u00e9r\u00eats (une p\u00e9nalit\u00e9 forfaitaire simple) et l\u2019\u00e9cart de taux d\u2019int\u00e9r\u00eat (IRD) qui mesure la perte r\u00e9elle li\u00e9e au fait de quitter un taux contractuel inf\u00e9rieur au taux du march\u00e9 pour la dur\u00e9e restante. Ainsi on compare un montant forfaitaire court \u00e0 une compensation bas\u00e9e sur la diff\u00e9rence de taux pour retenir le plus \u00e9lev\u00e9. C'est pr\u00e9cis\u00e9ment ce choix entre trois mois d\u2019int\u00e9r\u00eats et l'IRD qui est test\u00e9 ici. Pourquoi D est incorrecte: D propose le montant le plus bas alors que la pratique retient le montant le plus \u00e9lev\u00e9. Pourquoi B est incorrecte: C impose six mois d\u2019int\u00e9r\u00eats de fa\u00e7on syst\u00e9matique alors que le standard couramment utilis\u00e9 est trois mois comme minimum. Pourquoi C est incorrecte: C d\u00e9crit une multiplication brute par la dur\u00e9e restante, ce qui simplifie excessivement l'IRD qui \u00e9value la perte de revenu et n'est pas calcul\u00e9e comme un simple produit direct.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.921331",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : la question est globalement de bonne qualit\u00e9 et adapt\u00e9e \u00e0 un examen de finance hypoth\u00e9caire r\u00e9glementaire canadienne. Le contenu est exact (la pratique courante est de retenir la p\u00e9nalit\u00e9 la plus \u00e9lev\u00e9e entre trois mois d'int\u00e9r\u00eats et l'IRD pour un pr\u00eat hypoth\u00e9caire ferm\u00e9), la formulation est claire et professionnelle, et les distracteurs sont plausibles et fond\u00e9s sur des erreurs courantes. D\u00e9tails par crit\u00e8re :\n\n1) Alignement contenu (0.95) : La question utilise la terminologie correcte (p\u00e9nalit\u00e9, trois mois d'int\u00e9r\u00eats, IRD) et couvre un point de r\u00e9glementation/pratique bien cibl\u00e9. Petite r\u00e9serve : la pratique diff\u00e8re selon le type de pr\u00eat (taux fixe vs variable) \u2014 la question pourrait pr\u00e9ciser \u00ab pr\u00eat hypoth\u00e9caire ferm\u00e9 \u00e0 taux fixe \u00bb si on veut \u00e9viter toute ambigu\u00eft\u00e9.\n\n2) Calibration difficult\u00e9 (0.75) : Niveau appropri\u00e9 pour un QCM d'examen professionnel \u2014 c'est plut\u00f4t de la connaissance professionnelle appliqu\u00e9e qu'un calcul complexe. Elle demande de conna\u00eetre une r\u00e8gle pratique et d'appliquer un crit\u00e8re de comparaison; elle n'exige toutefois pas de raisonnement multi-\u00e9tapes approfondi, d'o\u00f9 le score mod\u00e9r\u00e9.\n\n3) Comp\u00e9tences cognitives (0.75) : La question teste l'application et la reconnaissance d'une r\u00e8gle de march\u00e9 plut\u00f4t que des calculs lourds. Elle peut exiger un raisonnement d'\u00e9limination (identifier la pratique usuelle), mais n'implique pas d'analyse num\u00e9rique d\u00e9taill\u00e9e.\n\n4) Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont plausibles et ciblent des erreurs communes (confusion entre \u00ab plus haut \u00bb et \u00ab plus bas \u00bb, mauvaise dur\u00e9e de mois, interpr\u00e9tation erron\u00e9e de l'IRD comme simple produit). Ils ne sont pas absurdes et offrent une vraie difficult\u00e9 d'\u00e9limination.\n\n5) Pr\u00e9cision num\u00e9rique/ computationnelle (0.90) : Les unit\u00e9s sont claires (mois, intensit\u00e9 d'int\u00e9r\u00eat relative) et il n'y a pas d'hypoth\u00e8ses cach\u00e9es. Si l'on souhaitait un exercice de calcul, il faudrait ajouter des chiffres et une m\u00e9thode de calcul IRD explicite.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Sc\u00e9nario professionnel r\u00e9aliste \u2014 un client qui veut rembourser un pr\u00eat ferm\u00e9 est une situation courante et la question refl\u00e8te exactement la d\u00e9cision que doit conna\u00eetre un conseiller.\n\n7) D\u00e9tection d'anti-mod\u00e8les (0.90) : Pas d'anti-mod\u00e8le flagrant \u2014 les options sont distinctes, sans utilisation abusive de mots absolus. L'option correcte n'est pas notablement plus longue qu'une autre.\n\n8) Qualit\u00e9 de l'explication (0.75) : L'explication donn\u00e9e est globalement bonne \u2014 elle explique pourquoi A est correcte et pourquoi les autres sont incorrectes. Toutefois il y a une petite erreur de r\u00e9f\u00e9rence dans l'explication fournie (une inversion de lettre en expliquant pourquoi B est incorrecte : le texte mentionne \u00ab C impose six mois... \u00bb au lieu de \u00ab B impose six mois... \u00bb). Corriger cette coquille renforcerait la confiance p\u00e9dagogique. On pourrait aussi ajouter une br\u00e8ve phrase expliquant en termes simples comment l'IRD est \u00e9valu\u00e9e (p. ex. : mesure de la perte de revenus en comparant le taux contractuel au taux de remplacement sur la p\u00e9riode restante), tout en \u00e9vitant d'entrer dans des calculs d\u00e9taill\u00e9s.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : Langage professionnel, formulation claire et en bon fran\u00e7ais. Aucune r\u00e9f\u00e9rence \u00e0 un \u00ab texte source \u00bb ou \u00e0 un mat\u00e9riel externe.\n\nPoints \u00e0 surveiller / limites :\n- Ambigu\u00eft\u00e9 mineure : la pratique exacte (3 mois vs IRD) s'applique en g\u00e9n\u00e9ral aux pr\u00eats ferm\u00e9s \u00e0 taux fixe; pour les pr\u00eats \u00e0 taux variable, des r\u00e8gles diff\u00e9rentes peuvent valoir. Il serait utile de pr\u00e9ciser le type de pr\u00eat si l'on veut \u00eatre parfaitement rigoureux. \n- Pour augmenter la difficult\u00e9 (si souhait\u00e9), transformer la question en un court calcul avec chiffres concrets (montant, taux contractuel, taux de remplacement, dur\u00e9e restante) obligerait le candidat \u00e0 appliquer la m\u00e9thode IRD et \u00e0 comparer avec 3 mois d'int\u00e9r\u00eats.\n\nConclusion : la question peut \u00eatre approuv\u00e9e pour un examen (apr\u00e8s correction mineure de la coquille dans l'explication et, optionnellement, clarification sur le type de pr\u00eat).",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.75,
+          "clarity": 0.95,
+          "overall": 0.87,
+          "_token_usage": {
+            "prompt_tokens": 2441,
+            "completion_tokens": 2706,
+            "total_tokens": 5147
+          }
+        },
+        "timestamp": "2026-01-07T14:24:36.971641"
+      }
+    },
+    {
+      "question_id": "q_0030",
+      "question": "Pour un pr\u00eat hypoth\u00e9caire de 120 000 $ \u00e0 4 % amorti sur 25 ans, quel plan de remboursement, parmi les suivants, fournit approximativement 9 927 $ d\u2019\u00e9conomie d\u2019int\u00e9r\u00eats et r\u00e9duit l\u2019amortissement \u00e0 ~21,9 ans ?",
+      "options": {
+        "A": "Remboursement hebdomadaire standard (52 paiements r\u00e9guliers, m\u00eame montant global).",
+        "B": "Remboursement bimensuel acc\u00e9l\u00e9r\u00e9 (26 paiements acc\u00e9l\u00e9r\u00e9s par ann\u00e9e).",
+        "C": "Remboursement mensuel augment\u00e9 (paiements additionnels vers capital).",
+        "D": "Remboursement hebdomadaire acc\u00e9l\u00e9r\u00e9 (52 paiements acc\u00e9l\u00e9r\u00e9s par ann\u00e9e)."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Impact des remboursements acc\u00e9l\u00e9r\u00e9s (fr\u00e9quence et amplitude) sur les int\u00e9r\u00eats totaux et la dur\u00e9e d\u2019amortissement.",
+      "difficulty_notes": "Les candidats peuvent confondre \u00ab toutes les deux semaines \u00bb et \u00ab bimensuel \u00bb ou mal comprendre que l\u2019\u00ab acc\u00e9l\u00e9r\u00e9 \u00bb modifie le montant par paiement tout en gardant le m\u00eame nombre de paiements que l\u2019option non acc\u00e9l\u00e9r\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion entre bimensuel/bihebdomadaire et effet r\u00e9el sur le nombre de paiements annuels."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ajoute paiements vers le capital mais n\u00e9glige l'impact de la fr\u00e9quence sur l'amortissement."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Suppose que 52 paiements suffisent \u00e0 \u00e9conomiser autant sans reconna\u00eetre l'acc\u00e9l\u00e9ration effective."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T14:20:11.153051",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Le remboursement hebdomadaire acc\u00e9l\u00e9r\u00e9 effectue 52 paiements par ann\u00e9e en avan\u00e7ant des paiements plus fr\u00e9quents et en portant un montant annuel l\u00e9g\u00e8rement sup\u00e9rieur \u00e0 un calendrier mensuel standard, ce qui r\u00e9duit le solde principal plus rapidement. Cette acc\u00e9l\u00e9ration diminue les int\u00e9r\u00eats cumul\u00e9s et raccourcit l'amortissement \u00e0 environ 21,9 ans, produisant l'\u00e9conomie d'int\u00e9r\u00eats d'environ 9 927 $ \u2014 c'est l'effet attendu des remboursements acc\u00e9l\u00e9r\u00e9s sur les int\u00e9r\u00eats et la dur\u00e9e.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T14:20:27.921617",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement avec le contenu (0.90) : La question est directement pertinente pour des connaissances sur les modalit\u00e9s de remboursement hypoth\u00e9caire (hebdomadaire vs bimensuel/bihebdomadaire vs mensuel, acc\u00e9l\u00e9r\u00e9 vs standard). Le vocabulaire employ\u00e9 est appropri\u00e9 et la formulation est globalement en bon fran\u00e7ais.\n\n2) Calibration de la difficult\u00e9 (0.80) : Le niveau est adapt\u00e9 \u00e0 un examen professionnel : il exige de conna\u00eetre l'effet des fr\u00e9quences/acc\u00e9l\u00e9rations de paiement sur l'int\u00e9r\u00eat total et la dur\u00e9e d'amortissement. Ce n'est pas du simple rep\u00e9rage d'un mot-cl\u00e9, mais un candidat familier avec le sujet pourrait r\u00e9pondre en 60\u201390 secondes. La question n'oblige pas un calcul complet, plut\u00f4t une application conceptuelle \u2014 ce qui est acceptable pour un QCM r\u00e9glementaire.\n\n3) Comp\u00e9tences cognitives test\u00e9es (0.85) : La question \u00e9value l'application du concept (fr\u00e9quence des paiements et impact sur principal/int\u00e9r\u00eats) et combine raisonnement qualitatif et quantitatif implicite. La r\u00e9ponse ne peut pas \u00eatre d\u00e9termin\u00e9e par simple chance sans connaissance du m\u00e9canisme.\n\n4) Qualit\u00e9 des distracteurs (0.75) : Les distracteurs sont cr\u00e9dibles et plausibles (paiements standards, bimensuels/bihebdomadaires, paiements additionnels mensuels). Toutefois, un point faible : le terme \u00ab bimensuel \u00bb est ambigu en fran\u00e7ais (peut signifier \u00ab deux fois par mois \u00bb ou \u00ab tous les deux mois \u00bb). De plus, l'option A (\u00ab hebdomadaire standard \u00bb) pourrait pr\u00eater \u00e0 confusion sans pr\u00e9ciser si le total annuel est identique au calendrier mensuel standard ou non. Les distracteurs pourraient \u00eatre l\u00e9g\u00e8rement am\u00e9lior\u00e9s pour r\u00e9duire l'ambigu\u00eft\u00e9.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (0.75) : Les donn\u00e9es n\u00e9cessaires (montant, taux, amortissement initial) sont fournies et le r\u00e9sultat attendu est indiqu\u00e9. Pour une question purement conceptuelle cela suffit. Pour des \u00e9valuations strictement num\u00e9riques, il manque des pr\u00e9cisions (p. ex. base de capitalisation/compte des int\u00e9r\u00eats, m\u00e9thode exacte de calcul des paiements hebdomadaires acc\u00e9l\u00e9r\u00e9s) ; cela constitue une hypoth\u00e8se implicite qui devrait \u00eatre explicit\u00e9e dans un contexte d'examen de finance.\n\n6) R\u00e9alisme du sc\u00e9nario (0.95) : Sc\u00e9nario r\u00e9aliste et professionnel, refl\u00e8te des d\u00e9cisions concr\u00e8tes que prennent les emprunteurs et conseilleurs hypoth\u00e9caires. Les valeurs (120 000 $, 4 %, 25 ans) sont plausibles.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.90) : Pas d'absolus ni de formulations trompeuses \u00e9videntes. Les options sont de longueur comparable et la bonne r\u00e9ponse n'est pas manifestement plus longue. Le seul petit anti-mod\u00e8le est la possible confusion terminologique \u00e9voqu\u00e9e ci\u2011dessus. Globalement faible incidence.\n\n8) Qualit\u00e9 de l'explication fournie (0.80) : L'explication donn\u00e9e pour la bonne r\u00e9ponse est concise et correcte : elle identifie correctement le m\u00e9canisme (paiements plus fr\u00e9quents qui r\u00e9duisent rapidement le principal). Cependant, elle n'explique pas comment les chiffres (9 927 $ et ~21,9 ans) ont \u00e9t\u00e9 obtenus ni pourquoi les autres options ne produisent pas le m\u00eame effet \u2014 ce qui limiterait la valeur p\u00e9dagogique pour l'apprenant.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.70) : La formulation g\u00e9n\u00e9rale est claire, mais la terminologie \u00ab bimensuel \u00bb et \u00ab hebdomadaire standard (m\u00eame montant global) \u00bb peut pr\u00eater \u00e0 confusion. L'encodage JSON visible (\u0000) dans le prompt original n'affecte pas la question en soi, mais veiller \u00e0 une libell\u00e9 sans ambigu\u00eft\u00e9 est n\u00e9cessaire pour un contexte d'examen.\n\nConclusion globale : La question est approuvable pour un examen de finance r\u00e9glementaire canadienne. Elle est pertinente, r\u00e9aliste et teste une comp\u00e9tence utile. Quelques am\u00e9liorations (clarifier les termes, pr\u00e9ciser les hypoth\u00e8ses de calcul ou enrichir l'explication p\u00e9dagogique) renforceraient sa qualit\u00e9 et sa robustesse en conditions d'examen.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 0.75,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.8,
+          "clarity": 0.7,
+          "overall": 0.82,
+          "_token_usage": {
+            "prompt_tokens": 2193,
+            "completion_tokens": 3477,
+            "total_tokens": 5670
+          }
+        },
+        "timestamp": "2026-01-07T14:25:01.020665"
+      }
+    }
+  ],
+  "total": 21,
+  "export_timestamp": "2026-01-07T14:26:48.569385"
+}

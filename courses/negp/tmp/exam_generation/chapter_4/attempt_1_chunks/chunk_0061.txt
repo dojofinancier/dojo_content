@@ -1,0 +1,21 @@
+née. À partir de là, vous pouvez déterminer le prêt hypothécaire que la famille peut se permettre de la
+façon suivante :
+1. Saisissez 25, puis appuyez sur N pour obtenir 25
+2. Saisissez 8,5, puis appuyez sur I/Y pour obtenir 8,5
+3. Saisissez −24 000, puis appuyez sur PMT pour obtenir −24 000
+4. Saisissez 0, puis appuyez sur FV pour obtenir 0
+5. Appuyez sur COMP PV pour obtenir 245 621
+La famille est donc en mesure d’assumer un prêt hypothécaire de 245 000 $.
+Revoyons maintenant nos hypothèses. Pour calculer précisément le montant maximal du prêt hypothécaire que
+la famille peut se permettre, nous devons tenir compte de la capitalisation semestrielle des intérêts, ainsi que
+des paiements mensuels. Trouver le nombre de mois est facile; il suffit de multiplier le nombre d’années par 12.
+Cependant, trouver le taux d’intérêt à utiliser exige une analyse plus approfondie. Il faut alors utiliser la formule de
+calcul du facteur de l’intérêt hypothécaire, présentée à l’équation A.6.
+Équation A.6 – Facteur de l’intérêt hypothécaire
+Facteur de l'intérêt hypothécaire = (1+ i 2)212 -1
+Dans la formule ci-dessus, l’intérêt divisé par 2 (soit i 2) représente un taux semestriel. Si la fréquence de
+capitalisation était semestrielle, nous obtiendrions le facteur de l’intérêt hypothécaire exact en élevant (1 + i 2) à
+la puissance 2 et en soustrayant 1. L’élévation de (1 + i 2) à la puissance 2 12 (ou 0,166666667) et la soustraction
+de 1 transforme le facteur de l’intérêt hypothécaire en un facteur mensuel composé chaque semestre. Soulignons
+qu’arrondir à moins de quatre ou cinq décimales modifie sensiblement les résultats.
+© CSI

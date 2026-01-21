@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine rencontre un nouveau client qui affirme poss\u00e9der une r\u00e9sidence principale \u00e9valu\u00e9e \u00e0 800 000 $, un chalet de 300 000 $, un portefeuille de placements de 950 000 $ et une hypoth\u00e8que de 200 000 $. Selon les crit\u00e8res courants utilis\u00e9s au Canada, ce client serait-il consid\u00e9r\u00e9 comme un client \u00e0 valeur nette \u00e9lev\u00e9e?",
+      "options": {
+        "A": "Non, car seuls les actifs de placement liquides sont consid\u00e9r\u00e9s dans le calcul, excluant les biens immobiliers. Avec 950 000 $ d'actifs de placement, le client n'atteint pas le seuil d'un million de dollars.",
+        "B": "Oui, car la valeur nette totale (actifs moins passifs) est de 1 850 000 $. Le calcul inclut la r\u00e9sidence (800 000 $), le chalet (300 000 $) et le portefeuille (950 000 $), moins l'hypoth\u00e8que (200 000 $).",
+        "C": "Oui, car les actifs totaux d\u00e9passent 2 millions de dollars. Le seuil de valeur nette \u00e9lev\u00e9e consid\u00e8re tous les actifs du client, incluant les biens immobiliers et le portefeuille de placements.",
+        "D": "Non, car la valeur nette apr\u00e8s d\u00e9duction de l'hypoth\u00e8que de tous les actifs est de 1 850 000 $, ce qui est inf\u00e9rieur au seuil de 2 millions de dollars requis pour cette cat\u00e9gorie de clients."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Au Canada, le crit\u00e8re le plus courant pour d\u00e9finir un client \u00e0 valeur nette \u00e9lev\u00e9e repose sur les actifs de placement liquides uniquement, excluant les biens immobiliers et les participations dans des soci\u00e9t\u00e9s ferm\u00e9es. Le seuil standard est de 1 million de dollars en actifs liquides. Dans ce cas, avec 950 000 $ en portefeuille de placements, le client se situe juste en dessous du seuil, malgr\u00e9 une valeur nette totale beaucoup plus \u00e9lev\u00e9e.",
+      "concept_tested": "D\u00e9finition d'un client \u00e0 valeur nette \u00e9lev\u00e9e et crit\u00e8res de calcul des actifs de placement",
+      "difficulty_notes": "Le pi\u00e8ge r\u00e9side dans la confusion entre valeur nette totale et actifs de placement liquides, ainsi que l'exclusion des biens immobiliers du calcul.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion entre valeur nette totale et actifs de placement liquides. Plusieurs candidats appliquent le concept comptable de valeur nette (actifs - passifs) plut\u00f4t que le crit\u00e8re r\u00e9glementaire sp\u00e9cifique aux actifs liquides."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Erreur de seuil et d'inclusion des actifs. Le candidat confond le seuil d'un million avec deux millions et inclut incorrectement tous les types d'actifs dans le calcul de la valeur nette \u00e9lev\u00e9e."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Application d'un mauvais seuil mon\u00e9taire. Le candidat effectue correctement un calcul de valeur nette mais applique un seuil de 2 millions plut\u00f4t que le crit\u00e8re r\u00e9el d'un million en actifs liquides uniquement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:53:58.420440",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:54:16.580702",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle affirmation distingue le mieux les attentes actuelles des clients envers leur conseiller en gestion de patrimoine par rapport aux attentes traditionnelles?",
+      "options": {
+        "A": "Les clients s'attendent aujourd'hui \u00e0 une communication fr\u00e9quente par voie \u00e9lectronique et \u00e0 des rapports automatis\u00e9s en temps r\u00e9el, contrairement aux rencontres trimestrielles traditionnelles en personne.",
+        "B": "Les clients privil\u00e9gient d\u00e9sormais l'acc\u00e8s direct aux plateformes de n\u00e9gociation en ligne et aux outils d'analyse technique, plut\u00f4t que de d\u00e9pendre exclusivement des recommandations personnalis\u00e9es de leur conseiller.",
+        "C": "Les clients recherchent aujourd'hui une m\u00e9thode holistique de gestion de patrimoine et l'acc\u00e8s \u00e0 des sp\u00e9cialistes, plut\u00f4t que simplement des recommandations de titres et l'ex\u00e9cution d'op\u00e9rations.",
+        "D": "Les clients exigent maintenant des frais r\u00e9duits et une structure tarifaire transparente bas\u00e9e sur la performance, au lieu de l'acceptation traditionnelle de commissions sur les transactions."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. L'\u00e9volution des attentes des clients en gestion de patrimoine refl\u00e8te un passage d'une approche transactionnelle limit\u00e9e (recommandations de titres et ex\u00e9cution d'ordres) vers une approche globale et int\u00e9gr\u00e9e. Les clients recherchent maintenant une planification holistique qui consid\u00e8re tous les aspects de leur situation financi\u00e8re (planification fiscale, successorale, retraite) et l'acc\u00e8s \u00e0 une \u00e9quipe de sp\u00e9cialistes diversifi\u00e9s. Cette transformation d\u00e9coule de la disponibilit\u00e9 accrue d'informations et de technologies, qui ont rendu les services transactionnels de base moins diff\u00e9renciateurs et ont \u00e9lev\u00e9 les attentes vers une valeur ajout\u00e9e plus strat\u00e9gique et compl\u00e8te.",
+      "concept_tested": "\u00c9volution des attentes des clients en gestion de patrimoine",
+      "difficulty_notes": "La difficult\u00e9 r\u00e9side dans la compr\u00e9hension de l'\u00e9volution du r\u00f4le du conseiller face aux nouvelles technologies et \u00e0 l'acc\u00e8s accru \u00e0 l'information.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'\u00e9volution technologique (plateformes en ligne) avec l'\u00e9volution des attentes relationnelles, alors que les clients recherchent justement plus d'accompagnement personnalis\u00e9 et non moins."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "La transparence des frais est effectivement une pr\u00e9occupation moderne des clients, mais ce distracteur confond l'\u00e9volution des mod\u00e8les tarifaires avec l'\u00e9volution de la port\u00e9e des services attendus."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option capte un aspect r\u00e9el de l'\u00e9volution (technologie et communication), mais se concentre uniquement sur les modalit\u00e9s de communication plut\u00f4t que sur l'\u00e9largissement fondamental de la port\u00e9e des services."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:53:58.628980",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:54:16.581702",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant les maisons de courtage traditionnel au Canada, laquelle est CORRECTE?",
+      "options": {
+        "A": "Les maisons de courtage traditionnel d\u00e9tenues par des banques doivent obligatoirement s\u00e9parer leurs activit\u00e9s de gestion de patrimoine de leurs services bancaires pour respecter les exigences r\u00e9glementaires.",
+        "B": "Les maisons de courtage traditionnel offrent exclusivement des services de placement en valeurs mobili\u00e8res et d\u00e9l\u00e8guent les produits de cr\u00e9dit aux filiales bancaires de leur groupe financier.",
+        "C": "Les maisons de courtage traditionnel appartenant \u00e0 des banques ciblent de plus en plus les clients \u00e0 valeur nette \u00e9lev\u00e9e et offrent des produits de cr\u00e9dit et de tr\u00e9sorerie dans le cadre de programmes int\u00e9gr\u00e9s.",
+        "D": "Les maisons de courtage traditionnel ind\u00e9pendantes se concentrent principalement sur les clients institutionnels et offrent des services de courtage \u00e0 escompte pour r\u00e9duire leurs co\u00fbts op\u00e9rationnels."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les maisons de courtage traditionnel appartenant \u00e0 des banques ont \u00e9volu\u00e9 leur mod\u00e8le d'affaires pour cibler strat\u00e9giquement les clients \u00e0 valeur nette \u00e9lev\u00e9e. Elles offrent d\u00e9sormais des programmes int\u00e9gr\u00e9s combinant placement, cr\u00e9dit et tr\u00e9sorerie, capitalisant sur leur appartenance \u00e0 de grands groupes financiers. Cette int\u00e9gration leur permet de proposer une offre compl\u00e8te de gestion de patrimoine et de se distinguer dans le march\u00e9 concurrentiel.",
+      "concept_tested": "Mod\u00e8les d'affaires des maisons de courtage traditionnel en gestion de patrimoine",
+      "difficulty_notes": "La question teste la compr\u00e9hension de l'int\u00e9gration des services au sein des grandes institutions financi\u00e8res pour servir la client\u00e8le fortun\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les maisons de courtage traditionnel avec les courtiers \u00e0 escompte ou les courtiers institutionnels, deux mod\u00e8les d'affaires distincts dans l'industrie."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire qu'il existe une s\u00e9paration obligatoire entre les divisions, alors qu'au contraire, l'int\u00e9gration des services est une strat\u00e9gie cl\u00e9 de ces institutions."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que les maisons de courtage se limitent aux valeurs mobili\u00e8res traditionnelles, sans reconna\u00eetre l'expansion de leur offre vers des programmes int\u00e9gr\u00e9s incluant cr\u00e9dit et tr\u00e9sorerie."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:54:00.735244",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:54:16.582702",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Qu'est-ce qui d\u00e9finit un client \u00e0 valeur nette \u00e9lev\u00e9e selon le crit\u00e8re le plus courant au Canada?",
+      "options": {
+        "A": "Une personne ou une famille poss\u00e9dant au moins un million de dollars d'actifs de placement liquides, excluant les biens immobiliers et les participations dans des soci\u00e9t\u00e9s ferm\u00e9es.",
+        "B": "Une personne ayant un revenu annuel d'au moins 200 000 $ pendant deux ann\u00e9es cons\u00e9cutives, ou un revenu familial d'au moins 300 000 $ pour la m\u00eame p\u00e9riode.",
+        "C": "Une personne poss\u00e9dant au moins 5 millions de dollars d'actifs de placement, excluant la r\u00e9sidence principale mais incluant les autres biens immobiliers et participations.",
+        "D": "Une personne ou une famille poss\u00e9dant au moins un million de dollars d'actifs nets totaux, incluant la r\u00e9sidence principale, les biens immobiliers et tous les placements."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Au Canada, un client \u00e0 valeur nette \u00e9lev\u00e9e est d\u00e9fini par le seuil d'un million de dollars d'actifs de placement liquides. La distinction cl\u00e9 r\u00e9side dans l'exclusion sp\u00e9cifique des biens immobiliers et des participations dans des soci\u00e9t\u00e9s ferm\u00e9es, qui ne sont pas consid\u00e9r\u00e9s comme des actifs liquides. Cette d\u00e9finition permet d'identifier les clients ayant une capacit\u00e9 d'investissement significative en actifs financiers facilement n\u00e9gociables.",
+      "concept_tested": "D\u00e9finition du client \u00e0 valeur nette \u00e9lev\u00e9e et distinction entre actifs de placement et autres actifs",
+      "difficulty_notes": "La difficult\u00e9 r\u00e9side dans la distinction entre actifs de placement (liquides) et autres actifs comme l'immobilier qui sont exclus du calcul, malgr\u00e9 qu'ils contribuent \u00e0 la richesse globale du client.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les candidats pourraient confondre la d\u00e9finition de client \u00e0 valeur nette \u00e9lev\u00e9e avec celle de particulier accr\u00e9diteur, qui inclut effectivement les actifs nets totaux incluant l'immobilier."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Les candidats pourraient confondre avec les seuils plus \u00e9lev\u00e9s utilis\u00e9s pour d\u00e9finir les clients ultra-fortun\u00e9s ou appliquer incorrectement les exclusions d'actifs."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les candidats pourraient confondre avec le crit\u00e8re de revenu utilis\u00e9 pour d\u00e9finir un investisseur qualifi\u00e9 ou particulier accr\u00e9diteur selon certaines exemptions r\u00e9glementaires."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:54:16.507372",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:54:16.582702",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T11:54:16.582702"
+}

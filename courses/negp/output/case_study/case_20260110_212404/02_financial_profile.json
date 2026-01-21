@@ -1,0 +1,459 @@
+{
+  "case_id": "negp_cas_20260110_212437",
+  "generated_at": "2026-01-10T21:25:44.575541",
+  "model": "claude-sonnet-4-20250514",
+  "model_short": "Sonnet 4",
+  "persona_file": "C:\\Users\\User\\Desktop\\DF_Pro_Content\\courses\\negp\\output\\case_study\\case_20260110_212404\\01_persona.json",
+  "chapters": [
+    20,
+    21,
+    22
+  ],
+  "financial_profile": {
+    "investment_policy_statement": {
+      "return_requirements": {
+        "minimum": 0.05,
+        "maximum": 0.09,
+        "target": 0.07,
+        "rationale": "Besoin de 7% annualisé pour atteindre l'objectif de retraite de 2,5M$ d'ici 13 ans, tout en finançant les études de Thomas et la transition d'entreprise"
+      },
+      "risk_profile": {
+        "max_annual_loss_tolerance": 0.12,
+        "risk_tolerance_description": "Modérément conservatrice avec composante croissance - accepte volatilité pour croissance long terme",
+        "time_to_recover_tolerance": "2-3 ans maximum pour récupérer les pertes importantes"
+      },
+      "investment_horizons": [
+        {
+          "objective": "Fonds d'études Thomas",
+          "horizon_years": 5,
+          "priority": "Élevée"
+        },
+        {
+          "objective": "Transition entreprise familiale",
+          "horizon_years": 7,
+          "priority": "Élevée"
+        },
+        {
+          "objective": "Retraite confortable",
+          "horizon_years": 13,
+          "priority": "Critique"
+        }
+      ],
+      "liquidity_needs": {
+        "emergency_fund_months": 8,
+        "upcoming_major_expenses": [
+          {
+            "description": "Investissement dans l'héritage",
+            "amount": 400000,
+            "timeline": "6-12 mois"
+          },
+          {
+            "description": "Fonds d'études spécialisées Thomas",
+            "amount": 150000,
+            "timeline": "5 ans"
+          }
+        ]
+      },
+      "tax_situation": {
+        "marginal_rate_employment": 0.485,
+        "marginal_rate_interest": 0.485,
+        "marginal_rate_dividends_canadian": 0.347,
+        "marginal_rate_dividends_foreign": 0.485,
+        "marginal_rate_capital_gains": 0.243
+      }
+    },
+    "portfolio": {
+      "total_investable_assets": 1875000,
+      "accounts": [
+        {
+          "type": "REER Marie-Claude",
+          "owner": "Marie-Claude",
+          "balance": 485000,
+          "contribution_room": 28600,
+          "holdings": [
+            {
+              "name": "Fonds équilibré Croissance Canadienne",
+              "category": "Fonds équilibré",
+              "value": 225000,
+              "percentage": 0.464
+            },
+            {
+              "name": "FNB Obligations gouvernementales (TDB)",
+              "category": "Obligations",
+              "value": 145000,
+              "percentage": 0.299
+            },
+            {
+              "name": "Fonds actions américaines Diversifié",
+              "category": "Actions US",
+              "value": 115000,
+              "percentage": 0.237
+            }
+          ]
+        },
+        {
+          "type": "REER François",
+          "owner": "François",
+          "balance": 320000,
+          "contribution_room": 15200,
+          "holdings": [
+            {
+              "name": "Fonds d'obligations canadiennes Plus",
+              "category": "Obligations",
+              "value": 192000,
+              "percentage": 0.6
+            },
+            {
+              "name": "FNB Actions canadiennes à dividendes",
+              "category": "Actions canadiennes",
+              "value": 96000,
+              "percentage": 0.3
+            },
+            {
+              "name": "Certificats de placement garanti",
+              "category": "Liquidités",
+              "value": 32000,
+              "percentage": 0.1
+            }
+          ]
+        },
+        {
+          "type": "CELI Marie-Claude",
+          "owner": "Marie-Claude",
+          "balance": 95000,
+          "contribution_room": 6500,
+          "holdings": [
+            {
+              "name": "FNB Marchés émergents",
+              "category": "Actions internationales",
+              "value": 45000,
+              "percentage": 0.474
+            },
+            {
+              "name": "Actions Shopify Inc.",
+              "category": "Actions canadiennes",
+              "value": 28000,
+              "percentage": 0.295
+            },
+            {
+              "name": "Compte épargne à taux élevé",
+              "category": "Liquidités",
+              "value": 22000,
+              "percentage": 0.231
+            }
+          ]
+        },
+        {
+          "type": "CELI François",
+          "owner": "François",
+          "balance": 88000,
+          "contribution_room": 6500,
+          "holdings": [
+            {
+              "name": "FNB S&P 500 (VFV)",
+              "category": "Actions US",
+              "value": 52800,
+              "percentage": 0.6
+            },
+            {
+              "name": "Obligations épargne Canada",
+              "category": "Obligations",
+              "value": 35200,
+              "percentage": 0.4
+            }
+          ]
+        },
+        {
+          "type": "REEE Enfants",
+          "owner": "Joint",
+          "balance": 125000,
+          "contribution_room": 18000,
+          "holdings": [
+            {
+              "name": "Fonds équilibré conservateur Éducation",
+              "category": "Fonds équilibré",
+              "value": 87500,
+              "percentage": 0.7
+            },
+            {
+              "name": "Compte épargne éducation garanti",
+              "category": "Liquidités",
+              "value": 37500,
+              "percentage": 0.3
+            }
+          ]
+        },
+        {
+          "type": "Compte non enregistré",
+          "owner": "Marie-Claude",
+          "balance": 762000,
+          "contribution_room": 0,
+          "holdings": [
+            {
+              "name": "Héritage - Compte épargne temporaire",
+              "category": "Liquidités",
+              "value": 400000,
+              "percentage": 0.525
+            },
+            {
+              "name": "Portefeuille d'actions canadiennes Valeur",
+              "category": "Actions canadiennes",
+              "value": 185000,
+              "percentage": 0.243
+            },
+            {
+              "name": "Obligations corporatives BBB+ échelonnées",
+              "category": "Obligations",
+              "value": 120000,
+              "percentage": 0.157
+            },
+            {
+              "name": "FNB REIT canadiens",
+              "category": "Alternatives",
+              "value": 57000,
+              "percentage": 0.075
+            }
+          ]
+        }
+      ],
+      "strategic_allocation": {
+        "cash": 0.08,
+        "fixed_income": 0.32,
+        "canadian_equity": 0.22,
+        "us_equity": 0.2,
+        "international_equity": 0.15,
+        "alternatives": 0.03
+      },
+      "tactical_allocation": {
+        "cash": 0.26,
+        "fixed_income": 0.26,
+        "canadian_equity": 0.18,
+        "us_equity": 0.18,
+        "international_equity": 0.09,
+        "alternatives": 0.03
+      }
+    },
+    "fund_performance_data": [
+      {
+        "fund_name": "Fonds équilibré Croissance Canadienne",
+        "benchmark": "Indice composé 40% TSX 60% /40% Obligations univers",
+        "return_1y": -0.085,
+        "return_3y": 0.062,
+        "return_5y": 0.078,
+        "std_dev_3y": 0.124,
+        "beta_3y": 0.85,
+        "r_squared": 0.89
+      },
+      {
+        "fund_name": "FNB Obligations gouvernementales (TDB)",
+        "benchmark": "Indice obligations gouvernementales FTSE Canada",
+        "return_1y": -0.112,
+        "return_3y": -0.021,
+        "return_5y": 0.018,
+        "std_dev_3y": 0.067,
+        "beta_3y": 0.98,
+        "r_squared": 0.94
+      },
+      {
+        "fund_name": "Fonds actions américaines Diversifié",
+        "benchmark": "S&P 500 (CAD)",
+        "return_1y": -0.056,
+        "return_3y": 0.089,
+        "return_5y": 0.112,
+        "std_dev_3y": 0.185,
+        "beta_3y": 1.02,
+        "r_squared": 0.91
+      },
+      {
+        "fund_name": "FNB Actions canadiennes à dividendes",
+        "benchmark": "S&P/TSX Dividendes élevés",
+        "return_1y": 0.038,
+        "return_3y": 0.065,
+        "return_5y": 0.071,
+        "std_dev_3y": 0.142,
+        "beta_3y": 0.78,
+        "r_squared": 0.86
+      },
+      {
+        "fund_name": "FNB S&P 500 (VFV)",
+        "benchmark": "S&P 500 (CAD)",
+        "return_1y": -0.042,
+        "return_3y": 0.095,
+        "return_5y": 0.118,
+        "std_dev_3y": 0.178,
+        "beta_3y": 1.0,
+        "r_squared": 0.97
+      }
+    ],
+    "contribution_history": [
+      {
+        "date": "2023-12-31",
+        "portfolio_value_before": 1465000,
+        "contribution": 400000,
+        "portfolio_value_after": 1875000
+      },
+      {
+        "date": "2023-02-28",
+        "portfolio_value_before": 1432000,
+        "contribution": 35000,
+        "portfolio_value_after": 1465000
+      },
+      {
+        "date": "2022-12-31",
+        "portfolio_value_before": 1398000,
+        "contribution": 28000,
+        "portfolio_value_after": 1432000
+      }
+    ],
+    "other_assets": {
+      "real_estate": [
+        {
+          "description": "Résidence principale - Maison unifamiliale",
+          "value": 650000,
+          "mortgage_balance": 180000,
+          "ownership": "Joint avec François"
+        }
+      ],
+      "business_interests": [
+        {
+          "name": "Dubois Ingénierie-Conseil Inc.",
+          "ownership_percentage": 1.0,
+          "estimated_value": 3200000,
+          "type": "Société privée sous contrôle canadien"
+        }
+      ],
+      "other": [
+        {
+          "description": "Véhicules et biens personnels",
+          "value": 85000
+        }
+      ]
+    },
+    "liabilities": [
+      {
+        "type": "Hypothèque résidence principale",
+        "balance": 180000,
+        "interest_rate": 0.0425,
+        "payment": 2850,
+        "remaining_term": "8 ans 4 mois"
+      },
+      {
+        "type": "Marge de crédit entreprise",
+        "balance": 75000,
+        "interest_rate": 0.0675,
+        "payment": 0,
+        "remaining_term": "Crédit rotatif"
+      }
+    ],
+    "net_worth_summary": {
+      "total_assets": 5810000,
+      "total_liabilities": 255000,
+      "net_worth": 5555000
+    },
+    "advisor_recommendations": [
+      {
+        "topic": "Stratégie d'investissement pour l'héritage de 400 000$",
+        "recommendation": "Implémenter une stratégie d'échelonnement d'obligations pour 160 000$ (40%) et investir 240 000$ (60%) dans un portefeuille diversifié d'actions de qualité (valeur et croissance) pour optimiser le ratio risque-rendement",
+        "rationale": "L'échelonnement d'obligations procurera des revenus stables et prévisibles tout en réduisant le risque de taux, tandis que la composante actions offrira la croissance nécessaire pour les objectifs long terme. Cette approche respecte sa tolérance au risque modérément conservatrice.",
+        "related_chapters": [
+          20,
+          21,
+          22
+        ],
+        "priority": "Immédiate"
+      },
+      {
+        "topic": "Rééquilibrage du portefeuille suite à l'allocation tactique",
+        "recommendation": "Réduire graduellement l'exposition aux liquidités de 26% vers la cible stratégique de 8% en augmentant les positions en obligations (26% vers 32%) et en actions internationales (9% vers 15%)",
+        "rationale": "La surpondération actuelle en liquidités réduit le potentiel de rendement long terme. Un rééquilibrage par étapes sur 6 mois permettra d'optimiser l'allocation tout en gérant le risque de timing du marché.",
+        "related_chapters": [
+          20,
+          21,
+          22
+        ],
+        "priority": "Élevée"
+      },
+      {
+        "topic": "Optimisation fiscale des revenus d'entreprise",
+        "recommendation": "Analyser l'opportunité de verser un dividende de 50 000$ de l'entreprise vers le compte non enregistré pour profiter du taux préférentiel sur les dividendes canadiens (34.7% vs 48.5% sur le salaire)",
+        "rationale": "Avec un taux marginal de 48.5% sur le revenu d'emploi vs 34.7% sur les dividendes canadiens admissibles, cette stratégie pourrait générer des économies d'impôt de 6 650$ annuellement tout en optimisant la structure de rémunération.",
+        "related_chapters": [
+          20,
+          21
+        ],
+        "priority": "Élevée"
+      },
+      {
+        "topic": "Gestion du risque de taux d'intérêt dans le portefeuille obligataire",
+        "recommendation": "Diversifier les échéances et considérer des obligations à taux variable ou des FNB d'obligations à duration courte pour réduire la sensibilité aux hausses de taux futures",
+        "rationale": "Le portefeuille obligataire a subi des pertes importantes en 2022 (-11.2% sur le FNB TDB). Une stratégie de gestion active de la duration et l'ajout d'obligations à taux variable pourraient améliorer la performance en période de taux haussiers.",
+        "related_chapters": [
+          21,
+          22
+        ],
+        "priority": "Modérée"
+      }
+    ],
+    "client_discussion_points": [
+      {
+        "topic": "Stratégies pour réduire la volatilité du portefeuille",
+        "client_question": "Après avoir vu mon portefeuille perdre 15% en 2022, je me demande si je devrais augmenter ma pondération en obligations pour réduire les fluctuations, même si cela pourrait réduire mes rendements long terme?",
+        "related_chapters": [
+          21,
+          22
+        ]
+      },
+      {
+        "topic": "Sélection entre actions de valeur et de croissance",
+        "client_question": "Pour la portion actions de mon héritage, comment devrais-je répartir entre des actions de valeur plus stables et des actions de croissance qui pourraient mieux performer mais avec plus de volatilité?",
+        "related_chapters": [
+          20
+        ]
+      },
+      {
+        "topic": "Impact des taux d'intérêt sur mon portefeuille obligataire",
+        "client_question": "Mes obligations ont mal performé l'an dernier avec la hausse des taux. Comment puis-je me protéger contre d'autres hausses tout en générant un revenu stable pour ma planification de retraite?",
+        "related_chapters": [
+          21,
+          22
+        ]
+      }
+    ],
+    "calculation_data": {
+      "description": "Données supplémentaires pour permettre des calculs dans les MCQ",
+      "risk_free_rate": 0.035,
+      "market_return": 0.085,
+      "specific_fund_data": {
+        "fund_mer_equilibre": 0.0165,
+        "fund_mer_obligations": 0.0085,
+        "fund_mer_actions_us": 0.0125,
+        "benchmark_return_equilibre": 0.058,
+        "benchmark_return_obligations": -0.025,
+        "benchmark_return_actions_us": 0.092
+      }
+    }
+  },
+  "validation": {
+    "passed": false,
+    "issues": [
+      "Account 'REER Marie-Claude' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'REER François' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'CELI Marie-Claude' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'CELI François' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'REEE Enfants' holdings percentages sum to 1.0%, should be ~100%",
+      "Account 'Compte non enregistré' holdings percentages sum to 1.0%, should be ~100%"
+    ]
+  },
+  "cost": {
+    "model": "claude-sonnet-4-20250514",
+    "input": "$0.0338",
+    "output": "$0.0668",
+    "embeddings": "$0.0000",
+    "total": "$0.1007"
+  },
+  "usage": {
+    "input_tokens": 11277,
+    "output_tokens": 4455,
+    "embedding_tokens": 0
+  }
+}

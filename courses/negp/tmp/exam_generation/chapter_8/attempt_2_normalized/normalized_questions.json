@@ -1,0 +1,62 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre Miller demande à son conseiller d'expliquer la différence entre une déduction fiscale et un crédit d'impôt. Quelle affirmation distingue le mieux ces deux mécanismes fiscaux?",
+      "options": {
+        "A": "Une déduction fiscale s'applique après le calcul de l'impôt pour réduire la facture finale, tandis qu'un crédit d'impôt réduit le revenu imposable avant le calcul.",
+        "B": "Une déduction fiscale et un crédit d'impôt réduisent tous deux le revenu imposable, mais la déduction s'applique avant et le crédit après les autres ajustements.",
+        "C": "Une déduction fiscale offre un avantage fixe indépendant du revenu, tandis qu'un crédit d'impôt varie selon le taux marginal d'imposition du contribuable.",
+        "D": "Une déduction fiscale réduit le revenu imposable avant le calcul de l'impôt, tandis qu'un crédit d'impôt réduit directement le montant d'impôt à payer après le calcul."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Une déduction fiscale réduit d'abord le revenu imposable (la base de calcul), ce qui signifie que l'économie d'impôt dépend du taux marginal du contribuable. Un crédit d'impôt s'applique après que l'impôt ait été calculé et réduit directement le montant à payer, dollar pour dollar. Par exemple, une déduction de 1000$ pour quelqu'un imposé à 40% économise 400$, tandis qu'un crédit de 1000$ économise toujours 1000$.",
+      "concept_tested": "Distinction entre déduction fiscale et crédit d'impôt",
+      "difficulty_notes": "Cette distinction fondamentale est souvent confondue par les clients. La compréhension de l'impact différentiel selon le taux marginal ajoute de la complexité.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce distracteur inverse les définitions de déduction et crédit d'impôt, une confusion fréquente chez les contribuables qui mélangent l'ordre d'application de ces mécanismes."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ce distracteur reconnaît correctement une séquence d'application, mais commet l'erreur d'affirmer que les deux mécanismes affectent le revenu imposable plutôt que de distinguer revenu imposable et impôt à payer."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Ce distracteur inverse correctement les caractéristiques d'avantage variable et fixe, mais les attribue aux mauvais mécanismes, ce qui peut tromper ceux qui connaissent partiellement la relation avec le taux marginal."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:19:42.172645",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:42.234907",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 1,
+  "timestamp": "2026-01-09T12:19:42.234907",
+  "normalization_stats": {
+    "length_balanced": 1,
+    "distribution_balanced": false
+  }
+}

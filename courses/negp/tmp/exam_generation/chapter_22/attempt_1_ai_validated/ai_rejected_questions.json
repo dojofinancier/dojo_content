@@ -1,0 +1,160 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les affirmations suivantes concernant les facteurs qui influencent la courbe de rendement des titres du gouvernement du Canada, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les théories relatives à la structure par terme des taux d'intérêt expliquent précisément les événements qui déclenchent les changements dans la forme de la courbe de rendement.",
+        "B": "Les modifications de la politique monétaire de la Banque du Canada affectent uniquement la partie courte de la courbe sans influencer les taux à long terme.",
+        "C": "La prime de liquidité demandée par les investisseurs diminue à mesure que l'échéance des titres augmente, ce qui explique la pente ascendante habituelle de la courbe.",
+        "D": "Les anticipations des investisseurs concernant l'inflation future influencent principalement les taux à court terme plutôt que les taux à long terme de la courbe."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les théories de la structure par terme (théorie des anticipations, théorie de la prime de liquidité, théorie de la segmentation des marchés) expliquent pourquoi la courbe prend différentes formes, mais elles ne permettent pas de prédire ou d'expliquer précisément quels événements spécifiques déclencheront des changements dans la forme de la courbe. Ces théories sont descriptives et analytiques plutôt que prédictives quant aux déclencheurs précis des modifications.",
+      "concept_tested": "Dynamique et limites théoriques de la courbe de rendement",
+      "difficulty_notes": "Question de type 'trouver l'incorrect' qui teste la nuance entre ce que les théories expliquent et ce qu'elles n'expliquent pas.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait inverser l'impact de l'inflation, sachant que les anticipations d'inflation affectent effectivement la courbe, mais en réalité elles influencent davantage les taux à long terme."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le concept de prime de liquidité qui augmente réellement avec l'échéance, car les titres à long terme sont généralement moins liquides et comportent plus de risque."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que la politique monétaire n'a qu'un impact direct et immédiat sur les taux courts, ignorant que les anticipations de politique future influencent également les taux longs."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:46:49.887680",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:12.148173",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente plusieurs faiblesses substantielles qui compromettent sa qualité pour un examen de finance réglementaire canadienne.\n\n**Points positifs:**\n- Alignement raisonnable avec le contenu sur la structure par terme des taux d'intérêt\n- Absence de problèmes numériques\n- Français correct et lisible\n- Format «trouver l'incorrect» approprié pour tester la compréhension conceptuelle\n\n**Faiblesses critiques:**\n\n1. **Qualité des distracteurs (0.55):** Les options B, C et D ne sont pas tous factuellement corrects dans d'autres contextes. Spécifiquement:\n   - L'option C est ÉGALEMENT incorrecte (la prime de liquidité AUGMENTE avec l'échéance, ne diminue pas)\n   - L'option D est vague et contestable (l'inflation future affecte AUSSI les taux à long terme via les anticipations)\n   - Cette ambiguïté crée de la confusion: pourquoi A plutôt que C ou D?\n\n2. **Calibration de la difficulté (0.65):** La question repose trop sur une compréhension nuancée des théories et des définitions précises des termes («prime de liquidité», «anticipations»). Le temps d'élimination sera variable et frustrant.\n\n3. **Compétences cognitives (0.70):** Bien que la question demande de l'analyse, elle repose principalement sur la mémorisation de définitions plutôt que sur l'application ou le raisonnement synthétique. Les candidats doivent simplement reconnaître que les théories sont \"descriptives et analytiques\" plutôt que prédictives.\n\n4. **Explication insuffisante (0.65):** L'explication de la bonne réponse manque de clarté sur ce qui la rend incorrecte. Elle affirme que les théories sont \"descriptives et analytiques plutôt que prédictives\", mais cela n'est pas une raison pédagogique suffisante pour un candidat qui ne comprend pas déjà cette distinction subtile. L'explication ne justifie PAS clairement pourquoi C est fausse si la prime de liquidité croît avec l'échéance.\n\n5. **Anti-modèles détectés (0.50):**\n   - Présence d'un mot absolu («précisément») dans l'option A qui aide à l'identification\n   - Les options B, C et D contiennent également des affirmations partiellement incorrectes, ce qui crée une ambiguïté de réponse\n   - La question teste implicitement la distinction entre \"décrire\" et \"prédire\", qui est une distinction subtile plutôt que clairement documentée dans les normes d'examen\n\n**Problèmes fondamentaux:**\nLa question souffre d'une ambiguïté critique: plusieurs options (A, C, voire D) peuvent être défendues comme incorrectes selon le niveau de rigueur et l'interprétation des termes. Cela violate le principe cardinal des MCQ: UN SEULE réponse doit être clairement et incontestablement correcte.",
+        "scores": {
+          "content_alignment": 0.75,
+          "difficulty_calibration": 0.65,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.65,
+          "clarity": 0.8,
+          "overall": 0.66,
+          "_token_usage": {
+            "input_tokens": 2823,
+            "output_tokens": 1573
+          }
+        },
+        "timestamp": "2026-01-09T12:47:28.167578",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Quelle est la fourchette cible d'inflation que la Banque du Canada vise à maintenir pour mettre en œuvre sa politique monétaire?",
+      "options": {
+        "A": "Entre 2 % et 4 %, mesurée selon l'écart entre l'IPC et l'indice des prix de base excluant l'énergie",
+        "B": "Entre 1 % et 3 %, mesurée selon la hausse annuelle de l'indice des prix à la consommation (IPC)",
+        "C": "Entre 0 % et 2 %, mesurée selon la variation annuelle de l'indice des prix à la consommation (IPC)",
+        "D": "Entre 1 % et 3 %, mesurée selon la croissance annuelle du produit intérieur brut (PIB) réel"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La Banque du Canada maintient une fourchette cible d'inflation entre 1 % et 3 %, avec un point médian de 2 %, mesurée par la variation annuelle de l'IPC. Cet objectif, établi conjointement avec le gouvernement fédéral, vise à maintenir la stabilité des prix et contribue à la croissance économique durable. Cette fourchette permet une certaine flexibilité tout en ancrant les anticipations d'inflation des ménages et des entreprises.",
+      "concept_tested": "Objectifs de la politique monétaire de la Banque du Canada",
+      "difficulty_notes": "Nécessite de connaître les valeurs précises de la fourchette cible et l'indicateur utilisé (IPC), concepts souvent confondus avec d'autres mesures économiques.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre avec les fourchettes cibles d'autres banques centrales comme la Banque centrale européenne ou la Réserve fédérale américaine qui visent des cibles différentes"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait penser que la fourchette est plus élevée et basée sur un indice des prix excluant certains éléments volatils plutôt que sur l'IPC global"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'objectif d'inflation avec les objectifs de croissance économique, bien que les chiffres de la fourchette soient corrects"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:47:11.703330",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:12.149173",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente des problèmes significatifs qui la rendent inadaptée à un examen de finance réglementaire canadienne :\n\n1. **Alignement avec le contenu (0.85):** La question couvre correctement la fourchette cible d'inflation de la Banque du Canada (1-3%, médiane 2%) avec la bonne terminologie (IPC, variation annuelle). C'est du contenu fondamental en finance réglementaire canadienne.\n\n2. **Calibration de la difficulté (0.55 - PROBLÉMATIQUE):** C'est une question purement factuelle/mémorisation. Elle ne nécessite aucune interprétation, application, raisonnement en plusieurs étapes, ou analyse. Un candidat ayant étudié le matériel peut répondre en moins de 15 secondes en reconnaissant simplement le nombre \"1-3%\" et \"IPC\". Il n'y a aucune complexité, aucune condition intégrée, aucun compromis à évaluer. Ce niveau de difficulté est trop élémentaire pour un examen de finance réglementaire.\n\n3. **Compétences cognitives (0.45 - PROBLÉMATIQUE):** La question teste uniquement la mémorisation/reconnaissance (niveau Bloom 1), pas l'application (niveau 3), l'analyse (niveau 4), ou l'évaluation (niveau 5). Un examen de finance réglementaire doit tester des compétences de raisonnement professionnel, pas de simple rappel.\n\n4. **Qualité des distracteurs (0.50 - PROBLÉMATIQUE):** \n   - Option A (2-4%) : Faiblement plausible; le concept de fourchette cible est correct mais les nombres sont totalement inventés. Pas basé sur une erreur courante réelle.\n   - Option C (0-2%) : Également des nombres inventés, pas basé sur une confusion conceptuelle plausible.\n   - Option D : Utilise une métrique entièrement différente (PIB réel au lieu de l'IPC), ce qui le rend trop facile à éliminer pour un candidat minimalement préparé.\n   Les distracteurs ne représentent pas des erreurs courantes de candidats. Ils ne sont pas \"factuellement corrects dans un autre contexte\". Aucun ne reflète une confusion pédagogiquement pertinente.\n\n5. **Précision numérique (0.90):** Les chiffres sont corrects et clairs. L'IPC est bien spécifié comme \"variation annuelle\". Pas d'ambiguïté d'unités.\n\n6. **Réalisme du scénario (0.80):** Pour une question conceptuelle/définitionnelle, elle utilise une présentation professionnelle appropriée. Cependant, c'est une question purement définitionnelle sans aucun contexte professionnel applicatif.\n\n7. **Anti-modèles (0.70):** \n   - Les options A et C sont de longueur comparable (45-50 mots).\n   - L'option B (bonne réponse) est légèrement plus longue (70 mots) en raison de l'explication intégrée de la mesure.\n   - Cela représente une légère différence mais pas critique.\n   - Pas de mots absolus problématiques.\n   - Le pattern est acceptable mais la longueur légèrement différente est un point mineur négatif.\n\n8. **Qualité de l'explication (0.75):** L'explication explique correctement pourquoi B est correct (fourchette 1-3%, mesurée par l'IPC, établie conjointement, vise la stabilité des prix). Elle mentionne le point médian de 2% et la flexibilité. Cependant, elle ne tente pas d'expliquer pourquoi les distracteurs sont incorrects, ce qui serait pédagogiquement utile pour cette question faible en difficulté (optionnel mais souhaitable ici). L'explication est claire et sans circularité.\n\n9. **Clarté (0.85):** La question est bien formulée, en français correct, compréhensible et professionnelle. Pas de référence au texte source. Aucun problème majeur.\n\n**Problème fondamental:** Cette question est un simple test de mémorisation de fait sans application pratique. Elle ne convient pas à un examen de finance réglementaire qui devrait évaluer la capacité d'un professionnel à appliquer des concepts dans des contextes réalistes.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.55,
+          "cognitive_skill": 0.45,
+          "distractor_quality": 0.5,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.8,
+          "anti_pattern_detection": 0.7,
+          "explanation_quality": 0.75,
+          "clarity": 0.85,
+          "overall": 0.68,
+          "_token_usage": {
+            "input_tokens": 2798,
+            "output_tokens": 1822
+          }
+        },
+        "timestamp": "2026-01-09T12:47:30.341537",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 2,
+  "timestamp": "2026-01-09T12:47:30.343451",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

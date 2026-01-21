@@ -1,0 +1,82 @@
+’une obligation représente une série de rentrées de fonds futures, la somme des valeurs
+actualisées de ces rentrées de fonds futurs correspond à la valeur de l’obligation en date d’aujourd’hui.
+© CSI
+
+--- Page 4 ---
+7 • 4 COURS SUR LE COMMERCE DES VALEURS MOBILIÈRES AU CANADA VOLUME 1
+La valeur actualisée d’une obligation avec versements d’intérêt se calcule en quatre étapes :
+1. Déterminer le taux d’actualisation approprié.
+2. Calculer la valeur actualisée des revenus gagnés à partir des versements d’intérêt.
+3. Calculer la valeur actualisée du capital de l’obligation à recevoir à l’échéance.
+4. Additionner ces valeurs actualisées afin d’établir la valeur de l’obligation en date d’aujourd’hui.
+La formule générale utilisée pour intégrer les versements d’intérêt dans le calcul de la valeur actualisée est indiquée
+à la figure 7.1.
+Figure 7.1 | Formule utilisée pour calculer la valeur actualisée
+i i i +VC
+VA = 1 + 2 +¼+ n
+(1+ t)1 (1+ t)2 (1+ t)n
+Où :
+VA = Valeur actualisée de l’obligation
+i = Versement d’intérêt (coupon)
+t = Taux d’actualisation pour une période
+n = Nombre de périodes de capitalisation jusqu’à l’échéance
+VC = Valeur capitalisée de l’obligation (valeur reçue à l’échéance)
+Les aspects mathématiques sous-jacents à ce calcul ne se veulent pas complexes. Nous vous expliquerons dans les
+sections qui suivent la façon d’effectuer ce calcul et d’en interpréter les résultats.
+Remarque : Vous remarquerez que dans les exemples de ce chapitre, nous utilisons toujours une obligation de quatre
+ans portant intérêt, versé semestriellement, à un taux d’intérêt nominal de 9 %, ainsi qu’un taux d’actualisation
+de 10 %. Les cours des obligations sont souvent cotés au moyen d’une valeur de base de 100 $. Nous utiliserons
+ainsi un capital de 100 $ pour notre obligation 9 % de quatre ans à intérêt semestriel.
+TAUX D’ACTUALISATION
+Le taux d’actualisation est le taux auquel vous actualiseriez une valeur capitalisée (valeur future) pour déterminer la
+valeur actualisée (valeur actuelle).
+Le taux d’actualisation à utiliser est choisi en fonction du risque rattaché à l’obligation visée. On peut l’estimer en
+se basant sur les rendements des obligations comportant un taux d’intérêt nominal, une échéance et une cote de
+crédit semblables. Les rendements sont établis sur les marchés et varient selon l’évolution de la conjoncture des
+marchés. La plupart du temps, les rendements sont équivalents à ceux d’obligations du gouvernement du Canada
+ayant une échéance semblable, plus un écart exprimé en points de base, reflétant le risque de crédit, la liquidité et
+d’autres facteurs.
+Il est important de souligner que les termes taux d’actualisation et rendement sont souvent utilisés pour désigner
+la même notion. Cependant, il ne faut pas confondre le taux d’actualisation (taux d’intérêt actuel sur le marché)
+et le taux d’intérêt nominal (taux du coupon) de l’obligation, ce dernier étant le montant de revenu à verser au
+porteur de l’obligation. Le taux d’intérêt nominal est établi au moment de l’émission de l’obligation et ne varie
+généralement pas.
+Si l’intérêt est versé plus d’une fois par année, les versements d’intérêt, les périodes de capitalisation et le taux
+d’actualisation doivent être ajustés en fonction du nombre de versements chaque année. La plupart des obligations
+versent l’intérêt deux fois par an, donc les rajustements suivants sont requis :
+© CSI
+
+--- Page 5 ---
+CHAPITRE 7 TITRES À REVENU FIXE : ÉTABLISSEMENT DES PRIX ET NÉGOCIATION 7 • 5
+Versement d’intérêt (coupon) = (9 % ÷ 2) × 100 $ = 4,5 % × 100 $ = 4,50 $ par période
+Nombre de périodes de capitalisation = 4 ans × 2 versements par année = 8 périodes de capitalisation
+Taux d’actualisation = 10 % ÷ 2 versements par année = 5 % par période
+CALCUL DU JUSTE PRIX D’UNE OBLIGATION
+Le juste prix d’une obligation correspond à la valeur actualisée du capital de l’obligation et à la valeur actualisée de
+tous les paiements d’intérêt à recevoir pendant la durée de l’obligation.
+Le tableau 7.1 illustre le calendrier des flux de trésorerie rattaché à notre exemple d’obligation de quatre ans à intérêt
+semestriel de 9 %.
+Tableau 7.1 | Calendrier des flux de trésorerie d’une obligation de quatre ans à intérêt semestriel de 9 %
+Année 1 Année 2 Année 3 Année 4
+i1 (4,50 $) i2 (4,50 $) i3 (4,50 $) i4 (4,50 $) i5 (4,50 $) i6 (4,50 $) i7 (4,50 $) i8 (4,50 $) + C (100 $)
+VALEUR ACTUALISÉE DE L’OBLIGATION
+Le tableau 7.1 montre que, deux fois par an, le détenteur d’obligation reçoit un paiement d’intérêt et à l’échéance,
+il reçoit un paiement d’intérêt et le remboursement du capital (ou de la valeur nominale) de l’obligation. La valeur
+actuelle de l’obligation est obtenue en actualisant l’ensemble de ces flux de trésorerie.
+La valeur actualisée d’un montant à recevoir dans le futur se calcule en divisant ce montant par (1 + taux d’intérêt)
+avec un exposant correspondant à la période de capitalisation pendant laquelle il sera reçu. Cette méthode, appelée
+« actualisation des flux de trésorerie », permet d’actualiser les flux de trésorerie futurs et d’en déterminer la valeur
+actualisée.
+Nous pouvons effectuer ce calcul à la main ou à l’aide d’une calculatrice financière, cette dernière façon donnant des
+résultats plus précis et plus rapidement.
+Pour notre obligation de quatre ans à intérêt semestriel de 9 %, nous pouvons appliquer la formule illustrée à la
+figure 7.2.
+Figure 7.2 | Calculer la valeur actualisée d’une obligation de quatre ans à intérêt semestriel de 9 %
+4,50 4,50 4,50 +VC
+VA = + +¼+
+(1+ 0,05)1 (1+ 0,05)2 (1+ 0,05)8
+Note relative aux calculs
+Certains calculs prennent la forme suivante : (1 + r)n. Cette expression signifie que le terme entre parenthèses est
+élevé à la puissance n. Donc, si l’expression est (1,05)8, cela implique qu’il faut élever à la 8e puissance le terme
+1,05. L’utilisation d’une calculatrice simplifie le calcul, car la plupart sont munies de la fonction yx ou yexp. Il suffit
+d’entrer 1,05, d’appuyer sur la touche yx ou yexp et d’entrer 8 comme p

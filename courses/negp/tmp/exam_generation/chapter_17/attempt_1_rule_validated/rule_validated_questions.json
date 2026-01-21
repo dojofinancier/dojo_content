@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de portefeuille utilise un syst\u00e8me qui analyse des donn\u00e9es historiques de march\u00e9 pour identifier des tendances et faire des pr\u00e9dictions sur les mouvements futurs des prix. Le syst\u00e8me s'am\u00e9liore automatiquement \u00e0 mesure qu'il traite de nouvelles donn\u00e9es sans n\u00e9cessiter de reprogrammation. Quel type de technologie ce syst\u00e8me utilise-t-il?",
+      "options": {
+        "A": "Un syst\u00e8me expert bas\u00e9 sur des r\u00e8gles pr\u00e9d\u00e9finies, qui applique une logique conditionnelle programm\u00e9e par des experts pour analyser les donn\u00e9es de march\u00e9 et g\u00e9n\u00e9rer des recommandations d'investissement automatis\u00e9es.",
+        "B": "L'apprentissage automatique, un sous-domaine de l'intelligence artificielle qui permet aux algorithmes d'apprendre et de s'am\u00e9liorer avec l'exp\u00e9rience en s'appuyant sur des donn\u00e9es sans programmation explicite.",
+        "C": "L'intelligence artificielle g\u00e9n\u00e9rale, qui reproduit la capacit\u00e9 cognitive humaine compl\u00e8te pour comprendre et r\u00e9soudre n'importe quel probl\u00e8me financier de mani\u00e8re autonome sans intervention humaine ni donn\u00e9es d'entra\u00eenement.",
+        "D": "L'exploration de donn\u00e9es (data mining), une technique d'analyse statistique qui examine de grands volumes de donn\u00e9es historiques pour d\u00e9couvrir des patterns cach\u00e9s et des corr\u00e9lations utiles \u00e0 la prise de d\u00e9cision."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'apprentissage automatique (machine learning) se caract\u00e9rise pr\u00e9cis\u00e9ment par sa capacit\u00e9 \u00e0 apprendre automatiquement \u00e0 partir de donn\u00e9es et \u00e0 am\u00e9liorer ses performances au fil du temps sans n\u00e9cessiter de reprogrammation explicite. Le syst\u00e8me d\u00e9crit pr\u00e9sente ces deux caract\u00e9ristiques cl\u00e9s : il analyse des donn\u00e9es historiques pour faire des pr\u00e9dictions et s'am\u00e9liore automatiquement avec de nouvelles donn\u00e9es. C'est un sous-domaine de l'intelligence artificielle qui distingue cette approche des syst\u00e8mes traditionnels n\u00e9cessitant une programmation manuelle des r\u00e8gles.",
+      "concept_tested": "D\u00e9finition et caract\u00e9ristiques de l'apprentissage automatique (machine learning)",
+      "difficulty_notes": "Distinguer l'apprentissage automatique de l'IA g\u00e9n\u00e9rale et de la programmation traditionnelle requiert une compr\u00e9hension pr\u00e9cise des d\u00e9finitions.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le data mining analyse aussi des donn\u00e9es historiques pour identifier des tendances, mais il ne s'am\u00e9liore pas automatiquement avec de nouvelles donn\u00e9es sans reprogrammation, contrairement \u00e0 l'apprentissage automatique."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Les syst\u00e8mes experts peuvent analyser des donn\u00e9es et faire des pr\u00e9dictions, mais ils n\u00e9cessitent une programmation explicite des r\u00e8gles et ne s'am\u00e9liorent pas automatiquement avec l'exp\u00e9rience."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "L'IA est mentionn\u00e9e dans la bonne r\u00e9ponse, mais l'IA g\u00e9n\u00e9rale n'existe pas encore et le syst\u00e8me d\u00e9crit utilise sp\u00e9cifiquement l'apprentissage automatique, un sous-domaine plus restreint de l'IA."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:36:11.285004",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:36:28.326715",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la distinction principale entre l'apprentissage supervis\u00e9 et l'apprentissage non supervis\u00e9 dans le contexte de l'analyse de donn\u00e9es financi\u00e8res?",
+      "options": {
+        "A": "L'apprentissage supervis\u00e9 utilise des donn\u00e9es \u00e9tiquet\u00e9es o\u00f9 l'algorithme re\u00e7oit des valeurs d'entr\u00e9e et de sortie (la bonne r\u00e9ponse), tandis que l'apprentissage non supervis\u00e9 utilise des donn\u00e9es non \u00e9tiquet\u00e9es o\u00f9 l'algorithme d\u00e9couvre de fa\u00e7on autonome des structures comme des tendances ou des regroupements.",
+        "B": "L'apprentissage supervis\u00e9 utilise des donn\u00e9es historiques pour pr\u00e9dire des \u00e9v\u00e9nements futurs, tandis que l'apprentissage non supervis\u00e9 analyse uniquement des donn\u00e9es en temps r\u00e9el pour identifier des anomalies sans utiliser d'historique.",
+        "C": "L'apprentissage supervis\u00e9 n\u00e9cessite l'intervention humaine continue pour corriger les pr\u00e9dictions en temps r\u00e9el, tandis que l'apprentissage non supervis\u00e9 fonctionne de mani\u00e8re compl\u00e8tement autonome sans aucune supervision humaine apr\u00e8s le d\u00e9ploiement du mod\u00e8le.",
+        "D": "L'apprentissage supervis\u00e9 s'applique aux donn\u00e9es structur\u00e9es comme les s\u00e9ries temporelles financi\u00e8res, tandis que l'apprentissage non supervis\u00e9 s'applique exclusivement aux donn\u00e9es non structur\u00e9es comme les textes et images de rapports financiers."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La distinction fondamentale entre apprentissage supervis\u00e9 et non supervis\u00e9 r\u00e9side dans la pr\u00e9sence ou l'absence d'\u00e9tiquettes (labels) dans les donn\u00e9es d'entra\u00eenement. En apprentissage supervis\u00e9, chaque observation poss\u00e8de une valeur cible connue (par exemple, d\u00e9faut/non-d\u00e9faut pour un mod\u00e8le de cr\u00e9dit), permettant \u00e0 l'algorithme d'apprendre la relation entre variables explicatives et variable \u00e0 pr\u00e9dire. En apprentissage non supervis\u00e9, les donn\u00e9es ne comportent pas de valeur cible pr\u00e9d\u00e9finie, et l'algorithme identifie des structures intrins\u00e8ques comme des clusters de clients similaires ou des patterns de transactions inhabituelles.",
+      "concept_tested": "Distinction entre les types d'apprentissage automatique",
+      "difficulty_notes": "Les candidats doivent comprendre le r\u00f4le des donn\u00e9es \u00e9tiquet\u00e9es versus non \u00e9tiquet\u00e9es et leurs applications respectives.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la supervision du mod\u00e8le (\u00e9tiquetage des donn\u00e9es d'entra\u00eenement) avec la supervision op\u00e9rationnelle (intervention humaine continue), une confusion terminologique fr\u00e9quente chez les d\u00e9butants en machine learning"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Associe incorrectement les types d'apprentissage aux horizons temporels des donn\u00e9es plut\u00f4t qu'\u00e0 la pr\u00e9sence d'\u00e9tiquettes, car les deux approches peuvent utiliser donn\u00e9es historiques ou temps r\u00e9el"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Confond le type d'apprentissage avec le type de donn\u00e9es, alors que les deux approches peuvent traiter des donn\u00e9es structur\u00e9es ou non structur\u00e9es selon l'objectif analytique"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:36:13.132173",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:36:28.327715",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Guy Miller souhaite comprendre comment l'intelligence artificielle est utilis\u00e9e dans le secteur des valeurs mobili\u00e8res. Parmi les applications suivantes de l'IA en gestion des placements, laquelle est INCORRECTE?",
+      "options": {
+        "A": "L'IA remplace enti\u00e8rement le jugement humain dans toutes les d\u00e9cisions d'investissement sans supervision.",
+        "B": "L'IA analyse les donn\u00e9es alternatives pour identifier des tendances de march\u00e9 avant les indicateurs traditionnels.",
+        "C": "L'IA d\u00e9couvre des corr\u00e9lations cach\u00e9es entre diff\u00e9rents actifs pour optimiser la diversification de portefeuille.",
+        "D": "L'IA automatise les processus op\u00e9rationnels r\u00e9p\u00e9titifs pour r\u00e9duire les co\u00fbts et am\u00e9liorer l'efficacit\u00e9."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. L'affirmation selon laquelle l'IA remplacerait enti\u00e8rement le jugement humain sans supervision est incorrecte car elle contredit les principes fondamentaux de l'utilisation responsable de l'IA dans le secteur financier. Les applications l\u00e9gitimes de l'IA incluent l'analyse de donn\u00e9es clients, l'utilisation de donn\u00e9es alternatives pour anticiper la demande, la d\u00e9couverte de relations dans les donn\u00e9es de march\u00e9 et la simplification des op\u00e9rations. Cependant, la supervision humaine demeure essentielle pour valider les d\u00e9cisions, g\u00e9rer les situations exceptionnelles et assurer la conformit\u00e9 r\u00e9glementaire.",
+      "concept_tested": "Applications actuelles et potentielles de l'IA en gestion des placements",
+      "difficulty_notes": "Question pi\u00e8ge testant la compr\u00e9hension des limites de l'IA versus ses applications r\u00e9elles mentionn\u00e9es dans le texte source.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette application est r\u00e9elle et l\u00e9gitime en gestion des placements. Un candidat pourrait la consid\u00e9rer incorrecte en pensant que seules les donn\u00e9es traditionnelles sont utilis\u00e9es."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "C'est une application valide de l'IA en finance. Un candidat pourrait confondre cette capacit\u00e9 analytique avec une promesse exag\u00e9r\u00e9e n\u00e9cessitant supervision."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette utilisation est courante et appropri\u00e9e. Un candidat pourrait penser que toute automatisation \u00e9limine la supervision humaine, ce qui serait incorrect."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:36:10.364289",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:36:28.327715",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Parmi les affirmations suivantes concernant les m\u00e9gadonn\u00e9es, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les m\u00e9gadonn\u00e9es se caract\u00e9risent principalement par leur volume \u00e9lev\u00e9 et leur vari\u00e9t\u00e9.",
+        "B": "Les m\u00e9gadonn\u00e9es peuvent \u00eatre facilement g\u00e9r\u00e9es et trait\u00e9es avec les bases de donn\u00e9es ordinaires.",
+        "C": "Les m\u00e9gadonn\u00e9es proviennent de sources structur\u00e9es et non structur\u00e9es multiples.",
+        "D": "Les m\u00e9gadonn\u00e9es n\u00e9cessitent des outils analytiques avanc\u00e9s pour en extraire de la valeur."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les m\u00e9gadonn\u00e9es (big data) se d\u00e9finissent pr\u00e9cis\u00e9ment par leur complexit\u00e9 qui d\u00e9passe les capacit\u00e9s des syst\u00e8mes de gestion de bases de donn\u00e9es traditionnels. Elles se caract\u00e9risent par les \u00ab 3V \u00bb : Volume (quantit\u00e9 massive), Vari\u00e9t\u00e9 (sources et formats multiples), et V\u00e9locit\u00e9 (rapidit\u00e9 de g\u00e9n\u00e9ration et traitement). Affirmer qu'elles peuvent \u00eatre facilement g\u00e9r\u00e9es avec des bases de donn\u00e9es ordinaires contredit directement cette d\u00e9finition fondamentale.",
+      "concept_tested": "D\u00e9finition et caract\u00e9ristiques des m\u00e9gadonn\u00e9es",
+      "difficulty_notes": "La question teste la compr\u00e9hension pr\u00e9cise de ce qui d\u00e9finit les m\u00e9gadonn\u00e9es et exige d'identifier une affirmation contraire \u00e0 la d\u00e9finition fondamentale du concept.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette affirmation est vraie car elle d\u00e9crit correctement deux des caract\u00e9ristiques essentielles des m\u00e9gadonn\u00e9es (volume et vari\u00e9t\u00e9), ce qui peut sembler \u00eatre la seule affirmation incorrecte parmi les options."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est vraie car les m\u00e9gadonn\u00e9es requi\u00e8rent effectivement des technologies sophistiqu\u00e9es d'analyse, ce qui peut cr\u00e9er une confusion avec la question sur la gestion de base."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette affirmation est vraie car elle d\u00e9crit correctement la diversit\u00e9 des sources de m\u00e9gadonn\u00e9es, incluant donn\u00e9es structur\u00e9es et non structur\u00e9es, ce qui refl\u00e8te une caract\u00e9ristique authentique."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:36:28.276426",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:36:28.327715",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:36:28.328715"
+}

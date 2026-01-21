@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Qu'est-ce qui distingue le mieux l'éthique de la simple conformité réglementaire dans le secteur des services financiers?",
+      "options": {
+        "A": "L'éthique fournit un cadre pour guider le comportement dans les situations où aucune règle ne s'applique, alors que la conformité réglementaire représente le strict minimum exigé.",
+        "B": "L'éthique se concentre sur le respect des lois et règlements en vigueur, tandis que la conformité réglementaire inclut les principes moraux qui dépassent les exigences légales minimales.",
+        "C": "L'éthique représente les standards minimaux imposés par les autorités de régulation, alors que la conformité réglementaire reflète les valeurs personnelles des professionnels financiers.",
+        "D": "L'éthique s'applique uniquement aux situations explicitement couvertes par les codes de conduite professionnels, tandis que la conformité couvre tous les autres aspects des services financiers."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. L'éthique constitue un cadre de valeurs et de principes qui guide les décisions professionnelles même lorsqu'aucune règle explicite n'existe, particulièrement dans les zones grises. La conformité réglementaire, quant à elle, représente le seuil minimal obligatoire établi par les lois et règlements. L'éthique va donc au-delà de la simple conformité en encourageant les professionnels à agir dans l'intérêt supérieur des clients et parties prenantes, même quand la loi ne l'exige pas explicitement.",
+      "concept_tested": "Distinction entre éthique et conformité réglementaire",
+      "difficulty_notes": "La distinction est subtile car les deux concepts semblent liés à la bonne conduite professionnelle, mais l'un est prescriptif tandis que l'autre est un cadre de jugement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce distracteur inverse les définitions d'éthique et de conformité, une confusion courante chez les candidats qui associent l'éthique aux règles formelles"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option inverse complètement les deux concepts, attirant les candidats qui n'ont pas bien assimilé que l'éthique dépasse les minimums réglementaires"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ce distracteur limite incorrectement l'éthique aux seules situations codifiées, négligeant sa portée plus large dans les zones grises sans règles spécifiques"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:06:13.387755",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller en gestion de patrimoine rencontre une situation complexe impliquant un conflit d'intérêts potentiel avec un client. Aucune règle précise de l'OCRI ne couvre cette situation exacte. Comment le conseiller devrait-il aborder cette situation?",
+      "options": {
+        "A": "Appliquer les principes éthiques pour guider son comportement et agir dans l'intérêt supérieur du client, même si aucune règle spécifique ne s'applique.",
+        "B": "Consulter immédiatement l'OCRI pour obtenir une interprétation officielle de la situation avant de prendre toute décision ou action.",
+        "C": "S'abstenir de toute action jusqu'à ce qu'une règle spécifique soit établie par l'OCRI pour couvrir cette situation particulière.",
+        "D": "Documenter la situation et procéder selon les pratiques habituelles de l'industrie, en s'alignant sur ce que font les autres conseillers."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les principes éthiques constituent le fondement de la conduite professionnelle et sont conçus précisément pour guider les conseillers dans les zones grises où aucune règle spécifique n'existe. Dans toute situation de conflit d'intérêts potentiel, le conseiller doit toujours privilégier l'intérêt supérieur du client, ce qui représente un principe éthique fondamental. Cette approche permet au professionnel d'agir avec intégrité même en l'absence de directive réglementaire explicite.",
+      "concept_tested": "Application des principes éthiques en l'absence de règles",
+      "difficulty_notes": "Le candidat pourrait être tenté de choisir une réponse axée uniquement sur la consultation juridique ou l'attente d'une directive, ignorant le rôle actif des principes éthiques.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'en l'absence de règle claire, il faut systématiquement consulter l'organisme de réglementation, ce qui semble prudent mais n'est pas toujours pratique ni requis."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'absence de règle spécifique avec l'impossibilité d'agir, alors que les principes éthiques permettent justement de combler ces lacunes réglementaires."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que les pratiques courantes de l'industrie suffisent comme guide, alors que seuls les principes éthiques et l'intérêt du client doivent primer dans un conflit potentiel."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:06:13.199426",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant les valeurs morales dans le secteur financier, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les valeurs morales peuvent être établies ou modifiées par les organismes de réglementation faisant autorité.",
+        "B": "Les valeurs morales s'appliquent uniformément à tous les professionnels du secteur financier.",
+        "C": "Les valeurs morales sont toujours codifiées dans les codes de déontologie professionnels.",
+        "D": "Les valeurs morales priment sur les obligations réglementaires en cas de conflit direct."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les valeurs morales sont fondées sur la raison et les principes éthiques universels; elles ne peuvent pas être créées ou modifiées par décret d'organismes de réglementation. Ces organismes peuvent établir des règles et des normes qui s'inspirent de valeurs morales, mais ils ne peuvent pas en changer la nature intrinsèque. Les valeurs morales servent plutôt de fondement pour éclairer les décisions réglementaires et professionnelles.",
+      "concept_tested": "Nature des valeurs morales vs réglementation",
+      "difficulty_notes": "Cette question piège teste la compréhension fine entre ce qui relève de l'autorité réglementaire et ce qui relève des principes moraux fondamentaux.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'universalité des principes moraux avec leur application uniforme, alors que l'interprétation des valeurs morales peut varier selon les contextes culturels et individuels."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que toutes les valeurs morales sont nécessairement formalisées dans des codes, alors que certaines valeurs morales restent implicites et ne sont pas systématiquement codifiées."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que la primauté morale implique une hiérarchie absolue, alors que les professionnels doivent respecter les obligations réglementaires tout en s'appuyant sur leurs valeurs morales pour guider leurs décisions."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:06:11.335002",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Quelle est la définition la plus complète de l'éthique dans le contexte du secteur des services financiers?",
+      "options": {
+        "A": "Un ensemble de valeurs morales cohérentes qui orientent ou guident le comportement individuel, servant de cadre d'interprétation pour gérer les relations avec les diverses parties prenantes au-delà des règles minimales établies par les organismes de réglementation.",
+        "B": "Un cadre juridique exhaustif établi par les organismes de réglementation qui définit les règles minimales de conduite professionnelle et les obligations légales auxquelles doivent se conformer les professionnels des services financiers dans leurs relations avec les clients et les autres parties prenantes.",
+        "C": "Un code de conduite professionnel standardisé qui prescrit des comportements spécifiques et des procédures à suivre dans des situations déterminées, permettant d'assurer la conformité aux normes du secteur et de protéger la réputation de l'organisation financière.",
+        "D": "Un ensemble de principes déontologiques imposés par les associations professionnelles qui établissent les standards minimaux acceptables de comportement professionnel, avec des sanctions disciplinaires en cas de non-respect des obligations envers les clients et le marché."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. L'éthique dans les services financiers constitue un système de valeurs morales cohérentes qui guide le comportement au-delà des simples exigences réglementaires minimales. Elle fournit un cadre d'interprétation permettant de gérer les relations avec toutes les parties prenantes selon des principes tels que l'honnêteté, l'équité, la responsabilité et la confiance. Contrairement à la simple conformité réglementaire qui établit un plancher d'exigences, l'éthique représente une approche proactive et nuancée qui aspire à des standards plus élevés de conduite professionnelle.",
+      "concept_tested": "Définition de l'éthique et distinction entre conformité minimale et comportement éthique",
+      "difficulty_notes": "La question exige de comprendre que l'éthique englobe trois dimensions distinctes (normes professionnelles, valeurs morales, étude des choix moraux) et qu'elle dépasse la simple conformité réglementaire.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre éthique et conformité réglementaire, pensant que l'éthique se limite aux règles imposées par les autorités plutôt qu'à un système de valeurs morales dépassant les exigences minimales légales."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que l'éthique se réduit à un code prescriptif de règles spécifiques, ne comprenant pas qu'elle représente plutôt un cadre de valeurs morales servant à guider l'interprétation et le jugement dans des situations variées."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer l'éthique uniquement aux règles déontologiques professionnelles avec sanctions, sans reconnaître que l'éthique transcende les règles minimales imposées et repose sur des valeurs morales guidant volontairement le comportement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:06:32.344313",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T12:06:32.344313",
+  "stats": {
+    "stage1": {
+      "success": 4,
+      "failed": 0,
+      "input_tokens": 9037,
+      "output_tokens": 1068,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 4,
+      "failed": 0,
+      "input_tokens": 3922,
+      "output_tokens": 2249
+    },
+    "content_analysis": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 3960,
+      "output_tokens": 993
+    },
+    "total_questions_in": 4,
+    "total_questions_out": 4
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

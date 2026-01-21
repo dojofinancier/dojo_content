@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les sept étapes du processus de gestion d'un portefeuille, lesquelles font partie des quatre étapes abordées après la détermination des objectifs et la formulation de l'énoncé de politique de placement?",
+      "options": {
+        "A": "Établir une stratégie de répartition des actifs, sélectionner des titres, suivre l'évolution de la situation des clients et des marchés, et évaluer le rendement du portefeuille",
+        "B": "Déterminer le profil de risque du client, établir les contraintes réglementaires, analyser la situation financière, et documenter l'horizon de placement",
+        "C": "Rééquilibrer le portefeuille, réviser l'énoncé de politique, communiquer avec les autorités réglementaires, et préparer les déclarations fiscales",
+        "D": "Analyser les classes d'actifs, déterminer les limites de placement, calculer la tolérance au risque, et établir les frais de gestion du portefeuille"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les sept étapes du processus de gestion de portefeuille commencent par la détermination des objectifs et la formulation de l'énoncé de politique de placement. Les quatre étapes suivantes sont la stratégie de répartition des actifs, la sélection de titres, le suivi de l'évolution, et l'évaluation du rendement. La septième étape est le rééquilibrage du portefeuille. Ces étapes forment un processus continu et itératif de gestion.",
+      "concept_tested": "Étapes du processus de gestion d'un portefeuille",
+      "difficulty_notes": "Mémorisation de l'ordre et du contenu des étapes du processus de gestion de portefeuille",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ces éléments font partie des étapes initiales de détermination des objectifs et de formulation de l'énoncé de politique de placement, mais ne sont pas les étapes qui suivent ces phases"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le rééquilibrage et la révision sont des étapes réelles du processus, mais cette réponse omet les étapes essentielles de stratégie et sélection, et inclut des tâches administratives qui ne sont pas des étapes distinctes"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Ces activités sont pertinentes en gestion de portefeuille mais correspondent davantage à la phase de planification initiale et à l'énoncé de politique plutôt qu'aux étapes subséquentes de mise en œuvre"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:38:38.514813",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:39:03.795757",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs problèmes significatifs qui la rendent inadéquate pour un examen de finance réglementaire canadienne :\n\n1. **Alignement du contenu (0.5):** La question fait référence à un modèle des « sept étapes du processus de gestion d'un portefeuille » qui n'est pas standard dans la littérature réglementaire canadienne (ACVM, IIROC, MFDA). Le cadre mentionné semble arbitraire et ne correspond pas aux normes d'enseignement reconnues au Canada. Il est impossible de valider si ce modèle provient effectivement du matériel de cours ou d'examen officiel.\n\n2. **Calibration de la difficulté (0.6):** La question exige surtout une mémorisation pure du modèle des sept étapes plutôt qu'une application ou une analyse. Un candidat sans connaissance préalable de ce modèle très spécifique ne pourrait pas le déduire par la logique. Le temps requis dépend uniquement de la mémorisation.\n\n3. **Ciblage des compétences cognitives (0.5):** La question teste principalement la mémorisation (niveau Bloom : connaissance) plutôt que l'application, l'analyse ou l'évaluation. Il n'y a pas de raisonnement multi-étapes ou de logique d'élimination significative. Les distracteurs ne représentent pas des erreurs courantes ou des applications incorrectes d'un concept, mais simplement d'autres étapes du processus.\n\n4. **Qualité des distracteurs (0.4):** Les options B, C et D contiennent tous des éléments qui pourraient légitimement faire partie d'un processus de gestion de portefeuille (rééquilibrage, détermination du profil de risque, analyse des classes d'actifs). Ils ne sont pas basés sur des erreurs conceptuelles courantes, mais sont simplement d'autres activités valides. Les distracteurs manquent de justification logique et ne testent pas la compréhension conceptuelle.\n\n5. **Précision numérique et calculatoire (1.0):** Cette question ne contient pas d'éléments numériques ou calculatoires.\n\n6. **Réalisme du scénario (0.7):** Il s'agit d'une question conceptuelle/définitionnelle, ce qui est acceptable. Cependant, le cadre spécifique des « sept étapes » semble artificiel et non enraciné dans la pratique professionnelle réglementaire canadienne réelle.\n\n7. **Anti-modèles (0.5):** La bonne réponse (A) est notablement plus longue que les autres options. De plus, elle est la seule qui contient exactement quatre éléments distincts séparés par des virgules et des conjonctions, tandis que les autres suivent des patterns différents. Cela crée un anti-modèle de longueur et de format qui pourrait aider un candidat à deviner sans comprendre.\n\n8. **Qualité de l'explication (0.6):** L'explication confirme simplement la bonne réponse en réaffirmant le modèle des sept étapes, mais ne l'explique pas vraiment. Elle ne clarifiait pas pourquoi les distracteurs sont incorrects ou ce qui distingue réellement les quatre étapes post-énoncé de politique des autres étapes. L'explication manque de profondeur pédagogique et ne facilite pas l'apprentissage.\n\n9. **Clarté (0.7):** La formulation française est correcte et professionnelle. La question est compréhensible, bien qu'elle fasse référence à un modèle qui ne semble pas universellement établi dans le contexte réglementaire canadien.\n\n**Problème critique:** Sans accès au matériel source officiel de l'examen, il est impossible de valider si ce modèle des sept étapes est réellement enseigné. Cette question semble basée sur une source spécifique (possiblement un manuel propriétaire) plutôt que sur les normes réglementaires canadiennes reconnues.",
+        "scores": {
+          "content_alignment": 0.5,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.5,
+          "distractor_quality": 0.4,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.6,
+          "clarity": 0.7,
+          "overall": 0.6,
+          "_token_usage": {
+            "input_tokens": 2847,
+            "output_tokens": 1733
+          }
+        },
+        "timestamp": "2026-01-09T12:39:39.143780",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:39:39.149086",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

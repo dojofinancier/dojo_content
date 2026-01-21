@@ -1,0 +1,111 @@
+ée : FV = 1,277289125 × 5 000 = 6 386,45 $.
+Méthode 3 : Utilisation d’une calculatrice financière
+Donnée à entrer Opération Affichage
+3 N 3
+8,5 I/Y 8,5
+−5 000 PV −5 000
+0 PMT 0
+COMP FV 6 386,45
+© CSI
+
+--- Page 26 ---
+4 • 26 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 1
+Notons que pour les deux premières méthodes, à moins que l’exposant soit 1 ou 2, il est plus rapide de recourir à la
+fonction exposant de la calculatrice.
+Dans ce calcul, la valeur actualisée PV est négative, car il s’agit d’une sortie de fonds : l’argent placé dans un CPG
+vient de la poche du client. La valeur capitalisée FV qu’affiche la calculatrice est un montant positif, soit une rentrée
+de fonds, car le client encaissera le CPG à l’échéance.
+CALCULS FAISANT INTERVENIR UNE FRACTION D’ANNÉE
+Il est facile de tenir compte des fractions d’année dans les calculs relatifs à la valeur temporelle de l’argent, comme
+l’indique l’exemple ci-dessous.
+EXEMPLE
+Un client investit 15 000 $ à un taux d’intérêt annuel de 7 % pendant deux ans et demi. À la fin de cette période,
+ce montant vaudra 17 764,41 $, calculé comme suit :
+FV =
+15000$´(1,07)2,5
+= 15000$´1,184293769
+= 17764,41$
+Pour résoudre ce problème à l’aide de votre calculatrice, saisissez 2,5 comme exposant et appuyez sur la fonction
+exposant, comme suit :
+1. Saisissez 1,07, puis appuyez sur 2ndF Yx pour obtenir 0,00
+2. Saisissez 2,5, puis appuyez sur = pour obtenir 1,184293769
+3. Réponse : 1,184293769
+Enfin, multipliez le résultat par la valeur actualisée :
+FV = 15000$´1,184293769 = 17764,41$
+CALCULS FAISANT INTERVENIR DES INTÉRÊTS COMPOSÉS PLUS D’UNE FOIS L’AN
+Dans les exemples précédents, l’intérêt était composé une fois l’an; en fait, il est souvent composé à une fréquence
+plus élevée. L’intérêt peut être composé chaque semestre, chaque mois, voire chaque jour.
+Par exemple, le taux d’intérêt annuel que porte un placement peut être de 10 %, composé chaque semestre. En
+d’autres termes, la moitié du taux d’intérêt annuel, soit 5 %, est portée au capital tous les six mois. Pour calculer
+la valeur capitalisée lorsque les intérêts sont composés plus d’une fois l’an, il faut ajuster la valeur de i et de n dans
+l’équation A.1. L’équation A.2 illustre la formule.
+Équation A.2 – Valeur capitalisée ajustée en fonction de périodes de calcul de l’intérêt composé plus fréquentes
+FV = PV ´(1+ i f)n´f
+Où :
+i = le taux d’intérêt annuel indiqué
+f = le nombre de fois que l’intérêt est composé par an (ou fréquence de capitalisation)
+© CSI
+
+--- Page 27 ---
+CHAPITRE 4 ÉVALUER LA SITUATION FINANCIÈRE ACTUELLE DU CLIENT 4 • 27
+EXEMPLE
+Un client investit 10 000 $ à un taux d’intérêt de 10 % composé chaque semestre. À la fin de l’année, la valeur du
+placement sera de 11 025 $, calculée comme suit :
+FV = 10000$´é1+(0,10 2)ù1´2
+êë úû
+=
+10000$´(1,05)2
+= 10000$´1,1025
+= 11025$
+Vous pouvez également utiliser les fonctions VTA de votre calculatrice en procédant comme suit :
+1. Saisissez 2, puis appuyez sur N pour obtenir 2
+2. Saisissez 5, puis appuyez sur I/Y pour obtenir 5
+3. Saisissez −10 000, puis appuyez sur PV pour obtenir −10 000
+4. Saisissez 0, puis appuyez sur PMT pour obtenir 0
+5. Appuyez sur COMP FV
+6. Réponse : 11 025
+LE SAVIEZ-VOUS?
+Règle no 3 des calculs relatifs à la valeur temporelle de l’argent : Lorsque l’intérêt est composé plusieurs
+fois par an, la valeur capitalisée est toujours plus élevée que si l’intérêt, au même taux, était composé
+une fois l’an. Plus le nombre de périodes de calcul de l’intérêt composé est élevé, plus la valeur
+capitalisée est grande.
+L’exemple qui suit illustre l’incidence de la fréquence de calcul de l’intérêt composé sur la valeur capitalisée.
+EXEMPLE
+Trois épargnants ont investi chacun 100 $. Les trois placements ont été faits il y a 45 ans de la manière suivante :
+• Le premier épargnant a opté pour des bons du Trésor qui ont affiché un taux de rendement moyen de 6,80 %,
+composé chaque mois.
+• Le deuxième épargnant a choisi un fonds indiciel reproduisant l’indice composé S&P/TSX, lequel a affiché un
+taux de rendement moyen d’environ 9,65 % par an, composé chaque trimestre.
+• Le troisième épargnant a pu passer des bons du Trésor à l’indice composé S&P/TSX, et vice versa, tous les
+mois, ce qui lui a valu un taux de rendement moyen 2 % par mois.
+Combien d’argent chaque épargnant a-t-il accumulé à ce jour (à la fin de la période de 45 ans)?
+Pour résoudre ce problème, vous devez apporter les ajustements nécessaires à la durée et au taux d’intérêt au
+moyen des calculs suivants :
+© CSI
+
+--- Page 28 ---
+4 • 28 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 1
+EXEMPLE
+(suite)
+Épargnant no 1 Épargnant no 2 Épargnant no 3
+FV = 100$´é1+(0,068 12)ù45´12 FV = 100$´é1+(0,0965 4)ù45´4 FV = 100$´(1+0,02)45´12
+êë úû êë úû
+= 100$´(1,005666667)540 = 100$´(1,024125)180 = 100$´(1,02)540
+= 100$´21,14413612 = 100$´73,03553521 = 100$´44064,8962
+= 2114,41$ = 7303,55$ = 4406489,62$
+Vous trouverez ci-dessous les étapes à suivre pour calculer la valeur du placement de l’épargnant no 1. Tout
+d’abord, nous utilisons l’équation A.2, puis les fonctions de valeur temporelle de l’argent. Nous vous laissons le
+soin de calculer la valeur du placement des deux autres épargnants à titre d’exercice.
+Étapes de calcul à l’aide de l’équation A.2 :
+1. Saisissez 45, puis appuyez sur × pour obtenir 45
+2. Saisissez 12, puis appuyez sur = pour obtenir 540 (nombre de périodes à garder en mémoire)
+3. Saisissez 0,068, puis appuyez sur ÷ pour obtenir 0,068
+4. Saisissez 12, puis appuyez sur = pour obtenir 0,005666667 (intérêt par période de capitalisation)
+5. Appuyez sur + pour obtenir 0,005666667
+6. Appuyez sur I/Y, puis sur = pour obtenir 1,005666667
+7. Appuyez sur 2ndF, puis sur Yx pour obtenir 0,00
+8. Saisissez 540, puis appuyez sur = pour obtenir 21,14413612
+9. Appuyez sur × pour obtenir 21,14413612
+10. Saisissez 100, puis appuyez sur = pour obtenir 2 114,413612
+Étapes de calcul à l’aide des fonctions de valeur temporelle de l’argent de la calculatrice :
+1. Saisissez 540, puis appuye

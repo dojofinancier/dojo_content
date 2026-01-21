@@ -1,0 +1,242 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0003",
+      "question": "Un conseiller utilise un système de suivi de portefeuille pour ses clients. Parmi les éléments suivants, lequel n'est PAS une étape d'un système de suivi efficace?",
+      "options": {
+        "A": "Documenter systématiquement toutes les communications avec les clients dans le dossier",
+        "B": "Effectuer des transactions quotidiennes pour tous les clients afin de maximiser les rendements",
+        "C": "Analyser quotidiennement la performance de chaque titre pour identifier les opportunités",
+        "D": "Réviser les objectifs financiers lors de chaque transaction effectuée pour le client"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Étapes d'un système efficace de suivi du portefeuille",
+      "difficulty_notes": "Question 'trouver l'incorrect' qui teste la compréhension des composantes réelles d'un système de suivi versus une pratique inappropriée.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait confondre la fréquence appropriée de révision des objectifs (périodique et structurée) avec une révision systématique à chaque transaction, ce qui serait inefficace et disproportionné dans un système de suivi"
+        },
+        {
+          "error_type": "règle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait associer cette pratique de conformité réglementaire essentielle avec les étapes spécifiques d'un système de suivi de portefeuille, alors qu'il s'agit plutôt d'une obligation de tenue de dossiers distincte"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait confondre un système de suivi de portefeuille (orientation client et révisions périodiques) avec une gestion active intensive ou du trading, qui implique une surveillance quotidienne des titres individuels"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:00:23.043327",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Cette option décrit une pratique inefficace et inappropriée car effectuer des transactions quotidiennes pour tous les clients ne respecte pas leurs objectifs individuels, génère des coûts excessifs et constitue du \"churning\" potentiel. Un système de suivi efficace se base sur les besoins spécifiques de chaque client et leur profil d'investisseur, pas sur une activité transactionnelle systématique visant à maximiser les rendements à court terme.\n\nPourquoi D est incorrecte: Réviser les objectifs lors des transactions fait partie des bonnes pratiques de suivi pour assurer la convenance continue.\n\nPourquoi A est incorrecte: La documentation systématique des communications est une étape essentielle d'un système de suivi conforme et efficace.\n\nPourquoi C est incorrecte: L'analyse régulière de la performance des titres permet d'identifier les ajustements nécessaires au portefeuille.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente une approche valide (format « trouver l'incorrect ») mais souffre de plusieurs faiblesses pédagogiques et méthodologiques qui abaissent sa qualité globale en deçà du seuil d'approbation.\n\n**Forces:**\n- Alignement raisonnable avec les pratiques de conformité en gestion de portefeuille (suivi, documentation, évaluation de la convenance)\n- Format « trouver l'incorrect » approprié pour tester la compréhension des pratiques inappropriées\n- Français correct et lisible\n- Pas de références au texte source\n- Explication claire de la bonne réponse avec contexte réglementaire (churning)\n\n**Faiblesses significatives:**\n\n1. **Qualité des distracteurs (0.60):** Les trois options A, C et D décrivent toutes des pratiques EFFECTIVEMENT BONNES et reconnues dans le secteur (documentation, analyse de performance, révision des objectifs). Cependant, elles manquent de « justification de distracteur » nuancée. Un candidat confus pourrait légitimement hésiter entre B (trop évident - transactions quotidiennes est clairement mauvais) et D (réviser « à chaque transaction » pourrait sembler excessif). Les distracteurs ne représentent pas les erreurs courantes des candidats mais plutôt des affirmations simplement correctes.\n\n2. **Difficulté de calibration (0.65):** L'option B (« effectuer des transactions quotidiennes pour tous les clients ») est excessivement évidente - c'est pratiquement du bon sens plutôt qu'une véritable évaluation des connaissances réglementaires. Le terme « churning » est une violation flagrante et bien connue. Un candidat n'a pas besoin d'une compréhension nuancée du suivi de portefeuille pour rejeter cette option. La question ne force pas une analyse profonde ou la discrimination entre des concepts similaires.\n\n3. **Compétences cognitives (0.70):** La question exige surtout de la reconnaissance (« ce comportement est clairement mauvais ») plutôt que l'application, l'analyse ou l'évaluation. Il n'y a pas de scénario complexe, de compromis entre deux bonnes pratiques, ou de contexte exigeant une logique d'élimination sophistiquée.\n\n4. **Réalisme du scénario (0.65):** Bien que les concepts soient réalistes, le format reste trop générique (« un conseiller utilise un système »). Aucun détail du client, aucune contrainte spécifique, aucun élément du monde réel (ex: marché volatil, changement de situation financière) qui forcerait une réflexion contextuelle. La question reste théorique et non ancrée dans une situation professionnelle authentique.\n\n5. **Explication des distracteurs (optionnel mais utile):** L'explication explique correctement pourquoi B est incorrect mais les justifications pour A, C et D sont brèves et restent au niveau de l'énumération plutôt que de l'intégration pédagogique. Pourquoi « réviser à chaque transaction » est-ce optimal plutôt qu'annuellement ou semestriellement? Cette nuance pourrait enrichir la réponse.\n\n**Synthèse:** La question fonctionne, mais elle ne teste que la connaissance élémentaire que « les transactions quotidiennes systématiques = mauvais ». Elle ne différencie pas les candidats qui connaissent profondément le suivi de portefeuille de ceux qui reconnaissent simplement une violation flagrante.",
+        "scores": {
+          "content_alignment": 0.75,
+          "difficulty_calibration": 0.65,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.6,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.65,
+          "anti_pattern_detection": 0.7,
+          "explanation_quality": 0.75,
+          "clarity": 0.8,
+          "overall": 0.7,
+          "_token_usage": {
+            "input_tokens": 2846,
+            "output_tokens": 1766
+          }
+        },
+        "timestamp": "2026-01-09T11:02:52.374510",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0008",
+      "question": "Un gestionnaire de portefeuille affirme que son système calcule les rendements en supposant que tous les apports sont effectués au début de la période et tous les retraits à la fin. Dans quel cas cette méthode de calcul sous-estime-t-elle le rendement réel du portefeuille?",
+      "options": {
+        "A": "Lorsque les apports sont effectués plus tôt au cours de la période ou que les retraits sont effectués plus tard",
+        "B": "Lorsque les apports sont effectués plus tard au cours de la période ou que les retraits sont effectués plus tôt",
+        "C": "Lorsque la volatilité du portefeuille est élevée pendant la période où les mouvements de fonds sont effectués",
+        "D": "Lorsque les apports sont effectués au début de la période et les retraits à la fin, comme le suppose la méthode"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Limites de la méthode de calcul du rendement avec hypothèse de timing des mouvements de fonds",
+      "difficulty_notes": "Exige de comprendre l'impact du moment des mouvements de fonds sur le calcul du rendement et les biais potentiels de la méthode.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les conditions réelles avec les hypothèses de calcul, pensant que l'alignement avec la méthode cause la sous-estimation plutôt que le désalignement"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothèse",
+          "plausibility": "Un candidat pourrait inverser la logique en pensant qu'un capital présent plus longtemps que supposé créerait une sous-estimation, alors que cela cause une surestimation du rendement"
+        },
+        {
+          "error_type": "règle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que la volatilité affecte la précision du calcul avec timing fixe, confondant l'impact du timing des flux avec celui de la variance des rendements"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:01:46.827111",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Lorsque le système suppose que les apports sont au début et les retraits à la fin, mais qu'en réalité les apports arrivent plus tard ou les retraits sortent plus tôt, cela crée un biais favorable artificiel dans le calcul. Le système attribue au gestionnaire le rendement sur des fonds qui n'étaient pas réellement présents pendant toute la période (apports tardifs) ou qui étaient déjà sortis (retraits précoces), surestimant ainsi la performance. Quand la réalité est inverse (apports réellement plus tardifs, retraits réellement plus précoces que supposé), le système sous-estime le rendement car il pénalise le gestionnaire en supposant qu'il avait plus de capital à gérer qu'il n'en avait vraiment.\n\nPourquoi D est incorrecte: Lorsque la réalité correspond exactement aux hypothèses du système, il n'y a aucun biais de sous-estimation ou surestimation.\n\nPourquoi A est incorrecte: Cette situation crée une surestimation du rendement, car le système suppose moins de capital présent qu'il n'y en avait réellement.\n\nPourquoi C est incorrecte: La volatilité affecte la précision des calculs de rendement pondérés, mais ne cause pas systématiquement une sous-estimation liée au timing des flux.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question traite d'un concept pertinent pour la finance réglementaire canadienne (calcul des rendements et gestion des flux de trésorerie), mais présente plusieurs faiblesses significatives qui compromettent sa qualité.\n\n**Problèmes majeurs identifiés:**\n\n1. **Alignement du contenu (0.6):** La question suppose une méthode de calcul spécifique (tous les apports au début, tous les retraits à la fin) sans contexte clair sur d'où provient cette méthodologie. Il n'est pas explicite si cela fait référence à une méthode standard de calcul des rendements pondérés en fonction du temps ou des flux (Modified Dietz, Dietz simple, etc.). Cette ambiguïté rend difficile de situer la question dans un cadre réglementaire précis.\n\n2. **Qualité des distracteurs (0.5):** Les distracteurs présentent des faiblesses importantes:\n   - L'option A décrit un scénario cohérent mais son explication semble confuse. Si les apports arrivent plus tôt (pas plus tard comme mentionné) ou les retraits sortent plus tard, le rendement serait surestimé, pas sous-estimé.\n   - L'option C (volatilité) est trop éloignée du sujet et facilement éliminable. Un candidat sans connaissance du sujet reconnaîtrait que la volatilité n'affecte pas systématiquement le biais directionnel des calculs de timing.\n   - L'option D est facilement rejetable par simple logique (si la réalité correspond aux hypothèses, il n'y a pas de biais).\n   - Ces distracteurs ne sont pas basés sur des erreurs communes ou des concepts alternatifs cohérents.\n\n3. **Logique de la bonne réponse (problème critique):** L'explication de la réponse B contient une contradiction logique:\n   - La question demande: \"Dans quel cas cette méthode **sous-estime-t-elle** le rendement réel?\"\n   - L'explication indique d'abord que B crée un \"biais favorable artificiel\" (surestimation), puis prétend que \"le système sous-estime le rendement\".\n   - Le raisonnement fourni est confus: si le système suppose plus de capital présent qu'en réalité, il suresti merait le rendement absolu attribuable au gestionnaire, non le rendement en pourcentage.\n   - Cette incohérence rend la justification peu crédible pour l'apprentissage.\n\n4. **Explication de la bonne réponse (0.6):** L'explication est circulaire et mathématiquement imprécise. Elle mélange des concepts de rendement absolu et de rendement relatif sans clarifier. Une explication pédagogique devrait démontrer avec un exemple simple comment le timing des flux affecte les calculs de rendement.\n\n5. **Calibration de la difficulté (0.65):** La question nécessite une compréhension conceptuelle, mais le raisonnement est contre-intuitif et l'explication ne le clarifie pas suffisamment. Un candidat moyen pourrait deviner plutôt que de raisonner logiquement à travers le problème en 60-90 secondes.\n\n6. **Anti-modèles (0.55):** L'option D est notablement plus courte que les autres. Plus importantes encore, les options A et B diffèrent principalement par l'inversion logique de deux conditions (\"apports plus tôt\" vs \"apports plus tard\", \"retraits plus tard\" vs \"retraits plus tôt\"), ce qui suggère une possible confusion dans la conception même de la question.",
+        "scores": {
+          "content_alignment": 0.6,
+          "difficulty_calibration": 0.65,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.5,
+          "numerical_accuracy": 0.85,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.55,
+          "explanation_quality": 0.6,
+          "clarity": 0.7,
+          "overall": 0.64,
+          "_token_usage": {
+            "input_tokens": 3032,
+            "output_tokens": 1715
+          }
+        },
+        "timestamp": "2026-01-09T11:03:09.420813",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0009",
+      "question": "Quelle distinction existe entre un rapport sur le portefeuille préparé par un conseiller et le registre officiel des avoirs d'un client chez un courtier membre de l'OCRI?",
+      "options": {
+        "A": "Le registre officiel est communiqué sous forme de relevés conformes à la Règle CPPC 3808 de l'OCRI et contient la liste des espèces et titres détenus ainsi que les opérations conclues, tandis que le rapport sur le portefeuille présente une analyse de performance incluant les rendements calculés",
+        "B": "Le rapport sur le portefeuille est un document légal requis mensuellement selon la Règle CPPC 3808 incluant tous les avoirs et transactions, tandis que le relevé officiel constitue une communication facultative du conseiller présentant les rendements et analyses de performance",
+        "C": "Le relevé officiel présente les avoirs et transactions du client conformément aux exigences de l'OCRI, tandis que le rapport sur le portefeuille doit également respecter la Règle CPPC 3808 mais ajoute des éléments d'analyse comme les taux de rendement",
+        "D": "Le registre officiel contient les avoirs et opérations à des fins fiscales et de déclaration à l'ARC, tandis que le rapport sur le portefeuille du conseiller présente une vue globale incluant l'analyse de performance et les recommandations stratégiques"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Distinction entre rapport sur le portefeuille et relevé officiel des avoirs",
+      "difficulty_notes": "Requiert de distinguer les documents réglementaires officiels des outils d'analyse de performance préparés pour le conseil.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Inverse les deux documents en attribuant l'obligation réglementaire au rapport de portefeuille plutôt qu'au relevé officiel. Un candidat pourrait confondre les deux types de documents et leurs statuts respectifs."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Suggère incorrectement que le rapport sur le portefeuille est aussi soumis à la Règle CPPC 3808. Un candidat pourrait croire que tous les documents financiers remis au client sont réglementés de la même façon."
+        },
+        {
+          "error_type": "règle_mauvais_contexte",
+          "plausibility": "Confond l'objectif du relevé officiel avec les exigences fiscales plutôt que réglementaires. Un candidat pourrait associer le relevé à la déclaration d'impôt puisqu'il contient des informations sur les transactions."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:01:46.827111",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Le registre officiel, fourni sous forme de relevés conformes à la Règle CPPC 3808 de l'OCRI, constitue le document réglementaire obligatoire qui liste les espèces et titres détenus ainsi que toutes les opérations effectuées dans le compte. Le rapport sur le portefeuille est un document complémentaire préparé par le conseiller qui ajoute une couche d'analyse en présentant les rendements calculés et une évaluation de la performance, sans remplacer l'obligation réglementaire du relevé officiel. Cette distinction est fondamentale : le relevé officiel répond aux exigences de conformité de l'OCRI, tandis que le rapport sur le portefeuille est un outil de gestion et de communication entre le conseiller et son client.\n\nPourquoi B est incorrecte: Elle inverse les rôles en présentant le rapport sur le portefeuille comme le document légal requis alors que c'est le relevé officiel qui est obligatoire selon la Règle CPPC 3808.\n\nPourquoi C est incorrecte: Elle affirme à tort que le rapport sur le portefeuille doit également respecter la Règle CPPC 3808, alors que seul le relevé officiel est soumis à cette exigence réglementaire.\n\nPourquoi D est incorrecte: Elle définit incorrectement le registre officiel comme un document principalement fiscal pour l'ARC, alors qu'il s'agit d'un document réglementaire de l'OCRI visant la protection des investisseurs.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs lacunes importantes qui la rendent inadéquate pour un examen de finance réglementaire canadienne :\n\n1. **Problème critique d'alignement avec le contenu (0.5):** La question fait référence à des normes et règles spécifiques (Règle CPPC 3808 de l'OCRI) sans clarifier suffisamment ces références. Il n'est pas évident si le matériel source couvre réellement ces distinctions spécifiques ou si la question sort du programme. L'absence de contexte source crée une ambiguïté fondamentale.\n\n2. **Problème critique d'explication (0.4):** L'explication fournie contient des affirmations catégoriques (\"le relevé officiel répond aux exigences de conformité de l'OCRI, tandis que le rapport sur le portefeuille est un outil de gestion\") sans source vérifiable. Les explications des distracteurs sont superficielles et ne démontrent pas une compréhension pédagogique approfondie. Par exemple, pourquoi C est \"incorrect\" repose sur l'affirmation que le rapport ne doit pas respecter la Règle CPPC 3808, mais cette distinction critique n'est pas bien justifiée.\n\n3. **Qualité faible des distracteurs (0.55):** Les options B, C et D ne sont pas des erreurs courantes plausibles. Elles semblent plutôt générées pour être \"clairement fausses\" :\n   - B inverse les rôles de manière trop évidente\n   - C ajoute une confusion moins réaliste\n   - D confond le registre avec les déclarations fiscales d'une manière qui n'est pas une erreur commune\n   Les distracteurs ne reflètent pas les malentendus réels des candidats.\n\n4. **Anti-modèles détectés (0.5):** La bonne réponse (A) est notablement plus longue (environ 170 caractères) que les autres options (130-160 caractères). Cela crée un indice visuel de la bonne réponse, violant les principes de conception des MCQ. De plus, A et C sont très similaires structurellement (relevé vs rapport), ce qui crée une confusion inutile.\n\n5. **Difficulté insuffisamment calibrée (0.6):** La question demande essentiellement une comparaison terminologique entre deux documents. Elle ne requiert pas une application multiples étapes, un raisonnement complexe ou l'analyse de scénarios réalistes. Pour un examen professionnel, cela est trop basique et risque de favoriser la mémorisation plutôt que la compréhension.\n\n6. **Réalisme du scénario (0.6):** La question ne contextualise pas adéquatement dans un scénario professionnel réaliste. Elle demande une distinction abstraite sans justifier pourquoi cette distinction importerait dans la pratique pour un conseiller ou un client.\n\n7. **Absence de source clarifiée (critique):** Bien que la question ne contienne pas explicitement les mots \"selon le texte\", le manque de clarté sur la source du matériel et des normes référencées crée une ambiguïté problématique. Les candidats ne sauraient pas comment vérifier ou étudier ces informations.\n\n8. **Français correct (0.7):** Le français est généralement correct, mais certaines formulations sont maladroites (\"espèces et titres détenus\" est jargonneux; \"avoirs et opérations\" est redondant avec \"transactions\").",
+        "scores": {
+          "content_alignment": 0.5,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.65,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.6,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.4,
+          "clarity": 0.7,
+          "overall": 0.6,
+          "_token_usage": {
+            "input_tokens": 3213,
+            "output_tokens": 1668
+          }
+        },
+        "timestamp": "2026-01-09T11:03:09.492236",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 3,
+  "timestamp": "2026-01-09T11:03:09.494236",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

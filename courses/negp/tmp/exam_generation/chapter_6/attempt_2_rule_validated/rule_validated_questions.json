@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine apprend que son client, mari\u00e9 depuis 15 ans, envisage une s\u00e9paration. Le client demande des conseils sur le partage de ses actifs de placement et la pension alimentaire. Quelle approche le conseiller devrait-il adopter?",
+      "options": {
+        "A": "Le conseiller doit fournir une estimation de la valeur des actifs et proposer des sc\u00e9narios de partage \u00e9quitable, puis r\u00e9f\u00e9rer \u00e0 un avocat uniquement si les conjoints ne s'entendent pas sur la r\u00e9partition.",
+        "B": "Le conseiller peut aider \u00e0 dresser un portrait financier complet, mais doit r\u00e9f\u00e9rer le client \u00e0 un avocat sp\u00e9cialis\u00e9 en droit de la famille pour les questions de partage des biens et de pension alimentaire.",
+        "C": "Le conseiller peut conseiller sur tous les aspects financiers du dossier incluant le partage et la pension, \u00e0 condition d'utiliser des outils reconnus et de documenter ses recommandations au dossier.",
+        "D": "Le conseiller peut donner des conseils sur le partage des actifs de placement puisqu'il conna\u00eet le portefeuille du client, mais doit s'abstenir de conseiller sur la pension alimentaire qui rel\u00e8ve du droit de la famille."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le conseiller en gestion de patrimoine peut certainement aider \u00e0 \u00e9tablir un portrait financier complet et \u00e9valuer les implications financi\u00e8res de diff\u00e9rents sc\u00e9narios. Toutefois, le partage des biens matrimoniaux et la pension alimentaire rel\u00e8vent du droit de la famille, un domaine juridique complexe r\u00e9gi par des lois sp\u00e9cifiques (r\u00e9gime matrimonial, patrimoine familial, lois provinciales). Le conseiller doit reconna\u00eetre les limites de sa comp\u00e9tence et r\u00e9f\u00e9rer le client \u00e0 un avocat sp\u00e9cialis\u00e9 pour ces questions juridiques, tout en demeurant disponible pour collaborer sur les aspects strictement financiers.",
+      "concept_tested": "Limites du r\u00f4le du conseiller en gestion de patrimoine face aux questions de droit familial",
+      "difficulty_notes": "Le candidat doit comprendre les limites professionnelles du conseiller et distinguer entre l'\u00e9valuation financi\u00e8re (r\u00f4le du conseiller) et l'interpr\u00e9tation juridique (r\u00f4le de l'avocat).",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le conseiller peut se prononcer sur le partage des actifs puisqu'il conna\u00eet bien le portefeuille, sans r\u00e9aliser que le partage matrimonial implique des r\u00e8gles juridiques complexes d\u00e9passant son expertise."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que le conseiller peut proposer des sc\u00e9narios de partage tant qu'il y a accord entre les parties, sans comprendre que le cadre juridique doit \u00eatre \u00e9tabli d\u00e8s le d\u00e9part par un avocat."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les aspects financiers g\u00e9n\u00e9raux que le conseiller ma\u00eetrise avec les aspects juridiques du partage matrimonial, croyant que la documentation suffit \u00e0 justifier cette intervention."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:14:25.139422",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:14:47.523156",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Concernant les comp\u00e9tences juridictionnelles en mati\u00e8re de droit de la famille au Canada, laquelle des affirmations suivantes est CORRECTE?",
+      "options": {
+        "A": "Le divorce et la pension alimentaire pour conjoint rel\u00e8vent de la comp\u00e9tence f\u00e9d\u00e9rale, tandis que le partage des biens matrimoniaux rel\u00e8ve de la comp\u00e9tence provinciale.",
+        "B": "Le divorce, la pension alimentaire pour conjoint et le partage des biens matrimoniaux rel\u00e8vent tous de la comp\u00e9tence provinciale pour les conjoints de fait.",
+        "C": "Le divorce et le partage des biens matrimoniaux rel\u00e8vent de la comp\u00e9tence f\u00e9d\u00e9rale, tandis que la pension alimentaire pour conjoint rel\u00e8ve de la comp\u00e9tence provinciale.",
+        "D": "Le divorce rel\u00e8ve de la comp\u00e9tence f\u00e9d\u00e9rale, tandis que la pension alimentaire pour conjoint et le partage des biens matrimoniaux rel\u00e8vent tous deux de la comp\u00e9tence provinciale."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. En vertu de la Constitution canadienne, le gouvernement f\u00e9d\u00e9ral d\u00e9tient la comp\u00e9tence exclusive en mati\u00e8re de mariage et divorce (article 91(26)), ce qui inclut le divorce lui-m\u00eame et ses cons\u00e9quences alimentaires comme la pension pour conjoint. En revanche, les provinces ont comp\u00e9tence sur la propri\u00e9t\u00e9 et les droits civils (article 92(13)), ce qui englobe le partage des biens matrimoniaux. Cette division des comp\u00e9tences explique pourquoi la Loi sur le divorce est f\u00e9d\u00e9rale, tandis que chaque province poss\u00e8de sa propre l\u00e9gislation sur le partage des biens.",
+      "concept_tested": "R\u00e9partition des comp\u00e9tences f\u00e9d\u00e9rales et provinciales en droit de la famille canadien",
+      "difficulty_notes": "Le candidat doit distinguer clairement les domaines de comp\u00e9tence f\u00e9d\u00e9rale (divorce, pensions alimentaires) des domaines provinciaux (partage des biens), ce qui est souvent source de confusion.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la juridiction sur le partage des biens avec celle du divorce, croyant que toutes les cons\u00e9quences patrimoniales du mariage rel\u00e8vent du m\u00eame niveau de comp\u00e9tence que le divorce lui-m\u00eame."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait identifier correctement que le divorce est f\u00e9d\u00e9ral et le partage des biens provincial, mais conclure \u00e0 tort que la pension alimentaire suit la m\u00eame r\u00e8gle que le partage des biens puisque les deux concernent des aspects financiers."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre les r\u00e8gles applicables aux conjoints de fait (qui rel\u00e8vent effectivement du droit provincial) avec celles des conjoints mari\u00e9s, sans distinguer que le divorce n'existe que pour les mariages formels r\u00e9gis par le droit f\u00e9d\u00e9ral."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:14:25.328350",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:14:47.524156",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un conseiller constate qu'un de ses clients \u00e2g\u00e9s de 78 ans n'a jamais discut\u00e9 de sa situation financi\u00e8re avec ses enfants. Dans le contexte du transfert de patrimoine interg\u00e9n\u00e9rationnel, pourquoi cette situation repr\u00e9sente-t-elle un d\u00e9fi pour le conseiller?",
+      "options": {
+        "A": "L'\u00e2ge avanc\u00e9 du client limite la p\u00e9riode de placement disponible pour optimiser les strat\u00e9gies fiscales, obligeant le conseiller \u00e0 r\u00e9viser l'allocation d'actifs vers des placements plus conservateurs sans conna\u00eetre les pr\u00e9f\u00e9rences familiales.",
+        "B": "L'absence de communication familiale cr\u00e9e un vide dans la compr\u00e9hension des futures obligations financi\u00e8res et des inqui\u00e9tudes \u00e9motionnelles du client, compliquant la planification successorale et mena\u00e7ant la continuit\u00e9 de la relation client.",
+        "C": "Le client pourrait ne pas avoir compl\u00e9t\u00e9 les formulaires de d\u00e9signation de b\u00e9n\u00e9ficiaires pour tous ses comptes, cr\u00e9ant un risque de non-conformit\u00e9 r\u00e9glementaire et obligeant le conseiller \u00e0 effectuer une revue compl\u00e8te de la documentation.",
+        "D": "Sans testament ni mandat en cas d'inaptitude, le conseiller ne peut pas garantir que les volont\u00e9s du client seront respect\u00e9es, ce qui pourrait entra\u00eener des d\u00e9lais de r\u00e8glement et des frais suppl\u00e9mentaires pour la succession."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'absence de communication familiale emp\u00eache le conseiller de comprendre pleinement les besoins, obligations futures et pr\u00e9occupations \u00e9motionnelles du client concernant son h\u00e9ritage. Plus important encore, si les h\u00e9ritiers ne connaissent pas le conseiller et n'ont jamais particip\u00e9 aux discussions financi\u00e8res, ils sont susceptibles de transf\u00e9rer les actifs ailleurs au d\u00e9c\u00e8s du client, mena\u00e7ant ainsi la r\u00e9tention du patrimoine. Cette situation compromet \u00e0 la fois la qualit\u00e9 de la planification successorale et la continuit\u00e9 de la relation d'affaires.",
+      "concept_tested": "Importance des discussions familiales dans la planification du patrimoine et la r\u00e9tention de client\u00e8le",
+      "difficulty_notes": "Le candidat doit relier l'absence de communication familiale \u00e0 des enjeux concrets de planification financi\u00e8re et de continuit\u00e9 de la relation d'affaires.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le d\u00e9fi relationnel et successoral avec un probl\u00e8me purement administratif de conformit\u00e9 documentaire, qui est aussi important mais ne capture pas l'enjeu principal de r\u00e9tention."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que le d\u00e9fi principal concerne l'horizon de placement et l'allocation d'actifs plut\u00f4t que la continuit\u00e9 relationnelle et la compr\u00e9hension des dynamiques familiales."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait se concentrer uniquement sur les aspects juridiques de la planification successorale sans reconna\u00eetre l'enjeu relationnel et commercial li\u00e9 \u00e0 l'absence de communication familiale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:14:26.745249",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:14:47.524156",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Une conseill\u00e8re en gestion de patrimoine accompagne depuis plusieurs ann\u00e9es un couple dans la soixantaine. Le mari d\u00e9c\u00e8de subitement et la veuve, qui n'avait jamais particip\u00e9 activement aux rencontres de planification financi\u00e8re, informe la conseill\u00e8re qu'elle souhaite transf\u00e9rer tous ses actifs vers un autre conseiller recommand\u00e9 par sa s\u0153ur. Quelle strat\u00e9gie aurait pu r\u00e9duire ce risque de perte de client\u00e8le?",
+      "options": {
+        "A": "Effectuer des r\u00e9visions annuelles approfondies de la planification financi\u00e8re et communiquer r\u00e9guli\u00e8rement les changements de march\u00e9 au client principal.",
+        "B": "\u00c9tablir des relations solides avec les deux conjoints tout au long de la relation d'affaires et inclure les deux \u00e9poux dans les discussions financi\u00e8res r\u00e9guli\u00e8res.",
+        "C": "Proposer des produits d'assurance vie ad\u00e9quats pour prot\u00e9ger la famille et faciliter le transfert de patrimoine lors du d\u00e9c\u00e8s d'un conjoint.",
+        "D": "Documenter syst\u00e9matiquement toutes les recommandations et d\u00e9cisions dans un dossier client d\u00e9taill\u00e9 pour assurer la continuit\u00e9 du service en cas de transition."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La meilleure strat\u00e9gie de r\u00e9tention consiste \u00e0 \u00e9tablir une relation solide avec les deux conjoints d\u00e8s le d\u00e9but et tout au long de la relation d'affaires. Lorsqu'un conseiller n'implique qu'un seul conjoint, le survivant se retrouve sans lien de confiance \u00e9tabli apr\u00e8s le d\u00e9c\u00e8s et sera plus enclin \u00e0 choisir un autre conseiller. L'inclusion active des deux \u00e9poux dans les rencontres cr\u00e9e un lien de confiance mutuel qui favorise la continuit\u00e9 de la relation m\u00eame apr\u00e8s le d\u00e9c\u00e8s de l'un d'eux.",
+      "concept_tested": "R\u00e9tention d'actifs et gestion de la relation avec les deux conjoints",
+      "difficulty_notes": "La question exige de comprendre que la pr\u00e9vention du risque de perte de client\u00e8le passe par une approche proactive de la relation avec tous les membres du couple, pas seulement celui qui g\u00e8re habituellement les finances.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat peut confondre la gestion documentaire avec la gestion relationnelle, pensant que la qualit\u00e9 des dossiers suffit \u00e0 retenir un client apr\u00e8s un d\u00e9c\u00e8s"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat peut penser que la planification successorale technique r\u00e9sout le probl\u00e8me relationnel, alors que l'enjeu est la relation personnelle avec le conjoint survivant"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut croire qu'une communication fr\u00e9quente avec le client principal suffit, sans r\u00e9aliser que l'exclusion du conjoint cr\u00e9e le risque de perte"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:14:47.454765",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:14:47.525156",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:14:47.525156"
+}

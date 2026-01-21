@@ -1,0 +1,165 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Andr\u00e9, un avocat de 30 ans nouvellement associ\u00e9 dans un cabinet juridique, souhaite acheter sa premi\u00e8re maison. Il a accumul\u00e9 des dettes de carte de cr\u00e9dit durant son stage, mais poss\u00e8de 20 000 $ dans un REER et ses parents lui offrent une mise de fonds importante. En tant que conseiller, quel facteur parmi les cinq crit\u00e8res d'octroi d'un cr\u00e9dit serait le plus pr\u00e9occupant pour l'\u00e9valuation de sa demande de pr\u00eat hypoth\u00e9caire?",
+      "options": {
+        "A": "Les conditions \u00e9conomiques actuelles, car les taux d'int\u00e9r\u00eat et le march\u00e9 immobilier peuvent affecter l'approbation m\u00eame avec une mise de fonds importante.",
+        "B": "Son capital disponible, car malgr\u00e9 la mise de fonds des parents, ses 20 000 $ en REER sont insuffisants pour d\u00e9montrer sa stabilit\u00e9 financi\u00e8re personnelle.",
+        "C": "Sa capacit\u00e9 de remboursement, car son statut de nouvel associ\u00e9 pourrait g\u00e9n\u00e9rer des revenus insuffisants pour couvrir les versements hypoth\u00e9caires mensuels.",
+        "D": "Son historique de cr\u00e9dit, car ses dettes de carte de cr\u00e9dit accumul\u00e9es pendant son stage pourraient affecter sa cote de cr\u00e9dit et sa capacit\u00e9 \u00e0 obtenir des conditions favorables."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Parmi les cinq C du cr\u00e9dit (caract\u00e8re, capacit\u00e9, capital, cautionnement, conditions), l'historique de cr\u00e9dit d'Andr\u00e9 repr\u00e9sente le facteur le plus pr\u00e9occupant. Ses dettes de carte de cr\u00e9dit accumul\u00e9es durant son stage ont probablement affect\u00e9 sa cote de cr\u00e9dit, ce qui influence directement le caract\u00e8re de l'emprunteur tel qu'\u00e9valu\u00e9 par les pr\u00eateurs. Bien qu'Andr\u00e9 ait maintenant un bon emploi (capacit\u00e9) et une mise de fonds importante (capital), une mauvaise cote de cr\u00e9dit peut entra\u00eener un refus ou des conditions d\u00e9favorables. Les pr\u00eateurs examinent l'historique de cr\u00e9dit en priorit\u00e9 car il d\u00e9montre le comportement pass\u00e9 de gestion des dettes, le meilleur indicateur du comportement futur.",
+      "concept_tested": "Cinq crit\u00e8res d'octroi d'un cr\u00e9dit - \u00e9valuation de la solvabilit\u00e9",
+      "difficulty_notes": "La question exige d'identifier le crit\u00e8re le plus pertinent parmi plusieurs facteurs valides, en tenant compte du contexte sp\u00e9cifique du client.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser que le statut de 'nouvel' associ\u00e9 implique des revenus faibles, alors qu'un associ\u00e9 dans un cabinet juridique a g\u00e9n\u00e9ralement des revenus substantiels et stables."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que le capital personnel en REER est plus important que l'historique de cr\u00e9dit, surtout en voyant le montant limit\u00e9, sans reconna\u00eetre que la mise de fonds des parents compense largement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait sur\u00e9valuer l'importance des conditions externes (cinqui\u00e8me C) alors que le probl\u00e8me personnel d'Andr\u00e9 (ses dettes de carte de cr\u00e9dit) est le facteur le plus pr\u00e9occupant dans son profil sp\u00e9cifique."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:11:59.671332",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:11:59.721572",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la distinction principale entre le march\u00e9 hypoth\u00e9caire primaire et le march\u00e9 hypoth\u00e9caire secondaire?",
+      "options": {
+        "A": "Le march\u00e9 primaire est celui o\u00f9 les pr\u00eats hypoth\u00e9caires sont origin\u00e9s directement entre les pr\u00eateurs et les emprunteurs, tandis que le march\u00e9 secondaire est celui o\u00f9 les cr\u00e9ances hypoth\u00e9caires existantes sont achet\u00e9es et vendues entre investisseurs institutionnels.",
+        "B": "Le march\u00e9 primaire implique les transactions entre banques et institutions financi\u00e8res pour \u00e9changer des liquidit\u00e9s, tandis que le march\u00e9 secondaire repr\u00e9sente les transactions directes entre pr\u00eateurs et emprunteurs individuels pour refinancer.",
+        "C": "Le march\u00e9 primaire concerne les pr\u00eats hypoth\u00e9caires r\u00e9sidentiels destin\u00e9s aux particuliers, tandis que le march\u00e9 secondaire concerne les pr\u00eats hypoth\u00e9caires commerciaux destin\u00e9s aux entreprises et aux investisseurs immobiliers professionnels.",
+        "D": "Le march\u00e9 primaire est r\u00e9glement\u00e9 par les autorit\u00e9s f\u00e9d\u00e9rales avec des taux d'int\u00e9r\u00eat fixes, tandis que le march\u00e9 secondaire fonctionne sans r\u00e9glementation avec des taux variables d\u00e9termin\u00e9s uniquement par l'offre et la demande des investisseurs."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le march\u00e9 hypoth\u00e9caire primaire est le march\u00e9 de l'origination o\u00f9 les pr\u00eateurs (banques, coop\u00e9ratives de cr\u00e9dit) accordent directement des pr\u00eats hypoth\u00e9caires aux emprunteurs pour l'achat de propri\u00e9t\u00e9s. Le march\u00e9 secondaire permet ensuite aux pr\u00eateurs de vendre ces cr\u00e9ances hypoth\u00e9caires \u00e0 des investisseurs institutionnels (Fannie Mae, Freddie Mac, banques d'investissement), ce qui leur fournit des liquidit\u00e9s pour octroyer de nouveaux pr\u00eats sur le march\u00e9 primaire. Cette distinction est fondamentale pour comprendre le flux de capitaux dans le syst\u00e8me de financement immobilier.",
+      "concept_tested": "Distinction entre march\u00e9 hypoth\u00e9caire primaire et secondaire",
+      "difficulty_notes": "La confusion courante provient de la m\u00e9connaissance du r\u00f4le des titres adoss\u00e9s \u00e0 des cr\u00e9ances hypoth\u00e9caires dans le march\u00e9 secondaire.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la distinction primaire/secondaire avec la distinction r\u00e9sidentiel/commercial, deux classifications importantes mais diff\u00e9rentes du march\u00e9 hypoth\u00e9caire"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que la distinction repose sur le niveau de r\u00e9glementation ou les m\u00e9canismes de fixation des taux, confondant les caract\u00e9ristiques r\u00e9glementaires avec la d\u00e9finition structurelle des march\u00e9s"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les r\u00f4les des deux march\u00e9s, confondant qui transige avec qui, surtout si l'\u00e9tudiant associe incorrectement 'primaire' aux institutions et 'secondaire' aux particuliers"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:11:59.330339",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:11:59.721572",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un client envisage d'utiliser l'effet de levier pour investir, c'est-\u00e0-dire emprunter pour placer des fonds dans le but d'augmenter ses rendements. Parmi les \u00e9nonc\u00e9s suivants concernant cette strat\u00e9gie, lequel est CORRECT?",
+      "options": {
+        "A": "L'effet de levier est b\u00e9n\u00e9fique dans les march\u00e9s haussiers car les placements g\u00e9n\u00e8rent des rendements positifs, permettant de rembourser l'emprunt tout en r\u00e9alisant des profits.",
+        "B": "L'effet de levier augmente le potentiel de rendement du portefeuille et devrait \u00eatre utilis\u00e9 pour maximiser les gains, surtout lorsque les taux d'int\u00e9r\u00eat sont bas et accessibles.",
+        "C": "L'effet de levier permet de d\u00e9duire fiscalement les int\u00e9r\u00eats d'emprunt, ce qui rend automatiquement cette strat\u00e9gie avantageuse m\u00eame si les rendements sont inf\u00e9rieurs au co\u00fbt de l'emprunt.",
+        "D": "L'effet de levier n'est avantageux que si les rendements g\u00e9n\u00e9r\u00e9s par les placements sont sup\u00e9rieurs au taux d'int\u00e9r\u00eat de l'emprunt, sinon les pertes sont amplifi\u00e9es."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. L'effet de levier est une strat\u00e9gie \u00e0 double tranchant : elle amplifie les rendements lorsque ceux-ci exc\u00e8dent le co\u00fbt d'emprunt, mais elle amplifie \u00e9galement les pertes dans le cas contraire. Pour qu'emprunter pour investir soit avantageux, le taux de rendement des placements doit imp\u00e9rativement surpasser le taux d'int\u00e9r\u00eat pay\u00e9 sur l'emprunt. Si cette condition n'est pas respect\u00e9e, l'investisseur subit des pertes nettes accrues par rapport \u00e0 un investissement sans levier.",
+      "concept_tested": "Effet de levier et gestion de la dette",
+      "difficulty_notes": "La difficult\u00e9 r\u00e9side dans la compr\u00e9hension que l'effet de levier est \u00e0 double tranchant et peut amplifier tant les gains que les pertes.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait se concentrer uniquement sur l'avantage fiscal de la d\u00e9ductibilit\u00e9 des int\u00e9r\u00eats sans consid\u00e9rer que cet avantage ne compense pas n\u00e9cessairement des rendements insuffisants."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'augmentation du potentiel de gain avec un avantage syst\u00e9matique, en n\u00e9gligeant l'amplification proportionnelle des pertes inh\u00e9rente au levier."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer effet de levier et march\u00e9s haussiers sans analyser si les rendements d\u00e9passent effectivement le co\u00fbt d'emprunt, conditions de march\u00e9 favorables n'\u00e9tant pas synonymes de rentabilit\u00e9 du levier."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:11:59.283453",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:11:59.721572",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 3,
+  "timestamp": "2026-01-09T12:11:59.721572"
+}

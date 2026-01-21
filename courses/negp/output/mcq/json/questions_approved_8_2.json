@@ -1,0 +1,1230 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la diff\u00e9rence fondamentale entre une d\u00e9duction fiscale et un cr\u00e9dit d'imp\u00f4t non remboursable ?",
+      "options": {
+        "A": "Une d\u00e9duction r\u00e9duit l'imp\u00f4t \u00e0 payer en diminuant le revenu imposable selon le taux marginal; un cr\u00e9dit non remboursable vient ensuite r\u00e9duire l'imp\u00f4t calcul\u00e9, sans cr\u00e9er de remboursement.",
+        "B": "Une d\u00e9duction r\u00e9duit le revenu imposable; un cr\u00e9dit d'imp\u00f4t non remboursable r\u00e9duit l'imp\u00f4t \u00e0 payer dollar pour dollar, mais seulement jusqu'\u00e0 concurrence de l'imp\u00f4t d\u00fb.",
+        "C": "Une d\u00e9duction r\u00e9duit le revenu imposable et baisse l'imp\u00f4t selon le taux d'imposition moyen; un cr\u00e9dit non remboursable r\u00e9duit l'imp\u00f4t dollar pour dollar, mais est limit\u00e9 \u00e0 l'imp\u00f4t d\u00fb.",
+        "D": "Une d\u00e9duction abaisse le revenu imposable pour le calcul de l'imp\u00f4t; un cr\u00e9dit non remboursable r\u00e9duit l'imp\u00f4t d\u00fb dollar pour dollar, mais il n'affecte pas les cotisations sociales bas\u00e9es sur le revenu."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Diff\u00e9rence d\u00e9duction fiscale vs cr\u00e9dit d'imp\u00f4t non remboursable",
+      "difficulty_notes": "Pi\u00e8ge fr\u00e9quent entre r\u00e9duire le revenu (d\u00e9duction) et r\u00e9duire l'imp\u00f4t (cr\u00e9dit); attention aux cr\u00e9dits remboursables vs non remboursables.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "M\u00e9lange l'effet indirect d'une d\u00e9duction (via le taux marginal) avec une r\u00e9duction directe de l'imp\u00f4t, et pr\u00e9cise l'ordre d'application, ce qui semble techniquement correct."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Suppose que la r\u00e9duction d'imp\u00f4t par une d\u00e9duction suit le taux moyen plut\u00f4t que marginal \u2014 une erreur de calcul plausible pour un candidat press\u00e9."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confond imp\u00f4t sur le revenu et cotisations sociales\u00a0: l'option utilise une r\u00e8gle valide (cr\u00e9dit non remboursable) mais l'applique dans le mauvais contexte."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:26:21.416053",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Une d\u00e9duction r\u00e9duit le revenu imposable, donc le gain en imp\u00f4t d\u00e9pend du taux d'imposition applicable (c.-\u00e0-d. elle diminue la base sur laquelle l'imp\u00f4t est calcul\u00e9); un cr\u00e9dit d'imp\u00f4t non remboursable r\u00e9duit ensuite l'imp\u00f4t \u00e0 payer dollar pour dollar, mais seulement jusqu'\u00e0 concurrence de l'imp\u00f4t d\u00fb. Le terme \u00ab non remboursable \u00bb signifie qu'il ne peut cr\u00e9er un remboursement si le cr\u00e9dit exc\u00e8de l'imp\u00f4t calcul\u00e9.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.169343",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est claire, pertinente pour un examen de finance r\u00e9glementaire canadienne et formule correctement la diff\u00e9rence fondamentale entre une d\u00e9duction fiscale et un cr\u00e9dit d'imp\u00f4t non remboursable. Le libell\u00e9 est en fran\u00e7ais correct (noter toutefois l'encodage des caract\u00e8res accentu\u00e9s dans l'exemple fourni). L'explication fournie pour la bonne r\u00e9ponse est correcte et p\u00e9dagogique. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu : La question utilise la terminologie appropri\u00e9e (d\u00e9duction, cr\u00e9dit non remboursable, imp\u00f4t d\u00fb, taux marginal) et rel\u00e8ve bien du champ fiscal pertinent pour la formation r\u00e9glementaire. (1.0)\n\n2) Calibration de la difficult\u00e9 : Il s'agit d'une question conceptuelle de niveau fondamental \u00e0 interm\u00e9diaire \u2014 appropri\u00e9e pour un examen mais relativement simple (recall et compr\u00e9hension plut\u00f4t que raisonnement complexe). Elle peut \u00eatre r\u00e9pondue en temps (\u2248 60\u201390 s). Cote : 0.8\n\n3) Comp\u00e9tences cognitives : La question demande surtout de distinguer deux concepts (compr\u00e9hension/application simple) plut\u00f4t qu'un raisonnement en plusieurs \u00e9tapes. Cote : 0.75\n\n4) Qualit\u00e9 des distracteurs : Les distracteurs sont plausibles et repr\u00e9sentent erreurs communes (mauvaise utilisation du taux moyen vs marginal, ajout d'un \u00e9l\u00e9ment vrai mais non pertinent). Cependant l'option A est tr\u00e8s proche de la formulation correcte et pourrait cr\u00e9er une ambigu\u00eft\u00e9 mineure. Globalement de bonne qualit\u00e9. Cote : 0.85\n\n5) Pr\u00e9cision num\u00e9rique/computationnelle : Aucune donn\u00e9e num\u00e9rique n'est requise et il n'y a pas d'hypoth\u00e8se cach\u00e9e. Cote : 1.0\n\n6) R\u00e9alisme et contexte professionnel : Le format conceptuel est professionnel et r\u00e9aliste pour la pr\u00e9paration r\u00e9glementaire. Cote : 1.0\n\n7) D\u00e9tection des anti-mod\u00e8les : Pas d'absolus inappropri\u00e9s, pas de r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb, pas de pattern \u00e9vident d'options. Quelques options se ressemblent mais sans biais flagrant. Cote : 0.8\n\n8) Qualit\u00e9 de l'explication : L'explication fournie est correcte et p\u00e9dagogique \u2014 elle explique pourquoi un cr\u00e9dit non remboursable ne cr\u00e9e pas de remboursement. Elle pourrait toutefois \u00eatre enrichie par un exemple chiffr\u00e9 ou par une br\u00e8ve r\u00e9futation des distracteurs. Cote : 0.9\n\n9) Clart\u00e9 et lisibilit\u00e9 : Formulation professionnelle et compr\u00e9hensible. Remarque mineure : l'exemple montre des s\u00e9quences d'\u00e9chappement Unicode (ex. \\u00e9) \u2014 corriger l'encodage pour l'affichage final. Cote : 0.95",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2322,
+            "completion_tokens": 2197,
+            "total_tokens": 4519
+          }
+        },
+        "timestamp": "2026-01-07T15:46:10.945851"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un client \u00e0 revenu \u00e9lev\u00e9 souhaite transf\u00e9rer le rendement d'investissements \u00e0 son conjoint \u00e0 revenu faible en utilisant un pr\u00eat au taux prescrit. Quel est le principal avantage fiscal et quelle condition cl\u00e9 doit \u00eatre respect\u00e9e pour \u00e9viter l'application des r\u00e8gles d'attribution ?",
+      "options": {
+        "A": "Avantage : imputer le revenu d'investissement au conjoint \u00e0 un taux d'imposition plus faible; Condition cl\u00e9 : le pr\u00eat doit porter int\u00e9r\u00eat au taux prescrit et les int\u00e9r\u00eats doivent \u00eatre pay\u00e9s annuellement selon les r\u00e8gles pour \u00e9viter l'attribution.",
+        "B": "Avantage : orienter les gains en capital et dividendes vers le conjoint \u00e0 moindre taux d'imposition; Condition cl\u00e9 : appliquer le taux prescrit lorsque les placements g\u00e9n\u00e8rent des gains en capital, sinon tenir compte d'autres r\u00e8gles d'attribution.",
+        "C": "Avantage : r\u00e9affecter les revenus d'investissement au conjoint \u00e0 un taux marginal inf\u00e9rieur; Condition cl\u00e9 : utiliser le taux prescrit et inscrire les int\u00e9r\u00eats au solde du pr\u00eat (capitalisation) pour simplifier les paiements, en conservant une documentation compl\u00e8te.",
+        "D": "Avantage : transf\u00e9rer la charge fiscale en pr\u00eatant au conjoint au taux du march\u00e9 pour que les revenus d'investissement soient impos\u00e9s chez le conjoint; Condition cl\u00e9 : formaliser le pr\u00eat par contrat \u00e9crit et effectuer les paiements d'int\u00e9r\u00eats annuels selon le calendrier convenu."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Fractionnement du revenu via pr\u00eat au taux prescrit et r\u00e8gles d'attribution",
+      "difficulty_notes": "Complexit\u00e9 due aux r\u00e8gles d'attribution et aux exigences formelles (paiement d'int\u00e9r\u00eats annuels); risque d'erreur si la condition d'int\u00e9r\u00eat n'est pas respect\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat peut penser qu'un pr\u00eat formalis\u00e9 au taux du march\u00e9 suffit pour le fractionnement, en se focalisant sur le contrat et les paiements plut\u00f4t que sur l'exigence sp\u00e9cifique du taux prescrit."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La capitalisation des int\u00e9r\u00eats para\u00eet une solution administrative logique pour simplifier la gestion, ce qui peut amener un candidat \u00e0 croire que l'attribution est \u00e9vit\u00e9e si le taux prescrit est appliqu\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat bien form\u00e9 peut confondre revenus et gains en capital et supposer \u00e0 tort que le taux prescrit ne s'applique qu'aux gains, rendant cette formulation plausible mais incompl\u00e8te."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:26:21.416053",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Le principal avantage est d'imputer le revenu d'investissement au conjoint \u00e0 un taux d'imposition plus faible, ce qui r\u00e9duit l'imp\u00f4t global du couple. Pour neutraliser les r\u00e8gles d'attribution, le pr\u00eat doit porter int\u00e9r\u00eat au taux prescrit et ces int\u00e9r\u00eats doivent \u00eatre pay\u00e9s annuellement selon les r\u00e8gles applicables; sans ces conditions l'ARC peut r\u00e9attribuer le revenu au pr\u00eateur. C'est le m\u00e9canisme de fractionnement par pr\u00eat au taux prescrit vis\u00e9 par les r\u00e8gles d'attribution en fiscalit\u00e9 canadienne.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.170342",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question porte sur un concept fiscal canadien pr\u00e9cis (pr\u00eat au taux prescrit pour fractionnement du revenu entre conjoints) et utilise la terminologie appropri\u00e9e. La bonne r\u00e9ponse (A) est correcte et l'explication fournie est claire et p\u00e9dagogique. D\u00e9tails par crit\u00e8re :\n\n1) Alignement du contenu (1.0) : La question est explicitement li\u00e9e au th\u00e8me fiscal appropri\u00e9 et emploie la terminologie pertinente (pr\u00eat au taux prescrit, r\u00e8gles d'attribution, imputer le revenu). Le fran\u00e7ais est correct.\n\n2) Calibration de la difficult\u00e9 (0.8) : Le niveau est adapt\u00e9 \u00e0 un examen r\u00e9glementaire \u2014 il demande plus que la simple lecture (connaissance des conditions \u00e0 respecter pour \u00e9viter l'attribution) mais reste r\u00e9alisable en 60\u201390 secondes. Ce n'est pas un simple mot-cl\u00e9 mais c'est essentiellement du rappel appliqu\u00e9 plut\u00f4t que du raisonnement multi-\u00e9tapes approfondi, d'o\u00f9 la note l\u00e9g\u00e8rement inf\u00e9rieure \u00e0 1.0.\n\n3) Ciblage des comp\u00e9tences cognitives (0.8) : La question teste l'application d'une r\u00e8gle fiscale \u00e0 un sc\u00e9nario client (niveau compr\u00e9hension/applicatif). Elle n'implique pas de calculs complexes ni d'analyse multi-\u00e9tapes profonde, mais demande un raisonnement suffisant pour exclure des distracteurs plausibles.\n\n4) Qualit\u00e9 des distracteurs (0.8) : Les distracteurs sont plausibles et refl\u00e8tent des confusions courantes (mauvaise interpr\u00e9tation pour les gains en capital, capitalisation des int\u00e9r\u00eats, formalit\u00e9 et taux). Ils ne sont pas absurdes. Quelques formulations pourraient \u00eatre encore affin\u00e9es pour \u00eatre plus nettement li\u00e9es \u00e0 des erreurs courantes sp\u00e9cifiques (voir suggestions).\n\n5) Pr\u00e9cision num\u00e9rique/computationnelle (1.0) : Aucun nombre n'est requis pour r\u00e9pondre ; il n'y a donc pas d'ambigu\u00eft\u00e9s num\u00e9riques ou d'hypoth\u00e8ses cach\u00e9es. Le crit\u00e8re est satisfait.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario client r\u00e9aliste et professionnel \u2014 client \u00e0 revenu \u00e9lev\u00e9, conjoint \u00e0 faible revenu, objectif fiscal courant. Informations fournies suffisantes pour la question pos\u00e9e.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Les options sont de longueur et style similaires, sans absolus trompeurs ni r\u00e9p\u00e9titions \u00e9videntes de pattern. Il n'y a pas de formulation quasi-identique de plusieurs options. Petite p\u00e9nalit\u00e9 pour la similarit\u00e9 conceptuelle entre A et D (les deux \u00e9voquent formalit\u00e9s et paiements) mais D omet l'\u00e9l\u00e9ment crucial du taux prescrit.\n\n8) Qualit\u00e9 de l'explication (0.9) : L'explication fournie pour A est correcte et p\u00e9dagogique : elle indique le m\u00e9canisme et la condition cl\u00e9 (taux prescrit + paiement annuel des int\u00e9r\u00eats). L'explication pourrait gagner \u00e0 mentionner succinctement les cons\u00e9quences si les conditions ne sont pas respect\u00e9es (par exemple, r\u00e9attribution des revenus \u00e0 l'union) ou \u00e0 pr\u00e9ciser la port\u00e9e vis-\u00e0-vis des gains en capital pour \u00e9viter toute confusion.\n\n9) Clart\u00e9 (1.0) : La formulation est claire, professionnelle et sans ambigu\u00eft\u00e9. Les options sont r\u00e9dig\u00e9es en bon fran\u00e7ais.\n\nConclusion : La question est appropri\u00e9e pour un examen de finance/fiscalit\u00e9 r\u00e9glementaire canadienne et satisfait les seuils requis. Elle peut \u00eatre approuv\u00e9e telle quelle, \u00e9ventuellement avec quelques petites am\u00e9liorations propos\u00e9es ci\u2011dessous pour muscler les distracteurs et accro\u00eetre la valeur p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2389,
+            "completion_tokens": 2213,
+            "total_tokens": 4602
+          }
+        },
+        "timestamp": "2026-01-07T15:46:11.574462"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Adam cotise 10 000 $ \u00e0 un REER de conjoint au nom de Roger, qui est dans une tranche d'imposition inf\u00e9rieure. Quel est l'effet fiscal imm\u00e9diat pour Adam et l'effet fiscal au retrait pour Roger ?",
+      "options": {
+        "A": "Adam obtient la d\u00e9duction imm\u00e9diate de 10 000 $; si Roger transf\u00e8re ensuite les fonds dans un CELI, les retraits ult\u00e9rieurs seraient non imposables.",
+        "B": "Adam obtient la d\u00e9duction imm\u00e9diate de 10 000 $; le montant est r\u00e9put\u00e9 comme revenu de Roger chaque ann\u00e9e avant retrait et impos\u00e9 \u00e0 son taux marginal.",
+        "C": "Adam obtient la d\u00e9duction imm\u00e9diate de 10 000 $; les retraits seront inclus au revenu de Roger, mais ils pourraient ensuite \u00eatre fractionn\u00e9s entre \u00e9poux pour r\u00e9duire l'imp\u00f4t.",
+        "D": "Adam obtient une d\u00e9duction fiscale imm\u00e9diate de 10 000 $; les retraits seront inclus dans le revenu de Roger et impos\u00e9s \u00e0 son taux marginal ult\u00e9rieurement."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Traitement fiscal des cotisations \u00e0 un REER de conjoint (report d'imp\u00f4t et imposition au titulaire du REER)",
+      "difficulty_notes": "Peut pr\u00eater \u00e0 confusion entre qui obtient la d\u00e9duction et qui est impos\u00e9 au retrait; attention aux r\u00e8gles d'attribution des REER conjoints (retraits proches des cotisations peuvent \u00eatre attribu\u00e9s au cotisant).",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond l'attribution de revenus courants avec le traitement des cotisations REER; un candidat peut croire que la cotisation cr\u00e9e un revenu annuel pour le titulaire."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "M\u00e9lange les r\u00e8gles du CELI et du REER; un candidat peut penser \u00e0 tort qu'un transfert rendra ensuite les retraits exempts d'imp\u00f4t."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement la notion de fractionnement de revenu; un candidat peut croire que tout retrait REER peut \u00eatre partag\u00e9 fiscalement entre conjoints."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:28:46.060332",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Adam peut d\u00e9duire imm\u00e9diatement sa cotisation de 10 000 $ \u00e0 un REER de conjoint sur sa propre d\u00e9claration de revenus, ce qui r\u00e9duit son revenu imposable pour l\u2019ann\u00e9e de la cotisation. Les retraits faits du REER seront inclus dans le revenu de Roger, le titulaire du REER, et impos\u00e9s \u00e0 son taux marginal au moment du retrait; c\u2019est le principe du report d\u2019imp\u00f4t et de l\u2019imposition au titulaire du r\u00e9gime. Ce m\u00e9canisme permet le transfert d\u2019avantages fiscaux \u00e0 l\u2019\u00e9poux titulaire sans imposer le montant au cotisant au moment de la contribution.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.171342",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement du contenu (0.95) : La question porte explicitement sur le m\u00e9canisme du REER de conjoint (spousal RRSP) et utilise une terminologie correcte en fran\u00e7ais (REER de conjoint, cotisant, titulaire, retrait). Elle est directement pertinente pour la r\u00e9glementation/planification fiscale canadienne et ne fait aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel \u00bb. Petit b\u00e9mol : on pourrait pr\u00e9ciser que la cotisation utilise l'espace de cotisation d'Adam (ce qui est implicite mais non \u00e9nonc\u00e9).\n\n2) Calibration de la difficult\u00e9 (0.80) : La question est de niveau examen professionnel mais plut\u00f4t de difficult\u00e9 faible \u00e0 moyenne \u2014 elle teste une connaissance conceptualis\u00e9e (qui paye l'imp\u00f4t au retrait) plut\u00f4t qu'une r\u00e9solution multi-\u00e9tapes. Cela reste n\u00e9anmoins appropri\u00e9 pour un QCM de certification car il s'agit d'un principe cl\u00e9.\n\n3) Ciblage des comp\u00e9tences cognitives (0.75) : Principalement rappel/application d'un principe fiscal. Il y a un peu d'analyse (comparer qui d\u00e9duit vs qui est impos\u00e9), mais pas de calcul ni d'int\u00e9gration de sc\u00e9narios complexes. Acceptable pour l'objectif, mais n'atteint pas un niveau \u00e9lev\u00e9 d'analyse.\n\n4) Qualit\u00e9 des distracteurs (0.80) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (confusion avec CELI, attribution erron\u00e9e de revenu annuel, id\u00e9e d'\u00e9clatement automatique du revenu entre \u00e9poux). Ils ne sont pas absurdes et sont grammaticalement corrects. Toutefois, l'option B contient une erreur factuelle \u00e9vidente qui la rend moins plausible pour des candidats avanc\u00e9s (dire que le montant est r\u00e9put\u00e9 revenu chaque ann\u00e9e). On pourrait am\u00e9liorer en incluant un distracteur fond\u00e9 sur la r\u00e8gle d'attribution de 3 ans (pi\u00e8ge fr\u00e9quent).\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.00) : Les chiffres donn\u00e9s sont suffisants et il n'y a pas d'ambigu\u00eft\u00e9 num\u00e9rique. Aucun calcul requis.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Sc\u00e9nario r\u00e9aliste et professionnel \u2014 cotisation d'un \u00e9poux au REER de conjoint d'un autre \u00e9poux est une situation courante en planification fiscale.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Les options sont de longueur comparable et la bonne r\u00e9ponse n'est pas notablement plus longue. Il n'y a pas d'utilisation probl\u00e9matique de mots absolus. Pas d'anti-mod\u00e8le important.\n\n8) Qualit\u00e9 de l'explication (0.90) : L'explication fournie pour la bonne r\u00e9ponse est claire et p\u00e9dagogique : elle indique correctement que le cotisant obtient la d\u00e9duction imm\u00e9diate et que le titulaire est impos\u00e9 au retrait. Pour une am\u00e9lioration p\u00e9dagogique, on pourrait mentionner explicitement la r\u00e8gle d'attribution (p. ex. les retraits effectu\u00e9s dans les 3 ans qui suivent une cotisation peuvent \u00eatre attribu\u00e9s au cotisant) pour pr\u00e9venir les confusions fr\u00e9quentes.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : La formulation est professionnelle, claire et en bon fran\u00e7ais. Aucune r\u00e9f\u00e9rence interdite au \u00abtexte\u00bb ou similaire.\n\nConclusion : La question est globalement de bonne qualit\u00e9 et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle couvre un principe fondamental (REER de conjoint) et les distracteurs sont corrects et p\u00e9dagogiques, bien qu'une petite am\u00e9lioration \u2014 int\u00e9grer explicitement la r\u00e8gle des 3 ans comme distracteur possible ou pr\u00e9cision dans l'explication \u2014 la rendrait encore meilleure.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2300,
+            "completion_tokens": 2247,
+            "total_tokens": 4547
+          }
+        },
+        "timestamp": "2026-01-07T15:46:11.456968"
+      }
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Marie a 80 000 $ de salaire, 2 000 $ de revenus d'int\u00e9r\u00eats et r\u00e9alise 10 000 $ de gains en capital. Elle cotise 8 000 $ \u00e0 son REER et paye 3 000 $ de frais de garde. Quel est son revenu imposable ?",
+      "options": {
+        "A": "81 000 $",
+        "B": "84 000 $",
+        "C": "79 000 $",
+        "D": "76 000 $"
+      },
+      "correct_answer": "D",
+      "concept_tested": "Calcul du revenu imposable : inclusion de la fraction imposable des gains en capital et application des d\u00e9ductions (REER, frais de garde)",
+      "difficulty_notes": "N\u00e9cessite de se rappeler que seule la fraction imposable des gains en capital (50 %) est incluse dans le revenu total et que les d\u00e9ductions sont retranch\u00e9es ensuite pour obtenir le revenu imposable.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Le candidat aurait inclus la totalit\u00e9 des gains en capital (10 000 $) au lieu d'appliquer le taux d'inclusion de 50%."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Seules les d\u00e9penses de garde auraient \u00e9t\u00e9 d\u00e9duites (87 000 \u2212 3 000), en omettant la d\u00e9duction REER de 8 000 $."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat a correctement d\u00e9duit le REER mais a consid\u00e9r\u00e9 (\u00e0 tort) que les frais de garde n'\u00e9taient pas d\u00e9ductibles cette ann\u00e9e."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:28:46.060332",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. On inclut la moiti\u00e9 du gain en capital (50 % de 10 000 $ = 5 000 $), donc le revenu avant d\u00e9ductions est 80 000 + 2 000 + 5 000 = 87 000 $; on d\u00e9duit ensuite le REER (8 000 $) et les frais de garde (3 000 $) pour obtenir 76 000 $.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.171342",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est bien con\u00e7ue pour tester la connaissance pratique du calcul du revenu imposable en contexte canadien (inclusion partielle des gains en capital, d\u00e9duction REER, frais de garde d\u00e9ductibles). La formulation en fran\u00e7ais est correcte et claire, les distracteurs sont pertinents et correspondent \u00e0 des erreurs courantes. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu (0.95) : La question couvre des notions centrales de la fiscalit\u00e9 personnelle (salaire, int\u00e9r\u00eats, gains en capital \u00e0 50 % d'inclusion, REER, frais de garde). La terminologie est appropri\u00e9e et la question est conforme au programme vis\u00e9.\n\n2) Calibration de la difficult\u00e9 (0.85) : Le niveau est adapt\u00e9 \u00e0 un examen r\u00e9gulateur : plusieurs \u00e9tapes de raisonnement/calcul sont n\u00e9cessaires, mais la r\u00e9solution reste r\u00e9alisable en 60\u201390 secondes. Ce n'est pas du trivia et demande la connaissance de l'inclusion des gains en capital.\n\n3) Ciblage des comp\u00e9tences cognitives (0.90) : Exige application et calcul multi-\u00e9tapes; emp\u00eache la simple reconnaissance d'un mot-cl\u00e9. La logique d'\u00e9limination est utile pour exclure les distracteurs.\n\n4) Qualit\u00e9 des distracteurs (1.00) : Excellents distracteurs \u2014 chacun refl\u00e8te une erreur plausible : oublier l'inclusion \u00e0 50 % (donne 81 000 $), omettre une des d\u00e9ductions (84 000 $ ou 79 000 $). Ils sont ni absurdes ni incoh\u00e9rents.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.00) : Toutes les valeurs n\u00e9cessaires sont fournies et coh\u00e9rentes; pas d'ambigu\u00eft\u00e9 d'arrondi ni d'hypoth\u00e8se cach\u00e9e. Le traitement des unit\u00e9s est clair.\n\n6) R\u00e9alisme du sc\u00e9nario (0.90) : Profil r\u00e9aliste. Seule nuance : en contexte r\u00e9el les frais de garde peuvent \u00eatre limit\u00e9s ou soumis \u00e0 des r\u00e8gles (ex. li\u00e9s au revenu du conjoint) \u2014 mais pour un item cibl\u00e9 sur le calcul du revenu imposable tel qu'\u00e9nonc\u00e9, l'\u00e9nonc\u00e9 est acceptable.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d'anti-mod\u00e8le notable \u2014 les options sont \u00e9quilibr\u00e9es, pas de formulations absolues ou pattern \u00e9vident.\n\n8) Qualit\u00e9 de l'explication (0.90) : L'explication fournie est correcte et montre le raisonnement (inclusion de 50 %, somme des revenus, d\u00e9ductions). Elle pourrait \u00eatre l\u00e9g\u00e8rement plus p\u00e9dagogique en explicitant comment chaque distracteur correspond \u00e0 une erreur sp\u00e9cifique, mais elle suffit.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : \u00c9nonc\u00e9 et options clairs, en bon fran\u00e7ais, sans r\u00e9f\u00e9rences probl\u00e9matiques au \u00ab texte \u00bb. Aucun usage de formulations interdites.\n\nConclusion : La question est approuv\u00e9e. Elle est adapt\u00e9e pour la pr\u00e9paration d'examens de finance r\u00e9glementaire canadiens et respecte les crit\u00e8res demand\u00e9s.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 1.0,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2046,
+            "completion_tokens": 2388,
+            "total_tokens": 4434
+          }
+        },
+        "timestamp": "2026-01-07T15:46:38.943770"
+      }
+    },
+    {
+      "question_id": "q_0010",
+      "question": "Un retrait\u00e9 \u00e0 faible revenu envisage de remplacer 10 000 $ de revenus d'int\u00e9r\u00eats par 10 000 $ de dividendes canadiens admissibles. Quelle est la principale cons\u00e9quence fiscale de ce changement ?",
+      "options": {
+        "A": "Les dividendes canadiens admissibles sont major\u00e9s et donnent droit \u00e0 un cr\u00e9dit d'imp\u00f4t qui r\u00e9duit l'imp\u00f4t par rapport aux int\u00e9r\u00eats; cependant la majoration augmente le revenu net et peut provoquer la r\u00e9cup\u00e9ration de prestations fond\u00e9es sur le revenu (p. ex. SV).",
+        "B": "Les dividendes admissibles r\u00e9duisent l'imp\u00f4t gr\u00e2ce au cr\u00e9dit; en supposant que les prestations fond\u00e9es sur le revenu sont d\u00e9termin\u00e9es sur l'imp\u00f4t net plut\u00f4t que sur le revenu major\u00e9, le retrait\u00e9 obtiendrait moins d'imp\u00f4t sans provoquer la r\u00e9cup\u00e9ration des prestations.",
+        "C": "Les dividendes canadiens admissibles sont major\u00e9s et donnent droit \u00e0 un cr\u00e9dit d'imp\u00f4t qui r\u00e9duit l'imp\u00f4t; dans certains r\u00e9gimes provinciaux de faible revenu, des cr\u00e9dits non remboursables peuvent compenser la majoration et ainsi pr\u00e9server les prestations fond\u00e9es sur le revenu.",
+        "D": "Les dividendes canadiens admissibles b\u00e9n\u00e9ficient d'un traitement pr\u00e9f\u00e9rentiel; en confondant la majoration/cr\u00e9dit avec le taux d'inclusion des gains en capital, on pourrait croire que substituer des int\u00e9r\u00eats par des dividendes r\u00e9duit l'assiette imposable et abaisse le revenu net utilis\u00e9 pour les prestations."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Traitement fiscal des dividendes canadiens vs revenus d'int\u00e9r\u00eat (majoration et cr\u00e9dit d'imp\u00f4t; impact sur prestations fond\u00e9es sur le revenu)",
+      "difficulty_notes": "N\u00e9cessite d'\u00e9quilibrer avantage fiscal direct (cr\u00e9dit pour dividendes) et cons\u00e9quences indirectes (r\u00e9cup\u00e9ration de prestations); les taux provinciaux et les situations individuelles peuvent compliquer l'analyse.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise la vraie notion de cr\u00e9dit d'imp\u00f4t et de programmes provinciaux; un candidat pourrait croire que des cr\u00e9dits locaux neutralisent la majoration pour prot\u00e9ger les prestations."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Pr\u00e9sente un calcul logique (moins d'imp\u00f4t net) mais repose sur la mauvaise hypoth\u00e8se que les prestations se basent sur l'imp\u00f4t pay\u00e9 plut\u00f4t que sur le revenu imposable major\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond deux m\u00e9canismes fiscaux r\u00e9els (majoration/cr\u00e9dit vs taux d'inclusion des gains en capital); plausible pour qui confond traitements pr\u00e9f\u00e9rentiels diff\u00e9rents."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:32:39.521630",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Les dividendes canadiens admissibles subissent une majoration (gross-up) qui augmente le revenu imposable, mais donnent droit \u00e0 un cr\u00e9dit d'imp\u00f4t pour dividendes qui r\u00e9duit l'imp\u00f4t payable; pour un retrait\u00e9 \u00e0 faible revenu cela peut donc diminuer l'imp\u00f4t par rapport aux int\u00e9r\u00eats. Cependant la majoration augmente le revenu utilis\u00e9 pour le calcul des prestations fond\u00e9es sur le revenu (p. ex. la S\u00e9curit\u00e9 de la vieillesse), ce qui peut entra\u00eener une r\u00e9cup\u00e9ration des prestations malgr\u00e9 l'imp\u00f4t plus faible.\n\nPourquoi C est incorrecte: certains cr\u00e9dits provinciaux existent, mais ils ne compensent pas syst\u00e9matiquement la majoration pour pr\u00e9server toutes les prestations fond\u00e9es sur le revenu. \nPourquoi B est incorrecte: la plupart des prestations sont bas\u00e9es sur le revenu d\u00e9clar\u00e9 (ou le revenu net), pas sur l'imp\u00f4t net, donc moins d'imp\u00f4t n'emp\u00eache pas la majoration d'augmenter le revenu aux fins des prestations. \nPourquoi D est incorrecte: la majoration et le cr\u00e9dit pour dividendes sont distincts du traitement des gains en capital et ne r\u00e9duisent pas l'assiette imposable de la m\u00eame mani\u00e8re.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.174342",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est bien con\u00e7ue pour un examen de finance r\u00e9glementaire canadienne. Elle couvre un concept fiscal important (majoration/gross-up des dividendes canadiens admissibles et cr\u00e9dit d'imp\u00f4t pour dividendes) et fait appel \u00e0 un raisonnement en deux \u00e9tapes pertinent pour les retrait\u00e9s \u00e0 faible revenu (effet sur l'imp\u00f4t payable vs effet sur le revenu utilis\u00e9 pour le calcul des prestations). Les distracteurs repr\u00e9sentent des erreurs de raisonnement plausibles, et l'explication fournie est p\u00e9dagogique et aborde pourquoi les autres options sont incorrectes.\n\nCommentaires d\u00e9taill\u00e9s par crit\u00e8re :\n- Alignement contenu (0.95) : La question utilise la terminologie fiscale appropri\u00e9e (majoration/cr\u00e9dit d'imp\u00f4t) et est pertinente pour le programme. Formulation en bon fran\u00e7ais. \n- Calibration difficult\u00e9 (0.90) : Niveau adapt\u00e9 \u00e0 un examen professionnel : demande une compr\u00e9hension et application du concept, pas du simple rappel. Temps de r\u00e9solution raisonnable (\u224860\u201390 s). \n- Comp\u00e9tences cognitives (0.90) : Teste l'application et l'analyse (deux \u00e9tapes : effet sur l'imp\u00f4t et effet sur les prestations fond\u00e9es sur le revenu). \n- Qualit\u00e9 des distracteurs (0.90) : B, C et D sont plausibles et refl\u00e8tent des erreurs communes (confusion entre imp\u00f4t et revenu, espoir de cr\u00e9dits provinciaux, confusion avec gains en capital). Aucun distracteur n'est manifestement absurde ni grammaticalement incorrect. \n- Pr\u00e9cision num\u00e9rique (0.90) : L'utilisation d'un montant simple (10 000 $) est suffisante pour un raisonnement qualitatif; il n'y a pas d'ambigu\u00eft\u00e9 num\u00e9rique cach\u00e9e. (Il s'agit d'une question conceptuelle plut\u00f4t que d'un calcul pr\u00e9cis.)\n- R\u00e9alisme du sc\u00e9nario (1.00) : Profil r\u00e9aliste de client (retrait\u00e9 \u00e0 faible revenu) et enjeux fiscaux pertinents (imp\u00f4t vs prestations). \n- D\u00e9tection anti-mod\u00e8les (0.90) : Les options sont de longueur et de structure comparables; pas d'usage inappropri\u00e9 d'absolus ou de motifs \u00e9vidents. \n- Qualit\u00e9 de l'explication (0.95) : L'explication explique clairement pourquoi A est correcte et donne des raisons concises pour lesquelles B, C et D sont incorrectes. Bonne valeur p\u00e9dagogique. \n- Clart\u00e9 (0.95) : R\u00e9daction claire et professionnelle; aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou \u00ab mat\u00e9riel \u00bb. \n\nPoints faibles mineurs :\n- L'option A emploie l'expression \u00ab augmente le revenu net \u00bb : il serait plus pr\u00e9cis de parler de \u00ab revenu imposable \u00bb ou \u00ab revenu d\u00e9clar\u00e9 \u00bb (la terminologie exacte utilis\u00e9e pour les prestations varie selon la prestation). \n- L'abr\u00e9viation \u00ab SV \u00bb (dans A) pour \u00ab S\u00e9curit\u00e9 de la vieillesse \u00bb n'est pas tr\u00e8s courante ; privil\u00e9gier \u00ab S\u00e9curit\u00e9 de la vieillesse (SV) \u00bb \u00e0 la premi\u00e8re occurrence ou l'abr\u00e9viation \u00ab PSV/OAS \u00bb si n\u00e9cessaire.\n\nConclusion : La question r\u00e9pond aux normes de qualit\u00e9 demand\u00e9es et peut \u00eatre approuv\u00e9e pour un examen de finance r\u00e9glementaire canadienne apr\u00e8s de petites am\u00e9liorations de formulation facultatives.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2591,
+            "completion_tokens": 2297,
+            "total_tokens": 4888
+          }
+        },
+        "timestamp": "2026-01-07T15:46:50.461483"
+      }
+    },
+    {
+      "question_id": "q_0011",
+      "question": "Un client r\u00e9alise un gain en capital de 25 000 $; son taux d'imposition marginal combin\u00e9 est de 43,41 %. Quel est l'imp\u00f4t suppl\u00e9mentaire approximatif \u00e0 payer sur ce gain ?",
+      "options": {
+        "A": "Environ 10 852,50 $ (imposition sur la totalit\u00e9 du gain)",
+        "B": "Environ 5 426,25 $ (gain imposable de 12 500 $ \u00d7 43,41 %).",
+        "C": "Environ 2 713,13 $ (appliquer la moiti\u00e9 du taux marginal)",
+        "D": "Environ 2 176,25 $ (imp\u00f4t provincial seul sur 50% du gain)"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Imposition des gains en capital (inclusion \u00e0 50 %) et application du taux marginal sur la portion imposable",
+      "difficulty_notes": "Exige de se rappeler du taux d'inclusion de 50 % et d'appliquer le taux marginal \u00e0 la portion imposable; attention aux arrondis et aux situations o\u00f9 des comptes enregistr\u00e9s ou r\u00e8gles sp\u00e9ciales s'appliquent.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Calcule l'imp\u00f4t sur 25 000 $ sans appliquer l'inclusion de 50%."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Interpr\u00e8te l'inclusion \u00e0 50% comme une r\u00e9duction du taux marginal."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique seulement la composante provinciale du taux combin\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:32:39.521630",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Seule la moiti\u00e9 d'un gain en capital est imposable, donc sur 25 000 $ le montant imposable est 12 500 $; appliquer le taux marginal combin\u00e9 de 43,41 % donne 12 500 \u00d7 0,4341 = 5 426,25 $ d'imp\u00f4t suppl\u00e9mentaire. Ceci illustre l'inclusion \u00e0 50 % des gains en capital et l'application du taux marginal sur la portion imposable. Pourquoi A est incorrecte: Elle impose la totalit\u00e9 du gain au lieu de seulement 50 % du montant. Pourquoi C est incorrecte: Elle applique la moiti\u00e9 du taux marginal (erreur d'op\u00e9ration) au lieu d'imposer la moiti\u00e9 du gain. Pourquoi D est incorrecte: Elle ne tient compte que de l'imp\u00f4t provincial sur 50 % du gain, omettant l'imp\u00f4t f\u00e9d\u00e9ral.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.174342",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral\nLa question est bien cibl\u00e9e sur un concept fondamental de la fiscalit\u00e9 canadienne (inclusion \u00e0 50 % des gains en capital) et demande un calcul simple mais en plusieurs \u00e9tapes (identifier la portion imposable puis appliquer le taux marginal combin\u00e9). La formulation est en fran\u00e7ais correct, la situation est r\u00e9aliste et l'explication fournie est p\u00e9dagogique et compl\u00e8te.\nD\u00e9tails par crit\u00e8re\n1) Alignement avec le contenu et le programme (1.0)\n- Excellent alignement : vocabulaire appropri\u00e9 (gain en capital, taux d'imposition marginal combin\u00e9) et port\u00e9e conforme \u00e0 un examen de finance/r\u00e9glementation canadienne. Aucune r\u00e9f\u00e9rence interdite au mat\u00e9riel source.\n\n2) Calibration de la difficult\u00e9 (0.9)\n- Niveau appropri\u00e9 pour un QCM d'examen (n\u00e9cessite deux \u00e9tapes de raisonnement/calcul). Ciblage clair pour un temps d'environ 60\u201390 secondes. Pas purement trivia.\n\n3) Ciblage des comp\u00e9tences cognitives (0.9)\n- Teste l'application pratique d'une r\u00e8gle fiscale et un calcul num\u00e9rique ; bonne combinaison de raisonnement qualitatif et quantitatif.\n\n4) Qualit\u00e9 des distracteurs (0.8)\n- Les distracteurs A et C repr\u00e9sentent des erreurs courantes (taxer la totalit\u00e9 du gain; erreur d'application du demi). D est moins convaincant car il suppose un calcul provincial sans pr\u00e9ciser le taux provincial \u2014 toutefois, en contexte d'examen, cela peut repr\u00e9senter l'erreur \"ignorer le f\u00e9d\u00e9ral\".\n- Remarque : le distracteur C est formul\u00e9 de fa\u00e7on ambigu\u00eb par rapport \u00e0 son nombre (voir remarques sous la rubrique num\u00e9ros).\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (0.85)\n- Le calcul correct (12 500 $ \u00d7 0,4341 = 5 426,25 $) est exact et coh\u00e9rent. L'option A est une multiplication logique du gain total par le taux marginal (10 852,50 $) \u2014 bonne distracteur chiffr\u00e9.\n- Concernant C et D : les valeurs num\u00e9riques propos\u00e9es ne sont pas clairement expliqu\u00e9es par l'\u00e9nonc\u00e9 des erreurs \u00e9voqu\u00e9es. Par exemple, C dit \"appliquer la moiti\u00e9 du taux marginal\" mais le chiffre 2 713,13 $ n'est pas la cons\u00e9quence directe et claire de cette phrase (ambigu\u00eft\u00e9 sur la base du calcul). D suppose un taux provincial implicite (la valeur donn\u00e9e correspond \u00e0 un taux provincial implicite d'environ 17,41 % appliqu\u00e9 \u00e0 12 500 $) sans l'indiquer. Ces impr\u00e9cisions diminuent l\u00e9g\u00e8rement la qualit\u00e9 num\u00e9rique.\n\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (1.0)\n- Sc\u00e9nario simple et r\u00e9aliste pour un candidat pr\u00e9parant un examen en finance/planification fiscale.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95)\n- Pas d'anti-mod\u00e8les majeurs : les options ont des longueurs et formats comparables; pas d'absolus trompeurs; la bonne r\u00e9ponse n'est pas manifestement plus longue.\n\n8) Qualit\u00e9 de l'explication (1.0)\n- L'explication est claire, p\u00e9dagogique et justifie pourquoi B est correcte. Elle donne aussi une br\u00e8ve raison pour laquelle chaque distracteur est incorrect \u2014 utile pour l'apprentissage.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0)\n- Formulation claire, fran\u00e7ais correct, unit\u00e9 et objectif explicites (imp\u00f4t suppl\u00e9mentaire approximatif). Aucune r\u00e9f\u00e9rence \u00e0 \u201cle texte\u201d ou au mat\u00e9riel source.\n\nConclusion\nLa question est globalement de bonne qualit\u00e9 et appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne. Les points \u00e0 am\u00e9liorer sont mineurs et li\u00e9s surtout \u00e0 la qualit\u00e9/ambig\u00fcit\u00e9 de certains distracteurs et \u00e0 la correspondance explicite entre descriptions d'erreurs et valeurs num\u00e9riques propos\u00e9es.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.85,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2197,
+            "completion_tokens": 2932,
+            "total_tokens": 5129
+          }
+        },
+        "timestamp": "2026-01-07T15:47:06.224422"
+      }
+    },
+    {
+      "question_id": "q_0013",
+      "question": "Un client d\u00e9tient des parts d\u2019un fonds commun achet\u00e9es pour 10 000 $. Le fonds lui verse 2 000 $ de remboursement de capital cette ann\u00e9e. Quelle est la cons\u00e9quence fiscale imm\u00e9diate et quel sera le nouveau prix de base rajust\u00e9 (ACB) des parts ?",
+      "options": {
+        "A": "Le remboursement n'est pas imposable; l'ACB n'est ajust\u00e9 qu'au moment de la vente, donc ACB reste 10 000 $ maintenant",
+        "B": "Dans un compte enregistr\u00e9 le remboursement n'est pas imposable et n'affecte pas l'ACB; ACB = 10 000 $",
+        "C": "Le remboursement est trait\u00e9 comme revenu imposable de 2 000 $, donc l'ACB reste 10 000 $",
+        "D": "Le remboursement de capital n\u2019est pas imposable cette ann\u00e9e; l\u2019ACB est r\u00e9duit de 2 000 $ \u00e0 8 000 $."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Remboursement de capital (ROC) et ajustement du prix de base rajust\u00e9",
+      "difficulty_notes": "Il faut distinguer un remboursement de capital (r\u00e9duction de l\u2019ACB) d\u2019une distribution de revenu imposable; la cons\u00e9quence fiscale appara\u00eet \u00e0 la disposition future.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confusion entre traitement en compte enregistr\u00e9 et hors registre, pensant que l'ACB n'est jamais modifi\u00e9 en compte enregistr\u00e9."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Confond distribution non imposable (ROC) avec distribution de revenu imposable; raisonnement arithm\u00e9tique coh\u00e9rent mais pr\u00e9misse erron\u00e9e."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement la r\u00e8gle en reportant l'ajustement \u00e0 la disposition, une erreur de timing courante chez les candidats."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:34:25.534382",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Le remboursement de capital (ROC) est un retour d\u2019une partie du capital investi, il n\u2019est pas imposable au moment du versement et r\u00e9duit le prix de base rajust\u00e9 des parts; ici l\u2019ACB diminue de 2 000 $ pour devenir 8 000 $. Ce traitement est pr\u00e9cis\u00e9ment le concept test\u00e9: le ROC diff\u00e8re l\u2019imposition en ajustant l\u2019ACB, ce qui affectera le gain (ou la perte) au moment de la disposition.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.175342",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (en fran\u00e7ais) :\n\n1) Alignement du contenu (0.95) :\n- La question teste un concept fiscal clairement li\u00e9 au programme : le remboursement de capital (ROC) et son effet sur le prix de base rajust\u00e9 (ACB). Le vocabulaire est appropri\u00e9, mais on note une petite incoh\u00e9rence terminologique en fran\u00e7ais : l'abr\u00e9viation ACB est anglaise (Adjusted Cost Base). En fran\u00e7ais canadien on rencontre plut\u00f4t \u00ab prix de base rajust\u00e9 (PBR) \u00bb ou \u00ab co\u00fbt de base rajust\u00e9 (CBR) \u00bb. Ceci est mineur mais utile \u00e0 corriger pour la pr\u00e9cision linguistique.\n\n2) Calibration de la difficult\u00e9 (0.80) :\n- Niveau examen raisonnable : la question exige l'application d'un concept fiscal et un simple calcul. Elle est peu exigeante mais pas triviale \u2014 convient \u00e0 un QCM de certification o\u00f9 l'on v\u00e9rifie la compr\u00e9hension du ROC.\n\n3) Ciblage des comp\u00e9tences cognitives (0.80) :\n- Teste l'application (savoir que le ROC n'est pas imposable imm\u00e9diatement et qu'il r\u00e9duit l'ACB) et un calcul basique (10 000 $ \u2212 2 000 $). N'exige pas de raisonnement multi-\u00e9tapes complexes, mais valide la comp\u00e9tence utile.\n\n4) Qualit\u00e9 des distracteurs (0.80) :\n- Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (confusion avec revenu imposable, confusion avec comptes enregistr\u00e9s, id\u00e9e que l'ACB n'est ajust\u00e9 qu'\u00e0 la vente). Toutefois, l'option B introduit un \u00e9l\u00e9ment de contexte (\u00ab dans un compte enregistr\u00e9 \u00bb) non pr\u00e9sent dans l'\u00e9nonc\u00e9, ce qui peut \u00eatre per\u00e7u comme une distraction qui joue sur l'absence d'information plut\u00f4t que sur une erreur conceptuelle pure.\n\n5) Pr\u00e9cision num\u00e9rique (1.00) :\n- Tous les chiffres n\u00e9cessaires sont fournis et le calcul est sans ambigu\u00eft\u00e9. Aucune hypoth\u00e8se cach\u00e9e ni probl\u00e8me d'arrondi.\n\n6) R\u00e9alisme et contexte professionnel (1.00) :\n- Sc\u00e9nario r\u00e9aliste et repr\u00e9sentatif d'une situation client simple en fiscalit\u00e9 des placements.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.90) :\n- Pas d'absolus probl\u00e9matiques ni r\u00e9p\u00e9titions \u00e9videntes. Plusieurs options donnent la m\u00eame ACB (10 000 $), ce qui est permis ici, mais l'option B introduisant un compte enregistr\u00e9 est une petite faiblesse. Les longueurs d'options sont comparables.\n\n8) Qualit\u00e9 de l'explication (0.90) :\n- L'explication fournie pour la bonne r\u00e9ponse est correcte et p\u00e9dagogique : elle explique pourquoi le ROC n'est pas imposable imm\u00e9diatement et rappelle que l'ACB est r\u00e9duit. Elle ne d\u00e9taille pas pourquoi chaque distracteur est faux (optionnel mais p\u00e9dagogique), mais r\u00e9pond \u00e0 l'exigence minimale.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.90) :\n- L'\u00e9nonc\u00e9 est clair et en fran\u00e7ais professionnel. Petit point : homog\u00e9n\u00e9iser l'abr\u00e9viation (pr\u00e9f\u00e9rer PBR/CBR) et \u00e9viter d'introduire des \u00e9l\u00e9ments de contexte (compte enregistr\u00e9) dans une option si l'\u00e9nonc\u00e9 ne pr\u00e9cise pas le type de compte.\n\nConclusion globale : La question est solide et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle m\u00e9rite d'\u00eatre approuv\u00e9e apr\u00e8s correction mineure de formulation/terminologie et \u00e9ventuellement un ajustement des distracteurs pour \u00e9viter l'introduction d'un nouveau contexte non fourni par l'\u00e9nonc\u00e9.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2187,
+            "completion_tokens": 3029,
+            "total_tokens": 5216
+          }
+        },
+        "timestamp": "2026-01-07T15:47:31.241128"
+      }
+    },
+    {
+      "question_id": "q_0014",
+      "question": "Sophie ach\u00e8te des actions pour 20 000 $, les vend 30 jours plus tard pour 15 000 $ puis rach\u00e8te des actions identiques 10 jours apr\u00e8s la vente et les conserve. Peut\u2011elle d\u00e9duire la perte en capital de 5 000 $ l\u2019ann\u00e9e de la vente, et si non, que devient la perte ?",
+      "options": {
+        "A": "Non; c\u2019est une perte apparente (superficielle) et la perte de 5 000 $ est refus\u00e9e et ajout\u00e9e au prix de base des actions rachet\u00e9es.",
+        "B": "Non; la perte est refus\u00e9e l'ann\u00e9e de la vente mais devient d\u00e9ductible l'ann\u00e9e suivante si les titres rachet\u00e9s sont d\u00e9tenus plus d'un an apr\u00e8s le rachat.",
+        "C": "Non; la perte est refus\u00e9e et port\u00e9e en perte en capital report\u00e9e, utilisable contre des gains futurs, sans \u00eatre ajout\u00e9e au prix de base des titres rachet\u00e9s.",
+        "D": "Oui; la perte est d\u00e9ductible car la r\u00e8gle s'applique seulement aux rachats effectu\u00e9s dans les 30 jours pr\u00e9c\u00e9dant la vente, pas aux rachats post\u00e9rieurs."
+      },
+      "correct_answer": "A",
+      "concept_tested": "R\u00e8gle de perte apparente (superficial loss) \u2014 p\u00e9riode de 30 jours",
+      "difficulty_notes": "Exige de conna\u00eetre la fen\u00eatre temporelle de 30 jours et l\u2019impact pratique \u2014 la perte n\u2019est pas perdue d\u00e9finitivement mais ajuste l\u2019ACB.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confond la fen\u00eatre temporelle de la r\u00e8gle en pensant qu'elle ne couvre que les rachats ant\u00e9rieurs \u00e0 la vente."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique l'id\u00e9e de report des pertes mais omet la r\u00e8gle essentielle qui exige l'ajustement de l'ACB des titres rachet\u00e9s."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la dur\u00e9e de d\u00e9tention requise pour d'autres traitements fiscaux avec la fa\u00e7on dont la perte refus\u00e9e est port\u00e9e en suppl\u00e9ment \u00e0 l'ACB."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:34:25.534382",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. La r\u00e8gle de la perte apparente s'applique lorsque des titres identiques sont rachet\u00e9s dans les 30 jours suivant une vente \u00e0 perte, donc la perte de 5 000 $ est refus\u00e9e pour l'ann\u00e9e de la vente. Cette perte refus\u00e9e n'est pas d\u00e9finitivement perdue : elle est ajout\u00e9e au prix de base (co\u00fbt rajust\u00e9) des actions rachet\u00e9es, reportant la d\u00e9duction jusqu'\u00e0 une disposition future non vis\u00e9e par la r\u00e8gle.\nPourquoi D est incorrecte: la r\u00e8gle couvre les rachats effectu\u00e9s dans les 30 jours apr\u00e8s la vente, donc un rachat 10 jours apr\u00e8s d\u00e9clenche la r\u00e8gle. \nPourquoi C est incorrecte: la perte n'est pas port\u00e9e s\u00e9par\u00e9ment comme perte en capital report\u00e9e l'ann\u00e9e de la vente, elle est ajout\u00e9e au prix de base des titres rachet\u00e9s. \nPourquoi B est incorrecte: il n'y a pas de condition de d\u00e9tention d'un an pour rendre la perte d\u00e9ductible apr\u00e8s refus initial; la perte devient plut\u00f4t une augmentation du prix de base des titres rachet\u00e9s.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.175342",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question porte sur la r\u00e8gle canadienne de la perte apparente (superficial loss) et est bien formul\u00e9e pour un examen de finance r\u00e9glementaire. Elle utilise la bonne terminologie (perte apparente, prix de base), le sc\u00e9nario est r\u00e9aliste et les nombres fournis suffisent. La difficult\u00e9 est appropri\u00e9e : le candidat doit appliquer la r\u00e8gle temporelle (30 jours) et le m\u00e9canisme de rajustement du prix de base, ce qui exige un raisonnement plus qu'une simple recherche de mot\u2011cl\u00e9. Les distracteurs sont cr\u00e9dibles et repr\u00e9sentent des erreurs courantes. L'explication fournie est globalement correcte et p\u00e9dagogique.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement au contenu (0.9) : Tr\u00e8s bon alignement avec le sujet fiscal pertinent. La question utilise une terminologie appropri\u00e9e. Elle aurait pu gagner un point en mentionnant explicitement la condition de d\u00e9tention \u00e0 la fin de la p\u00e9riode de 30 jours (voir remarque ci\u2011dessous). \n- Calibration de la difficult\u00e9 (0.9) : Niveau adapt\u00e9 \u00e0 un examen professionnel : application d'une r\u00e8gle et consid\u00e9ration de d\u00e9lai. Temps estim\u00e9 raisonnable (\u224860 s). \n- Comp\u00e9tences cognitives (0.85) : Teste l'application et l'analyse ; ne requiert pas de calcul complexe, mais emp\u00eache la simple d\u00e9duction par mot\u2011cl\u00e9. \n- Qualit\u00e9 des distracteurs (0.9) : Options plausibles et bas\u00e9es sur erreurs fr\u00e9quentes (confusion avec holding period d'un an, traitement comme perte report\u00e9e s\u00e9par\u00e9e, mauvaise direction de la fen\u00eatre de 30 jours). Aucune n'est manifestement absurde. \n- Pr\u00e9cision num\u00e9rique (1.0) : Toutes les informations num\u00e9riques n\u00e9cessaires sont pr\u00e9sentes ; aucun calcul ambigu. \n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario r\u00e9aliste et professionnel pour une question fiscale. \n- D\u00e9tection des anti\u2011mod\u00e8les (0.95) : Pas d'anti\u2011mod\u00e8les s\u00e9rieux : longueur des options uniforme, pas d'absolutisme probl\u00e9matique, pas de formulations du type \"selon le texte\". \n- Qualit\u00e9 de l'explication (0.95) : L'explication identifie correctement la bonne option et explique le m\u00e9canisme d'ajout de la perte au prix de base des titres rachet\u00e9s ; elle explique aussi bri\u00e8vement pourquoi les autres options sont incorrectes. Elle pourrait toutefois pr\u00e9ciser la condition de d\u00e9tention \u00e0 la fin de la p\u00e9riode de 30 jours (exigence de la r\u00e8gle). \n- Clart\u00e9 (1.0) : R\u00e9daction en fran\u00e7ais correct, question claire et concise.\n\nPoints d'attention mineurs :\n1) La formulation et l'explication ne mentionnent pas explicitement l'exigence additionnelle de la r\u00e8gle de perte apparente : outre le rachat dans les 30 jours avant ou apr\u00e8s la disposition, la perte est consid\u00e9r\u00e9e comme apparente seulement si le contribuable (ou une personne li\u00e9e) d\u00e9tient effectivement les titres \u00e0 la fin de la p\u00e9riode de 30 jours suivant le rachat. Dans le sc\u00e9nario, \u00ab les conserve \u00bb permet d'inf\u00e9rer cette condition, mais l'\u00e9nonc\u00e9 ou l'explication gagnerait \u00e0 la rendre explicite pour \u00e9viter toute ambigu\u00eft\u00e9 p\u00e9dagogique. \n2) L'explication pourrait bri\u00e8vement indiquer le terme l\u00e9gal (perte apparente / superficial loss) pour renforcer le point d'apprentissage, si le format de l'examen le permet.\n",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.95,
+          "clarity": 1.0,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2419,
+            "completion_tokens": 2389,
+            "total_tokens": 4808
+          }
+        },
+        "timestamp": "2026-01-07T15:47:25.972456"
+      }
+    },
+    {
+      "question_id": "q_0015",
+      "question": "Un employeur accorde \u00e0 un employ\u00e9 un pr\u00eat sans int\u00e9r\u00eat de 50 000 $; le taux prescrit applicable pour l\u2019ann\u00e9e est de 3 %. Quel montant doit \u00eatre inclus comme avantage imposable au titre des int\u00e9r\u00eats pour l\u2019ann\u00e9e si l\u2019employ\u00e9 paie z\u00e9ro int\u00e9r\u00eat ?",
+      "options": {
+        "A": "50 000 $ \u00d7 3 % = 1 500 $ d\u2019avantage imposable.",
+        "B": "50 000 $ \u00d7 3 % \u00d7 70 % = 1 050 $ d\u2019avantage imposable.",
+        "C": "50 000 $ \u00d7 3 % \u00d7 0,5 = 750 $ d\u2019avantage imposable.",
+        "D": "50 000 $ \u00d7 2 % = 1 000 $ d\u2019avantage imposable."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Avantage imposable des pr\u00eats \u00e0 faible taux ou sans int\u00e9r\u00eat \u2014 calcul par diff\u00e9rence avec le taux prescrit",
+      "difficulty_notes": "N\u00e9cessite l\u2019application du taux prescrit et la compr\u00e9hension que l\u2019avantage est la diff\u00e9rence d\u2019int\u00e9r\u00eat; certaines exceptions existent selon l\u2019utilisation du pr\u00eat.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Suppose que le pr\u00eat n\u2019a exist\u00e9 que six mois et calcule l\u2019int\u00e9r\u00eat pro rata."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique un taux prescrit erron\u00e9 (p. ex. taux d\u2019une autre p\u00e9riode ou source)."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond avantage imposable brut avec montant net apr\u00e8s imp\u00f4t ou retenue."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:34:25.534382",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. L'avantage imposable correspond \u00e0 l'int\u00e9r\u00eat imput\u00e9 au taux prescrit (3 %) sur le pr\u00eat; comme l'employ\u00e9 paie 0 % d'int\u00e9r\u00eat, l'avantage = 50 000 $ \u00d7 3 % = 1 500 $. C'est l'application directe du traitement fiscal des pr\u00eats \u00e0 faible taux ou sans int\u00e9r\u00eat, o\u00f9 la diff\u00e9rence entre le taux prescrit et le taux pay\u00e9 est incluse dans le revenu de l'employ\u00e9.\n\nPourquoi C est incorrecte: Elle divise l'avantage par deux sans justification \u2014 il n'existe pas de r\u00e9duction de 50 % dans ce calcul. Pourquoi C est incorrecte: Elle utilise un taux de 2 % au lieu du taux prescrit de 3 %. Pourquoi C est incorrecte: Elle applique un facteur de 70 % sans base \u2014 le montant imposable est le taux prescrit complet appliqu\u00e9 au capital.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.176342",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (en fran\u00e7ais) :\n\nPoints forts\n- Pertinence et alignement : La question porte clairement sur le traitement fiscal des pr\u00eats \u00e0 taux prescrit pour les pr\u00eats employeur\u2011employ\u00e9 \u2014 un contenu attendu dans un programme de finance/ fiscalit\u00e9 canadienne. La terminologie (pr\u00eat sans int\u00e9r\u00eat, taux prescrit, avantage imposable) est correcte et appropri\u00e9e en fran\u00e7ais.\n- Donn\u00e9es num\u00e9riques et calcul : Tous les nombres n\u00e9cessaires sont fournis (capital, taux, indication que l'employ\u00e9 paie z\u00e9ro int\u00e9r\u00eat pour l'ann\u00e9e). L'op\u00e9ration est simple et sans ambigu\u00eft\u00e9 (50 000 $ \u00d7 3 % = 1 500 $). Les unit\u00e9s et la temporalit\u00e9 (\u00ab pour l\u2019ann\u00e9e \u00bb) sont explicites.\n- R\u00e9alisme : Le sc\u00e9nario est r\u00e9aliste et professionnel (pr\u00eat employeur \u2192 avantage imposable). Convient au contexte d'examen r\u00e9glementaire.\n\nAspects \u00e0 am\u00e9liorer\n- Calibration de la difficult\u00e9 : La question exige surtout une application directe (calcul simple) plut\u00f4t qu'une r\u00e9flexion multi\u2011\u00e9tapes. Elle est adapt\u00e9e comme question de base ou de rappel, mais peut \u00eatre trop \u00e9l\u00e9mentaire si l'objectif est de tester une compr\u00e9hension approfondie des exceptions et nuances fiscales.\n- Qualit\u00e9 des distracteurs : Les distracteurs sont num\u00e9riquement plausibles (erreur de taux, facteur 70 %, division par 0,5), ce qui est souhaitable, mais certains paraissent un peu artificiels (p.ex. 70 % sans contexte) et n'identifient pas clairement des erreurs conceptuelles communes dans ce domaine (p. ex. confondre taux prescrit annuel vs taux effectif sur p\u00e9riode partielle; oublier que l'avantage est la diff\u00e9rence entre taux prescrit et taux pay\u00e9). Les distracteurs peuvent \u00eatre am\u00e9lior\u00e9s pour mieux refl\u00e9ter les erreurs r\u00e9elles des candidats.\n- Explication fournie : L'explication de la bonne r\u00e9ponse est correcte sur le fond (l'avantage = capital \u00d7 taux prescrit lorsque l'employ\u00e9 paie 0 %), mais contient des erreurs de forme : la section \u00ab Pourquoi C est incorrecte \u00bb est r\u00e9p\u00e9t\u00e9e plusieurs fois alors qu'elle devrait identifier B et D s\u00e9par\u00e9ment. Il faut corriger ces \u00e9tiquetages et, id\u00e9alement, expliquer bri\u00e8vement pourquoi chaque distracteur est incorrect (p.ex. B applique un facteur arbitraire de 70 %, C divise par deux sans base, D utilise un taux non indiqu\u00e9). Cela renforcerait la valeur p\u00e9dagogique.\n- Niveau cognitif : La question teste surtout l'application d'une formule \u00e9l\u00e9mentaire (niveau compr\u00e9hension/application). Pour un examen r\u00e9glementaire, il peut \u00eatre souhaitable d'alterner avec des variantes qui demandent de traiter des p\u00e9riodes partielles, des paiements d'int\u00e9r\u00eats partiels, ou la pr\u00e9sence d'un taux partiellement pay\u00e9 par l'employ\u00e9.\n\nAutres remarques techniques\n- Pas de r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou \u00ab mat\u00e9riel source \u00bb. Aucun des termes prohib\u00e9s (\"selon le texte\", etc.) n'appara\u00eet ; la question respecte cette contrainte.\n- Formulation en fran\u00e7ais : correcte et lisible. Seule l'explication pr\u00e9sente des fautes d'\u00e9tiquetage (\u00ab Pourquoi C est incorrecte \u00bb r\u00e9p\u00e9t\u00e9), \u00e0 corriger.\n\nConclusion\nLa question est globalement solide, pr\u00e9cise et adapt\u00e9e comme question de base sur le traitement fiscal des pr\u00eats sans int\u00e9r\u00eat. Avec de petites am\u00e9liorations (correction de l'explication et enrichissement des distracteurs), elle conviendra tr\u00e8s bien pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.75,
+          "clarity": 0.9,
+          "overall": 0.86,
+          "_token_usage": {
+            "prompt_tokens": 2240,
+            "completion_tokens": 2689,
+            "total_tokens": 4929
+          }
+        },
+        "timestamp": "2026-01-07T15:47:30.862924"
+      }
+    },
+    {
+      "question_id": "q_0016",
+      "question": "Un employ\u00e9, Claire, a utilis\u00e9 une voiture de fonction pour 10 000 kilom\u00e8tres \u00e0 des fins personnelles en 2023 et l\u2019employeur assume les frais de fonctionnement. Quel montant Claire doit\u2011elle inclure dans son revenu comme avantage imposable li\u00e9 aux frais de fonctionnement ?",
+      "options": {
+        "A": "3 630 $",
+        "B": "3 300 $",
+        "C": "1 650 $",
+        "D": "3 000 $"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Avantage imposable \u2014 paiement des frais d\u2019utilisation personnelle (taux uniforme par kilom\u00e8tre)",
+      "difficulty_notes": "Peut \u00eatre confondu avec la \u00ab charge pour droit d\u2019usage \u00bb (standby charge) ou avec une r\u00e9duction si l\u2019employ\u00e9 rembourse les frais; ici la question porte uniquement sur le b\u00e9n\u00e9fice li\u00e9 aux frais de fonctionnement au taux par km.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Applique un taux de 0,30 $/km (10 000\u00d70,30); plausible si on confond avec un taux ant\u00e9rieur ou une r\u00e8gle interne d'employeur."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Retient 50 % de l'avantage (10 000\u00d70,33\u00d750 %) en confondant l'inclusion des frais d'utilisation avec une r\u00e9partition partielle des co\u00fbts."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise un taux plus \u00e9lev\u00e9 (p.ex. 0,363 $/km) applicable dans un autre contexte ou pour d'autres cat\u00e9gories de v\u00e9hicule, mal appliqu\u00e9 ici."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:36:16.639407",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. L'avantage pour les frais de fonctionnement se calcule en appliquant le taux uniforme par kilom\u00e8tre pour l'utilisation personnelle; pour 2023 ce taux est de 0,33 $/km, donc 10 000 km \u00d7 0,33 $ = 3 300 $. C'est l'application directe du principe \u00abpaiement des frais d\u2019utilisation personnelle (taux par km)\u00bb. \nPourquoi D est incorrecte: elle refl\u00e8te un taux de 0,30 $/km plut\u00f4t que 0,33 $/km. \nPourquoi C est incorrecte: elle correspond \u00e0 0,165 $/km (la moiti\u00e9 du bon taux), donc sous\u2011estime l'avantage. \nPourquoi A est incorrecte: elle implique un taux plus \u00e9lev\u00e9 (\u22480,363 $/km) ou l'ajout d'un \u00e9l\u00e9ment non applicable, sur\u00e9valuant l'avantage.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.176342",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Analyse d\u00e9taill\u00e9e (en fran\u00e7ais) :\n\n1. Alignement contenu (0.95) : La question porte directement sur le calcul d'un avantage imposable li\u00e9 \u00e0 l'utilisation personnelle d'une voiture de fonction \u2014 sujet pertinent pour la r\u00e9glementation fiscale/financi\u00e8re canadienne. La terminologie est appropri\u00e9e et la formulation en fran\u00e7ais est correcte. Aucun \u00e9l\u00e9ment hors-sujet d\u00e9tect\u00e9.\n\n2. Calibration de la difficult\u00e9 (0.75) : La question exige une application simple d'un taux par kilom\u00e8tre et un calcul arithm\u00e9tique. C'est adapt\u00e9 \u00e0 une question d'examen \u00e0 choix multiple (dur\u00e9e \u2248 60\u201390 s) mais reste relativement basique. Elle convient comme question de connaissance appliqu\u00e9e plut\u00f4t que comme question d'analyse complexe.\n\n3. Ciblage des comp\u00e9tences cognitives (0.75) : Elle teste l'application et le calcul (comp\u00e9tences quantitatives). Le niveau d'analyse requis est faible (une seule \u00e9tape de multiplication). La question n'exige pas de raisonnement multi\u2011\u00e9tapes ni d'int\u00e9gration de r\u00e8gles complexes, mais elle emp\u00eache le simple rep\u00e9rage d'un mot\u2011cl\u00e9 si le candidat doit conna\u00eetre le taux applicable.\n\n4. Qualit\u00e9 des distracteurs (0.90) : Les r\u00e9ponses distractrices sont plausibles et correspondent \u00e0 erreurs fr\u00e9quemment commises (taux ant\u00e9rieur/arrondi/erreur par moiti\u00e9). Elles ne sont pas absurdes et favorisent une \u00e9limination logique. Leur longueur est coh\u00e9rente.\n\n5. Pr\u00e9cision num\u00e9rique (0.85) : Tous les chiffres n\u00e9cessaires pour effectuer le calcul sont fournis (nombre de kilom\u00e8tres). Le seul point d'ambigu\u00eft\u00e9 possible est que le taux par kilom\u00e8tre (0,33 $/km pour 2023) n'est pas inclus dans l'\u00e9nonc\u00e9 et supppose la connaissance du candidat de la recommandation/taux pour 2023 \u2014 ce qui est acceptable dans un examen fond\u00e9 sur la connaissance du programme, mais pourrait \u00eatre une source d'erreur si l'examen ne demande pas la m\u00e9morisation du taux.\n\n6. R\u00e9alisme du sc\u00e9nario (0.95) : Sc\u00e9nario professionnel et r\u00e9aliste : un employ\u00e9, voiture de fonction, km personnels, employeur paie les frais d'exploitation. Pas d'\u00e9l\u00e9ment irr\u00e9aliste ou impossible.\n\n7. D\u00e9tection des anti\u2011mod\u00e8les (0.95) : Aucune r\u00e9ponse ne se distingue par une formulation anormale ; pas d'absolus trompeurs. Les options sont homog\u00e8nes. Pas de pattern \u00e9vident (p.ex. position de la bonne r\u00e9ponse syst\u00e9matiquement la m\u00eame) \u00e0 partir d'un seul item.\n\n8. Qualit\u00e9 de l'explication (0.95) : L'explication fournie est claire, p\u00e9dagogique et calcule correctement l'avantage (10 000 \u00d7 0,33 $ = 3 300 $). Les distracteurs sont bri\u00e8vement expliqu\u00e9s, ce qui renforce l'apprentissage.\n\n9. Clart\u00e9 et lisibilit\u00e9 (0.90) : \u00c9nonc\u00e9 clair et r\u00e9daction professionnelle en fran\u00e7ais. Une am\u00e9lioration mineure pourrait \u00eatre de pr\u00e9ciser explicitement le taux par km dans l'\u00e9nonc\u00e9 pour enlever toute d\u00e9pendance \u00e0 la m\u00e9morisation d'un taux annuel.\n\nConclusion globale : la question est de bonne qualit\u00e9 et appropri\u00e9e pour un examen de finance/r\u00e9glementation canadienne. Elle est p\u00e9dagogique, r\u00e9aliste et bien construite. Les scores critiques d\u00e9passent les seuils requis et le score global est \u00e9lev\u00e9 (\u22480.88).",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 0.85,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.95,
+          "clarity": 0.9,
+          "overall": 0.88,
+          "_token_usage": {
+            "prompt_tokens": 2137,
+            "completion_tokens": 2512,
+            "total_tokens": 4649
+          }
+        },
+        "timestamp": "2026-01-07T15:47:42.467241"
+      }
+    },
+    {
+      "question_id": "q_0019",
+      "question": "Client ontarien \u00e0 tr\u00e8s haut revenu envisage deux placements : un bon d\u2019\u00e9pargne donnant un revenu d\u2019int\u00e9r\u00eat imposable et un portefeuille ax\u00e9 sur la croissance qui g\u00e9n\u00e8re principalement des gains en capital. En consid\u00e9rant les taux marginaux sup\u00e9rieurs combin\u00e9s indiqu\u00e9s (int\u00e9r\u00eats 53,53 %, gains en capital 26,76 %), quel type de revenu augmentera le plus les rentr\u00e9es nettes apr\u00e8s imp\u00f4t pour ce client?",
+      "options": {
+        "A": "Les dividendes marginaux procureraient plus de net apr\u00e8s imp\u00f4t que les gains en capital.",
+        "B": "Placer le bon d'\u00e9pargne dans un REER neutraliserait l'avantage fiscal des gains en capital.",
+        "C": "Les gains en capital produiront les rentr\u00e9es nettes apr\u00e8s imp\u00f4t les plus \u00e9lev\u00e9es.",
+        "D": "Les int\u00e9r\u00eats compos\u00e9s sur un bon d'\u00e9pargne surpasseraient les gains en capital nets."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Traitement fiscal comparatif des types de revenu de placement (int\u00e9r\u00eats vs gains en capital)",
+      "difficulty_notes": "N\u00e9cessite de conna\u00eetre la diff\u00e9rence entre taux effectif et taux marginal, et de ne pas confondre gains en capital et dividendes admissibles dont le traitement diff\u00e8re.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "On peut croire que le rendement d\u2019int\u00e9r\u00eat compos\u00e9 l'emporte sur l'effet fiscal, en n\u00e9gligeant l'inclusion partielle des gains en capital."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les dividendes b\u00e9n\u00e9ficient d'un cr\u00e9dit fiscal, ce qui peut conduire \u00e0 surestimer leur avantage par rapport aux gains en capital."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Appliquer la r\u00e8gle des comptes enregistr\u00e9s peut sembler compenser la diff\u00e9rence fiscale, sans tenir compte du fait que l'imposition diff\u00e8re au retrait."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:38:41.600098",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Les gains en capital augmenteront le plus les rentr\u00e9es nettes apr\u00e8s imp\u00f4t parce que seulement 50 % des gains en capital sont imposables, ce qui donne un taux effectif d\u2019environ 26,76 %, bien inf\u00e9rieur au taux marginal de 53,53 % applicable aux int\u00e9r\u00eats. Donc, pour un client ontarien \u00e0 tr\u00e8s haut revenu, un portefeuille ax\u00e9 sur la croissance g\u00e9n\u00e9rant principalement des gains en capital conservera une plus grande part du rendement brut apr\u00e8s imp\u00f4t. Pourquoi D est incorrecte: Les int\u00e9r\u00eats sont enti\u00e8rement imposables au taux marginal sup\u00e9rieur, donc leur rendement net est plus faible malgr\u00e9 la capitalisation. Pourquoi A est incorrecte: Les dividendes b\u00e9n\u00e9ficient d\u2019un cr\u00e9dit d\u2019imp\u00f4t, mais pour un tr\u00e8s haut revenu ils restent g\u00e9n\u00e9ralement moins avantageux en net que les gains en capital. Pourquoi B est incorrecte: Placer le bon dans un REER reporte l\u2019imp\u00f4t sur les int\u00e9r\u00eats mais ne supprime pas l\u2019avantage fiscal structurel des gains en capital hors REER.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.178342",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne. Elle teste correctement la compr\u00e9hension de l'incidence fiscale diff\u00e9rentielle des cat\u00e9gories de revenu (int\u00e9r\u00eats vs gains en capital) pour un client ontarien \u00e0 tr\u00e8s haut revenu. Les taux num\u00e9riques fournis (53,53 % pour les int\u00e9r\u00eats et 26,76 % pour les gains en capital) sont coh\u00e9rents et suffisants pour permettre une comparaison directe. La bonne r\u00e9ponse (C) et l'explication fournie sont justes et p\u00e9dagogiques.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement du contenu (0.90) : Le th\u00e8me (traitement fiscal des types de revenus) est directement pertinent au programme de finance personnelle et fiscalit\u00e9 pour conseillers. La formulation pourrait pr\u00e9ciser l\u00e9g\u00e8rement le type de dividendes si l'on veut couvrir des variations (dividendes admissibles vs non admissibles), mais le sujet est bien cibl\u00e9.\n- Calibration de la difficult\u00e9 (0.80) : Niveau appropri\u00e9 pour un QCM d'examen : il exige de comprendre l'inclusion des gains en capital (50 %) et d'appliquer un raisonnement comparatif. Ce n'est pas triviaux mais reste r\u00e9alisable en 60\u201390 secondes.\n- Comp\u00e9tences cognitives (0.85) : La question demande application et \u00e9valuation (comparer taux effectifs apr\u00e8s imp\u00f4t), et non une simple reconnaissance de mot-cl\u00e9.\n- Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont plausibles et reposent sur erreurs courantes (penser que les dividendes sont toujours sup\u00e9rieurs, croire que la capitalisation compense l'imp\u00f4t sur les int\u00e9r\u00eats, confondre report d'imp\u00f4t avec annulation). Toutefois, la formulation de certains distracteurs est un peu impr\u00e9cise (voir remarques ci\u2011dessous).\n- Pr\u00e9cision num\u00e9rique (1.00) : Les taux n\u00e9cessaires sont fournis et sans ambigu\u00eft\u00e9. Aucune hypoth\u00e8se cach\u00e9e requise pour trancher la question telle qu'\u00e9nonc\u00e9e.\n- R\u00e9alisme du sc\u00e9nario (1.00) : Profil professionnellement cr\u00e9dible (client ontarien \u00e0 tr\u00e8s haut revenu). Sc\u00e9nario conforme \u00e0 la r\u00e9alit\u00e9 de la planification fiscale.\n- D\u00e9tection des anti-mod\u00e8les (0.90) : Pas de doublons \u00e9vidents ni d'usage abusif d'absolus. Une l\u00e9g\u00e8re diff\u00e9rence de longueur des options existe (B plus longue) mais elle est justifi\u00e9e par le contenu.\n- Qualit\u00e9 de l'explication (0.90) : L'explication indique clairement pourquoi C est correcte (inclusion \u00e0 50 % des gains en capital) et pourquoi D, A, B sont incorrects de fa\u00e7on concise et utile pour l'apprentissage. Elle pourrait n\u00e9anmoins expliciter bri\u00e8vement la nature des dividendes (cr\u00e9dit d'imp\u00f4t des dividendes admissibles) pour davantage de pr\u00e9cision.\n- Clart\u00e9 (0.80) : Compr\u00e9hensible et professionnel, mais quelques points de forme \u00e0 am\u00e9liorer : l'\u00e9nonc\u00e9 devrait commencer par \"Un client ontarien ...\" plut\u00f4t que \"Client ontarien ...\" ; l'expression \"dividendes marginaux\" est maladroite et pourrait pr\u00eater \u00e0 confusion. Le texte contient des s\u00e9quences d'\u00e9chappement d'UTF-8 (p. ex. \\u00e9) dans l'exemple fourni ici \u2014 cela est vraisemblablement un artefact de la transmission JSON et doit \u00eatre corrig\u00e9 dans la version d'examen.\n\nEn conclusion : la question est approuvable pour un examen. Elle est pertinente, num\u00e9riquement correcte et p\u00e9dagogique. Quelques am\u00e9liorations mineures de formulation rendraient la question plus nette et professionnelle.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.8,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2311,
+            "completion_tokens": 2461,
+            "total_tokens": 4772
+          }
+        },
+        "timestamp": "2026-01-07T15:48:13.936175"
+      }
+    },
+    {
+      "question_id": "q_0020",
+      "question": "Expliquez bri\u00e8vement la distinction fiscale entre une d\u00e9duction et un cr\u00e9dit d\u2019imp\u00f4t pour un client qui confond les deux.",
+      "options": {
+        "A": "Une deduction reduit le revenu imposable et donc l'impot selon le taux marginal du contribuable; un credit d'impot est decrit comme un montant soustrait directement de l'impot et, pour certains credits remboursables, peut donner lieu a un versement.",
+        "B": "Une deduction baisse le revenu imposable et diminue l'impot selon le taux marginal; on peut approximer la valeur d'un credit en la convertissant en deduction equivalente (credit divise par le taux marginal), mais cette hypothese echoue si le credit suit un taux fixe ou est non remboursable.",
+        "C": "Une deduction reduit le revenu imposable et un credit retire directement l'impot; cependant la conversion de la valeur fiscale a besoin de preciser si le credit est federal ou provincial: certains candidats calculent la valeur en utilisant uniquement le taux federal, ignorant la difference des taux marginaux provinciaux.",
+        "D": "Une d\u00e9duction r\u00e9duit le revenu imposable (r\u00e9duction de l\u2019imp\u00f4t proportionnelle au taux marginal du contribuable), alors qu\u2019un cr\u00e9dit r\u00e9duit directement l\u2019imp\u00f4t \u00e0 payer (valeur \u00e9gale au montant du cr\u00e9dit multipli\u00e9 par le taux applicable au cr\u00e9dit, par ex. le cr\u00e9dit f\u00e9d\u00e9ral de base multipli\u00e9 par 15 %)."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Diff\u00e9rence entre d\u00e9duction fiscale et cr\u00e9dit d\u2019imp\u00f4t (effet sur l\u2019imp\u00f4t d\u00fb)",
+      "difficulty_notes": "Pi\u00e8ge fr\u00e9quent : confondre l\u2019effet d\u2019une r\u00e9duction du revenu imposable (d\u00e9pend du taux marginal) et d\u2019une r\u00e9duction directe de l\u2019imp\u00f4t (valeur ind\u00e9pendante du taux marginal du contribuable pour certains cr\u00e9dits).",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confusion entre cr\u00e9dits remboursables et non remboursables\u2009: un candidat reconna\u00eet le m\u00e9canisme des cr\u00e9dits remboursables et extrapole cette caract\u00e9ristique \u00e0 tous les cr\u00e9dits."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Approche de conversion courante pour comparer effets fiscaux\u2009: un candidat peut utiliser cette approximation pratique sans verifier le mecanisme specifique du credit."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les differences de juridiction (federal vs provincial) affectent l'impact fiscal; un candidat peut confondre les taux applicables et appliquer un taux inapproprie."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:38:41.600098",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Une d\u00e9duction r\u00e9duit d\u2019abord le revenu imposable, donc l\u2019\u00e9conomie d\u2019imp\u00f4t d\u00e9pend du taux marginal du contribuable; un cr\u00e9dit d\u2019imp\u00f4t vient en diminution directe de l\u2019imp\u00f4t \u00e0 payer et sa valeur n\u2019est pas proportionnelle au taux marginal. Certains cr\u00e9dits sont remboursables et peuvent donner lieu \u00e0 un versement si l\u2019imp\u00f4t tombe \u00e0 z\u00e9ro, tandis que les cr\u00e9dits non remboursables se contentent de r\u00e9duire l\u2019imp\u00f4t d\u00fb.\n\nPourquoi A est incorrecte: Elle est proche de la v\u00e9rit\u00e9 mais redondante et moins pr\u00e9cise que A sur la mani\u00e8re dont la valeur du cr\u00e9dit s\u2019applique en pratique.\nPourquoi B est incorrecte: Sugg\u00e9rer de convertir syst\u00e9matiquement un cr\u00e9dit en \u00abd\u00e9duction \u00e9quivalente\u00bb (credit \u00f7 taux marginal) est trompeur car un cr\u00e9dit r\u00e9duit l\u2019imp\u00f4t directement et son effet d\u00e9pend du type de cr\u00e9dit et non seulement du taux marginal.\nPourquoi C est incorrecte: Insister uniquement sur la distinction f\u00e9d\u00e9rale/provinciale pour convertir la valeur est inexacte \u2014 l\u2019essentiel est que la d\u00e9duction affecte le revenu et le cr\u00e9dit affecte l\u2019imp\u00f4t, et la conversion n\u00e9cessite de conna\u00eetre la nature du cr\u00e9dit et le taux marginal global, pas seulement le taux f\u00e9d\u00e9ral.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.179342",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral\nLa question porte sur une notion fondamentale et pertinente pour la pratique professionnelle (distinction entre d\u00e9duction et cr\u00e9dit d\u2019imp\u00f4t). Le bon choix (D) est conceptuellement correct et l\u2019ensemble des distracteurs refl\u00e8te des erreurs plausibles commises par des candidats. Globalement, la question est appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne.\nPoints forts\n- Sujet pertinent et conforme au contenu attendu (d\u00e9duction vs cr\u00e9dit, remboursable/non remboursable).\n- Distracteurs bas\u00e9s sur erreurs r\u00e9elles (conversion approximative d\u2019un cr\u00e9dit en \u00ab d\u00e9duction \u00e9quivalente \u00bb, confusion f\u00e9d\u00e9ral/provincial, impr\u00e9cision sur l\u2019application pratique).\n- Aucun \u00e9l\u00e9ment \u00e9voquant \u00ab selon le texte \u00bb ou une r\u00e9f\u00e9rence interdite.\nPoints \u00e0 am\u00e9liorer (d\u00e9tect\u00e9s)\n1) Clart\u00e9 et langue : plusieurs options et l\u2019explication contiennent des fautes d\u2019accentuation et des formulations maladroites qui nuisent \u00e0 la qualit\u00e9 professionnelle (ex. \u00ab deduction \u00bb au lieu de \u00ab d\u00e9duction \u00bb, \u00ab impot \u00bb sans accent). Cela r\u00e9duit la lisibilit\u00e9 et peut p\u00e9naliser inutilement des candidats francophones.\n2) Explication fournie : elle contient une erreur interne (\u00ab moins pr\u00e9cise que A \u00bb au lieu de \u00ab moins pr\u00e9cise que D \u00bb) et plusieurs formulations confuses. L\u2019explication devrait \u00eatre corrig\u00e9e et l\u00e9g\u00e8rement \u00e9toff\u00e9e pour pr\u00e9ciser la logique (effet d\u00e9pend du taux marginal pour une d\u00e9duction; valeur mon\u00e9taire directe et, si non remboursable, plafonn\u00e9e \u00e0 l\u2019imp\u00f4t d\u00fb pour un cr\u00e9dit).\n3) Anti-mod\u00e8le mineur : la r\u00e9ponse D est l\u00e9g\u00e8rement plus longue et plus d\u00e9taill\u00e9e que les autres, mais ceci est acceptable puisqu\u2019elle est plus pr\u00e9cise. Veiller toutefois \u00e0 homog\u00e9n\u00e9iser la longueur et le style.\n4) Difficult\u00e9 : la question est surtout conceptuelle (niveau compr\u00e9hension/application basique). Pour la rendre plus exigeante (si souhait\u00e9), on pourrait ajouter un bref exemple chiffr\u00e9 demandant au candidat de comparer l\u2019impact d\u2019une d\u00e9duction versus d\u2019un cr\u00e9dit selon un taux marginal donn\u00e9.\n5) R\u00e9ponses B et C contiennent des impr\u00e9cisions qui m\u00e9ritent d\u2019\u00eatre clarifi\u00e9es (B : la conversion cr\u00e9dit \u00f7 taux marginal est une approximation utile dans certains contextes mais trompeuse si le cr\u00e9dit est non remboursable ou li\u00e9 \u00e0 un taux fixe; C : la conversion ne \u00ab d\u00e9pend que \u00bb du f\u00e9d\u00e9ral/provincial \u2014 formulation \u00e0 corriger).\nConclusion\nLa question est approuvable en l\u2019\u00e9tat pour un usage examen apr\u00e8s correction linguistique et rectification de l\u2019explication. Les scores sont suffisants pour approbation mais je recommande d\u2019appliquer les corrections propos\u00e9es ci\u2011dessous afin d\u2019am\u00e9liorer la qualit\u00e9 p\u00e9dagogique et la rigueur linguistique.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.75,
+          "clarity": 0.65,
+          "overall": 0.82,
+          "_token_usage": {
+            "prompt_tokens": 2488,
+            "completion_tokens": 2862,
+            "total_tokens": 5350
+          }
+        },
+        "timestamp": "2026-01-07T15:48:15.799699"
+      }
+    },
+    {
+      "question_id": "q_0021",
+      "question": "Lionel poss\u00e8de la quasi\u2011totalit\u00e9 de son patrimoine en immeubles r\u00e9sidentiels fortement hypoth\u00e9qu\u00e9s et envisage d\u2019emprunter \u00e0 taux variable pour acheter une nouvelle maison. Quelle mesure unique et prioritaire devrait prendre le conseiller pour r\u00e9duire imm\u00e9diatement le risque global du foyer?",
+      "options": {
+        "A": "R\u00e9duire l\u2019exposition au march\u00e9 immobilier et le levier (par ex. vendre des actifs immobiliers non essentiels et utiliser le produit pour rembourser des dettes \u00e0 taux variable).",
+        "B": "Souscrire une assurance hypoth\u00e9caire et assurance invalidit\u00e9 pour prot\u00e9ger les paiements mensuels, en consid\u00e9rant que cela limite le risque global sans r\u00e9duire la concentration immobili\u00e8re ni le levier.",
+        "C": "Convertir les emprunts \u00e0 taux variable en taux fixe ou utiliser un swap de taux pour stabiliser les co\u00fbts d\u2019int\u00e9r\u00eat, sans all\u00e9ger la concentration immobili\u00e8re ni diminuer le levier global.",
+        "D": "Emprunter \u00e0 taux variable pour investir le produit dans des placements financiers diversifi\u00e9s afin de r\u00e9duire la concentration immobili\u00e8re, sans r\u00e9duire le niveau d\u2019endettement et le risque de levier."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Gestion du risque par diversification et r\u00e9duction du levier \u2014 corr\u00e9lation actif\u2011passif",
+      "difficulty_notes": "Demande de prioriser entre plusieurs mesures possibles (diversification, couverture des taux, assurance, constitution de liquidit\u00e9s) ; n\u00e9cessite compr\u00e9hension de l\u2019interaction entre corr\u00e9lation d\u2019actifs et structure de dette.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La couverture du risque de taux est une mesure concr\u00e8te et familiaris\u00e9e; un candidat peut la voir comme une solution imm\u00e9diate, mais elle n\u2019att\u00e9nue pas la concentration d\u2019actifs ni le levier."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Diversifier le portefeuille est une r\u00e9ponse logique \u00e0 une concentration; un candidat peut proposer d\u2019emprunter pour diversifier, oubliant que cela augmente le levier et le risque global."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La protection des flux de tr\u00e9sorerie est une pratique courante; un candidat peut penser qu\u2019assurance et protection des revenus suffisent, alors qu\u2019elles n\u2019att\u00e9nuent pas la concentration d\u2019actifs ni l\u2019effet de levier."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:38:41.600098",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Vendre des immeubles non essentiels et employer le produit pour rembourser des dettes \u00e0 taux variable r\u00e9duit imm\u00e9diatement la concentration immobili\u00e8re et le levier, diminuant la vuln\u00e9rabilit\u00e9 du foyer aux baisses de prix immobiliers et aux hausses de taux; c\u2019est une action directe sur l\u2019exposition actif\u2011passif. Cette mesure applique le principe de diversification et de r\u00e9duction du levier, qui r\u00e9duit le risque global plus efficacement que de simplement modifier les modalit\u00e9s de financement ou d\u2019ajouter des protections. Pourquoi C est incorrecte: Convertir le taux stabilise le co\u00fbt d\u2019int\u00e9r\u00eat mais ne r\u00e9duit pas la concentration ni le levier. Pourquoi D est incorrecte: Emprunter pour investir diversifie les actifs mais augmente l\u2019endettement et maintient le risque de levier. Pourquoi B est incorrecte: Les assurances prot\u00e8gent les flux de paiement mais n\u2019all\u00e8gent pas la concentration d\u2019actifs ni le niveau d\u2019endettement.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.180342",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement contenu (0.90) : La question est pertinente pour la formation en planification financi\u00e8re et gestion du risque (concentration d'actif, levier, risque de taux). La terminologie utilis\u00e9e est appropri\u00e9e et en fran\u00e7ais correct. Elle s'inscrit clairement dans le champ attendu d'un examen sur la gestion du patrimoine. \n\n2) Calibration de la difficult\u00e9 (0.85) : La question demande un jugement professionnel (quel geste prioritaire r\u00e9duire imm\u00e9diatement le risque global), non une simple d\u00e9finition ou rappel. Le niveau est adapt\u00e9 \u00e0 un examen professionnel \u2014 accessible en 60\u201390 secondes pour un candidat entra\u00een\u00e9, mais n\u00e9cessitant une synth\u00e8se et une hi\u00e9rarchisation des risques.\n\n3) Comp\u00e9tences cognitives (0.90) : Elle teste l'\u00e9valuation et l'application de principes (diversification, r\u00e9duction du levier) et force l'exclusion raisonn\u00e9e des autres options. La r\u00e9ponse ne peut pas \u00eatre devin\u00e9e sans raisonnement.\n\n4) Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont plausibles et repr\u00e9sentent r\u00e9ponses courantes qu'un candidat pourrait choisir par erreur (assurance, fixation du taux, effet de levier pour diversification). Ils sont grammaticalement coh\u00e9rents, de longueur comparable, et chacun illustre une erreur de raisonnement diff\u00e9rente \u2014 donc des distracteurs de haute qualit\u00e9.\n\n5) Pr\u00e9cision num\u00e9rique (1.00) : Aucun calcul n'est requis et aucune valeur num\u00e9rique manquante n'est n\u00e9cessaire pour r\u00e9pondre. Le crit\u00e8re est donc pleinement satisfait dans le contexte de cette question conceptuelle.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Profil client simple mais r\u00e9aliste (concentration immobili\u00e8re, biens fortement hypoth\u00e9qu\u00e9s) ; la situation refl\u00e8te des cas clients courants. L'\u00e9nonc\u00e9 inclut l'information essentielle sans surcharger.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Aucune formulation trompeuse, mots absolus ou duplications \u00e9videntes. Les options sont distinctes par strat\u00e9gie (r\u00e9duction d'actif, assurance, fixation du co\u00fbt d'emprunt, emprunter pour diversifier) \u2014 bonne variation. Aucun motif \u00e9vident de pattern nuisible.\n\n8) Qualit\u00e9 de l'explication (0.95) : L'explication fournie est claire, p\u00e9dagogique et pr\u00e9cise pourquoi A r\u00e9duit imm\u00e9diatement le risque (r\u00e9duit concentration et levier) et pourquoi les autres options sont insuffisantes pour l'objectif sp\u00e9cifique. Elle ne se contente pas d'un appel \u00e0 l'autorit\u00e9.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : Formulation professionnelle et compr\u00e9hensible. Le terme \u00ab mesure unique et prioritaire \u00bb est clair dans le contexte d'une question \u00e0 choix unique.\n\nRemarque g\u00e9n\u00e9rale : la question est bien con\u00e7ue pour un examen de finance r\u00e9glementaire canadienne. Le seul point mineur est l'usage de l'expression \u00ab mesure unique et prioritaire \u00bb \u2014 dans la pratique un conseiller pourrait combiner plusieurs mesures ; cependant pour un item MCQ visant \u00e0 tester la priorisation, cette formulation est acceptable.\n",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2376,
+            "completion_tokens": 1825,
+            "total_tokens": 4201
+          }
+        },
+        "timestamp": "2026-01-07T15:48:07.564877"
+      }
+    },
+    {
+      "question_id": "q_0025",
+      "question": "Un client propri\u00e9taire d'entreprise envisage d'acheter des fonds distincts co\u00fbteux pour \u00ab assurer \u00bb son portefeuille. Quelle mesure prioritaire recommander avant d'acheter cette assurance de portefeuille ?",
+      "options": {
+        "A": "Souscrire une assurance vie pour compenser les pertes du portefeuille.",
+        "B": "Diversifier correctement le portefeuille (mesure de pr\u00e9vention du risque).",
+        "C": "R\u00e9duire l'exposition en liquidant les actifs risqu\u00e9s pour prot\u00e9ger le capital.",
+        "D": "Garantir un rendement minimum par contrat de fonds distincts sans modifier l'actif."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Pr\u00e9vention du risque (\u00c9tape 3) \u2014 ma\u00eetrise du risque avant recours \u00e0 l'assurance.",
+      "difficulty_notes": "Il faut distinguer solutions co\u00fbteuses d'assurance de portefeuille et mesures de pr\u00e9vention simples; certains clients peuvent pr\u00e9f\u00e9rer une couverture assurantielle malgr\u00e9 son co\u00fbt apparent.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise le concept r\u00e9el d'assurance pour couvrir des pertes, mais confond assurance vie avec protection de portefeuille."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Propose une garantie de rendement l\u00e9gitime, mais ignore les co\u00fbts, conditions et l'importance de r\u00e9duire d'abord le risque via diversification."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Pr\u00e9sente la r\u00e9duction du risque par vente comme solution, plausible mais confond d\u00e9coupage temporaire du risque et diversification durable."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:42:18.303465",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Diversifier correctement le portefeuille r\u00e9duit le risque sp\u00e9cifique \u00e0 l'entreprise et traite la cause du risque plut\u00f4t que de le transf\u00e9rer \u00e0 un produit co\u00fbteux; c'est la mesure pr\u00e9ventive prioritaire. La pr\u00e9vention par allocation et diversification (\u00c9tape 3) doit pr\u00e9c\u00e9der l'achat de garanties on\u00e9reuses, qui peuvent \u00eatre redondantes ou inefficaces sans un portefeuille bien construit.\nPourquoi A est incorrecte: L'assurance vie verse un capital au d\u00e9c\u00e8s et ne compense pas la volatilit\u00e9 ni les pertes de march\u00e9 pour le propri\u00e9taire vivant. \nPourquoi D est incorrecte: Garantir un rendement via des fonds distincts sans modifier l'allocation revient \u00e0 assurer un portefeuille mal positionn\u00e9 \u00e0 un co\u00fbt \u00e9lev\u00e9 sans r\u00e9duire le risque sous-jacent. \nPourquoi C est incorrecte: Liquider des actifs risqu\u00e9s r\u00e9alise des pertes et peut compromettre les objectifs de croissance \u00e0 long terme, donc ce n'est pas la premi\u00e8re mesure syst\u00e9matique.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.182342",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nPoints forts\n- Pertinence : La question porte sur un probl\u00e8me courant et professionnellement pertinent (propri\u00e9taire d'entreprise qui consid\u00e8re des fonds distincts pour \"assurer\" un portefeuille). Le vocabulaire (\u00ab fonds distincts \u00bb, \u00ab diversifier \u00bb) est adapt\u00e9 au contexte canadien.\n- Niveau cognitif : La question demande un jugement professionnel (prioriser une mesure pr\u00e9ventive plut\u00f4t qu'un achat de garantie co\u00fbteuse), ce qui teste l'application et l'\u00e9valuation plut\u00f4t que la simple m\u00e9morisation.\n- Distracteurs : Les trois distracteurs sont plausibles et refl\u00e8tent des erreurs ou des raisonnements que des candidats pourraient commettre (confondre assurance vie et protection du portefeuille, vendre des actifs risqu\u00e9s de fa\u00e7on impulsive, croire qu'une garantie compense une allocation inappropri\u00e9e). Ils ne sont pas absurdes et sont grammaticalement coh\u00e9rents.\n- R\u00e9alisme : Sc\u00e9nario r\u00e9aliste et succinct, compatible avec la dur\u00e9e attendue pour une QCM (60\u201390 s).\n- Explication fournie : Explique clairement pourquoi B est correcte et donne bonnes raisons pour rejeter les autres options.\n\nAspects \u00e0 am\u00e9liorer (mineurs)\n- Formulation : La question pourrait \u00eatre l\u00e9g\u00e8rement reformul\u00e9e pour am\u00e9liorer la fluidit\u00e9 fran\u00e7aise et l'exigence de formulation interrogative (\u00ab Quelle mesure prioritaire recommanderiez-vous avant d'acheter cette assurance de portefeuille ? \u00bb ou \u00ab Quelle mesure prioritaire recommanderiez-vous avant d'acheter des fonds distincts co\u00fbteux pour \"assurer\" son portefeuille ? \u00bb).\n- Cadre du client : Fournir une ou deux br\u00e8ves pr\u00e9cisions (horizon de placement, tol\u00e9rance au risque, besoins de liquidit\u00e9) permettrait d'augmenter la profondeur analytique requise et d'\u00e9viter qu'un candidat ne choisisse une r\u00e9ponse sans nuance. Dans l'\u00e9tat actuel, la question est correcte mais relativement g\u00e9n\u00e9rale.\n- Explication p\u00e9dagogique : L'explication est bonne ; elle pourrait \u00eatre encore plus utile en mentionnant bri\u00e8vement pourquoi la diversification est efficace (r\u00e9duction du risque sp\u00e9cifique par corr\u00e9lations, r\u00e9\u00e9quilibrage, allocation d'actifs) et pourquoi les fonds distincts peuvent \u00eatre co\u00fbteux (frais de garantie, frais de gestion, potentielle inefficacit\u00e9 si allocation sous-jacente mal construite).\n- Encodage : Dans la version fournie, certaines options contiennent des s\u00e9quences d'\u00e9chappement Unicode (par ex. \"\\u00e9\"). S'assurer que l'encodage final affiche correctement les caract\u00e8res accentu\u00e9s.\n\nGlobal : La question est de bonne qualit\u00e9 et pr\u00eate \u00e0 \u00eatre utilis\u00e9e en examen avec quelques am\u00e9liorations cosm\u00e9tiques ou un peu plus de contexte si l'on veut augmenter la complexit\u00e9 et l'\u00e9valuation des comp\u00e9tences analytiques.\n",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2184,
+            "completion_tokens": 2383,
+            "total_tokens": 4567
+          }
+        },
+        "timestamp": "2026-01-07T15:48:48.848762"
+      }
+    },
+    {
+      "question_id": "q_0027",
+      "question": "Un dirigeant divorc\u00e9 et remari\u00e9, propri\u00e9taire d'une entreprise et de plusieurs immeubles, souhaite s'assurer que ses enfants issus d'un pr\u00e9c\u00e9dent mariage et sa conjointe actuelle re\u00e7oivent les legs appropri\u00e9s. Quelle d\u00e9marche patrimoniale est prioritaire ?",
+      "options": {
+        "A": "Constituer un trust familial qui d\u00e9signe les enfants b\u00e9n\u00e9ficiaires de l'entreprise tout en pr\u00e9voyant un droit d'usage temporaire pour la conjointe.",
+        "B": "R\u00e9diger une donation entre \u00e9poux pour garantir la part de la conjointe et organiser le transfert des immeubles au d\u00e9c\u00e8s.",
+        "C": "R\u00e9diger un mandat en cas d'inaptitude et un testament olographe pour r\u00e9partir les biens, en s'appuyant sur des directives personnelles imm\u00e9diates.",
+        "D": "Mettre en place un plan de transfert de patrimoine (planification successorale) pr\u00e9cisant le partage des legs et des pensions alimentaires."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Planification successorale pour familles recompos\u00e9es et propri\u00e9taires d'entreprise.",
+      "difficulty_notes": "Complexit\u00e9 due aux interactions entre testaments, b\u00e9n\u00e9ficiaires, structure d'entreprise et obligations alimentaires; exige coordination juridique et fiscale.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La donation entre \u00e9poux est une mesure connue pour prot\u00e9ger le conjoint; para\u00eet r\u00e9soudre le partage sans aborder la succession recompos\u00e9e."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le trust est souvent utilis\u00e9 pour l'entreprise familiale; semble concilier int\u00e9r\u00eats des enfants et de la conjointe mais peut n\u00e9gliger les pensions ou droits l\u00e9gaux."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Mandat et testament sont des actes juridiques utiles; un candidat peut estimer qu'ils remplacent une planification successorale compl\u00e8te pour familles recompos\u00e9es."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:42:18.303465",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Une planification successorale globale est prioritaire car elle permet de coordonner testament, conventions matrimoniales, m\u00e9canismes fiscaux et modalit\u00e9s de transmission d'entreprise pour concilier les droits des enfants issus d'un pr\u00e9c\u00e9dent mariage et de la conjointe actuelle. Elle identifie les objectifs, r\u00e9duit les risques de litige et met en place les instruments appropri\u00e9s (donation entre \u00e9poux, trust, clauses de gouvernance, etc.) adapt\u00e9s au contexte fiscal et op\u00e9rationnel de l'entreprise. Pourquoi B est incorrecte: La donation entre \u00e9poux peut prot\u00e9ger la conjointe mais n'offre pas \u00e0 elle seule une strat\u00e9gie compl\u00e8te ni les solutions fiscales et de gouvernance n\u00e9cessaires pour une entreprise et des h\u00e9ritiers multiples. Pourquoi A est incorrecte: Un trust familial peut \u00eatre utile mais n'est pas automatiquement prioritaire sans une planification successorale coordonn\u00e9e qui r\u00e8gle aussi les aspects l\u00e9gaux et fiscaux. Pourquoi C est incorrecte: Un mandat en cas d'inaptitude et un testament olographe sont des outils partiels et insuffisants pour organiser la transmission d'une entreprise et r\u00e9gler les conflits potentiels dans une famille recompos\u00e9e.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.183342",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nPoints forts\n- Sujet pertinent et bien cibl\u00e9 pour la pr\u00e9paration aux examens de finance/planification patrimoniale : famille recompos\u00e9e, propri\u00e9taire d'entreprise et d'immeubles \u2014 probl\u00e9matique r\u00e9aliste et fr\u00e9quente en pratique.\n- La formulation de la question est claire et en bon fran\u00e7ais ; l'\u00e9nonc\u00e9 demande explicitement quelle d\u00e9marche est prioritaire, ce qui impose au candidat d'\u00e9valuer et de prioriser des solutions.\n- Les options propos\u00e9es sont plausibles et chacune repose sur un instrument r\u00e9ellement utilis\u00e9 en planification successorale (trust, donation entre \u00e9poux, mandat/testament, plan de transfert global), ce qui force le raisonnement.\n- L'explication fournie pour la bonne r\u00e9ponse (D) est p\u00e9dagogique : elle indique pourquoi une planification successorale globale est prioritaire et illustre que d'autres instruments (donation, trust, clauses de gouvernance) peuvent \u00eatre int\u00e9gr\u00e9s au plan.\n\nPoints \u00e0 am\u00e9liorer / limites\n- Certaines formulations d'options utilisent des outils juridiques qui sont province-d\u00e9pendants (par ex. \"donation entre \u00e9poux\", \"mandat en cas d'inaptitude\", \"testament olographe\") : ces termes renvoient plus naturellement au r\u00e9gime civil du Qu\u00e9bec. Le libell\u00e9 de la question ne pr\u00e9cise pas la province, ce qui peut cr\u00e9er une ambigu\u00eft\u00e9 pour un examen pan\u2011canadien.\n- L'option D est assez g\u00e9n\u00e9rique (\u00ab plan de transfert de patrimoine (planification successorale) \u00bb) ; bien qu'elle soit p\u00e9dagogiquement correcte comme priorit\u00e9, sa g\u00e9n\u00e9ralit\u00e9 la rend plus \u00ab \u00e9vidente \u00bb pour certains candidats. Id\u00e9alement, la meilleure r\u00e9ponse devrait rester synth\u00e9tique tout en \u00e9tant distincte par son contenu.\n- Les distracteurs sont globalement bons mais pourraient \u00eatre resserr\u00e9s pour \u00e9viter le chevauchement conceptuel (par ex. un trust familial peut faire partie d'un plan successoral global \u2014 l'option A pourrait mieux expliciter une limitation qui la rendrait insuffisante comme d\u00e9marche prioritaire).\n- L'explication pourrait \u00eatre enrichie par des exemples concrets d'instruments \u00e0 int\u00e9grer dans le plan (convention d'actionnaires / pacte, assurance-vie affect\u00e9e, clauses de gouvernance, m\u00e9canismes fiscaux pr\u00e9cis) afin d'am\u00e9liorer la valeur p\u00e9dagogique.\n\nConclusion rapide\nLa question est appropri\u00e9e pour un examen de finance r\u00e9glementaire/planification patrimoniale et satisfait les crit\u00e8res de qualit\u00e9. Elle peut \u00eatre conserv\u00e9e, id\u00e9alement apr\u00e8s ajustement mineur pour lever l'ambigu\u00eft\u00e9 provinciale et pour pr\u00e9ciser un peu les distracteurs afin d'am\u00e9liorer la discrimination diagnostique.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2341,
+            "completion_tokens": 2857,
+            "total_tokens": 5198
+          }
+        },
+        "timestamp": "2026-01-07T15:49:30.433909"
+      }
+    },
+    {
+      "question_id": "q_0029",
+      "question": "Un client envisage d'acheter des fonds distincts et des billets \u00e0 capital prot\u00e9g\u00e9 pour \u00e9liminer le risque de son portefeuille. Quelle approche prioritaire devez\u2011vous lui recommander ?",
+      "options": {
+        "A": "Couvrir syst\u00e9matiquement le portefeuille avec des d\u00e9riv\u00e9s (options, contrats \u00e0 terme) pour \u00e9liminer l'exposition au march\u00e9 avant d'ajuster l'allocation d'actifs.",
+        "B": "R\u00e9duire le risque en augmentant la part de cash et d'obligations plus s\u00fbres puis envisager des billets prot\u00e9g\u00e9s pour une portion marginale du portefeuille.",
+        "C": "Ma\u00eetriser et diminuer le risque par des mesures de base (diversification, allocation d'actifs adapt\u00e9e) avant de recourir \u00e0 des produits d'assurance de portefeuille co\u00fbteux.",
+        "D": "Privil\u00e9gier d'abord les produits \u00e0 capital garanti (billets prot\u00e9g\u00e9s, fonds distincts) pour neutraliser le risque de march\u00e9 plut\u00f4t que r\u00e9allouer ou diversifier le portefeuille."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Priorit\u00e9 de la ma\u00eetrise du risque (diversification) avant transfert assur\u00e9; convenance et co\u00fbt des solutions d'assurance de portefeuille",
+      "difficulty_notes": "Pi\u00e8ge fr\u00e9quent o\u00f9 les clients confondent garantie et gestion fondamentale du risque; il faut expliquer co\u00fbts et limites des solutions assurantielles.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Appuie sur la s\u00e9curit\u00e9 apparente des garanties de capital; un candidat peut trouver s\u00e9duisant de substituer assurance au r\u00e9ajustement d'allocation sans voir le co\u00fbt et les limites."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Utilise un outil r\u00e9el de gestion du risque (couverture) mais le pr\u00e9sente comme substitut \u00e0 la diversification, n\u00e9gligeant complexit\u00e9, co\u00fbts et ad\u00e9quation au client."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Strat\u00e9gie conservatrice plausible pour diminuer la volatilit\u00e9; un candidat peut la pr\u00e9f\u00e9rer comme solution simple, tout en sous-estimant l'impact sur rendement et l'importance de la diversification."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:45:16.397443",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. La ma\u00eetrise du risque doit d'abord passer par des mesures de base peu co\u00fbteuses et efficaces \u2014 diversification et allocation d'actifs adapt\u00e9es \u2014 qui r\u00e9duisent le risque syst\u00e9mique et sp\u00e9cifique avant d'envisager des protections externes. Les fonds distincts et billets prot\u00e9g\u00e9s transf\u00e8rent et souvent augmentent le co\u00fbt du risque plut\u00f4t que de l'\u00e9liminer; ils sont appropri\u00e9s seulement apr\u00e8s avoir optimis\u00e9 la structure du portefeuille et v\u00e9rifi\u00e9 la convenance pour le client. Cela refl\u00e8te le principe test\u00e9 : prioriser la gestion interne et la convenance avant le recours aux solutions d'assurance de portefeuille.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.184395",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e et pertinente pour un examen de finance r\u00e9glementaire canadienne traitant de la gestion du risque et de la convenance des produits. Elle est en fran\u00e7ais correct, r\u00e9aliste et teste des comp\u00e9tences d'analyse et d'\u00e9valuation plut\u00f4t que du simple rappel. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu (0.90) : La probl\u00e9matique (priorisation des mesures de r\u00e9duction du risque et convenance des produits \u00e0 capital garanti) appartient clairement au champ de la gestion de portefeuille et de la suitability. La terminologie est appropri\u00e9e et il n'y a pas de hors-sujet.\n\n2) Calibration de la difficult\u00e9 (0.90) : Le candidat doit raisonner pour prioriser des approches de r\u00e9duction du risque \u2014 c'est un niveau d'examen valide (application/\u00e9valuation) et r\u00e9aliste en termes de temps.\n\n3) Ciblage des comp\u00e9tences cognitives (0.90) : La question exige l'\u00e9valuation d'options fond\u00e9e sur principes (diversification, allocation d'actifs, co\u00fbt des protections), donc elle teste l'analyse/\u00e9valuation plut\u00f4t que la m\u00e9morisation.\n\n4) Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont plausibles et repr\u00e9sentent des erreurs de raisonnement r\u00e9alistes (recours imm\u00e9diat aux d\u00e9riv\u00e9s; prioriser cash/obligations; utiliser d'abord produits garantis). Ils sont formul\u00e9s correctement et ne sont ni absurdes ni manifestement faux.\n\n5) Pr\u00e9cision num\u00e9rique (1.00) : Aucun calcul n'est requis; l'absence de donn\u00e9es num\u00e9riques est appropri\u00e9e pour ce type de question. Il n'y a pas d'ambigu\u00eft\u00e9 li\u00e9e \u00e0 des chiffres manquants.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Le sc\u00e9nario (un client envisageant des fonds distincts et billets prot\u00e9g\u00e9s pour \u00e9liminer le risque) est tr\u00e8s r\u00e9aliste et professionnel. Les options refl\u00e8tent des approches utilis\u00e9es en pratique.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.90) : Il n'y a pas d'anti\u2011mod\u00e8le majeur (pas d'\u00ab toujours/ jamais \u00bb, pas de duplications de r\u00e9ponses qui ne diff\u00e8rent que par la formulation, pas d'indice \u00e9vident par longueur des options). Les variations de longueur sont minimes et justifi\u00e9es.\n\n8) Qualit\u00e9 de l'explication (0.90) : L'explication fournie justifie clairement pourquoi C est la meilleure r\u00e9ponse et \u00e9nonce le principe p\u00e9dagogique (privil\u00e9gier la gestion interne et la convenance avant d'utiliser des protections payantes). Elle pourrait \u00eatre \u00e9toff\u00e9e en expliquant bri\u00e8vement pourquoi chaque distracteur est incorrect, mais elle est d\u00e9j\u00e0 p\u00e9dagogique et correcte.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.00) : Formulation professionnelle, claire et sans ambigu\u00eft\u00e9. Aucune r\u00e9f\u00e9rence inappropri\u00e9e au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel source \u00bb. \n\nConclusion : La question satisfait les exigences de qualit\u00e9 pour un examen de finance r\u00e9glementaire et peut \u00eatre approuv\u00e9e telle quelle. L'ensemble des scores donne un score global \u00e9lev\u00e9 (\u22480.93).",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2271,
+            "completion_tokens": 1941,
+            "total_tokens": 4212
+          }
+        },
+        "timestamp": "2026-01-07T15:49:23.864436"
+      }
+    },
+    {
+      "question_id": "q_0030",
+      "question": "Marc et Carl d\u00e9tiennent un portefeuille enti\u00e8rement compos\u00e9 d'obligations pour g\u00e9n\u00e9rer un revenu de retraite. Quel risque est le plus susceptible d'\u00e9roder leur pouvoir d'achat \u00e0 long terme ?",
+      "options": {
+        "A": "Le risque de cr\u00e9dit entra\u00eenant des pertes de capital si les \u00e9metteurs font d\u00e9faut sur les obligations.",
+        "B": "Le risque d'inflation entra\u00eenant l'\u00e9rosion du pouvoir d'achat et la possible usure du capital.",
+        "C": "Le risque de r\u00e9investissement si les coupons sont r\u00e9investis \u00e0 des taux plus faibles, r\u00e9duisant le revenu futur.",
+        "D": "Le risque de taux d'int\u00e9r\u00eat entra\u00eenant une baisse de la valeur de march\u00e9 des obligations."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Risques associ\u00e9s aux portefeuilles \u00e0 revenu fixe : inflation comme principal risque r\u00e9el \u00e0 long terme",
+      "difficulty_notes": "Les candidats peuvent confondre avec le risque de taux ou de cr\u00e9dit; il faut distinguer impact \u00e0 long terme (inflation) versus risques de march\u00e9 ou de d\u00e9faut \u00e0 court terme.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la perte de valeur de march\u00e9 (volatilit\u00e9 des taux) avec l'\u00e9rosion du pouvoir d'achat due \u00e0 l'inflation."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Raisonnement logique sur le revenu futur mais suppose que la baisse des taux est le principal facteur d'\u00e9rosion du pouvoir d'achat."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique correctement le risque de d\u00e9faut au capital, mais omet que l'inflation affecte la valeur r\u00e9elle et persistante des revenus fixes."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:45:16.397443",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Un portefeuille compos\u00e9 d'obligations verse des paiements nominaux fixes; si l'inflation augmente, ces paiements et le capital rembours\u00e9 ach\u00e8tent moins de biens et services, \u00e9rodant le revenu r\u00e9el sur le long terme. C'est donc le risque principal pour des retrait\u00e9s d\u00e9pendant d'un flux de revenu fixe, car ni les coupons ni le principal ne s'ajustent automatiquement \u00e0 l'inflation. Pourquoi D est incorrecte: Le risque de taux affecte la valeur de march\u00e9 des obligations, mais n'explique pas directement la perte de pouvoir d'achat des paiements fixes. Pourquoi C est incorrecte: Le risque de r\u00e9investissement peut r\u00e9duire le revenu futur si les taux baissent, mais il agit sur les rendements effectifs plut\u00f4t que sur l'\u00e9rosion syst\u00e9mique du pouvoir d'achat par l'inflation. Pourquoi A est incorrecte: Le risque de cr\u00e9dit provoque des pertes en cas de d\u00e9faut d'\u00e9metteurs sp\u00e9cifiques, mais ce n'est pas la menace g\u00e9n\u00e9rale la plus importante \u00e0 long terme pour le pouvoir d'achat d'un portefeuille obligataire.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:45:34.185396",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle utilise une terminologie pertinente (risque de cr\u00e9dit, inflation, r\u00e9investissement, risque de taux d'int\u00e9r\u00eat), pr\u00e9sente un sc\u00e9nario client r\u00e9aliste (retrait\u00e9s d\u00e9pendant de revenus d'obligations) et propose des distracteurs plausibles et p\u00e9dagogiques. L'explication fournie est claire : elle justifie correctement pourquoi l'inflation est le risque principal d'\u00e9rosion du pouvoir d'achat et donne des raisons concises pour lesquelles les autres options sont moins appropri\u00e9es. D\u00e9tails par crit\u00e8re :\n\n- Alignement du contenu (1.0) : La question correspond bien aux th\u00e8mes standards des chapitres sur les risques obligataires et le pouvoir d'achat. Le fran\u00e7ais est correct et il n'y a aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb. \n\n- Calibration de la difficult\u00e9 (0.8) : Niveau adapt\u00e9 \u00e0 un QCM d'examen (connaissance conceptuelle et capacit\u00e9 d'\u00e9limination). Elle est toutefois plut\u00f4t fondationnelle/rappel de concept \u2014 pas tr\u00e8s multi-\u00e9tapes \u2014 ce qui la rend un peu simple pour des niveaux avanc\u00e9s. \n\n- Ciblage des comp\u00e9tences cognitives (0.8) : Teste l'application et l'analyse conceptuelle (identification du risque le plus mena\u00e7ant pour le pouvoir d'achat). Ne n\u00e9cessite pas de calcul, mais demande une logique d'\u00e9limination. \n\n- Qualit\u00e9 des distracteurs (1.0) : Les distracteurs sont pertinents, plausibles et refl\u00e8tent des erreurs courantes. Ils sont formul\u00e9s de fa\u00e7on homog\u00e8ne. \n\n- Pr\u00e9cision num\u00e9rique (1.0) : Pas de donn\u00e9es num\u00e9riques requises ; aucune ambigu\u00eft\u00e9 ou hypoth\u00e8se cach\u00e9e. \n\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario cr\u00e9dible et professionnel pour un examen sur la gestion des revenus de retraite. \n\n- D\u00e9tection des anti-mod\u00e8les (1.0) : Aucune diff\u00e9rence \u00e9vidente de style ou longueur entre les options, pas d'absolus probl\u00e9matiques, pas de duplication de formulation. \n\n- Qualit\u00e9 de l'explication (1.0) : L'explication explique bien pourquoi la r\u00e9ponse B est correcte et pourquoi A, C et D sont moins adapt\u00e9es \u2014 c'est p\u00e9dagogique. \n\n- Clart\u00e9 et lisibilit\u00e9 (1.0) : \u00c9nonc\u00e9 clair, vocabulaire professionnel, pas d'ambigu\u00eft\u00e9 de lecture.\n\nConclusion : La question est approuv\u00e9e. Elle est bien adapt\u00e9e pour tester la compr\u00e9hension des risques li\u00e9s aux obligations, en particulier pour un public s'int\u00e9ressant \u00e0 la protection du pouvoir d'achat en retraite.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 1.0,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.956,
+          "_token_usage": {
+            "prompt_tokens": 2281,
+            "completion_tokens": 2095,
+            "total_tokens": 4376
+          }
+        },
+        "timestamp": "2026-01-07T15:49:32.096591"
+      }
+    }
+  ],
+  "total": 17,
+  "export_timestamp": "2026-01-07T15:52:06.541112"
+}

@@ -1,0 +1,233 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de portefeuille explique à son client que les obligations du gouvernement du Canada servent de référence pour évaluer le cours des autres titres d'emprunt sur le marché canadien. Quelle caractéristique des obligations du gouvernement du Canada explique pourquoi aucun autre émetteur ne peut emprunter à un taux plus bas?",
+      "options": {
+        "A": "Le volume élevé d'émissions d'obligations du gouvernement du Canada crée une liquidité supérieure qui réduit la prime de liquidité exigée.",
+        "B": "Le pouvoir du gouvernement du Canada de lever des impôts et d'imprimer des billets fait que ses obligations ne comportent aucun risque de crédit.",
+        "C": "La réglementation canadienne oblige tous les émetteurs à payer une prime au-dessus du taux des obligations du gouvernement du Canada.",
+        "D": "La cote de crédit AAA du gouvernement du Canada garantit qu'aucune autre entité ne peut obtenir une meilleure évaluation de crédit."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les obligations du gouvernement du Canada sont considérées comme sans risque de crédit parce que le gouvernement possède le pouvoir souverain de lever des impôts et de contrôler l'émission de monnaie. Cette capacité unique garantit théoriquement sa capacité de rembourser ses dettes, établissant ainsi le taux d'emprunt le plus bas possible sur le marché canadien. Tous les autres émetteurs, qu'ils soient corporatifs ou provinciaux, comportent un risque de défaut supérieur et doivent donc offrir un écart de rendement positif pour compenser ce risque additionnel.",
+      "concept_tested": "Écart de rendement et rôle des titres de référence du gouvernement du Canada",
+      "difficulty_notes": "Requiert de comprendre le lien entre la capacité fiscale et monétaire du gouvernement et l'absence de risque de crédit.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la liquidité avec le risque de crédit. Bien que les obligations du gouvernement soient très liquides, c'est l'absence de risque de défaut qui établit le taux plancher, pas la liquidité."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire à tort qu'il existe une règle formelle imposant cette structure de taux, alors que c'est le marché qui établit naturellement cette hiérarchie basée sur le risque."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait se concentrer sur la cote de crédit comme explication, ce qui est lié mais incomplet. C'est le pouvoir souverain sous-jacent, pas simplement la cote, qui explique l'absence de risque."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:46:50.868390",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:12.148173",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et appropriée pour un examen de finance réglementaire canadienne. Elle porte sur un concept fondamental : le rôle des obligations du gouvernement du Canada comme référence sans risque de crédit sur le marché. La formulation est professionnelle et claire. La question nécessite une compréhension conceptuelle solide du risque de crédit souverain et du pouvoir fiscal du gouvernement, ce qui dépasse la simple mémorisation. Les distracteurs sont plausibles et reflètent des erreurs courantes : confusion entre liquidité et risque de crédit (A), confusion entre cote de crédit et absence de risque de crédit (D), et confusion entre exigence réglementaire et réalité économique (C). L'explication fournie est claire, complète et pédagogique, expliquant adéquatement pourquoi la réponse B est correcte en soulignant la capacité souveraine unique du gouvernement. La question ne contient pas de références explicites au « texte source » et respecte tous les critères de qualité. Les options ont une longueur raisonnablement équilibrée sans différences excessives. La réponse correcte (B) n'est pas devinable sans une compréhension réelle du concept.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2876,
+            "output_tokens": 592
+          }
+        },
+        "timestamp": "2026-01-09T12:47:19.278757",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Une conseillère analyse l'impact potentiel sur le portefeuille obligataire de son client suite à la publication de données économiques montrant une inflation plus élevée que prévu. Quel effet cette publication aura-t-elle généralement sur le marché des titres d'emprunt?",
+      "options": {
+        "A": "Un effet négatif temporaire sur les cours des titres d'emprunt, suivi d'une reprise rapide car les investisseurs réallouent leurs actifs vers les obligations pour protéger leur capital contre l'inflation.",
+        "B": "Un effet positif sur les cours des titres d'emprunt, car l'inflation érode la valeur réelle des obligations existantes, ce qui augmente la demande pour de nouveaux titres offrant des rendements plus élevés.",
+        "C": "Un effet neutre sur les cours des titres d'emprunt, car les variations d'inflation sont déjà intégrées dans les prévisions du marché et n'affectent que les nouvelles émissions obligataires.",
+        "D": "Un effet négatif sur les cours des titres d'emprunt, car une inflation plus élevée risque d'influer sur l'offre et la demande de titres et, par conséquent, sur les taux d'intérêt."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Une inflation plus élevée que prévu entraîne généralement une hausse des taux d'intérêt par les banques centrales pour contrôler cette inflation. Comme les cours des obligations existantes évoluent de façon inverse aux taux d'intérêt, une hausse des taux fait baisser les cours obligataires. De plus, l'inflation réduit la valeur réelle des flux de trésorerie futurs des obligations, ce qui diminue leur attractivité et exerce une pression à la baisse sur les prix.",
+      "concept_tested": "Impact des facteurs économiques sur le marché obligataire",
+      "difficulty_notes": "Scénario pratique testant la compréhension de la relation inverse entre taux d'intérêt et cours des obligations.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'effet de l'inflation sur la valeur réelle des obligations avec l'effet sur les cours de marché, pensant que l'érosion du pouvoir d'achat stimule la demande."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que les marchés anticipent parfaitement l'inflation et que seules les surprises majeures ont un impact, négligeant l'effet immédiat d'une inflation supérieure aux attentes."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre les obligations avec d'autres actifs considérés comme des refuges contre l'inflation, comme l'immobilier ou les matières premières, et penser que les obligations protègent contre l'inflation."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:46:51.884624",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:12.149173",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de bonne qualité et répond aux normes de l'examen de finance réglementaire canadienne. Elle teste la compréhension d'un concept fondamental en gestion de portefeuille obligataire : la relation inverse entre les taux d'intérêt et les cours des obligations, ainsi que l'impact de l'inflation sur les marchés obligataires. La formulation est claire, professionnelle et en français correct. Le scénario est réaliste : une conseillère analysant l'impact économique sur un portefeuille client est une situation authentique dans la pratique. La question nécessite une application multidimensionnelle du raisonnement (comprendre la chaîne de causalité : inflation → politique monétaire → hausse des taux → baisse des cours). Les distracteurs sont de qualité acceptable. L'option A présente une erreur logique courante (confondre les obligations comme refuge contre l'inflation). L'option B inverse la relation entre inflation et cours obligataires. L'option C suggère une absence d'effet, ce qui est une erreur commune chez les candidats moins expérimentés. La bonne réponse (D) est claire et bien justifiée. L'explication fournit un raisonnement complet : elle explique le mécanisme de transmission (inflation → action des banques centrales → hausse des taux → baisse des cours) et ajoute une dimension supplémentaire (réduction de la valeur réelle des flux futurs). Aucune référence au texte source n'est détectée. La question est appropriée pour un examen de 60-90 secondes.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2911,
+            "output_tokens": 762
+          }
+        },
+        "timestamp": "2026-01-09T12:47:20.429327",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Un conseiller explique à son client les deux principaux outils de politique monétaire utilisés par la Banque du Canada. Lorsque la Banque du Canada vend des bons du Trésor sur le marché libre, quel est l'effet recherché sur l'économie?",
+      "options": {
+        "A": "Injecter des fonds dans l'économie et augmenter la masse monétaire",
+        "B": "Stimuler les investissements et la croissance économique",
+        "C": "Augmenter le taux directeur pour contrôler l'inflation",
+        "D": "Retirer des fonds de l'économie et réduire la masse monétaire"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Lorsque la Banque du Canada vend des bons du Trésor sur le marché libre, les acheteurs paient ces titres avec leurs fonds, ce qui retire de l'argent de la circulation. Cette opération réduit donc la masse monétaire disponible dans l'économie. C'est une mesure restrictive utilisée notamment pour contrôler l'inflation. À l'inverse, lorsque la Banque du Canada achète des titres, elle injecte des fonds dans l'économie et augmente la masse monétaire.",
+      "concept_tested": "Opérations sur le marché libre comme outil de politique monétaire",
+      "difficulty_notes": "Requiert de comprendre la relation inverse entre vente/achat de titres et l'effet sur la masse monétaire, une distinction souvent mal comprise par les candidats.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la vente et l'achat de titres. Cette réponse décrit correctement l'effet de l'ACHAT de bons du Trésor par la Banque du Canada, inversant ainsi la direction du flux monétaire."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond les deux principaux outils de politique monétaire. Bien que la vente de titres et l'augmentation du taux directeur aient un effet restrictif similaire, ce sont des mécanismes différents."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat inverse l'effet de la vente de titres. Cette réponse décrit l'objectif d'une politique monétaire EXPANSIONNISTE, alors que la vente de titres constitue une mesure RESTRICTIVE qui vise l'effet opposé."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:47:12.081044",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:12.149173",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de qualité satisfaisante et appropriée pour un examen de finance réglementaire canadienne. Elle porte sur un concept fondamental de la politique monétaire de la Banque du Canada, spécifiquement les opérations de marché ouvert (OMO). Le français est correct et professionnel. La bonne réponse (D) est bien fondée sur le mécanisme économique réel : la vente de bons du Trésor retire des fonds de l'économie. L'explication est claire et pédagogique, expliquant le mécanisme de causalité (acheteurs paient → fonds retirés → masse monétaire réduite) et en contrastant avec l'opération inverse (achats). La question requiert une compréhension conceptuelle de la politique monétaire et une application du raisonnement économique, pas simplement la reconnaissance de mots-clés. Les distracteurs sont pertinents et basés sur des erreurs courantes : confusion entre vente et injection de fonds (A), confusion avec la politique de taux (C). Cependant, les distracteurs pourraient être légèrement renforcés. La difficulté est appropriée pour un examen d'entrée de gamme en finance réglementaire (environ 60-90 secondes). Aucune référence à un texte source n'est présente.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.7,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.82,
+          "_token_usage": {
+            "input_tokens": 2764,
+            "output_tokens": 762
+          }
+        },
+        "timestamp": "2026-01-09T12:47:20.760436",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 3,
+  "timestamp": "2026-01-09T12:47:30.342374",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

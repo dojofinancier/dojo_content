@@ -1,0 +1,73 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine rencontre Marc, 52 ans, qui traverse un divorce après 18 ans de mariage. Marc possède un REER de 450 000$, dont 280 000$ ont été accumulés durant le mariage. Il demande conseil sur les implications de la séparation pour ses comptes enregistrés. Quelle recommandation le conseiller devrait-il formuler concernant le transfert potentiel d'actifs REER à l'ex-conjointe?",
+      "options": {
+        "A": "Le conseiller devrait informer Marc qu'un transfert d'actifs REER à son ex-conjointe peut être effectué sans incidence fiscale immédiate s'il est effectué dans le cadre d'un règlement de séparation ou de divorce, et recommander une consultation avec un avocat spécialisé pour déterminer la portion assujettie au partage.",
+        "B": "Le conseiller devrait informer Marc que seule la portion de 280 000$ accumulée durant le mariage peut être transférée sans incidence fiscale, et que ce transfert doit être effectué avant la finalisation du divorce pour bénéficier de l'exemption fiscale prévue pour les conjoints.",
+        "C": "Le conseiller devrait recommander à Marc de retirer 280 000$ de son REER et de verser cette somme à son ex-conjointe, qui pourra ensuite cotiser ce montant dans son propre REER en utilisant les droits de cotisation inutilisés, évitant ainsi l'imposition immédiate.",
+        "D": "Le conseiller devrait expliquer à Marc qu'un transfert d'actifs REER à son ex-conjointe est possible sans conséquence fiscale uniquement si le couple était légalement marié, et recommander de transférer la totalité du REER de 450 000$ pour éviter toute contestation future."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La Loi de l'impôt sur le revenu permet les transferts de REER entre conjoints ou ex-conjoints en franchise d'impôt lorsqu'ils sont effectués conformément à un jugement, une ordonnance ou un accord écrit de séparation ou de divorce. Le conseiller doit reconnaître les limites de son expertise: bien qu'il puisse expliquer les aspects fiscaux du transfert, la détermination de la portion du REER assujettie au partage relève du droit familial provincial et nécessite l'intervention d'un avocat spécialisé. Il est inapproprié pour le conseiller de déterminer lui-même les montants à partager.",
+      "concept_tested": "Traitement fiscal des transferts REER lors d'une rupture conjugale et limites du rôle du conseiller",
+      "difficulty_notes": "La question exige de distinguer les implications fiscales (domaine du conseiller) des aspects juridiques du partage (domaine de l'avocat), et de comprendre les limites professionnelles du conseiller en gestion de patrimoine.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait croire que l'exemption fiscale pour transferts entre conjoints expire dès la finalisation du divorce, alors qu'elle s'applique aussi aux transferts effectués conformément à un jugement ou une ordonnance de séparation après le divorce."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait confondre le mécanisme de transfert direct REER à REER (formulaire T2220) avec un retrait suivi d'une cotisation, ce qui générerait effectivement une imposition pour Marc et des limites de cotisation pour l'ex-conjointe."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait correctement identifier que le statut de mariage légal est requis (excluant les unions de fait pour ce type de transfert), mais se tromper en suggérant le transfert de la totalité du REER alors que seule la portion matrimoniale est généralement visée par le partage."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:15:31.461269",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 1,
+  "timestamp": "2026-01-09T12:15:31.461269",
+  "stats": {
+    "stage1": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 5222,
+      "output_tokens": 442,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 1139,
+      "output_tokens": 749
+    },
+    "content_analysis": {
+      "success": 0,
+      "failed": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "total_questions_in": 1,
+    "total_questions_out": 1
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

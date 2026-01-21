@@ -1,0 +1,222 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Votre client souhaite obtenir un rendement sup\u00e9rieur \u00e0 celui des obligations du gouvernement du Canada en acceptant un risque additionnel. Quel r\u00f4le joue l'\u00e9cart de rendement (\u00ab credit spread \u00bb) dans la fixation du rendement d'une obligation d'entreprise par rapport \u00e0 la courbe de rendement du gouvernement du Canada ?",
+      "options": {
+        "A": "L'\u00e9cart de rendement repr\u00e9sente la majoration requise pour compenser la diff\u00e9rence de traitement fiscal et r\u00e9glementaire entre titres corporatifs et obligations gouvernementales, suppos\u00e9e refl\u00e9ter l'impact des imp\u00f4ts anticip\u00e9s sur le rendement.",
+        "B": "L'\u00e9cart de rendement est ici d\u00e9crit comme la prime li\u00e9e \u00e0 la structure par terme de la courbe gouvernementale, incorporant principalement la prime de dur\u00e9e et le risque de taux selon l'\u00e9ch\u00e9ance plut\u00f4t que le risque de cr\u00e9dit.",
+        "C": "L'\u00e9cart de rendement est la prime ajout\u00e9e au rendement de r\u00e9f\u00e9rence du gouvernement du Canada pour compenser le march\u00e9 du risque de cr\u00e9dit (et autres facteurs comme la liquidit\u00e9) de l'\u00e9metteur non gouvernemental.",
+        "D": "L'\u00e9cart de rendement est calcul\u00e9 principalement pour couvrir la probabilit\u00e9 de d\u00e9faut pr\u00e9vue de l'\u00e9metteur, en supposant que la prime refl\u00e8te seulement le risque de d\u00e9faut attendu et non la liquidit\u00e9 ni la r\u00e9cup\u00e9ration en cas de d\u00e9faut."
+      },
+      "correct_answer": "C",
+      "concept_tested": "\u00c9cart de rendement et r\u00f4le de la courbe de rendement du gouvernement comme r\u00e9f\u00e9rence",
+      "difficulty_notes": "N\u00e9cessite de distinguer la courbe gouvernementale comme benchmark sans risque et de comprendre que l'\u00e9cart incorpore plusieurs composantes (cr\u00e9dit, liquidit\u00e9), pas seulement le rendement additionnel brut.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la prime de dur\u00e9e avec la prime de cr\u00e9dit; un candidat pourrait penser que l'\u00e9ch\u00e9ance explique surtout l'\u00e9cart."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Application partielle du concept: on retient la notion de risque de d\u00e9faut mais on ignore d'autres composantes r\u00e9elles du spread."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique une consid\u00e9ration fiscale l\u00e9gitime au mauvais contexte; un candidat peut surestimer l'effet de la fiscalit\u00e9 sur le spread."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T06:57:15.786474",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. L'\u00e9cart de rendement est la prime ajout\u00e9e au rendement sans risque (la courbe du gouvernement du Canada) pour compenser le risque de cr\u00e9dit propre \u00e0 l'\u00e9metteur ainsi que d'autres facteurs comme la liquidit\u00e9 et le taux de r\u00e9cup\u00e9ration en cas de d\u00e9faut. Pour fixer le rendement d'une obligation d'entreprise, on prend le rendement gouvernemental \u00e0 \u00e9ch\u00e9ance comparable puis on ajoute ce credit spread, ce qui explique pourquoi les obligations corporatives offrent habituellement un rendement sup\u00e9rieur. Cela illustre le concept test\u00e9 : la courbe gouvernementale sert de r\u00e9f\u00e9rence sans risque et le spread refl\u00e8te la compensation pour les risques sp\u00e9cifiques de l'\u00e9metteur.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T07:00:37.051363",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est bien cibl\u00e9e sur un concept fondamental de la finance des titres \u00e0 revenu fixe \u2014 l'\u00e9cart de rendement (credit spread) entre obligations d'entreprise et la courbe du gouvernement du Canada \u2014 et convient \u00e0 un examen de finance r\u00e9glementaire canadienne. La formulation est en fran\u00e7ais correct, les distracteurs sont plausibles et reposent sur erreurs courantes, et l'explication fournie est claire et p\u00e9dagogique.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement du contenu (1.0) : Le sujet est directement pertinent pour le programme, la terminologie est appropri\u00e9e et rien n'est hors champ.\n- Calibration de la difficult\u00e9 (0.8) : La question est de niveau examen mais plut\u00f4t de compr\u00e9hension/rep\u00e9rage conceptuel plut\u00f4t que d'un raisonnement multi-\u00e9tapes. Elle est toutefois appropri\u00e9e pour un MCQ standard (\u224860\u201390 s).\n- Comp\u00e9tences cognitives (0.75) : Elle teste la compr\u00e9hension et l'\u00e9limination logique des distracteurs plausibles. Ce n'est pas un calcul complexe, mais demande tout de m\u00eame de distinguer nuances (cr\u00e9dit vs autres primes).\n- Qualit\u00e9 des distracteurs (0.9) : Les trois distracteurs A, B et D repr\u00e9sentent des erreurs plausibles et sont formul\u00e9s de fa\u00e7on homog\u00e8ne ; ils favorisent un processus d'exclusion raisonnable.\n- Pr\u00e9cision num\u00e9rique/compute (1.0) : Aucun calcul n'est requis et il n'y a pas d'hypoth\u00e8se cach\u00e9e ou ambigu\u00eb li\u00e9e aux unit\u00e9s ou au rendement.\n- R\u00e9alisme du sc\u00e9nario (1.0) : La mise en situation (client souhaitant rendement sup\u00e9rieur) est r\u00e9aliste et pertinente professionnellement.\n- D\u00e9tection des anti-mod\u00e8les (1.0) : Pas d'utilisation d'absolus trompeurs, pas de pattern \u00e9vident entre options, longueurs et styles homog\u00e8nes.\n- Qualit\u00e9 de l'explication (0.95) : L'explication de la bonne r\u00e9ponse est claire, didactique et justifie pourquoi l'\u00e9cart refl\u00e8te le risque de cr\u00e9dit et d'autres facteurs comme la liquidit\u00e9 et la r\u00e9cup\u00e9ration. Il manque seulement une courte justification pour expliquer pourquoi chaque distracteur est incorrect (utile p\u00e9dagogiquement mais non essentiel).\n- Clart\u00e9 (1.0) : Formulation nette et compr\u00e9hensible, vocabulaire appropri\u00e9.\n\nConclusion : La question est approuv\u00e9e et pr\u00eate \u00e0 l'emploi dans un banc d'examen ou de pr\u00e9paration, \u00e9ventuellement avec de petites am\u00e9liorations p\u00e9dagogiques facultatives.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.95,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2424,
+            "completion_tokens": 2089,
+            "total_tokens": 4513
+          }
+        },
+        "timestamp": "2026-01-07T07:01:17.855274"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un investisseur prudent a une faible tol\u00e9rance \u00e0 la volatilit\u00e9 des prix mais accepte d'investir dans des obligations. Parmi les caract\u00e9ristiques suivantes, laquelle accro\u00eet le plus la sensibilit\u00e9 du prix d'une obligation aux variations des taux d'int\u00e9r\u00eat ?",
+      "options": {
+        "A": "Un coupon plus \u00e9lev\u00e9 accro\u00eet la sensibilit\u00e9 car il r\u00e9duit les paiements interm\u00e9diaires et concentre la valeur finale.",
+        "B": "Une \u00e9ch\u00e9ance courte avec coupon variable augmente la sensibilit\u00e9, car la r\u00e9vision p\u00e9riodique des coupons suit les taux du march\u00e9.",
+        "C": "Une \u00e9ch\u00e9ance plus longue (donc une duration plus \u00e9lev\u00e9e), en particulier pour une obligation \u00e0 faible coupon.",
+        "D": "Un rendement \u00e0 maturit\u00e9 plus \u00e9lev\u00e9 accro\u00eet la sensibilit\u00e9 car il amplifie l'impact des variations relatives des taux."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Relation entre \u00e9ch\u00e9ance/duration, coupon et volatilit\u00e9 des prix des obligations",
+      "difficulty_notes": "Peut pr\u00eater \u00e0 confusion entre rendement nominal et sensibilit\u00e9; il faut reconna\u00eetre que ce sont la duration et le coupon qui d\u00e9terminent la volatilit\u00e9, pas simplement le rendement courant.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond l'effet du coupon : un candidat peut penser qu'un paiement final concentr\u00e9 accro\u00eet la volatilit\u00e9 des prix."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique la logique des coupons index\u00e9s au mauvais contexte ; on croit que la variabilit\u00e9 des coupons accro\u00eet la sensibilit\u00e9 prix."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "S'appuie sur l'id\u00e9e que des taux plus \u00e9lev\u00e9s augmentent l'effet des variations relatives, en omettant l'effet inverse sur la duration."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T06:57:15.786474",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Une \u00e9ch\u00e9ance plus longue augmente la duration, qui mesure la sensibilit\u00e9 du prix d'une obligation aux variations des taux : plus la duration est \u00e9lev\u00e9e, plus le prix varie pour une m\u00eame variation des taux. Les obligations \u00e0 faible coupon accentuent cet effet parce qu'elles versent moins d'int\u00e9r\u00eats interm\u00e9diaires et concentrent une plus grande part de la valeur \u00e0 l'\u00e9ch\u00e9ance, augmentant la duration et la volatilit\u00e9 du prix. Pourquoi A est incorrecte: un coupon plus \u00e9lev\u00e9 r\u00e9duit la duration en augmentant les flux re\u00e7us t\u00f4t, donc diminue la sensibilit\u00e9. Pourquoi B est incorrecte: une \u00e9ch\u00e9ance courte et un coupon variable r\u00e9duisent la sensibilit\u00e9 car les coupons r\u00e9vis\u00e9s suivent les taux du march\u00e9. Pourquoi D est incorrecte: un rendement \u00e0 maturit\u00e9 plus \u00e9lev\u00e9 tend g\u00e9n\u00e9ralement \u00e0 r\u00e9duire la duration et donc n'accro\u00eet pas la sensibilit\u00e9 des prix.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T07:00:37.052363",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire. Elle teste un concept central (la sensibilit\u00e9 des prix des obligations via la duration) et exige une compr\u00e9hension conceptuelle plut\u00f4t qu'une simple reconnaissance de mot-cl\u00e9. La bonne r\u00e9ponse (C) est correcte et l'explication fournie est claire et p\u00e9dagogique. D\u00e9tails par crit\u00e8re :\n\n1) Alignement du contenu (0.95) : La question est directement li\u00e9e aux notions de duration et sensibilit\u00e9 des obligations, qui sont pertinentes dans le programme de finance. Le vocabulaire est appropri\u00e9 et en bon fran\u00e7ais.\n\n2) Calibration de la difficult\u00e9 (0.90) : Niveau adapt\u00e9 \u00e0 un examen professionnel \u2014 n\u00e9cessite compr\u00e9hension du concept de duration et application qualitative. Le temps de r\u00e9solution estim\u00e9 (\u2248 60\u201390 s) para\u00eet r\u00e9aliste.\n\n3) Ciblage des comp\u00e9tences cognitives (0.90) : La question exige analyse et application conceptuelle. Elle force l'exclusion logique des distracteurs. Pas de calcul num\u00e9rique exig\u00e9, ce qui est acceptable pour un item conceptuel.\n\n4) Qualit\u00e9 des distracteurs (0.80) : Les distracteurs sont globalement plausibles et reposent sur erreurs courantes, mais l'option A contient une incoh\u00e9rence interne (\u00ab un coupon plus \u00e9lev\u00e9 accro\u00eet la sensibilit\u00e9 car il r\u00e9duit les paiements interm\u00e9diaires \u00bb \u2014 ceci est factuellement contradictoire) ; cela affaiblit l\u00e9g\u00e8rement la distractibilit\u00e9 de l'item. Les options B et D sont de bonnes erreurs plausibles. Une formulation A plus coh\u00e9rente rendrait l'ensemble meilleur.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.00) : Aucun nombre n'est requis ici et il n'y a pas d'hypoth\u00e8se cach\u00e9e. Pour un item conceptuel, l'absence de donn\u00e9es num\u00e9riques est acceptable.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Le profil d'investisseur (faible tol\u00e9rance \u00e0 la volatilit\u00e9) est r\u00e9aliste et appropri\u00e9 au contexte des obligations.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d'anti-mod\u00e8les majeurs (absurdit\u00e9s, absolus, r\u00e9p\u00e9titions). Les longueurs des options sont comparables et aucune formulation trompeuse \u00e9vidente n'est pr\u00e9sente.\n\n8) Qualit\u00e9 de l'explication (0.95) : L'explication justifie correctement pourquoi C est correcte et donne des raisons pour lesquelles les autres options sont incorrectes ; elle est p\u00e9dagogique et non circulaire.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.00) : Fran\u00e7ais correct, formulation claire. Aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou mat\u00e9riel source.\n\nConclusion : L'item peut \u00eatre utilis\u00e9 en l'\u00e9tat dans la plupart des banques d'items d'examen, mais il b\u00e9n\u00e9ficierait d'une l\u00e9g\u00e8re r\u00e9vision du distracteur A pour lever l'incoh\u00e9rence interne et am\u00e9liorer la difficult\u00e9 effective.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.95,
+          "clarity": 1.0,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2303,
+            "completion_tokens": 2450,
+            "total_tokens": 4753
+          }
+        },
+        "timestamp": "2026-01-07T07:01:15.189955"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un conseiller doit choisir une strat\u00e9gie pour un client qui veut des flux de tr\u00e9sorerie pr\u00e9visibles, des frais faibles et peu de rotation de portefeuille. Quelle strat\u00e9gie de gestion des titres d'emprunt est la plus appropri\u00e9e ?",
+      "options": {
+        "A": "Adopter une strat\u00e9gie barbell, en pla\u00e7ant une partie en court terme et une autre en long terme pour \u00e9quilibrer rendement et liquidit\u00e9, en supposant des flux de tr\u00e9sorerie suffisamment pr\u00e9visibles.",
+        "B": "Appliquer une strat\u00e9gie d'immunisation par duration pour aligner la sensibilit\u00e9 du portefeuille aux taux d'int\u00e9r\u00eat et stabiliser les flux, en supposant un rebalancement rare.",
+        "C": "Une strat\u00e9gie passive (p. ex. achat et conservation, \u00e9chelonnement ou concordance des flux de tr\u00e9sorerie) pour assurer des flux pr\u00e9visibles et r\u00e9duire les co\u00fbts de transaction.",
+        "D": "Placer le capital dans un fonds indiciel d'obligations \u00e0 court terme pour r\u00e9duire les frais et la rotation tout en g\u00e9n\u00e9rant des distributions r\u00e9guli\u00e8res, supposant des flux pr\u00e9visibles."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Diff\u00e9rences entre strat\u00e9gie active et strat\u00e9gie passive pour titres d'emprunt",
+      "difficulty_notes": "La question demande d'\u00e9quilibrer objectifs (pr\u00e9visibilit\u00e9, co\u00fbts) contre le potentiel de rendement; certains candidats peuvent confondre \u00e9chelonnement et gestion active.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "L'immunisation vise \u00e0 stabiliser la valeur face aux taux et \u00e9voque faible rotation; un candidat peut croire qu'elle assure des flux pr\u00e9visibles sans voir que l'immunisation exige des r\u00e9\u00e9quilibrages."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Les fonds indiciels ont des frais faibles et une gestion passive, donc un candidat peut penser qu'ils fournissent des flux r\u00e9guliers \u00e0 moindre co\u00fbt, en n\u00e9gligeant les distributions variables et frais de gestion."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La strat\u00e9gie barbell combine liquidit\u00e9 et rendement, ce qui para\u00eet un bon compromis; un candidat peut la consid\u00e9rer comme stabilisante sans reconna\u00eetre que les flux restent irr\u00e9guliers et requi\u00e8rent r\u00e9\u00e9quilibrage."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T06:57:15.786474",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Une strat\u00e9gie passive (achat et conservation, \u00e9chelonnement ou concordance des flux) fournit des flux de tr\u00e9sorerie pr\u00e9visibles tout en minimisant les frais et la rotation en limitant les transactions et le r\u00e9\u00e9quilibrage fr\u00e9quent. Cela illustre la diff\u00e9rence cl\u00e9 entre gestion passive et active pour les titres d'emprunt : la passive privil\u00e9gie la pr\u00e9visibilit\u00e9 et les co\u00fbts bas plut\u00f4t que la recherche de gains suppl\u00e9mentaires par trading actif. Pourquoi B est incorrecte: L'immunisation par duration peut stabiliser la sensibilit\u00e9 aux taux mais exige un suivi et des r\u00e9\u00e9quilibrages qui augmentent les co\u00fbts, donc elle n'assure pas n\u00e9cessairement de faibles frais ni peu de rotation. Pourquoi D est incorrecte: Un fonds indiciel \u00e0 court terme r\u00e9duit certains frais mais ne garantit pas des flux de tr\u00e9sorerie sur mesure ni la m\u00eame faible rotation qu'une strat\u00e9gie d'achat-et-conservation ou d'\u00e9chelonnement. Pourquoi A est incorrecte: La strat\u00e9gie barbell n\u00e9cessite une gestion pour maintenir l'\u00e9quilibre et produit des flux moins pr\u00e9visibles, donc elle ne r\u00e9pond pas \u00e0 l'exigence principale de pr\u00e9visibilit\u00e9 et de faibles co\u00fbts.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T07:00:37.053363",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nPoints forts\n- Alignement p\u00e9dagogique : La question porte sur des strat\u00e9gies de gestion de titres d'emprunt (barbell, immunisation, achat-et-conservation/\u00e9chelonnement, fonds indiciels), ce qui correspond bien aux th\u00e8mes attendus pour des examens de finance des titres \u00e0 revenu fixe. Le vocabulaire est appropri\u00e9 et compr\u00e9hensible par des candidats francophones.\n- Niveau et complexit\u00e9 : La question exige d\u2019\u00e9valuer des compromis (pr\u00e9visibilit\u00e9 des flux, faibles co\u00fbts, faible rotation) et de choisir la strat\u00e9gie la mieux adapt\u00e9e \u2014 cela demande une application raisonn\u00e9e des notions plut\u00f4t qu'une identification m\u00e9canique d'un mot-cl\u00e9. C'est donc bien calibr\u00e9 pour un QCM d'examen (temps de r\u00e9solution r\u00e9aliste ~60 s).\n- Distracteurs plausibles : Les autres options (barbell, immunisation, fonds indiciels court terme) sont pertinents dans des contextes proches et repr\u00e9sentent des erreurs raisonnables que pourraient commettre des candidats, ce qui renforce la qualit\u00e9 p\u00e9dagogique.\n- Sc\u00e9nario r\u00e9aliste : Profil client succinct mais cr\u00e9dible (pr\u00e9visibilit\u00e9 des flux, contrainte de co\u00fbts et de rotation faible) \u2014 refl\u00e8te bien des situations professionnelles r\u00e9elles.\n- Explication fournie : Explique pourquoi C est la meilleure r\u00e9ponse et donne des raisons claires pour rejeter B, D et A ; ceci est p\u00e9dagogique et renforce l'apprentissage.\n\nPoints \u00e0 am\u00e9liorer / risques mineurs\n- Option B contient une incoh\u00e9rence implicite : l'immunisation par duration stabilise la sensibilit\u00e9 aux taux mais, en pratique, n\u00e9cessite un suivi et des r\u00e9\u00e9quilibrages r\u00e9guliers. La formulation \u00ab en supposant un rebalancement rare \u00bb rend la proposition moins plausible et la rend plus facilement \u00e9liminable. Il vaudrait mieux formuler B de mani\u00e8re r\u00e9aliste (immunisation n\u00e9cessite r\u00e9\u00e9quilibrages) si on souhaite en faire un distracteur plus fort.\n- Option D pourrait \u00eatre per\u00e7ue par certains candidats comme comp\u00e9titive avec C : les fonds indiciels \u00e0 court terme ont souvent des frais faibles et une rotation relativement basse. Sans pr\u00e9cision que le client veut des flux de tr\u00e9sorerie \u00ab sur mesure \u00bb (montants et \u00e9ch\u00e9ances), certains candidats pourraient h\u00e9siter entre C et D. L'explication adresse ce point, mais la question pourrait pr\u00e9ciser que le client veut des flux temporellement d\u00e9finis.\n- Longueur et style des options : l\u00e9g\u00e8re variation de longueur entre options (A/B/D un peu plus longues que C). Ce n'est pas grave ici mais il faut veiller \u00e0 l'\u00e9quilibre pour \u00e9viter tout biais de test.\n\nConclusion\nGlobalement, la question est de bonne qualit\u00e9 et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle teste l'application de concepts pertinents, pr\u00e9sente des distracteurs plausibles et contient une bonne explication p\u00e9dagogique. Les petites r\u00e9serves portent sur la pr\u00e9cision de la formulation des distracteurs (notamment B et D) afin d'\u00e9viter des ambigu\u00eft\u00e9s \u00e9vitables.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2424,
+            "completion_tokens": 2102,
+            "total_tokens": 4526
+          }
+        },
+        "timestamp": "2026-01-07T07:01:10.662073"
+      }
+    }
+  ],
+  "total": 3,
+  "export_timestamp": "2026-01-07T07:02:23.100263"
+}

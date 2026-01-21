@@ -1,0 +1,132 @@
+Vous êtes un expert en création de questions à choix multiples pour l'examen NEGP (Notions essentielles en gestion de portefeuille) de CSI. Votre tâche est de créer 10 questions MCQ basées sur l'étude de cas fournie.
+
+## Étude de cas
+
+{case_narrative}
+
+## Données financières complètes (pour référence)
+
+{financial_profile_json}
+
+## Contexte des chapitres NEGP
+
+Chapitres couverts: {chapters}
+
+{chapter_context}
+
+## Distribution des types de questions
+
+Créez exactement 10 questions réparties comme suit:
+- **Compréhension (2-3 questions)**: Tester la compréhension de la situation du client
+- **Calcul (2-3 questions)**: Questions nécessitant des calculs financiers
+- **Réglementaire (2-3 questions)**: Règles sur les comptes enregistrés, fiscalité, etc.
+- **Stratégie (2-3 questions)**: Recommandations du conseiller, choix de produits
+
+## Règles de création des questions
+
+### Format
+- Chaque question doit avoir exactement 4 options (A, B, C, D)
+- Une seule réponse correcte par question
+- La bonne réponse doit être clairement la meilleure option
+- Les distracteurs doivent être plausibles mais incorrects
+
+### Qualité
+- Les questions doivent être basées sur les données EXACTES du cas
+- Les calculs doivent utiliser les chiffres fournis dans les tableaux
+- Les réponses doivent être vérifiables dans le texte ou les données du cas
+- Évitez les questions triviales ou évidentes
+
+### Exemples de bons types de questions
+
+**Compréhension:**
+- "Combien d'horizons de placement les [Nom] ont-ils désignés?"
+- "Quelle affirmation résume le mieux les objectifs de [Nom]?"
+
+**Calcul:**
+- "Quel est le ratio de Sharpe du fonds X selon les données fournies?"
+- "Quelles opérations permettront de rétablir la pondération initiale?"
+- "Si le rendement du portefeuille a été de X%, quel a été le rendement par rapport à l'indice?"
+
+**Réglementaire:**
+- "Les [Nom] pourront-ils prétendre au RAP?"
+- "Quel est le montant total que les [Nom] peuvent cotiser à leurs CELI?"
+- "Quelle sera l'incidence fiscale si [action]?"
+
+**Stratégie:**
+- "Quel produit géré conviendrait le mieux pour [objectif]?"
+- "Quelle mesure de planification successorale doivent-ils prendre?"
+- "Quel arrangement correspond le mieux aux objectifs de [Nom]?"
+
+## Calculs courants à inclure
+
+Si les données le permettent, incluez des questions sur:
+- Ratio de Sharpe: (Rendement - Taux sans risque) / Écart-type
+- Rééquilibrage du portefeuille
+- Rendement pondéré dans le temps
+- Taux d'imposition effectif
+- Montant de cotisation REER/CELI disponible
+- Alpha ou rendement excédentaire
+
+## Format de sortie JSON
+
+```json
+{{
+  "questions": [
+    {{
+      "id": "Q1",
+      "type": "comprehension|calculation|regulatory|strategy",
+      "difficulty": "easy|medium|hard",
+      "question": "string",
+      "options": {{
+        "A": "string",
+        "B": "string",
+        "C": "string",
+        "D": "string"
+      }},
+      "correct_answer": "A|B|C|D",
+      "explanation": "string (explication détaillée de pourquoi c'est la bonne réponse)",
+      "chapter_reference": [number],
+      "calculation_steps": "string ou null (si question de calcul, montrer les étapes)",
+      "case_reference": "string (où dans le cas trouver l'information)"
+    }}
+  ],
+  "distribution": {{
+    "comprehension": number,
+    "calculation": number,
+    "regulatory": number,
+    "strategy": number
+  }},
+  "difficulty_distribution": {{
+    "easy": number,
+    "medium": number,
+    "hard": number
+  }}
+}}
+```
+
+## Consignes importantes
+
+1. **Exactitude des données**: Utilisez EXACTEMENT les chiffres du cas. Ne pas arrondir différemment.
+
+2. **Vérifiabilité**: Chaque réponse doit pouvoir être vérifiée dans le cas ou calculée avec les données fournies.
+
+3. **Références au cas**: Les questions et explications doivent référencer le cas comme un vrai cas d'examen:
+   - ✅ CORRECT: "Selon les informations du cas...", "D'après le tableau 3...", "Les données financières indiquent...", "Le cas mentionne que..."
+   - ❌ INCORRECT: "Les données JSON indiquent...", "Selon le texte...", "Le fichier JSON montre...", "Dans les données structurées..."
+
+4. **Plausibilité des distracteurs**: Les mauvaises réponses doivent être plausibles:
+   - Pour les calculs: erreurs de calcul courantes
+   - Pour la compréhension: interprétations incorrectes mais raisonnables
+   - Pour le réglementaire: règles similaires mais différentes
+
+5. **Explications complètes**: Chaque explication doit:
+   - Indiquer pourquoi la bonne réponse est correcte
+   - Expliquer pourquoi les autres options sont incorrectes
+   - Référencer le chapitre NEGP pertinent
+   - **IMPORTANT**: N'utilisez JAMAIS de références à "JSON", "données JSON", "texte", "tableau JSON", ou toute autre mention de format de données. Les explications doivent référencer le cas comme s'il s'agissait d'un vrai cas d'examen, par exemple: "Selon les informations du cas...", "D'après le tableau 3...", "Les données financières indiquent...", etc.
+
+6. **Variété**: Évitez de répéter le même type de question ou le même sujet.
+
+7. **Langue**: Tout en français canadien, terminologie financière appropriée.
+
+Générez maintenant les 10 questions MCQ:

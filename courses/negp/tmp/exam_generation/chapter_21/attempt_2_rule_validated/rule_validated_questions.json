@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Qu'est-ce qui distingue une courbe de rendement invers\u00e9e d'une courbe de rendement normale?",
+      "options": {
+        "A": "Dans une courbe de rendement invers\u00e9e, les taux d'int\u00e9r\u00eat \u00e0 court terme sont sup\u00e9rieurs aux taux \u00e0 long terme, contrairement \u00e0 la courbe normale o\u00f9 les taux \u00e0 long terme sont plus \u00e9lev\u00e9s.",
+        "B": "Dans une courbe de rendement invers\u00e9e, les obligations \u00e0 long terme offrent des rendements n\u00e9gatifs, tandis que dans une courbe normale tous les rendements restent positifs quelle que soit l'\u00e9ch\u00e9ance.",
+        "C": "Dans une courbe de rendement invers\u00e9e, la volatilit\u00e9 des taux courts d\u00e9passe celle des taux longs, alors que dans une courbe normale la volatilit\u00e9 est \u00e9quilibr\u00e9e sur toutes les \u00e9ch\u00e9ances.",
+        "D": "Dans une courbe de rendement invers\u00e9e, la pente entre taux courts et longs est positive mais d\u00e9croissante, contrairement \u00e0 la courbe normale o\u00f9 la pente est positive et croissante."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Une courbe de rendement invers\u00e9e se caract\u00e9rise par des taux courts sup\u00e9rieurs aux taux longs, ce qui repr\u00e9sente une anomalie par rapport \u00e0 la situation normale. Cette inversion refl\u00e8te g\u00e9n\u00e9ralement les anticipations du march\u00e9 d'un ralentissement \u00e9conomique futur ou de baisses de taux directeurs par la banque centrale. La courbe normale, avec ses taux longs sup\u00e9rieurs aux taux courts, int\u00e8gre la prime de liquidit\u00e9 et la prime de risque exig\u00e9es pour les placements de plus longue dur\u00e9e.",
+      "concept_tested": "Structure par terme des taux d'int\u00e9r\u00eat et formes de la courbe de rendement",
+      "difficulty_notes": "La question exige de comprendre non seulement les d\u00e9finitions, mais aussi les implications \u00e9conomiques sous-jacentes \u00e0 chaque forme de courbe.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la structure des niveaux de taux avec leur volatilit\u00e9, deux caract\u00e9ristiques distinctes mais li\u00e9es des courbes de rendement."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer le terme 'invers\u00e9e' \u00e0 des rendements n\u00e9gatifs observ\u00e9s dans certains contextes de politique mon\u00e9taire exceptionnelle."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait mal interpr\u00e9ter le concept de pente invers\u00e9e en pensant qu'elle reste positive mais avec une dynamique diff\u00e9rente."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:45:31.519124",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:45:31.570494",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 1,
+  "timestamp": "2026-01-09T12:45:31.570494"
+}

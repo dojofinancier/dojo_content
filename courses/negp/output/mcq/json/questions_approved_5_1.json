@@ -1,0 +1,110 @@
+{
+  "questions": [
+    {
+      "question": "Un client envisage d\u2019emprunter pour investir afin d\u2019\u00ab am\u00e9liorer son niveau de vie \u00bb. Il vous dit : \u00ab Tant que je peux faire les paiements, c\u2019est forc\u00e9ment une bonne id\u00e9e. \u00bb Quelle r\u00e9ponse d\u00e9montre le meilleur raisonnement financier avant de recommander l\u2019emprunt \u00e0 des fins de placement?",
+      "options": {
+        "A": "C\u2019est une bonne id\u00e9e si le pr\u00eat est garanti (p. ex., par un bien), car le risque est alors essentiellement \u00e9limin\u00e9.",
+        "B": "C\u2019est une bonne id\u00e9e si le client a une cote de cr\u00e9dit \u00e9lev\u00e9e, car cela signifie que les placements auront un rendement sup\u00e9rieur.",
+        "C": "C\u2019est une bonne id\u00e9e uniquement si les rendements attendus des placements d\u00e9passent le co\u00fbt d\u2019int\u00e9r\u00eat de l\u2019emprunt, en tenant compte du fait que l\u2019effet de levier amplifie aussi les pertes.",
+        "D": "C\u2019est une bonne id\u00e9e si l\u2019objectif est \u00e0 long terme, car \u00e0 long terme les rendements d\u00e9passent toujours les int\u00e9r\u00eats."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte : emprunter pour investir n\u2019est logique que si l\u2019on s\u2019attend \u00e0 un rendement sup\u00e9rieur au taux d\u2019int\u00e9r\u00eat du financement. De plus, l\u2019effet de levier augmente la sensibilit\u00e9 du r\u00e9sultat : il peut amplifier les gains, mais aussi les pertes, ce qui exige une analyse du risque et de la capacit\u00e9 du client \u00e0 absorber une baisse.\n\nA est incorrecte : un pr\u00eat garanti r\u00e9duit le risque pour le pr\u00eateur, pas pour l\u2019emprunteur. Le client peut toujours subir des pertes de placement et, en cas de d\u00e9faut, perdre l\u2019actif donn\u00e9 en garantie.\n\nB est incorrecte : une bonne cote de cr\u00e9dit peut aider \u00e0 obtenir de meilleures conditions d\u2019emprunt, mais elle ne cr\u00e9e pas de rendement de placement. Confondre qualit\u00e9 de cr\u00e9dit et performance des march\u00e9s est une erreur fr\u00e9quente.\n\nD est incorrecte : l\u2019horizon long peut aider \u00e0 lisser la volatilit\u00e9, mais il n\u2019existe pas de garantie que les rendements \u00ab d\u00e9passent toujours \u00bb le co\u00fbt d\u2019int\u00e9r\u00eat. Le co\u00fbt d\u2019emprunt est certain (ou au moins contractuel), alors que le rendement de placement reste incertain.",
+      "generation_metadata": {
+        "batch": 1,
+        "model": "gpt-5.2",
+        "timestamp": "2026-01-06T05:45:06.466312",
+        "chunk_index": 0,
+        "total_chunks": 62,
+        "token_usage": {
+          "prompt_tokens": 4375,
+          "completion_tokens": 2459,
+          "total_tokens": 6834
+        },
+        "total_session_tokens": {
+          "prompt_tokens": 4375,
+          "completion_tokens": 2459,
+          "total_tokens": 6834
+        }
+      },
+      "question_id": "q_0002",
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "1) Alignement contenu/programme: La question porte sur l\u2019emprunt pour investir (effet de levier, comparaison rendement attendu vs co\u00fbt d\u2019emprunt, risque), un th\u00e8me classique et pertinent en planification financi\u00e8re et convenance (suitability) dans un contexte canadien. Terminologie correcte et fran\u00e7ais ad\u00e9quat. \n\n2) Calibration de la difficult\u00e9: Niveau examen appropri\u00e9. Le candidat doit reconna\u00eetre que la capacit\u00e9 \u00e0 effectuer les paiements n\u2019est pas un crit\u00e8re suffisant et int\u00e9grer au moins deux dimensions (spread rendement/co\u00fbt + amplification des pertes). Se r\u00e9pond en ~60\u201390 secondes. \n\n3) Comp\u00e9tences cognitives: Teste l\u2019analyse/\u00e9valuation (raisonnement financier) plut\u00f4t que la m\u00e9morisation. La bonne r\u00e9ponse exige d\u2019\u00e9carter des raisonnements fallacieux (garantie, cote de cr\u00e9dit, horizon long). \n\n4) Distracteurs: Distracteurs plausibles et bas\u00e9s sur des erreurs fr\u00e9quentes: confusion entre risque pour le pr\u00eateur vs l\u2019emprunteur (A), confusion cr\u00e9dit vs rendement (B), croyance \u00ab \u00e0 long terme \u00e7a monte toujours \u00bb (D). Ils ne sont pas absurdes et restent comparables en longueur. \n\n5) Pr\u00e9cision num\u00e9rique/computationnelle: Pas de calcul requis; aucune donn\u00e9e manquante. L\u2019\u00e9nonc\u00e9 reste exact sans hypoth\u00e8ses implicites de taux, fiscalit\u00e9 ou rendement. \n\n6) R\u00e9alisme: Sc\u00e9nario professionnel cr\u00e9dible (client voulant am\u00e9liorer son niveau de vie, rationalisation par la capacit\u00e9 de paiement). Contexte conforme \u00e0 une discussion conseiller-client. \n\n7) Anti-mod\u00e8les: Aucun motif de rejet automatique d\u00e9tect\u00e9. Bien que D contienne un absolu (\u00ab toujours \u00bb), il est utilis\u00e9 \u00e0 bon escient comme pi\u00e8ge et non comme affirmation correcte. La bonne r\u00e9ponse n\u2019est pas \u00ab syst\u00e9matiquement la plus longue \u00bb de fa\u00e7on flagrante (elle est un peu plus riche, mais l\u2019\u00e9cart n\u2019est pas extr\u00eame et reste justifi\u00e9). Pas de doublons de formulation entre choix. \n\n8) Qualit\u00e9 de l\u2019explication: Explication solide: justifie C et r\u00e9fute chaque distracteur avec une logique claire (risque, incertitude des rendements, nature de la garantie, distinction cr\u00e9dit/rendement). Pas d\u2019appel \u00e0 l\u2019autorit\u00e9. \n\n9) Clart\u00e9: \u00c9nonc\u00e9 clair, options compr\u00e9hensibles, aucune r\u00e9f\u00e9rence interdite au \u201ctexte source\u201d.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.78,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.82,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.83,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.9,
+          "clarity": 0.88,
+          "overall": 0.85,
+          "_token_usage": {
+            "prompt_tokens": 2168,
+            "completion_tokens": 838,
+            "total_tokens": 3006
+          }
+        },
+        "timestamp": "2026-01-06T05:45:38.731001"
+      }
+    },
+    {
+      "question": "Un client a une protection de d\u00e9couvert avec un taux d\u2019int\u00e9r\u00eat \u00e9lev\u00e9 et des frais \u00e0 l\u2019utilisation. Il l\u2019emploie r\u00e9guli\u00e8rement pour \u00e9viter des rejets de paiements, mais son compte reste souvent n\u00e9gatif. Quelle recommandation est la plus coh\u00e9rente avec une gestion prudente des liquidit\u00e9s, compte tenu du r\u00f4le pr\u00e9vu de la protection de d\u00e9couvert?",
+      "options": {
+        "A": "Augmenter la protection de d\u00e9couvert au maximum pour r\u00e9duire le risque de rejet, sans autre changement, car c\u2019est l\u2019outil le plus flexible.",
+        "B": "Remplacer la protection de d\u00e9couvert par un pr\u00eat hypoth\u00e9caire, car le taux hypoth\u00e9caire est g\u00e9n\u00e9ralement plus bas et couvre aussi les d\u00e9penses courantes.",
+        "C": "Conserver la protection de d\u00e9couvert et viser un retour fr\u00e9quent \u00e0 un solde cr\u00e9diteur (au moins une journ\u00e9e sur la p\u00e9riode applicable), tout en corrigeant la cause des d\u00e9ficits de tr\u00e9sorerie.",
+        "D": "Utiliser davantage la protection de d\u00e9couvert, car plus elle est utilis\u00e9e, plus le taux d\u2019int\u00e9r\u00eat diminue g\u00e9n\u00e9ralement avec le temps."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte : la protection de d\u00e9couvert est con\u00e7ue comme solution temporaire pour des \u00e9carts de tr\u00e9sorerie. Une gestion prudente consiste \u00e0 l\u2019utiliser de fa\u00e7on ponctuelle, \u00e0 s\u2019assurer que le compte redevient cr\u00e9diteur selon les param\u00e8tres habituels (au moins une journ\u00e9e sur la p\u00e9riode applicable) et \u00e0 traiter la cause sous-jacente (budget, calendrier de paiements, r\u00e9serve de liquidit\u00e9s, etc.).\n\nA est incorrecte : augmenter la limite peut r\u00e9duire les rejets \u00e0 court terme, mais ne r\u00e8gle pas le d\u00e9s\u00e9quilibre de tr\u00e9sorerie et peut encourager un d\u00e9couvert chronique co\u00fbteux (taux \u00e9lev\u00e9 + frais).\n\nB est incorrecte : un pr\u00eat hypoth\u00e9caire est destin\u00e9 au financement d\u2019un bien immobilier, pas \u00e0 couvrir des d\u00e9penses courantes. M\u00eame si le taux est souvent plus bas, l\u2019outil et l\u2019usage ne correspondent pas; de plus, cela peut allonger la dette et cr\u00e9er un mauvais appariement actif-passif.\n\nD est incorrecte : l\u2019utilisation accrue n\u2019entra\u00eene pas g\u00e9n\u00e9ralement une baisse automatique du taux; au contraire, la protection de d\u00e9couvert est typiquement une forme de cr\u00e9dit co\u00fbteuse. Croire que \u00ab plus on l\u2019utilise, moins \u00e7a co\u00fbte \u00bb est une confusion avec certains produits o\u00f9 la tarification d\u00e9pend du profil, pas du volume d\u2019utilisation.",
+      "generation_metadata": {
+        "batch": 1,
+        "model": "gpt-5.2",
+        "timestamp": "2026-01-06T05:45:06.466312",
+        "chunk_index": 0,
+        "total_chunks": 62,
+        "token_usage": {
+          "prompt_tokens": 4375,
+          "completion_tokens": 2459,
+          "total_tokens": 6834
+        },
+        "total_session_tokens": {
+          "prompt_tokens": 4375,
+          "completion_tokens": 2459,
+          "total_tokens": 6834
+        }
+      },
+      "question_id": "q_0005",
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "1) Alignement contenu/programme: La question \u00e9value un concept courant en services bancaires personnels pertinent aux examens canadiens (usage appropri\u00e9 du d\u00e9couvert, gestion des liquidit\u00e9s, co\u00fbt du cr\u00e9dit \u00e0 court terme). Terminologie ad\u00e9quate (protection de d\u00e9couvert, frais, taux \u00e9lev\u00e9, solde n\u00e9gatif). Fran\u00e7ais correct.\n\n2) Calibration de la difficult\u00e9: Niveau examen ad\u00e9quat. Le candidat doit comprendre le r\u00f4le \u00ab temporaire \u00bb du d\u00e9couvert et relier l\u2019usage chronique \u00e0 une recommandation de gestion (retour au solde cr\u00e9diteur + correction de la cause). Ce n\u2019est pas du trivia, mais reste accessible en 60\u201390 secondes.\n\n3) Comp\u00e9tences cognitives: Teste l\u2019application et l\u2019\u00e9valuation (choisir la recommandation la plus prudente). L\u2019\u00e9limination est possible (hypoth\u00e8que inadapt\u00e9e; baisse de taux par usage = croyance erron\u00e9e), mais la bonne r\u00e9ponse exige de saisir l\u2019intention du produit et la notion d\u2019\u00e9cart de tr\u00e9sorerie.\n\n4) Qualit\u00e9 des distracteurs: Globalement solides et bas\u00e9s sur erreurs fr\u00e9quentes: (A) \u00ab augmenter la limite r\u00e8gle le probl\u00e8me \u00bb, (B) confusion entre types de cr\u00e9dit et usage, (D) fausse intuition sur la tarification. Aucun distracteur n\u2019est grammaticalement incoh\u00e9rent ni de longueur anormale. B est un peu extr\u00eame (hypoth\u00e8que) mais demeure plausible comme mauvaise recommandation que certains pourraient envisager en cherchant un taux plus bas.\n\n5) Pr\u00e9cision num\u00e9rique/computationnelle: Pas de calcul requis; aucun chiffre manquant. Les notions de taux/frais sont qualitatives, donc peu de risques d\u2019ambigu\u00eft\u00e9.\n\n6) R\u00e9alisme du sc\u00e9nario: Tr\u00e8s r\u00e9aliste (client en d\u00e9couvert fr\u00e9quent, frais \u00e9lev\u00e9s, paiements rejet\u00e9s). Contexte professionnel cr\u00e9dible.\n\n7) Anti-mod\u00e8les: Aucun d\u00e9tect\u00e9. Pas de r\u00e9f\u00e9rence au \u00ab texte source \u00bb. Pas de doublons de r\u00e9ponses. Pas d\u2019absolus probl\u00e9matiques. La bonne r\u00e9ponse n\u2019est pas artificiellement la plus longue de fa\u00e7on flagrante (elle est un peu plus d\u00e9taill\u00e9e, mais les autres options sont aussi compl\u00e8tes).\n\n8) Qualit\u00e9 de l\u2019explication: Explication claire et non circulaire. Justifie C et r\u00e9fute chaque distracteur avec une logique financi\u00e8re et d\u2019ad\u00e9quation produit-besoin.\n\n9) Clart\u00e9/lisibilit\u00e9: \u00c9nonc\u00e9 clair. Un l\u00e9ger flou demeure sur \u00ab p\u00e9riode applicable \u00bb (cela d\u00e9pend des politiques bancaires), mais l\u2019intention p\u00e9dagogique reste compr\u00e9hensible et n\u2019emp\u00eache pas de r\u00e9pondre.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.78,
+          "cognitive_skill": 0.76,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.88,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.9,
+          "clarity": 0.82,
+          "overall": 0.86,
+          "_token_usage": {
+            "prompt_tokens": 2223,
+            "completion_tokens": 858,
+            "total_tokens": 3081
+          }
+        },
+        "timestamp": "2026-01-06T05:46:43.162523"
+      }
+    }
+  ],
+  "total": 2,
+  "export_timestamp": "2026-01-06T05:48:23.401578"
+}

@@ -1,0 +1,1662 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre et Ruth Miller vous consultent pour ouvrir des comptes et \u00e9laborer un plan de gestion de patrimoine. Outre les renseignements minimaux exig\u00e9s par la r\u00e9glementation, quel(s) renseignement(s) suppl\u00e9mentaire(s) devez\u2011vous absolument recueillir pour concevoir un plan de placement appropri\u00e9 ?",
+      "options": {
+        "A": "Leur(s) objectif(s) financier(s) et priorit\u00e9(s), horizon de placement, profil de risque, besoins de liquidit\u00e9, situation financi\u00e8re d\u00e9taill\u00e9e (actifs, passifs, revenus), et contraintes fiscales et successorales.",
+        "B": "Les d\u00e9tails de l'allocation d'actifs actuelle, performances historiques, frais, rendement et composition des placements existants pour ajuster la strat\u00e9gie, en se fondant sur l'historique et la structure du portefeuille.",
+        "C": "Les renseignements complets d'identit\u00e9, de conformit\u00e9 AML/KYC, les mandats, procurations, b\u00e9n\u00e9ficiaires, documents fiscaux et autorisations de communication, afin d'assurer la conformit\u00e9 r\u00e9glementaire et l'acc\u00e8s op\u00e9rationnel aux comptes.",
+        "D": "\u00c9valuer principalement le profil de risque par questionnaire standard, la tol\u00e9rance aux pertes et la capacit\u00e9 financi\u00e8re, et calibrer l'allocation sur ces r\u00e9sultats, en consid\u00e9rant secondairement les objectifs et l'horizon."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Processus de connaissance approfondie du client (KYC \u00e9largi) et collecte d'informations pour la planification patrimoniale",
+      "difficulty_notes": "Regrouper et prioriser plusieurs types d'informations (objectifs vs donn\u00e9es financi\u00e8res vs contraintes fiscales/succession) rend la question exigeante; il faut reconna\u00eetre l'ensemble minimal n\u00e9cessaire pour un plan complet.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que la conformit\u00e9 documentaire et l'acc\u00e8s op\u00e9rationnel constituent la base essentielle avant toute recommandation, confondant exigences r\u00e9glementaires et \u00e9l\u00e9ments de planification patrimoniale."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Il est logique de s'appuyer sur la structure et la performance du portefeuille existant; un candidat pourrait estimer que ces \u00e9l\u00e9ments suffisent pour r\u00e9\u00e9quilibrer les placements sans approfondir objectifs, horizon ou contraintes fiscales."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les questionnaires de tol\u00e9rance au risque sont courants et paraissent d\u00e9terminants; un candidat peut privil\u00e9gier cette mesure quantitative et en d\u00e9duire une allocation, au risque de sous-pond\u00e9rer buts, horizon et contraintes fiscales."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:44:26.023076",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Elle \u00e9num\u00e8re les \u00e9l\u00e9ments essentiels \u2014 objectifs et priorit\u00e9s, horizon de placement, profil de risque, besoins de liquidit\u00e9, situation financi\u00e8re d\u00e9taill\u00e9e et contraintes fiscales et successorales \u2014 n\u00e9cessaires pour calibrer l'allocation d'actifs, la gestion des liquidit\u00e9s, et la planification successorale. Ces donn\u00e9es forment le KYC \u00e9largi indispensable pour concevoir un plan de placement adapt\u00e9 aux besoins et contraintes des clients. Pourquoi C est incorrecte: Ce sont des renseignements r\u00e9glementaires et op\u00e9rationnels indispensables, mais ils ne renseignent pas sur les objectifs, l'horizon et les contraintes financi\u00e8res requis pour la planification patrimoniale. Pourquoi B est incorrecte: L'analyse du portefeuille existant aide l'ajustement, mais sans objectifs, horizon et contraintes elle ne suffit pas \u00e0 d\u00e9finir une strat\u00e9gie appropri\u00e9e. Pourquoi D est incorrecte: S'appuyer principalement sur un questionnaire de risque n\u00e9glige l'importance des objectifs, de l'horizon et des contraintes fiscales/succession qui d\u00e9terminent l'ad\u00e9quation du plan.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.729926",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) content_alignment (0.95) : La question est bien ancr\u00e9e dans le domaine KYC/suitabilit\u00e9 et planification patrimoniale, utilise la terminologie attendue (objectifs, horizon, profil de risque, liquidit\u00e9s, fiscalit\u00e9, succession) et est en bon fran\u00e7ais. Elle correspond clairement au contenu d'un module sur l'\u00e9valuation client et l'\u00e9laboration d'un plan de placement.\n\n2) difficulty_calibration (0.80) : Le niveau est appropri\u00e9 pour un examen r\u00e9glementaire \u2014 il exige de distinguer diff\u00e9rents types d'informations (r\u00e9glementaires vs. planification) plut\u00f4t que de r\u00e9citer une d\u00e9finition simple. Ce n'est pas excessivement difficile; un candidat pr\u00e9par\u00e9 peut r\u00e9pondre dans le temps imparti (\u224860\u201390 s). Le questionnement n'implique pas de calculs complexes mais requiert du raisonnement appliqu\u00e9.\n\n3) cognitive_skill (0.80) : La question teste l'application et l'analyse \u2014 le candidat doit \u00e9valuer quelles informations sont r\u00e9ellement n\u00e9cessaires pour concevoir une strat\u00e9gie de placement (au\u2011del\u00e0 des exigences op\u00e9rationnelles). Elle force un processus d'exclusion logique entre r\u00e9ponses plausibles.\n\n4) distractor_quality (0.90) : Les distracteurs sont cr\u00e9dibles et bas\u00e9s sur des erreurs courantes : confondre conformit\u00e9 op\u00e9rationnelle (C) avec ad\u00e9quation strat\u00e9gique, se focaliser sur l'historique de portefeuille (B) ou sur le seul questionnaire de risque (D). Aucun distracteur n'est absurde ou grammaticalement incorrect. La diversit\u00e9 des types d'erreur cognitive est bien repr\u00e9sent\u00e9e.\n\n5) numerical_accuracy (1.00) : Crit\u00e8re non applicable ici (aucun calcul requis). Il n'y a aucune ambigu\u00eft\u00e9 num\u00e9rique ni hypoth\u00e8se cach\u00e9e.\n\n6) scenario_realism (1.00) : Le sc\u00e9nario (clients souhaitant ouvrir des comptes et \u00e9tablir un plan patrimonial) est r\u00e9aliste et professionnel. Les informations donn\u00e9es sont raisonnables pour une question de ce type et la situation refl\u00e8te la pratique conseil au d\u00e9tail.\n\n7) anti_pattern_detection (0.90) : On note une l\u00e9g\u00e8re diff\u00e9rence de longueur entre les options (A et C plus longues), A \u00e9tant un peu plus d\u00e9velopp\u00e9e, ce qui peut constituer un indice. Toutefois, les autres options sont suffisamment substantielles pour masquer ce biais; il n'y a pas d'absolu inappropri\u00e9 ni de r\u00e9p\u00e9tition de pattern \u00e9vident.\n\n8) explanation_quality (0.95) : L'explication fournie est claire et p\u00e9dagogique : elle justifie pourquoi A est compl\u00e8te et pourquoi C/B/D sont insuffisantes. Pour un usage p\u00e9dagogique, on pourrait d\u00e9velopper l\u00e9g\u00e8rement l'explication des distracteurs (par ex. pr\u00e9ciser quel \u00e9l\u00e9ment exact manque dans B ou pourquoi D est insuffisant), mais l'explication actuelle est correcte et utile.\n\n9) clarity (0.95) : La formulation est claire, professionnelle et en bon fran\u00e7ais. Il n'y a pas de r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou \u00e0 la source. La consigne et les options sont compr\u00e9hensibles.\n\nConclusion g\u00e9n\u00e9rale : Question de qualit\u00e9 \u00e9lev\u00e9e, adapt\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle \u00e9value des comp\u00e9tences de jugement pertinent pour la pratique du conseil et comporte des distracteurs r\u00e9alistes. Quelques am\u00e9liorations mineures possibles (voir suggestions) pour \u00e9liminer tout infime indice de longueur et enrichir l'apprentissage.\n",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2426,
+            "completion_tokens": 2217,
+            "total_tokens": 4643
+          }
+        },
+        "timestamp": "2026-01-07T13:04:14.957146"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Lors de l\u2019ouverture d\u2019un compte, quelles obligations d\u00e9coulent de la Loi sur le recyclage des produits de la criminalit\u00e9 et le financement des activit\u00e9s terroristes (LRPCFAT) et de la r\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb de l\u2019organisme de r\u00e9glementation ?",
+      "options": {
+        "A": "V\u00e9rifier l\u2019identit\u00e9, collecter les informations minimales KYC et exiger une preuve document\u00e9e de la provenance des fonds au moment de l\u2019ouverture, y compris lorsqu\u2019aucun \u00e9l\u00e9ment de risque n\u2019est pr\u00e9sent.",
+        "B": "V\u00e9rifier l\u2019identit\u00e9 avec une pi\u00e8ce d\u2019identit\u00e9 avec photo, recueillir des renseignements fiscaux d\u00e9taill\u00e9s (revenu, statut fiscal, d\u00e9clarations ant\u00e9rieures) et transmettre ces donn\u00e9es \u00e0 l\u2019Agence du revenu pour conformit\u00e9.",
+        "C": "V\u00e9rifier l\u2019identit\u00e9, effectuer le filtrage PEP/sanctions et d\u00e9clarer \u00e0 CANAFE l\u2019ouverture d\u2019un compte impliquant un client \u00e9tranger, en consid\u00e9rant par principe qu\u2019un compte international est \u00e0 risque \u00e9lev\u00e9.",
+        "D": "V\u00e9rifier l\u2019identit\u00e9 du client au moyen d\u2019une pi\u00e8ce d\u2019identit\u00e9 avec photo valide, recueillir les renseignements minimaux exig\u00e9s par l\u2019OCRI pour la KYC et d\u00e9clarer \u00e0 CANAFE toute op\u00e9ration importante ou suspecte."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Obligations de v\u00e9rification d'identit\u00e9 et de d\u00e9claration (LRPCFAT) et exigences minimales KYC de l\u2019OCRI",
+      "difficulty_notes": "La question peut pr\u00eater \u00e0 confusion entre obligations f\u00e9d\u00e9rales (d\u00e9claration/identification) et obligations sectorielles (exigences minimales KYC); il faut distinguer les r\u00f4les compl\u00e9mentaires.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond les obligations KYC/AML avec les exigences fiscales; un candidat peut penser que la conformit\u00e9 implique obligatoirement la transmission des donn\u00e9es \u00e0 l\u2019ARC."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La diligence sur la provenance des fonds existe pour les risques \u00e9lev\u00e9s; on peut \u00e0 tort estimer qu\u2019elle doit \u00eatre obtenue syst\u00e9matiquement d\u00e8s l\u2019ouverture."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Les clients \u00e9trangers peuvent pr\u00e9senter des risques accrus; un candidat peut croire \u00e0 tort que toute ouverture internationale doit \u00eatre signal\u00e9e \u00e0 CANAFE."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:44:26.023076",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Elle \u00e9nonce les obligations essentielles : v\u00e9rifier l\u2019identit\u00e9 au moyen d\u2019une pi\u00e8ce d\u2019identit\u00e9 avec photo, recueillir les renseignements KYC minimaux exig\u00e9s par l\u2019OCRI et d\u00e9clarer \u00e0 CANAFE les op\u00e9rations importantes ou suspectes, ce qui correspond aux exigences combin\u00e9es de la LRPCFAT et de la r\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb. Le raisonnement cl\u00e9 est que l\u2019obligation porte sur l\u2019identification formelle, la collecte KYC minimale et la d\u00e9claration d\u2019op\u00e9rations suspectes, sans imposer syst\u00e9matiquement d\u2019autres contr\u00f4les exhaustifs \u00e0 l\u2019ouverture. Pourquoi B est incorrecte: Elle impose la collecte et la transmission de renseignements fiscaux d\u00e9taill\u00e9s, ce qui d\u00e9passe les obligations KYC/LRPCFAT. Pourquoi A est incorrecte: Elle exige syst\u00e9matiquement une preuve document\u00e9e de provenance des fonds \u00e0 l\u2019ouverture, alors que la preuve de provenance est requise en fonction du risque ou pour certaines op\u00e9rations, pas automatiquement. Pourquoi C est incorrecte: Le filtrage PEP/sanctions est requis, mais on ne doit pas d\u00e9clarer automatiquement toute ouverture de compte \u00e9tranger \u00e0 CANAFE ni consid\u00e9rer par principe tout compte international comme \u00e0 risque \u00e9lev\u00e9.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.730920",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement du contenu (0.95) : La question porte directement sur les obligations AML/KYC \u00e0 l\u2019ouverture d\u2019un compte en vertu de la LRPCFAT et d\u2019une r\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb \u2014 terminologie et concepts pertinents (identification, renseignements KYC, d\u00e9claration \u00e0 CANAFE) sont utilis\u00e9s. Le sujet est appropri\u00e9 pour un examen de finance r\u00e9glementaire canadienne.\n\n2) Calibration de la difficult\u00e9 (0.80) : La question exige une connaissance appliqu\u00e9e (quelle obligation est requise syst\u00e9matiquement vs au cas par cas) et l\u2019exclusion de distracteurs plausibles. Ce niveau est adapt\u00e9 \u00e0 un examen professionnel (temps de r\u00e9solution raisonnable \u2248 60\u201390 s). Elle n\u2019est pas purement triviale et inclut des exceptions/r\u00e8gles conditionnelles.\n\n3) Ciblage des comp\u00e9tences cognitives (0.85) : Elle teste l\u2019application et l\u2019analyse (comparer obligations l\u00e9gales vs ce qui exc\u00e8de les obligations). La bonne r\u00e9ponse ne se devine pas uniquement par un mot\u2011cl\u00e9; le candidat doit raisonner par \u00e9limination.\n\n4) Qualit\u00e9 des distracteurs (0.85) : Les distracteurs A, B et C sont plausibles et refl\u00e8tent des erreurs courantes (exiger la provenance des fonds syst\u00e9matiquement, transmettre des donn\u00e9es fiscales \u00e0 l\u2019ARC, d\u00e9clarer automatiquement toute ouverture de compte \u00e9tranger). Ils ne sont pas absurdes et sont bien formul\u00e9s.\n\n5) Pr\u00e9cision num\u00e9rique (1.00) : Aucun \u00e9l\u00e9ment num\u00e9rique n\u2019\u00e9tait requis pour cette question ; il n\u2019y a donc pas d\u2019ambigu\u00eft\u00e9 ni d\u2019erreur li\u00e9e aux nombres. La note maximale est appropri\u00e9e pour ce type de question conceptuelle.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : La question est r\u00e9aliste et professionnelle pour le contexte d\u2019ouverture de compte bancaire/financier. Le format conceptuel est acceptable pour ce th\u00e8me.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.80) : La question \u00e9vite la plupart des anti\u2011mod\u00e8les classiques (pas d\u2019\u00ab\u2009toujours/jamais\u2009\u00bb trompeurs dans la bonne r\u00e9ponse). On note toutefois une l\u00e9g\u00e8re asym\u00e9trie : A et B contiennent des formulations plus absolues, ce qui est volontaire pour les distinguer comme incorrectes. La longueur des options est comparable.\n\n8) Qualit\u00e9 de l\u2019explication (0.90) : L\u2019explication fournie est claire et p\u00e9dagogique : elle pr\u00e9cise pourquoi D est correcte et explique bri\u00e8vement pourquoi A, B et C sont incorrectes. Elle pourrait toutefois \u00eatre enrichie (voir suggestions) en mentionnant explicitement l\u2019obligation de filtrage PEP/sanctions, la conservation des documents et la nature fond\u00e9e\u2011sur\u2011le\u2011risque des mesures renforc\u00e9es.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.90) : Le fran\u00e7ais est correct et la question est compr\u00e9hensible. Une petite source potentielle d\u2019ambigu\u00eft\u00e9 est l\u2019abr\u00e9viation \"OCRI\" (utilis\u00e9e en option D) \u2014 son sens n\u2019est pas universellement reconnu. Sinon, l\u2019item est bien formul\u00e9.\n\nConclusion globale : La question est de bonne qualit\u00e9 et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle couvre un point central (quelles obligations s\u2019appliquent \u00e0 l\u2019ouverture d\u2019un compte) avec des distracteurs plausibles et une explication utile. L\u2019item peut \u00eatre approuv\u00e9 tel quel, avec quelques am\u00e9liorations propos\u00e9es ci\u2011dessous pour maximiser la pr\u00e9cision p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2554,
+            "completion_tokens": 2654,
+            "total_tokens": 5208
+          }
+        },
+        "timestamp": "2026-01-07T13:04:21.468854"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Un client de 62 ans, conservateur, poss\u00e8de un profil de risque faible et un horizon de retraite fixe. Il demande l\u2019achat imm\u00e9diat d\u2019un produit structur\u00e9 \u00e0 effet de levier risqu\u00e9 via un compte sur marge. Quelle est la premi\u00e8re action appropri\u00e9e du conseiller si l\u2019op\u00e9ration semble non convenir ?",
+      "options": {
+        "A": "Demander au client de signer un accus\u00e9 de r\u00e9ception des risques li\u00e9s au produit et au compte sur marge, mettre \u00e0 jour le KYC, puis ex\u00e9cuter l\u2019ordre si le client confirme qu\u2019il comprend et accepte le risque.",
+        "B": "Refuser l\u2019ordre, expliquer qu\u2019il semble inappropri\u00e9, mettre \u00e0 jour le KYC et proposer une alternative plus conservatrice; si le client insiste, diff\u00e9rer l\u2019ex\u00e9cution et laisser le client confirmer apr\u00e8s r\u00e9flexion.",
+        "C": "Avertir le client que l\u2019op\u00e9ration ne semble pas lui convenir, v\u00e9rifier et mettre \u00e0 jour les renseignements KYC pertinents et, si le client insiste, consulter un sup\u00e9rieur ou le service de conformit\u00e9 avant d\u2019ex\u00e9cuter l\u2019ordre.",
+        "D": "Mettre \u00e0 jour le KYC, expliquer les risques et proposer de r\u00e9duire l\u2019effet de levier ou d\u2019utiliser un compte non-marge; si le client maintient sa demande, documenter son choix et ex\u00e9cuter l\u2019ordre."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Obligation de convenance, mise \u00e0 jour du KYC et escalation en cas d\u2019ordre non convenable",
+      "difficulty_notes": "N\u00e9cessite de distinguer l\u2019obligation d\u2019avertir et de mettre \u00e0 jour le dossier KYC de l\u2019option d\u2019ex\u00e9cuter l\u2019ordre sous contrainte du client; attention aux proc\u00e9dures d\u2019escalade obligatoires.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Appara\u00eet comme une r\u00e9ponse prudente : obtenir un accus\u00e9 de risque et mettre \u00e0 jour le KYC sont des \u00e9tapes r\u00e9elles, donc un candidat peut penser qu\u2019un consentement sign\u00e9 suffit pour ex\u00e9cuter."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Semble prot\u00e9ger le client en proposant une alternative et un d\u00e9lai de r\u00e9flexion ; un candidat peut confondre le devoir de convenance avec le simple droit du client \u00e0 d\u00e9cider apr\u00e8s d\u00e9lai plut\u00f4t qu\u2019avec une escalation formelle."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise une mesure concr\u00e8te (r\u00e9duction d\u2019effet de levier) qui para\u00eet appropri\u00e9e ; un candidat peut estimer qu\u2019adapter le produit rend l\u2019op\u00e9ration convenable sans passer par la conformit\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:47:03.373330",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le conseiller doit d'abord avertir le client que l'op\u00e9ration semble non convenable, mettre \u00e0 jour les renseignements KYC pertinents et, si le client insiste, consulter un sup\u00e9rieur ou le service de conformit\u00e9 avant d'ex\u00e9cuter l'ordre. Cela refl\u00e8te l'obligation de convenance: ne pas ex\u00e9cuter automatiquement une transaction risqu\u00e9e incompatible avec le profil faible et l'horizon fixe du client, tout en documentant et en escaladant la situation pour prot\u00e9ger le client et l'entreprise.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.731955",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien tourn\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Le sc\u00e9nario est r\u00e9aliste (client \u00e2g\u00e9, profil conservateur, produit risqu\u00e9 \u00e0 effet de levier demand\u00e9 sur compte sur marge) et exige du candidat un jugement professionnel (concordance / obligation de convenance, mise \u00e0 jour du KYC, escalade). La bonne r\u00e9ponse (C) est logique et conforme aux bonnes pratiques : avertir le client, v\u00e9rifier et mettre \u00e0 jour le KYC, et escalader \u00e0 un sup\u00e9rieur/service conformit\u00e9 si le client insiste.\n\nCommentaires d\u00e9taill\u00e9s par crit\u00e8re :\n- Alignement du contenu (0.90) : La question utilise la terminologie pertinente (KYC, compte sur marge, convenance) et couvre un th\u00e8me central des programmes: l'\u00e9valuation de convenance et l'escalade. Elle n'exc\u00e8de pas le champ attendu. \n- Calibration de la difficult\u00e9 (0.90) : Niveau adapt\u00e9 \u00e0 un examen professionnel : demande une application et un jugement multi-\u00e9tape plut\u00f4t qu'un mot-cl\u00e9 unique. Temps requis r\u00e9aliste. \n- Comp\u00e9tences cognitives (0.90) : Teste l'\u00e9valuation et la prise de d\u00e9cision professionnelle; oblige \u00e0 \u00e9liminer des options plausibles. \n- Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont globalement plausibles et refl\u00e8tent des erreurs courantes. Toutefois, B contient une incoh\u00e9rence (refuser l'ordre puis, si le client insiste, diff\u00e9rer l'ex\u00e9cution) qui peut pr\u00eater \u00e0 confusion. A et D repr\u00e9sentent des pi\u00e8ges r\u00e9alistes (se fier uniquement \u00e0 une signature de reconnaissance de risque, ou ex\u00e9cuter malgr\u00e9 l'inad\u00e9quation apr\u00e8s documentation), ce qui est bon. \n- Pr\u00e9cision num\u00e9rique (1.00) : Non applicable pour un item qualitatif, mais aucune donn\u00e9e chiffr\u00e9e manquante ou ambigu\u00eb. \n- R\u00e9alisme du sc\u00e9nario (1.00) : Profil et produit cr\u00e9dibles; sc\u00e9nario refl\u00e8te une situation professionnelle courante. \n- D\u00e9tection des anti-mod\u00e8les (0.85) : Pas d'utilisation d'absolus probl\u00e9matiques, pas de r\u00e9p\u00e9tition \u00e9vidente de pattern. Les options varient suffisamment. Une l\u00e9g\u00e8re diff\u00e9rence de longueur entre options existe mais n'est pas probl\u00e9matique. \n- Qualit\u00e9 de l'explication (0.80) : L'explication fournie est correcte et concise : elle justifie la n\u00e9cessit\u00e9 d'avertir le client, de mettre \u00e0 jour le KYC et d'escalader. Pour une valeur p\u00e9dagogique accrue, il faudrait expliquer pourquoi chaque distracteur est incorrect ou dans quelles circonstances certains \u00e9l\u00e9ments des distracteurs pourraient \u00eatre acceptables. \n- Clart\u00e9 et lisibilit\u00e9 (1.00) : Fran\u00e7ais correct, formulations claires, aucune r\u00e9f\u00e9rence inappropri\u00e9e \u00e0 un \u00ab texte source \u00bb.\n\nConclusion : Question approuv\u00e9e. Elle est adapt\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadiens, car elle teste des comp\u00e9tences de jugement conformes aux obligations de convenance et de conformit\u00e9.\n",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.8,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2359,
+            "completion_tokens": 2298,
+            "total_tokens": 4657
+          }
+        },
+        "timestamp": "2026-01-07T13:04:16.799083"
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Lors de l\u2019ouverture d\u2019un compte au nom d\u2019une soci\u00e9t\u00e9, quelles v\u00e9rifications minimales sp\u00e9cifiques doit effectuer le courtier membre concernant la personne morale ?",
+      "options": {
+        "A": "Confirmer l\u2019existence juridique via l\u2019extrait des constitutions, v\u00e9rifier la nature de l\u2019activit\u00e9 et collecter les noms des administrateurs seulement si ceux-ci figurent sur les documents transmis par la soci\u00e9t\u00e9.",
+        "B": "Identifier l\u2019identit\u00e9 de tout actionnaire d\u00e9tenant au moins 10 % des droits de vote \u00e0 la date d\u2019ouverture, recenser les administrateurs dans les 30 jours et v\u00e9rifier l\u2019existence et l\u2019activit\u00e9 \u00e9conomique d\u00e9clar\u00e9e de la soci\u00e9t\u00e9.",
+        "C": "\u00c9tablir l\u2019identit\u00e9 de tout propri\u00e9taire v\u00e9ritable d\u00e9tenant au moins 25 % des droits de vote, obtenir les noms des administrateurs dans les 30 jours et v\u00e9rifier l\u2019existence et la nature de l\u2019activit\u00e9 de la soci\u00e9t\u00e9.",
+        "D": "Recueillir l\u2019identit\u00e9 de tous les mandataires autoris\u00e9s et signataires du compte, obtenir la liste des administrateurs sous 30 jours et v\u00e9rifier l\u2019activit\u00e9 commerciale, sans pr\u00e9ciser l\u2019identit\u00e9 des b\u00e9n\u00e9ficiaires effectifs."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Exigences KYC pour comptes de personnes morales (propri\u00e9taire v\u00e9ritable, administrateurs, v\u00e9rification d\u2019existence)",
+      "difficulty_notes": "Peut pr\u00eater \u00e0 confusion entre seuils de propri\u00e9t\u00e9 (25 %) et autres obligations; l\u2019exigence de 30 jours pour les administrateurs est un d\u00e9lai souvent oubli\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "La r\u00e9duction du seuil semble plus prudente et certains candidats confondent diff\u00e9rents seuils r\u00e9glementaires ou pays, rendant l\u2019option vraisemblable mais incorrecte."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Appuie une v\u00e9rification documentaire logique mais n\u00e9glige l\u2019obligation proactive d\u2019identifier les b\u00e9n\u00e9ficiaires effectifs \u226525 %; plausible comme proc\u00e9dure partielle mais insuffisante."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond les mandataires autoris\u00e9s et les b\u00e9n\u00e9ficiaires effectifs \u2014 la v\u00e9rification des signataires est pertinente mais ne remplace pas l\u2019identification des propri\u00e9taires v\u00e9ritables."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:47:03.373330",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le courtier doit identifier tout propri\u00e9taire v\u00e9ritable d\u00e9tenant au moins 25 % des droits de vote, obtenir les noms des administrateurs dans les 30 jours et v\u00e9rifier l\u2019existence et la nature de l\u2019activit\u00e9 de la soci\u00e9t\u00e9 comme v\u00e9rifications KYC minimales. Ces \u00e9l\u00e9ments \u00e9tablissent la propri\u00e9t\u00e9, le contr\u00f4le et la l\u00e9gitimit\u00e9 n\u00e9cessaires pour \u00e9valuer le risque et assurer le suivi continu. Pourquoi B est incorrecte: le seuil indiqu\u00e9 (10 %) est trop bas par rapport \u00e0 l'exigence de 25 %. Pourquoi A est incorrecte: elle n\u00e9glige l'identification proactive des b\u00e9n\u00e9ficiaires effectifs et limite la v\u00e9rification des administrateurs aux seuls documents fournis. Pourquoi D est incorrecte: elle omet la collecte de l'identit\u00e9 des b\u00e9n\u00e9ficiaires effectifs en se concentrant seulement sur mandataires et signataires.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.731955",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement de bonne qualit\u00e9 et adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire canadienne. Elle traite d\u2019un point pratique et central des v\u00e9rifications KYC lors de l\u2019ouverture d\u2019un compte pour une personne morale (seuil de 25 %, d\u00e9lai pour les administrateurs, v\u00e9rification de l\u2019existence et de la nature de l\u2019activit\u00e9). Points forts :\n- Contenu pertinent et bien align\u00e9 sur les th\u00e9matiques KYC/AML (propri\u00e9t\u00e9, contr\u00f4le, existence l\u00e9gale, activit\u00e9 \u00e9conomique).\n- Distracteurs plausibles et fond\u00e9s sur des erreurs communes (seuil erron\u00e9, focalisation sur signataires, d\u00e9pendance aux documents fournis).\n- Chiffres et d\u00e9lais fournis (25 %, 30 jours) sont clairs et non ambigus.\n- Explication fournie identifie correctement la bonne option et explique succinctement pourquoi les autres options sont incorrectes.\nAspects \u00e0 am\u00e9liorer :\n- Le niveau cognitif est surtout de reconnaissance/m\u00e9morisation (rappel de seuils et d\u00e9lais). Pour un examen de niveau \u00e9lev\u00e9, la question demeure valide mais n\u2019exige pas un raisonnement multi-\u00e9tapes approfondi.\n- Termes \u00e0 uniformiser : le texte emploie \u00ab propri\u00e9taire v\u00e9ritable \u00bb et \u00ab b\u00e9n\u00e9ficiaires effectifs \u00bb ; il serait pr\u00e9f\u00e9rable d\u2019utiliser un seul terme coh\u00e9rent (par ex. \u00ab b\u00e9n\u00e9ficiaire effectif / propri\u00e9taire v\u00e9ritable (b\u00e9n\u00e9ficiaire effectif) \u00bb) pour \u00e9viter toute confusion.\n- Petite maladresse terminologique en fran\u00e7ais : \u00ab extrait des constitutions \u00bb est peu courant au Canada francophone ; pr\u00e9f\u00e9rer \u00ab certificat de constitution / certificat d\u2019incorporation / statuts constitutifs \u00bb selon le contexte.\n- L\u2019explication pourrait ajouter une courte r\u00e9f\u00e9rence normative (ex. mentionner l\u2019obligation r\u00e9glementaire applicable au secteur) dans le corrig\u00e9 d\u2019examen pour l\u2019apprentissage, sans toutefois citer \u00ab selon le texte \u00bb (ce que la consigne interdit).",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.72,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2448,
+            "completion_tokens": 1981,
+            "total_tokens": 4429
+          }
+        },
+        "timestamp": "2026-01-07T13:04:11.759563"
+      }
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Nommez trois situations pr\u00e9cises qui obligent \u00e0 mettre \u00e0 jour la demande d\u2019ouverture de compte existante.",
+      "options": {
+        "A": "Variation importante de la valeur d'un placement individuel, vente d'un actif significatif, ou r\u00e9ception d'un h\u00e9ritage avant clarification compl\u00e8te de l'origine des fonds.",
+        "B": "Ajout ou retrait d'un mandataire ou d'une procuration, modification de la signature autoris\u00e9e, et changement verbal de la tol\u00e9rance au risque sans documentation formelle.",
+        "C": "Changement d'adresse lorsqu'on d\u00e9m\u00e9nage dans la m\u00eame province, modification du num\u00e9ro de t\u00e9l\u00e9phone ou de l'adresse courriel, et ajustement mineur de la r\u00e9partition d'actifs.",
+        "D": "Changement d\u2019adresse entra\u00eenant un d\u00e9m\u00e9nagement dans une autre province/territoire, nouvelle situation matrimoniale ou d\u2019emploi, et changement majeur de la situation financi\u00e8re."
+      },
+      "correct_answer": "D",
+      "concept_tested": "\u00c9v\u00e9nements d\u00e9clencheurs de mise \u00e0 jour des renseignements KYC et de la demande d\u2019ouverture de compte",
+      "difficulty_notes": "Il faut reconna\u00eetre quels changements sont \u00ab importants \u00bb et d\u00e9clenchent une mise \u00e0 jour (ex. province, emploi, finances) contrairement aux modifications mineures.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait estimer qu'un simple changement d'adresse intra-provincial ou des coordonn\u00e9es requiert la m\u00eame mise \u00e0 jour KYC qu'un d\u00e9m\u00e9nagement interprovincial, et confondre un ajustement d'actifs mineur avec une variation financi\u00e8re majeure."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "On confond souvent les modifications des autorit\u00e9s de compte avec les d\u00e9clencheurs KYC : ajouter un mandataire affecte la tenue du compte mais n'implique pas syst\u00e9matiquement la mise \u00e0 jour compl\u00e8te de la demande d'ouverture."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut consid\u00e9rer qu'un mouvement notable sur un seul actif ou une succession en attente constitue un changement majeur de situation financi\u00e8re, alors que la r\u00e8gle porte sur une modification significative et durable de la situation globale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:47:03.373330",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Ces trois exemples (d\u00e9m\u00e9nagement interprovincial, changement de situation matrimoniale ou d'emploi, et modification majeure de la situation financi\u00e8re) sont des \u00e9v\u00e9nements qui modifient substantiellement la r\u00e9sidence fiscale, le profil de risque ou la capacit\u00e9 financi\u00e8re du client et n\u00e9cessitent donc une mise \u00e0 jour formelle des renseignements KYC et de la demande d\u2019ouverture. En pratique, ces changements affectent la convenance des recommandations et les obligations r\u00e9glementaires de tenue de dossier, d'o\u00f9 l'obligation de mettre \u00e0 jour le dossier client. Pourquoi C est incorrecte: Il s'agit de changements mineurs de contact ou d'ajustements d'allocation qui n'exigent pas n\u00e9cessairement une mise \u00e0 jour formelle de la demande d\u2019ouverture. Pourquoi B est incorrecte: Bien que l'ajout/retrait d'un mandataire ou la modification de signature exigent des formalit\u00e9s, l'\u00e9l\u00e9ment \u00abchangement verbal de tol\u00e9rance au risque sans documentation\u00bb n'est pas un d\u00e9clencheur valide car les changements doivent \u00eatre document\u00e9s. Pourquoi A est incorrecte: Il confond fluctuations de valeur et v\u00e9rifications ponctuelles ou diligences sur l'origine des fonds avec les \u00e9v\u00e9nements qui imposent la mise \u00e0 jour formelle du profil KYC.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.732946",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente pour la th\u00e9matique KYC/Mise \u00e0 jour des renseignements client et est formul\u00e9e en bon fran\u00e7ais. La bonne r\u00e9ponse (D) est bien choisie et l'explication fournie justifie clairement pourquoi D est la meilleure option et pourquoi les autres options sont incorrectes. D\u00e9tails par crit\u00e8re :\n\n1) Alignement contenu (0.90) : La question s'aligne directement sur les obligations de tenue de dossier et de mise \u00e0 jour des renseignements client (KYC/AML). La terminologie est appropri\u00e9e (mise \u00e0 jour de la demande d'ouverture, situation financi\u00e8re, r\u00e9sidence). Score \u00e9lev\u00e9 car la port\u00e9e est correcte pour du mat\u00e9riel de finance r\u00e9glementaire canadienne.\n\n2) Calibration de la difficult\u00e9 (0.80) : Niveau adapt\u00e9 examen \u2014 le candidat doit appliquer la logique KYC et proc\u00e9der \u00e0 une \u00e9limination. Ce n'est pas du simple rep\u00e9rage d'un mot-cl\u00e9, mais l'effort requis reste raisonnable pour un MCQ (60\u201390 s).\n\n3) Ciblage des comp\u00e9tences (0.80) : La question demande application et jugement professionnel (quels \u00e9v\u00e9nements n\u00e9cessitent une mise \u00e0 jour). Elle force une logique d'\u00e9limination. Pas de calcul requis, mais le niveau cognitif est ad\u00e9quat.\n\n4) Qualit\u00e9 des distracteurs (0.75) : Les distracteurs sont globalement plausibles et reposent sur erreurs courantes (confusion entre \u00e9v\u00e9nements mineurs et majeurs, m\u00e9lange AML/formalit\u00e9s). Points faibles : B contient un \u00e9l\u00e9ment manifestement invalide (\u00ab changement verbal de tol\u00e9rance au risque sans documentation \u00bb) qui le rend partiellement disqualifi\u00e9 ; A m\u00e9lange fluctuations normales et situations AML, pouvant pr\u00eater \u00e0 confusion. C est un distracteur assez faible (trop clairement compos\u00e9 d'\u00e9l\u00e9ments mineurs). Dans l'ensemble acceptable mais perfectible.\n\n5) Pr\u00e9cision num\u00e9rique (1.00) : Pas d'\u00e9l\u00e9ments num\u00e9riques requis ici \u2014 crit\u00e8re rempli.\n\n6) R\u00e9alisme du sc\u00e9nario (0.90) : Sc\u00e9narios/propositions professionnels et r\u00e9alistes. Les exemples cit\u00e9s (d\u00e9m\u00e9nagement interprovincial, changement matrimonial/emploi, changement majeur financier) sont des d\u00e9clencheurs r\u00e9alistes de mise \u00e0 jour KYC.\n\n7) D\u00e9tection d'anti-mod\u00e8les (0.90) : Pas d'usage inappropri\u00e9 de termes absolus, pas de pattern \u00e9vident d'indice de bonne r\u00e9ponse (longueur des options comparable), pas de formulations dupliqu\u00e9es. L'option correcte n'est pas sensiblement plus longue.\n\n8) Qualit\u00e9 de l'explication (0.85) : L'explication justifie la correction de D et fournit raisons p\u00e9dagogiques pour le rejet des autres options. Elle pourrait gagner en pr\u00e9cision (p.ex. pr\u00e9ciser que certains changements de contact n\u00e9cessitent une mise \u00e0 jour administrative m\u00eame s'ils ne modifient pas le profil KYC), mais elle est d\u00e9j\u00e0 utile.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.90) : Question et options sont claires et grammaticalement correctes (\u00e0 l'exception d'encodages Unicode visibles dans l'\u00e9nonc\u00e9 fourni, \u00e0 corriger). L'intitul\u00e9 est pr\u00e9cis (\u00ab Nommez trois situations pr\u00e9cises \u00bb) et obligatoire pour un MCQ \u00e0 choix multiple.\n\nConclusion : La question est bien con\u00e7ue et appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne. Elle m\u00e9rite approbation apr\u00e8s quelques l\u00e9g\u00e8res am\u00e9liorations destin\u00e9es \u00e0 renforcer la qualit\u00e9 des distracteurs et la pr\u00e9cision de l'explication.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.86,
+          "_token_usage": {
+            "prompt_tokens": 2368,
+            "completion_tokens": 2534,
+            "total_tokens": 4902
+          }
+        },
+        "timestamp": "2026-01-07T13:04:43.617669"
+      }
+    },
+    {
+      "question_id": "q_0007",
+      "question": "Un client de 33 ans vous dit vouloir acheter une maison dans 3 ans et prendre sa retraite \u00e0 63 ans. Quelle est l\u2019action la plus appropri\u00e9e pour commencer l\u2019\u00e9laboration d\u2019un plan de gestion de patrimoine ?",
+      "options": {
+        "A": "D\u00e9finir et hi\u00e9rarchiser ses buts (primaires, secondaires, tertiaires) puis \u00e9tablir des objectifs de rendement distincts et compatibles avec l\u2019horizon et le profil de risque pour chaque cat\u00e9gorie d\u2019\u00e9pargne.",
+        "B": "Maximiser d'abord les cotisations REER pour b\u00e9n\u00e9ficier de la d\u00e9duction fiscale imm\u00e9diate, puis r\u00e9partir l'\u00e9pargne entre comptes enregistr\u00e9s et non enregistr\u00e9s en fonction des rendements attendus.",
+        "C": "Fixer un objectif de rendement unique pour le portefeuille (par ex. 6% annuel) et r\u00e9partir les actifs pour l'atteindre, puis adapter les d\u00e9lais selon les besoins de liquidit\u00e9 du client.",
+        "D": "Construire d'abord une allocation d'actifs en fonction de la tol\u00e9rance au risque et mettre en place une strat\u00e9gie de r\u00e9\u00e9quilibrage annuelle, puis ajuster les objectifs sp\u00e9cifiques pour la maison et la retraite."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Distinction entre buts et objectifs; hi\u00e9rarchisation des objectifs et alignement rendement/risque",
+      "difficulty_notes": "Exige de concilier horizons et tol\u00e9rances divergents (court terme vs long terme) et de choisir si s\u00e9parer l\u2019\u00e9pargne par objectif ou utiliser une strat\u00e9gie globale.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La logique fiscale de privil\u00e9gier le REER est correcte pour la retraite, mais elle n\u00e9glige le besoin de liquidit\u00e9 et l'horizon court pour l'achat de la maison."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un objectif de rendement global semble simple et praticable, mais il confond objectifs distincts li\u00e9s \u00e0 des horizons et tol\u00e9rances diff\u00e9rents."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "\u00c9laborer une allocation et un r\u00e9\u00e9quilibrage est pertinent, toutefois cette approche omet de prioriser et d'assigner des objectifs de rendement distincts selon les buts."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:49:12.519087",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. D\u00e9finir et hi\u00e9rarchiser les buts permet de distinguer l'objectif \u00e0 court terme (achat dans 3 ans) des objectifs \u00e0 long terme (retraite \u00e0 63 ans) et d'attribuer \u00e0 chacun un horizon, une tol\u00e9rance au risque et des objectifs de rendement compatibles. Cette approche transforme des buts qualitatifs en objectifs chiffr\u00e9s et coh\u00e9rents, conduisant \u00e0 des strat\u00e9gies d'\u00e9pargne et d'investissement s\u00e9par\u00e9es et appropri\u00e9es pour chaque cat\u00e9gorie. Pourquoi B est incorrecte: Maximiser d'abord les REER n\u00e9glige l'horizon court de 3 ans et peut compromettre la liquidit\u00e9 n\u00e9cessaire pour l'achat. Pourquoi C est incorrecte: Un seul objectif de rendement homog\u00e8ne ignore les diff\u00e9rences d'horizon et de risque entre buts distincts. Pourquoi D est incorrecte: Construire l'allocation d'actifs sans hi\u00e9rarchiser les buts risque d'appliquer une strat\u00e9gie globale inadapt\u00e9e aux besoins sp\u00e9cifiques (p. ex. liquidit\u00e9s pour la maison).",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.733949",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue pour un examen de finance personnelle/gestion de patrimoine et correspond aux objectifs d'\u00e9valuation (application, analyse et jugement). Le sc\u00e9nario client est r\u00e9aliste (\u00e2ge, horizon pour achat et retraite) et la bonne r\u00e9ponse (A) est p\u00e9dagogique : elle insiste sur la d\u00e9finition/hi\u00e9rarchisation des buts puis sur l'\u00e9tablissement d'objectifs distincts selon horizon et profil de risque. Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (prioriser fiscalit\u00e9 sans tenir compte de liquidit\u00e9, uniformiser un objectif de rendement, construire une allocation sans hi\u00e9rarchiser les objectifs).\n\nCommentaires par crit\u00e8re :\n- Alignement contenu (0.90) : Le libell\u00e9 et la terminologie correspondent aux notions usuelles de planification patrimoniale (objectifs, horizon, tol\u00e9rance au risque, REER, allocation d'actifs). La formulation est en fran\u00e7ais correct. \n- Calibration difficult\u00e9 (0.90) : Exige du candidat une interpr\u00e9tation et un raisonnement en plusieurs \u00e9tapes (priorisation, compatibilit\u00e9 horizon/risque, cons\u00e9quences pratiques). Temps estim\u00e9 raisonnable.\n- Comp\u00e9tences cognitives (0.90) : Teste l'appliquer/\u00e9valuer plut\u00f4t que la restitution factuelle. Oblige \u00e0 \u00e9liminer les distracteurs par raisonnement.\n- Qualit\u00e9 des distracteurs (0.90) : B, C, D sont plausibles et renvoient \u00e0 erreurs typiques ; ils ne sont pas absurdes et sont grammaticalement corrects. \n- Pr\u00e9cision num\u00e9rique (1.00) : Les \u00e9l\u00e9ments chiffr\u00e9s n\u00e9cessaires sont fournis (\u00e2ge, 3 ans, retrait \u00e0 63 ans) et il n'y a pas d'ambigu\u00eft\u00e9 de calcul.\n- R\u00e9alisme du sc\u00e9nario (1.00) : Profil client cr\u00e9dible et informations suffisantes pour r\u00e9pondre \u00e0 la question sans donn\u00e9es superflues.\n- D\u00e9tection anti-mod\u00e8les (0.80) : L'option A est l\u00e9g\u00e8rement plus longue que les autres, ce qui peut parfois \u00eatre un indice visuel pour certains candidats ; cependant la diff\u00e9rence n'est pas excessive et s'explique par la formulation p\u00e9dagogique. Il n'y a pas d'usage probl\u00e9matique d'absolus ou de formulations ambigu\u00ebs.\n- Qualit\u00e9 de l'explication (0.95) : L'explication fournie justifie clairement la r\u00e9ponse correcte et explique succinctement pourquoi les autres options sont inappropri\u00e9es dans ce contexte. Elle est p\u00e9dagogique et non circulaire.\n- Clart\u00e9 (0.90) : La question est claire et professionnelle. Remarque mineure : les options dans l'exemple contiennent des s\u00e9quences d'\u00e9chappement Unicode (e.g. \"\\u00e9\"). Il faut s'assurer, dans la version finale, que les caract\u00e8res accentu\u00e9s s'affichent correctement.\n\nConclusion : La question r\u00e9pond aux normes de qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne et peut \u00eatre approuv\u00e9e telle quelle. Elle \u00e9value des comp\u00e9tences pertinentes et fournit une explication utile pour l'apprentissage.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.95,
+          "clarity": 0.9,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2405,
+            "completion_tokens": 1909,
+            "total_tokens": 4314
+          }
+        },
+        "timestamp": "2026-01-07T13:04:39.975429"
+      }
+    },
+    {
+      "question_id": "q_0008",
+      "question": "Lors d\u2019un premier rendez\u2011vous pour \u00e9tablir un plan patrimonial complet, quels renseignements financiers pr\u00e9cis devez\u2011vous demander au client au\u2011del\u00e0 du formulaire d\u2019ouverture de compte ?",
+      "options": {
+        "A": "Demander des relev\u00e9s de placements d\u00e9taill\u00e9s, le profil de risque, l\u2019horizon de placement, projections de rendement, la liste des comptes titres et contrats d\u2019assurance, en se fondant principalement sur ces \u00e9l\u00e9ments avant de demander les d\u00e9clarations fiscales et \u00e9ch\u00e9ances hypoth\u00e9caires.",
+        "B": "Une liste d\u00e9taill\u00e9e des actifs et passifs, des revenus et d\u00e9penses, ainsi que les documents justificatifs pertinents (relev\u00e9s de comptes, derni\u00e8res d\u00e9clarations fiscales, T4, \u00e9ch\u00e9ances hypoth\u00e9caires) pour pr\u00e9parer un \u00e9tat de la valeur nette et des liquidit\u00e9s.",
+        "C": "Recueillir les avis de cotisation r\u00e9cents, T4, fiches de paie et preuves de revenus pour calculer la capacit\u00e9 contributive et l\u2019imposition future, en consid\u00e9rant que ces \u00e9l\u00e9ments donnent une image compl\u00e8te de la situation financi\u00e8re imm\u00e9diate.",
+        "D": "Fournir une liste des actifs n\u00e9gociables, relev\u00e9s de comptes r\u00e9cents, soldes bancaires et \u00e9ch\u00e9ances de cr\u00e9dit afin d\u2019\u00e9tablir la liquidit\u00e9 disponible imm\u00e9diatement, en laissant l\u2019\u00e9valuation d\u00e9taill\u00e9e des biens illiquides et des r\u00e9gimes de retraite pour une \u00e9tape ult\u00e9rieure."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Collecte d\u2019informations financi\u00e8res compl\u00e8tes pour \u00e9tablir l\u2019\u00e9tat de la valeur nette et de la liquidit\u00e9",
+      "difficulty_notes": "Certaines d\u00e9penses et justificatifs sont difficiles \u00e0 obtenir; il faut des comp\u00e9tences d\u2019entretien et \u00e9tablir la confiance pour que le client fournisse ces renseignements.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Met l\u2019accent sur des documents d\u2019investissement et le profil de risque, ce qui para\u00eet logique pour estimer la liquidit\u00e9, mais omet l\u2019importance des d\u00e9clarations fiscales et \u00e9ch\u00e9ances hypoth\u00e9caires pour la valeur nette compl\u00e8te."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les documents fiscaux et de revenu sont essentiels pour \u00e9valuer le revenu imposable et la capacit\u00e9 contributive, ce qui peut faire croire qu\u2019ils suffisent \u00e0 estimer la valeur nette et la liquidit\u00e9 sans autres justificatifs."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Se concentre sur la liquidit\u00e9 imm\u00e9diate et les comptes courants, une approche pratique pour planifier les flux, mais elle n\u00e9glige l\u2019\u00e9valuation imm\u00e9diate des actifs illiquides et des r\u00e9gimes qui influencent la valeur nette globale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:49:12.519087",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Cette option demande la liste compl\u00e8te des actifs et passifs, des revenus et d\u00e9penses et les pi\u00e8ces justificatives n\u00e9cessaires pour calculer pr\u00e9cis\u00e9ment la valeur nette et la liquidit\u00e9 du client. Ces renseignements sont essentiels pour \u00e9valuer la solvabilit\u00e9, la capacit\u00e9 de d\u00e9caissement, les besoins de liquidit\u00e9 imm\u00e9diate et les implications fiscales dans un plan patrimonial. Pourquoi A est incorrecte: Elle donne la priorit\u00e9 aux relev\u00e9s de placements et projections plut\u00f4t qu'\u00e0 une collecte exhaustive d'actifs/passifs et de documents justificatifs n\u00e9cessaires pour l'\u00e9tat de la valeur nette. Pourquoi C est incorrecte: Les avis de cotisation et preuves de revenus informent sur l'imposition et la capacit\u00e9 contributive mais n'\u00e9tablissent pas \u00e0 eux seuls la liste compl\u00e8te d'actifs, passifs et liquidit\u00e9s. Pourquoi D est incorrecte: Se limiter aux actifs n\u00e9gociables et cr\u00e9dits fournit une vue partielle de la liquidit\u00e9 sans consid\u00e9rer les biens illiquides, r\u00e9gimes de retraite et documents fiscaux indispensables pour un bilan patrimonial complet.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.733949",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e en fran\u00e7ais professionnel et aborde une comp\u00e9tence r\u00e9elle et pertinente pour un rendez\u2011vous initial en planification patrimoniale. Le bon choix (B) est clair et p\u00e9dagogique, et les distracteurs sont plausibles \u2014 ils repr\u00e9sentent des erreurs courantes (se concentrer trop sur les placements, ne demander que les d\u00e9clarations fiscales, ou ne consid\u00e9rer que les actifs n\u00e9gociables). D\u00e9tails par crit\u00e8re :\n\n- Alignement contenu (0.9) : La question utilise une terminologie professionnelle (actifs/passifs, valeur nette, liquidit\u00e9s, avis de cotisation, T4, \u00e9ch\u00e9ances hypoth\u00e9caires) et s'inscrit naturellement dans le corpus de la planification patrimoniale. Elle n'est pas explicitement li\u00e9e \u00e0 un chapitre particulier (ce qui n'est pas n\u00e9cessaire), d'o\u00f9 la petite r\u00e9serve.\n\n- Calibration de difficult\u00e9 (0.8) : Niveau appropri\u00e9 pour un examen (application/priorisation). La bonne r\u00e9ponse requiert comparaison et jugement, mais la question reste relativement directe; elle peut \u00eatre r\u00e9solue rapidement (\u224860 s) par un candidat pr\u00e9par\u00e9.\n\n- Comp\u00e9tences cognitives (0.85) : La question teste l'application et l'analyse (s\u00e9lection d'un ensemble d'informations pertinentes). Elle ne fait pas intervenir de calculs, mais demande un raisonnement professionnel \u2014 bon niveau cognitif pour un QCM r\u00e9glementaire.\n\n- Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs fr\u00e9quentes. Aucun n'est manifestement absurde. Les formulations sont grammaticalement correctes.\n\n- Pr\u00e9cision num\u00e9rique (1.0) : Non applicable (pas de donn\u00e9es chiffr\u00e9es n\u00e9cessaires). Aucun probl\u00e8me li\u00e9 aux nombres ou unit\u00e9s.\n\n- R\u00e9alisme (1.0) : Sc\u00e9nario tr\u00e8s r\u00e9aliste pour la pratique professionnelle \u2014 documents list\u00e9s et priorit\u00e9s sont cr\u00e9dibles.\n\n- D\u00e9tection anti\u2011mod\u00e8les (0.9) : Pas d'utilisation incorrecte d'absolus, pas de pattern \u00e9vident favorisant une option particuli\u00e8re, diff\u00e9rences de longueur acceptables et justifi\u00e9es par le contenu.\n\n- Qualit\u00e9 de l'explication (0.9) : L'explication fournie est correcte et p\u00e9dagogique : elle justifie pourquoi B est pr\u00e9f\u00e9rable et pourquoi les autres options sont insuffisantes. Elle pourrait \u00eatre l\u00e9g\u00e8rement \u00e9toff\u00e9e pour pr\u00e9ciser quelles pi\u00e8ces justificatives sont prioritaires d\u00e8s la premi\u00e8re r\u00e9union.\n\n- Clart\u00e9 (0.95) : Langage clair, professionnel et compr\u00e9hensible. Aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel \u00bb. Petit point : la formulation de l'option A (\u00ab en se fondant principalement sur ces \u00e9l\u00e9ments avant de demander... \u00bb) introduit un ordre qui pourrait pr\u00eater \u00e0 confusion mais n'alt\u00e8re pas gravement la clart\u00e9 globale.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2572,
+            "completion_tokens": 2114,
+            "total_tokens": 4686
+          }
+        },
+        "timestamp": "2026-01-07T13:04:49.643806"
+      }
+    },
+    {
+      "question_id": "q_0009",
+      "question": "Que signifie fixer un objectif de rendement \u00ab apr\u00e8s inflation et imp\u00f4ts \u00bb pour le portefeuille d\u2019un client ?",
+      "options": {
+        "A": "Un objectif ajust\u00e9 pour l'inflation et pour l'imp\u00f4t courant, exprim\u00e9 en appliquant un taux fiscal unique \u00e0 l'ensemble des revenus du portefeuille plut\u00f4t qu'en distinguant le traitement des dividendes, int\u00e9r\u00eats et gains en capital.",
+        "B": "Un objectif calcul\u00e9 en retranchant l'inflation projet\u00e9e et l'imp\u00f4t estim\u00e9 au taux marginal actuel, supposant que ces param\u00e8tres resteront stables pendant l'horizon de placement.",
+        "C": "Un objectif correspondant au rendement disponible une fois d\u00e9duits les imp\u00f4ts, exprim\u00e9 en termes nominaux avant conversion en rendement r\u00e9el pour tenir compte de l'inflation.",
+        "D": "Un objectif de rendement net qui int\u00e8gre \u00e0 la fois l\u2019effet pr\u00e9vu de l\u2019inflation et les imp\u00f4ts attendus, c\u2019est\u2011\u00e0\u2011dire le rendement r\u00e9el disponible pour financer les buts apr\u00e8s d\u00e9duction de l\u2019inflation et des imp\u00f4ts."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Expression des objectifs de rendement (absolu/relatif; avant/apr\u00e8s inflation et imp\u00f4ts)",
+      "difficulty_notes": "N\u00e9cessite de comprendre la diff\u00e9rence entre rendement nominal, rendement r\u00e9el et impact fiscal; implique des estimations d\u2019inflation et de charges fiscales qui peuvent varier.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Semble logique pour qui distingue net d'imp\u00f4t et rendement r\u00e9el mais confond l'ordre d'ajustement, prenant le rendement net nominal pour un rendement 'apr\u00e8s inflation et imp\u00f4ts'."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Repose sur une m\u00e9thode de calcul plausible (inflation moins imp\u00f4t marginal) mais s'appuie sur l'hypoth\u00e8se fragile que taux d'inflation et taux fiscaux demeureront constants."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Attire un candidat qui veut simplifier l'ajustement fiscal; la m\u00e9thode applique bien une correction fiscale mais ignore les diff\u00e9rences r\u00e9elles de traitement entre cat\u00e9gories de revenu."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:49:12.519087",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Cela signifie un objectif de rendement net qui int\u00e8gre \u00e0 la fois la perte de pouvoir d\u2019achat due \u00e0 l\u2019inflation et l\u2019impact fiscal attendu, soit le rendement r\u00e9el disponible pour financer les objectifs du client. C\u2019est l\u2019expression d\u2019un rendement \u00ab apr\u00e8s inflation et imp\u00f4ts \u00bb utilis\u00e9 pour fixer un objectif r\u00e9aliste du pouvoir d\u2019achat futur et d\u00e9terminer l\u2019allocation d\u2019actifs appropri\u00e9e. Pourquoi C est incorrecte: elle ne retient que l\u2019effet des imp\u00f4ts en termes nominaux et n\u2019exprime pas directement le rendement r\u00e9el apr\u00e8s inflation. Pourquoi B est incorrecte: elle pr\u00e9sente une m\u00e9thode de calcul hypoth\u00e9tique (retrait de l\u2019inflation projet\u00e9e et application du taux marginal actuel) plut\u00f4t que la d\u00e9finition g\u00e9n\u00e9rale du concept. Pourquoi A est incorrecte: elle simplifie \u00e0 un taux fiscal unique pour tout le portefeuille, en ignorant les traitements distincts des dividendes, int\u00e9r\u00eats et gains en capital.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.734926",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur un concept fondamental de la gestion de portefeuille (rendement \u00ab apr\u00e8s inflation et imp\u00f4ts \u00bb), r\u00e9dig\u00e9e en fran\u00e7ais correct et adapt\u00e9e au niveau d'examen r\u00e9glementaire. Elle utilise une terminologie pertinente et les distracteurs sont plausibles et fond\u00e9s sur des erreurs communes. D\u00e9tails par crit\u00e8re :\n\n1) Alignement du contenu (1.0) : La formulation correspond clairement au vocabulaire professionnel attendu et reste dans le champ du programme (concept de rendement r\u00e9el net d'imp\u00f4t). Aucune r\u00e9f\u00e9rence interdite au \u00ab texte source \u00bb. \n\n2) Calibration de la difficult\u00e9 (0.8) : Il s'agit d'une question conceptuelle plut\u00f4t que d'un calcul. Elle exige un raisonnement et la capacit\u00e9 \u00e0 distinguer rendement nominal/net/r\u00e9el et effets fiscaux \u2014 appropri\u00e9e pour un QCM d'examen (60\u201390 s). La difficult\u00e9 est mod\u00e9r\u00e9e ; elle n'est pas excessive.\n\n3) Ciblage des comp\u00e9tences cognitives (0.8) : Teste compr\u00e9hension et application conceptuelle (analyse qualitative). Elle n'exige pas de calcul num\u00e9rique complexe mais force l'\u00e9limination raisonn\u00e9e des distracteurs.\n\n4) Qualit\u00e9 des distracteurs (0.9) : Les trois distracteurs sont cr\u00e9dibles et refl\u00e8tent des erreurs fr\u00e9quentes (simplification fiscale, confusion nominal/r\u00e9el, hypoth\u00e8ses de taux constants). Aucun n'est manifestement absurde. \n\n5) Pr\u00e9cision num\u00e9rique/contractuelle (1.0) : La question n'exige pas de valeurs num\u00e9riques ; les formulations concernant l'imp\u00f4t et l'inflation sont suffisamment claires pour l'objectif. Il n'y a pas d'hypoth\u00e8ses cach\u00e9es importantes.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Concept r\u00e9aliste et professionnel ; pertinent pour la fixation d'objectifs et l'allocation d'actifs.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Aucune utilisation probl\u00e9matique de mots absolus, pas de pattern \u00e9vident favorisant une option. Les longueurs des options sont comparables ; la formulation varie naturellement selon le contenu.\n\n8) Qualit\u00e9 de l'explication fournie (0.9) : L'explication justifie correctement la bonne r\u00e9ponse et donne des motifs succincts pour l'exclusion des autres options. Elle pourrait \u00eatre l\u00e9g\u00e8rement \u00e9toff\u00e9e pour renforcer l'apprentissage (voir suggestions). \n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : Formulation professionnelle et facilement compr\u00e9hensible. Seul point mineur : l'encodage JSON montr\u00e9 dans l'\u00e9nonc\u00e9 (\u0000) est d\u00fb au format d'export ; dans la version candidate l'affichage est lisible.\n\nConclusion : La question satisfait les crit\u00e8res exig\u00e9s et est approuvable pour un examen de finance r\u00e9glementaire canadienne. Elle \u00e9value bien la compr\u00e9hension du concept \u00ab apr\u00e8s inflation et imp\u00f4ts \u00bb et propose des distracteurs p\u00e9dagogiques.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2377,
+            "completion_tokens": 1990,
+            "total_tokens": 4367
+          }
+        },
+        "timestamp": "2026-01-07T13:05:00.463868"
+      }
+    },
+    {
+      "question_id": "q_0010",
+      "question": "Un client retrait\u00e9 vous dit avoir besoin d\u2019un rendement annuel moyen de 15 % pour couvrir ses d\u00e9penses, mais son profil de risque est faible et il ne peut pas augmenter ses apports. Quelle est la d\u00e9marche appropri\u00e9e ?",
+      "options": {
+        "A": "Calculez la probabilit\u00e9 d\u2019atteindre 15 % via une simulation en supposant une volatilit\u00e9 faible et des rendements futurs sup\u00e9rieurs; pr\u00e9sentez le sc\u00e9nario optimiste comme base de planification.",
+        "B": "Informez le client que l\u2019objectif est irr\u00e9aliste au vu de son profil de risque et recommandez d\u2019augmenter les cotisations ou de r\u00e9duire les d\u00e9penses; n\u2019acceptez pas l\u2019objectif sans ajustement.",
+        "C": "Acceptez l\u2019objectif de 15 % et proposez une r\u00e9allocation vers actions et actifs alternatifs pour tenter d\u2019atteindre ce rendement, tout en documentant l\u2019augmentation de risque et les limites de convenance.",
+        "D": "Proposez l\u2019utilisation d\u2019un effet de levier mod\u00e9r\u00e9 (emprunt s\u00e9curis\u00e9) pour atteindre 15 %, en expliquant co\u00fbts et risques, et en demandant l\u2019accord du client apr\u00e8s \u00e9valuation de la capacit\u00e9 de remboursement."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Concordance entre rendement requis et profil de risque (risque\u2013rendement et ajustements possibles)",
+      "difficulty_notes": "Exige d\u2019\u00e9quilibrer objectifs financiers et tol\u00e9rance au risque; pi\u00e8ge courant : proposer des placements plus risqu\u00e9s plut\u00f4t que d\u2019ajuster contributions/d\u00e9penses.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Semble raisonnable car augmenter la part d\u2019actions vise un rendement plus \u00e9lev\u00e9, mais ignore l\u2019incompatibilit\u00e9 avec le profil de risque faible."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "L\u2019utilisation d\u2019une simulation para\u00eet rigoureuse, mais ici les param\u00e8tres optimistes faussent la conclusion par rapport au profil r\u00e9el du client."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le levier est une technique valide pour augmenter le rendement attendu, mais elle augmente significativement le risque et peut \u00eatre inadapt\u00e9e pour un retrait\u00e9 prudent."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:51:21.874755",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Le rendement requis de 15 % est incompatible avec un profil de risque faible et l'impossibilit\u00e9 d'augmenter les apports, et l'accepter impliquerait de faire courir au client des risques inappropri\u00e9s (exposition \u00e9lev\u00e9e aux actions ou levier). Il faut donc refuser l'objectif tel quel, expliquer clairement pourquoi, recommander des ajustements r\u00e9alistes (r\u00e9duire les d\u00e9penses ou augmenter les apports si possible) et documenter la discussion et les alternatives de planification. C'est l'application du principe de convenance qui exige d'aligner le rendement attendu sur la tol\u00e9rance et la capacit\u00e9 au risque.\n\nPourquoi C est incorrecte: Accepter et r\u00e9allouer vers des actions/alternatifs sans retrait de l'objectif expose le client \u00e0 un niveau de risque incompatible avec son profil. \nPourquoi A est incorrecte: S'appuyer sur une simulation optimiste masque la d\u00e9faillance de convenance et peut induire en erreur sans r\u00e9soudre le conflit risque\u2013objectif. \nPourquoi D est incorrecte: Proposer du levier pour un retrait\u00e9 \u00e0 faible risque est imprudent car cela augmente le risque de perte et d\u00e9pend de la capacit\u00e9 de remboursement, incompatible avec la situation d\u00e9crite.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.735884",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 global : Question de bonne qualit\u00e9, pertinente pour un examen de finance r\u00e9glementaire canadienne, qui teste le jugement professionnel (convenance/suitability) et l'\u00e9valuation du risque client plut\u00f4t que des calculs m\u00e9caniques. La formulation est claire et en fran\u00e7ais correct, le sc\u00e9nario est r\u00e9aliste (retrait\u00e9, profil de risque faible, impossibilit\u00e9 d'augmenter les apports) et la bonne r\u00e9ponse (B) est d\u00e9fendable et bien expliqu\u00e9e.\n\nCommentaires par crit\u00e8re :\n- Alignement contenu (1.0) : La question porte directement sur la convenance et l'alignement entre objectifs de rendement et profil de risque \u2014 th\u00e8me central des examens r\u00e9glementaires. La terminologie est appropri\u00e9e.\n- Calibration difficult\u00e9 (0.90) : La question exige un raisonnement en plusieurs \u00e9tapes (identifier conflit objectif\u2013profil, proposer actions alternatives), adapt\u00e9e au niveau examen et r\u00e9alisable en 60\u201390 s.\n- Comp\u00e9tences cognitives (0.95) : Teste l'\u00e9valuation et le jugement professionnel, pas une simple reconnaissance de mot-cl\u00e9. N\u00e9cessite discrimination entre r\u00e9ponses plausibles.\n- Qualit\u00e9 des distracteurs (0.90) : Les trois distracteurs sont plausibles et repr\u00e9sentent erreurs courantes (surconfiance en simulations optimistes, acceptation d'objectifs incompatibles en \u00e9change d'actifs plus risqu\u00e9s, recours au levier). Ils ne sont pas absurdes et favorisent une \u00e9limination logique. Petite r\u00e9serve : A est l\u00e9g\u00e8rement moins cr\u00e9dible que C et D, mais reste acceptable p\u00e9dagogiquement.\n- Pr\u00e9cision num\u00e9rique (1.0) : L'unit\u00e9 (15 % annuel) est claire et il n'y a pas de calcul masqu\u00e9. Le sujet est qualitative; l'usage d'un chiffre pr\u00e9cis est utile et non ambigu.\n- R\u00e9alisme (1.0) : Sc\u00e9nario client r\u00e9aliste et fid\u00e8le aux dilemmes rencontr\u00e9s en pratique (retrait\u00e9, faible tol\u00e9rance au risque, contrainte de contribution).\n- D\u00e9tection anti-mod\u00e8les (0.95) : Pas de mots absolus probl\u00e9matiques, pas de pattern notable dans la formulation des options. Les longueurs varient l\u00e9g\u00e8rement mais pas au point d'induire un biais manifeste.\n- Qualit\u00e9 de l'explication (0.90) : L'explication fournie justifie clairement pourquoi B est correcte et pourquoi A/C/D sont inappropri\u00e9es dans ce contexte. Elle est p\u00e9dagogique et utile pour l'apprentissage. Une am\u00e9lioration possible : expliciter la n\u00e9cessit\u00e9 de documenter la d\u00e9cision et de proposer un plan alternatif chiffr\u00e9.\n- Clart\u00e9 (1.0) : \u00c9nonc\u00e9 et options sont compr\u00e9hensibles, style professionnel en bon fran\u00e7ais, aucune r\u00e9f\u00e9rence au \u00ab texte \u00bb ou source ext\u00e9rieure.\n\nConclusion : La question est approuvable telle quelle pour un examen de finance r\u00e9glementaire. Elle \u00e9value correctement le jugement de convenance et comporte des distracteurs p\u00e9dagogiquement utiles.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.95,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.96,
+          "_token_usage": {
+            "prompt_tokens": 2462,
+            "completion_tokens": 2137,
+            "total_tokens": 4599
+          }
+        },
+        "timestamp": "2026-01-07T13:04:57.656804"
+      }
+    },
+    {
+      "question_id": "q_0011",
+      "question": "Expliquez bri\u00e8vement la diff\u00e9rence entre la volont\u00e9 d\u2019accepter le risque (tol\u00e9rance) et la capacit\u00e9 d\u2019assumer des pertes financi\u00e8res.",
+      "options": {
+        "A": "Quantifier la capacit\u00e9 par un pourcentage standard de perte acceptable du patrimoine (par exemple 20%) bas\u00e9 sur la tol\u00e9rance d\u00e9clar\u00e9e, en supposant que ce ratio s\u2019applique uniform\u00e9ment sans ajustement pour dettes, revenus ou obligations r\u00e9guli\u00e8res.",
+        "B": "La volont\u00e9 (tol\u00e9rance) est une appr\u00e9ciation subjective du risque et des pertes qu\u2019un client accepte; la capacit\u00e9 est une mesure objective fond\u00e9e sur sa situation financi\u00e8re (liquidit\u00e9s, revenus, dettes, \u00e2ge, concentration d\u2019actifs).",
+        "C": "Consid\u00e9rer la tol\u00e9rance comme la perte maximale qu\u2019un client dit pouvoir accepter et en d\u00e9duire automatiquement sa capacit\u00e9 financi\u00e8re, sans analyser ind\u00e9pendamment ses liquidit\u00e9s, revenus, dettes ou horizon temporel.",
+        "D": "\u00c9valuer la capacit\u00e9 essentiellement par ratios financiers (liquidit\u00e9s, revenus, dettes, concentration d\u2019actifs) et rel\u00e9guer la tol\u00e9rance \u00e0 une pr\u00e9f\u00e9rence secondaire, estimant qu\u2019elle n\u2019influence pas notablement la strat\u00e9gie d\u2019allocation."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Distinction entre tol\u00e9rance au risque (subjective) et capacit\u00e9 financi\u00e8re \u00e0 prendre des risques (objective)",
+      "difficulty_notes": "Difficile parce que les deux \u00e9l\u00e9ments interagissent et doivent \u00eatre \u00e9valu\u00e9s s\u00e9par\u00e9ment; les conseillers confondent souvent attitude et capacit\u00e9 r\u00e9elle.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Appuie sur l'id\u00e9e r\u00e9elle que le client exprime une perte acceptable; un candidat peut confondre expression subjective et mesure objective et assimiler l\u2019une \u00e0 l\u2019autre."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Utilise des crit\u00e8res objectifs valides, mais minimise la tol\u00e9rance; un candidat peut penser que les mesures financi\u00e8res suffisent pour d\u00e9finir la strat\u00e9gie sans int\u00e9grer l\u2019attitude du client."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Propose un calcul simple qui para\u00eet pratique; un candidat pourrait \u00eatre tent\u00e9 d\u2019utiliser un seuil standard d\u00e9riv\u00e9 de la tol\u00e9rance sans tenir compte des particularit\u00e9s financi\u00e8res du client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:51:21.874755",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. La tol\u00e9rance au risque est une appr\u00e9ciation subjective de la volatilit\u00e9 ou des pertes qu\u2019un client accepte \u00e9motionnellement, tandis que la capacit\u00e9 \u00e0 prendre des risques est une \u00e9valuation objective de ce que sa situation financi\u00e8re (liquidit\u00e9s, revenus, dettes, \u00e2ge, concentration d\u2019actifs) peut r\u00e9ellement supporter. Il faut donc mesurer s\u00e9par\u00e9ment la pr\u00e9f\u00e9rence d\u00e9clar\u00e9e et la capacit\u00e9 financi\u00e8re pour d\u00e9finir une strat\u00e9gie d\u2019investissement ad\u00e9quate. Pourquoi C est incorrecte: Elle confond tol\u00e9rance et capacit\u00e9 en d\u00e9duisant la capacit\u00e9 uniquement de la tol\u00e9rance sans analyse financi\u00e8re objective. Pourquoi D est incorrecte: Elle minimise la tol\u00e9rance \u00e9motionnelle alors que celle\u2011ci influence l\u2019adh\u00e9sion et la mise en \u0153uvre de la strat\u00e9gie. Pourquoi A est incorrecte: Elle impose un pourcentage standard bas\u00e9 sur la tol\u00e9rance sans ajustement aux obligations, revenus ou horizon, ce qui peut mal \u00e9valuer la capacit\u00e9 r\u00e9elle.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.736884",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle teste une distinction conceptuelle importante et fr\u00e9quemment \u00e9valu\u00e9e (tol\u00e9rance versus capacit\u00e9) et pr\u00e9sente des distracteurs plausibles fond\u00e9s sur des erreurs courantes. Points forts :\n- Alignement conceptuel : La question cible un concept central \u00e0 l'\u00e9valuation de la convenance et de la gestion de portefeuille (tol\u00e9rance subjective vs capacit\u00e9 objective). La terminologie est correcte et en fran\u00e7ais professionnel.\n- R\u00e9alisme : Les options refl\u00e8tent des erreurs communes chez les praticiens (ex. d\u00e9duire la capacit\u00e9 uniquement de la tol\u00e9rance, appliquer un pourcentage standard, ignorer l'adh\u00e9sion du client).\n- Distracteurs : Les propositions incorrectes (A, C, D) sont cr\u00e9dibles et diagnostiquent des confusions r\u00e9elles, ce qui favorise la discrimination entre candidats.\n- Explication fournie : L'explication justifie clairement pourquoi B est correcte et fournit br\u00e8ves raisons pour lesquelles C, D et A sont erron\u00e9es.\nAspects \u00e0 am\u00e9liorer :\n- Formulation du libell\u00e9 : Le verbe d'instruction \"Expliquez bri\u00e8vement\" donne l'impression d'une question ouverte plut\u00f4t qu'un choix multiple. Un libell\u00e9 plus adapt\u00e9 serait par exemple : \"Laquelle des affirmations d\u00e9crit le mieux la diff\u00e9rence entre la tol\u00e9rance au risque et la capacit\u00e9 financi\u00e8re?\"\n- Styles et parall\u00e9lisme : Quelques options diff\u00e8rent l\u00e9g\u00e8rement en style et longueur (B est plus concise). Pour \u00e9viter tout indice de longueur, harmoniser la structure des options (ex. commencer chaque option par un verbe ou une construction nominale similaire) am\u00e9liorerait l'\u00e9quit\u00e9.\n- Pr\u00e9cision mineure : L'option A utilise un exemple chiffr\u00e9 (20%). Bien que cela ne nuise pas \u00e0 la validit\u00e9, la pr\u00e9sence d'un chiffre pourrait attirer l'\u0153il; si l'on veut \u00e9viter toute distraction, on peut remplacer par \"un pourcentage standard\" sans valeur num\u00e9rique.\n- Indication temporelle/horizon : L'explication pourrait mentionner explicitement que l'horizon temporel est un \u00e9l\u00e9ment tangible de la capacit\u00e9 (d\u00e9j\u00e0 cit\u00e9 indirectement), afin de renforcer l'aspect p\u00e9dagogique.\nConclusion : La question est solide et peut \u00eatre utilis\u00e9e en examen apr\u00e8s un l\u00e9ger ajustement du libell\u00e9 pour correspondre au format QCM et un meilleur parall\u00e9lisme des options.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2451,
+            "completion_tokens": 2104,
+            "total_tokens": 4555
+          }
+        },
+        "timestamp": "2026-01-07T13:05:08.270185"
+      }
+    },
+    {
+      "question_id": "q_0012",
+      "question": "Quelles sont les donn\u00e9es minimales qu\u2019un conseiller doit entrer dans un logiciel pour estimer correctement le rendement annuel moyen requis d\u2019un client ?",
+      "options": {
+        "A": "Montant actuel des actifs, calendrier et montants des apports futurs, niveau des d\u00e9penses actuelles et futures pr\u00e9vues, taux d'inflation estim\u00e9 et taux d'imposition moyen du foyer au lieu du taux marginal individuel",
+        "B": "Montant actuel des actifs, calendrier et montants des apports futurs, niveau des d\u00e9penses actuelles et futures pr\u00e9vues, tol\u00e9rance au risque et allocation cible du portefeuille plut\u00f4t que taux d'inflation et taux d'imposition",
+        "C": "Montant actuel des actifs, calendrier et montants des apports futurs, niveau des d\u00e9penses actuelles et futures pr\u00e9vues, horizon de placement et rendement cible du portefeuille en supposant qu'il int\u00e8gre inflation et fiscalit\u00e9",
+        "D": "Montant actuel des actifs de placement, calendrier et montants des apports futurs pr\u00e9vus, niveau des d\u00e9penses actuelles et futures pr\u00e9vues, taux d\u2019inflation estim\u00e9 et taux d\u2019imposition marginal du client."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Facteurs \u00e0 inclure dans le calcul du rendement requis (actifs, apports, d\u00e9penses, inflation, imp\u00f4ts)",
+      "difficulty_notes": "La difficult\u00e9 vient des estimations (inflation, imp\u00f4ts, apports futurs) et de l\u2019incertitude sur les d\u00e9penses futures qui influencent fortement le r\u00e9sultat.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Supposer que le rendement cible incorpore d\u00e9j\u00e0 inflation et imp\u00f4ts est courant; un candidat peut penser qu'aucun ajustement suppl\u00e9mentaire n'est n\u00e9cessaire."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La tol\u00e9rance au risque et l'allocation guident souvent la construction du portefeuille, d'o\u00f9 la tentation de les consid\u00e9rer comme suffisants pour fixer le rendement requis."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Utiliser le taux d'imposition moyen para\u00eet simplifier le calcul et refl\u00e8te la charge fiscale globale, ce qui peut sembler raisonnable \u00e0 un candidat press\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:51:21.874755",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Pour estimer le rendement annuel moyen requis il faut conna\u00eetre les actifs actuels, les apports futurs et le calendrier des flux, les d\u00e9penses pr\u00e9sentes et futures, ainsi que une estimation de l'inflation et du taux d'imposition marginal du client parce que ces param\u00e8tres permettent de transformer les besoins de d\u00e9penses r\u00e9els en un objectif de rendement nominal avant et apr\u00e8s imp\u00f4ts. Ces donn\u00e9es couvrent \u00e0 la fois l'ampleur des ressources disponibles, les besoins de d\u00e9caissement index\u00e9s \u00e0 l'inflation et l'impact fiscal marginal sur les retraits, ce qui est l'essentiel du concept test\u00e9.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.736884",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur une comp\u00e9tence professionnelle r\u00e9aliste (les donn\u00e9es minimales n\u00e9cessaires pour estimer le rendement requis dans un logiciel de planification) et formul\u00e9e en fran\u00e7ais correct. Les options pr\u00e9sentent des distracteurs plausibles qui refl\u00e8tent des erreurs courantes (confondre taux marginal et moyen, remplacer inflation et fiscalit\u00e9 par tol\u00e9rance au risque, supposer qu'un rendement cible est d\u00e9j\u00e0 ajust\u00e9 pour inflation et imp\u00f4ts). L'explication fournie pour la bonne r\u00e9ponse est correcte et p\u00e9dagogique sur l'essentiel : il faut convertir besoins r\u00e9els en objectifs nominaux avant/apr\u00e8s imp\u00f4t \u00e0 l'aide de l'inflation et du taux marginal.\n\nCommentaires par crit\u00e8re :\n- Alignement contenu (0.90) : Question clairement en lien avec la pratique de la planification financi\u00e8re. Terminologie appropri\u00e9e. Pas de contenu hors-sujet. \n- Calibration difficult\u00e9 (0.90) : Niveau adapt\u00e9 examen (requiert jugement et \u00e9limination), faisable en 60\u201390 s. \n- Comp\u00e9tences cognitives (0.90) : N\u00e9cessite application et analyse (identifier param\u00e8tres pertinents), non triviale. \n- Qualit\u00e9 des distracteurs (0.85) : Distracteurs plausibles et pertinents ; certains pourraient \u00eatre affin\u00e9s pour \u00eatre plus nets (voir suggestions). \n- Pr\u00e9cision num\u00e9rique/computationnelle (0.90) : Question conceptuelle \u2014 pas de nombres manquants ; les termes (inflation, taux marginal) sont suffisamment clairs pour un examen professionnel. \n- R\u00e9alisme du sc\u00e9nario (0.90) : Sc\u00e9nario et param\u00e8tres sont r\u00e9alistes et professionnels. \n- D\u00e9tection anti-mod\u00e8les (0.90) : Pas d'absolu probl\u00e9matique ni de diff\u00e9rences de style indicatrices de la bonne r\u00e9ponse ; options sont similaires en longueur et structure. \n- Qualit\u00e9 de l'explication (0.85) : Explication essentielle pr\u00e9sente et correcte ; pourrait gagner \u00e0 expliquer bri\u00e8vement pourquoi chaque distracteur est incorrect pour renforcer l'apprentissage. \n- Clart\u00e9 et lisibilit\u00e9 (0.95) : Formulation claire et professionnelle; attention mineure aux caract\u00e8res \u00e9chapp\u00e9s (par ex. \"d\u0000e9penses\") si conversion de texte posait probl\u00e8me.\n\nPoints faibles / risques r\u00e9siduels :\n- On peut d\u00e9battre que l'horizon de placement est une donn\u00e9e utile/n\u00e9cessaire pour estimer le rendement requis sur une base r\u00e9aliste; l'option correcte (D) n'\u00e9voque pas explicitement l'horizon. Si le programme attend que l'horizon soit inclus, l'\u00e9nonc\u00e9 pourrait \u00eatre per\u00e7u comme incomplet. \n- L'explication n'expose pas pourquoi les autres options sont incorrectes (p. ex. pourquoi tol\u00e9rance au risque n'est pas un substitut \u00e0 l'inflation/imposition pour calculer le rendement requis).\n\nConclusion : La question satisfait les crit\u00e8res d'examen professionnel et peut \u00eatre approuv\u00e9e. Elle est adapt\u00e9e \u00e0 la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne, mais pourrait \u00eatre l\u00e9g\u00e8rement am\u00e9lior\u00e9e pour renforcer l'apprentissage et lever toute ambigu\u00eft\u00e9 sur l'horizon temporel.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.85,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2287,
+            "completion_tokens": 2396,
+            "total_tokens": 4683
+          }
+        },
+        "timestamp": "2026-01-07T13:05:21.053845"
+      }
+    },
+    {
+      "question_id": "q_0013",
+      "question": "Marc, 62 ans, pr\u00e9voit prendre sa retraite dans 3 ans. Il exige un rendement annuel de 20 % mais indique une faible tol\u00e9rance aux pertes et ne dispose que d\u2019une pension modeste. Quelle est l\u2019action appropri\u00e9e que doit prendre le conseiller?",
+      "options": {
+        "A": "Recommander l\u2019utilisation d\u2019effet de levier (marge ou produits \u00e0 effet) pour atteindre l\u2019objectif de 20 %, en illustrant les sc\u00e9narios de rendement projet\u00e9s et les appels de marge; cette option augmente le potentiel de gain mais implique des risques financiers et psychologiques accrus.",
+        "B": "Conseiller une strat\u00e9gie push-and-protect : augmenter fortement l\u2019exposition aux actions de croissance sur trois ans pour atteindre 20 %, puis verrouiller les gains via rentes ou ventes massives \u00e0 la retraite ; cela pr\u00e9sume que des gains \u00e9lev\u00e9s peuvent \u00eatre garantis \u00e0 court terme.",
+        "C": "Proposer de conserver une allocation orient\u00e9e vers la croissance avec des protections ponctuelles (options couvertes, stop-loss) pour viser 20 %, en expliquant les co\u00fbts et limites; c\u2019est une solution qui tente de r\u00e9duire le risque sans changer l\u2019objectif de rendement.",
+        "D": "Expliquer que le portefeuille \u00e0 risque \u00e9lev\u00e9 n\u2019est pas compatible avec sa capacit\u00e9 et sa tol\u00e9rance, proposer des solutions de rechange (\u00e9pargner davantage, retarder la retraite, accepter un objectif de rendement inf\u00e9rieur) et consigner la discussion; ne pas recommander un portefeuille \u00e0 risque \u00e9lev\u00e9."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Gestion du conflit entre objectifs de rendement et profil de risque / obligation de convenance",
+      "difficulty_notes": "N\u00e9cessite \u00e9quilibrer attentes de rendement, capacit\u00e9/tol\u00e9rance au risque et obligations de conseil; pi\u00e8ge courant: c\u00e9der aux demandes de rendement \u00e9lev\u00e9 m\u00eame si non compatibles.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Utilise de v\u00e9ritables outils de gestion du risque; un candidat peut penser que des protections ponctuelles rendent compatible un objectif de rendement \u00e9lev\u00e9, sans tenir compte de la capacit\u00e9 et de la tol\u00e9rance du client."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Levier et produits synth\u00e9tiques permettent math\u00e9matiquement d\u2019amplifier les rendements; un candidat peut \u00eatre s\u00e9duit par des projections chiffr\u00e9es sans appr\u00e9cier l\u2019inad\u00e9quation au profil de risque et aux ressources du client."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Combine des concepts r\u00e9els (glide path, protection, conversion en rente); un candidat peut croire qu\u2019un cycle court de prise de risque puis de s\u00e9curisation concilie objectif et tol\u00e9rance, en n\u00e9gligeant l\u2019incertitude des march\u00e9s."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:53:21.156250",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. L'Option C refl\u00e8te l'obligation de convenance : avec une faible tol\u00e9rance au risque, un horizon de trois ans et une pension modeste, il est inappropri\u00e9 de recommander un portefeuille \u00e0 risque \u00e9lev\u00e9; le conseiller doit proposer des solutions de rechange (\u00e9pargner davantage, retarder la retraite ou accepter un rendement inf\u00e9rieur) et consigner la discussion. Cette d\u00e9marche prot\u00e8ge le client contre des pertes incompatibles avec ses besoins et r\u00e9duit le risque r\u00e9glementaire pour le conseiller. Pourquoi C est incorrecte: Proposer de rester orient\u00e9 croissance avec protections ponctuelles conserve un objectif de rendement irr\u00e9aliste et repose sur des outils imparfaits qui n'\u00e9liminent pas le risque principal. Pourquoi A est incorrecte: L'effet de levier augmente significativement le risque de pertes et d'appels de marge, ce qui est incompatible avec une faible tol\u00e9rance et une pension modeste. Pourquoi B est incorrecte: La strat\u00e9gie push-and-protect pr\u00e9sume qu'on peut g\u00e9n\u00e9rer puis verrouiller des gains \u00e9lev\u00e9s \u00e0 court terme, ce qui est sp\u00e9culatif et inadapt\u00e9 \u00e0 cet horizon et profil de risque.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.737884",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement au contenu (0.90) : La question porte clairement sur la convenance/suitabilit\u00e9 et la gestion du profil client \u2014 th\u00e8mes centraux en finance r\u00e9glementaire canadienne. La terminologie utilis\u00e9e (tol\u00e9rance au risque, horizon, effet de levier, consigner la discussion) est appropri\u00e9e et professionnelle. Note l\u00e9g\u00e8rement inf\u00e9rieure \u00e0 1.0 car la formulation \u00ab push-and-protect \u00bb est un anglicisme qui pourrait \u00eatre remplac\u00e9 par une expression fran\u00e7aise plus claire.\n\n2) Calibration de la difficult\u00e9 (0.90) : La question exige une interpr\u00e9tation et une pond\u00e9ration des \u00e9l\u00e9ments (\u00e2ge, horizon, tol\u00e9rance, pension modeste, rendement demand\u00e9) \u2014 bon niveau pour un QCM d'examen. Elle est r\u00e9alisable en 60\u201390 secondes par un candidat entra\u00een\u00e9.\n\n3) Ciblage cognitif (0.90) : Teste des comp\u00e9tences d'\u00e9valuation et de jugement professionnel (application des obligations de convenance) plut\u00f4t que de simples faits. N\u00e9cessite de raisonner et d'\u00e9liminer des options plausibles.\n\n4) Qualit\u00e9 des distracteurs (0.90) : Les trois distracteurs sont plausibles et refl\u00e8tent des erreurs raisonnables (levier, strat\u00e9gies de verrouillage sp\u00e9culatives, protections partielles insuffisantes). Ils ne sont pas absurdes et ciblent des confusions courantes. L\u00e9g\u00e8re diff\u00e9rence de longueur entre options (D plus longue) mais justifi\u00e9e par contenu.\n\n5) Pr\u00e9cision num\u00e9rique et calcul (1.00) : Les nombres pertinents (20 % annuel, horizon 3 ans) sont fournis et l'unit\u00e9 est claire. Aucune hypoth\u00e8se cach\u00e9e ni besoin d'arrondi.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Profil client r\u00e9aliste (62 ans, pension modeste, faible tol\u00e9rance, retraite dans 3 ans). Les contraintes refl\u00e8tent des situations professionnelles plausibles.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.90) : Pas d'utilisation abusive d'absolus (\u00ab toujours/ jamais \u00bb), pas de doublons proches ou formulations pi\u00e8ges flagrantes. L\u00e9g\u00e8re asym\u00e9trie de longueur d'options mais pas disqualifiante.\n\n8) Qualit\u00e9 de l'explication (1.00) : L'explication fournie justifie correctement la bonne r\u00e9ponse et explique pourquoi les autres options sont inappropri\u00e9es. Elle est p\u00e9dagogique et non circulaire.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : Le fran\u00e7ais est globalement bon et professionnel. Petit b\u00e9mol pour l'anglicisme \u00ab push-and-protect \u00bb et l'emploi de \u00ab stop-loss \u00bb (anglicisme/usuel en pratique mais pourrait \u00eatre expliqu\u00e9 en fran\u00e7ais).\n\nConclusion : Question de haute qualit\u00e9, bien adapt\u00e9e aux examens de finance r\u00e9glementaire. Elle \u00e9value la capacit\u00e9 du candidat \u00e0 appliquer des principes de convenance et de gestion du risque face \u00e0 des objectifs irr\u00e9alistes. L'approbation est recommand\u00e9e.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2516,
+            "completion_tokens": 2079,
+            "total_tokens": 4595
+          }
+        },
+        "timestamp": "2026-01-07T13:05:20.951687"
+      }
+    },
+    {
+      "question_id": "q_0014",
+      "question": "Qu\u2019indique l\u2019\u00e9cart type lorsque vous exprimez l\u2019objectif en mati\u00e8re de risque d\u2019un client?",
+      "options": {
+        "A": "La volatilit\u00e9 des rendements autour du rendement esp\u00e9r\u00e9 \u2014 plus l\u2019\u00e9cart type est \u00e9lev\u00e9, plus les rendements peuvent s\u2019\u00e9carter de la moyenne (risque de variation important).",
+        "B": "La variance des rendements, calcul\u00e9e comme la moyenne des carr\u00e9s des \u00e9carts \u00e0 la moyenne \u2014 elle quantifie la dispersion mais s'exprime en unit\u00e9s au carr\u00e9, pas en rendements.",
+        "C": "La probabilit\u00e9 d'obtenir un rendement n\u00e9gatif sur un horizon donn\u00e9 : un \u00e9cart type plus \u00e9lev\u00e9 augmente la dispersion et donc la possibilit\u00e9 de pertes, sans mesurer leur taille pr\u00e9cise.",
+        "D": "La sensibilit\u00e9 du portefeuille au march\u00e9 (risque syst\u00e9matique) : un \u00e9cart type \u00e9lev\u00e9 est pr\u00e9sent\u00e9 comme indiquant une forte corr\u00e9lation au march\u00e9 et donc un b\u00eata \u00e9lev\u00e9."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Interpr\u00e9tation de l\u2019\u00e9cart type comme mesure du risque/volatilit\u00e9",
+      "difficulty_notes": "Peut \u00eatre confondu avec d\u2019autres mesures de risque (VaR, b\u00eata); la question teste la compr\u00e9hension fondamentale de la volatilit\u00e9 plut\u00f4t qu\u2019un calcul.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion fr\u00e9quente entre variance et \u00e9cart type\u00a0: la d\u00e9finition math\u00e9matique est juste, ce qui la rend plausible pour un candidat peu attentif \u00e0 l'unit\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Relie correctement volatilit\u00e9 et probabilit\u00e9 de perte; un candidat peut assimiler augmentation de l'\u00e9cart type \u00e0 une hausse automatique du risque de perte sans nuance."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confond volatilit\u00e9 (dispersion des rendements) et b\u00eata (sensibilit\u00e9 au march\u00e9)\u00a0; plausible car les deux mesurent des dimensions du risque mais pas la m\u00eame."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:53:21.156250",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. L'\u00e9cart type mesure la volatilit\u00e9 des rendements autour du rendement esp\u00e9r\u00e9 : il quantifie la dispersion des valeurs par rapport \u00e0 la moyenne, donc un \u00e9cart type plus \u00e9lev\u00e9 signifie que les rendements peuvent s'\u00e9carter davantage du rendement attendu (risque de variation important). C'est la mesure couramment utilis\u00e9e pour exprimer un objectif de risque en termes de volatilit\u00e9. Pourquoi B est incorrecte: B d\u00e9crit la variance (l'\u00e9cart type au carr\u00e9), qui s'exprime en unit\u00e9s au carr\u00e9 et non directement en rendements. Pourquoi C est incorrecte : C confond dispersion et probabilit\u00e9 sp\u00e9cifique; un \u00e9cart type plus \u00e9lev\u00e9 augmente la possibilit\u00e9 de pertes mais ne donne pas seule la probabilit\u00e9 exacte d'un rendement n\u00e9gatif sans hypoth\u00e8se de distribution. Pourquoi D est incorrecte: D confond l'\u00e9cart type avec le b\u00eata; le b\u00eata mesure la sensibilit\u00e9 au march\u00e9 (risque syst\u00e9matique), tandis que l'\u00e9cart type mesure la dispersion totale.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.738884",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Question bien con\u00e7ue, claire et directement pertinente pour un examen de finance r\u00e9glementaire. Elle teste une connaissance fondamentale (sens de l'\u00e9cart type) tout en proposant des distracteurs plausibles bas\u00e9s sur des confusions courantes (variance vs \u00e9cart type, probabilit\u00e9 vs dispersion, \u00e9cart type vs b\u00eata). D\u00e9tails par crit\u00e8re :\n\n1) Alignement contenu (1.0) : La question utilise la terminologie standard de la finance (\u00e9cart type, variance, volatilit\u00e9, b\u00eata). Elle est parfaitement align\u00e9e avec le corpus de notions attendues pour la gestion du risque client.\n\n2) Calibration difficult\u00e9 (0.85) : Niveau appropri\u00e9 pour un QCM r\u00e9glementaire ; c'est une question conceptuelle de base \u2014 l\u00e9g\u00e8rement simple pour un examen de haut niveau mais parfaitement acceptable pour tester les fondamentaux. Elle peut \u00eatre r\u00e9pondue en moins de 60\u201390 secondes.\n\n3) Comp\u00e9tences cognitives (0.8) : Demande d'identifier la d\u00e9finition correcte et d'exclure des confusions conceptuelles \u2014 c'est davantage de l'analyse/compr\u00e9hension que du calcul. Ne n\u00e9cessite pas d'\u00e9tapes de calcul, mais exige un raisonnement pour \u00e9liminer C et D.\n\n4) Qualit\u00e9 des distracteurs (0.95) : Excellent. Chaque option est plausible dans un contexte diff\u00e9rent : B d\u00e9crit correctement la variance, C refl\u00e8te une confusion fr\u00e9quente entre dispersion et probabilit\u00e9 (avec besoin d'hypoth\u00e8se de distribution), D confond \u00e9cart type et b\u00eata. Les distracteurs sont coh\u00e9rents et non absurdes.\n\n5) Pr\u00e9cision num\u00e9rique/computationnelle (1.0) : Pas de donn\u00e9es num\u00e9riques n\u00e9cessaires ; aucune ambigu\u00eft\u00e9 de calcul ou d'unit\u00e9s cach\u00e9es.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Pr\u00e9sentation r\u00e9aliste et professionnelle : demander l'expression d'un objectif de risque client est une situation courante.\n\n7) D\u00e9tection anti-mod\u00e8les (0.95) : Pas d'anti-mod\u00e8les \u00e9vidents (pas d'absolus trompeurs, pas de r\u00e9p\u00e9tition suspecte, longueur des options \u00e9quilibr\u00e9e). La bonne r\u00e9ponse n'est pas manifestement plus longue.\n\n8) Qualit\u00e9 de l'explication (0.95) : L'explication fournie est claire, p\u00e9dagogique et justifie pourquoi A est correcte et pourquoi B, C et D sont incorrectes (avec la nuance pertinente pour C et la distinction b\u00eata/\u00e9cart type pour D).\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : Formulation en fran\u00e7ais correct et compr\u00e9hensible. (Remarque technique : dans l'exemple fourni, certaines s\u00e9quences d'\u00e9chappement Unicode apparaissent \u2014 s'assurer que le rendu final affiche correctement les accents.)\n\nConclusion : La question r\u00e9pond aux attentes et peut \u00eatre accept\u00e9e telle quelle pour un examen ciblant la compr\u00e9hension conceptuelle de l'\u00e9cart type dans la gestion du risque client.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2410,
+            "completion_tokens": 2105,
+            "total_tokens": 4515
+          }
+        },
+        "timestamp": "2026-01-07T13:05:29.027047"
+      }
+    },
+    {
+      "question_id": "q_0015",
+      "question": "Une cliente a trois objectifs: achat d\u2019une maison dans 2 ans, \u00e9tudes universitaires de son enfant dans 8 ans et retraite dans 25 ans. Classez ces horizons (court/moyen/long) et indiquez l\u2019incidence g\u00e9n\u00e9rale sur sa capacit\u00e9 \u00e0 tol\u00e9rer des pertes pour chaque horizon.",
+      "options": {
+        "A": "Maison: court terme (moins de 3 ans) \u2192 faible capacit\u00e9 \u00e0 tol\u00e9rer les pertes; \u00c9tudes: long terme (8 ans assimil\u00e9 au long terme) \u2192 capacit\u00e9 plus \u00e9lev\u00e9e \u00e0 tol\u00e9rer les pertes; Retraite: moyen terme (25 ans consid\u00e9r\u00e9 3\u201310 ans).",
+        "B": "Maison: court terme (moins de 3 ans) \u2192 capacit\u00e9 mod\u00e9r\u00e9e \u00e0 tol\u00e9rer des pertes car l'effet de levier hypoth\u00e9caire peut compenser; \u00c9tudes: moyen terme (3\u201310 ans) \u2192 capacit\u00e9 mod\u00e9r\u00e9e; Retraite: long terme (10+ ans) \u2192 capacit\u00e9 \u00e9lev\u00e9e.",
+        "C": "Maison: court terme (moins de 3 ans) \u2192 faible capacit\u00e9 \u00e0 tol\u00e9rer les pertes; \u00c9tudes: moyen terme (3\u201310 ans) \u2192 capacit\u00e9 mod\u00e9r\u00e9e \u00e0 tol\u00e9rer les pertes; Retraite: long terme (10+ ans) \u2192 capacit\u00e9 plus \u00e9lev\u00e9e \u00e0 tol\u00e9rer les pertes.",
+        "D": "Maison: court terme (moins de 3 ans) \u2192 faible capacit\u00e9 \u00e0 tol\u00e9rer les pertes; \u00c9tudes: long terme (8 ans trait\u00e9 comme >7 ans selon une r\u00e8gle d'investissement) \u2192 capacit\u00e9 plus \u00e9lev\u00e9e; Retraite: long terme (25 ans) \u2192 capacit\u00e9 \u00e9lev\u00e9e."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Classification des horizons de placement et impact sur la capacit\u00e9 \u00e0 assumer des pertes",
+      "difficulty_notes": "Exige d\u2019appliquer les seuils temporels standards et de relier correctement chaque horizon \u00e0 la capacit\u00e9 \u00e0 supporter le risque; risque d\u2019erreur si les d\u00e9finitions d\u2019horizon sont confondues.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond les bornes d'horizon; un candidat peut penser qu'une r\u00e8gle alternative reclassifie 8 et 25 ans."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique correctement l'id\u00e9e de levier mais oublie que un horizon court limite malgr\u00e9 le recours \u00e0 l'endettement."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "S'appuie sur une hypoth\u00e8se num\u00e9rique diff\u00e9rente (seuil \u00e0 7 ans) qui semble logique mais d\u00e9place les cat\u00e9gories r\u00e9elles."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:53:21.156250",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. La maison dans 2 ans est un horizon court (<3 ans) n\u00e9cessitant la pr\u00e9servation du capital, donc une faible capacit\u00e9 \u00e0 tol\u00e9rer les pertes. Les \u00e9tudes dans 8 ans rel\u00e8vent d\u2019un horizon moyen (3\u201310 ans) permettant une tol\u00e9rance mod\u00e9r\u00e9e aux pertes, tandis que la retraite dans 25 ans est un horizon long (>10 ans) qui accepte davantage de volatilit\u00e9 en vue de rendements sup\u00e9rieurs. Pourquoi A est incorrecte: elle assimile 8 ans au long terme et r\u00e9duit 25 ans au moyen terme, inversant les classifications temporelles habituelles. Pourquoi B est incorrecte: elle invoque l'effet de levier hypoth\u00e9caire pour justifier une plus grande tol\u00e9rance \u00e0 court terme, n\u00e9gligeant le besoin de liquidit\u00e9 et le temps limit\u00e9 de r\u00e9cup\u00e9ration. Pourquoi D est incorrecte: elle traite 8 ans comme long terme sans respecter la borne usuelle (3\u201310 ans = moyen, >10 ans = long).",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.738884",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur l'imbrication des horizons de placement et de la capacit\u00e9 \u00e0 tol\u00e9rer des pertes \u2014 un th\u00e8me central pour la recommandation de portefeuille dans la finance r\u00e9glementaire. Elle est en fran\u00e7ais correct, r\u00e9aliste et demande une application pratique (classification des horizons et cons\u00e9quence sur la tol\u00e9rance au risque). L'explication fournie pour la bonne r\u00e9ponse est claire et p\u00e9dagogique et justifie pourquoi les distracteurs sont incorrects.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement au contenu (0.90) : La terminologie (court/moyen/long terme, tol\u00e9rance aux pertes) est appropri\u00e9e pour le domaine r\u00e9glementaire et professionnel. Le lien au programme est \u00e9vident m\u00eame si la question n'indique pas explicitement un chapitre \u2014 ce n'est pas n\u00e9cessaire ici.\n- Calibration de la difficult\u00e9 (0.85) : Niveau adapt\u00e9 \u00e0 un examen r\u00e9glementaire : n\u00e9cessite raisonnement en deux \u00e9tapes (classer puis relier \u00e0 la tol\u00e9rance). La dur\u00e9e estim\u00e9e (\u224860\u201390 s) est r\u00e9aliste.\n- Comp\u00e9tences cognitives (0.85) : Exige application et analyse (pas seulement reconnaissance). La r\u00e9ponse ne se devine pas sans raisonnement pratique.\n- Qualit\u00e9 des distracteurs (0.80) : Les distracteurs sont plausibles et bas\u00e9s sur erreurs courantes (ex. confondre bornes temporelles, invoquer des m\u00e9canismes inappropri\u00e9s comme levier). Toutefois, l'option B contient une justification discutable (effet de levier hypoth\u00e9caire) qui la rend moins p\u00e9dagogique et pourrait pr\u00eater \u00e0 confusion.\n- Pr\u00e9cision num\u00e9rique (0.95) : Les bornes temporelles implicites (<3 ans, 3\u201310 ans, >10 ans) sont coh\u00e9rentes et suffisantes pour r\u00e9pondre. Il n'y a pas d'hypoth\u00e8ses num\u00e9riques cach\u00e9es.\n- R\u00e9alisme du sc\u00e9nario (1.00) : Profil client simple et r\u00e9aliste. Les horizons (2, 8, 25 ans) sont typiques et pertinents.\n- D\u00e9tection d'anti-mod\u00e8les (0.90) : Pas d'utilisation d'absolus incorrects, longueur des options raisonnablement homog\u00e8ne, pas de pattern \u00e9vident avantageant une option. Quelques formulations pourraient \u00eatre harmonis\u00e9es (voir suggestions).\n- Qualit\u00e9 de l'explication (1.00) : L'explication explique clairement pourquoi C est correcte et pourquoi A/B/D sont incorrectes \u2014 elle est p\u00e9dagogique et non circulaire.\n- Clart\u00e9 et lisibilit\u00e9 (0.90) : Libell\u00e9 clair et professionnel. Quelques micro-am\u00e9liorations possibles (\u00e9viter les fl\u00e8ches Unicode dans un contexte d'examen papier/print, uniformiser le style des annotations) mais rien d'emp\u00eachant la compr\u00e9hension.\n\nConclusion : La question r\u00e9pond aux normes de qualit\u00e9 et peut \u00eatre utilis\u00e9e telle quelle apr\u00e8s de petites retouches de formulation pour am\u00e9liorer la p\u00e9dagogie et \u00e9viter toute ambigu\u00eft\u00e9 dans les distracteurs.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2643,
+            "completion_tokens": 1850,
+            "total_tokens": 4493
+          }
+        },
+        "timestamp": "2026-01-07T13:05:39.568642"
+      }
+    },
+    {
+      "question_id": "q_0016",
+      "question": "Client, 45 ans, veut financer la retraite dans 20 ans et les \u00e9tudes universitaires de son enfant dans 3 ans. Quelle strat\u00e9gie le conseiller doit-il privil\u00e9gier pour fixer les objectifs et la r\u00e9partition du portefeuille ?",
+      "options": {
+        "A": "Prioriser le financement des \u00e9tudes \u00e0 3 ans en s\u00e9curisant ces liquidit\u00e9s dans des placements \u00e0 faible risque avant d\u2019augmenter l\u2019exposition risqu\u00e9e pour la retraite, en appliquant la r\u00e8gle pratique de couvrir d\u2019abord l\u2019\u00e9ch\u00e9ance la plus proche.",
+        "B": "Maximiser les cotisations dans les enveloppes fiscales d\u00e9di\u00e9es \u00e0 la retraite et orienter la majeure partie du portefeuille vers la croissance, tout en finan\u00e7ant l\u2019objectif \u00e0 3 ans par des liquidit\u00e9s limit\u00e9es, en privil\u00e9giant d\u2019abord l\u2019efficacit\u00e9 fiscale plut\u00f4t que la s\u00e9paration stricte des objectifs.",
+        "C": "\u00c9tablir des objectifs distincts pour chaque but, conserver des actifs liquides et \u00e0 faible risque pour l\u2019objectif \u00e0 3 ans, et allouer une portion plus risqu\u00e9e et \u00e0 horizon long pour la retraite, en priorisant le but le plus important selon la capacit\u00e9 de liquidit\u00e9s nettes.",
+        "D": "Regrouper les objectifs en une cible financi\u00e8re globale et \u00e9tablir une allocation interm\u00e9diaire fond\u00e9e sur la moyenne pond\u00e9r\u00e9e des horizons, en conservant une r\u00e9serve de liquidit\u00e9s pour l\u2019\u00e9ch\u00e9ance \u00e0 3 ans et une portion plus risqu\u00e9e pour la retraite."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Gestion des horizons multiples et besoins en liquidit\u00e9s / d\u00e9finition d\u2019objectifs s\u00e9par\u00e9s",
+      "difficulty_notes": "N\u00e9cessite de concilier objectifs conflictuels et de prioriser l\u2019utilisation des liquidit\u00e9s nettes; erreurs courantes : traiter tous les buts comme un seul horizon ou prendre trop de risque pour le court terme.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Simplifie la planification en combinant horizons et en utilisant une allocation pond\u00e9r\u00e9e; un candidat pourrait penser que la moyenne des horizons suffit \u00e0 \u00e9quilibrer risque et liquidit\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique la logique r\u00e9elle de couvrir les \u00e9ch\u00e9ances proches, ce qui para\u00eet prudente, mais ignore la n\u00e9cessit\u00e9 d\u2019\u00e9valuer la priorit\u00e9 selon la capacit\u00e9 de liquidit\u00e9s nettes et les objectifs concurrents."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Met l\u2019accent sur l\u2019efficacit\u00e9 fiscale r\u00e9elle des comptes retraite, une strat\u00e9gie attractive, mais elle peut compromettre la liquidit\u00e9 n\u00e9cessaire pour un objectif \u00e0 court terme si les enveloppes ne sont pas facilement disponibles."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:55:30.696932",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Elle prescrit de d\u00e9finir des objectifs s\u00e9par\u00e9s et d\u2019affecter des actifs liquides et \u00e0 faible risque pour l\u2019objectif \u00e0 3 ans (\u00e9tudes) tandis que la retraite dans 20 ans peut tol\u00e9rer une part plus risqu\u00e9e pour la croissance; ainsi on prot\u00e8ge la n\u00e9cessit\u00e9 de liquidit\u00e9s \u00e0 court terme sans sacrifier le potentiel de rendement \u00e0 long terme. Ce raisonnement s\u2019appuie sur la gestion des horizons multiples et l\u2019alignement de la liquidit\u00e9, du risque et de l\u2019horizon pour chaque but. Pourquoi D est incorrecte: Regrouper et moyenniser les horizons dilue la protection requise pour l\u2019objectif \u00e0 3 ans et risque de sous-financer les \u00e9tudes. Pourquoi A est incorrecte: S\u00e9curiser d\u2019abord uniquement l\u2019\u00e9ch\u00e9ance proche peut compromettre le potentiel de croissance n\u00e9cessaire pour la retraite \u00e0 long terme. Pourquoi B est incorrecte: Favoriser d\u2019abord l\u2019efficacit\u00e9 fiscale et la croissance sans s\u00e9parer explicitement l\u2019objectif \u00e0 court terme cr\u00e9e un risque de liquidit\u00e9 et de perte pour l\u2019objectif \u00e0 3 ans.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.739884",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est bien con\u00e7ue pour un examen de finance r\u00e9glementaire canadienne. Le sc\u00e9nario client est r\u00e9aliste (\u00e2ge, horizons distincts), la formulation est en bon fran\u00e7ais et la bonne r\u00e9ponse (C) exige une application pratique des principes d'alignement horizon/risque/liquidit\u00e9. Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (sur-priorisation court terme, focalisation unique sur l'efficacit\u00e9 fiscale, moyenne des horizons). L'explication fournie est p\u00e9dagogique et justifie clairement pourquoi C est pr\u00e9f\u00e9rable tout en expliquant bri\u00e8vement pourquoi A, B et D sont inad\u00e9quates.\nD\u00e9tails par crit\u00e8re :\n- Content_alignment (1.0) : La question rel\u00e8ve directement des principes de gestion d'objectifs multiples et d'alignement horizon-risque-liquidit\u00e9, ce qui est typique du programme.\n- Difficulty_calibration (0.9) : Niveau adapt\u00e9 \u00e0 un examen pratique ; n\u00e9cessite raisonnement mais reste faisable en temps limit\u00e9. Pour certains candidats tr\u00e8s juniors, l'opposition entre B et D peut demander un peu plus d'analyse.\n- Cognitive_skill (1.0) : Teste l'application et l'\u00e9valuation plut\u00f4t que la simple m\u00e9morisation.\n- Distractor_quality (0.9) : Les distracteurs sont cr\u00e9dibles et bien motiv\u00e9s par des erreurs typiques. B est toutefois tr\u00e8s plausible dans certains contextes (clients fortement fiscalement optimis\u00e9s), ce qui est acceptable car cela force le candidat \u00e0 raisonner.\n- Numerical_accuracy (1.0) : Aucun calcul requis ; toutes les donn\u00e9es n\u00e9cessaires sont pr\u00e9sentes et il n'y a pas d'ambigu\u00eft\u00e9 num\u00e9rique.\n- Scenario_realism (1.0) : Profil client et horizons (3 ans / 20 ans) sont r\u00e9alistes et refl\u00e8tent les compromis r\u00e9els en planification.\n- Anti_pattern_detection (1.0) : Pas d'antipatterns \u00e9vidents (pas d'adverbes absolus, formulations distinctes, longueurs \u00e9quilibr\u00e9es).\n- Explanation_quality (0.95) : L'explication justifie correctement la r\u00e9ponse et adresse succinctement les autres options. Un petit ajout sur la n\u00e9cessit\u00e9 d'identifier la pr\u00e9f\u00e9rence du client (aversion au risque, priorit\u00e9 entre objectifs) renforcerait la p\u00e9dagogie.\n- Clarity (1.0) : Formulation claire et professionnelle en fran\u00e7ais.\nConclusion : La question peut \u00eatre approuv\u00e9e sans modification majeure. Elle est adapt\u00e9e \u00e0 l'objectif d'\u00e9valuer la capacit\u00e9 d'un conseiller \u00e0 structurer objectifs et allocation en pr\u00e9sence d'horizons multiples.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 1.0,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.95,
+          "clarity": 1.0,
+          "overall": 0.97,
+          "_token_usage": {
+            "prompt_tokens": 2575,
+            "completion_tokens": 1645,
+            "total_tokens": 4220
+          }
+        },
+        "timestamp": "2026-01-07T13:05:56.370518"
+      }
+    },
+    {
+      "question_id": "q_0019",
+      "question": "Un client r\u00e9alise d\u2019importants gains en capital dans son compte non enregistr\u00e9 cette ann\u00e9e et craint une forte facture fiscale. Il d\u00e9tient aussi plusieurs titres en perte dans le m\u00eame compte. Quelle strat\u00e9gie fiscale devriez-vous lui recommander?",
+      "options": {
+        "A": "Vendre les titres en perte dans le compte non enregistr\u00e9 puis les racheter imm\u00e9diatement pour r\u00e9aliser la perte tout en conservant la position, afin de compenser les gains en capital r\u00e9alis\u00e9s cette ann\u00e9e.",
+        "B": "Contribuer au REER cette ann\u00e9e pour obtenir une d\u00e9duction qui r\u00e9duit le revenu imposable et compense l\u2019impact fiscal des gains en capital, plut\u00f4t que de vendre les titres en perte dans le compte non enregistr\u00e9.",
+        "C": "Vendre les titres en perte dans le compte non enregistr\u00e9 pour r\u00e9aliser des pertes en capital afin de compenser les gains r\u00e9alis\u00e9s (avec possibilit\u00e9 de les reporter en arri\u00e8re 3 ans ou en avant ind\u00e9finiment).",
+        "D": "Vendre les titres en perte pour d\u00e9clarer une perte en capital cette ann\u00e9e et la d\u00e9duire du revenu ordinaire afin de r\u00e9duire l'imp\u00f4t global, en traitant la moins-value comme une d\u00e9duction contre le revenu."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Utilisation des pertes en capital r\u00e9alis\u00e9es dans les comptes non enregistr\u00e9s (contrepassation et reports des pertes en capital).",
+      "difficulty_notes": "N\u00e9cessite de distinguer comptes enregistr\u00e9s/non enregistr\u00e9s et de conna\u00eetre les r\u00e8gles de report des pertes; attention aux r\u00e8gles de substitution superficielle qui peuvent emp\u00eacher la r\u00e9alisation fiscale si le titre est rachet\u00e9 trop rapidement.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La d\u00e9duction REER r\u00e9duit le revenu imposable; un candidat peut confondre cette r\u00e9duction globale avec la solution sp\u00e9cifique de compenser directement des gains en capital par des pertes r\u00e9alis\u00e9es."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Appara\u00eet logique pour conserver l\u2019allocation tout en r\u00e9coltant la perte; un candidat peut oublier la r\u00e8gle de perte superficielle qui refuse la d\u00e9duction si on rach\u00e8te trop rapidement."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond pertes en capital et pertes d'exploitation : un candidat peut penser \u00e0 tort qu'une moins-value peut r\u00e9duire tout type de revenu alors qu'elle s'impute principalement sur les gains en capital."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:57:28.383319",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Vendre les titres en perte dans le compte non enregistr\u00e9 r\u00e9alise des pertes en capital qui peuvent compenser les gains en capital r\u00e9alis\u00e9s cette ann\u00e9e, r\u00e9duisant ainsi l'imp\u00f4t d\u00fb; ces pertes peuvent aussi \u00eatre report\u00e9es en arri\u00e8re 3 ans ou en avant ind\u00e9finiment. C'est l'application directe du principe d'utilisation des pertes en capital (r\u00e9alisation et reports) pour minimiser l'impact fiscal.\n\nPourquoi B est incorrecte: La contribution au REER r\u00e9duit le revenu ordinaire mais ne traite pas directement les gains en capital et peut \u00eatre moins efficace que r\u00e9aliser des pertes utilisables imm\u00e9diatement. \nPourquoi A est incorrecte: Le rachat imm\u00e9diat apr\u00e8s la vente peut d\u00e9clencher la r\u00e8gle de perte superficielle (contrepassation) et faire perdre la d\u00e9duction de la moins\u2011value. \nPourquoi D est incorrecte: Les pertes en capital ne se d\u00e9duisent pas contre le revenu ordinaire; elles ne compensent que les gains en capital (ou sont report\u00e9es selon les r\u00e8gles).",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.741884",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien construite pour un examen de finance r\u00e9glementaire canadienne. Elle couvre un concept fiscal important (utilisation des pertes en capital dans un compte non enregistr\u00e9), emploie un sc\u00e9nario client r\u00e9aliste et utilise une terminologie appropri\u00e9e en fran\u00e7ais. La bonne r\u00e9ponse (C) est correcte et l'explication fournie est claire et p\u00e9dagogique, incluant des motifs solides pour rejeter les distracteurs. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu : La question rel\u00e8ve clairement du domaine fiscal pertinent aux examens r\u00e9glementaires (traitement des gains et pertes en capital au Canada). La terminologie est appropri\u00e9e et la question est en fran\u00e7ais correct. Score \u00e9lev\u00e9.\n\n2) Calibration de la difficult\u00e9 : Le niveau est adapt\u00e9 \u00e0 un QCM d'examen (n\u00e9cessite connaissance des r\u00e8gles de r\u00e9alisation des pertes, du report des pertes en capital et des limites de la strat\u00e9gie REER). Ce n'est pas triviaux et se r\u00e9sout en 60\u201390 secondes.\n\n3) Ciblage des comp\u00e9tences cognitives : Teste l'application de r\u00e8gles fiscales et l'analyse (comparer strat\u00e9gies, comprendre cons\u00e9quences fiscales et r\u00e8gles anti-abus comme la perte superficielle). Bonne exigence cognitive.\n\n4) Qualit\u00e9 des distracteurs : Les distracteurs sont plausibles et fond\u00e9s sur des erreurs communes (contrepassation/perte superficielle, confusion entre d\u00e9duction REER vs compensation de gains en capital, confusion entre pertes en capital et d\u00e9ductions contre le revenu ordinaire). Ils ne sont pas absurdes et sont de longueur comparable.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle : Il s'agit d'une question conceptuelle \u2014 aucune donn\u00e9e num\u00e9rique manquante ou hypoth\u00e8se cach\u00e9e. Les r\u00e8gles fiscales \u00e9voqu\u00e9es (report arri\u00e8re 3 ans et report avant ind\u00e9fini des pertes en capital) sont correctes.\n\n6) R\u00e9alisme du sc\u00e9nario : Sc\u00e9nario client plausible et fr\u00e9quent en pratique. Informations fournies suffisantes pour choisir une strat\u00e9gie fiscale correcte sans surcharger d'informations inutiles.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les : Pas d'absolus incorrects, pas de formulations presque identiques entre r\u00e9ponses, et la longueur des options reste raisonnablement homog\u00e8ne. Le choix correct n'est pas trahi par un formatage \u00e9vident.\n\n8) Qualit\u00e9 de l'explication : L'explication justifie clairement pourquoi C est correcte et donne des raisons concises pour l'incorrection des autres options (A \u2014 r\u00e8gle de perte superficielle; B \u2014 r\u00e9duit le revenu ordinaire mais ne compense pas directement un gain en capital; D \u2014 erreur conceptuelle). Explication p\u00e9dagogique.\n\n9) Clart\u00e9 et lisibilit\u00e9 : La formulation est professionnelle et compr\u00e9hensible. Aucune r\u00e9f\u00e9rence interdite (\u00ab selon le texte \u00bb etc.) n'est pr\u00e9sente.\n\nConclusion : La question r\u00e9pond aux normes de qualit\u00e9 pour un QCM d'examen de finance r\u00e9glementaire canadienne et peut \u00eatre approuv\u00e9e telle quelle.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.95,
+          "_token_usage": {
+            "prompt_tokens": 2417,
+            "completion_tokens": 2262,
+            "total_tokens": 4679
+          }
+        },
+        "timestamp": "2026-01-07T13:06:03.414018"
+      }
+    },
+    {
+      "question_id": "q_0020",
+      "question": "Vous envisagez de proposer \u00e0 un client un abri fiscal ou une strat\u00e9gie fiscale complexe qui sort de votre domaine d\u2019expertise. Quelle est la conduite professionnelle appropri\u00e9e?",
+      "options": {
+        "A": "Pr\u00e9senter au client l\u2019abri fiscal et obtenir son accord \u00e9crit en documentant les avantages et risques, tout en recommandant une consultation sp\u00e9cialis\u00e9e.",
+        "B": "Rester dans votre comp\u00e9tence mais expliquer au client comment structurer l\u2019abri en se fondant sur r\u00e8gles g\u00e9n\u00e9rales, en notant que l\u2019avis final revient au fiscaliste.",
+        "C": "Sugg\u00e9rer d\u2019utiliser un produit fiscal commercialis\u00e9 par une institution reconnue et appuyer la recommandation sur la documentation publicitaire avant de consulter un sp\u00e9cialiste.",
+        "D": "Rester dans votre sph\u00e8re de comp\u00e9tence et recommander au client de consulter un comptable ou un conseiller juridique sp\u00e9cialis\u00e9 avant toute mise en \u0153uvre."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Limites de la comp\u00e9tence professionnelle et obligation de renvoi \u00e0 des sp\u00e9cialistes pour des conseils fiscaux complexes.",
+      "difficulty_notes": "Peut \u00eatre tentant d\u2019expliquer des aspects fiscaux; la difficult\u00e9 r\u00e9side \u00e0 reconna\u00eetre les limites et \u00e0 savoir quand r\u00e9f\u00e9rer pour limiter le risque professionnel.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Semble professionnel : documenter et obtenir un accord para\u00eet prudent, mais ceci ne remplace l'avis technique d'un sp\u00e9cialiste."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Para\u00eet \u00e9quilibr\u00e9 : fournir un cadre g\u00e9n\u00e9ral tout en renvoyant au fiscaliste, mais d\u00e9tailer la structuration empi\u00e8te sur l'expertise fiscale."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Apparait raisonnable : s'appuyer sur un produit reconnu rassure, mais la documentation commerciale ne remplace l'analyse juridique/fiscale sp\u00e9cialis\u00e9e."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:57:28.383319",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Vous devez rester dans votre sph\u00e8re de comp\u00e9tence et recommander au client de consulter un comptable ou un conseiller juridique sp\u00e9cialis\u00e9 avant toute mise en \u0153uvre, car les strat\u00e9gies fiscales complexes exigent une expertise technique et peuvent engager votre responsabilit\u00e9. Le renvoi garantit que le client re\u00e7oit un avis qualifi\u00e9 et document\u00e9 et illustre le concept test\u00e9 : reconna\u00eetre ses limites professionnelles et diriger vers des sp\u00e9cialistes pour les questions fiscales complexes. Pourquoi A est incorrecte: Pr\u00e9senter l\u2019abri et obtenir l\u2019accord \u00e9crit tout en recommandant une consultation implique d\u00e9j\u00e0 un conseil technique d\u00e9passant votre comp\u00e9tence. Pourquoi B est incorrecte: Expliquer comment structurer l\u2019abri sur des r\u00e8gles g\u00e9n\u00e9rales constitue un conseil technique hors de votre champ d\u2019expertise. Pourquoi C est incorrecte: Se fier \u00e0 un produit commercial et \u00e0 sa publicit\u00e9 sans avis sp\u00e9cialis\u00e9 expose le client \u00e0 un risque d\u2019information incompl\u00e8te et n\u2019\u00e9quivaut pas \u00e0 une analyse fiscale professionnelle.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.741884",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue pour un examen de d\u00e9ontologie / conduite professionnelle en contexte de finance r\u00e9glementaire canadienne. Elle est r\u00e9dig\u00e9e en bon fran\u00e7ais, r\u00e9aliste et teste l'aptitude du candidat \u00e0 reconna\u00eetre les limites de sa comp\u00e9tence professionnelle et \u00e0 diriger le client vers un sp\u00e9cialiste. D\u00e9tails par crit\u00e8re :\n\n1) content_alignment (1.0) : La question couvre directement un th\u00e8me central des programmes de conformit\u00e9 et d'\u00e9thique (reconna\u00eetre ses limites professionnelles, r\u00e9f\u00e9rer \u00e0 un sp\u00e9cialiste). La terminologie est appropri\u00e9e et aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb n'est pr\u00e9sente.\n\n2) difficulty_calibration (0.8) : Le niveau est ad\u00e9quat pour un QCM d'examen professionnel \u2014 il demande de l'application et du jugement, mais reste relativement direct. Ce n'est pas une question multi-\u00e9tapes complexe ; c'est coh\u00e9rent pour un item de d\u00e9ontologie mais elle est plut\u00f4t de difficult\u00e9 moyenne que difficile.\n\n3) cognitive_skill (0.9) : La question exige un raisonnement appliqu\u00e9 (\u00e9valuation de conduite appropri\u00e9e), pas seulement m\u00e9morisation. Elle teste l'\u00e9valuation et la prise de d\u00e9cision.\n\n4) distractor_quality (0.9) : Les distracteurs sont plausibles et r\u00e9alistes (A, B et C refl\u00e8tent des erreurs courantes). Ils ne sont ni absurdes ni manifestement incorrects, ce qui force l'analyse. Un l\u00e9ger risque : certains candidats pourraient penser que A est acceptable s'ils interpr\u00e8tent \u00ab recommander une consultation sp\u00e9cialis\u00e9e \u00bb comme suffisant, mais l'explication fournie corrige cela.\n\n5) numerical_accuracy (1.0) : Crit\u00e8re non applicable aux questions non num\u00e9riques \u2014 aucun \u00e9l\u00e9ment num\u00e9rique manquant ou ambigu.\n\n6) scenario_realism (1.0) : Sc\u00e9nario tr\u00e8s r\u00e9aliste pour la pratique professionnelle. Le contexte client et la nature de la d\u00e9cision sont plausibles.\n\n7) anti_pattern_detection (0.95) : Pas d'utilisation abusive d'absolus, pas de r\u00e9ponses qui ne diff\u00e8rent que par la formulation, et les options ont des longueurs comparables. Petit point : D est l\u00e9g\u00e8rement plus concis, mais pas de biais manifeste.\n\n8) explanation_quality (1.0) : L'explication fournie justifie clairement la bonne r\u00e9ponse et explique bri\u00e8vement pourquoi les autres options sont incorrectes. Elle est p\u00e9dagogique et non circulaire.\n\n9) clart\u00e9 (0.95) : R\u00e9daction claire et professionnelle. Remarque mineure : dans l'affichage fourni les options comportent des s\u00e9quences d'\u00e9chappement Unicode (par ex. \"Pr\\u00e9senter\") \u2014 cela rel\u00e8ve de la pr\u00e9sentation technique plut\u00f4t que du contenu, mais \u00e0 corriger pour l'examen final.\n\nConclusion : La question r\u00e9pond aux normes de qualit\u00e9 et peut \u00eatre approuv\u00e9e pour inclusion dans un examen de finance r\u00e9glementaire canadienne. Les scores critiques sont sup\u00e9rieurs aux seuils exig\u00e9s et le score global (\u22480,94) d\u00e9passe 0,75.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2316,
+            "completion_tokens": 2139,
+            "total_tokens": 4455
+          }
+        },
+        "timestamp": "2026-01-07T13:06:10.355318"
+      }
+    },
+    {
+      "question_id": "q_0022",
+      "question": "Un couple consulte pour v\u00e9rifier si leurs diff\u00e9rents projets (retraite, achat d\u2019une maison, \u00e9tudes des enfants) sont r\u00e9alistes; vous utilisez un progiciel de projection. Que devez\u2011vous dire aux clients au sujet de ces projections?",
+      "options": {
+        "A": "Dire que les projections fond\u00e9es sur des rendements historiques et des moyennes \u00e0 long terme offrent des pr\u00e9visions raisonnables et qu'il suffit de r\u00e9viser les chiffres si la performance r\u00e9elle d\u00e9vie, pour ajuster les objectifs.",
+        "B": "Pr\u00e9senter les r\u00e9sultats Monte-Carlo comme des probabilit\u00e9s d\u00e9finies de succ\u00e8s et utiliser une seule simulation pour d\u00e9cider d'objectifs, en consid\u00e9rant ces nombres comme des pr\u00e9dictions plut\u00f4t que comme des outils de comparaison de sc\u00e9narios.",
+        "C": "Les projections sont des grands rep\u00e8res hypoth\u00e9tiques, non des pr\u00e9visions pr\u00e9cises; elles doivent \u00eatre mises \u00e0 jour r\u00e9guli\u00e8rement (au moins chaque ann\u00e9e) et utilis\u00e9es pour comparer des sc\u00e9narios plut\u00f4t que comme des garanties.",
+        "D": "Pr\u00e9ciser que l'on peut produire des projections robustes en appliquant un taux d'actualisation unique compos\u00e9 du taux sans risque plus une prime fixe, en ajustant les chiffres seulement si le rendement r\u00e9el diverge fortement."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Limites des projections financi\u00e8res et n\u00e9cessit\u00e9 de mise \u00e0 jour annuelle",
+      "difficulty_notes": "Les clients peuvent surestimer la pr\u00e9cision des simulations et s\u2019y fier pour des d\u00e9cisions importantes; il faut g\u00e9rer leurs attentes sans les d\u00e9courager.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Les rendements historiques sont fr\u00e9quemment utilis\u00e9s; un candidat peut penser qu'ils suffisent comme base fiable et qu'une r\u00e9vision ponctuelle suffit."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "L'utilisation d'un taux d'actualisation est correcte en th\u00e9orie; un candidat peut sous-estimer la variabilit\u00e9 des hypoth\u00e8ses et croire qu'une prime fixe est suffisante."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les simulations probabilistes paraissent pr\u00e9cises; un candidat peut confondre la distribution de r\u00e9sultats avec une pr\u00e9diction unique et n\u00e9gliger l'actualisation r\u00e9guli\u00e8re."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:59:15.099986",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Les projections d'un progiciel sont des rep\u00e8res hypoth\u00e9tiques fond\u00e9s sur des hypoth\u00e8ses (rendements, inflation, horizon) et non des pr\u00e9visions pr\u00e9cises. Elles doivent \u00eatre mises \u00e0 jour r\u00e9guli\u00e8rement (au moins chaque ann\u00e9e) et servent surtout \u00e0 comparer des sc\u00e9narios et \u00e0 orienter des ajustements, pas \u00e0 garantir un r\u00e9sultat. C'est pr\u00e9cis\u00e9ment la limite test\u00e9e ici \u2014 reconna\u00eetre l'incertitude et la n\u00e9cessit\u00e9 de r\u00e9vision p\u00e9riodique.\n\nPourquoi A est incorrecte: A suppose que les rendements historiques fournissent des pr\u00e9visions fiables, ce qui minimise l'incertitude et les changements futurs du march\u00e9. \nPourquoi D est incorrecte: C simplifie excessivement le probl\u00e8me en pr\u00e9tendant qu'un taux d'actualisation unique et une prime fixe produisent des projections robustes, ignorant la variation des risques et des horizons. \nPourquoi B est incorrecte: D interpr\u00e8te les r\u00e9sultats Monte-Carlo comme des probabilit\u00e9s d\u00e9finies et utilise une seule simulation comme pr\u00e9diction, m\u00e9connaissant la nature probabiliste et l'\u00e9ventail des sc\u00e9narios possibles.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.743884",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral\nLa question est appropri\u00e9e pour un examen de finance r\u00e9glementaire portant sur la planification financi\u00e8re et l'utilisation d'outils de projection. Elle pr\u00e9sente un sc\u00e9nario client r\u00e9aliste (couple avec plusieurs objectifs) et teste la comp\u00e9tence conceptuelle importante : comprendre les limites des projections et la mani\u00e8re de les communiquer aux clients. Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (confiance aveugle aux rendements historiques, mauvaise interpr\u00e9tation des simulations Monte\u2011Carlo, simplification excessive du taux d'actualisation). La formulation est correcte en fran\u00e7ais et lisible.\n\nD\u00e9tail par crit\u00e8re\n1) Alignement avec le contenu et le programme (0.9)\n- La question utilise la terminologie appropri\u00e9e (projections, Monte\u2011Carlo, taux d'actualisation) et rel\u00e8ve des comp\u00e9tences attendues en planification financi\u00e8re. Aucun contenu hors champ apparent. Score proche du maximum car on ne dispose pas d'un chapitre source explicite, mais le th\u00e8me est bien cibl\u00e9.\n\n2) Calibration de la difficult\u00e9 (0.9)\n- Le candidat doit appliquer du jugement professionnel pour distinguer la bonne r\u00e9ponse parmi des options plausibles. La question n'est pas triviale et est r\u00e9aliste en temps d'examen (60\u201390 s).\n\n3) Ciblage des comp\u00e9tences cognitives (0.9)\n- Teste l'analyse et l'\u00e9valuation (comprendre les limites d'un mod\u00e8le, d\u00e9cision de communication aux clients). N\u00e9cessite raisonnement, pas simple rep\u00e9rage de mot\u2011cl\u00e9.\n\n4) Qualit\u00e9 des distracteurs (0.9)\n- Les distracteurs sont cr\u00e9dibles et correspondent \u00e0 des erreurs courantes. Ils ne sont pas absurdes et sont grammaticalement corrects. L'\u00e9quilibre de longueur est acceptable (B est l\u00e9g\u00e8rement plus long).\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0)\n- Question conceptuelle : l'absence de donn\u00e9es num\u00e9riques est coh\u00e9rente avec l'objectif. Il n'y a pas d'hypoth\u00e8ses cach\u00e9es ni d'unit\u00e9s ambigu\u00ebs.\n\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (1.0)\n- Sc\u00e9nario client succinct mais r\u00e9aliste; la situation (projection de retraite, achat, \u00e9tudes) est typique et conforme au contexte professionnel.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.8)\n- Les options sont distinctes et \u00e9vitent majoritairement des formulations qui se distinguent uniquement par le style. On trouve quelques mots absolus (\u00ab il suffit \u00bb, \u00ab seulement \u00bb) dans certains distracteurs, ce qui peut rendre ces options un peu plus faciles \u00e0 \u00e9liminer pour des candidats exp\u00e9riment\u00e9s. Ce n'est pas suffisant pour rejeter la question mais c'est \u00e0 noter.\n\n8) Qualit\u00e9 de l'explication (0.8)\n- L'explication fournie explique correctement pourquoi C est la meilleure r\u00e9ponse et donne des motifs pour les distracteurs. Cependant il y a une petite faiblesse r\u00e9dactionnelle : dans la justification de B, l'explication contient une coquille (elle indique \u00ab D interpr\u00e8te \u00bb au lieu de \u00ab B interpr\u00e8te \u00bb). Une clarification plus compl\u00e8te sur la nature probabiliste de Monte\u2011Carlo (distribution conditionnelle plut\u00f4t que probabilit\u00e9 d\u00e9terministe) renforcerait l'aspect p\u00e9dagogique.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95)\n- Formulation claire et professionnelle en fran\u00e7ais. Les options sont compr\u00e9hensibles. Seuls de tr\u00e8s l\u00e9gers ajustements typographiques (ex. s\u00e9quences d'\u00e9chappement unicode dans la copie fournie) pourraient \u00eatre nettoy\u00e9s pour la version finale.\n\nConclusion\nLa question est de bonne qualit\u00e9 et adapt\u00e9e \u00e0 un examen r\u00e9glementaire canadien de planification financi\u00e8re. Elle peut \u00eatre approuv\u00e9e telle quelle apr\u00e8s de petites corrections \u00e9ditoriales de l'explication.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.8,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2471,
+            "completion_tokens": 2806,
+            "total_tokens": 5277
+          }
+        },
+        "timestamp": "2026-01-07T13:06:37.322548"
+      }
+    },
+    {
+      "question_id": "q_0023",
+      "question": "Lors de l\u2019entrevue initiale, un client vous indique qu\u2019il veut prioriser des strat\u00e9gies fiscales complexes que vous ma\u00eetrisez mal. Quelle est la conduite la plus appropri\u00e9e de votre part?",
+      "options": {
+        "A": "Admettre que vous n'\u00eates pas expert mais proposer de mettre en \u0153uvre la strat\u00e9gie vous\u2011m\u00eame apr\u00e8s recherche ponctuelle et facturer un ajustement pour le temps investi.",
+        "B": "Accepter la pr\u00e9f\u00e9rence du client pour des strat\u00e9gies sophistiqu\u00e9es apr\u00e8s obtenir son consentement \u00e9clair\u00e9 \u00e9crit, en consid\u00e9rant que la convenance se r\u00e9sume \u00e0 la volont\u00e9 exprim\u00e9e du client.",
+        "C": "\u00catre honn\u00eate sur vos limites et proposer soit de collaborer avec un sp\u00e9cialiste, soit d\u2019orienter le client vers un conseiller dont l\u2019approche et l\u2019expertise correspondent mieux \u00e0 ses objectifs.",
+        "D": "Sugg\u00e9rer d'utiliser une structure fiscale courante que vous avez vue ailleurs et de formaliser l'accord par une renonciation sign\u00e9e, en supposant que la structure limite les risques sans recours externe."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Compatibilit\u00e9 conseiller\u2011client, obligations de convenance et recours au sp\u00e9cialiste/referral",
+      "difficulty_notes": "Exiger un arbitrage entre conserver le client et respecter vos limites professionnelles; la d\u00e9cision implique des enjeux d\u2019\u00e9thique et de responsabilit\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Combine honn\u00eatet\u00e9 et volont\u00e9 d'aider; para\u00eet professionnel car propose diligence, mais \u00e9vite de mobiliser un sp\u00e9cialiste n\u00e9cessaire."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "S'appuie sur des solutions \u00e9prouv\u00e9es et formalit\u00e9s \u00e9crites; semble pratique, mais transpose une solution vue ailleurs sans v\u00e9rifier l'ad\u00e9quation au cas du client."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Donner du poids au consentement \u00e9crit para\u00eet conforme au respect du client; confond toutefois consentement et obligation r\u00e9glementaire de convenance et comp\u00e9tence."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T12:59:15.099986",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Il faut \u00eatre honn\u00eate sur vos limites et proposer de collaborer avec un sp\u00e9cialiste ou d\u2019orienter le client vers un conseiller mieux qualifi\u00e9 afin d\u2019assurer que la strat\u00e9gie fiscale soit techniquement appropri\u00e9e et conforme aux obligations de convenance. Cette approche prot\u00e8ge le client et limite votre responsabilit\u00e9 professionnelle en garantissant que l\u2019expertise requise est engag\u00e9e. C\u2019est l\u2019application directe de l\u2019obligation de convenance et de la gestion prudente des risques professionnels.\n\nPourquoi A est incorrecte: Proposer de mettre en \u0153uvre vous\u2011m\u00eame apr\u00e8s une recherche ponctuelle cr\u00e9e un risque de comp\u00e9tence insuffisante et de responsabilit\u00e9 si l\u2019expertise n\u2019est pas ma\u00eetris\u00e9e. \nPourquoi D est incorrecte: S\u2019appuyer sur une structure \u00abvue ailleurs\u00bb et une renonciation ne remplace pas la diligence professionnelle et peut laisser des risques fiscaux ou juridiques non trait\u00e9s. \nPourquoi B est incorrecte: Obtenir le consentement \u00e9crit du client n\u2019exon\u00e8re pas le conseiller de l\u2019obligation de comp\u00e9tence et de convenance si celui\u2011ci ne poss\u00e8de pas l\u2019expertise n\u00e9cessaire.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.743884",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement avec le contenu et le programme (0.90) :\nLa question porte clairement sur des obligations professionnelles (comp\u00e9tence, convenance, protection du client) pertinentes pour la finance r\u00e9glementaire canadienne. La terminologie employ\u00e9e est adapt\u00e9e (convenance, sp\u00e9cialiste, consentement \u00e9clair\u00e9). Elle n'invoque pas de source externe ni ne mentionne le \u00abtexte\u00bb, donc conforme. La note n'est pas maximale car la question est g\u00e9n\u00e9rale et pourrait \u00eatre encore plus explicitement rattach\u00e9e \u00e0 un cadre r\u00e9glementaire pr\u00e9cis (ex. mention de l'obligation de convenance et de comp\u00e9tence), mais elle reste bien align\u00e9e.\n\n2) Calibration de la difficult\u00e9 (0.80) :\nLa question demande une appr\u00e9ciation professionnelle et une prise de d\u00e9cision \u00e9thique \u2014 niveau appropri\u00e9 pour un examen (n\u00e9cessite application de principes). Elle n'est pas excessive en complexit\u00e9 temporelle (\u224860\u201390s). La t\u00e2che est toutefois assez standard et peut parfois se r\u00e9soudre par rep\u00e9rage d'un principe connu (\u00eatre honn\u00eate sur ses limites), d'o\u00f9 la note l\u00e9g\u00e8rement en dessous du maximum.\n\n3) Ciblage des comp\u00e9tences cognitives (0.90) :\nLa question teste l'application et l'\u00e9valuation (jugement professionnel) plut\u00f4t que la simple m\u00e9morisation \u2014 bonne couverture des comp\u00e9tences cognitives attendues pour ce type d'examen.\n\n4) Qualit\u00e9 des distracteurs (0.90) :\nLes distracteurs A, B et D sont plausibles et repr\u00e9sentent des erreurs courantes en pratique (surestimer ses capacit\u00e9s, croire qu'un consentement \u00e9crit suffit, s'appuyer sur une structure \u00abvue ailleurs\u00bb). Ils ne sont pas absurdes, sont grammaticalement corrects et \u00e9quilibr\u00e9s en longueur. Ils favorisent une logique d'exclusion correcte.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.00) :\nLe format de la question ne n\u00e9cessite aucun calcul. Il n'y a donc aucune ambigu\u00eft\u00e9 num\u00e9rique ni d'hypoth\u00e8se cach\u00e9e. Note maximale.\n\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (1.00) :\nSc\u00e9nario tr\u00e8s r\u00e9aliste : un client pressent vouloir des strat\u00e9gies fiscales complexes, conseiller sans expertise suffisante. Les informations fournies sont suffisantes pour d\u00e9cider de la conduite professionnelle appropri\u00e9e. Bonne mise en situation.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.90) :\nPas d'absolus probl\u00e9matiques, pas de duplications trompeuses entre r\u00e9ponses. La bonne r\u00e9ponse n'est pas manifestement plus longue que les autres. Les options sont distinctes et plausibles. Petite retenue car l'option B pourrait confondre certains candidats \u00e9tant donn\u00e9 l'usage du terme \u00abconsentement \u00e9clair\u00e9 \u00e9crit\u00bb, mais ce n'est pas un anti-mod\u00e8le majeur.\n\n8) Qualit\u00e9 de l'explication (0.95) :\nL'explication fournie est claire : elle justifie pourquoi C est correcte et explique succinctement pourquoi A, B et D sont incorrectes. Couvre protection du client et limitation de responsabilit\u00e9 professionnelle. L\u00e9g\u00e8re marge d'am\u00e9lioration en ajoutant r\u00e9f\u00e9rences \u00e0 bonnes pratiques documentaires (ex. documenter la d\u00e9cision de r\u00e9f\u00e9rer) pour renforcer l'aspect p\u00e9dagogique.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.00) :\nLa formulation est professionnelle, en bon fran\u00e7ais, compr\u00e9hensible et sans r\u00e9f\u00e9rence interdite au \u00abtexte\u00bb. Aucun probl\u00e8me de lisibilit\u00e9.\n\nConclusion : la question est de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire. Elle est r\u00e9aliste, cibl\u00e9e sur des comp\u00e9tences professionnelles importantes et comporte des distracteurs plausibles. Les crit\u00e8res critiques d\u00e9passent les seuils requis ; je recommande d'approuver la question pour utilisation en examen.\n",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2409,
+            "completion_tokens": 2256,
+            "total_tokens": 4665
+          }
+        },
+        "timestamp": "2026-01-07T13:06:35.973489"
+      }
+    },
+    {
+      "question_id": "q_0025",
+      "question": "Un client de 55 ans arrive inquiet de son niveau d'\u00e9pargne pour la retraite et demande imm\u00e9diatement des recommandations de placement. Quelle est l'action initiale la plus appropri\u00e9e du conseiller avant de proposer des solutions?",
+      "options": {
+        "A": "Demander d'embl\u00e9e la tol\u00e9rance au risque et le profil pour construire un portefeuille adapt\u00e9 au client.",
+        "B": "Expliquer le processus et \u00e9tablir une relation pour d\u00e9couvrir les buts et pr\u00e9occupations du client.",
+        "C": "Calculer d'embl\u00e9e un objectif d'\u00e9pargne en appliquant une r\u00e8gle g\u00e9n\u00e9rale (p. ex. 70% du revenu) puis proposer.",
+        "D": "\u00c9valuer d'abord le portefeuille existant et proposer une r\u00e9allocation d'actifs adapt\u00e9e au risque."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Conversation structur\u00e9e \u2014 \u00e9tape 1 : exposer la situation et \u00e9tablir de bonnes relations",
+      "difficulty_notes": "Difficult\u00e9 li\u00e9e au temp\u00e9rament pratique du client qui veut des actions imm\u00e9diates; le conseiller doit \u00e9quilibrer le besoin d'agir et l'obligation de conna\u00eetre le client avant de recommander.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "L'analyse du portefeuille est logique; un candidat peut croire que l'examen des actifs suffit avant d'aborder les objectifs."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Appliquer une r\u00e8gle standard para\u00eet efficace pour d\u00e9finir un objectif rapide, mais ignore les particularit\u00e9s du client."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Mesurer la tol\u00e9rance au risque est pertinent; un candidat peut estimer que le profilage imm\u00e9diat remplace l'\u00e9tablissement pr\u00e9alable de la relation."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:00:45.204162",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Avant de proposer des solutions, le conseiller doit expliquer le processus et \u00e9tablir une relation pour d\u00e9couvrir les buts, contraintes et pr\u00e9occupations du client afin de recueillir l'information essentielle. Cette \u00e9tape initiale fait partie de la conversation structur\u00e9e et garantit que les recommandations ult\u00e9rieures seront adapt\u00e9es, comprises et conformes au principe de convenance. Pourquoi D est incorrecte: \u00c9valuer et r\u00e9allouer d'abord le portefeuille (Option D) est pr\u00e9matur\u00e9 car cela pr\u00e9suppose des objectifs et une tol\u00e9rance au risque non v\u00e9rifi\u00e9s. Pourquoi C est incorrecte: Appliquer une r\u00e8gle g\u00e9n\u00e9rale (Option C) ignore la situation personnelle, l'horizon et les besoins sp\u00e9cifiques du client. Pourquoi A est incorrecte: Demander seulement la tol\u00e9rance au risque (Option A) sans d'abord \u00e9tablir le contexte et la relation peut conduire \u00e0 une \u00e9valuation incompl\u00e8te et inappropri\u00e9e.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.745884",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien construite, claire et pertinente pour un examen de finance r\u00e9glementaire canadienne. Elle \u00e9value la compr\u00e9hension de l'ordre de priorit\u00e9 dans le processus de conseil (\u00e9tablissement de la relation et d\u00e9couverte des objectifs avant de proposer des solutions), ce qui est directement li\u00e9 aux obligations de connaissance du client et de convenance.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement du contenu (1.0) : La question couvre explicitement un concept fondamental (d\u00e9marche de conseil / entretien initial) attendu dans le programme. La terminologie utilis\u00e9e est appropri\u00e9e.\n- Calibration de la difficult\u00e9 (0.8) : La question demande du raisonnement et n'est pas trivia; n\u00e9anmoins elle reste de difficult\u00e9 mod\u00e9r\u00e9e et devrait \u00eatre r\u00e9alisable en 60\u201390 s. Elle n'exige pas d'\u00e9tapes complexes, ce qui convient \u00e0 un MCQ d'examen.\n- Ciblage des comp\u00e9tences cognitives (0.8) : Elle teste l'application et l'\u00e9valuation (priorisation d'actions), pas le calcul. Les candidats doivent \u00e9liminer des r\u00e9ponses plausibles, ce qui mobilise un raisonnement professionnel.\n- Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont cr\u00e9dibles et repr\u00e9sentent des erreurs courantes (focaliser sur le risque seul, appliquer une r\u00e8gle g\u00e9n\u00e9rale, r\u00e9allouer sans conna\u00eetre les objectifs). Ils obligent \u00e0 r\u00e9fl\u00e9chir et ne sont pas absurdes.\n- Pr\u00e9cision num\u00e9rique (1.0) : Aucune donn\u00e9e num\u00e9rique requise; l'absence de chiffres est appropri\u00e9e ici et ne cr\u00e9e pas d'ambigu\u00eft\u00e9.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Le profil (client de 55 ans inquiet de sa retraite) est r\u00e9aliste et refl\u00e8te la vie professionnelle r\u00e9elle; l'information est volontairement incompl\u00e8te pour forcer la d\u00e9couverte.\n- D\u00e9tection des anti-mod\u00e8les (0.9) : Il n'y a pas d'utilisation d'absolus probl\u00e9matiques ni de diff\u00e9rences de longueur manifestes qui biaiserait la r\u00e9ponse. Aucune option ne r\u00e9p\u00e8te la m\u00eame id\u00e9e sous une formulation proche. La bonne r\u00e9ponse n'est pas exceptionnellement plus longue.\n- Qualit\u00e9 de l'explication (0.9) : L'explication fournie est correcte et p\u00e9dagogique : elle identifie l'\u00e9tape initiale (\u00e9tablir la relation, d\u00e9couvrir objectifs/contraintes) et explique bri\u00e8vement pourquoi les autres options sont inappropri\u00e9es. Elle pourrait \u00eatre l\u00e9g\u00e8rement \u00e9toff\u00e9e pour relier explicitement aux obligations KYC/suitability, mais reste ad\u00e9quate.\n- Clart\u00e9 et lisibilit\u00e9 (0.9) : Le fran\u00e7ais est bon et la question est compr\u00e9hensible. Remarque mineure : dans l'exemple fourni, certains caract\u00e8res \u00e9taient encod\u00e9s (s\u00e9quences Unicode) \u2014 dans une version finale de l'examen, il faut s'assurer que les accents s'affichent correctement.\n\nConclusion : La question satisfait les crit\u00e8res essentiels et est approuvable pour usage en pr\u00e9paration/examen. Elle teste une comp\u00e9tence professionnelle pertinente et propose des distracteurs de qualit\u00e9.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2252,
+            "completion_tokens": 1814,
+            "total_tokens": 4066
+          }
+        },
+        "timestamp": "2026-01-07T13:06:40.995389"
+      }
+    },
+    {
+      "question_id": "q_0028",
+      "question": "Vous rencontrez Mme L., 62 ans, dont la m\u00e8re \u00e2g\u00e9e vit chez elle et d\u00e9pend d'aide quotidienne. Mme L. ne sait pas si elle devra assumer des frais de soins futurs. Quelle information le conseiller doit-il prioritairement obtenir pour int\u00e9grer ce risque dans le plan patrimonial?",
+      "options": {
+        "A": "Se concentrer principalement sur l'existence d'une assurance d\u00e9pendance individuelle de Mme L. (montant, franchise, couverture) pour couvrir d'\u00e9ventuels frais, en partant du principe que l'assurance personnelle r\u00e9sout l'impact familial sur la liquidit\u00e9.",
+        "B": "\u00c9valuer la situation familiale et les responsabilit\u00e9s d'aidant (\u00e2ge et \u00e9tat de sant\u00e9 des proches, probabilit\u00e9 et horizon des besoins de soins) afin d'estimer l'impact sur la liquidit\u00e9, l'assurance et l'allocation d'actifs.",
+        "C": "Prioriser l'optimisation fiscale des transferts et donations pour r\u00e9duire la charge successorale, en estimant que la baisse d'imp\u00f4t lib\u00e9rera suffisamment de ressources pour les soins futurs sans d\u00e9tailler l'\u00e9tat et l'horizon des besoins.",
+        "D": "Estimer le besoin de liquidit\u00e9s en calculant les co\u00fbts moyens actuels des services de soins et en provisionnant un fonds d\u00e9di\u00e9 \u00e0 court terme, partant de l'hypoth\u00e8se que l'aide sera n\u00e9cessaire maintenant plut\u00f4t qu'\u00e9tal\u00e9e dans le temps."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Exploration des questions d'ordre \u00e9motionnel / prise en compte des contraintes (liquidit\u00e9, horizon, assurance) dans la planification patrimoniale",
+      "difficulty_notes": "Difficile car il faut traduire des \u00e9l\u00e9ments personnels et incertains (soins futurs) en contraintes financi\u00e8res mesurables et prioriser informations \u00e0 recueillir.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "R\u00e9duction fiscale est une vraie strat\u00e9gie patrimoniale; un candidat peut croire que d\u00e9gager de l'imp\u00f4t \u00e9quivaut \u00e0 r\u00e9soudre le besoin de liquidit\u00e9 pour des soins."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Pr\u00e9sente un calcul chiffr\u00e9 et une solution concr\u00e8te (fonds de pr\u00e9caution) ; convaincant pour qui privil\u00e9gie une approche quantitative imm\u00e9diate."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "L'assurance d\u00e9pendance est pertinente et tangible ; un candidat pourrait estimer qu'assurer la cliente suffit \u00e0 couvrir les cons\u00e9quences financi\u00e8res du r\u00f4le d'aidant."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:03:04.962203",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. \u00c9valuer d'abord la situation familiale et le r\u00f4le d'aidant permet d'estimer la probabilit\u00e9, l'horizon et l'intensit\u00e9 des besoins de soins, ce qui oriente ensuite les choix de liquidit\u00e9, d'assurance et d'allocation d'actifs. Pourquoi C est incorrecte: L'optimisation fiscale seule suppose que les \u00e9conomies d'imp\u00f4t suffiront pour les soins sans avoir \u00e9valu\u00e9 l'\u00e9tat et l'horizon des besoins, ce qui peut sous-provisionner la liquidit\u00e9. Pourquoi D est incorrecte: Provisionner un fonds \u00e0 court terme en partant de l'hypoth\u00e8se d'un besoin imm\u00e9diat ignore la probabilit\u00e9 temporelle et la dur\u00e9e possibles des soins, menant \u00e0 une mauvaise ad\u00e9quation entre liquidit\u00e9s et horizon. Pourquoi A est incorrecte: Se fier uniquement \u00e0 une assurance d\u00e9pendance n\u00e9glige ses limites et l'impact familial si le r\u00f4le d'aidant change, d'o\u00f9 la n\u00e9cessit\u00e9 d'\u00e9valuer d'abord la situation familiale.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.746884",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : la question est bien con\u00e7ue pour un examen de planification financi\u00e8re/gestion du patrimoine ax\u00e9 sur les risques de d\u00e9pendance familiale. Le sc\u00e9nario client est r\u00e9aliste (Mme L., 62 ans, m\u00e8re \u00e2g\u00e9e vivant chez elle et d\u00e9pendante d'aide quotidienne) et la formulation en fran\u00e7ais est correcte. La bonne r\u00e9ponse (B) exige un raisonnement plausible et multi\u2011\u00e9tapes (\u00e9valuer la probabilit\u00e9, l'horizon et l'intensit\u00e9 des besoins pour d\u00e9terminer liquidit\u00e9, assurance et allocation d'actifs), ce qui correspond \u00e0 un niveau d'examen professionnel plut\u00f4t qu'\u00e0 un simple rep\u00e9rage de mots-cl\u00e9s.\n\nPoints forts :\n- Alignement clair avec les th\u00e8mes de planification patrimoniale et de risque de soins de longue dur\u00e9e.\n- Distracteurs pertinents et cr\u00e9dibles : chacun repr\u00e9sente une strat\u00e9gie plausible mais incompl\u00e8te (assurance seule, optimisation fiscale seule, fonds \u00e0 court terme) \u2014 ce qui favorise la discrimination des candidats r\u00e9fl\u00e9chis.\n- Explication fournie justifie correctement la bonne r\u00e9ponse et indique pourquoi les autres options sont insuffisantes.\n- Pas de r\u00e9f\u00e9rences interdites (\u00ab selon le texte \u00bb), pas d'absolutisme malvenu, formulation professionnelle.\n\nPoints mineurs \u00e0 am\u00e9liorer :\n- L'option A est un peu plus longue et charg\u00e9e; la longueur est justifi\u00e9e mais peut attirer l'\u0153il. Il convient d'\u00e9quilibrer l\u00e9g\u00e8rement la longueur des options pour \u00e9viter tout biais visuel.\n- L'explication pourrait \u00eatre enrichie par un rappel succinct des informations concr\u00e8tes \u00e0 recueillir (p. ex. sant\u00e9 et capacit\u00e9s actuelles de la m\u00e8re, ressources financi\u00e8res et assurances existantes, disponibilit\u00e9 et capacit\u00e9 des aidants familiaux, prestations publiques provinciales) afin d'augmenter la valeur p\u00e9dagogique.\n- Si la banque d'examens vise une granularit\u00e9 pr\u00e9cise, on pourrait pr\u00e9ciser que l'analyse doit aussi inclure les prestations publiques provinciales de soins de longue dur\u00e9e (variations selon la province), mais ceci n'est pas indispensable pour valider la question telle qu'elle est.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2467,
+            "completion_tokens": 1493,
+            "total_tokens": 3960
+          }
+        },
+        "timestamp": "2026-01-07T13:06:57.561957"
+      }
+    },
+    {
+      "question_id": "q_0029",
+      "question": "Quelle affirmation distingue le mieux un \u00ab but \u00bb d'un \u00ab objectif \u00bb dans le cadre d'un plan financier?",
+      "options": {
+        "A": "Un but est d\u00e9crit en valeurs chiffr\u00e9es et temporalis\u00e9es (ex. 1M$ en 10 ans), tandis qu'un objectif d\u00e9crit la motivation profonde; cette formulation inverse l'usage pratique des param\u00e8tres et de la priorit\u00e9.",
+        "B": "Un but est pr\u00e9sent\u00e9 comme une cible financi\u00e8re mesurable (rendement, horizon), tandis qu'un objectif repr\u00e9sente l'intention de vie globale; cette inversion confond m\u00e9triques et motivation.",
+        "C": "Un but fixe l'horizon et le rendement vis\u00e9, tandis qu'un objectif traduit ces param\u00e8tres en \u00e9tapes d'investissement; cette lecture partielle confond priorit\u00e9 expressive et m\u00e9trique op\u00e9rationnelle.",
+        "D": "Un but est une aspiration de vie (ex. laisser un h\u00e9ritage), tandis qu'un objectif est une cible financi\u00e8re chiffr\u00e9e et dat\u00e9e (rendement, horizon, tol\u00e9rance au risque) visant \u00e0 atteindre ce but."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Diff\u00e9rence entre buts et objectifs en planification financi\u00e8re",
+      "difficulty_notes": "Peut \u00eatre pi\u00e9geux car les termes sont proches; il faut reconna\u00eetre que les objectifs sont des d\u00e9clinaisons mesurables des buts.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Inverse les d\u00e9finitions connues en utilisant des termes r\u00e9els (rendement, horizon, intention), ce qui para\u00eet logique \u00e0 un candidat qui confond mesure et priorit\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique correctement la logique de conversion but\u2192param\u00e8tres mais la positionne \u00e0 l'envers, plausible pour qui voit buts et objectifs comme chronologie de mise en \u0153uvre."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Pr\u00e9sente une r\u00e8gle pratico-pratique (cibles chiffr\u00e9es) mais l'applique au mauvais niveau conceptuel, convaincante pour un candidat qui confond cible et motivation."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:03:04.962203",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Un but correspond \u00e0 une aspiration de vie ou une finalit\u00e9 (par ex. laisser un h\u00e9ritage), tandis qu'un objectif convertit cette aspiration en cibles financi\u00e8res mesurables et dat\u00e9es (montant, horizon, rendement, tol\u00e9rance au risque). En planification financi\u00e8re, cette distinction motive les choix strat\u00e9giques (but) et d\u00e9finit les param\u00e8tres op\u00e9rationnels et d'\u00e9valuation (objectifs).",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.747884",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement du contenu (0.90) : La question porte directement sur une distinction conceptuelle courante en planification financi\u00e8re (but vs objectif) et utilise une terminologie appropri\u00e9e. Elle est pertinente pour un examen de finance r\u00e9glementaire qui couvre les principes de planification financi\u00e8re. Le seul l\u00e9ger b\u00e9mol est l'absence d'indication d'un chapitre pr\u00e9cis (ce n'est pas requis mais cela peut faciliter la r\u00e9vision cibl\u00e9e).\n\n2) Calibration de la difficult\u00e9 (0.80) : La question \u00e9value la compr\u00e9hension conceptuelle plut\u00f4t qu'un calcul complexe. C'est appropri\u00e9 pour un examen de certification \u2014 c'est de la connaissance appliqu\u00e9e (compr\u00e9hension et distinction) plut\u00f4t que du simple par coeur. Elle est faisable dans le temps imparti pour une QCM (\u224860\u201390 s). Pour certains candidats, la formulation des distracteurs peut augmenter l\u00e9g\u00e8rement la difficult\u00e9.\n\n3) Ciblage des comp\u00e9tences cognitives (0.80) : La question exige d'analyser d\u00e9finitions proches et d'\u00e9liminer des options plausibles \u2014 activit\u00e9 d'analyse et d'\u00e9valuation. Elle n'implique pas de calcul mais teste une comp\u00e9tence utile: traduire une aspiration en param\u00e8tres mesurables.\n\n4) Qualit\u00e9 des distracteurs (0.75) : Les distracteurs A, B et C sont plausibles et jouent sur des inversions ou des confusions fr\u00e9quentes (bonne approche). Cependant, leur formulation est trop verbeuse et parfois m\u00e9talinguistique (p.ex. \"cette inversion confond...\") ; cela rend certains choix reconnaissables comme distracteurs artificiels. Ils gagneraient \u00e0 \u00eatre plus concis et \u00e0 refl\u00e9ter des erreurs conceptuelles r\u00e9elles et naturelles.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.00) : Crit\u00e8re non applicable ici (aucun calcul requis). La question n'introduit pas d'ambigu\u00eft\u00e9s num\u00e9riques ni d'hypoth\u00e8ses cach\u00e9es.\n\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (0.90) : Les notions propos\u00e9es (laisser un h\u00e9ritage, montant, horizon, tol\u00e9rance au risque) sont r\u00e9alistes et professionnelles. Le format conceptuel est adapt\u00e9 pour v\u00e9rifier la compr\u00e9hension attendue en pratique.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.75) : Il n'y a pas d'utilisation d'absolus probl\u00e9matiques. Quelques options sont plus longues/complexes que d'autres, et le style des distracteurs (m\u00e9tacommentaires sur l'inversion) peut cr\u00e9er un l\u00e9ger motif reconnaissable. Ce n'est pas fatal mais m\u00e9rite correction.\n\n8) Qualit\u00e9 de l'explication (0.90) : L'explication fournie (D correcte, distinction entre aspiration et conversion en cibles mesurables) est claire et p\u00e9dagogique. Elle explique pourquoi D est la bonne r\u00e9ponse et indique l'usage op\u00e9rationnel des objectifs \u2014 tr\u00e8s utile pour l'apprentissage.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.80) : Le fran\u00e7ais est globalement correct et compr\u00e9hensible. Points \u00e0 am\u00e9liorer : pr\u00e9sence d'expressions un peu lourdes dans les distracteurs et, dans la version fournie, quelques s\u00e9quences d'\u00e9chappement Unicode (p.ex. \"d\\u00e9crit\") \u2014 probablement artefact d'encodage \u2014 qui doivent \u00eatre corrig\u00e9es avant diffusion.\n\nConclusion globale : la question est solide, p\u00e9dagogique et appropri\u00e9e pour un examen de finance r\u00e9glementaire. Les principaux points d'am\u00e9lioration portent sur la r\u00e9daction des distracteurs (clarifier, raccourcir, rendre plus naturellement plausibles) et sur la correction de l'encodage des caract\u00e8res accentu\u00e9s si n\u00e9cessaire.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.75,
+          "explanation_quality": 0.9,
+          "clarity": 0.8,
+          "overall": 0.84,
+          "_token_usage": {
+            "prompt_tokens": 2259,
+            "completion_tokens": 2767,
+            "total_tokens": 5026
+          }
+        },
+        "timestamp": "2026-01-07T13:07:17.724239"
+      }
+    },
+    {
+      "question_id": "q_0030",
+      "question": "Lors de l'ouverture de compte, quels \u00e9l\u00e9ments suppl\u00e9mentaires le conseiller doit-il recueillir avant de formuler des recommandations de placement?",
+      "options": {
+        "A": "S'appuyer sur le formulaire d'ouverture et un questionnaire de tol\u00e9rance au risque standard pour d\u00e9terminer l'allocation strat\u00e9gique, en consid\u00e9rant que le profil de risque d\u00e9clar\u00e9 suffit \u00e0 \u00e9valuer la convenance sans entretien approfondi sur objectifs et contraintes.",
+        "B": "Collecter d'abord des renseignements fiscaux d\u00e9taill\u00e9s (revenus, d\u00e9clarations ant\u00e9rieures, taux marginal) afin de recommander des solutions fiscalement optimis\u00e9es, en s'appuyant principalement sur l'information fournie \u00e0 l'ouverture du compte.",
+        "C": "Documenter les objectifs, l'horizon et la tol\u00e9rance au risque puis recommander une allocation bas\u00e9e principalement sur l'horizon et la tol\u00e9rance, en laissant la collecte d\u00e9taill\u00e9e des besoins de liquidit\u00e9 et des contraintes successorales pour plus tard.",
+        "D": "Appliquer le processus de connaissance approfondie du client pour documenter les buts, les objectifs de risque/rendement, l'horizon, les besoins de liquidit\u00e9 et les contraintes fiscales/succession, au-del\u00e0 du formulaire d'ouverture."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Obligation de connaissance approfondie du client (KYC \u00e9largi) et convenance des recommandations",
+      "difficulty_notes": "Requiert compr\u00e9hension des obligations r\u00e9glementaires et de la diff\u00e9rence entre renseignements de base et information n\u00e9cessaire pour la convenance.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait privil\u00e9gier l'optimisation fiscale et croire que l'information fiscale suffit pour adapter les recommandations, surtout si le client mentionne la fiscalit\u00e9 comme priorit\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait estimer qu'un questionnaire standard capture la tol\u00e9rance et remplace l'entretien, confondant collecte de donn\u00e9es initiales et connaissance approfondie."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'horizon et tol\u00e9rance couvrent l'essentiel, reportant la collecte des contraintes sp\u00e9cifiques \u00e0 une \u00e9tape ult\u00e9rieure."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T13:03:04.962203",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. L'Option D d\u00e9crit l'obligation de recueillir une connaissance approfondie du client au-del\u00e0 du formulaire d'ouverture \u2014 buts, objectifs risque/rendement, horizon, besoins de liquidit\u00e9 et contraintes fiscales/succession \u2014 pour pouvoir \u00e9valuer la convenance d'une recommandation. Sans ces renseignements complets et document\u00e9s, une recommandation risque d'ignorer des contraintes ou besoins essentiels et d'\u00eatre inappropri\u00e9e. Pourquoi B est incorrecte: Se focaliser d'abord sur des renseignements fiscaux d\u00e9taill\u00e9s n\u00e9glige d'autres \u00e9l\u00e9ments essentiels (objectifs, liquidit\u00e9s, succession) n\u00e9cessaires \u00e0 la convenance. Pourquoi A est incorrecte: Compter uniquement sur le formulaire d'ouverture et un questionnaire standard suppose que le profil de risque d\u00e9clar\u00e9 suffit, ce qui peut omettre informations cl\u00e9s pour juger la convenance. Pourquoi C est incorrecte: Reporter la collecte des besoins de liquidit\u00e9 et des contraintes successorales peut conduire \u00e0 des recommandations incompl\u00e8tes ou inadapt\u00e9es d\u00e8s l'ouverture.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T13:03:42.747884",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur une comp\u00e9tence essentielle en finance r\u00e9glementaire canadienne (connaissance du client / convenance) et utilise une terminologie appropri\u00e9e (ouverture de compte, tol\u00e9rance au risque, horizon, besoins de liquidit\u00e9, contraintes fiscales/succession). La bonne r\u00e9ponse (D) est correctement identifi\u00e9e et l'explication fournie est claire et p\u00e9dagogique, explicitant pourquoi D est la meilleure pratique et pourquoi les autres options sont insuffisantes.\n\nCommentaires par crit\u00e8re :\n- Alignement du contenu : Le sujet correspond clairement aux exigences r\u00e9glementaires et aux pratiques professionnelles attendues pour l'ouverture d'un compte et l'\u00e9valuation de la convenance. La formulation est en fran\u00e7ais correct.\n- Calibration de la difficult\u00e9 : La question exige une compr\u00e9hension appliqu\u00e9e des obligations KYC/convenance mais reste accessible; elle convient au niveau examen (pas un simple mot-cl\u00e9). Elle peut \u00eatre r\u00e9solue en ~60\u201390 secondes.\n- Ciblage cognitif : Il teste l'application et l'\u00e9valuation (comparer approches et choisir la meilleure), ce qui est appropri\u00e9 pour un QCM de certification.\n- Qualit\u00e9 des distracteurs : A, B et C sont plausibles et repr\u00e9sentent des erreurs courantes (s'appuyer uniquement sur un questionnaire standard; se focaliser uniquement sur la fiscalit\u00e9; reporter la collecte de certains renseignements). Aucun distracteur n'est absurde. Leur construction permet le raisonnement par exclusion.\n- Pr\u00e9cision num\u00e9rique : Non applicable ici (pas de calcul requis) \u2014 la question n'impose aucune ambigu\u00eft\u00e9 num\u00e9rique.\n- R\u00e9alisme : Le sc\u00e9nario (ouverture de compte et collecte d'information) est r\u00e9aliste et professionnel.\n- Anti-mod\u00e8les : Les options ne pr\u00e9sentent pas d'absolutisme erron\u00e9 (\u00ab toujours/ jamais \u00bb), et la diff\u00e9rence de longueur de D est justifi\u00e9e par le contenu plus complet; ce n'est pas un d\u00e9faut majeur.\n- Qualit\u00e9 de l'explication : L'explication est compl\u00e8te, p\u00e9dagogique et justifie pourquoi D est correcte et pourquoi les autres options sont insuffisantes.\n- Clart\u00e9 : La question et les options sont compr\u00e9hensibles et r\u00e9dig\u00e9es professionnellement. Remarque mineure : quelques s\u00e9quences d'\u00e9chappement Unicode apparaissent (ex. \"tol\u0000e9rance\") \u2014 cela n'alt\u00e8re pas le sens mais m\u00e9rite correction de pr\u00e9sentation.\n\nConclusion : La question r\u00e9pond aux normes de qualit\u00e9 pour un QCM de finance r\u00e9glementaire canadienne et peut \u00eatre approuv\u00e9e pour usage d'examen/pratique.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2400,
+            "completion_tokens": 1876,
+            "total_tokens": 4276
+          }
+        },
+        "timestamp": "2026-01-07T13:07:32.756706"
+      }
+    }
+  ],
+  "total": 23,
+  "export_timestamp": "2026-01-07T13:09:07.905118"
+}

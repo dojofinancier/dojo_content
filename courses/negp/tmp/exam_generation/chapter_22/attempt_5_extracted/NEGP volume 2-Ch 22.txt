@@ -1,0 +1,1325 @@
+--- Page 1 ---
+Titres d’emprunt :
+détermination du cours, 22
+volatilité et stratégies
+SOMMAIRE
+Dans ce chapitre, nous vous présentons le lien entre la volatilité des cours, le temps à courir jusqu’à l’échéance, le
+rendement et le taux d’intérêt nominal. Nous décrivons également le fonctionnement des stratégies de gestion
+active et passive des titres d’emprunt.
+OBJECTIFS D’APPRENTISSAGE CONTENU
+1 |Expliquer le rôle des écarts de rendement Détermination du cours sur le
+et de la courbe de rendement des titres marché obligataire
+du gouvernement du Canada dans la
+détermination du cours des titres d’emprunt.
+2 |Décrire le lien entre la volatilité des cours, Volatilité du cours des obligations
+le temps à courir jusqu’à l’échéance, le
+rendement et le taux d’intérêt nominal.
+3 |Comparer les caractéristiques des stratégies Stratégies relatives aux titres d’emprunt
+de gestion active et passive des titres
+d’emprunt.
+© CSI
+
+--- Page 2 ---
+22 • 2 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+TERMES CLÉS
+La liste des termes clés cible certains concepts importants abordés dans le manuel. Ces termes clés
+figurent en caractères gras dans chaque chapitre, pour vous aider à orienter vos efforts vers ces notions
+importantes.
+arbitrage d’écarts intermarché échelonnement
+arbitrage d’écarts intramarché indexation
+concordance des flux de trésorerie méthode d’échantillonnage stratifié
+convexité méthode d’optimisation
+convexité négative opérations sur le marché libre
+duration politique relative aux taux d’intérêt
+duration de Macaulay stratégie active
+duration en dollars stratégie de placement à des fins particulières
+duration modifiée stratégie passive
+duration modifiée du portefeuille théorie de l’écart de crédit
+écart de crédit théorie de la volatilité des taux d’intérêt
+© CSI
+
+--- Page 3 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 3
+INTRODUCTION
+Ces titres représentent une composante de faible volatilité et de faible risque pour leurs portefeuilles. Les titres
+d’emprunt assurent en outre la diversification et l’efficience d’un portefeuille.
+Avant de commencer, lisez le scénario ci-dessous, qui soulève certaines questions que vous pourriez vous poser
+au sujet de la détermination du cours, de la volatilité et des stratégies liées aux titres d’emprunt. Réfléchissez à
+ces questions, mais ne vous inquiétez pas si les réponses ne viennent pas facilement. À la fin du chapitre, nous
+reviendrons sur ce scénario et apporterons des réponses récapitulant ce que vous aurez appris dans ce chapitre.
+COMPRENDRE LES TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET
+STRATÉGIES
+Votre client, Guy Miller, aimerait en savoir plus sur la volatilité et les stratégies relatives aux titres d’emprunt,
+afin de pouvoir éventuellement être à l’aise avec un portefeuille de titres individuels.
+• Quels sont les principaux moyens pour améliorer les rendements et réduire la volatilité des portefeuilles de titres
+d’emprunt?
+• Sachant que l’expérience de placement de l’investisseur dépend de la stratégie utilisée en matière de titres
+d’emprunt, et que chaque stratégie comporte des avantages, qu’est-ce qu’un client comme Guy devrait savoir
+afin de prendre des décisions éclairées pour son portefeuille?
+DÉTERMINATION DU COURS SUR LE MARCHÉ OBLIGATAIRE
+1 |Expliquer le rôle des écarts de rendement et de la courbe de rendement des titres du gouvernement du
+Canada dans la détermination du cours des titres d’emprunt.
+La courbe de rendement des titres du gouvernement canadien représente le rendement à l’échéance des sept
+émissions de référence du gouvernement du Canada : les bons du Trésor à trois mois, à six mois et à un an, et les
+obligations à deux ans, à cinq ans, à 10 ans et à 30 ans. Ces titres sont émis lors d’enchères qui se tiennent sur une
+base régulière. Lorsqu’un nouveau titre de référence est émis, il appartient à la nouvelle émission de référence pour
+cette échéance. Il supplante de ce fait les précédentes, qui entrent alors dans la catégorie des anciennes émissions.
+En raison du pouvoir du gouvernement du Canada de lever des impôts et d’imprimer des billets, ses obligations
+sont réputées ne comporter aucun risque de crédit. Aucun autre émetteur ne peut donc emprunter des dollars
+canadiens à un taux plus bas que le gouvernement du Canada. Par conséquent, les obligations d’anciennes émissions
+du gouvernement du Canada et les obligations émises par une entité autre que le gouvernement du Canada
+se négocient à un cours comportant un écart de rendement par rapport au cours de l’émission de référence du
+gouvernement du Canada.
+Le risque de crédit revêt une importance primordiale sur le marché obligataire. Tous les émetteurs autres que le
+gouvernement du Canada sont réputés comporter un certain degré de risque de crédit, même s’ils obtiennent la
+cote de crédit AAA que les agences d’évaluation du crédit accordent aux titres d’emprunt du gouvernement du
+Canada libellés en dollars canadiens. Une portion de l’écart de rendement servant à déterminer le cours d’une
+obligation émise par une entité autre que le gouvernement du Canada représente l’évaluation du risque de crédit de
+l’émetteur qu’en fait le marché.
+Nous reviendrons sur l’écart de rendement après avoir expliqué la détermination du rendement des titres du
+gouvernement du Canada.
+© CSI
+
+--- Page 4 ---
+22 • 4 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+DYNAMIQUE DE LA COURBE DE RENDEMENT DES TITRES
+DU GOUVERNEMENT DU CANADA
+Différentes théories relatives à la structure par terme des taux d’intérêt tentent d’expliquer la forme que peut
+prendre une courbe de rendement. Ces théories n’expliquent pas toutefois ce qui crée les anticipations de taux
+d’intérêt. Elles n’expliquent pas non plus les événements précis qui déclenchent des changements plus ou moins
+temporaires dans la forme d’une courbe.
+Au fil du temps, la courbe de rendement s’accentue, s’aplatit, s’inverse et prend parfois une forme irrégulière.
+Cette évolution se produit au gré des anticipations concernant la croissance économique, l’inflation, la politique
+monétaire, la politique budgétaire, l’offre de titres d’emprunt du gouvernement et les répercussions d’une situation
+prévalant sur d’autres marchés financiers.
+CYCLE ÉCONOMIQUE – FACTEURS DE CROISSANCE ET D’INFLATION
+Les participants au marché des titres d’emprunt suivent de près les données qui leur permettent d’évaluer l’activité
+économique, et la publication de statistiques influe souvent sur leurs anticipations. Ils accordent une attention
+particulière aux prévisions économiques et aux estimations du marché. Les rapports qui ne correspondent pas aux
+attentes déclenchent généralement des mouvements de cours à la fois sur le marché des actions et sur celui des
+titres d’emprunt. Sur le marché des titres d’emprunt, une croissance économique ou une inflation plus élevée que
+prévu auront généralement un effet négatif. En effet, ces facteurs risquent d’influer sur l’offre et la demande de
+titres et, par conséquent, sur les taux d’intérêt.
+Les statistiques relatives à l’économie canadienne sont essentielles pour évaluer la performance économique du
+pays et la position qu’il occupe par rapport à d’autres pays industrialisés. Cependant, les participants au marché
+obligataire canadien surveillent aussi les données économiques américaines, compte tenu de l’importance
+de l’économie américaine pour le Canada et le reste du monde. Le tableau 22.1 présente les mesures que les
+participants au marché des titres d’emprunt considèrent comme particulièrement importantes.
+Tableau 22.1 | Mesures économiques que surveillent les participants au marché des titres d’emprunt
+Mesures de l’activité économique Mesures de Mesures de l’activité économique
+récente l’inflation future
+Produit intérieur brut Indice des prix à la consommation Indice des indices précurseurs
+Emploi Indice des prix à la production Confiance des consommateurs
+Logement Déflateur du produit intérieur brut
+Ventes au détail
+Enquêtes auprès de l’industrie
+Balance commerciale
+POLITIQUE MONÉTAIRE
+Par l’intermédiaire de leur politique monétaire, les banques centrales agissent sur la disponibilité et sur le coût de
+la monnaie et du crédit. Les conditions monétaires reflètent l’incidence des taux de change et des taux d’intérêt à
+court terme sur l’économie.
+La politique monétaire vise notamment à favoriser une croissance économique soutenue, à maintenir ou accroître
+le niveau d’emploi, à assurer la stabilité des prix et à maintenir des opérations financières internationales stables.
+L’objectif de la politique monétaire déclaré par la Banque du Canada est de contribuer à augmenter le niveau de vie
+© CSI
+
+--- Page 5 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 5
+de tous les Canadiens, en maintenant un taux d’inflation bas et stable. Pour y parvenir, la Banque du Canada cherche
+à garder le taux d’inflation à l’intérieur d’une fourchette établie conjointement avec le gouvernement. L’inflation est
+mesurée selon la hausse annuelle de l’IPC; la fourchette cible se situe entre 1 % et 3 %.
+Pour mettre en œuvre sa politique monétaire, la Banque du Canada utilise les deux outils décrits ci-dessous.
+Politique relative aux L’outil le plus perceptible de la politique monétaire employé par la Banque du Canada
+taux d’intérêt est la politique relative aux taux d’intérêt, par laquelle elle établit officiellement le
+taux d’intérêt directeur. Le taux du financement à un jour est le taux d’intérêt auquel
+les principales institutions financières s’empruntent ou se prêtent des fonds sur une
+base quotidienne. La Banque du Canada a pris des mesures pour s’assurer que le taux
+du financement à un jour demeure à l’intérieur de la fourchette opérationnelle. Cette
+fourchette, dont la largeur est fixée à 50 points de base, a toujours le taux cible du
+financement à un jour comme point médian. Toute modification du taux du financement
+à un jour par la banque centrale déclenche un changement des taux de change et des
+taux d’intérêt du marché. Ce changement influe sur la demande globale en influençant la
+structure des dépenses et des investissements par l’intermédiaire du coût du crédit. Ces
+changements dans la structure des dépenses et des investissements influent ensuite sur
+les prix et le niveau d’inflation.
+Opérations sur le Les opérations sur le marché libre consistent, pour la Banque du Canada, à acheter ou
+marché libre à vendre des bons du Trésor ou des obligations du gouvernement du Canada, de manière
+à pouvoir agir sur la masse monétaire. Lorsqu’elle vend des titres, la Banque du Canada
+retire des fonds de l’économie. À l’inverse, lorsqu’elle en achète, elle injecte des fonds
+dans l’économie.
+POLITIQUE BUDGÉTAIRE
+La politique budgétaire oriente les dépenses qu’un gouvernement engage pour fournir des biens et services, et
+détermine la manière dont ces dépenses publiques sont financées.
+Les dépenses publiques, à l’instar des dépenses de consommation et des investissements, stimulent l’économie. Les
+fonds dépensés pour fournir des biens et services favorisent la croissance globale. À l’inverse, les impôts ont un effet
+modérateur sur l’économie en réduisant les fonds dont les particuliers et les entreprises disposent pour dépenser ou
+investir.
+Selon les théories économiques, en jouant sur le niveau des dépenses publiques, on peut influer sur les cycles
+économiques. Cependant, les efforts déployés en ce sens n’ont généralement pas été concluants. La politique
+budgétaire a donc maintenant une influence plus grande sur les marchés financiers. C’est le niveau des dépenses
+publiques et le montant afférent de la dette publique qui déterminent le degré de cette influence.
+Il existe deux modes de financement des dépenses publiques : les impôts et les emprunts. Lorsque les impôts
+ne permettent pas de financer adéquatement les dépenses, le gouvernement emprunte auprès de prêteurs et
+d’investisseurs. Ce besoin d’emprunt a donné lieu à la création d’un marché de titres d’emprunt d’État sur lequel
+le gouvernement émet des bons du Trésor et des obligations pour financer ses dépenses courantes. L’ampleur des
+emprunts influe directement sur l’offre de titres d’emprunt sur le marché, et par conséquent, sur les taux d’intérêt à
+long terme.
+Les États qui empruntent beaucoup se tournent souvent vers les marchés étrangers. Ce faisant, ils rendent les
+finances publiques plus vulnérables à la demande étrangère, ce qui a un effet sur la prime de risque devant être
+rattachée à leurs émissions d’obligations.
+© CSI
+
+--- Page 6 ---
+22 • 6 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+INTERDÉPENDANCE DES MARCHÉS FINANCIERS
+Les marchés financiers sont interdépendants en ce sens qu’ils sont tous affectés par les cycles économiques. Ils
+sont aussi touchés par les mouvements de fonds des investisseurs à mesure que ceux-ci répartissent leurs avoirs
+en portefeuille de manière à maximiser leur rendement, selon leur propre profil de risque. La valeur des titres
+d’emprunt canadiens est donc touchée non seulement par l’évaluation du marché canadien, mais aussi par les
+évaluations des marchés de titres d’emprunt d’autres pays. En outre, les taux de change et la performance relative
+des marchés des actions et des marchandises ont une influence sur le marché canadien des titres d’emprunt.
+Les marchés financiers qui influent sur ce marché sont décrits ci-après.
+Marchés des titres Les obligations du gouvernement canadien attirent des investisseurs étrangers qui
+d’emprunt étrangers recherchent une diversification par pays ou par devise. Ces derniers achètent des
+obligations canadiennes libellées dans une autre monnaie que le dollar canadien et
+destinées aux investisseurs internationaux, mais aussi des titres d’emprunt libellés en
+dollars canadiens. La concurrence entre obligations canadiennes et obligations étrangères
+joue également auprès des investisseurs canadiens. Par conséquent, l’évaluation relative
+des différentes émissions de titres d’emprunt d’État, particulièrement les émissions des
+États-Unis, de la Nouvelle-Zélande et de l’Australie, touche les marchés obligataires
+canadiens.
+Marchés de change La mondialisation des marchés financiers a donné aux investisseurs un meilleur accès aux
+étrangers marchés internationaux. Les taux de rendement des investisseurs individuels se mesurent
+toutefois selon la plus-value de leurs avoirs dans leur propre monnaie.
+Prenons un investisseur canadien qui s’attend à réaliser un meilleur rendement en
+faisant un placement sur le marché américain. Si, au même moment, le dollar américain
+se déprécie face au dollar canadien, le rendement du placement américain diminuera
+toutefois pour l’investisseur canadien.
+Marchés boursiers La plupart des investisseurs qui se bâtissent un portefeuille s’intéressent particulièrement
+à deux catégories d’actif : les titres d’emprunt et les actions. La décision de savoir
+combien ils investiront dans chacune de ces catégories est dictée en partie par leurs
+objectifs de placement et leur profil de risque. Les différentes occasions de placement
+qui existent sur les deux marchés jouent également un rôle. Quand les marchés des
+actions sont en hausse, ils attirent des fonds en provenance des marchés de titres
+d’emprunt. Mais lorsqu’ils sont en baisse, ils suscitent un regain d’intérêt pour les
+marchés de titres d’emprunt qui offrent la qualité et la sécurité de placements garantis
+par le gouvernement. En outre, les périodes de croissance économique ont généralement
+un effet positif sur le bénéfice des sociétés et sur les marchés des actions. La croissance
+peut par contre avoir un effet négatif sur les marchés de titres d’emprunt en raison des
+perspectives de hausses des taux d’intérêt.
+Marchés des Les marchés des marchandises en hausse ont généralement un effet négatif sur les
+marchandises marchés obligataires, car une hausse des prix des marchandises reflète une forte
+croissance économique. Mais ce qui importe davantage, c’est la hausse des prix, car une
+montée de l’inflation a une influence négative sur les marchés obligataires. De plus, la
+hausse des prix de certaines marchandises utilisées aux fins de placement, par exemple
+des métaux précieux comme l’or, peut réduire l’intérêt porté aux titres d’emprunt.
+© CSI
+
+--- Page 7 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 7
+ÉCARTS DE RENDEMENT ET CONVENTION EN MATIÈRE
+DE DÉTERMINATION DE COURS
+Les émissions de titres du gouvernement du Canada servent à établir le taux de référence pour tous les titres
+d’emprunt libellés en dollars canadiens. Pour attirer des capitaux, les emprunteurs autres que le gouvernement
+du Canada doivent offrir des mesures incitatives. Dans la plupart des cas, ces mesures prennent la forme d’un
+rendement additionnel, appelé écart de rendement.
+L’écart de rendement, normalement exprimé en points de base, correspond à la différence de taux de rendement
+entre deux titres d’emprunt.
+EXEMPLE
+Si l’obligation X a un rendement de 5 %, et l’obligation Y, un rendement de 5,55 %, l’écart de rendement entre les
+deux sera de 55 points de base.
+L’équation 22.1 sert à calculer l’écart de rendement entre deux titres d’emprunt.
+Équation 22.1 − Écart de rendement
+Écart de rendement = Rendement de l’obligation Y − Rendement de l’obligation X
+L’écart de rendement entre deux obligations permet de comparer celles-ci. Le plus souvent, l’obligation servant
+d’étalon (l’obligation X dans l’équation 22.1) est une obligation du gouvernement du Canada. L’écart de rendement
+entre une obligation donnée et l’obligation du gouvernement du Canada indique la différence de risque entre les
+deux. Lors de notre discussion sur le risque, nous avons indiqué que l’écart reflète en partie le risque de crédit que
+présentent les obligations autres que celles du gouvernement du Canada. En fait, l’écart de rendement reflète
+également tous les autres risques auxquels sont confrontés les porteurs de titres non émis par le gouvernement du
+Canada.
+En général, plus la différence de risque entre deux titres est grande, plus l’écart de rendement sera large.
+DÉTERMINATION DE L’ÉCART
+Le principe à la base même de la détermination d’un écart de rendement est de dédommager les porteurs de titres
+comportant plus de risques que les obligations du gouvernement du Canada. Les risques que courent ces porteurs de
+titres autres que des obligations du gouvernement du Canada sont notamment le risque de crédit, le risque lié aux
+options enchâssées et le risque d’illiquidité.
+EFFET DU RISQUE DE CRÉDIT SUR L’ÉCART DE RENDEMENT
+Le risque de crédit est le plus important facteur permettant de déterminer l’écart de rendement pour une obligation
+donnée. La portion de l’écart de rendement correspondant à l’excédent de risque de crédit s’appelle écart de crédit.
+Les obligations non remboursables par anticipation jouissant d’une cote de crédit plus élevée se négocient avec
+un écart de crédit plus étroit que celles dont la cote de crédit est plus basse. Par exemple, les obligations de la
+province X cotées AAA ont un écart de crédit plus étroit que celui des obligations de la province Y cotées A. Même
+si les obligations de la province X jouissent d’une cote de crédit identique à celle des obligations du gouvernement
+du Canada, elles se négocient moyennant un certain écart de crédit. Cet écart reflète la capacité d’imprimer de
+l’argent et la plus large assiette fiscale du gouvernement du Canada. (Une portion de l’écart de rendement entre les
+obligations non remboursables par anticipation de la province X et les obligations du gouvernement du Canada est
+attribuable au risque d’illiquidité, comme nous le verrons plus loin.)
+Le tableau 22.2 illustre les différences de rendement entre des obligations d’échéances semblables du gouvernement
+du Canada, de la province Z et d’une entreprise fictive cotée AA.
+© CSI
+
+--- Page 8 ---
+22 • 8 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+EXEMPLE
+Le rendement des obligations à deux ans du gouvernement du Canada est de 1,28 % et celui des obligations
+d’entreprise à deux ans cotées AA est de 1,52 %. En appliquant l’équation 22.1, l’écart entre ces obligations est
+calculé comme suit : 1,52 % − 1,28 % = 0,24 %. En points de base, cela représente 24.
+On constate que le rendement de l’obligation de cette entreprise est plus élevé que celui de l’obligation de la
+province Z, qui est lui-même supérieur à celui de l’obligation du gouvernement du Canada. En outre, plus l’échéance
+est longue, plus l’écart de rendement est large, car plus il y a de temps pour que se produise un événement
+susceptible d’influer négativement sur le crédit.
+Tableau 22.2 | Écart de crédit
+Rendement des Rendement
+obligations du Écart des obligations Écart
+gouvernement Rendement desobligations (en points de d’une entreprise (en points de
+du Canada de la province Z base) cotée AA base)
+2 ans 1,28 % 1,36 % 8 1,52 % 24
+5 ans 1,33 % 1,55 % 22 1,80 % 47
+10 ans 2,28 % 2,58 % 30 2,87 % 59
+EFFET DU RISQUE LIÉ AUX OPTIONS ENCHÂSSÉES SUR L’ÉCART DE RENDEMENT
+La plupart des obligations émises aujourd’hui au Canada comportent une ou plusieurs options. L’effet de ces options
+sur l’écart de rendement d’une obligation par rapport à une autre sans option dépend de celui à qui elles profitent,
+à savoir l’émetteur ou l’investisseur. Si l’option profite à l’émetteur, l’écart sera plus élevé que celui d’une obligation
+équivalente, mais sans option. Si l’option profite à l’investisseur, l’écart sera moins élevé. Il existe trois principaux
+types d’options enchâssées : l’option de remboursement par anticipation, l’option d’encaissement par anticipation
+et l’option de conversion. La première profite à l’émetteur, tandis que la deuxième et la troisième profitent à
+l’investisseur.
+L’obligation remboursable par anticipation doit compenser les investisseurs qui s’exposent au risque qu’elle soit
+remboursée avant l’échéance. À cette fin, elle est offerte avec un écart supérieur à celui d’une obligation non
+remboursable, mais équivalente notamment au chapitre du risque de crédit. À titre d’exemple, le tableau 22.3
+compare le rendement d’une obligation fictive remboursable par anticipation à deux autres rendements :
+• le rendement d’une obligation du gouvernement du Canada;
+• le rendement d’une obligation fictive non remboursable par anticipation du même émetteur.
+À chaque date d’échéance possible, l’obligation remboursable par anticipation offre un rendement plus élevé que les
+deux autres. Ce rendement supérieur reflète l’incertitude quant au moment du remboursement.
+EXEMPLE
+Au cours de l’année 3, le rendement de l’obligation remboursable par anticipation/à l’échéance est de 3,28 % et
+le rendement de l’obligation du gouvernement du Canada est de 2,61 %. L’écart entre ces obligations est calculé
+comme suit : 3,28 % − 2,61 % = 0,67 %. En points de base, cela représente 67.
+© CSI
+
+--- Page 9 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 9
+Tableau 22.3 | Écarts attribuables au risque lié aux options enchâssées
+Rendement – Rendement
+Obligation Obligation du Écart d’une Écart
+remboursable gouvernement (en points de obligation non (en points de
+Année par anticipation du Canada base) remboursable base)
+1 3,10 % 1,97 % 113 2,17 % 93
+2 3,17 % 2,22 % 95 2,48 % 69
+3 3,28 % 2,61 % 67 2,88 % 40
+4 3,45 % 3,02 % 43 3,37 % 8
+Contrairement à l’obligation remboursable par anticipation, l’obligation assortie d’une option de conversion ou
+d’encaissement par anticipation peut être offerte avec un écart moindre que celui d’une obligation équivalente mais
+sans option, car les deux possibilités ont de la valeur pour l’investisseur.
+EFFET DU RISQUE D’ILLIQUIDITÉ SUR L’ÉCART DE RENDEMENT
+Sur le marché canadien, ce sont les obligations de référence du gouvernement du Canada qui sont les plus liquides.
+La rotation quotidienne de ces obligations est normalement de plusieurs fois celle des autres obligations, y compris
+des obligations du gouvernement du Canada appartenant aux anciennes émissions. Le risque est plus grand pour
+celui qui investit dans des titres moins liquides, car leur écart acheteur-vendeur est plus large. Un écart plus large
+signifie que le cours auquel on peut acheter ou vendre un titre est plus éloigné de sa juste valeur. La juste valeur est
+le point médian de l’écart acheteur-vendeur.
+Le tableau 22.4 illustre les écarts acheteur-vendeur types (en termes de cours et de rendement) pour trois
+obligations. L’élargissement de l’écart acheteur-vendeur d’un émetteur à l’autre dénote un risque d’illiquidité
+croissant.
+EXEMPLE
+L’écart de rendement entre l’offre et la demande est calculé comme le rendement de l’offre moins le rendement
+de la demande. L’écart de rendement entre l’offre et la demande pour l’obligation du gouvernement du Canada
+est calculé comme suit : 2,285 % − 2,278 % = 0,007 %.
+Tableau 22.4 | Écarts attribuables au risque d’illiquidité
+Taux de Taux de Écart de
+rendement rendement rendement
+Cours Cours du cours du cours acheteur-
+acheteur vendeur acheteur vendeur vendeur
+Obligation du gouvernement 107,250 $ 107,300 $ 2,285 % 2,278 % 0,007 %
+du Canada
+Obligation de la province Z 111,267 $ 111,337 $ 2,578 % 2,569 % 0,009 %
+Obligation d’une entreprise 114,500 $ 114,800 $ 2,863 % 2,818 % 0,045 %
+cotée AA
+© CSI
+
+--- Page 10 ---
+22 • 10 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+Les négociateurs de titres négociés sur écart (c.-à-d., tous les titres autres que les obligations du gouvernement
+du Canada) doivent tenir compte du risque de crédit, du risque lié aux options enchâssées et du risque d’illiquidité
+lorsqu’ils déterminent l’écart de rendement approprié pour une émission donnée. Ils procèdent à cette évaluation
+sur une base continue en se fiant au flux d’opérations, qui leur indique la justesse de leur choix. Par exemple, si on
+leur demande constamment de coter un cours acheteur sur l’obligation d’un émetteur donné, ils augmenteront
+(élargiront) l’écart de rendement jusqu’à ce que le cours de l’obligation soit suffisamment bas pour susciter l’intérêt
+de nouveaux acheteurs. À l’inverse, si on leur demande constamment de coter un cours vendeur sur l’obligation d’un
+émetteur donné, ils réduiront (resserreront) l’écart de rendement jusqu’à l’atteinte du niveau susceptible d’attirer
+les vendeurs sur le marché.
+MOUVEMENTS DE L’ÉCART DE RENDEMENT
+Voici la description des deux théories de base expliquant les mouvements de l’écart de rendement :
+Théorie de l’écart de La théorie de l’écart de crédit tente d’expliquer les mouvements des écarts de crédit.
+crédit Cette théorie repose sur le principe que le cycle économique influe sur les écarts de
+crédit. En période de reprise économique, l’investisseur a une meilleure perception de la
+qualité et de la sûreté des émissions de titres autres que les titres du gouvernement du
+Canada. Il est donc plus enclin à se tourner vers des titres plus risqués qui lui rapporteront
+davantage. À mesure qu’un mouvement se dessine vers ces produits autres que les titres
+du gouvernement du Canada, leur cours augmente par rapport au cours des obligations
+du Canada et les écarts commencent à rétrécir. En revanche, en période de ralentissement
+économique, l’investisseur a une moins bonne perception de la qualité et de la sûreté des
+émissions de titres autres que ceux du gouvernement du Canada. Il aura donc tendance
+à se tourner vers des titres d’emprunts gouvernementaux. C’est ce qu’on appelle le
+phénomène de repli vers la qualité.
+Théorie de la La théorie de volatilité des taux d’intérêt tente d’expliquer les mouvements des écarts
+volatilité des taux de rendement des obligations remboursables par anticipation. Elle sert à expliquer les
+d’intérêt mouvements de la portion de l’écart de rendement d’une obligation attribuable aux options
+enchâssées. Selon cette théorie, en période de forte volatilité des taux d’intérêt, on note un
+élargissement des écarts de rendement des obligations remboursables par anticipation, et
+un rétrécissement des écarts de rendement des obligations encaissables par anticipation. À
+mesure que la volatilité grandit, la valeur des options de remboursement et d’encaissement
+par anticipation augmente. À mesure que la volatilité diminue, la valeur des options de
+remboursement et d’encaissement par anticipation diminue.
+RISQUES INFLUANT SUR LES ÉCARTS DE RENDEMENT DES OBLIGATIONS
+Quels risques influent sur les écarts sur le marché obligataire? Faites l’activité d’apprentissage en ligne
+pour évaluer vos connaissances.
+VOLATILITÉ DU COURS DES OBLIGATIONS
+2 |Décrire le lien entre la volatilité des cours, le temps à courir jusqu’à l’échéance, le rendement et le taux
+d’intérêt nominal.
+L’une des propriétés fondamentales de toute obligation sans option enchâssée est la relation inverse qui existe
+entre le cours et le rendement. Ainsi, toutes choses étant égales par ailleurs, lorsque le rendement de l’obligation
+© CSI
+
+--- Page 11 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 11
+augmente, son cours diminue et, à l’inverse, lorsque le rendement de l’obligation diminue, son cours augmente. Le
+tableau 22.5 illustre cette relation pour neuf obligations semestrielles sans option enchâssée. Le reste de la section
+portera presque exclusivement sur les obligations sans option enchâssée.
+Tableau 22.5 | Cours des obligations selon différents taux de rendement
+Cours par 100 $ de valeur nominale
+Rendement 0 % 0 % 0 % 5 % 5 % 5 % 10 % 10 % 10 %
+(%) 2 ans 10 ans 20 ans 2 ans 10 ans 20 ans 2 ans 10 ans 20 ans
+4,00 92,38 67,30 45,29 101,90 108,18 113,68 111,42 149,05 182,07
+4,50 91,48 64,08 41,06 100,95 103,99 106,55 110,41 143,90 172,03
+4,90 90,77 61,63 37,98 100,19 100,78 101,27 109,60 139,94 164,55
+4,99 90,61 61,09 37,32 100,02 100,08 100,13 109,42 139,07 162,94
+5,00 90,60 61,03 37,24 100,00 100,00 100,00 109,40 138,97 162,76
+5,01 90,58 60,97 37,17 99,98 99,92 99,87 109,38 138,88 162,58
+5,10 90,42 60,43 36,52 99,81 99,22 98,76 109,21 138,01 160,99
+5,50 89,72 58,13 33,79 99,07 96,19 93,98 108,41 134,26 154,18
+6,00 88,85 55,37 30,66 98,14 92,56 88,44 107,43 129,75 146,23
+En représentant la relation cours-rendement de l’une ou l’autre de ces obligations à l’aide d’un graphique, on obtient
+une ligne semblable à celle de la figure 22.1.
+Figure 22.1 | Relation cours-rendement d’obligations non remboursables par anticipation
+À mesure que le rendement diminue,
+le cours augmente à un rythme croissant
+À mesure que le rendement augmente,
+le cours diminue à un rythme décroissant
+Rendement
+© CSI
+sruoC
+Cette relation inverse entre le cours et le rendement d’une obligation n’est pas linéaire. Elle est plutôt convexe.
+Cette forme indique une propriété distincte de la volatilité du cours des obligations. La courbe cours-rendement est
+convexe uniquement en cas de variation de rendement instantanée.
+
+--- Page 12 ---
+22 • 12 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+La volatilité du cours d’une obligation se mesure à partir du changement de cours, en dollars ou en pourcentage,
+résultant d’une variation de rendement donnée. Supposons que le rendement des neuf obligations du tableau 22.5
+était au départ de 5 %. Le tableau 22.6 indique le pourcentage de changement de cours par suite d’une variation
+instantanée de rendement au taux indiqué dans la première colonne.
+Tableau 22.6 | Pourcentage de changement de cours d’une obligation lors d’une variation de rendement
+instantanée
+Cours par 100 $ de valeur nominale
+Rendement 0 % 0 % 0 % 5 % 5 % 5 % 10 % 10 % 10 %
+(%) 2 ans 10 ans 20 ans 2 ans 10 ans 20 ans 2 ans 10 ans 20 ans
+4,00 1,98 10,27 21,60 1,90 8,18 13,68 1,84 7,25 11,86
+4,50 0,98 5,01 10,26 0,95 3,99 6,55 0,92 3,55 5,70
+4,90 0,20 0,98 1,97 0,19 0,78 1,27 0,18 0,70 1,10
+4,99 0,02 0,10 0,20 0,02 0,08 0,13 0,02 0,07 0,11
+5,01 −0,02 −0,10 −0,19 −0,02 −0,08 −0,13 −0,02 −0,07 −0,11
+5,10 −0,19 −0,97 −1,93 −0,19 −0,78 −1,24 −0,18 −0,69 −1,09
+5,50 −0,97 −4,76 −9,28 −0,93 −3,81 −6,02 −0,91 −3,39 −5,27
+6,00 −1,93 −9,27 −17,69 −1,86 −7,44 −11,56 −1,80 −6,63 −10,15
+Le tableau 22.6 révèle ce qui suit :
+• Pour des obligations ayant un même taux d’intérêt nominal et un même rendement, une variation de
+rendement donnée se traduira par un pourcentage de changement de cours plus élevé pour les obligations à
+plus long terme que pour les obligations à plus court terme.
+EXEMPLE
+Pour une baisse de rendement de 5 % à 4,5 %, le pourcentage de changement de cours de l’obligation 5 % à
+20 ans sera supérieur à celui de l’obligation 5 % à 10 ans. De même, le pourcentage de changement de cours
+de l’obligation 5 % à 10 ans sera supérieur à celui de l’obligation 5 % à deux ans.
+• Pour des obligations ayant un même rendement et une même échéance, une variation de rendement donnée se
+traduira par un pourcentage de changement de cours plus élevé pour les obligations ayant un taux nominal plus
+bas que pour les obligations ayant un taux nominal plus élevé.
+EXEMPLE
+Pour une baisse de rendement de 5 % à 4,5 %, le pourcentage de changement de cours de l’obligation 0 % à
+10 ans sera supérieur à celui de l’obligation 5 % à 10 ans. De même, le pourcentage de changement de cours
+de l’obligation 5 % à 10 ans sera supérieur à celui de l’obligation 10 % à 10 ans.
+Ces caractéristiques sont valables pour les changements de cours exprimés en pourcentage, mais pas
+nécessairement pour les changements de cours exprimés en dollars.
+© CSI
+
+--- Page 13 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 13
+MESURE DE LA VOLATILITÉ DU COURS DES OBLIGATIONS : LA DURATION
+ET LA CONVEXITÉ
+La volatilité du cours des obligations, mesurée par un changement de cours instantané exprimé en pourcentage,
+dépend surtout de deux des caractéristiques des obligations, soit le taux d’intérêt nominal et le temps à courir
+jusqu’à l’échéance.
+Observons quel sera le changement de cours en dollars et en pourcentage des obligations à 10 ans figurant au
+tableau 22.5, pour une variation de rendement de 5 % à 4,5 %. Le tableau 22.7 illustre les différences de cours
+résultant de cette variation de rendement.
+Tableau 22.7 | Changement de cours en dollars et en pourcentage de trois obligations à 10 ans
+Taux
+nominal Changement
+(taux du Cours pour un Cours pour un Changement de de cours,
+coupon) rendement de 5 % rendement de 4,5 % cours, en dollars en pourcentage*
+0 % 61,03 $ 64,08 $ 3,05 $ 5,01 %
+5 % 100,00 $ 103,99 $ 3,99 $ 3,99 %
+10 % 138,97 $ 143,90 $ 4,93 $ 3,55 %
+* Par exemple, pour l’obligation à 10 %, le calcul est le suivant : (143,90 $ − 138,97 $) ÷ 138,97 $ = 0,03547, puis 0,03547 × 100 = 3,547 %
+(arrondi à 3,55 %).
+Même si le changement de cours en dollars de l’obligation à taux nominal plus élevé est plus grand, le pourcentage
+de changement du cours est moins grand. Par conséquent, pour deux obligations ayant une même échéance et un
+même rendement, le cours de l’obligation au taux nominal plus bas sera plus volatil que celui de l’obligation au taux
+nominal plus élevé.
+Revenons au tableau 22.5, mentionné plus haut. Voyons quel sera le changement de cours en dollars et en
+pourcentage des trois obligations portant intérêt à 5 %, moyennant une variation de rendement de 5 % à 4,5 %. Le
+tableau 22.8 illustre les différences de cours résultant de cette variation de rendement.
+Tableau 22.8 | Changement de cours en dollars et en pourcentage de trois obligations portant intérêt à un
+taux nominal de 5 %
+Temps à Cours pour un Changement
+courir jusqu’à Cours pour un rendement Changement de de cours,
+l’échéance rendement de 5 % de 4,5 % cours, en dollars en pourcentage**
+2 ans 100,00 $ 100,95 $ 0,95 $ 0,95 %
+10 ans 100,00 $ 103,99 $ 3,99 $ 3,99 %
+20 ans 100,00 $ 106,55 $ 6,55 $ 6,55 %
+** Par exemple, pour l’obligation à 10 ans, le calcul est le suivant : (103,99 $ − 100,00 $) ÷ 100,00 $ = 0,03990, puis 0,03990 × 100 = 3,99 %.
+Par conséquent, pour deux obligations ayant un même taux d’intérêt nominal et un même rendement, l’obligation
+ayant une échéance plus longue sera plus volatile que celle dont l’échéance est moins longue. Ces deux
+caractéristiques, à savoir le taux d’intérêt nominal et le temps à courir jusqu’à l’échéance, influent grandement sur
+le cours des obligations.
+© CSI
+
+--- Page 14 ---
+22 • 14 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+DURATION
+Comme nous l’avons démontré, il est relativement facile de comparer des obligations ayant une même échéance ou
+un même taux d’intérêt nominal. Mais comment comparer la volatilité d’obligations ayant différents taux d’intérêt
+nominaux et différentes échéances? La réponse est la suivante : par une mesure appelée duration, qui tient compte
+à la fois de l’incidence du taux d’intérêt nominal et de l’échéance.
+Il existe trois mesures courantes de la duration : la duration de Macaulay, la duration modifiée et la duration
+effective. Dans le cas des obligations sans option enchâssée, la duration modifiée est égale à la duration effective. Le
+texte qui suit se limitera donc à la duration modifiée et à la duration de Macaulay.
+DURATION DE MACAULAY
+La duration de Macaulay d’une obligation est la durée moyenne pondérée des flux de trésorerie actualisés qu’elle
+procure, soit tous les paiements d’intérêt et le remboursement du capital. Le poids de chacun des flux est égal au
+quotient de sa valeur actualisée par le cours de l’obligation. La valeur actualisée d’un flux est déterminée à partir du
+rendement à l’échéance de l’obligation. Ainsi définie, la duration de Macaulay correspond à la durée de vie moyenne
+d’une obligation, exprimée en années. Le calcul de la duration de Macaulay dépasse la portée du cours et n’est donc
+pas matière à examen.
+Voici trois choses à savoir au sujet de la duration de Macaulay :
+1. La duration de Macaulay d’une obligation à coupon zéro ou d’une obligation à coupons détachés est égale
+au temps à courir jusqu’à l’échéance de l’obligation (en nombre d’années). Bien que le calcul de la duration
+de Macaulay ne soit pas matière à examen, les étudiants doivent comprendre le concept comme suit : une
+obligation à coupon zéro n’a qu’un seul flux de trésorerie, qui est le versement du capital à l’investisseur à
+l’échéance.
+2. La duration de Macaulay d’une obligation portant des coupons d’intérêt est toujours inférieure au nombre
+d’années à courir avant son échéance. Toutes choses étant égales par ailleurs, plus le taux d’intérêt nominal
+est faible, plus la duration de Macaulay est élevée. De même, plus l’échéance est lointaine, plus la duration de
+Macaulay est élevée.
+3. Même si elle mesure la durée de vie moyenne d’une obligation prise isolément, la duration de Macaulay ne
+signifie pas grand-chose. La véritable valeur de la duration de Macaulay réside dans le fait qu’elle peut servir à
+calculer la duration modifiée, une mesure beaucoup plus utile de la volatilité du cours d’une obligation.
+DURATION MODIFIÉE
+La duration modifiée d’une obligation est une mesure du pourcentage de changement approximatif de cours d’une
+obligation pour une variation de rendement de 100 points de base.
+Si on connaît la duration de Macaulay d’une obligation, on peut utiliser l’équation 22.2 pour calculer sa duration
+modifiée à la date de paiement de l’intérêt.
+Équation 22.2 – Duration modifiée
+Duration de Macaulay
+Duration modifiée =
+(1+(y k))
+Où :
+y = le rendement
+k = le nombre de paiements d’intérêt par année
+© CSI
+
+--- Page 15 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 15
+EXEMPLE
+La duration modifiée d’une obligation à 10 ans ayant une duration de Macaulay de 7,99, portant intérêt à 5 %
+payable semestriellement et dont le rendement est aussi de 5 %, sera de 7,80.
+7,99
+(1+(0,05 2))
+7,99
+=
+(1+0,025)
+7,99
+=
+1,025
+= 7,80
+La duration modifiée peut servir à déterminer le pourcentage de changement approximatif de cours d’une
+obligation pour une variation de rendement donnée. Si on connaît la duration modifiée d’une obligation, on peut
+utiliser l’équation 22.3 pour calculer le pourcentage de changement approximatif de cours pour une variation de
+rendement donnée.
+Équation 22.3 – Pourcentage de changement approximatif de cours d’une obligation, pour une variation de
+rendement donnée
+Pourcentage de changement approximatif de cours = −Duration modifiée × ∆y × 100
+Où :
+∆y = la variation de rendement, exprimée en décimales
+Le signe négatif (–) devant la duration modifiée indique la relation inverse entre le cours et le rendement du titre.
+EXEMPLE
+Le rendement d’une obligation 5 % à 10 ans passe de 5 % à 4,5 %. Si la duration modifiée de l’obligation est de
+7,80, on peut établir que cette baisse de rendement se traduira par une hausse de cours d’environ 3,9 %.
+Pourcentage de changement approximatif de cours = −7,80 × (−0,005) × 100 = 3,9 %
+Le tableau 22.9 donne la duration modifiée des obligations du tableau 22.5 dont le rendement est de 4 %, 5 % et
+6 %.
+Tableau 22.9 | Duration modifiée des obligations au rendement de 4 %, 5 % et 6 %
+Duration modifiée
+Échéance Taux d’intérêt Rendement de 4 % Rendement de 5 % Rendement de 6 %
+nominal
+2 ans 0 % 1,96 1,95 1,94
+5 % 1,89 1,88 1,87
+10 % 1,83 1,82 1,81
+10 ans 0 % 9,80 9,76 9,71
+5 % 7,88 7,80 7,67
+10 % 7,04 6,93 6,79
+© CSI
+
+--- Page 16 ---
+22 • 16 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+Tableau 22.9 | Duration modifiée des obligations au rendement de 4 %, 5 % et 6 %
+20 ans 0 % 19,61 19,51 19,41
+5 % 13,09 12,55 12,01
+10 % 11,47 10,96 10,46
+Le tableau 22.9 met en lumière quatre caractéristiques de la duration modifiée.
+• Toutes choses étant égales par ailleurs, plus le temps à courir jusqu’à l’échéance est long, plus la duration
+modifiée est élevée.
+EXEMPLE
+Pour un rendement et un taux d’intérêt nominal donnés, la duration modifiée est plus importante pour
+l’obligation à 20 ans que pour l’obligation à 10 ans. De même, la duration modifiée de l’obligation à 10 ans est
+plus importante que celle de l’obligation à deux ans.
+• Toutes choses étant égales par ailleurs, plus le taux d’intérêt nominal est bas, plus la duration modifiée est
+élevée.
+EXEMPLE
+Pour un rendement et un taux d’intérêt nominal donnés, la duration modifiée est plus importante pour
+l’obligation 0 % que pour l’obligation 5 %. De même, la duration modifiée de l’obligation 5 % est plus
+importante que celle de l’obligation à 10 %.
+• Toutes choses étant égales par ailleurs, plus le rendement est bas, plus la duration modifiée est élevée.
+EXEMPLE
+Pour une échéance et un taux nominal donnés, la duration modifiée est plus importante pour l’obligation dont
+le rendement est de 4 % que pour l’obligation dont le rendement est de 5 %. De même, la duration modifiée
+de cette dernière est plus importante que celle de l’obligation dont le rendement est de 6 %.
+• La duration modifiée est toujours inférieure au temps à courir jusqu’à l’échéance.
+En comprenant ce que signifie la duration modifiée d’une obligation, vous saurez comment l’utiliser. Prenons
+l’exemple d’un investisseur qui s’attend à une baisse importante des taux d’intérêt. Il souhaite positionner son
+portefeuille d’obligations de manière à tirer le meilleur rendement possible de cette baisse prévue. Que devrait-il
+faire? Une duration modifiée plus importante se traduit par un plus grand pourcentage de changement de cours
+pour une variation de rendement donnée. C’est donc en investissant dans les obligations dont la duration modifiée
+est la plus élevée que l’investisseur réussira à tirer le meilleur rendement possible de son portefeuille en cas de
+baisse des taux. Il n’a pas besoin de connaître la duration modifiée exacte des obligations qui lui sont offertes. Les
+deux premières propriétés indiquées ci-dessus laissent entendre qu’il doit acheter des obligations dont l’échéance
+est longue et le taux d’intérêt nominal bas. S’il achète de telles obligations et que les taux d’intérêt baissent comme
+prévu, il obtiendra un meilleur rendement que s’il avait investi dans des obligations d’une échéance plus courte et
+portant intérêt à taux plus élevé.
+DURATION MODIFIÉE D’UN PORTEFEUILLE
+La duration modifiée d’un portefeuille d’obligations est la moyenne des durations modifiées des obligations
+individuelles. Elle est pondérée selon la valeur du marché de chacune. L’équation 22.4 permet de calculer la duration
+modifiée d’un portefeuille d’obligations.
+© CSI
+
+--- Page 17 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 17
+Équation 22.4 – Duration modifiée d’un portefeuille
+N
+VM
+Duration modifiée du portefeuille = åD ´ i
+i VM
+i=1 P
+Où :
+N = le nombre d’obligations en portefeuille
+D = la duration modifiée de l’obligation i
+i
+VM = la valeur du marché de l’obligation i
+i
+VM = la valeur du marché du portefeuille d’obligations
+P
+EXEMPLE
+Une obligation à deux ans portant intérêt à 5 % payable semestriellement se négocie à 100 $ pour un rendement
+de 5 %, tandis qu’une obligation à 10 ans ne portant pas intérêt se négocie à 55,37 $ pour un rendement de 6 %.
+La duration modifiée est de 1,88 pour l’obligation à deux ans et de 9,71 pour l’obligation à 10 ans. Un investisseur
+qui détient pour 50 000 $ de valeur nominale de l’obligation à deux ans et pour 50 000 $ de valeur nominale de
+l’obligation à 10 ans veut connaître la duration modifiée de son portefeuille.
+Il faut d’abord calculer, pour ses deux placements en obligations, la valeur du marché et le coefficient de
+pondération selon la valeur du marché. En se fondant sur les cours du marché, on peut calculer la valeur du
+marché du placement dans l’obligation à deux ans comme étant de 50 000 $, soit 50 000 $ × (100 $ ÷ 100 $).
+Quant à la valeur du marché du placement dans l’obligation à 10 ans, elle est de 27 685 $, soit 50 000 $ ×
+(55,37 $ ÷ 100 $). La valeur totale du marché pour le portefeuille est de 77 685 $. La duration modifiée du
+portefeuille d’obligations de l’investisseur s’établit donc à 4,67.
+Si la duration d’une obligation correspond au pourcentage de changement approximatif de cours pour une variation
+de rendement de 100 points de base, quelle est la duration modifiée d’un portefeuille? (Rappelez-vous que 100
+points de base équivalent à 1 %.)
+La duration modifiée d’un portefeuille indique le pourcentage de changement approximatif de la valeur du
+portefeuille découlant d’une variation de rendement de 100 points de base dans une même direction pour toutes les
+obligations qui le composent. En d’autres termes, si le rendement de l’obligation à deux ans portant intérêt à 5 %
+payable semestriellement tombe de 100 points de base pour s’établir à 4 %, et qu’au même moment, le rendement
+de l’obligation à 10 ans ne portant pas intérêt tombe aussi de 100 points de base pour s’établir à 5 %, la valeur du
+marché du portefeuille augmentera d’environ 4,67 %.
+DURATION EN DOLLARS
+La duration modifiée sert à déterminer le pourcentage approximatif de changement de cours d’une obligation ou
+d’un portefeuille d’obligations. Il est cependant parfois utile de savoir à quoi correspond ce changement en dollars
+de la valeur d’une obligation ou d’un portefeuille pour une variation de rendement donnée.
+Si on connaît la duration modifiée d’une obligation ou d’un portefeuille d’obligations, l’équation 22.5 peut servir à
+en calculer la duration en dollars pour une variation de rendement de 100 points de base.
+Équation 22.5 – Changement approximatif de cours en dollars
+Changement approximatif de cours en dollars = −Duration modifiée × ∆ y × VM
+Où :
+VM = la valeur du marché de l’obligation ou du portefeuille
+© CSI
+
+--- Page 18 ---
+22 • 18 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+EXEMPLE
+La duration modifiée de l’obligation à 10 ans portant intérêt à 5 % payable semestriellement et offrant un
+rendement de 5 % est de 7,80. On peut calculer la duration en dollars de l’obligation par tranche de 100 $ de
+valeur nominale en remplaçant le terme VM de l’équation 22.5 par le cours du titre. Ainsi, pour une hausse de
+rendement de 50 points de base, de 5 % à 5,5 %, nous pouvons estimer une baisse du cours de l’obligation de
+3,90 $, cours, lequel s’établira à 96,10 $, comme suit :
+Changement approximatif de cours en dollars = −7,80 × (0,005) × 100 $ = −3,90 $
+Supposons qu’un investisseur détient pour 50 000 $ de valeur nominale de l’obligation et qu’il veut savoir quelle
+sera la baisse de valeur de sa position en cas de hausse de rendement de son titre de 50 points de base. Pour
+connaître la réponse, il faut multiplier par 500 la duration en dollars de 3,90 $ par tranche de 100 $ de valeur
+nominale, 500 étant le nombre de tranches de 100 $ de valeur nominale détenues. Il est également possible
+d’introduire directement dans l’équation 22.5 la valeur du marché de l’obligation, qui est de 50 000 $ (puisque
+son cours est de 100 $) :
+Changement approximatif de cours en dollars = −7,80 × (0,005) × 50 000 $ = −1 950 $
+En cas de hausse de rendement de l’obligation de 50 points de base, de 5 % à 5,5 %, l’investisseur peut s’attendre
+à voir la valeur du marché de sa position baisser d’environ 1 950 $.
+On peut suivre la même méthode que dans l’exemple précédent pour calculer la duration en dollars d’un portefeuille
+d’obligations. Autrement dit, on peut utiliser la valeur du marché du portefeuille pour savoir de combien il augmentera
+ou diminuera à la suite d’une variation de rendement donnée de toutes les obligations qui le composent.
+LA DURATION EN TANT QUE POURCENTAGE DE CHANGEMENT APPROXIMATIF DE COURS
+Nous avons bien précisé que la duration modifiée, la duration d’un portefeuille et la duration en dollars ne sont
+que des mesures approximatives de la volatilité d’une obligation ou d’un portefeuille d’obligations. Ce caractère
+approximatif devient évident si on compare les tableaux 22.6 et 22.9.
+Ainsi, au tableau 22.6, le pourcentage réel de changement de cours de l’obligation portant intérêt à 5 % payable
+semestriellement à 10 ans est de 8,18 % si son rendement baisse de 5 % à 4 %. En revanche, au tableau 22.9, la
+duration modifiée de l’obligation 5 % à 10 ans est de 7,8 % lorsque son rendement est de 5 %. En d’autres termes,
+la duration modifiée sous-estime le pourcentage réel de changement de cours en cas de baisse de rendement. En
+parcourant rapidement les tableaux 22.6 et 22.9, on peut constater l’exactitude de cette affirmation dans tous les cas.
+Que se produit-il en cas de hausse de rendement, à 6 % par exemple? Compte tenu de la duration modifiée, on peut
+anticiper une baisse de cours de l’obligation de 7,8 %, mais on sait, d’après le tableau 22.6, que le cours ne diminue
+en réalité que de 7,44 %. On peut donc en déduire qu’en cas de hausse de rendement, la duration modifiée surestime
+le pourcentage réel de changement de cours.
+La duration modifiée ne tient pas compte de ce manque de symétrie des changements de cours exprimés en
+pourcentage. Comme nous l’avons illustré, l’évaluation des changements à l’aide de cette donnée produit des
+pourcentages de changements de cours symétriques en cas de hausse ou de baisse de rendement.
+LE SAVIEZ-VOUS?
+Le calcul de la duration modifiée mène à une sous-estimation du pourcentage réel de changement
+de cours en cas de baisse de rendement et à une surestimation de ce pourcentage en cas de hausse.
+Le nouveau cours prévu par la duration modifiée se trouve donc à être sous-estimé dans les deux cas.
+Par exemple, si le rendement d’une obligation 5 % à 10 ans diminue à 4 %, le calcul de la duration
+modifiée prévoit une hausse de cours à 107,79 $. En réalité, le cours augmente à 108,18 $. De même, si le
+rendement de l’obligation augmente à 6 %, le calcul de la duration modifiée prévoit une baisse de cours
+à 92,21 $ alors que le cours diminue en réalité à 92,56 $. Dans les deux cas, le cours prévu selon le calcul
+de la duration modifiée est inférieur au cours réel.
+© CSI
+
+--- Page 19 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 19
+DURATION MODIFIÉE
+Quelle obligation a la plus longue duration modifiée? Faites l’activité d’apprentissage en ligne pour
+évaluer vos connaissances.
+CONVEXITÉ
+L’asymétrie des changements de cours exprimés en pourcentage, dont la duration modifiée ne peut tenir compte,
+est directement liée à la convexité de la courbe cours-rendement. La figure 22.2 illustre la convexité de la courbe,
+ainsi que la ligne droite de la duration modifiée.
+REMARQUE
+Bien que la convexité soit décrite et appliquée dans cette section, le calcul réel dépasse la portée du cours et
+n’est pas matière à examen.
+Figure 22.2 | Illustration graphique de la duration et véritable relation cours-rendement
+Rendement
+© CSI
+sruoC
+Cours réel de l’obligation
+Marge
+d’erreur
+Cours approximatif
+de l’obligation, à
+partir de la duration Marge
+d’erreur
+La ligne droite représentant la duration est tangente à la courbe cours-rendement. En déplaçant le point de
+tangence à un point quelconque de la ligne droite, on peut estimer le nouveau cours de l’obligation pour une
+variation donnée de rendement. On peut ensuite utiliser le nouveau cours pour calculer un changement de cours
+en pourcentage.
+Lorsque les variations de rendement sont peu importantes, la ligne droite est un bon indicateur du changement
+de cours de l’obligation, car elle est près de la courbe cours-rendement. Toutefois, quand les variations de
+rendement sont plus importantes, les cours estimatifs sont de plus en plus erronés. La figure 22.2 confirme deux
+caractéristiques de la duration :
+• À mesure que le rendement diminue, la hausse de cours enregistrée est plus forte que le montant prévu par la
+ligne droite. En d’autres termes, la duration sous-estime le nouveau cours.
+• À mesure que le rendement augmente, la baisse de cours enregistrée est moins forte que le montant prévu par
+la ligne droite. Ici encore, la duration sous-estime le nouveau cours.
+
+--- Page 20 ---
+22 • 20 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+On peut améliorer le calcul de la duration en le rajustant pour tenir compte de la convexité de la courbe cours-
+rendement. L’outil utilisé à cette fin est la convexité de l’obligation. En ajoutant au pourcentage de changement
+de cours calculé à partir de la duration le pourcentage de rajustement imputable à la convexité, on obtient une
+estimation beaucoup plus juste du pourcentage de changement de cours. Si on connaît la convexité de l’obligation,
+l’équation 22.6 peut servir à calculer le pourcentage de rajustement imputable à la convexité.
+Équation 22.6 – Ajustement de la convexité
+Pourcentage de changement approximatif de cours imputable à la convexité
+=
+Convexité ´(Dy)2
+´100
+2
+EXEMPLE
+Une obligation à 10 ans à intérêt de 5 % payable semestriellement a une duration de 7,80 lorsque son rendement
+est de 5 %. La convexité de cette obligation est de 73,63. Si on introduit ce chiffre dans l’équation 22.6 et qu’on
+ajoute le résultat de l’équation au pourcentage de changement de cours imputable à la duration, on obtient un
+pourcentage de changement de cours estimatif de 3,99 % pour une baisse de rendement à 4,5 %. Voici le calcul :
+Pourcentage approximatif de cours d'une obligation
+= 7,80´(-0,005)´100 = 3,90%
+Pourcentage de changement approximatif de cours imputable à la convexité
+=
+73,63 ´(-0,005)2
+´100 = 0,09%
+2
+En additionnant les deux pourcentages de changement, on obtient une estimation du pourcentage total de
+changement de cours, comme suit :
+3,90 % + 0,09 % = 3,99 %
+Si le cours de l’obligation était au départ de 100 $, son cours estimatif, pour une baisse de rendement à 4,5 %,
+sera de 103,99 $. D’après le tableau 22.5, on constate que ce cours correspond au cours d’une obligation qui
+rapporte un rendement de 4,5 %.
+Voici les propriétés de la convexité dans le cas des obligations sans option enchâssée :
+• Un changement de valeur imputable à la convexité est toujours un chiffre positif.
+• Pour une série d’obligations dont le taux d’intérêt nominal et le rendement à l’échéance sont identiques, plus le
+temps à courir jusqu’à l’échéance est important, plus la convexité est importante.
+Dans la prochaine section, vous verrez que les titres d’emprunt avec options enchâssées peuvent parfois avoir une
+convexité négative. Dans ce cas, pour une variation de rendement donnée, le calcul de la duration conduit à une
+surestimation du cours du titre.
+VOLATILITÉ DU COURS D’OBLIGATIONS AVEC OPTIONS ENCHÂSSÉES
+Les options de remboursement par anticipation et les options d’encaissement par anticipation influent sur la
+relation cours-rendement des obligations. Dans le cas d’une obligation remboursable par anticipation, si les taux
+de rendement du marché sont élevés, il y a peu de chances qu’il y ait remboursement anticipé. Les caractéristiques
+de volatilité du cours seront donc semblables à celles d’une obligation équivalente mais sans option enchâssée.
+Toutefois, en deçà d’un certain seuil de rendement, le risque que l’émetteur rembourse l’obligation augmente.
+À mesure que les taux poursuivent leur descente, ce risque s’accroît et limite la hausse de cours de l’obligation.
+La figure 22.3 illustre ce phénomène.
+© CSI
+
+--- Page 21 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 21
+Figure 22.3 | Relation cours-rendement d’une obligation remboursable par anticipation
+Rendement
+© CSI
+sruoC
+Légende :
+Obligation non remboursable
+par anticipation
+Obligation remboursable
+par anticipation
+La portion horizontale de l’obligation remboursable par anticipation indique un plafonnement des hausses de cours.
+Ce plafonnement signifie que l’obligation remboursable par anticipation a une convexité négative en deçà d’un
+certain rendement. Autrement dit, le calcul de la duration tend à surestimer le nouveau cours de l’obligation, pour
+une variation de rendement donnée. Par conséquent, l’élément de rajustement de la duration, la convexité, doit être
+négatif. Cela assure que le cours estimatif sera proche du cours réellement enregistré.
+De même, dans le cas d’une obligation encaissable par anticipation, si les taux de rendement du marché sont
+bas, il y a peu de chances que l’investisseur demande un encaissement anticipé. Cette obligation encaissable par
+anticipation évoluera donc comme une obligation sans option enchâssée. Cependant, à mesure que les taux de
+rendement augmentent, la probabilité d’un encaissement anticipé par l’investisseur augmente. Cette probabilité
+grandissante a pour effet de limiter la baisse de cours de l’obligation.
+STRATÉGIES RELATIVES AUX TITRES D’EMPRUNT
+3 |Comparer les caractéristiques des stratégies de gestion active et passive des titres d’emprunt.
+De manière générale, les trois grands types de stratégies de placement ci-dessous s’appliquent aux titres d’emprunt.
+Stratégie active Dans le cadre d’une stratégie active, l’investisseur formule des anticipations et remanie
+ses avoirs en portefeuille de manière à tirer profit le plus possible de ces anticipations.
+Stratégie passive Dans le cadre d’une stratégie passive, le portefeuille de l’investisseur est modelé sur
+un indice du marché ou conçu de manière à limiter le besoin de prendre des décisions
+fondées sur des anticipations.
+Stratégie à des fins Dans le cadre d’une stratégie à des fins particulières, l’investisseur veut atteindre des
+particulières buts et objectifs précis.
+
+--- Page 22 ---
+22 • 22 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+Lorsque vous sélectionnez des titres d’emprunt pour votre client, vous devez tenir compte du secteur d’activité, de
+l’échéance, de la qualité du crédit et des options enchâssées. En outre, pour bâtir le portefeuille, vous devez prendre
+en considération l’efficience du prix de chacun des titres, ainsi que les objectifs globaux de l’investisseur, son profil
+de risque et ses contraintes.
+La diversification est un élément important du processus de sélection des titres d’emprunt. Comme c’est le cas pour
+les actions, plus on ajoute de titres d’emprunt à un portefeuille, plus on le diversifie. On peut obtenir une bonne
+diversification avec moins de 25 obligations en portefeuille.
+Les besoins de diversification sont aussi fonction de la qualité du crédit. Il faut moins de titres pour diversifier un
+portefeuille d’obligations de bonne qualité qu’il n’en faut pour diversifier un portefeuille d’obligations de moins
+bonne qualité. Cela signifie qu’il faut moins de titres pour diversifier un portefeuille d’obligations d’État que pour
+diversifier un portefeuille d’obligations de sociétés.
+STRATÉGIE ACTIVE
+Les stratégies de placement actives de titres d’emprunt se classent généralement dans une ou plusieurs des quatre
+catégories suivantes :
+• les stratégies d’exploitation des taux d’intérêt;
+• les stratégies d’exploitation des déplacements de la courbe de rendement;
+• les stratégies d’arbitrage d’écarts intermarché;
+• les stratégies d’arbitrage d’écarts intramarché.
+STRATÉGIE ACTIVE 1 : STRATÉGIE D’EXPLOITATION DES TAUX D’INTÉRÊT
+L’adepte de ce type de stratégie peut chercher à exploiter les écarts entre ses propres prévisions de taux et les
+prévisions implicites aux taux d’intérêt du marché. En rajustant la duration de son portefeuille de titres d’emprunt, il
+tentera de tirer profit des fluctuations de taux qu’il prévoit. S’il s’attend à une hausse des taux d’intérêt, il diminuera
+la duration globale de son portefeuille. S’il s’attend à une baisse, il augmentera la duration. On peut modifier la
+duration d’un portefeuille en ajoutant ou en retranchant des obligations de durations différentes. Étant donné le
+degré de liquidité nécessaire à l’utilisation de ce type de stratégie, on a normalement recours à des émissions du
+gouvernement.
+EXEMPLE
+Prenons l’exemple d’un investisseur qui détient les quatre obligations suivantes dans son portefeuille :
+Obligation A Valeur marchande : 150 000 $; duration modifiée : 3
+Obligation B Valeur marchande : 100 000 $; duration modifiée : 5
+Obligation C Valeur marchande : 100 000 $; duration modifiée : 10
+Obligation D Valeur marchande : 150 000 $; duration modifiée : 15
+Total Valeur marchande : 500 000 $; duration modifiée : 8,4
+S’il prévoit une baisse des taux, l’investisseur s’attend par le fait même à une hausse du cours des obligations. Si
+le rendement à l’échéance de l’ensemble de ses obligations en portefeuille baisse de 1 %, la valeur du portefeuille
+augmentera d’environ 8,4 %. Pour obtenir un rendement encore plus élevé, il peut augmenter la duration de son
+portefeuille en vendant certaines obligations à duration plus faible et en achetant des obligations à duration plus
+élevée.
+© CSI
+
+--- Page 23 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 23
+EXEMPLE
+(suite)
+Il pourrait ainsi décider de vendre ses obligations A et d’investir le produit de sa vente dans des obligations D. Une
+fois ces opérations effectuées, son portefeuille présentera les valeurs et les durations suivantes :
+Obligation B Valeur marchande : 100 000 $; duration modifiée : 5
+Obligation C Valeur marchande : 100 000 $; duration modifiée : 10
+Obligation D Valeur marchande : 300 000 $; duration modifiée : 15
+Total Valeur marchande : 500 000 $; duration modifiée : 12
+Si les taux d’intérêt baissent comme prévu, notre investisseur obtiendra un meilleur rendement sur son portefeuille.
+Ainsi, si le rendement à l’échéance de toutes ses obligations baisse de 1 %, la valeur de son portefeuille augmentera
+d’environ 12 %. Cette stratégie comporte un risque si les taux montent au lieu de descendre : l’investisseur réalisera
+un rendement moindre que celui qu’il aurait obtenu s’il n’avait pas modifié son portefeuille.
+L’investisseur actif peut aussi miser sur ses anticipations de taux en négociant des obligations avec options
+enchâssées. S’il comprend la convexité négative de certaines émissions, il pourra tirer profit de l’incidence d’un
+changement de taux sur la valeur de ce type d’obligations.
+EXEMPLE
+Une obligation à cinq ans remboursable par anticipation au pair se négocie à 100,50 $ et rapporte un rendement
+de 6 %. Le rendement des obligations à cinq ans est de 5 %. L’appréciation de l’obligation remboursable est
+évidemment limitée par son option de remboursement par anticipation.
+Un investisseur croit que le rendement des obligations à cinq ans risque de passer de 5 % à 6 %. Il achète une
+obligation remboursable qui rapporte déjà 6 % plutôt qu’une obligation classique dont le rendement est de
+5 %. Son raisonnement est le suivant : la baisse de cours de l’obligation remboursable sera moindre que celle de
+l’obligation classique.
+Une autre stratégie de placement active consiste à exploiter la courbe de rendement. Si la courbe de rendement est
+ascendante et qu’on s’attend à ce que sa forme et son niveau demeurent inchangés, un investisseur peut acheter
+une obligation dont l’échéance dépasse de beaucoup son horizon de placement. Le cours de l’obligation devrait
+augmenter, car le rendement à l’échéance diminue au fil du temps.
+Pour illustrer ce concept, prenons cinq obligations portant intérêt à 6 %. Chacune de ces obligations à cinq ans
+sera, dans un an, une obligation à quatre ans, et dans deux ans, une obligation à trois ans, et ainsi de suite. Le
+tableau 22.10 récapitule ces obligations.
+Tableau 22.10 | Cinq obligations portant intérêt à 6 %
+Échéance Rendement à Cours actuel de Cours de l’obligation
+(nombre d’années) l’échéance (%) l’obligation* dans un an
+1 3,90 102,021 100,00
+2 4,50 102,809 102,021
+3 4,90 103,00 102,809
+4 5,25 102,64 103,00
+5 5,60 101,70 102,64
+* Au moyen d’une calculatrice Sharp EL738, on calcule le cours actuel de l’obligation à cinq ans au moyen des chiffres suivants : N = 5,
+I/Y = 5,60, PMT = 6, FV = 100, ce qui donne une PV de −101,70.
+© CSI
+
+--- Page 24 ---
+22 • 24 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+Si l’investisseur a un horizon de placement d’un an, il peut choisir l’une des cinq stratégies suivantes :
+Stratégie 1 Acheter l’obligation à cinq ans et la vendre un an plus tard.
+Stratégie 2 Acheter l’obligation à quatre ans et la vendre un an plus tard.
+Stratégie 3 Acheter l’obligation à trois ans et la vendre un an plus tard.
+Stratégie 4 Acheter l’obligation à deux ans et la vendre un an plus tard.
+Stratégie 5 Acheter l’obligation à un an et la conserver jusqu’à l’échéance.
+Par exemple, imaginons que nous sommes un an plus tard et que la forme et le niveau de la courbe de rendement
+n’ont pas changé. Selon la stratégie 1, l’obligation à 5 ans n’a maintenant plus que quatre ans avant d’arriver à
+échéance. Il s’agit donc d’une obligation à 4 ans assortie d’un cours de 102,64 et d’un rendement de 5,25 %. Le
+rendement total de la stratégie 1 se calcule comme suit : [(102,64 + 6) ÷ 101,70] − 1 = 6,82 %. Le résultat des autres
+stratégies figure au tableau 22.11.
+Tableau 22.11 | Rendement total de chacune des cinq stratégies
+Stratégie 1 2 3 4 5
+Rendement total (%) 6,82 6,20 5,64 5,07 3,90
+Si les taux avaient augmenté, la stratégie 1 aurait rapporté moins que 6,82 % et peut-être même moins que la
+stratégie 5 (l’achat d’une obligation à un an). En général, plus la pente de la courbe est forte au départ, plus les taux
+d’intérêt sont bas à la vente de l’obligation et plus le rendement de la stratégie est élevé.
+STRATÉGIE ACTIVE 2 : STRATÉGIES D’EXPLOITATION DE LA COURBE DE RENDEMENT
+Deux portefeuilles de même duration n’évolueront pas nécessairement de la même manière s’il se produit des
+déplacements non parallèles sur la courbe de rendement. La duration ne mesure que la sensibilité du cours d’une
+obligation à un déplacement parallèle. Une simple analyse du rendement à l’échéance, de la duration et de la
+convexité ne permettra pas d’obtenir une évaluation juste de la performance d’un portefeuille sur une période
+donnée. La performance relative d’un portefeuille dépend à la fois de l’ampleur de la variation de rendement et du
+type de mouvement qui s’exerce sur la courbe de rendement.
+Les stratégies d’exploitation de la courbe de rendement consistent à modeler un portefeuille d’obligations de
+manière à ce que les échéances choisies permettent de tirer parti des variations prévues de la courbe. Par exemple,
+un portefeuille ayant une duration donnée peut être élaboré de l’une des deux façons suivantes :
+• Un portefeuille de type bullet est composé d’une ou de plusieurs obligations de durations à peu près égales.
+• Un portefeuille de type barbell est composé d’une ou de plusieurs obligations de courtes durations combinées
+à une ou plusieurs obligations de longues durations. Il est bâti de manière à ce que la duration moyenne
+corresponde à celle du portefeuille de type bullet.
+En général, le portefeuille de type barbell comporte une plus grande convexité que celui de type bullet. Les
+mouvements qui s’exercent sur la courbe de rendement permettront de savoir quel portefeuille obtiendra le
+meilleur résultat.
+© CSI
+
+--- Page 25 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 25
+Comparons la performance des portefeuilles bullet et barbell établis à partir des obligations présentées au
+tableau 22.12.
+Tableau 22.12 | Performance des portefeuilles bullet et barbell établis à partir des obligations
+Taux d’intérêt nominal et Rendement à
+Obligation échéance Cours l’échéance Duration modifiée Convexité
+A 4 %, 2 ans 100,00 4,00 % 1,90 4,62
+B 6 %, 5 ans 100,00 6,00 % 4,27 21,77
+C 8 %, 10 ans 100,00 8,00 % 6,80 60,17
+Le portefeuille de type bullet contient pour 1 000 000 $ de valeur nominale de l’obligation B, qui arrive à échéance
+dans cinq ans. Le portefeuille présente donc une duration modifiée de 4,27 et une convexité de 21,77.
+Le portefeuille de type barbell contient pour 516 000 $ de valeur nominale de l’obligation A, et pour 484 000 $
+de valeur nominale de l’obligation C. On obtient la duration modifiée et la convexité du portefeuille (4,27 et 31,51,
+respectivement) en multipliant la duration modifiée (ou la convexité, si elle est calculée) par sa pondération dans le
+portefeuille et en faisant le total. (Par exemple, la convexité du portefeuille de type barbell se calcule ainsi : (0,516 ×
+4,62) + (0,484 × 60,17) = 31,51). Les deux portefeuilles ont une même valeur totale et une même duration, mais ils
+diffèrent sur le plan de la convexité.
+La convexité du portefeuille de type barbell est de 31,51 contre 21,77 pour le portefeuille de type bullet. Pour
+comprendre comment ces portefeuilles réagissent à un déplacement sur la courbe de rendement, projetons-nous
+dans six mois d’ici et voyons quelle serait leur valeur, compte tenu de variations données de rendement. (Notons
+que dans six mois, chaque obligation versera un intérêt qu’il faudra inclure dans le calcul.)
+DÉPLACEMENTS PARALLÈLES SUR LA TOTALITÉ DE LA COURBE DE RENDEMENT
+Le tableau 22.13 donne la valeur des portefeuilles en cas de déplacements parallèles sur la totalité de la courbe de
+rendement.
+Tableau 22.13 | Performance des portefeuilles bullet et barbell – Déplacements parallèles sur la totalité de
+la courbe de rendement
+Cours + intérêt versé Valeur du portefeuille
+Variation de Portefeuille
+rendement obtenant
+(en points de un résultat
+base) Obligation A Obligation B Obligation C Bullet Barbell supérieur
+−200 104,9410 111,1622 118,3238 1 111 622 $ 1 114 183 $ Barbell
+−150 104,1949 109,0493 114,5089 1 090 493 $ 1 091 869 $ Barbell
+−100 103,4561 106,9854 110,8549 1 069 854 $ 1 070 371 $ Barbell
+−50 102,7245 104,9694 107,3543 1 049 694 $ 1 049 653 $ Bullet
+−10 102,1443 103,3902 104,6595 1 033 902 $ 1 033 617 $ Bullet
+0 102,0000 103,0000 104,0000 1 030 000 $ 1 029 680 $ Bullet
+10 101,8559 102,6116 103,3461 1 026 116 $ 1 025 772 $ Bullet
+50 101,2825 101,0760 100,7852 1 010 760 $ 1 010 418 $ Bullet
+100 100,5720 99,1962 97,7034 991 962 $ 991 836 $ Bullet
+150 99,8683 97,3594 94,7485 973 594 $ 973 903 $ Barbell
+200 99,1714 95,5647 91,9147 955 647 $ 956 591 $ Barbell
+© CSI
+
+--- Page 26 ---
+22 • 26 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+D’après cette analyse, le portefeuille de type barbell surclasse celui de type bullet uniquement lorsque le
+déplacement parallèle est très important, surtout s’il se fait à la baisse. Si le déplacement est peu important, en
+revanche, la plus grande convexité du portefeuille de type barbell ne suffit pas à compenser le meilleur rendement
+du portefeuille de type bullet. Dès que le déplacement est plus important, toutefois, le portefeuille de type barbell
+commence à profiter de sa plus grande convexité.
+LE SAVIEZ-VOUS?
+Le rendement à l’échéance d’un portefeuille d’obligations est le taux auquel la valeur du marché du
+portefeuille est égale à la valeur actualisée des flux de trésorerie du portefeuille. (La définition s’applique
+également à une obligation.) Le rendement à l’échéance du portefeuille de type bullet est de 6 %, ce qui
+correspond au rendement à l’échéance de l’obligation à cinq ans. Il est de 7,13 % pour le portefeuille de
+type barbell.
+DÉPLACEMENTS NON PARALLÈLES SUR LA TOTALITÉ DE LA COURBE DE RENDEMENT
+On peut analyser de la même manière les déplacements non parallèles sur la courbe de rendement. Par exemple,
+si la courbe de rendement s’accentue, comme elle est actuellement ascendante, les taux à court terme baisseront
+par rapport aux taux à long terme. Au tableau 22.14, supposons que la variation de rendement d’une obligation à
+deux ans correspond à la variation de rendement d’une obligation à cinq ans moins 50 points de base. Présumons
+aussi que la variation de rendement d’une obligation à 10 ans correspond à la variation de rendement d’une
+obligation à cinq ans plus 50 points de base.
+Tableau 22.14 | Performance des portefeuilles bullet et barbell – Accentuation de la courbe de rendement
+Cours + intérêt versé Valeur du portefeuille
+Variation de
+rendement des Portefeuille
+obligations A, B obtenant
+et C (en points de un résultat
+base) Obligation A Obligation B Obligation C Bullet Barbell supérieur
+−250, −200, −150 105,6944 111,1622 114,5089 1 111 622 $ 1 099 606 $ Bullet
+−200, −150, −100 104,9410 109,0493 110,8549 1 090 493 $ 1 078 033 $ Bullet
+−150, −100, −50 104,1949 106,9854 107,3543 1 069 854 $ 1 057 241 $ Bullet
+−100, −50, 0 103,4561 104,9694 104,0000 1 049 694 $ 1 037 193 $ Bullet
+−60, −10, 40 102,8702 103,3902 101,4173 1 033 902 $ 1 021 670 $ Bullet
+−50, 0, 50 102,7245 103,0000 100,7852 1 030 000 $ 1 017 859 $ Bullet
+−40, 10, 60 102,5790 102,6116 100,1584 1 026 116 $ 1 014 074 $ Bullet
+0, 50, 100 102,0000 101,0760 97,7034 1 010 760 $ 999 204 $ Bullet
+50, 100, 150 101,2825 99,1962 94,7485 991 962 $ 981 200 $ Bullet
+100, 150, 200 100,5720 97,3594 91,9147 973 594 $ 963 819 $ Bullet
+150, 200, 250 99,8683 95,5647 89,1965 955 647 $ 947 031 $ Bullet
+Lorsqu’il y a accentuation de la courbe de rendement, le portefeuille de type bullet obtient toujours un résultat
+supérieur à celui de type barbell.
+© CSI
+
+--- Page 27 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 27
+Supposons à présent qu’il se produit plutôt un aplatissement de la courbe de rendement. Au tableau 22.15,
+présumons que la variation de rendement d’une obligation à deux ans correspond à la variation de rendement d’une
+obligation à cinq ans plus 50 points de base. Supposons aussi que la variation de rendement d’une obligation à
+10 ans correspond à la variation de rendement d’une obligation à cinq ans moins 50 points de base.
+Tableau 22.15 | Performance des portefeuilles bullet et barbell – Aplatissement de la courbe de rendement
+Cours + intérêt versé Valeur du portefeuille
+Variation de
+rendement des Portefeuille
+obligations A, B obtenant
+et C (en points un résultat
+de base) Obligation A Obligation B Obligation C Bullet Barbell supérieur
+−150, −200, −250 104,1949 111,1622 122,3075 1 111 622 $ 1 129 614 $ Barbell
+−100, −150, −200 103,4561 109,0493 118,3238 1 090 493 $ 1 106 521 $ Barbell
+−50, −100, −150 102,7245 106,9854 114,5089 1 069 854 $ 1 084 282 $ Barbell
+0, −50, −100 102,0000 104,9694 110,8549 1 049 694 $ 1 062 858 $ Barbell
+40, 10, −60 101,4255 103,3902 108,0425 1 033 902 $ 1 046 281 $ Barbell
+50, 0, −50 101,2825 103,0000 107,3543 1 030 000 $ 1 042 213 $ Barbell
+60, 10, −40 101,1399 102,6116 106,6720 1 026 116 $ 1 038 174 $ Barbell
+100, 50, 0 100,5720 101,0760 104,0000 1 010 760 $ 1 022 311 $ Barbell
+150, 100, 50 99,8683 99,1962 100,7852 991 962 $ 1 003 121 $ Barbell
+200, 150, 100 99,1714 97,3594 97,7034 973 594 $ 984 609 $ Barbell
+250, 200, 150 98,4812 95,5647 94,7485 955 647 $ 966 745 $ Barbell
+Quand il y a aplatissement de la courbe de rendement, le portefeuille de type barbell obtient toujours un résultat
+supérieur à celui de type bullet.
+Lorsqu’un déplacement se fait de manière non parallèle sur la courbe de rendement, la duration modifiée et la
+convexité d’un portefeuille ne permettent plus de mesurer la performance. Par définition, une telle mesure pose
+pour hypothèse que tout déplacement se fait de manière parallèle sur la totalité de la courbe. Dans ces cas, l’impact
+de l’une ou l’autre des obligations a un rôle de premier plan. Dans notre analyse, c’est l’obligation à long terme qui a
+le plus d’effet sur la performance relative des portefeuilles bullet et barbell.
+LE SAVIEZ-VOUS?
+Des théoriciens et des analystes ont conçu des mesures de duration et de convexité plus perfectionnées.
+Elles permettent de mesurer avec plus de précision la performance attendue d’une obligation ou d’un
+portefeuille d’obligations en cas de déplacement non parallèle sur la courbe de rendement.
+STRATÉGIES D’EXPLOITATION DE LA COURBE DE RENDEMENT
+Quel portefeuille affichera le meilleur rendement compte tenu du déplacement attendu sur la courbe de
+rendement? Faites l’activité d’apprentissage en ligne pour évaluer vos connaissances.
+© CSI
+
+--- Page 28 ---
+22 • 28 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+STRATÉGIE ACTIVE 3 : ARBITRAGE D’ÉCARTS INTERMARCHÉ
+L’arbitrage d’écarts intermarché vise à tirer profit des écarts de rendement et des prévisions d’écarts de rendement
+entre différents secteurs du marché obligataire.
+L’obligation qui se négocie moyennant un écart de crédit positif par rapport à une obligation du Canada offre
+l’avantage immédiat d’un rendement supérieur. Par conséquent, à la longue, les obligations des provinces et des
+sociétés, qui se négocient à un taux supérieur à celui des obligations du gouvernement du Canada, donnent lieu à un
+rendement supérieur à celui de ces dernières. C’est le cas depuis toujours. Toutefois, les écarts de crédit ont tendance
+à s’élargir en période de ralentissement économique et à se rétrécir en période de croissance. En outre, ils reflètent
+le risque de défaillance selon l’évaluation qu’en fait le marché.
+Dans une stratégie de placement active, l’investisseur cherche souvent à anticiper les changements de direction des
+écarts de crédit. Il cherche aussi à tirer parti de ses anticipations en modifiant en conséquence ses placements dans
+chaque secteur du marché. Ce faisant, il tient compte de la duration relative par secteur. Il incorpore à ses stratégies
+d’arbitrage d’écarts intermarché les stratégies d’exploitation des taux d’intérêt et de la courbe de rendement.
+EXEMPLE
+Imaginons qu’un investisseur anticipe une politique monétaire expansionniste et une croissance plus forte
+que celle que prévoit le marché pour l’année à venir. Il devrait envisager de se départir de ses obligations du
+gouvernement du Canada à deux ans et d’acquérir des obligations de sociétés à deux ans. Il pourrait ainsi profiter
+du rétrécissement prévu des écarts, lequel est normalement associé aux périodes de croissance économique.
+STRATÉGIE ACTIVE 4 : ARBITRAGE D’ÉCARTS INTRAMARCHÉ
+L’arbitrage d’écarts intramarché, aussi appelé « arbitrage de substitution », consiste à échanger des obligations
+contre d’autres, qui sont grandement similaires. L’investisseur peut vouloir procéder à cet échange après avoir
+identifié des titres présentant des déséquilibres de cours. Il peut aussi avoir repéré des différences de valeur entre
+deux obligations d’émetteurs différents dans un même secteur d’activité.
+EXEMPLE
+Une investisseuse canadienne considère que les perspectives de rendement des titres de la Banque Scotia pour la
+prochaine année sont plus intéressantes que celles des titres de la Banque TD, dont elle possède des obligations
+en portefeuille. Elle s’attend par conséquent à une légère amélioration de la cote de crédit des titres de la Banque
+Scotia. Elle pourrait donc vendre des obligations à cinq ans de la Banque TD et acheter des obligations à cinq ans
+de la Banque Scotia offrant actuellement un rendement identique.
+Un arbitrage d’écarts intramarché peut aussi être utilisé. Cela consisterait à échanger des titres d’un émetteur donné
+contre d’autres titres du même émetteur qui sont situés plus bas dans la structure du capital de la société, mais qui
+offrent un meilleur rendement.
+EXEMPLE
+Un investisseur échange des débentures de premier rang garanties contre des débentures de second rang pour le
+rendement additionnel que ces dernières lui procureront.
+Autre exemple de stratégie intramarché : un investisseur canadien, dont la plus grande partie du portefeuille est
+diversifiée par secteur, détient aussi des titres moins liquides, mais qui offrent un meilleur rendement.
+EXEMPLE
+Un investisseur canadien investit non pas dans des titres du gouvernement du Canada, qui sont plus liquides,
+mais dans des obligations de sociétés d’État, qui offrent un meilleur rendement.
+© CSI
+
+--- Page 29 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 29
+STRATÉGIE PASSIVE
+Il existe deux principaux types de stratégies de placement passives de titres d’emprunt : l’indexation et
+l’échelonnement.
+INDEXATION
+Un portefeuille indexé est conçu de manière à reproduire le rendement d’un indice du marché donné. Pour choisir
+l’indice sur lequel aligner un portefeuille, il faut tenir compte du profil de risque de l’investisseur, de ses objectifs
+de même que des contraintes réglementaires. Certains indices se composent de titres de segments du marché qui
+peuvent ne pas correspondre au profil de risque des investisseurs. Par conséquent, l’indice choisi doit répondre aux
+attentes de rendement total de l’investisseur tout en respectant les éventuelles contraintes en matière de sélection
+de placements.
+Les investisseurs qui souhaitent que la composante obligataire de leur portefeuille soit indexée peuvent le faire
+en achetant des parts de fonds communs indiciels obligataires ou des obligations distinctes. Plusieurs pupitres
+des opérations de firmes fournissent de l’aide aux conseillers désirant indexer les portefeuilles obligataires de
+leurs clients.
+Pour se procurer un portefeuille obligataire indexé, l’investisseur ne doit pas nécessairement acheter toutes les
+émissions visées par l’indice. Il peut procéder par échantillonnage, en ne retenant que certaines émissions dont les
+caractéristiques combinées refléteront les caractéristiques de l’indice de référence. Le but de cette méthode est
+d’éliminer le risque spécifique ou non systématique associé à un titre en particulier.
+Deux méthodes d’établissement d’un portefeuille indexé sont couramment utilisées : la méthode de
+l’échantillonnage stratifié et la méthode de l’optimisation.
+MÉTHODE DE L’ÉCHANTILLONNAGE STRATIFIÉ
+La méthode de l’échantillonnage stratifié consiste à identifier un indice de marché et à le diviser en différentes
+parties appelées cellules. Chaque cellule représente différentes caractéristiques de portefeuille telles que la duration,
+le taux d’intérêt nominal, l’échéance, le secteur d’activité, la cote de crédit et les options de remboursement par
+anticipation.
+EXEMPLE
+Un investisseur souhaite reproduire un indice à partir de trois caractéristiques, soit l’échéance, le taux d’intérêt
+nominal et la duration. Chaque caractéristique se divise en différentes catégories, et la multiplication du nombre
+de catégories pour chacune donne le nombre total de cellules. L’échéance se divise en trois catégories (cinq ans
+ou moins, de cinq à 10 ans et plus de 10 ans). La duration comporte deux catégories (moins de 10 ans et plus de
+10 ans) et le taux du coupon en comporte trois. Par conséquent, le nombre total de cellules est de 18 (3 × 2 × 3).
+Le but de l’échantillonnage stratifié est de choisir les titres qui représentent le mieux les caractéristiques d’une
+cellule entière. La somme investie dans chaque cellule dépend du pourcentage d’espace que celle-ci occupe
+dans l’ensemble. Le nombre de cellules dans lequel se décompose l’indice est fonction de la valeur pécuniaire du
+portefeuille aligné sur l’indice. Plus la valeur du portefeuille est basse, moins on dispose d’un nombre de cellules
+élevé pour minimiser l’écart de suivi découlant des frais d’opération.
+MÉTHODE DE L’OPTIMISATION
+La méthode de l’optimisation s’appuie sur la méthode de l’échantillonnage stratifié, à laquelle on ajoute la
+programmation mathématique pour optimiser le portefeuille compte tenu des contraintes et des objectifs de
+rendement établis.
+La méthode de l’échantillonnage stratifié est la plus simple des deux, mais elle est très difficile à mettre en pratique
+avec des indices de référence diversifiés portant sur un grand nombre d’obligations. Beaucoup de cellules sont
+© CSI
+
+--- Page 30 ---
+22 • 30 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+requises et, comme l’attribution des obligations à chaque cellule est un processus subjectif, une erreur de suivi est
+possible. La méthode de l’optimisation réduit l’erreur de suivi.
+LE SAVIEZ-VOUS?
+L’erreur de suivi correspond à la différence entre le rendement du portefeuille et le rendement de l’indice
+de référence. Elle se produit en raison des frais d’opération, des réinvestissements et des différences de
+composition du portefeuille. Elle peut aussi survenir en raison des différences entre les cours utilisés dans
+le calcul de l’indice (cours acheteur de clôture) et les cours que les investisseurs payent ou reçoivent.
+L’erreur de suivi est plus basse, de sorte que la méthode de l’indexation produit un meilleur résultat lorsqu’elle porte
+sur des indices de titres gouvernementaux plutôt que sur des indices de titres de sociétés. Le secteur des sociétés
+est problématique pour les investisseurs que l’indexation intéresse, en raison de la plus faible liquidité des titres, du
+manque de transparence et des écarts acheteur-vendeur plus larges.
+ÉCHELONNEMENT
+La méthode d’échelonnement des obligations est une stratégie de placement passive où le processus de prise
+de décision est presque inexistant, mais qui exige une grande discipline en matière de sélection et de placement
+d’obligations.
+L’échelonnement consiste à élaborer un portefeuille de titres d’emprunt dont les échéances sont échelonnées de
+manière à ce que différents titres arrivent à échéances à intervalles réguliers. Le portefeuille est normalement
+structuré pour qu’il y ait le même montant dans chacune des échéances données.
+Pour conserver le même échelonnement à mesure que des titres arrivent à échéance, le montant échu est réinvesti
+dans le terme le plus long. Le montant est souvent réinvesti à un taux d’intérêt plus élevé si la courbe de rendement
+est ascendante. À la longue, le portefeuille comprend seulement des titres achetés à la date d’échéance la plus
+éloignée disponible au moment de l’achat. Les achats se font sans tenir compte du cycle des taux d’intérêt ni des
+anticipations, dans l’optique qu’à la longue, les rendements globaux s’égaliseront.
+Ce qu’on vise en bâtissant un portefeuille échelonné, c’est un rendement constant, quel que soit le cycle de taux
+d’intérêt. Ce rendement devra se comparer favorablement à celui des titres d’emprunt au terme le plus long. En
+général, on utilise cette méthode pour les portefeuilles axés sur le revenu. En effet, l’échelonnement donne une
+bonne indication des rentrées de fonds futures et le flux de trésorerie demeure relativement constant. Seule une
+petite partie du portefeuille est réinvestie chaque année.
+L’échelonnement est une stratégie « acheter et détenir » qui permet une plus grande participation dans des secteurs
+moins liquides tels que des obligations de provinces ou de sociétés. Cette méthode peut comporter des prises de
+décision limitées lors du réinvestissement périodique, par exemple pour les opérations intramarché ou intermarché.
+Il est toutefois important de maintenir un équilibre par secteur au sein de la structure d’échelonnement et d’être
+bien conscient des principes de diversification. Les portefeuilles échelonnés sont souvent structurés de manière
+à ce qu’une seule obligation arrive à échéance dans une année donnée; ils tendent donc à comporter davantage
+d’émissions de meilleure qualité pour diminuer le risque.
+STRATÉGIE À DES FINS PARTICULIÈRES
+La stratégie de placement à des fins particulières vise à constituer la totalité ou une partie d’un portefeuille
+d’obligations de façon à pouvoir répondre à des besoins de trésorerie particuliers, comme des dépenses futures
+prévues. Cette stratégie repose d’une part sur le montant et le moment des dépenses futures prévues et d’autre part
+sur les fonds actuellement disponibles pour couvrir ces dépenses.
+© CSI
+
+--- Page 31 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 31
+Il existe trois types de stratégies de placement à des fins particulières, soit la concordance des flux de trésorerie,
+l’immunisation et l’immunisation éventuelle. Comme l’immunisation et l’immunisation éventuelle sont le
+plus souvent utilisées par les investisseurs institutionnels, nous n’en parlerons pas davantage dans ce cours. La
+concordance des flux de trésorerie, par contre, est une stratégie très utile et très populaire auprès des investisseurs
+qui prévoient avoir besoin de liquidités.
+La méthode la plus simple de gérer des besoins futurs de trésorerie consiste à mettre de côté la somme requise
+aujourd’hui, et à l’investir dans des obligations à coupon zéro ou à coupons détachés. Le montant investi et
+l’échéance des titres doivent concorder avec la valeur nominale et la date d’échéance de l’élément de passif. Avec
+cette stratégie, l’investisseur n’a pas à tenir compte de la duration ni des exigences de rendement. En outre, aucun
+rééquilibrage n’est nécessaire puisque la totalité des flux de trésorerie correspond à la somme investie aujourd’hui.
+EXEMPLE
+Un investisseur veut acheter une résidence secondaire de 200 000 $ dans deux ans avec des fonds dont il dispose
+déjà. Il doit mettre cet argent de côté en vue de son futur achat. Il peut acheter un coupon détaché d’une valeur
+nominale de 200 000 $ qui arrivera à échéance juste avant la date à laquelle il prévoit acheter la propriété.
+PLACEMENT SUR LES MARCHÉS INTERNATIONAUX
+Les investisseurs peuvent diversifier leurs portefeuilles en investissant dans des titres d’emprunt hors du marché
+national. Ainsi, ils ont plus de choix de placements et de possibilités de comparaison. Ils peuvent aussi profiter de
+différents cycles économiques.
+Vu l’interdépendance économique grandissante entre les pays, le cycle économique mondial influe sur les cycles
+économiques nationaux comme jamais auparavant. La conjoncture économique de chaque pays demeure toutefois
+unique, chacun ayant des forces industrielles, des ressources naturelles ainsi qu’une vision de la politique monétaire
+et de la gestion des marchés financiers qui lui sont propres. Il subsiste donc des différences d’un pays à l’autre en ce
+qui a trait aux cycles économiques nationaux, et donc aux occasions de placement, différences que les gestionnaires
+peuvent exploiter pour améliorer le rendement total de leur portefeuille.
+Sur le marché obligataire, les titres se négocient généralement sur la base de la monnaie dans laquelle ils sont
+libellés. Il est en effet plus facile d’évaluer des titres libellés dans une monnaie donnée en les comparant à d’autres
+titres libellés dans la même monnaie. Par exemple, tous les titres d’emprunt libellés en dollars américains se
+négocient par rapport au marché des titres du Trésor américain. De même, tous les titres d’emprunt libellés en
+dollars canadiens se négocient par rapport au marché des titres du gouvernement du Canada.
+En outre, la valeur d’une monnaie se fonde à la fois sur la conjoncture économique du pays (notamment le niveau
+des taux d’intérêt et de l’inflation) et sur les prévisions de croissance. Pour évaluer un placement en monnaie
+étrangère, vous devez établir des prévisions sur l’évolution des taux de change.
+© CSI
+
+--- Page 32 ---
+22 • 32 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+COMPRENDRE LES TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET
+STRATÉGIES
+Au début du chapitre, nous vous avions présenté un scénario dans lequel Guy Miller voulait en savoir plus sur
+la manière dont les titres d’emprunt sont gérés. Maintenant que vous avez lu le chapitre, nous revenons sur ces
+questions et apportons quelques éclaircissements.
+• Quels sont les principaux moyens pour améliorer les rendements et réduire la volatilité des portefeuilles de titres
+d’emprunt?
+• Vous pouvez contribuer à atténuer l’impact des différents événements de marché et à améliorer les
+rendements en gérant activement les durations et les caractéristiques des obligations de vos clients.
+• La diversification internationale, comme pour les actions, peut offrir un certain nombre d’avantages, y
+compris des rendements et un flux de trésorerie améliorés.
+• Sachant que l’expérience de placement de l’investisseur dépend de la stratégie utilisée en matière de titres
+d’emprunt, et que chaque stratégie comporte des avantages, qu’est-ce qu’un client comme Guy devrait savoir
+afin de prendre des décisions éclairées pour son portefeuille?
+• Le choix de la stratégie de titres d’emprunt dépend de facteurs comme vos capacités en tant que conseiller,
+les coûts en jeu et le profil de risque de votre client.
+• Sur les marchés sophistiqués d’aujourd’hui, il y a de nombreuses façons de mettre en œuvre des stratégies
+passives. Deux de ces méthodes sont l’échelonnement et l’indexation.
+• Pour gérer un portefeuille activement, vous devez avoir la volonté et la capacité de déplacer des titres
+d’emprunt selon vos attentes à l’égard de facteurs comme :
+« les taux d’intérêt;
+« la politique monétaire;
+« le risque souverain;
+« les changements de cote de crédit.
+• Il peut être nécessaire d’utiliser une stratégie de placement à des fins particulières, comme la concordance
+des flux de trésorerie, pour atteindre un objectif particulier.
+© CSI
+
+--- Page 33 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 33
+RÉSUMÉ
+Dans ce chapitre, nous avons présenté les notions essentielles suivantes de la détermination du cours, de la volatilité
+et des stratégies liées aux titres d’emprunt :
+• Les obligations d’anciennes émissions du gouvernement du Canada et les obligations émises par une entité
+autre que le gouvernement du Canada se négocient à un cours comportant un écart de rendement par rapport
+au cours de l’émission de référence du gouvernement du Canada. Le cours des obligations du gouvernement
+du Canada est influencé par le cycle économique ainsi que par les politiques monétaire et budgétaire du pays.
+• Les émissions de titres du gouvernement du Canada servent à établir le taux de référence pour tous les
+titres d’emprunt libellés en dollars canadiens. Le risque de crédit est le plus important facteur permettant de
+déterminer l’écart de rendement pour une obligation donnée. La portion de l’écart correspondant à l’excédent
+de risque de crédit s’appelle écart de crédit. Le risque lié aux options enchâssées et le risque d’illiquidité ont
+aussi une incidence sur la taille de l’écart de rendement des titres par rapport aux obligations de référence.
+• L’une des propriétés fondamentales de toute obligation sans option enchâssée est la relation inverse qui
+existe entre le cours et le rendement. Ainsi, toutes choses étant égales par ailleurs, lorsque le rendement de
+l’obligation augmente, son cours diminue; à l’inverse, lorsque le rendement de l’obligation diminue, son cours
+augmente. La volatilité du cours des obligations dépend surtout du taux d’intérêt nominal et du temps à courir
+jusqu’à l’échéance. La duration et la convexité sont des mesures de la volatilité du cours des obligations. La
+duration de Macaulay d’une obligation est la durée moyenne pondérée des flux de trésorerie actualisés qu’elle
+procure, soit tous les paiements d’intérêt et le remboursement du capital. La duration modifiée d’une obligation
+est une mesure du pourcentage de changement approximatif de cours d’une obligation pour une variation de
+rendement de 100 points de base.
+• Il existe de façon générale trois grands types de stratégies de placement relatives aux titres d’emprunt : actives,
+passives et à des fins particulières. Dans le cadre d’une stratégie active, l’investisseur formule des anticipations
+et remanie ses avoirs en portefeuille de manière à tirer profit le plus possible de ces anticipations. Dans le cadre
+d’une stratégie passive, le portefeuille de l’investisseur est modelé sur un indice du marché ou conçu de manière
+à limiter le besoin de prendre des décisions fondées sur des anticipations. Dans le cadre d’une stratégie à des fins
+particulières, l’investisseur veut atteindre des buts et objectifs précis.
+FORUM DE DISCUSSION
+Si vous avez des questions sur ce chapitre, vous pourriez trouver des réponses dans le forum de
+discussion en ligne du chapitre 22.
+QUESTIONS DE RÉVISION
+Maintenant que vous avez terminé ce chapitre, vous devriez être en mesure de répondre aux questions de
+révision du chapitre 22.
+© CSI

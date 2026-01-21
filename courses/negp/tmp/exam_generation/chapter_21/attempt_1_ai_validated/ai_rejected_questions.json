@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0004",
+      "question": "Parmi les affirmations suivantes concernant l'ordre de priorité de remboursement en cas de faillite d'une société, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les dettes fiscales et salariales sont remboursées avant les créanciers",
+        "B": "Les obligations convertibles ont priorité sur les actions privilégiées",
+        "C": "Les actionnaires privilégiés sont remboursés avant les obligations non garanties",
+        "D": "Les créanciers garantis sont remboursés avant les actionnaires ordinaires"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. L'ordre de priorité en cas de faillite est strictement hiérarchisé : (1) créances prioritaires, (2) créanciers garantis, (3) obligations non garanties, (4) actions privilégiées, (5) actions ordinaires. L'affirmation que les actionnaires privilégiés sont remboursés avant les obligations non garanties inverse cet ordre et est donc incorrecte. Les porteurs d'obligations, même non garanties, conservent toujours la priorité sur tous les actionnaires.",
+      "concept_tested": "Ordre de priorité de remboursement de la structure du capital",
+      "difficulty_notes": "Confusion fréquente entre le terme 'privilégié' qui suggère une priorité et la réalité de la structure du capital où les dettes passent avant les actions.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est vraie et respecte l'ordre de priorité, mais la question demande l'affirmation INCORRECTE. Un candidat pressé pourrait sélectionner une affirmation vraie sans lire attentivement la consigne."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les obligations convertibles sont effectivement des titres d'emprunt qui ont priorité sur les actions privilégiées, rendant cette affirmation vraie. Un candidat pourrait confondre la nature hybride de ces instruments et croire que c'est incorrect."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette affirmation est correcte car les créances prioritaires (fiscales, salariales) sont effectivement au rang 1, avant les créanciers garantis. Un candidat pourrait penser que cette inversion de l'ordre habituel est incorrecte."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:57.011138",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:44:58.551504",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question aborde un sujet pertinent pour la finance réglementaire canadienne (l'ordre de priorité en cas de faillite) et utilise une terminologie appropriée. Cependant, elle présente plusieurs faiblesses qui limitent sa qualité globale:\n\n1. **Qualité des distracteurs (0.55)** - C'est le principal problème. Les options A, B et D sont toutes CORRECTES selon l'ordre de priorité standard en faillite. L'option A est correcte (dettes fiscales et salariales sont effectivement prioritaires). L'option B est correcte (les obligations convertibles, étant des dettes, ont priorité sur les actions privilégiées). L'option D est correcte (créanciers garantis avant actionnaires). Seule l'option C est incorrecte. Cela signifie que les candidats n'ont pas besoin d'éliminer logiquement les distracteurs - trois options sont \"trivialement correctes\", ce qui rend la question moins exigeante cognitivement.\n\n2. **Difficulté de calibration (0.65)** - La question pourrait être résolue par élimination simple plutôt que par compréhension profonde. Un candidat bien préparé reconnaît immédiatement que C inverse l'ordre hiérarchique, sans nécessairement comparer les autres options.\n\n3. **Compétences cognitives (0.70)** - Bien que la question teste la connaissance de l'ordre de priorité, elle ne force pas vraiment une analyse comparative sophistiquée. La logique d'élimination est faible car plusieurs options peuvent être considérées comme \"clairement correctes\".\n\n4. **Anti-patterns (0.60)** - Les options varient légèrement en longueur mais pas excessivement. Cependant, le format \"laquelle est INCORRECTE\" avec quatre affirmations correctes et une incorrecte est un pattern subtil qui pourrait donner un avantage aux candidats cherchant simplement \"l'énoncé qui semble faux\" plutôt que testant une véritable compréhension.\n\n5. **Scénario réaliste (0.75)** - Le contexte est approprié et professionnel, mais la question ne présente pas de nuance ou de complexité supplémentaire qui enrichirait l'apprentissage.\n\n6. **Explication (0.80)** - L'explication fournit la hiérarchie correcte et identifie clairement pourquoi C est incorrect. Elle pourrait être améliorée en expliquant brièvement pourquoi les autres options sont correctes pour renforcer l'apprentissage.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.65,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.75,
+          "anti_pattern_detection": 0.6,
+          "explanation_quality": 0.8,
+          "clarity": 0.85,
+          "overall": 0.71,
+          "_token_usage": {
+            "input_tokens": 2729,
+            "output_tokens": 1377
+          }
+        },
+        "timestamp": "2026-01-09T12:45:12.396819",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:45:14.083397",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

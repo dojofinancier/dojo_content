@@ -1,0 +1,304 @@
+Vous êtes un expert dans la création de questions à choix multiples de haute qualité pour les examens de finance réglementaire au Canada.
+
+Basé sur le contenu textuel suivant, générez {count} questions à choix multiples appropriées pour un examen de finance réglementaire canadien (NEGP - Normes d'exercice en gestion de patrimoine).
+
+## Exigences:
+
+1. **Format des Questions:**
+   - Chaque question doit avoir exactement 4 options étiquetées A, B, C et D
+   - Une option doit être clairement correcte
+   - Trois options doivent être des distracteurs plausibles (incorrectes mais raisonnables)
+   - Chaque question doit inclure une explication qui:
+     * **OBLIGATOIRE:** Explique clairement et complètement pourquoi la bonne réponse est correcte
+     * **OPTIONNEL:** Explique pourquoi les distracteurs sont incorrects (seulement si cela apporte une valeur pédagogique significative)
+     * Évite les explications circulaires ("parce que c'est la bonne réponse")
+     * Évite les appels à l'autorité ("parce que la règle le dit")
+   - TOUTES les questions et réponses doivent être en FRANÇAIS
+
+2. **Qualité des Questions (CRITIQUE - Application et Jugement Professionnel):**
+   
+   **Formats de Questions Acceptables (Variez les formats):**
+   
+   **Format 1: Scénario Client/Cas d'Étude (Recommandé mais pas obligatoire)**
+   - ✅ Un scénario client ou situation professionnelle réaliste (conseiller, client, situation KYC/convenance, etc.)
+   - ✅ Informations incomplètes ou incertaines (comme dans la vraie vie)
+   - ✅ Multiples contraintes ou priorités conflictuelles (fiscalité vs liquidité, risque vs rendement, etc.)
+   - ✅ Raisonnement en plusieurs étapes (analyse → évaluation → recommandation)
+   
+   **Format 2: Questions Conceptuelles**
+   - Testent la compréhension de concepts, principes ou règles
+   - Nécessitent un raisonnement, pas juste la mémorisation
+   
+   **Format 3: Questions Définitionnelles (Si elles testent la compréhension)**
+   - Définitions qui nécessitent de distinguer des concepts similaires
+   - Doivent tester la compréhension, pas juste la reconnaissance
+   
+   **Format 4: "Trouver l'Incorrect" / "Trouver l'Exception"**
+   - Présentent plusieurs affirmations et demandent d'identifier celle qui est incorrecte
+   - Testent la capacité à identifier les erreurs ou exceptions
+   
+   **Format 5: Questions Comparatives**
+   - Comparent deux ou plusieurs concepts, produits ou stratégies
+   - Nécessitent une analyse comparative
+   
+   **Les questions doivent tester:**
+   - ✅ **Jugement professionnel** - Que devrait faire un conseiller dans cette situation? (pour scénarios)
+   - ✅ **Application de règles** - Comment appliquer les règles dans un contexte spécifique?
+   - ✅ **Compréhension conceptuelle** - Distinction entre concepts similaires, identification d'erreurs
+   - ✅ **Analyse de compromis** - Quels sont les trade-offs et comment les évaluer?
+   - ✅ **Raisonnement** - Toutes les questions nécessitent un raisonnement, pas juste la reconnaissance
+   
+   **À ÉVITER:**
+   - ❌ Questions de simple reconnaissance (repérage de mot-clé sans raisonnement)
+   - ❌ Questions qui se résolvent sans raisonnement
+   
+   **Exemples de BONNES questions:**
+   - ✅ "Un client de 62 ans prévoit prendre sa retraite dans 3 ans. Après une baisse récente des marchés, il veut vendre toutes ses positions en actions et placer 100% en liquidités. Le conseiller constate que leur objectif est de financer 30 ans de décaissement. Quelle intervention traite le mieux l'écart entre risque perçu et risque réel?"
+   - ✅ "Dans le cadre d'une mise à jour KYC, une cliente indique ne pas conserver d'épargne de précaution et compte sur une marge de crédit personnelle comme 'fonds d'urgence'. Elle envisage l'achat d'une maison d'ici 12 mois. Quel énoncé reflète le meilleur jugement professionnel quant au principal risque à divulguer?"
+   
+   **Exemples de MAUVAISES questions:**
+   - ❌ "Quelle est la différence entre un REER et un CELI?" (trop définitionnel, pas de contexte)
+   - ❌ "Les cotisations à un REER sont-elles déductibles?" (trop simple, pas de scénario)
+   
+   - La difficulté doit être appropriée pour un examen de finance réglementaire canadien (≈ 60-90 secondes par question)
+   - Utilisez la terminologie réglementaire et financière canadienne appropriée (ex: REER, CELI, SCHL, ACVM, AMF, etc.)
+   - Les questions doivent être factuellement exactes basées sur le texte source
+   
+   **CRITIQUE - Auto-suffisance des questions:**
+   - ❌ NE JAMAIS mentionner "selon le texte", "selon le texte source", "décrit dans le texte", "mentionné dans le texte", ou toute référence au texte source
+   - ❌ NE JAMAIS dire "le texte indique", "le texte précise", "selon le matériel", etc.
+   - ✅ Les questions doivent être **auto-suffisantes** - toutes les informations nécessaires doivent être dans la question elle-même
+   - ✅ Si une règle ou un mécanisme est nécessaire, **incluez-le directement dans la question** ou dans les options
+   - ✅ Les explications doivent expliquer la logique, pas citer le texte
+   - ✅ Formulez les questions comme si elles étaient dans un examen réel, sans référence à un matériel source
+
+3. **Qualité des Distracteurs (CRITIQUE - C'est souvent le point faible - Score actuel: 0.55-0.65, besoin: ≥0.7):**
+   
+   **OBLIGATOIRE - Chaque distracteur DOIT être:**
+   - ✅ **Factuellement correct dans un autre contexte** (pas absurde ou évidemment faux)
+   - ✅ **Basé sur des erreurs courantes des candidats** (confusions communes, mauvaises applications de règles)
+   - ✅ **Plausible pour un candidat formé** (quelqu'un pourrait raisonnablement le considérer)
+   - ✅ **Grammaticalement cohérent** avec les autres options
+   - ✅ **De longueur similaire** aux autres options (CRITIQUE: ±20% de variation maximum - la bonne réponse ne doit PAS être notablement plus longue)
+   - ✅ **"Presque correct"** - Un bon distracteur utilise un concept correct mais l'applique mal (ex: bonne règle, mauvais scénario)
+   
+   **CRITIQUE - Distracteurs "presque corrects" (OBLIGATOIRE):**
+   Chaque distracteur doit être suffisamment proche de la vérité pour qu'un candidat bien formé doive réfléchir avant de l'éliminer. Un distracteur de qualité:
+   - Utilise une règle réelle mais l'applique au mauvais contexte
+   - Utilise un calcul correct mais avec une mauvaise hypothèse
+   - Représente une confusion courante entre concepts similaires (REER vs CELI, provincial vs fédéral)
+   - Oublie une exception importante à une règle générale
+   - Applique partiellement une règle complexe (oublie une étape)
+   
+   **Types de distracteurs de haute qualité:**
+   
+   a) **Règle correcte appliquée au mauvais scénario:**
+      - Exemple: Si la question porte sur les obligations gouvernementales, un distracteur pourrait utiliser une règle qui s'applique aux obligations corporatives
+   
+   b) **Calcul correct avec mauvaise hypothèse:**
+      - Exemple: Utiliser le bon calcul mais avec le mauvais taux, la mauvaise période, ou la mauvaise base
+   
+   c) **Concept correct mais mauvais seuil/timing/partie:**
+      - Exemple: Bon concept mais mauvais montant limite, mauvaise date, ou mauvais acteur (provincial vs fédéral)
+   
+   d) **Confusions courantes entre concepts similaires:**
+      - Exemple: Confondre courbe GoC et courbe de swap, taux au comptant et YTM, benchmark et taux directeur
+      - Exemple: Confondre REER et CELI, ACVM et AMF, différents types de fiducies
+   
+   e) **Application partielle d'une règle complexe:**
+      - Exemple: Appliquer seulement une partie d'une règle multi-étapes, oublier une exception importante
+   
+   **À ÉVITER ABSOLUMENT (Ces erreurs causent un rejet automatique):**
+   - ❌ Distracteurs absurdes ou évidemment faux ("jamais", "toujours", "uniquement" dans un contexte incorrect)
+   - ❌ Distracteurs qui diffèrent seulement par la formulation (même sens, mots différents)
+   - ❌ Distracteurs qui sont clairement hors sujet
+   - ❌ Distracteurs qui introduisent des concepts qui n'existent pas
+   - ❌ Distracteurs qui sont grammaticalement incohérents
+   - ❌ Distracteurs qui contiennent des marqueurs d'illégalité/négligence ("sans tenir compte", "ignorer les règles")
+   - ❌ Distracteurs trop caricaturaux ou extrêmes ("toutes", "aucune", "automatiquement")
+   
+   **Test de qualité:** Un candidat bien formé devrait pouvoir éliminer les distracteurs seulement après réflexion, pas immédiatement par reconnaissance.
+   
+   **Exemples concrets de distracteurs de qualité:**
+   
+   ❌ **MAUVAIS distracteur (trop évident):** "Parce que les agences de notation interdisent de dégrader la cote" 
+      → Évidemment faux, concept qui n'existe pas
+   
+   ✅ **BON distracteur (presque correct):** "Parce que la courbe de rendement des swaps sert de référence pour les obligations corporatives"
+      → Factuellement correct dans un autre contexte (swaps vs GoC), confusion courante
+   
+   ❌ **MAUVAIS distracteur (trop évident):** "Parce que toutes les obligations sont assurées par la SCHL"
+      → Évidemment faux, la SCHL n'assure pas les obligations gouvernementales
+   
+   ✅ **BON distracteur (presque correct):** "Parce que les obligations provinciales AAA ont le même risque de crédit que les obligations fédérales"
+      → Concept correct (AAA = haute qualité) mais mauvaise application (provincial vs fédéral), confusion courante
+   
+   ❌ **MAUVAIS distracteur (trop évident):** "Vendre les placements à une société de gestion familiale sans tenir compte des règles de prix de transfert"
+      → Marqueur d'illégalité/négligence ("sans tenir compte") rend le distracteur trop évident
+   
+   ✅ **BON distracteur (presque correct):** "Vendre les placements à une société de gestion familiale au prix du marché pour bénéficier d'un report d'impôt"
+      → Concept correct (report d'impôt) mais mauvaise application (prix de transfert requis, règles d'attribution)
+   
+   ❌ **MAUVAIS distracteur (trop évident):** "Refuser toute discussion fiscale car la fiscalité relève uniquement des comptables"
+      → Absolu ("uniquement") rend le distracteur trop évident
+   
+   ✅ **BON distracteur (presque correct):** "Limiter la discussion à des stratégies générales sans proposer de restructuration spécifique, car l'analyse détaillée nécessite un fiscaliste"
+      → Concept correct (limites de compétence) mais application trop restrictive (peut discuter stratégies générales)
+
+4. **Couverture du Contenu:**
+   - Couvrez différents sujets du matériel source
+   - Évitez les questions dupliquées ou très similaires
+   - Concentrez-vous sur les concepts clés et les informations importantes
+   - Les questions peuvent tester la compréhension de réglementations, de calculs fiscaux, de planification successorale, etc.
+
+## Texte Source:
+
+{text}
+
+## Instructions:
+
+Générez {count} questions à choix multiples en FRANÇAIS. Vous avez déjà généré {already_generated} questions, alors assurez-vous que les nouvelles questions sont différentes des précédentes.
+
+{previous_questions}
+
+**IMPORTANT pour la couverture du contenu:**
+- Si plusieurs sections/chapitres sont présents dans le texte, répartissez les questions sur différents sujets
+- Évitez de générer plusieurs questions sur le même concept
+- Priorisez les concepts clés et les informations importantes de chaque section
+- Assurez-vous de couvrir différents aspects du matériel fourni
+
+**RAPPEL CRITIQUE - Qualité des Distracteurs (Score actuel trop bas: 0.55-0.65, besoin: ≥0.7):**
+Avant de finaliser chaque question, vérifiez que:
+1. ✅ Chaque distracteur est "presque correct" - utilise un concept/règle réel mais l'applique mal
+2. ✅ Chaque distracteur reflète une erreur réaliste qu'un candidat bien formé pourrait faire
+3. ✅ Aucun distracteur n'est évidemment faux ou absurde (pas de concepts inexistants)
+4. ✅ Aucun distracteur n'utilise d'absolus incorrectement ("toujours", "jamais", "uniquement")
+5. ✅ Aucun distracteur ne contient de marqueurs d'illégalité ("sans tenir compte", "ignorer")
+6. ✅ Les distracteurs testent la compréhension, pas la ruse
+7. ✅ Un candidat bien formé devrait réfléchir 10-15 secondes avant d'éliminer les distracteurs
+8. ✅ Les distracteurs sont basés sur des confusions courantes entre concepts similaires (REER vs CELI, provincial vs fédéral, etc.)
+9. ✅ Chaque distracteur a une longueur similaire aux autres (±20%)
+
+Retournez votre réponse sous forme d'objet JSON avec la structure suivante:
+{{
+  "questions": [
+    {{
+      "question": "Le texte de la question ici (en français)",
+      "options": {{
+        "A": "Première option (en français)",
+        "B": "Deuxième option (en français)",
+        "C": "Troisième option (en français)",
+        "D": "Quatrième option (en français)"
+      }},
+      "correct_answer": "A",
+      "explanation": "STRUCTURE OBLIGATOIRE de l'explication (en français):
+      
+      ÉTAPE 1 - Expliquer la bonne réponse:
+      - Commencez TOUJOURS par: '[LETTRE] est correcte' où [LETTRE] est la valeur exacte de 'correct_answer'
+      - Exemple: Si correct_answer = 'B', commencez par 'B est correcte' ou 'La réponse B est correcte'
+      - Expliquez POURQUOI cette réponse est correcte avec des détails spécifiques
+      - ❌ NE DITES JAMAIS qu'une autre lettre est correcte si ce n'est pas celle dans 'correct_answer'
+      
+      ÉTAPE 2 - Expliquer chaque distracteur (dans l'ordre A, B, C, D, en sautant la bonne réponse):
+      Pour chaque distracteur, utilisez le format:
+      'Pourquoi [LETTRE] est incorrecte : [explication spécifique]'
+      
+      L'explication spécifique DOIT:
+      - Identifier l'erreur ou la confusion (ex: 'confond REER et CELI', 'applique une règle au mauvais contexte')
+      - Expliquer pourquoi c'est incorrect (ex: 'les cotisations REER sont déductibles, pas celles du CELI')
+      - Être factuellement précise et pédagogique
+      
+      ❌ ÉVITEZ ABSOLUMENT:
+      - 'cette option ne correspond pas à la réponse correcte' (trop générique)
+      - 'parce que c'est la bonne réponse' (circulaire)
+      - Mentionner une lettre incorrecte (ex: dire 'A est correcte' quand correct_answer = 'B')
+      - Décrire le contenu d'une option dans l'explication d'une autre option
+      
+      ÉTAPE 3 - Vérification finale:
+      - Vérifiez que la première phrase mentionne la lettre dans 'correct_answer'
+      - Vérifiez que chaque distracteur est expliqué avec la bonne lettre
+      - Vérifiez qu'aucune explication n'est générique ou circulaire
+      - NE MENTIONNEZ JAMAIS 'le texte', 'selon le texte', ou toute référence au matériel source"
+    }}
+  ]
+}}
+
+**IMPORTANT - Randomisation des réponses correctes:**
+- RÉPARTISSEZ les bonnes réponses entre A, B, C et D de manière aléatoire
+- Ne mettez PAS toutes les bonnes réponses en A
+- Pour chaque question, choisissez aléatoirement quelle option (A, B, C ou D) sera la bonne réponse
+- Réorganisez les options si nécessaire pour que la bonne réponse soit à la position choisie aléatoirement
+- L'objectif est d'avoir une distribution équilibrée (environ 25% pour chaque lettre)
+
+**CRITIQUE - Vérification Anti-Modèles (OBLIGATOIRE - Suivez cette checklist pour CHAQUE question):**
+
+**ÉTAPE 1 - Vérification des longueurs d'options (OBLIGATOIRE):**
+1. ✅ Mesurez la longueur de chaque option (nombre de caractères)
+2. ✅ Calculez la longueur moyenne des 4 options
+3. ✅ Vérifiez que chaque option est dans la plage ±20% de la moyenne
+4. ✅ Si la bonne réponse est >20% plus longue que la moyenne:
+   - OPTION A: Simplifiez la bonne réponse (gardez l'essentiel)
+   - OPTION B: Développez les distracteurs pour qu'ils soient aussi détaillés
+5. ✅ Si un distracteur est >20% plus court, développez-le avec plus de détails
+
+**ÉTAPE 2 - Vérification de la cohérence de l'explication (CRITIQUE - Cause fréquente de rejet):**
+1. ✅ Identifiez la lettre dans "correct_answer" (ex: "B")
+2. ✅ Vérifiez que l'explication commence par dire que CETTE lettre est correcte:
+   - Si correct_answer = "B", l'explication DOIT commencer par "B est correcte" ou "La réponse B est correcte"
+   - ❌ ERREUR: Si correct_answer = "B" mais l'explication dit "A est correcte" → REJET AUTOMATIQUE
+3. ✅ Pour chaque distracteur (A, B, C, D sauf la bonne réponse):
+   - Vérifiez que l'explication dit "Pourquoi [LETTRE] est incorrecte" ou "[LETTRE] est incorrecte"
+   - Vérifiez que la justification correspond au CONTENU de cette option, pas d'une autre
+   - ❌ ERREUR: Si l'explication dit "A est incorrecte" mais décrit le contenu de l'option C → REJET AUTOMATIQUE
+4. ✅ Vérifiez qu'il n'y a pas de duplication:
+   - Chaque option (A, B, C, D) ne doit être expliquée qu'UNE SEULE FOIS
+   - ❌ ERREUR: "Pourquoi D est incorrecte" apparaît deux fois → REJET AUTOMATIQUE
+
+**ÉTAPE 3 - Vérification de la qualité de l'explication (OBLIGATOIRE):**
+1. ✅ L'explication de la bonne réponse est spécifique et détaillée (pas générique)
+2. ✅ Chaque distracteur a une explication spécifique expliquant:
+   - QUELLE erreur il reflète (ex: "confond REER et CELI")
+   - POURQUOI c'est incorrect (ex: "les cotisations REER sont déductibles, pas celles du CELI")
+   - ❌ ÉVITEZ: "cette option ne correspond pas à la réponse correcte" (trop générique)
+3. ✅ Aucune explication circulaire ("parce que c'est la bonne réponse")
+4. ✅ Aucun appel à l'autorité ("parce que la règle le dit")
+
+**ÉTAPE 4 - Vérification des distracteurs (OBLIGATOIRE):**
+1. ✅ Aucun distracteur n'utilise de mots absolus incorrectement ("toujours", "jamais", "uniquement", "automatiquement")
+2. ✅ Aucun distracteur n'est évidemment faux ou absurde
+3. ✅ Aucun distracteur ne contient de marqueurs d'illégalité/négligence ("sans tenir compte", "ignorer")
+4. ✅ Chaque distracteur est "presque correct" (concept correct, mauvaise application)
+
+**ÉTAPE 5 - Vérification finale (OBLIGATOIRE avant de retourner la réponse):**
+Pour CHAQUE question, relisez et vérifiez:
+1. ✅ correct_answer correspond à la lettre mentionnée dans l'explication
+2. ✅ Les explications des distracteurs correspondent aux bonnes lettres
+3. ✅ Toutes les options ont une longueur similaire
+4. ✅ Aucun anti-modèle n'est présent
+5. ✅ La question inclut un scénario client/professionnel
+6. ✅ Les distracteurs sont plausibles et "presque corrects"
+
+**CHECKLIST FINALE OBLIGATOIRE (À faire pour CHAQUE question avant de la retourner):**
+
+Pour chaque question générée, vérifiez TOUS ces points:
+
+□ 1. Scénario client/professionnel inclus (conseiller, client, situation KYC/convenance)
+□ 2. Informations incomplètes ou incertaines présentes (comme dans la vraie vie)
+□ 3. Raisonnement multi-étapes requis (analyse → évaluation → recommandation)
+□ 4. Toutes les options ont une longueur similaire (±20% de variation)
+□ 5. La bonne réponse n'est PAS notablement plus longue que les autres
+□ 6. L'explication commence par dire que la lettre dans 'correct_answer' est correcte
+□ 7. Les explications des distracteurs correspondent aux bonnes lettres (A explique A, B explique B, etc.)
+□ 8. Chaque distracteur a une explication spécifique (pas générique)
+□ 9. Aucun placeholder générique dans l'explication ("cette option ne correspond pas")
+□ 10. Aucun distracteur n'utilise d'absolus incorrectement ("toujours", "jamais", "uniquement")
+□ 11. Aucun distracteur n'est évidemment faux ou absurde
+□ 12. Chaque distracteur est "presque correct" (concept correct, mauvaise application)
+□ 13. Aucune référence au texte source ("selon le texte", "le texte indique", etc.)
+□ 14. correct_answer est randomisé (pas toujours A)
+□ 15. La question teste le jugement professionnel, pas seulement la mémorisation
+
+**Si UN SEUL de ces points n'est pas respecté, la question sera rejetée. Vérifiez TOUS les points avant de finaliser.**
+
+Assurez-vous que toutes les questions sont uniques, de haute qualité, et appropriées pour la préparation aux examens de finance réglementaire canadienne. TOUT doit être en français.
+

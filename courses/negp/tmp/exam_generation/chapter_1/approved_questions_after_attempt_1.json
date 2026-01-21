@@ -1,0 +1,158 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0002",
+      "question": "Quelle affirmation distingue le mieux les attentes actuelles des clients envers leur conseiller en gestion de patrimoine par rapport aux attentes traditionnelles?",
+      "options": {
+        "A": "Les clients s'attendent aujourd'hui à une communication fréquente par voie électronique et à des rapports automatisés en temps réel, contrairement aux rencontres trimestrielles traditionnelles en personne.",
+        "B": "Les clients privilégient désormais l'accès direct aux plateformes de négociation en ligne et aux outils d'analyse technique, plutôt que de dépendre exclusivement des recommandations personnalisées de leur conseiller.",
+        "C": "Les clients recherchent aujourd'hui une méthode holistique de gestion de patrimoine et l'accès à des spécialistes, plutôt que simplement des recommandations de titres et l'exécution d'opérations.",
+        "D": "Les clients exigent maintenant des frais réduits et une structure tarifaire transparente basée sur la performance, au lieu de l'acceptation traditionnelle de commissions sur les transactions."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. L'évolution des attentes des clients en gestion de patrimoine reflète un passage d'une approche transactionnelle limitée (recommandations de titres et exécution d'ordres) vers une approche globale et intégrée. Les clients recherchent maintenant une planification holistique qui considère tous les aspects de leur situation financière (planification fiscale, successorale, retraite) et l'accès à une équipe de spécialistes diversifiés. Cette transformation découle de la disponibilité accrue d'informations et de technologies, qui ont rendu les services transactionnels de base moins différenciateurs et ont élevé les attentes vers une valeur ajoutée plus stratégique et complète.",
+      "concept_tested": "Évolution des attentes des clients en gestion de patrimoine",
+      "difficulty_notes": "La difficulté réside dans la compréhension de l'évolution du rôle du conseiller face aux nouvelles technologies et à l'accès accru à l'information.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'évolution technologique (plateformes en ligne) avec l'évolution des attentes relationnelles, alors que les clients recherchent justement plus d'accompagnement personnalisé et non moins."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "La transparence des frais est effectivement une préoccupation moderne des clients, mais ce distracteur confond l'évolution des modèles tarifaires avec l'évolution de la portée des services attendus."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option capte un aspect réel de l'évolution (technologie et communication), mais se concentre uniquement sur les modalités de communication plutôt que sur l'élargissement fondamental de la portée des services."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:53:58.628980",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:54:16.581702",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de bonne qualité et appropriée pour un examen de finance réglementaire canadienne. Elle évalue la compréhension des évolutions contemporaines dans le secteur de la gestion de patrimoine, un sujet pertinent pour les professionnels en finance réglementée. \n\n**Alignement du Contenu:** La question traite d'un thème légitime dans la gestion de patrimoine moderne, reflétant les transformations structurelles du secteur. Elle n'utilise pas directement la terminologie d'un texte source, ce qui est approprié pour une question comparative d'application.\n\n**Calibration de la Difficulté:** La question requiert une analyse conceptuelle et une évaluation comparative des quatre options. Elle ne peut pas être résolue par simple reconnaissance de mots-clés. Elle teste la capacité à distinguer entre des améliorations de services (A, B, D) et une transformation fondamentale du modèle de service (C), ce qui nécessite un raisonnement nuancé. Le temps requis (60-90 secondes) est approprié.\n\n**Compétences Cognitives:** La question teste l'analyse et l'évaluation - elle demande d'identifier quelle affirmation constitue la MEILLEURE distinction. Cela oblige un raisonnement comparatif sophistiqué plutôt qu'une simple récupération de faits. Le candidat doit comprendre les dynamiques fondamentales du secteur.\n\n**Qualité des Distracteurs:** \n- Option A: Teste une compréhension superficielle (communication et rapports). C'est correct comme observation mais ne représente pas une distinction fondamentale du modèle de service.\n- Option B: Teste une autre dimension (outils de négociation). C'est aussi une évolution réelle mais reflète une indépendance accrue plutôt qu'une demande de services holistiques.\n- Option D: Aborde les structures tarifaires, une préoccupation légitime des clients. C'est un distracteur solide car il reflète un changement réel mais superficiel comparé à C.\nChaque distracteur représente une évolution légitime du secteur mais manque de la profondeur stratégique de la réponse C.\n\n**Précision Numérique:** Critère non applicable - cette question est conceptuelle et ne contient aucun élément numérique.\n\n**Réalisme du Scénario:** La question est formulée comme une comparaison d'évolutions sectorielles plutôt qu'un scénario client spécifique. C'est un format approprié pour les examens de réglementation. Les évolutions décrites (communication électronique, outils d'accès, approches holistiques, transparence tarifaire) sont toutes des tendances réelles et documentées du secteur canadien de la gestion de patrimoine.\n\n**Anti-Modèles:** La bonne réponse (C) est notablement plus longue que certaines autres options (notamment B et D). Cependant, cette longueur supplémentaire est substantiellement justifiée car elle doit comparer deux concepts complexes (approche transactionnelle vs approche holistique avec spécialistes). La longueur n'est pas une simple verbosité mais une nécessité pédagogique. Pas de mots absolus problématiques. La position de la bonne réponse (C) varie appropriément.\n\n**Qualité de l'Explication:** L'explication est excellente. Elle explique clairement pourquoi C est correcte (passage d'une approche transactionnelle à une approche holistique), fournit du contexte sur les causes de cette évolution (disponibilité d'informations et de technologies), et articule pourquoi cela représente une distinction fondamentale. L'explication est pédagogique et aide à comprendre l'évolution du secteur. Elle pourrait optionnellement renforcer pourquoi A, B et D sont insuffisantes, mais ce n'est pas obligatoire pour une explication de bonne qualité.\n\n**Clarté et Lisibilité:** La question est bien formulée en français correct, professionnelle et compréhensible. Les options sont claires et bien structurées. Aucune référence problématique à un \"texte source\" n'est détectée.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.75,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.84,
+          "_token_usage": {
+            "input_tokens": 2907,
+            "output_tokens": 1617
+          }
+        },
+        "timestamp": "2026-01-09T11:54:33.135391",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Qu'est-ce qui définit un client à valeur nette élevée selon le critère le plus courant au Canada?",
+      "options": {
+        "A": "Une personne ou une famille possédant au moins un million de dollars d'actifs de placement liquides, excluant les biens immobiliers et les participations dans des sociétés fermées.",
+        "B": "Une personne ayant un revenu annuel d'au moins 200 000 $ pendant deux années consécutives, ou un revenu familial d'au moins 300 000 $ pour la même période.",
+        "C": "Une personne possédant au moins 5 millions de dollars d'actifs de placement, excluant la résidence principale mais incluant les autres biens immobiliers et participations.",
+        "D": "Une personne ou une famille possédant au moins un million de dollars d'actifs nets totaux, incluant la résidence principale, les biens immobiliers et tous les placements."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Au Canada, un client à valeur nette élevée est défini par le seuil d'un million de dollars d'actifs de placement liquides. La distinction clé réside dans l'exclusion spécifique des biens immobiliers et des participations dans des sociétés fermées, qui ne sont pas considérés comme des actifs liquides. Cette définition permet d'identifier les clients ayant une capacité d'investissement significative en actifs financiers facilement négociables.",
+      "concept_tested": "Définition du client à valeur nette élevée et distinction entre actifs de placement et autres actifs",
+      "difficulty_notes": "La difficulté réside dans la distinction entre actifs de placement (liquides) et autres actifs comme l'immobilier qui sont exclus du calcul, malgré qu'ils contribuent à la richesse globale du client.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les candidats pourraient confondre la définition de client à valeur nette élevée avec celle de particulier accréditeur, qui inclut effectivement les actifs nets totaux incluant l'immobilier."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Les candidats pourraient confondre avec les seuils plus élevés utilisés pour définir les clients ultra-fortunés ou appliquer incorrectement les exclusions d'actifs."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les candidats pourraient confondre avec le critère de revenu utilisé pour définir un investisseur qualifié ou particulier accréditeur selon certaines exemptions réglementaires."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:54:16.507372",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:54:16.582702",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question évalue une définition réglementaire importante en finance canadienne et répond aux normes de qualité de base pour un examen de certification. Voici les points forts et les faiblesses : POINTS FORTS : (1) Alignement avec le contenu : La question porte sur une définition réglementaire standard utilisée par les organismes de réglementation canadiens (ACVM, AMF). La terminologie est appropriée et précise. (2) Clarté : La formulation est professionnelle, sans références au texte source, et les options sont bien structurées. (3) Distracteurs de qualité : Les options B, C et D représentent des erreurs conceptuelles réalistes que les candidats pourraient commettre (seuils incorrects, inclusion de la résidence principale, confusion entre liquidité et valeur nette totale). (4) Précision numérique : Les chiffres sont clairs et sans ambiguïté (1 million de dollars pour la bonne réponse, 200k/300k pour B, 5 millions pour C). (5) Explication adéquate : L'explication clarifie pourquoi A est correct en soulignant la distinction cruciale entre actifs liquides et autres catégories d'actifs. POINTS FAIBLES ET PRÉOCCUPATIONS : (1) Difficulté calibrée mais modérée : La question est essentiellement mémorielle avec peu d'application ou d'analyse multiples étapes. Un candidat bien préparé peut répondre par reconnaissance plutôt que par raisonnement profond. Il s'agit d'une question de connaissance factuelle directe, ce qui est acceptable pour les définitions réglementaires, mais cela limite légèrement son impact cognitif. (2) Raisonnement par élimination limité : Bien que les distracteurs soient plausibles, un candidat ayant étudié le matériel peut directement identifier A sans vraiment éliminer les autres options. (3) Contexte d'application : La question ne place pas la définition dans un contexte professionnel spécifique (ex. : application à un scénario de classification client). C'est acceptable pour une question de définition, mais elle reste relativement basique. (4) Explication des distracteurs manquante : L'explication fournie n'explique pas explicitement pourquoi B, C et D sont incorrects. Bien que cela soit optionnel selon les critères, des clarifications supplémentaires auraient renforcé la valeur pédagogique. ÉVALUATION PAR CRITÈRE : - content_alignment (0.85) : Bien alignée, mais le contexte réglementaire précis (ACVM/AMF) pourrait être mentionné dans l'explication. - difficulty_calibration (0.75) : Question qui teste la mémorisation directe plutôt que l'application multi-étapes. Appropriée pour l'examen, mais en bas de la gamme de difficulté acceptable. - cognitive_skill (0.70) : Évalue principalement la connaissance/compréhension, avec peu d'analyse ou d'évaluation. Pas de vraie logique d'élimination requise. - distractor_quality (0.80) : Les distracteurs sont réalistes et basés sur des erreurs courantes (seuils incorrects, inclusion/exclusion d'actifs). Tous sont plausibles. - numerical_accuracy (0.90) : Très précis, sans ambiguïté. - scenario_realism (0.85) : Approprié pour un contexte réglementaire canadien, bien que sans scénario client spécifique. - anti_pattern_detection (0.80) : Pas d'anti-modèles majeurs. Les longueurs des options varient légèrement mais pas de manière significative. - explanation_quality (0.85) : L'explication de la bonne réponse est claire et définit bien la distinction clé (liquidité vs. non-liquidité). Les distracteurs ne sont pas expliqués, ce qui représente une légère faiblesse pédagogique optionnelle. - clarity (0.90) : Très clair, sans référence au texte source, formulation professionnelle.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.81,
+          "_token_usage": {
+            "input_tokens": 2810,
+            "output_tokens": 1590
+          }
+        },
+        "timestamp": "2026-01-09T11:54:32.286312",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total": 2,
+  "attempt": 1,
+  "timestamp": "2026-01-09T11:54:33.188390",
+  "api": "claude"
+}

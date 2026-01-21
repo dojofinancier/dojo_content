@@ -1,0 +1,62 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de portefeuille explique à un client que son fonds d'actions canadiennes a généré un rendement de 12% l'an dernier, alors que l'indice S&P/TSX a affiché un rendement de 10%. Le gestionnaire mentionne que le coefficient de détermination (R²) du fonds par rapport à l'indice est de 0,85. Quelle interprétation de ce R² est correcte?",
+      "options": {
+        "A": "Le fonds est corrélé à 85% avec l'indice S&P/TSX, ce qui indique que 85% des titres en portefeuille sont les mêmes que ceux de l'indice et que 15% représentent des positions distinctes.",
+        "B": "La performance du fonds dépend à 85% des mouvements de l'indice, ce qui signifie que seulement 15% du rendement de 12% (soit 1,8%) provient réellement des décisions du gestionnaire.",
+        "C": "Le fonds a surperformé l'indice de 2% avec un niveau de confiance de 85%, ce qui signifie que le gestionnaire a ajouté de la valeur par ses décisions d'investissement dans 85% des cas.",
+        "D": "85% de la variation du rendement du fonds peut être expliquée par les mouvements de l'indice S&P/TSX, tandis que 15% est attribuable à d'autres facteurs comme la sélection de titres par le gestionnaire."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le coefficient de détermination (R²) mesure la proportion de la variance (variation) du rendement du portefeuille qui est expliquée par la variable indépendante, soit l'indice de référence. Un R² de 0,85 signifie que 85% des fluctuations du fonds s'expliquent par les mouvements du marché (bêta systématique), tandis que les 15% restants proviennent de facteurs spécifiques comme la sélection de titres, le timing ou d'autres risques idiosyncratiques. Le R² ne mesure pas la corrélation directe (qui serait √0,85 ≈ 0,92) ni ne s'applique au niveau de rendement absolu, mais bien à la variance des rendements.",
+      "concept_tested": "Coefficient de détermination (R²) et son interprétation dans l'analyse de portefeuille",
+      "difficulty_notes": "Requiert la compréhension conceptuelle du R² comme mesure de la part du risque systématique versus non systématique, et non simplement sa définition technique.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond le R² avec une mesure de surperformance ou un niveau de confiance statistique, ce qui semble logique puisque le fonds a effectivement battu l'indice et que 0,85 ressemble à un pourcentage de réussite."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond R² avec le coefficient de corrélation ou la composition du portefeuille, une erreur fréquente car R² dérive effectivement de la corrélation (r²) et un R² élevé suggère une similarité."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat applique incorrectement le R² au niveau de rendement absolu plutôt qu'à la variation, ce qui semble plausible car il tente de quantifier la contribution du gestionnaire en termes de rendement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:40:01.649844",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:40:01.723032",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 1,
+  "timestamp": "2026-01-09T12:40:01.723032",
+  "normalization_stats": {
+    "length_balanced": 1,
+    "distribution_balanced": false
+  }
+}

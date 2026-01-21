@@ -1,0 +1,121 @@
+ableau 18.2 se fonde sur les équations 18.1 et 18.2 servant
+à calculer le rendement espéré et l’écart type de portefeuilles qui présentent différentes pondérations en actions et
+en obligations.
+© CSI
+
+--- Page 16 ---
+18 • 16 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+Tableau 18.2 | Rendement espéré et écart type du portefeuille
+Pondération en Pondération en Rendement espéré du
+actions obligations portefeuille (%) Écart type du portefeuille (%)
+0,0 1,0 5,0 8,00
+0,1 0,9 5,5 7,87
+0,2 0,8 6,0 7,88
+0,3 0,7 6,5 8,03
+0,4 0,6 7,0 8,31
+0,5 0,5 7,5 8,72
+0,6 0,4 8,0 9,23
+0,7 0,3 8,5 9,82
+0,8 0,2 9,0 10,49
+0,9 0,1 9,5 11,22
+1,0 0,0 10,0 12,00
+La figure 18.1 fait état du rendement espéré et de l’écart type des différents portefeuilles, l’écart type étant en
+abscisse (sur l’axe des x), et le rendement espéré, en ordonnée (sur l’axe des y).
+Figure 18.1 | Ensemble des portefeuilles accessibles pour un portefeuille au coefficient de corrélation
+de +0,5
+10,0 100 % actions
+9,5
+9,0
+8,5
+8,0
+7,5
+7,0
+6,5
+6,0
+5,5
+100 % obligations
+5,0
+8,0 8,5 9,0 9,5 10,0 10,5 11,0 11,5 12,0
+© CSI
+érépse
+tnemedneR
+Écart type
+La courbe de la figure 18.1 représente ce qu’on appelle l’ensemble des portefeuilles accessibles. Cette courbe
+représente le compromis risque-rendement entre les actions et les obligations, compte tenu de leurs rendements
+
+--- Page 17 ---
+CHAPITRE 18 GESTION DE PLACEMENTS 18 • 17
+espérés, de leurs écarts types et de leurs coefficients de corrélation. La forme que prend la ligne est fonction de la
+corrélation entre les deux catégories.
+Notre analyse supposait jusqu’ici un coefficient de corrélation de +0,5. La figure 18.2 illustre l’ensemble des
+portefeuilles accessibles à l’aide des rendements espérés et des écarts types du tableau 18.1, mais avec des
+coefficients de corrélation de −1, 0, +0,5 et +1.
+Figure 18.2 | Ensemble des portefeuilles accessibles pour un portefeuille avec un coefficient de corrélation
+de −1, 0, +0,5 et +1
+10,0
+9,5
+9,0
+8,5
+8,0
+7,5
+7,0
+6,5
+6,0
+5,5 Légende :
+Corrélation = -1
+5,0
+Corrélation = 0
+Corrélation = +0,5
+1 2 3 4 5 6 7 8 9 10 11 12
+Corrélation = +1
+© CSI
+érépse
+tnemedneR
+Écart type
+La figure 18.2 illustre trois caractéristiques de l’ensemble des portefeuilles accessibles :
+• L’ensemble des portefeuilles accessibles pour deux catégories de titres risqués présentant un coefficient de
+corrélation de +1 prend la forme d’une ligne droite positive en pente.
+• Lorsque le coefficient de corrélation entre les deux catégories de risques baisse de +1 à +0,5, puis à 0, l’ensemble
+des portefeuilles accessibles prend une forme de plus en plus convexe (c.-à-d., une forme qui s’étire de plus en
+plus vers la gauche).
+• Lorsque le coefficient de corrélation entre les deux catégories de titres risqués est de −1, l’ensemble des
+portefeuilles accessibles prend la forme de deux droites qui se rejoignent en un point correspondant à un
+portefeuille dont l’écart type est de 0. Si les deux catégories de titres ont un coefficient de corrélation de −1, il
+sera toujours possible de bâtir un portefeuille à partir de ces catégories avec un écart type de 0.
+Jusqu’ici, notre analyse a porté sur des portefeuilles uniquement composés de deux catégories d’actifs, soit les
+actions et les obligations. En réalité, il existe des milliers de possibilités de placements. Il est donc théoriquement
+impossible de créer un ensemble de portefeuilles accessibles qui tient compte de tous les placements et de toutes
+les combinaisons possibles de placements (y compris les positions à découvert). Un tel ensemble ressemblerait alors
+à la zone ombragée de la figure 18.3.
+
+--- Page 18 ---
+18 • 18 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+Figure 18.3 | L’ensemble des portefeuilles accessibles
+PVM
+A
+© CSI
+érépse
+tnemedneR
+Écart type
+La courbe délimitant l’ensemble des portefeuilles accessibles, illustrée à la figure 18.3, s’appelle frontière de
+variance minimale. Elle correspond à l’ensemble des portefeuilles comportant le risque le moins élevé pour un
+rendement espéré donné. Si l’investisseur n’a le choix qu’entre deux actifs, comme dans la figure 18.2, l’ensemble
+des portefeuilles accessibles et la frontière de variance minimale sont les mêmes. Entre deux portefeuilles ayant
+un même degré de risque, on préférera toujours celui qui affiche le rendement espéré le plus élevé. Ainsi, la partie
+supérieure de la frontière de variance minimale, marquée en noir dans la figure 18.3, s’appelle frontière efficiente.
+Le point situé à l’extrême gauche de la frontière efficiente correspond au portefeuille à variance minimale (PVM),
+soit le portefeuille le moins risqué qu’on peut bâtir à partir de titres risqués uniquement.
+FRONTIÈRE EFFICIENTE
+Lorsqu’on bâtit un portefeuille, l’une des décisions les plus importantes de l’investisseur concerne la manière dont
+les différentes catégories d’actifs y sont représentées. La théorie de Markowitz offre les outils nécessaires pour
+prendre cette décision. En choisissant des catégories, comme les espèces, les obligations et les actions, l’investisseur
+peut se constituer un portefeuille efficient, qui lui offre le meilleur rendement espéré possible, compte tenu de son
+profil de risque.
+On peut tirer une conclusion intéressante de la frontière efficiente. Pour beaucoup d’investisseurs prudents, le
+portefeuille le plus sûr et le moins risqué est celui qui serait entièrement composé d’obligations. On le représente
+ici par le portefeuille A. Comme l’indique la figure 18.3, le portefeuille à variance minimale (PVM), qui peut par
+exemple contenir 20 % d’actions et 80 % d’obligations, lui est toutefois supérieur. Il présente un rendement espéré
+plus élevé et un risque plus faible. C’est pourquoi le portefeuille A ne se trouve pas sur la frontière efficiente même
+s’il représente une combinaison des avoirs possible.
+Le rendement espéré plus élevé qu’affiche le PVM par rapport au portefeuille A est attribuable au fait qu’il contient
+une part d’actions. Il est clair que les actions sont en

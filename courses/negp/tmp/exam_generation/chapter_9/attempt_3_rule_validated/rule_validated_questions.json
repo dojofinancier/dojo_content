@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Quel est l'avantage principal qui distingue le compte d'\u00e9pargne libre d'imp\u00f4t (CELI) des autres r\u00e9gimes enregistr\u00e9s comme le REER en ce qui concerne le traitement fiscal des revenus de placement?",
+      "options": {
+        "A": "Les revenus de placement du CELI sont imposables annuellement, mais les retraits ne le sont pas, contrairement au REER o\u00f9 tout est imposable au retrait.",
+        "B": "Les revenus de placement et les retraits du CELI ne sont jamais imposables, contrairement au REER o\u00f9 les retraits sont ajout\u00e9s au revenu imposable.",
+        "C": "Les revenus de placement du CELI b\u00e9n\u00e9ficient d'un cr\u00e9dit d'imp\u00f4t pour dividendes, contrairement au REER o\u00f9 les revenus sont pleinement imposables.",
+        "D": "Les cotisations au CELI sont d\u00e9ductibles d'imp\u00f4t et les retraits sont imposables, mais \u00e0 un taux r\u00e9duit comparativement au REER o\u00f9 le taux est plein."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le CELI offre un avantage fiscal unique : les revenus de placement (int\u00e9r\u00eats, dividendes, gains en capital) croissent \u00e0 l'abri de l'imp\u00f4t et les retraits sont enti\u00e8rement libres d'imp\u00f4t, peu importe le montant ou le moment. En revanche, bien que les cotisations au REER soient d\u00e9ductibles du revenu imposable, tous les retraits sont impos\u00e9s comme revenu ordinaire au taux marginal du particulier. Cette diff\u00e9rence fondamentale fait du CELI un v\u00e9hicule particuli\u00e8rement avantageux pour l'\u00e9pargne flexible.",
+      "concept_tested": "Caract\u00e9ristiques fiscales du CELI vs autres r\u00e9gimes enregistr\u00e9s",
+      "difficulty_notes": "Requiert une compr\u00e9hension comparative des traitements fiscaux diff\u00e9rents entre deux v\u00e9hicules d'\u00e9pargne couramment utilis\u00e9s, avec distinction entre le moment de l'imposition (entr\u00e9e vs sortie).",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le CELI avec un compte non enregistr\u00e9 o\u00f9 les revenus sont imposables annuellement, tout en retenant correctement que les retraits du CELI sont libres d'imp\u00f4t."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les caract\u00e9ristiques fiscales du CELI et du REER, confondant lequel offre la d\u00e9duction \u00e0 la cotisation et l'imposition au retrait."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer incorrectement le traitement fiscal des dividendes des comptes non enregistr\u00e9s au CELI, pensant que le cr\u00e9dit d'imp\u00f4t s'applique \u00e0 l'int\u00e9rieur du r\u00e9gime."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:22:02.605496",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:22:02.652345",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 1,
+  "timestamp": "2026-01-09T12:22:02.652345"
+}

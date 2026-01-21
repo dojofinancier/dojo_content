@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine apprend que son client, marié depuis 15 ans, envisage une séparation. Le client demande des conseils sur le partage de ses actifs de placement et la pension alimentaire. Quelle approche le conseiller devrait-il adopter?",
+      "options": {
+        "A": "Le conseiller doit fournir une estimation de la valeur des actifs et proposer des scénarios de partage équitable, puis référer à un avocat uniquement si les conjoints ne s'entendent pas sur la répartition.",
+        "B": "Le conseiller peut aider à dresser un portrait financier complet, mais doit référer le client à un avocat spécialisé en droit de la famille pour les questions de partage des biens et de pension alimentaire.",
+        "C": "Le conseiller peut conseiller sur tous les aspects financiers du dossier incluant le partage et la pension, à condition d'utiliser des outils reconnus et de documenter ses recommandations au dossier.",
+        "D": "Le conseiller peut donner des conseils sur le partage des actifs de placement puisqu'il connaît le portefeuille du client, mais doit s'abstenir de conseiller sur la pension alimentaire qui relève du droit de la famille."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le conseiller en gestion de patrimoine peut certainement aider à établir un portrait financier complet et évaluer les implications financières de différents scénarios. Toutefois, le partage des biens matrimoniaux et la pension alimentaire relèvent du droit de la famille, un domaine juridique complexe régi par des lois spécifiques (régime matrimonial, patrimoine familial, lois provinciales). Le conseiller doit reconnaître les limites de sa compétence et référer le client à un avocat spécialisé pour ces questions juridiques, tout en demeurant disponible pour collaborer sur les aspects strictement financiers.",
+      "concept_tested": "Limites du rôle du conseiller en gestion de patrimoine face aux questions de droit familial",
+      "difficulty_notes": "Le candidat doit comprendre les limites professionnelles du conseiller et distinguer entre l'évaluation financière (rôle du conseiller) et l'interprétation juridique (rôle de l'avocat).",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le conseiller peut se prononcer sur le partage des actifs puisqu'il connaît bien le portefeuille, sans réaliser que le partage matrimonial implique des règles juridiques complexes dépassant son expertise."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que le conseiller peut proposer des scénarios de partage tant qu'il y a accord entre les parties, sans comprendre que le cadre juridique doit être établi dès le départ par un avocat."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les aspects financiers généraux que le conseiller maîtrise avec les aspects juridiques du partage matrimonial, croyant que la documentation suffit à justifier cette intervention."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:14:25.139422",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:14:47.523156",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Concernant les compétences juridictionnelles en matière de droit de la famille au Canada, laquelle des affirmations suivantes est CORRECTE?",
+      "options": {
+        "A": "Le divorce et la pension alimentaire pour conjoint relèvent de la compétence fédérale, tandis que le partage des biens matrimoniaux relève de la compétence provinciale.",
+        "B": "Le divorce, la pension alimentaire pour conjoint et le partage des biens matrimoniaux relèvent tous de la compétence provinciale pour les conjoints de fait.",
+        "C": "Le divorce et le partage des biens matrimoniaux relèvent de la compétence fédérale, tandis que la pension alimentaire pour conjoint relève de la compétence provinciale.",
+        "D": "Le divorce relève de la compétence fédérale, tandis que la pension alimentaire pour conjoint et le partage des biens matrimoniaux relèvent tous deux de la compétence provinciale."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. En vertu de la Constitution canadienne, le gouvernement fédéral détient la compétence exclusive en matière de mariage et divorce (article 91(26)), ce qui inclut le divorce lui-même et ses conséquences alimentaires comme la pension pour conjoint. En revanche, les provinces ont compétence sur la propriété et les droits civils (article 92(13)), ce qui englobe le partage des biens matrimoniaux. Cette division des compétences explique pourquoi la Loi sur le divorce est fédérale, tandis que chaque province possède sa propre législation sur le partage des biens.",
+      "concept_tested": "Répartition des compétences fédérales et provinciales en droit de la famille canadien",
+      "difficulty_notes": "Le candidat doit distinguer clairement les domaines de compétence fédérale (divorce, pensions alimentaires) des domaines provinciaux (partage des biens), ce qui est souvent source de confusion.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la juridiction sur le partage des biens avec celle du divorce, croyant que toutes les conséquences patrimoniales du mariage relèvent du même niveau de compétence que le divorce lui-même."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait identifier correctement que le divorce est fédéral et le partage des biens provincial, mais conclure à tort que la pension alimentaire suit la même règle que le partage des biens puisque les deux concernent des aspects financiers."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre les règles applicables aux conjoints de fait (qui relèvent effectivement du droit provincial) avec celles des conjoints mariés, sans distinguer que le divorce n'existe que pour les mariages formels régis par le droit fédéral."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:14:25.328350",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:14:47.524156",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un conseiller constate qu'un de ses clients âgés de 78 ans n'a jamais discuté de sa situation financière avec ses enfants. Dans le contexte du transfert de patrimoine intergénérationnel, pourquoi cette situation représente-t-elle un défi pour le conseiller?",
+      "options": {
+        "A": "L'âge avancé du client limite la période de placement disponible pour optimiser les stratégies fiscales, obligeant le conseiller à réviser l'allocation d'actifs vers des placements plus conservateurs sans connaître les préférences familiales.",
+        "B": "L'absence de communication familiale crée un vide dans la compréhension des futures obligations financières et des inquiétudes émotionnelles du client, compliquant la planification successorale et menaçant la continuité de la relation client.",
+        "C": "Le client pourrait ne pas avoir complété les formulaires de désignation de bénéficiaires pour tous ses comptes, créant un risque de non-conformité réglementaire et obligeant le conseiller à effectuer une revue complète de la documentation.",
+        "D": "Sans testament ni mandat en cas d'inaptitude, le conseiller ne peut pas garantir que les volontés du client seront respectées, ce qui pourrait entraîner des délais de règlement et des frais supplémentaires pour la succession."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'absence de communication familiale empêche le conseiller de comprendre pleinement les besoins, obligations futures et préoccupations émotionnelles du client concernant son héritage. Plus important encore, si les héritiers ne connaissent pas le conseiller et n'ont jamais participé aux discussions financières, ils sont susceptibles de transférer les actifs ailleurs au décès du client, menaçant ainsi la rétention du patrimoine. Cette situation compromet à la fois la qualité de la planification successorale et la continuité de la relation d'affaires.",
+      "concept_tested": "Importance des discussions familiales dans la planification du patrimoine et la rétention de clientèle",
+      "difficulty_notes": "Le candidat doit relier l'absence de communication familiale à des enjeux concrets de planification financière et de continuité de la relation d'affaires.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le défi relationnel et successoral avec un problème purement administratif de conformité documentaire, qui est aussi important mais ne capture pas l'enjeu principal de rétention."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que le défi principal concerne l'horizon de placement et l'allocation d'actifs plutôt que la continuité relationnelle et la compréhension des dynamiques familiales."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait se concentrer uniquement sur les aspects juridiques de la planification successorale sans reconnaître l'enjeu relationnel et commercial lié à l'absence de communication familiale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:14:26.745249",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:14:47.524156",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Une conseillère en gestion de patrimoine accompagne depuis plusieurs années un couple dans la soixantaine. Le mari décède subitement et la veuve, qui n'avait jamais participé activement aux rencontres de planification financière, informe la conseillère qu'elle souhaite transférer tous ses actifs vers un autre conseiller recommandé par sa sœur. Quelle stratégie aurait pu réduire ce risque de perte de clientèle?",
+      "options": {
+        "A": "Effectuer des révisions annuelles approfondies de la planification financière et communiquer régulièrement les changements de marché au client principal.",
+        "B": "Établir des relations solides avec les deux conjoints tout au long de la relation d'affaires et inclure les deux époux dans les discussions financières régulières.",
+        "C": "Proposer des produits d'assurance vie adéquats pour protéger la famille et faciliter le transfert de patrimoine lors du décès d'un conjoint.",
+        "D": "Documenter systématiquement toutes les recommandations et décisions dans un dossier client détaillé pour assurer la continuité du service en cas de transition."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La meilleure stratégie de rétention consiste à établir une relation solide avec les deux conjoints dès le début et tout au long de la relation d'affaires. Lorsqu'un conseiller n'implique qu'un seul conjoint, le survivant se retrouve sans lien de confiance établi après le décès et sera plus enclin à choisir un autre conseiller. L'inclusion active des deux époux dans les rencontres crée un lien de confiance mutuel qui favorise la continuité de la relation même après le décès de l'un d'eux.",
+      "concept_tested": "Rétention d'actifs et gestion de la relation avec les deux conjoints",
+      "difficulty_notes": "La question exige de comprendre que la prévention du risque de perte de clientèle passe par une approche proactive de la relation avec tous les membres du couple, pas seulement celui qui gère habituellement les finances.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat peut confondre la gestion documentaire avec la gestion relationnelle, pensant que la qualité des dossiers suffit à retenir un client après un décès"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat peut penser que la planification successorale technique résout le problème relationnel, alors que l'enjeu est la relation personnelle avec le conjoint survivant"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut croire qu'une communication fréquente avec le client principal suffit, sans réaliser que l'exclusion du conjoint crée le risque de perte"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:14:47.454765",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:14:47.525156",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T12:14:47.525156",
+  "normalization_stats": {
+    "length_balanced": 4,
+    "distribution_balanced": false
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de portefeuille explique à son client que les obligations du gouvernement du Canada servent de référence pour évaluer le cours des autres titres d'emprunt sur le marché canadien. Quelle caractéristique des obligations du gouvernement du Canada explique pourquoi aucun autre émetteur ne peut emprunter à un taux plus bas?",
+      "options": {
+        "A": "Le pouvoir du gouvernement du Canada de lever des impôts et d'imprimer des billets fait que ses obligations ne comportent aucun risque de crédit.",
+        "B": "Le volume élevé d'émissions d'obligations du gouvernement du Canada crée une liquidité supérieure qui réduit la prime de liquidité exigée.",
+        "C": "La réglementation canadienne oblige tous les émetteurs à payer une prime au-dessus du taux des obligations du gouvernement du Canada.",
+        "D": "La cote de crédit AAA du gouvernement du Canada garantit qu'aucune autre entité ne peut obtenir une meilleure évaluation de crédit."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les obligations du gouvernement du Canada sont considérées comme sans risque de crédit parce que le gouvernement possède le pouvoir souverain de lever des impôts et de contrôler l'émission de monnaie. Cette capacité unique garantit théoriquement sa capacité de rembourser ses dettes, établissant ainsi le taux d'emprunt le plus bas possible sur le marché canadien. Tous les autres émetteurs, qu'ils soient corporatifs ou provinciaux, comportent un risque de défaut supérieur et doivent donc offrir un écart de rendement positif pour compenser ce risque additionnel.",
+      "concept_tested": "Écart de rendement et rôle des titres de référence du gouvernement du Canada",
+      "difficulty_notes": "Requiert de comprendre le lien entre la capacité fiscale et monétaire du gouvernement et l'absence de risque de crédit.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la liquidité avec le risque de crédit. Bien que les obligations du gouvernement soient très liquides, c'est l'absence de risque de défaut qui établit le taux plancher, pas la liquidité."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire à tort qu'il existe une règle formelle imposant cette structure de taux, alors que c'est le marché qui établit naturellement cette hiérarchie basée sur le risque."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait se concentrer sur la cote de crédit comme explication, ce qui est lié mais incomplet. C'est le pouvoir souverain sous-jacent, pas simplement la cote, qui explique l'absence de risque."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:46:50.868390",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les affirmations suivantes concernant les facteurs qui influencent la courbe de rendement des titres du gouvernement du Canada, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les théories relatives à la structure par terme des taux d'intérêt expliquent précisément les événements qui déclenchent les changements dans la forme de la courbe de rendement.",
+        "B": "Les anticipations des investisseurs concernant l'inflation future influencent principalement les taux à court terme plutôt que les taux à long terme de la courbe.",
+        "C": "La prime de liquidité demandée par les investisseurs diminue à mesure que l'échéance des titres augmente, ce qui explique la pente ascendante habituelle de la courbe.",
+        "D": "Les modifications de la politique monétaire de la Banque du Canada affectent uniquement la partie courte de la courbe sans influencer les taux à long terme."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les théories de la structure par terme (théorie des anticipations, théorie de la prime de liquidité, théorie de la segmentation des marchés) expliquent pourquoi la courbe prend différentes formes, mais elles ne permettent pas de prédire ou d'expliquer précisément quels événements spécifiques déclencheront des changements dans la forme de la courbe. Ces théories sont descriptives et analytiques plutôt que prédictives quant aux déclencheurs précis des modifications.",
+      "concept_tested": "Dynamique et limites théoriques de la courbe de rendement",
+      "difficulty_notes": "Question de type 'trouver l'incorrect' qui teste la nuance entre ce que les théories expliquent et ce qu'elles n'expliquent pas.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait inverser l'impact de l'inflation, sachant que les anticipations d'inflation affectent effectivement la courbe, mais en réalité elles influencent davantage les taux à long terme."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le concept de prime de liquidité qui augmente réellement avec l'échéance, car les titres à long terme sont généralement moins liquides et comportent plus de risque."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que la politique monétaire n'a qu'un impact direct et immédiat sur les taux courts, ignorant que les anticipations de politique future influencent également les taux longs."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:46:49.887680",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Une conseillère analyse l'impact potentiel sur le portefeuille obligataire de son client suite à la publication de données économiques montrant une inflation plus élevée que prévu. Quel effet cette publication aura-t-elle généralement sur le marché des titres d'emprunt?",
+      "options": {
+        "A": "Un effet négatif sur les cours des titres d'emprunt, car une inflation plus élevée risque d'influer sur l'offre et la demande de titres et, par conséquent, sur les taux d'intérêt.",
+        "B": "Un effet positif sur les cours des titres d'emprunt, car l'inflation érode la valeur réelle des obligations existantes, ce qui augmente la demande pour de nouveaux titres offrant des rendements plus élevés.",
+        "C": "Un effet neutre sur les cours des titres d'emprunt, car les variations d'inflation sont déjà intégrées dans les prévisions du marché et n'affectent que les nouvelles émissions obligataires.",
+        "D": "Un effet négatif temporaire sur les cours des titres d'emprunt, suivi d'une reprise rapide car les investisseurs réallouent leurs actifs vers les obligations pour protéger leur capital contre l'inflation."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Une inflation plus élevée que prévu entraîne généralement une hausse des taux d'intérêt par les banques centrales pour contrôler cette inflation. Comme les cours des obligations existantes évoluent de façon inverse aux taux d'intérêt, une hausse des taux fait baisser les cours obligataires. De plus, l'inflation réduit la valeur réelle des flux de trésorerie futurs des obligations, ce qui diminue leur attractivité et exerce une pression à la baisse sur les prix.",
+      "concept_tested": "Impact des facteurs économiques sur le marché obligataire",
+      "difficulty_notes": "Scénario pratique testant la compréhension de la relation inverse entre taux d'intérêt et cours des obligations.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'effet de l'inflation sur la valeur réelle des obligations avec l'effet sur les cours de marché, pensant que l'érosion du pouvoir d'achat stimule la demande."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que les marchés anticipent parfaitement l'inflation et que seules les surprises majeures ont un impact, négligeant l'effet immédiat d'une inflation supérieure aux attentes."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre les obligations avec d'autres actifs considérés comme des refuges contre l'inflation, comme l'immobilier ou les matières premières, et penser que les obligations protègent contre l'inflation."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:46:51.884624",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Quelle est la fourchette cible d'inflation que la Banque du Canada vise à maintenir pour mettre en œuvre sa politique monétaire?",
+      "options": {
+        "A": "Entre 1 % et 3 %, mesurée selon la hausse annuelle de l'indice des prix à la consommation (IPC)",
+        "B": "Entre 0 % et 2 %, mesurée selon la variation annuelle de l'indice des prix à la consommation (IPC)",
+        "C": "Entre 2 % et 4 %, mesurée selon l'écart entre l'IPC et l'indice des prix de base excluant l'énergie",
+        "D": "Entre 1 % et 3 %, mesurée selon la croissance annuelle du produit intérieur brut (PIB) réel"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La Banque du Canada maintient une fourchette cible d'inflation entre 1 % et 3 %, avec un point médian de 2 %, mesurée par la variation annuelle de l'IPC. Cet objectif, établi conjointement avec le gouvernement fédéral, vise à maintenir la stabilité des prix et contribue à la croissance économique durable. Cette fourchette permet une certaine flexibilité tout en ancrant les anticipations d'inflation des ménages et des entreprises.",
+      "concept_tested": "Objectifs de la politique monétaire de la Banque du Canada",
+      "difficulty_notes": "Nécessite de connaître les valeurs précises de la fourchette cible et l'indicateur utilisé (IPC), concepts souvent confondus avec d'autres mesures économiques.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre avec les fourchettes cibles d'autres banques centrales comme la Banque centrale européenne ou la Réserve fédérale américaine qui visent des cibles différentes"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait penser que la fourchette est plus élevée et basée sur un indice des prix excluant certains éléments volatils plutôt que sur l'IPC global"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'objectif d'inflation avec les objectifs de croissance économique, bien que les chiffres de la fourchette soient corrects"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:47:11.703330",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Un conseiller explique à son client les deux principaux outils de politique monétaire utilisés par la Banque du Canada. Lorsque la Banque du Canada vend des bons du Trésor sur le marché libre, quel est l'effet recherché sur l'économie?",
+      "options": {
+        "A": "Retirer des fonds de l'économie et réduire la masse monétaire",
+        "B": "Injecter des fonds dans l'économie et augmenter la masse monétaire",
+        "C": "Augmenter le taux directeur pour contrôler l'inflation",
+        "D": "Stimuler les investissements et la croissance économique"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Lorsque la Banque du Canada vend des bons du Trésor sur le marché libre, les acheteurs paient ces titres avec leurs fonds, ce qui retire de l'argent de la circulation. Cette opération réduit donc la masse monétaire disponible dans l'économie. C'est une mesure restrictive utilisée notamment pour contrôler l'inflation. À l'inverse, lorsque la Banque du Canada achète des titres, elle injecte des fonds dans l'économie et augmente la masse monétaire.",
+      "concept_tested": "Opérations sur le marché libre comme outil de politique monétaire",
+      "difficulty_notes": "Requiert de comprendre la relation inverse entre vente/achat de titres et l'effet sur la masse monétaire, une distinction souvent mal comprise par les candidats.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la vente et l'achat de titres. Cette réponse décrit correctement l'effet de l'ACHAT de bons du Trésor par la Banque du Canada, inversant ainsi la direction du flux monétaire."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond les deux principaux outils de politique monétaire. Bien que la vente de titres et l'augmentation du taux directeur aient un effet restrictif similaire, ce sont des mécanismes différents."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat inverse l'effet de la vente de titres. Cette réponse décrit l'objectif d'une politique monétaire EXPANSIONNISTE, alors que la vente de titres constitue une mesure RESTRICTIVE qui vise l'effet opposé."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:47:12.081044",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 5,
+  "timestamp": "2026-01-09T12:47:12.082017",
+  "stats": {
+    "stage1": {
+      "success": 5,
+      "failed": 0,
+      "input_tokens": 9651,
+      "output_tokens": 1355,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 5,
+      "failed": 0,
+      "input_tokens": 4980,
+      "output_tokens": 2705
+    },
+    "content_analysis": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 4070,
+      "output_tokens": 885
+    },
+    "total_questions_in": 5,
+    "total_questions_out": 5
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Dans le contexte du secteur canadien de la gestion de patrimoine, quelle caract\u00e9ristique distingue le mieux une firme enti\u00e8rement int\u00e9gr\u00e9e d'une firme semi-int\u00e9gr\u00e9e?",
+      "options": {
+        "A": "Une firme enti\u00e8rement int\u00e9gr\u00e9e offre l'ensemble complet des services de gestion de patrimoine sous un m\u00eame toit (planification financi\u00e8re, gestion de portefeuille, services fiduciaires, planification successorale), tandis qu'une firme semi-int\u00e9gr\u00e9e n'offre qu'une partie de ces services et doit r\u00e9f\u00e9rer les clients \u00e0 des partenaires externes pour les autres.",
+        "B": "Une firme enti\u00e8rement int\u00e9gr\u00e9e emploie directement tous ses conseillers et gestionnaires de portefeuille comme salari\u00e9s, tandis qu'une firme semi-int\u00e9gr\u00e9e fonctionne avec un mod\u00e8le mixte combinant des employ\u00e9s salari\u00e9s pour certains services et des repr\u00e9sentants \u00e0 commission ind\u00e9pendants pour d'autres services de conseil.",
+        "C": "Une firme enti\u00e8rement int\u00e9gr\u00e9e dispose de sa propre plateforme de produits propri\u00e9taires (fonds communs, fonds distincts, produits structur\u00e9s), alors qu'une firme semi-int\u00e9gr\u00e9e offre exclusivement des produits de tiers et ne d\u00e9veloppe aucun produit maison, limitant ainsi sa gamme de solutions disponibles pour les clients.",
+        "D": "Une firme enti\u00e8rement int\u00e9gr\u00e9e d\u00e9tient toutes ses licences r\u00e9glementaires (courtier en placement, courtier en \u00e9pargne collective, assurance) sous une seule entit\u00e9 juridique, tandis qu'une firme semi-int\u00e9gr\u00e9e op\u00e8re avec des entit\u00e9s juridiques distinctes pour chaque licence mais partage la m\u00eame infrastructure technologique et administrative."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La distinction fondamentale entre une firme enti\u00e8rement int\u00e9gr\u00e9e et une firme semi-int\u00e9gr\u00e9e r\u00e9side dans l'\u00e9tendue des services de gestion de patrimoine offerts directement en interne. Une firme enti\u00e8rement int\u00e9gr\u00e9e offre tous les services cl\u00e9s (planification financi\u00e8re, gestion de portefeuille, services fiduciaires, planification successorale) sans recours \u00e0 des partenaires externes, permettant une approche holistique compl\u00e8te. Une firme semi-int\u00e9gr\u00e9e n'offre qu'une partie de ces services en interne et doit r\u00e9f\u00e9rer les clients \u00e0 des partenaires externes pour compl\u00e9ter l'offre, ce qui fragmente l'exp\u00e9rience client.",
+      "concept_tested": "Distinction entre les mod\u00e8les d'affaires de gestion de patrimoine (firme enti\u00e8rement int\u00e9gr\u00e9e vs semi-int\u00e9gr\u00e9e)",
+      "difficulty_notes": "Requiert la compr\u00e9hension des diff\u00e9rences structurelles entre les mod\u00e8les d'affaires et leurs implications pour le service client.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'int\u00e9gration des services avec la structure juridique et r\u00e9glementaire de la firme, deux concepts distincts mais reli\u00e9s dans l'organisation des firmes de gestion de patrimoine."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer l'int\u00e9gration \u00e0 la structure d'emploi des conseillers, confondant le mod\u00e8le de r\u00e9mun\u00e9ration avec l'\u00e9tendue des services offerts par la firme."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que l'int\u00e9gration se d\u00e9finit par la propri\u00e9t\u00e9 des produits offerts plut\u00f4t que par l'\u00e9tendue compl\u00e8te des services de gestion de patrimoine disponibles en interne."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:55:01.625421",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:55:01.674594",
+        "issues_found": 0,
+        "warnings": 3,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller en gestion de patrimoine cherche \u00e0 d\u00e9velopper une approche holistique pour ses clients. Selon les comp\u00e9tences requises dans le secteur actuel, laquelle des responsabilit\u00e9s suivantes repr\u00e9sente le mieux l'\u00e9volution du r\u00f4le de conseiller au-del\u00e0 de la simple recommandation de titres?",
+      "options": {
+        "A": "Effectuer personnellement l'analyse fiscale, la planification successorale et les \u00e9valuations d'assurance pour offrir un service complet sans interm\u00e9diaires externes.",
+        "B": "Coordonner l'acc\u00e8s \u00e0 une \u00e9quipe de sp\u00e9cialistes (fiscalistes, planificateurs successoraux, sp\u00e9cialistes en assurance) pour r\u00e9pondre aux besoins financiers multidimensionnels du client.",
+        "C": "\u00c9largir l'offre de produits en recommandant une diversification accrue incluant des titres internationaux, des produits d\u00e9riv\u00e9s et des fonds alternatifs.",
+        "D": "Automatiser la gestion de portefeuille via des algorithmes de robo-conseil pour r\u00e9duire les co\u00fbts op\u00e9rationnels et offrir un suivi en temps r\u00e9el des placements du client."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'\u00e9volution du r\u00f4le de conseiller en gestion de patrimoine se caract\u00e9rise par une transition d'une approche transactionnelle vers une m\u00e9thode holistique. Le conseiller moderne agit comme coordonnateur d'une \u00e9quipe multidisciplinaire, donnant acc\u00e8s \u00e0 des sp\u00e9cialistes (fiscalistes, planificateurs successoraux, sp\u00e9cialistes en assurance) pour r\u00e9pondre aux besoins financiers complexes et interd\u00e9pendants du client. Cette coordination de services int\u00e9gr\u00e9s r\u00e9pond aux attentes actuelles qui d\u00e9passent largement la simple recommandation et ex\u00e9cution d'op\u00e9rations sur titres.",
+      "concept_tested": "Processus de gestion de patrimoine et mise sur pied d'une \u00e9quipe de sp\u00e9cialistes",
+      "difficulty_notes": "Teste la compr\u00e9hension de l'\u00e9volution du r\u00f4le du conseiller vers une approche int\u00e9gr\u00e9e plut\u00f4t que transactionnelle.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait confondre l'\u00e9volution technologique du secteur avec l'approche holistique centr\u00e9e sur l'humain, alors que le robo-conseil ne remplace pas la coordination multidisciplinaire."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait penser qu'\u00e9largir la gamme de produits constitue une approche holistique, alors que cela reste limit\u00e9 aux recommandations de titres sans int\u00e9grer d'autres dimensions financi\u00e8res."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait croire que l'approche holistique signifie tout faire soi-m\u00eame, mais l'\u00e9volution du r\u00f4le consiste plut\u00f4t \u00e0 coordonner des sp\u00e9cialistes qualifi\u00e9s dans chaque domaine."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:54:59.649646",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:55:01.675594",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 2,
+  "timestamp": "2026-01-09T11:55:01.675594"
+}

@@ -1,0 +1,312 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine rencontre un couple non marié qui cohabite depuis 5 ans. Ils souhaitent comprendre les différences entre leur situation actuelle et celle d'un couple marié en cas de rupture. Quelle affirmation distingue le mieux les droits des conjoints non mariés par rapport aux conjoints mariés en Ontario?",
+      "options": {
+        "A": "Le partage des biens relève de la compétence fédérale pour tous les couples, tandis que la garde des enfants et la pension alimentaire relèvent de la compétence provinciale, ce qui crée une distinction importante entre conjoints mariés et non mariés.",
+        "B": "Les questions portant sur le partage des biens matrimoniaux relèvent de la compétence provinciale et ne s'appliquent pas automatiquement aux conjoints non mariés, tandis que la garde des enfants et la pension alimentaire pour enfants relèvent de la compétence provinciale pour les deux types de couples.",
+        "C": "Les conjoints non mariés peuvent réclamer une part égale des biens acquis durant la cohabitation selon la common law ontarienne, mais contrairement aux conjoints mariés, ils doivent d'abord démontrer une intention claire de partage des biens.",
+        "D": "Les conjoints non mariés ont les mêmes droits au partage des biens que les conjoints mariés après trois ans de cohabitation en Ontario, mais doivent prouver une contribution financière directe aux biens pour déclencher leur partage automatique lors de la rupture."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. En Ontario, la Loi sur le droit de la famille prévoit le partage automatique des biens matrimoniaux uniquement pour les couples mariés, relevant de la compétence provinciale. Les conjoints non mariés n'ont pas accès automatiquement à ce régime de partage, même après plusieurs années de cohabitation. Toutefois, la garde des enfants, l'accès et la pension alimentaire pour enfants relèvent de la compétence provinciale pour tous les couples, mariés ou non, dès qu'il y a des enfants communs. Cette distinction fondamentale protège différemment les intérêts patrimoniaux selon le statut matrimonial.",
+      "concept_tested": "Distinction entre les droits des conjoints mariés et non mariés en droit de la famille",
+      "difficulty_notes": "La distinction entre compétences fédérales et provinciales et leur application différente selon le statut matrimonial crée une complexité qui nécessite une compréhension nuancée du droit de la famille.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la définition de conjoint de fait pour la pension alimentaire (3 ans de cohabitation) avec les droits au partage des biens, croyant qu'un seuil temporel accorde automatiquement ces droits"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que certains aspects du droit de la famille relèvent du fédéral en raison de la Loi sur le divorce qui régit certaines questions matrimoniales, confondant les champs de compétence"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que les doctrines de fiducie par interprétation ou d'enrichissement injustifié créent un droit automatique similaire au régime matrimonial, ne comprenant pas que ces recours exigent une preuve substantielle sans application automatique"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:12:56.860274",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:13:15.062387",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente plusieurs problèmes importants qui justifient son rejet:\n\n1. **Alignement du contenu (0.6):** Bien que la question porte sur un sujet pertinent pour la finance réglementaire canadienne (droits patrimoniaux des conjoints), le niveau de détail sur les compétences fédérales/provinciales et les nuances de la Loi sur le droit de la famille en Ontario dépasse généralement le champ d'un examen de finance réglementaire standard. La question semble davantage orientée vers le droit de la famille que vers la gestion de patrimoine.\n\n2. **Calibration de la difficulté (0.65):** La question nécessite une connaissance très spécifique des dispositions ontariennes plutôt qu'une application ou un raisonnement progressif. Elle est trop factuelle (rappel pur) pour une question d'examen de niveau professionnel en finance réglementaire. Le temps de réflexion requis est faible.\n\n3. **Qualité des distracteurs (0.55):** \n   - L'option A mélange correctement les compétences mais arrive à une conclusion incorrecte (elle affirme une distinction qui n'existe pas vraiment au niveau décrit).\n   - L'option C introduit le concept de \"common law ontarienne\" qui pourrait créer une confusion - elle n'est pas fausse à 100% mais elle n'est pas la meilleure réponse car elle ajoute une exigence de \"démonstration d'intention\" qui n'est pas le point de distinction clé.\n   - L'option D affirme un délai de trois ans avec partage automatique, ce qui est clairement faux mais le distracteur ne reflète pas une erreur courante réaliste.\n   - Les distracteurs manquent de cohérence interne logique.\n\n4. **Anti-modèles (0.5):**\n   - La bonne réponse (B) est notablement plus longue que les autres, couvrant deux domaines de compétence au lieu d'un. Cela crée un anti-modèle de \"réponse plus longue = correcte\".\n   - L'option B contient deux éléments positifs distincts (ce qui n'est pas automatiquement incorrect, mais crée une asymétrie par rapport aux autres options qui portent chacune sur un aspect).\n\n5. **Qualité de l'explication (0.65):**\n   - L'explication explique pourquoi B est correcte (distinction du partage matrimonial vs accès/garde/pension alimentaire).\n   - Cependant, elle n'explique PAS pourquoi les autres options sont incorrectes, ce qui serait précieux pour l'apprentissage.\n   - L'explication manque de précision sur les mécanismes légaux exacts (p. ex., comment les conjoints non mariés pourraient réclamer une part via une action en enrichissement sans cause, qui n'est pas mentionnée).\n   - L'explication ne clarifie pas suffisamment les principes sous-jacents.\n\n6. **Clarté (0.7):**\n   - La question est clairement formulée et utilise un français correct.\n   - Le scénario (couple non marié cohabitant) est réaliste.\n   - Les options sont lisibles mais longues et denses, ce qui pourrait causer une confusion lors d'une relecture rapide.\n\n7. **Contexte professionnel (0.75):**\n   - Le scénario d'un couple non marié rencontrant un conseiller en gestion de patrimoine est réaliste et professionnel.\n   - Cependant, les questions juridiques spécifiques sur les compétences fédérales/provinciales dépassent généralement le rôle d'un conseiller en gestion de patrimoine typique.\n\n**Problèmes critiques:**\n- Le contenu dépasse le champ usuel de la finance réglementaire canadienne (trop orienté droit de la famille).\n- La distinction entre options est trop subtile et requiert une mémorisation plutôt qu'une application.\n- L'asymétrie de longueur entre la bonne réponse et les distracteurs crée un anti-modèle.\n- L'explication ne couvre pas les distracteurs incorrects.",
+        "scores": {
+          "content_alignment": 0.6,
+          "difficulty_calibration": 0.65,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.75,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.65,
+          "clarity": 0.7,
+          "overall": 0.64,
+          "_token_usage": {
+            "input_tokens": 3009,
+            "output_tokens": 1729
+          }
+        },
+        "timestamp": "2026-01-09T12:13:32.103780",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Linda, cliente de longue date, informe son conseiller qu'elle se sépare de son mari Tony après 10 ans de mariage. Elle a signé un contrat de mariage avant leur union et a sacrifié sa carrière pour élever leurs enfants. Parmi les éléments suivants concernant la planification financière en cas de séparation, lequel est INCORRECT?",
+      "options": {
+        "A": "Le conseiller peut évaluer la situation financière globale de Linda mais doit référer à un avocat pour l'interprétation du contrat de mariage.",
+        "B": "Le conseiller en gestion de patrimoine peut se substituer à un avocat spécialisé en droit de la famille pour interpréter le contrat de mariage et conseiller Linda sur ses droits.",
+        "C": "Le conseiller devrait recommander à Linda de renoncer à ses droits découlant du contrat de mariage puisqu'elle a sacrifié sa carrière pendant 10 ans.",
+        "D": "Le conseiller doit analyser les implications fiscales de la séparation sans tenir compte du contrat de mariage signé avant l'union du couple."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le conseiller en gestion de patrimoine ne peut jamais se substituer à un avocat spécialisé en droit de la famille pour interpréter un contrat de mariage. Lors d'une séparation, le conseiller doit évaluer les implications financières et fiscales, mais l'interprétation juridique du contrat de mariage relève exclusivement de l'expertise d'un avocat en droit familial. Le conseiller doit référer Linda à un professionnel juridique compétent pour cette analyse.",
+      "concept_tested": "Rôle du conseiller et limites de ses compétences en matière de droit de la famille",
+      "difficulty_notes": "Le piège réside dans la confusion entre le rôle d'évaluation du conseiller et le rôle de conseil juridique réservé aux avocats spécialisés.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le sacrifice de carrière annule automatiquement les dispositions du contrat de mariage, sans comprendre que seul un avocat peut analyser la validité et les implications juridiques du contrat."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait séparer l'analyse fiscale de l'analyse juridique, sans réaliser que le contrat de mariage influence directement le partage des biens et donc les implications fiscales, et qu'un avocat doit d'abord l'interpréter."
+        },
+        {
+          "error_type": "regle_correcte_bon_contexte",
+          "plausibility": "Cette option est en fait correcte et respecte les limites de compétence du conseiller. Un candidat inattentif pourrait la rejeter en pensant que la question cherche une action plus directive du conseiller."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:12:54.231879",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:13:15.062387",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs problèmes importants qui la rendent inappropriée pour un examen de finance réglementaire canadienne:\n\n1. **Alignement avec le contenu (0.5):** La question mélange le droit familial, le droit matrimonial et la planification financière. Bien que la planification financière soit pertinente, l'interprétation de contrats de mariage et les droits découlant des lois sur le droit de la famille ne sont pas typiquement au cœur des programmes d'examens de finance réglementaire comme le CPF ou CSC. Les conseillers doivent connaître les limites de leurs responsabilités, mais cette question s'enfonce trop profondément dans un domaine juridique spécialisé.\n\n2. **Calibration de la difficulté (0.6):** La question est relativement basique. L'option B est manifestement incorrecte (un conseiller ne peut pas remplacer un avocat), ce qui rend le défi cognitif faible. Les candidats ayant une compréhension élémentaire des limites professionnelles peuvent facilement identifier B comme la mauvaise réponse sans raisonnement sophistiqué.\n\n3. **Qualité des distracteurs (0.55):** \n   - Option A: Correcte et raisonnable\n   - Option B: Manifestement absurde (un conseiller qui se substitue à un avocat)\n   - Option C: Problématique - recommander à quelqu'un de renoncer à ses droits est non seulement incorrect, c'est potentiellement contraire à l'éthique, ce qui la rend trop absurde pour être un bon distracteur\n   - Option D: Techniquement incorrect mais présente une nuance - cependant, l'affirmation est aussi absurde (ignorer complètement un contrat de mariage)\n\n   Les distracteurs C et D sont trop évidemment faux et ne reflètent pas des erreurs courantes réalistes que commettraient les candidats.\n\n4. **Compétences cognitives (0.65):** La question teste principalement la reconnaissance d'une limite professionnelle basique plutôt que l'application ou l'analyse. Elle ne force pas un raisonnement multidimensionnel ou une logique d'élimination sophistiquée.\n\n5. **Réalisme du scénario (0.7):** Bien que la situation soit réaliste (une séparation), les options proposées ne reflètent pas les dilemmes réalistes auxquels un conseiller serait confronté en pratique. Les options sont trop extrêmes.\n\n6. **Détection des anti-modèles (0.5):** \n   - L'option B est notablement plus longue que les autres, ce qui peut attirer l'attention\n   - Les options A et B traitent du même sujet (référer à un avocat vs se substituer à un avocat) mais leur longueur diffère significativement\n   - L'explication fournie est plus longue que ce qui est nécessaire\n\n7. **Qualité de l'explication (0.65):** L'explication confirme pourquoi B est incorrecte mais ne fournit pas vraiment d'analyse pédagogique des distracteurs. Elle énonce simplement que c'est interdit sans explorer les erreurs conceptuelles sous-jacentes que les candidats pourraient faire.\n\n8. **Problème critique supplémentaire:** La question demande lequel est INCORRECT, ce qui crée une confusion potentielle. Les options C et D sont clairement très incorrectes (contraires à l'éthique ou à la logique), ce qui rend la question ambiguë quant à savoir laquelle est \"la plus incorrecte\" ou simplement \"incorrect\".",
+        "scores": {
+          "content_alignment": 0.5,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.65,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.65,
+          "clarity": 0.75,
+          "overall": 0.63,
+          "_token_usage": {
+            "input_tokens": 2863,
+            "output_tokens": 1765
+          }
+        },
+        "timestamp": "2026-01-09T12:13:54.589570",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Qu'est-ce qu'une entente de cohabitation dans le contexte du droit de la famille canadien?",
+      "options": {
+        "A": "Une déclaration unilatérale déposée au tribunal pour établir la reconnaissance légale d'une union de fait et accorder les mêmes droits successoraux qu'aux époux légalement mariés.",
+        "B": "Un contrat familial obligatoire pour tous les couples vivant ensemble depuis plus de deux ans, établissant automatiquement des droits patrimoniaux équivalents à ceux du mariage.",
+        "C": "Un accord formel entre conjoints mariés pour définir le partage des biens matrimoniaux et les obligations alimentaires en cas de séparation ou de divorce.",
+        "D": "Un contrat familial utilisé par les couples non mariés pour établir leurs droits et obligations, principalement pour protéger les familles des conflits et frictions potentielles en cas de rupture."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. L'entente de cohabitation est un contrat familial volontaire utilisé spécifiquement par les couples non mariés (conjoints de fait) pour définir leurs droits et obligations respectifs. Son objectif principal est de prévenir les conflits et frictions en cas de rupture en établissant clairement les arrangements financiers et patrimoniaux. Contrairement aux couples mariés qui bénéficient automatiquement de droits patrimoniaux définis par la loi, les conjoints de fait doivent utiliser ce type de contrat pour créer leurs propres règles.",
+      "concept_tested": "Définition et fonction des contrats familiaux - entente de cohabitation",
+      "difficulty_notes": "La question teste la compréhension précise de ce type de contrat par rapport aux autres contrats familiaux comme le contrat de mariage ou l'entente de séparation.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'entente de cohabitation avec le statut de conjoint de fait reconnu automatiquement après un certain délai dans certaines provinces, sans comprendre que l'entente reste un contrat volontaire."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'entente de cohabitation avec un contrat de mariage ou une convention matrimoniale, deux types distincts de contrats familiaux destinés aux couples mariés."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que l'entente de cohabitation est un document déposé au tribunal pour obtenir automatiquement les droits matrimoniaux, confondant la nature contractuelle bilatérale avec une procédure judiciaire unilatérale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:12:54.298159",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:13:15.063422",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs problèmes critiques qui la rendent inadéquate pour un examen de finance réglementaire canadienne:\n\n1. **Alignement du contenu (0.3):** La question porte sur le droit de la famille canadien (ententes de cohabitation), qui ne fait PAS partie des sujets standards des examens de finance réglementaire canadienne (IIROC, Autorité des marchés financiers, etc.). Ces examens couvrent les produits financiers, la conformité, les obligations de consommation, les placements, les dérivés, etc., mais pas le droit de la famille. Cela représente une déconnexion majeure avec le programme d'examen visé.\n\n2. **Calibration de la difficulté (0.4):** La question repose principalement sur la mémorisation d'une définition. Elle peut être résolue par simple reconnaissance de termes-clés ('entente de cohabitation', 'couples non mariés', 'droits et obligations') sans véritablement appliquer, analyser ou interpréter des concepts financiers complexes. Le temps requis est bien en deçà des 60-90 secondes attendus pour un MCQ d'examen sérieux.\n\n3. **Compétences cognitives ciblées (0.5):** La question teste principalement la reconnaissance/rappel de définition plutôt que l'application, l'analyse ou l'évaluation. Il n'y a pas de logique d'élimination progressive; la réponse correcte est essentiellement identifiée par correspondance de termes.\n\n4. **Qualité des distracteurs (0.5):** \n   - L'option A mentionne une \"déclaration unilatérale déposée au tribunal\" - ceci est factuellement faux pour une entente de cohabitation (trop formaliste).\n   - L'option B affirme que c'est \"obligatoire\" et \"automatique\" - clairement faux.\n   - L'option C décrit clairement un contrat matrimonial (ou convention matrimoniale), pas une entente de cohabitation - mais c'est un distracteur faible car le contexte est très différent (couples mariés vs. non mariés).\n   - Les distracteurs semblent plus absurdes qu'issus d'erreurs conceptuelles courantes que les candidats pourraient réellement commettre.\n\n5. **Réalisme du scénario (0.6):** Bien que le sujet soit théoriquement professionnel, son inclusion dans un examen de finance réglementaire est problématique. Les praticiens en finance réglementaire ne seraient pas régulièrement amenés à distinguer les ententes de cohabitation du droit de la famille dans leurs fonctions quotidiennes.\n\n6. **Explication de la bonne réponse (0.5):** L'explication confirme que D est correcte mais manque de profondeur pédagogique. Elle ne traite pas pourquoi les autres options sont radicalement inadéquates (par exemple, pourquoi A, B et C décrivent des arrangements légaux différents). L'explication ne clarifie pas non plus les implications pratiques ou les distinctions légales clés que les candidats devraient comprendre.\n\n7. **Clarté et lisibilité (0.7):** La formulation est claire et le français est correct. Cependant, la question ne fait pas référence au \"texte source\", donc ce critère n'entraîne pas de rejet automatique. La structure est professionnelle.\n\n**Problème fondamental:** Cette question n'appartient tout simplement pas à un examen de finance réglementaire canadienne. Elle devrait plutôt être utilisée dans un cours ou examen de droit de la famille ou de droit civil au Québec.",
+        "scores": {
+          "content_alignment": 0.3,
+          "difficulty_calibration": 0.4,
+          "cognitive_skill": 0.5,
+          "distractor_quality": 0.5,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.6,
+          "anti_pattern_detection": 0.6,
+          "explanation_quality": 0.5,
+          "clarity": 0.7,
+          "overall": 0.55,
+          "_token_usage": {
+            "input_tokens": 2828,
+            "output_tokens": 1442
+          }
+        },
+        "timestamp": "2026-01-09T12:13:29.978155",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Selon les estimations citées concernant le transfert de patrimoine intergénérationnel au Canada, quel montant sera transféré de la cohorte des plus de 75 ans vers la génération suivante dans les dix prochaines années?",
+      "options": {
+        "A": "350 milliards de dollars",
+        "B": "500 milliards de dollars",
+        "C": "750 milliards de dollars",
+        "D": "1 trillion de dollars"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les estimations citées dans le matériel indiquent précisément que 750 milliards de dollars seront transférés de la cohorte des plus de 75 ans vers la génération des 50 à 75 ans au cours des dix prochaines années au Canada. Ce montant représente un transfert de patrimoine intergénérationnel majeur qui pose des défis importants pour les conseillers financiers en matière de rétention d'actifs, puisque les héritiers peuvent choisir de confier leur héritage à d'autres institutions financières.",
+      "concept_tested": "Transfert de patrimoine intergénérationnel et ses implications pour la gestion de patrimoine",
+      "difficulty_notes": "Question de connaissance factuelle qui teste la mémorisation d'un chiffre clé pour comprendre l'ampleur du défi du transfert intergénérationnel dans la pratique de gestion de patrimoine.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre ce montant avec la valeur totale du patrimoine détenu par la cohorte des plus de 75 ans plutôt que le montant spécifique qui sera transféré dans les dix prochaines années"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait retenir un montant représentant environ la moitié du transfert réel, pensant peut-être à un transfert sur une période de cinq ans plutôt que dix ans"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre ce montant avec des estimations alternatives ou des données provenant d'études différentes sur le transfert intergénérationnel, ou penser à un montant net après impôts"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:13:14.988381",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:13:15.063422",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs problèmes critiques qui la rendent inacceptable pour un examen de finance réglementaire canadienne:\n\n1. **VIOLATION CRITIQUE - Références au texte source:** L'explication mentionne explicitement \"Les estimations citées dans le matériel indiquent précisément que\" et \"Ce montant représente un transfert de patrimoine intergénérationnel majeur qui pose des défis importants pour les conseillers financiers\". Cela viole directement l'instruction d'interdire toute référence au texte source. Score clarté = 0.0 → Rejet automatique.\n\n2. **Manque d'ancrage académique:** La question demande un fait chiffré très spécifique (750 milliards de dollars) sans aucun contexte pédagogique. Il n'y a pas de document source fourni, pas de matériel de référence cité, pas de source fiable identifiée. Pour un examen réglementaire, ce type de question nécessite une justification documentée précise.\n\n3. **Faible calibration de difficulté:** La question est essentiellement une question de mémoire factuelle pure (\"Quel montant?\"). Elle ne teste pas l'application, l'analyse, ou le raisonnement. Elle pourrait être résolue en 10 secondes si on connaît le chiffre, ou en 0 seconde si on le devine.\n\n4. **Compétences cognitives insuffisantes:** Aucun raisonnement multi-étapes, aucune application, aucune analyse. C'est uniquement de la reconnaissance de fait. Les examens réglementaires canadiens (IIROC, MFDA, AMF) demandent des compétences d'application et d'analyse, pas de mémorisation de statistiques.\n\n5. **Distracteurs non justifiés:** Les montants alternatifs (350, 500, 1000 milliards) ne sont basés sur aucune erreur conceptuelle courante ou erreur de calcul réaliste. Ils semblent simplement être des chiffres aléatoires. Un bon distracteur devrait représenter une erreur plausible (mauvaise interprétation du délai, mauvaise cohort d'âge, confusion avec une autre statistique).\n\n6. **Absence de sources citées:** L'explication affirme des chiffres très spécifiques sans jamais citer la source (rapport gouvernemental, étude académique, etc.). En finance réglementaire, cela est inacceptable.\n\n7. **Imprécision contextuelle:** La question mélange plusieurs éléments (cohorte des 75+, génération suivante/50-75 ans) sans clarification. Quelle est la source exacte de ces estimations? Sont-elles toujours à jour?",
+        "scores": {
+          "content_alignment": 0.3,
+          "difficulty_calibration": 0.2,
+          "cognitive_skill": 0.2,
+          "distractor_quality": 0.4,
+          "numerical_accuracy": 0.5,
+          "scenario_realism": 0.6,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.0,
+          "clarity": 0.0,
+          "overall": 0.3,
+          "_token_usage": {
+            "input_tokens": 2715,
+            "output_tokens": 1453
+          }
+        },
+        "timestamp": "2026-01-09T12:13:29.490343",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 4,
+  "timestamp": "2026-01-09T12:13:54.589570",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

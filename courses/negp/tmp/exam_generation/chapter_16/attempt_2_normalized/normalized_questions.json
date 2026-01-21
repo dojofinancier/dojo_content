@@ -1,0 +1,62 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller rencontre M. Lavoie, 72 ans, qui souhaite établir une fiducie pour transférer des actions de son entreprise familiale à ses trois enfants adultes tout en conservant le revenu de dividendes jusqu'à son décès. Le conseiller lui explique qu'une disposition fiscale particulière s'applique aux fiducies détenant des biens en immobilisations. Quelle règle fiscale le conseiller doit-il expliquer à M. Lavoie concernant la détention à long terme de ces actions dans la fiducie?",
+      "options": {
+        "A": "La règle de cristallisation du gain en capital au décès du constituant, qui déclenche une disposition réputée à la juste valeur marchande des actions détenues par la fiducie lorsque M. Lavoie décède.",
+        "B": "La règle de l'attribution, qui attribue le revenu de dividendes et les gains en capital au constituant tant qu'il est vivant, empêchant ainsi le fractionnement du revenu avec les bénéficiaires jusqu'au décès.",
+        "C": "La règle des 21 ans, qui prévoit une disposition réputée des biens en immobilisations de la fiducie à leur juste valeur marchande tous les 21 ans, déclenchant potentiellement un gain en capital imposable.",
+        "D": "La règle du gel successoral, qui permet de geler la valeur des actions au moment du transfert à la fiducie, limitant ainsi l'impôt sur les gains en capital futurs au constituant pendant sa vie."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La règle des 21 ans, prévue dans la Loi de l'impôt sur le revenu, impose une disposition réputée des biens en immobilisations d'une fiducie à leur juste valeur marchande à chaque anniversaire de 21 ans. Cette disposition réputée déclenche un gain en capital imposable même si aucune vente réelle n'a lieu, ce qui peut créer une obligation fiscale importante pour la fiducie. M. Lavoie doit planifier pour cette éventualité lors de la création de sa fiducie familiale, car les actions de l'entreprise pourraient générer un impôt substantiel après 21 ans de détention.",
+      "concept_tested": "Règle des 21 ans applicable aux fiducies détenant des biens en immobilisations",
+      "difficulty_notes": "La difficulté réside dans la compréhension que cette règle vise à empêcher le report indéfini de l'impôt sur les gains en capital via une fiducie, et dans l'application pratique à un scénario de planification successorale familiale.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la règle des 21 ans avec les règles d'attribution, qui sont effectivement pertinentes dans les transferts familiaux mais ne concernent pas la disposition réputée périodique des biens en immobilisations."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette option confond la disposition réputée au décès d'un particulier avec la règle des 21 ans applicable aux fiducies. Une disposition survient effectivement au décès, mais c'est la fiducie qui est assujettie à la règle des 21 ans, pas le décès du constituant."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le gel successoral est une stratégie de planification fiscale courante dans les transferts d'entreprises familiales, ce qui pourrait amener un candidat à croire qu'il s'agit de la règle principale applicable aux fiducies détenant des actions."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:35:25.902340",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:35:25.978928",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 1,
+  "timestamp": "2026-01-09T12:35:25.978928",
+  "normalization_stats": {
+    "length_balanced": 1,
+    "distribution_balanced": false
+  }
+}

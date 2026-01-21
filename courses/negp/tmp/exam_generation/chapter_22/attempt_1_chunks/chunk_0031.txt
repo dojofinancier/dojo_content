@@ -1,0 +1,29 @@
+droite représentant la duration est tangente à la courbe cours-rendement. En déplaçant le point de
+tangence à un point quelconque de la ligne droite, on peut estimer le nouveau cours de l’obligation pour une
+variation donnée de rendement. On peut ensuite utiliser le nouveau cours pour calculer un changement de cours
+en pourcentage.
+Lorsque les variations de rendement sont peu importantes, la ligne droite est un bon indicateur du changement
+de cours de l’obligation, car elle est près de la courbe cours-rendement. Toutefois, quand les variations de
+rendement sont plus importantes, les cours estimatifs sont de plus en plus erronés. La figure 22.2 confirme deux
+caractéristiques de la duration :
+• À mesure que le rendement diminue, la hausse de cours enregistrée est plus forte que le montant prévu par la
+ligne droite. En d’autres termes, la duration sous-estime le nouveau cours.
+• À mesure que le rendement augmente, la baisse de cours enregistrée est moins forte que le montant prévu par
+la ligne droite. Ici encore, la duration sous-estime le nouveau cours.
+
+--- Page 20 ---
+22 • 20 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+On peut améliorer le calcul de la duration en le rajustant pour tenir compte de la convexité de la courbe cours-
+rendement. L’outil utilisé à cette fin est la convexité de l’obligation. En ajoutant au pourcentage de changement
+de cours calculé à partir de la duration le pourcentage de rajustement imputable à la convexité, on obtient une
+estimation beaucoup plus juste du pourcentage de changement de cours. Si on connaît la convexité de l’obligation,
+l’équation 22.6 peut servir à calculer le pourcentage de rajustement imputable à la convexité.
+Équation 22.6 – Ajustement de la convexité
+Pourcentage de changement approximatif de cours imputable à la convexité
+=
+Convexité ´(Dy)2
+´100
+2
+EXEMPLE
+Une obligation à 10 ans à intérêt de 5 % payable semestriellement a une duration de 7,80 lorsque son rendement
+est de 5 %. La convexité de cette oblig

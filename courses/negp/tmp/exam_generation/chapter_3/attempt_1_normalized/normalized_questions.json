@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marie-Claire, conseillère en gestion de patrimoine inscrite auprès de l'OCRI, rencontre un nouveau client qui souhaite transférer son portefeuille de 500 000 $ d'une autre firme. Le client insiste pour que l'ouverture de compte se fasse rapidement et suggère de compléter les formalités réglementaires plus tard. Quelle obligation Marie-Claire doit-elle respecter avant d'accepter toute transaction?",
+      "options": {
+        "A": "Elle doit recueillir les informations KYC de base et peut accepter le transfert, puis compléter la vérification d'identité LRPCFAT lors de la première rencontre en personne avec le client.",
+        "B": "Elle doit obtenir tous les renseignements requis par la règle « Bien connaître son client » et vérifier l'identité du client conformément à la LRPCFAT avant d'effectuer toute opération.",
+        "C": "Elle peut ouvrir le compte immédiatement avec les informations de base et compléter la vérification KYC dans les 30 jours suivant la première transaction, conformément aux délais prévus par l'OCRI.",
+        "D": "Elle peut accepter le transfert en obtenant une attestation écrite du courtier précédent confirmant que la vérification KYC et LRPCFAT a déjà été effectuée pour ce client."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Avant d'effectuer toute opération pour un client, Marie-Claire doit obligatoirement respecter deux exigences fondamentales : obtenir tous les renseignements requis par la règle « Bien connaître son client » (KYC) et vérifier l'identité du client conformément à la Loi sur le recyclage des produits de la criminalité et le financement des activités terroristes (LRPCFAT). Ces obligations ne peuvent être reportées ou complétées après coup, même si le client exerce des pressions pour accélérer le processus. Aucune transaction ne peut être effectuée sans que ces vérifications soient complètes et documentées.",
+      "concept_tested": "Règle « Bien connaître son client » et exigences de vérification d'identité",
+      "difficulty_notes": "Le candidat doit comprendre que les obligations réglementaires ne peuvent être différées, même sous pression commerciale du client.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre avec les délais de mise à jour des informations client qui peuvent être progressifs, mais la vérification initiale KYC et d'identité doit être complète avant toute opération."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire que les exigences de vérification d'identité peuvent être dissociées du processus KYC initial, alors que les deux doivent être complétés avant toute transaction."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'il existe une réciprocité automatique entre institutions financières pour les vérifications réglementaires, mais chaque conseiller doit effectuer sa propre vérification KYC et d'identité."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:07:57.068447",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:08:20.577851",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la distinction fondamentale entre les renseignements exigés par le processus d'ouverture de compte standard et ceux nécessaires à une gestion de patrimoine complète?",
+      "options": {
+        "A": "Les renseignements d'ouverture de compte servent à établir l'identité du client et à respecter les obligations en matière de lutte contre le blanchiment d'argent, tandis que la gestion de patrimoine se concentre sur l'analyse des objectifs de placement à court terme et la tolérance au risque déclarée par le client.",
+        "B": "Les renseignements d'ouverture de compte visent à documenter la situation financière actuelle pour établir un profil d'investisseur conforme, tandis que la gestion de patrimoine exige une analyse détaillée des états financiers, des déclarations fiscales et des documents juridiques pour proposer des stratégies fiscalement avantageuses.",
+        "C": "Les renseignements d'ouverture de compte constituent un minimum réglementaire pour évaluer la convenance des transactions, tandis que la gestion de patrimoine exige une compréhension exhaustive de la situation financière globale du client, incluant ses buts profonds et ses préoccupations non exprimées.",
+        "D": "Les renseignements d'ouverture de compte permettent de satisfaire aux obligations de connaissance du client prescrites par les autorités réglementaires, tandis que la gestion de patrimoine nécessite des informations complémentaires sur les produits financiers déjà détenus et les rendements historiques des placements antérieurs du client."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les renseignements d'ouverture de compte représentent le seuil minimal imposé par la réglementation pour évaluer la convenance des opérations proposées au client. En revanche, la gestion de patrimoine va bien au-delà de ces exigences minimales en nécessitant une compréhension holistique et approfondie de la situation financière globale du client. Le conseiller doit découvrir les motivations profondes, les préoccupations non verbalisées et les objectifs réels du client qui ne sont pas toujours exprimés lors du processus standard d'ouverture de compte.",
+      "concept_tested": "Distinction entre exigences réglementaires minimales et processus de connaissance approfondie du client",
+      "difficulty_notes": "La question teste la compréhension que la conformité réglementaire minimale diffère des exigences d'un conseil en gestion de patrimoine de qualité.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option confond les exigences réglementaires d'identification avec l'évaluation de convenance, et réduit incorrectement la gestion de patrimoine à une analyse superficielle des objectifs de placement sans reconnaître la dimension exhaustive et exploratoire de la connaissance approfondie du client."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option reconnaît correctement la dimension réglementaire de l'ouverture de compte, mais confond la connaissance approfondie requise pour la gestion de patrimoine avec une simple collecte d'informations sur les produits détenus, négligeant l'aspect psychologique et holistique de la compréhension du client."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette option inverse partiellement la logique en suggérant que l'ouverture de compte requiert une documentation complète, et réduit la gestion de patrimoine à une optimisation fiscale et administrative, omettant la dimension relationnelle et la compréhension profonde des besoins non exprimés du client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:07:58.750733",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:08:20.578850",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant les obligations des conseillers en vertu de la LRPCFAT, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les conseillers doivent vérifier l'identité de leurs clients avant d'ouvrir un compte.",
+        "B": "Les courtiers en placement doivent déclarer les opérations douteuses à CANAFE.",
+        "C": "Les entités réglementées doivent tenir des registres pendant au moins cinq ans.",
+        "D": "Les courtiers exécutants doivent évaluer la convenance de chaque transaction pour tous leurs clients."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les courtiers exécutants bénéficient d'une exemption aux obligations de convenance car ils ne fournissent que des services d'exécution d'ordres sans formuler de recommandations. Cette exemption est logique puisque l'évaluation de la convenance s'applique lorsqu'un conseiller recommande un produit, ce qui n'est pas le cas d'un courtier exécutant. Les autres affirmations représentent de véritables obligations sous la LRPCFAT.",
+      "concept_tested": "Exemptions des courtiers exécutants aux obligations de convenance",
+      "difficulty_notes": "Question piège qui teste la connaissance d'une exception importante aux règles de convenance, souvent confondue avec les obligations générales de vérification d'identité qui s'appliquent à tous.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les obligations de la LRPCFAT (lutte contre le blanchiment d'argent et le financement du terrorisme) avec les obligations générales de connaissance du client en valeurs mobilières."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est correcte et représente une véritable obligation de la LRPCFAT, mais la question cherche l'affirmation INCORRECTE, ce qui peut piéger les candidats qui ne lisent pas attentivement."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette obligation de conservation des documents est réelle sous la LRPCFAT, mais comme elle est correcte, un candidat pourrait ne pas réaliser que la question demande l'affirmation INCORRECTE."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:07:55.334294",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:08:20.578850",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Qu'est-ce que la règle « Bien connaître son client » (KYC) de l'OCRI?",
+      "options": {
+        "A": "La règle « Bien connaître son client » est l'exigence de l'OCRI que les conseillers maintiennent un contact régulier avec leurs clients pour s'assurer que le portefeuille demeure approprié et pour mettre à jour les informations du compte au moins annuellement.",
+        "B": "La règle « Bien connaître son client » est l'obligation réglementaire de l'OCRI exigeant que les sociétés membres et leurs conseillers obtiennent des renseignements minimaux sur leurs clients afin d'évaluer la convenance de chaque opération envisagée.",
+        "C": "La règle « Bien connaître son client » est le processus par lequel les sociétés membres évaluent la capacité financière de leurs clients potentiels avant d'approuver l'ouverture d'un compte pour s'assurer qu'ils possèdent les ressources suffisantes.",
+        "D": "La règle « Bien connaître son client » est l'obligation pour les conseillers de vérifier l'identité de leurs clients et de déclarer toute opération suspecte aux autorités compétentes afin de prévenir le blanchiment d'argent et le financement du terrorisme."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La règle KYC de l'OCRI impose aux sociétés membres et à leurs conseillers de recueillir des renseignements essentiels sur chaque client afin d'évaluer la convenance des opérations. Cette obligation s'applique tant aux opérations initiées par le client qu'à celles recommandées par le conseiller. Elle constitue un pilier fondamental de la protection des investisseurs en garantissant que les placements correspondent au profil de risque, aux objectifs et à la situation financière du client.",
+      "concept_tested": "Définition de la règle KYC de l'OCRI",
+      "difficulty_notes": "La question teste la compréhension fondamentale de l'objectif de la règle KYC, qui dépasse la simple collecte de données pour inclure l'évaluation de la convenance.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la règle KYC avec les obligations en matière de lutte contre le recyclage des produits de la criminalité (LRPC), qui concernent effectivement la vérification d'identité et la déclaration d'opérations suspectes."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat reconnaît que KYC implique la collecte d'informations sur le client, mais confond la collecte initiale obligatoire avec l'obligation distincte de révision périodique du profil client, qui est une exigence de mise à jour continue."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat comprend que KYC implique la collecte d'informations financières, mais réduit cette règle à une simple vérification de solvabilité ou d'approbation de crédit, ce qui est une application trop limitée et incorrecte de l'objectif réglementaire."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:08:20.502786",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:08:20.579851",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T12:08:20.579851",
+  "normalization_stats": {
+    "length_balanced": 4,
+    "distribution_balanced": false
+  }
+}

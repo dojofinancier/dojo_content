@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller rencontre les Miller pour la première fois et souhaite évaluer leur situation financière. En planification de patrimoine, pourquoi le taux de croissance de la valeur nette est-il considéré comme plus important que la valeur nette actuelle?",
+      "options": {
+        "A": "Le taux de croissance permet de mesurer la progression vers les objectifs financiers futurs et d'évaluer si le client est sur la bonne voie pour atteindre ses buts.",
+        "B": "Le taux de croissance reflète la capacité du client à générer des revenus supplémentaires et à augmenter son épargne mensuelle de façon constante.",
+        "C": "Le taux de croissance indique la performance des placements du client et permet de comparer les rendements obtenus par rapport aux indices de référence du marché.",
+        "D": "Le taux de croissance permet d'identifier les actifs qui prennent de la valeur et ceux qui se déprécient afin d'optimiser l'allocation d'actifs du portefeuille."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le taux de croissance de la valeur nette est un indicateur dynamique qui mesure la progression du client vers ses objectifs financiers à long terme. Contrairement à la valeur nette actuelle qui représente un simple instantané, le taux de croissance révèle si les stratégies mises en place sont efficaces et si le client avance dans la bonne direction. Cet indicateur permet au conseiller de déterminer si des ajustements sont nécessaires pour maintenir le cap vers les objectifs établis.",
+      "concept_tested": "Planification de la valeur nette et mesure des progrès financiers",
+      "difficulty_notes": "Distinction subtile entre une mesure statique (valeur nette actuelle) et une mesure dynamique (taux de croissance) dans le contexte de la planification financière.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le taux de croissance de la valeur nette avec le taux d'épargne ou la croissance des revenus, qui sont des composantes mais ne représentent pas la mesure globale de progression."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette réponse se concentre uniquement sur un élément (les rendements de placements) alors que le taux de croissance de la valeur nette englobe tous les aspects financiers incluant l'épargne, les dépenses et l'endettement."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer le concept de suivi de performance à l'échelle des actifs individuels plutôt que de comprendre que le taux de croissance global mesure la progression vers les objectifs d'ensemble."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:10:01.947128",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Pierre et Ruth Miller possèdent une maison évaluée à 450 000 $, un REER de 125 000 $, des comptes d'épargne de 35 000 $ et une automobile de 28 000 $. Ils ont un solde hypothécaire de 180 000 $, un prêt automobile de 15 000 $ et des dettes de cartes de crédit de 8 000 $. Quelle est leur valeur nette?",
+      "options": {
+        "A": "435 000 $",
+        "B": "443 000 $",
+        "C": "638 000 $",
+        "D": "407 000 $"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La valeur nette se calcule en soustrayant les passifs totaux des actifs totaux. Les actifs totaux sont de 638 000 $ (450 000 + 125 000 + 35 000 + 28 000). Les passifs totaux sont de 203 000 $ (180 000 + 15 000 + 8 000). La valeur nette est donc de 435 000 $ (638 000 - 203 000).",
+      "concept_tested": "Calcul de la valeur nette (actifs totaux moins passifs totaux)",
+      "difficulty_notes": "Requiert d'identifier correctement tous les actifs et passifs, puis d'effectuer le calcul avec plusieurs éléments.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le candidat oublie de soustraire les dettes de cartes de crédit (8 000 $) du calcul des passifs, ne considérant que l'hypothèque et le prêt automobile comme passifs réels"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat calcule correctement les actifs totaux mais oublie de soustraire les passifs totaux, confondant actif total avec valeur nette"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat exclut le REER (125 000 $) des actifs en pensant qu'il ne fait pas partie de la valeur nette personnelle puisqu'il est enregistré fiscalement, calculant ainsi (638 000 - 125 000 - 203 000)"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:09:58.328696",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un client détient un régime de retraite à prestations déterminées et un REER. Comment ces deux éléments devraient-ils être évalués différemment dans l'état de la valeur nette?",
+      "options": {
+        "A": "Le régime à prestations déterminées s'évalue à sa valeur de rachat, tandis que le REER s'inscrit à sa valeur actuelle puisque les actifs sont immobilisés jusqu'à la retraite pour le régime à cotisations déterminées.",
+        "B": "Le régime à prestations déterminées s'inscrit à sa valeur actuarielle estimée, tandis que le REER s'évalue à sa valeur de marché actuelle puisque ces fonds sont accessibles avec pénalité fiscale contrairement au régime PD.",
+        "C": "Les deux véhicules s'inscrivent à leur valeur de marché actuelle dans l'état de la valeur nette, mais le régime à prestations déterminées nécessite un ajustement pour les cotisations futures garanties par l'employeur.",
+        "D": "Le régime à prestations déterminées s'évalue selon les prestations promises à la retraite actualisées, alors que le REER s'inscrit à sa valeur actuelle car il représente un actif liquide contrôlé par le client."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les régimes à prestations déterminées doivent être évalués à leur valeur de rachat dans l'état de la valeur nette du client, car c'est le montant que le client recevrait s'il quittait le régime aujourd'hui. Le REER, comme tout régime à cotisations déterminées, s'inscrit à sa valeur de marché actuelle même si les fonds sont immobilisés jusqu'à la retraite, car cette valeur représente l'actif réel détenu par le client. La distinction clé réside dans le fait que le régime PD génère une obligation de l'employeur (valeur de rachat), tandis que le REER représente un actif directement possédé.",
+      "concept_tested": "Évaluation des régimes de retraite dans l'état de la valeur nette",
+      "difficulty_notes": "Distinction technique entre l'évaluation de différents types de régimes de retraite dans le contexte de la planification financière.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la valeur actuarielle (utilisée pour les obligations de l'employeur) avec la valeur de rachat applicable à l'état de la valeur nette, et présume incorrectement une différence d'accessibilité entre les deux véhicules."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat applique correctement l'évaluation du REER mais omet que les régimes PD utilisent spécifiquement la valeur de rachat plutôt que la valeur de marché, confondant l'évaluation personnelle avec celle de l'employeur."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique le principe d'évaluation des obligations futures du régime PD plutôt que la valeur de rachat applicable à l'individu, et présume incorrectement que le REER est liquide alors qu'il est immobilisé jusqu'à la retraite."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:10:04.301821",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Jim et Hélène Robert souhaitent épargner pour un voyage à Hawaï coûtant 6 000 $ dans deux ans. Ils ont actuellement 2 000 $ dans un compte sans intérêts. Leur maison vaut 700 000 $ avec un prêt hypothécaire de 400 000 $, ils détiennent 32 000 $ en REER et ont un solde de carte de crédit de 1 200 $. En planification financière, quel aspect est le PLUS important pour évaluer si le couple atteindra son objectif de 1 000 000 $ à la retraite dans 30 ans?",
+      "options": {
+        "A": "Le taux de croissance de la valeur nette au fil du temps plutôt que la valeur nette actuelle",
+        "B": "La valeur nette actuelle de 330 800 $ comme point de départ pour projeter l'atteinte de l'objectif",
+        "C": "Le ratio d'endettement actuel pour déterminer la capacité d'épargne disponible",
+        "D": "L'écart entre la valeur nette actuelle et l'objectif de 1 000 000 $ à combler en 30 ans"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. En planification financière, le taux de croissance de la valeur nette est l'indicateur clé pour évaluer si un objectif à long terme sera atteint. La valeur nette actuelle de 330 800 $ (700 000 $ + 32 000 $ + 2 000 $ - 400 000 $ - 1 200 $) n'indique pas si le couple est sur la bonne trajectoire. C'est plutôt la tendance de croissance annuelle de ce patrimoine, influencée par l'épargne régulière, les rendements des placements et le remboursement de dettes, qui permet de projeter si l'objectif de 1 000 000 $ sera réalisable dans 30 ans.",
+      "concept_tested": "Importance du taux de croissance de la valeur nette en planification financière",
+      "difficulty_notes": "La question teste la compréhension du principe fondamental que c'est l'évolution (taux de croissance) et non le montant absolu actuel qui détermine l'atteinte des objectifs à long terme.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'il faut d'abord calculer la valeur nette actuelle (actifs moins passifs) pour ensuite projeter si le million sera atteint, confondant le point de départ avec le facteur déterminant"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'analyse de l'endettement (important pour la capacité d'épargne à court terme) avec l'évaluation de l'atteinte d'un objectif à long terme basée sur la progression patrimoniale"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire qu'il suffit de mesurer l'écart à combler pour évaluer la faisabilité, alors que sans connaître le taux de croissance historique et projeté, cet écart ne révèle rien sur la capacité d'atteinte"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:10:24.080374",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T12:10:24.080374",
+  "stats": {
+    "stage1": {
+      "success": 4,
+      "failed": 0,
+      "input_tokens": 9319,
+      "output_tokens": 1246,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 4,
+      "failed": 0,
+      "input_tokens": 4134,
+      "output_tokens": 2296
+    },
+    "content_analysis": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 4512,
+      "output_tokens": 933
+    },
+    "total_questions_in": 4,
+    "total_questions_out": 4
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

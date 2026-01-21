@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marie-Claire, conseill\u00e8re en gestion de patrimoine inscrite aupr\u00e8s de l'OCRI, rencontre un nouveau client qui souhaite transf\u00e9rer son portefeuille de 500 000 $ d'une autre firme. Le client insiste pour que l'ouverture de compte se fasse rapidement et sugg\u00e8re de compl\u00e9ter les formalit\u00e9s r\u00e9glementaires plus tard. Quelle obligation Marie-Claire doit-elle respecter avant d'accepter toute transaction?",
+      "options": {
+        "A": "Elle doit recueillir les informations KYC de base et peut accepter le transfert, puis compl\u00e9ter la v\u00e9rification d'identit\u00e9 LRPCFAT lors de la premi\u00e8re rencontre en personne avec le client.",
+        "B": "Elle doit obtenir tous les renseignements requis par la r\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb et v\u00e9rifier l'identit\u00e9 du client conform\u00e9ment \u00e0 la LRPCFAT avant d'effectuer toute op\u00e9ration.",
+        "C": "Elle peut ouvrir le compte imm\u00e9diatement avec les informations de base et compl\u00e9ter la v\u00e9rification KYC dans les 30 jours suivant la premi\u00e8re transaction, conform\u00e9ment aux d\u00e9lais pr\u00e9vus par l'OCRI.",
+        "D": "Elle peut accepter le transfert en obtenant une attestation \u00e9crite du courtier pr\u00e9c\u00e9dent confirmant que la v\u00e9rification KYC et LRPCFAT a d\u00e9j\u00e0 \u00e9t\u00e9 effectu\u00e9e pour ce client."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Avant d'effectuer toute op\u00e9ration pour un client, Marie-Claire doit obligatoirement respecter deux exigences fondamentales : obtenir tous les renseignements requis par la r\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb (KYC) et v\u00e9rifier l'identit\u00e9 du client conform\u00e9ment \u00e0 la Loi sur le recyclage des produits de la criminalit\u00e9 et le financement des activit\u00e9s terroristes (LRPCFAT). Ces obligations ne peuvent \u00eatre report\u00e9es ou compl\u00e9t\u00e9es apr\u00e8s coup, m\u00eame si le client exerce des pressions pour acc\u00e9l\u00e9rer le processus. Aucune transaction ne peut \u00eatre effectu\u00e9e sans que ces v\u00e9rifications soient compl\u00e8tes et document\u00e9es.",
+      "concept_tested": "R\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb et exigences de v\u00e9rification d'identit\u00e9",
+      "difficulty_notes": "Le candidat doit comprendre que les obligations r\u00e9glementaires ne peuvent \u00eatre diff\u00e9r\u00e9es, m\u00eame sous pression commerciale du client.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre avec les d\u00e9lais de mise \u00e0 jour des informations client qui peuvent \u00eatre progressifs, mais la v\u00e9rification initiale KYC et d'identit\u00e9 doit \u00eatre compl\u00e8te avant toute op\u00e9ration."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire que les exigences de v\u00e9rification d'identit\u00e9 peuvent \u00eatre dissoci\u00e9es du processus KYC initial, alors que les deux doivent \u00eatre compl\u00e9t\u00e9s avant toute transaction."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'il existe une r\u00e9ciprocit\u00e9 automatique entre institutions financi\u00e8res pour les v\u00e9rifications r\u00e9glementaires, mais chaque conseiller doit effectuer sa propre v\u00e9rification KYC et d'identit\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:07:57.068447",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:08:20.577851",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la distinction fondamentale entre les renseignements exig\u00e9s par le processus d'ouverture de compte standard et ceux n\u00e9cessaires \u00e0 une gestion de patrimoine compl\u00e8te?",
+      "options": {
+        "A": "Les renseignements d'ouverture de compte servent \u00e0 \u00e9tablir l'identit\u00e9 du client et \u00e0 respecter les obligations en mati\u00e8re de lutte contre le blanchiment d'argent, tandis que la gestion de patrimoine se concentre sur l'analyse des objectifs de placement \u00e0 court terme et la tol\u00e9rance au risque d\u00e9clar\u00e9e par le client.",
+        "B": "Les renseignements d'ouverture de compte visent \u00e0 documenter la situation financi\u00e8re actuelle pour \u00e9tablir un profil d'investisseur conforme, tandis que la gestion de patrimoine exige une analyse d\u00e9taill\u00e9e des \u00e9tats financiers, des d\u00e9clarations fiscales et des documents juridiques pour proposer des strat\u00e9gies fiscalement avantageuses.",
+        "C": "Les renseignements d'ouverture de compte constituent un minimum r\u00e9glementaire pour \u00e9valuer la convenance des transactions, tandis que la gestion de patrimoine exige une compr\u00e9hension exhaustive de la situation financi\u00e8re globale du client, incluant ses buts profonds et ses pr\u00e9occupations non exprim\u00e9es.",
+        "D": "Les renseignements d'ouverture de compte permettent de satisfaire aux obligations de connaissance du client prescrites par les autorit\u00e9s r\u00e9glementaires, tandis que la gestion de patrimoine n\u00e9cessite des informations compl\u00e9mentaires sur les produits financiers d\u00e9j\u00e0 d\u00e9tenus et les rendements historiques des placements ant\u00e9rieurs du client."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les renseignements d'ouverture de compte repr\u00e9sentent le seuil minimal impos\u00e9 par la r\u00e9glementation pour \u00e9valuer la convenance des op\u00e9rations propos\u00e9es au client. En revanche, la gestion de patrimoine va bien au-del\u00e0 de ces exigences minimales en n\u00e9cessitant une compr\u00e9hension holistique et approfondie de la situation financi\u00e8re globale du client. Le conseiller doit d\u00e9couvrir les motivations profondes, les pr\u00e9occupations non verbalis\u00e9es et les objectifs r\u00e9els du client qui ne sont pas toujours exprim\u00e9s lors du processus standard d'ouverture de compte.",
+      "concept_tested": "Distinction entre exigences r\u00e9glementaires minimales et processus de connaissance approfondie du client",
+      "difficulty_notes": "La question teste la compr\u00e9hension que la conformit\u00e9 r\u00e9glementaire minimale diff\u00e8re des exigences d'un conseil en gestion de patrimoine de qualit\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option confond les exigences r\u00e9glementaires d'identification avec l'\u00e9valuation de convenance, et r\u00e9duit incorrectement la gestion de patrimoine \u00e0 une analyse superficielle des objectifs de placement sans reconna\u00eetre la dimension exhaustive et exploratoire de la connaissance approfondie du client."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option reconna\u00eet correctement la dimension r\u00e9glementaire de l'ouverture de compte, mais confond la connaissance approfondie requise pour la gestion de patrimoine avec une simple collecte d'informations sur les produits d\u00e9tenus, n\u00e9gligeant l'aspect psychologique et holistique de la compr\u00e9hension du client."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette option inverse partiellement la logique en sugg\u00e9rant que l'ouverture de compte requiert une documentation compl\u00e8te, et r\u00e9duit la gestion de patrimoine \u00e0 une optimisation fiscale et administrative, omettant la dimension relationnelle et la compr\u00e9hension profonde des besoins non exprim\u00e9s du client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:07:58.750733",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:08:20.578850",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant les obligations des conseillers en vertu de la LRPCFAT, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les conseillers doivent v\u00e9rifier l'identit\u00e9 de leurs clients avant d'ouvrir un compte.",
+        "B": "Les courtiers en placement doivent d\u00e9clarer les op\u00e9rations douteuses \u00e0 CANAFE.",
+        "C": "Les entit\u00e9s r\u00e9glement\u00e9es doivent tenir des registres pendant au moins cinq ans.",
+        "D": "Les courtiers ex\u00e9cutants doivent \u00e9valuer la convenance de chaque transaction pour tous leurs clients."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les courtiers ex\u00e9cutants b\u00e9n\u00e9ficient d'une exemption aux obligations de convenance car ils ne fournissent que des services d'ex\u00e9cution d'ordres sans formuler de recommandations. Cette exemption est logique puisque l'\u00e9valuation de la convenance s'applique lorsqu'un conseiller recommande un produit, ce qui n'est pas le cas d'un courtier ex\u00e9cutant. Les autres affirmations repr\u00e9sentent de v\u00e9ritables obligations sous la LRPCFAT.",
+      "concept_tested": "Exemptions des courtiers ex\u00e9cutants aux obligations de convenance",
+      "difficulty_notes": "Question pi\u00e8ge qui teste la connaissance d'une exception importante aux r\u00e8gles de convenance, souvent confondue avec les obligations g\u00e9n\u00e9rales de v\u00e9rification d'identit\u00e9 qui s'appliquent \u00e0 tous.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les obligations de la LRPCFAT (lutte contre le blanchiment d'argent et le financement du terrorisme) avec les obligations g\u00e9n\u00e9rales de connaissance du client en valeurs mobili\u00e8res."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est correcte et repr\u00e9sente une v\u00e9ritable obligation de la LRPCFAT, mais la question cherche l'affirmation INCORRECTE, ce qui peut pi\u00e9ger les candidats qui ne lisent pas attentivement."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette obligation de conservation des documents est r\u00e9elle sous la LRPCFAT, mais comme elle est correcte, un candidat pourrait ne pas r\u00e9aliser que la question demande l'affirmation INCORRECTE."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:07:55.334294",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:08:20.578850",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Qu'est-ce que la r\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb (KYC) de l'OCRI?",
+      "options": {
+        "A": "La r\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb est l'exigence de l'OCRI que les conseillers maintiennent un contact r\u00e9gulier avec leurs clients pour s'assurer que le portefeuille demeure appropri\u00e9 et pour mettre \u00e0 jour les informations du compte au moins annuellement.",
+        "B": "La r\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb est l'obligation r\u00e9glementaire de l'OCRI exigeant que les soci\u00e9t\u00e9s membres et leurs conseillers obtiennent des renseignements minimaux sur leurs clients afin d'\u00e9valuer la convenance de chaque op\u00e9ration envisag\u00e9e.",
+        "C": "La r\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb est le processus par lequel les soci\u00e9t\u00e9s membres \u00e9valuent la capacit\u00e9 financi\u00e8re de leurs clients potentiels avant d'approuver l'ouverture d'un compte pour s'assurer qu'ils poss\u00e8dent les ressources suffisantes.",
+        "D": "La r\u00e8gle \u00ab Bien conna\u00eetre son client \u00bb est l'obligation pour les conseillers de v\u00e9rifier l'identit\u00e9 de leurs clients et de d\u00e9clarer toute op\u00e9ration suspecte aux autorit\u00e9s comp\u00e9tentes afin de pr\u00e9venir le blanchiment d'argent et le financement du terrorisme."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La r\u00e8gle KYC de l'OCRI impose aux soci\u00e9t\u00e9s membres et \u00e0 leurs conseillers de recueillir des renseignements essentiels sur chaque client afin d'\u00e9valuer la convenance des op\u00e9rations. Cette obligation s'applique tant aux op\u00e9rations initi\u00e9es par le client qu'\u00e0 celles recommand\u00e9es par le conseiller. Elle constitue un pilier fondamental de la protection des investisseurs en garantissant que les placements correspondent au profil de risque, aux objectifs et \u00e0 la situation financi\u00e8re du client.",
+      "concept_tested": "D\u00e9finition de la r\u00e8gle KYC de l'OCRI",
+      "difficulty_notes": "La question teste la compr\u00e9hension fondamentale de l'objectif de la r\u00e8gle KYC, qui d\u00e9passe la simple collecte de donn\u00e9es pour inclure l'\u00e9valuation de la convenance.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la r\u00e8gle KYC avec les obligations en mati\u00e8re de lutte contre le recyclage des produits de la criminalit\u00e9 (LRPC), qui concernent effectivement la v\u00e9rification d'identit\u00e9 et la d\u00e9claration d'op\u00e9rations suspectes."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat reconna\u00eet que KYC implique la collecte d'informations sur le client, mais confond la collecte initiale obligatoire avec l'obligation distincte de r\u00e9vision p\u00e9riodique du profil client, qui est une exigence de mise \u00e0 jour continue."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat comprend que KYC implique la collecte d'informations financi\u00e8res, mais r\u00e9duit cette r\u00e8gle \u00e0 une simple v\u00e9rification de solvabilit\u00e9 ou d'approbation de cr\u00e9dit, ce qui est une application trop limit\u00e9e et incorrecte de l'objectif r\u00e9glementaire."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:08:20.502786",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:08:20.579851",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:08:20.579851"
+}

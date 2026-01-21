@@ -1,0 +1,62 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Parmi les affirmations suivantes concernant les objectifs de la planification fiscale pour les clients canadiens, laquelle est INCORRECTE?",
+      "options": {
+        "A": "La planification fiscale consiste principalement à différer l'impôt vers les années de retraite.",
+        "B": "La planification fiscale vise surtout à maximiser les déductions pour réduire le revenu imposable.",
+        "C": "La planification fiscale cherche à convertir les revenus ordinaires en gains en capital imposables.",
+        "D": "La planification fiscale vise à éliminer complètement la charge fiscale des contribuables à revenu élevé."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. La planification fiscale ne vise jamais à éliminer complètement la charge fiscale, ce qui serait irréaliste et potentiellement illégal. L'objectif est plutôt de minimiser légalement l'impôt par des stratégies comme le fractionnement du revenu, l'utilisation des régimes enregistrés, et l'optimisation des déductions. Les conseillers doivent guider leurs clients vers une réduction légitime de l'impôt tout en respectant les obligations fiscales.",
+      "concept_tested": "Principes fondamentaux de la réduction d'impôt et rôle du conseiller",
+      "difficulty_notes": "La difficulté réside dans la nuance entre 'réduire' et 'éliminer' l'impôt, une distinction importante pour comprendre les limites éthiques et légales de la planification fiscale.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le report d'impôt est effectivement une stratégie importante de planification fiscale (REER, etc.), mais ce n'est qu'une technique parmi d'autres, pas l'objectif principal global."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Maximiser les déductions est une tactique légitime de planification fiscale, mais cela représente seulement un aspect plutôt que l'objectif global de minimisation légale de l'impôt."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La conversion du revenu ordinaire en gains en capital (imposés à 50%) est une stratégie valide de planification fiscale, mais elle constitue une technique spécifique plutôt que l'objectif fondamental."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:21:28.389262",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:21:28.467298",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 1,
+  "timestamp": "2026-01-09T12:21:28.467298",
+  "normalization_stats": {
+    "length_balanced": 1,
+    "distribution_balanced": false
+  }
+}

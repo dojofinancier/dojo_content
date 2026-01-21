@@ -1,0 +1,62 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de portefeuille utilise une approche où il place la majorité des actifs d'un client dans des fonds indiciels à faible coût, tout en allouant une portion plus petite à des stratégies actives visant à générer un rendement supérieur. Quelle approche de construction de portefeuille ce gestionnaire applique-t-il?",
+      "options": {
+        "A": "L'approche barbell (haltère), qui concentre les investissements aux deux extrémités du spectre risque-rendement avec une exposition minimale au centre.",
+        "B": "La stratégie de répartition tactique de l'actif, qui ajuste dynamiquement les pondérations entre gestion passive et active selon les conditions de marché.",
+        "C": "La diversification stratégique par classes d'actifs, qui répartit le capital entre différentes catégories pour réduire le risque de concentration du portefeuille.",
+        "D": "Le modèle cœur-satellite, qui combine un noyau de placements passifs avec des positions satellites en gestion active pour optimiser le rapport coût-rendement."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le modèle cœur-satellite est précisément la stratégie décrite où la majorité des actifs (le cœur) est investie dans des fonds indiciels passifs à faible coût, tandis qu'une portion plus petite (les satellites) est allouée à des stratégies de gestion active. Cette approche vise à combiner l'efficience des coûts de la gestion passive avec le potentiel de surperformance de la gestion active, optimisant ainsi le rapport coût-rendement global du portefeuille.",
+      "concept_tested": "Modèle cœur-satellite dans la construction de portefeuilles de produits gérés",
+      "difficulty_notes": "Requiert la compréhension de la distinction entre gestion passive et active, ainsi que l'application pratique du modèle cœur-satellite mentionné dans les termes clés du chapitre sur les produits gérés.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le modèle cœur-satellite avec la répartition tactique car les deux approches combinent différentes stratégies, mais la répartition tactique implique des ajustements fréquents plutôt qu'une structure fixe cœur-satellite."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La stratégie barbell combine aussi deux approches distinctes dans un portefeuille, ce qui peut prêter à confusion, mais elle se concentre sur les extrêmes de risque plutôt que sur la distinction passif-actif."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait identifier correctement que la diversification est présente, mais ce concept général ne capture pas la structure spécifique cœur passif-satellite actif décrite dans la question."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:51:03.168025",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:51:03.234536",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 1,
+  "timestamp": "2026-01-09T12:51:03.234536",
+  "normalization_stats": {
+    "length_balanced": 1,
+    "distribution_balanced": false
+  }
+}

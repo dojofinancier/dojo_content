@@ -1,0 +1,166 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de patrimoine utilise des produits gérés pour effectuer des ajustements périodiques dans les portefeuilles de ses clients, en complément de la répartition stratégique des actifs établie lors de la planification initiale. Quelle utilisation des produits gérés cette approche illustre-t-elle?",
+      "options": {
+        "A": "La répartition stratégique des actifs, qui établit l'allocation de base à long terme selon le profil de risque",
+        "B": "La répartition tactique des actifs, qui permet des ajustements à court terme autour de la répartition stratégique de base",
+        "C": "La gestion discrétionnaire, qui permet au gestionnaire de modifier l'allocation selon son jugement exclusif",
+        "D": "Le rééquilibrage de portefeuille, qui ramène les pondérations aux cibles initiales après dérive des marchés"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La répartition tactique des actifs consiste à effectuer des ajustements à court terme autour de l'allocation stratégique de base pour exploiter des opportunités de marché ou gérer des risques temporaires. Cette approche complète la répartition stratégique établie lors de la planification initiale, plutôt que de la remplacer. Les ajustements périodiques mentionnés dans la question sont caractéristiques de cette gestion tactique qui permet de s'adapter aux conditions changeantes tout en maintenant le cadre stratégique à long terme.",
+      "concept_tested": "Distinction entre répartition stratégique et répartition tactique des actifs avec produits gérés",
+      "difficulty_notes": "Exige de comprendre la distinction entre les deux types de répartition et comment les produits gérés facilitent l'approche tactique, pas seulement de reconnaître les termes.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les deux types de répartition, surtout si le terme 'planification initiale' dans la question le fait penser à la stratégie de base plutôt qu'aux ajustements périodiques mentionnés"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le rééquilibrage implique aussi des ajustements périodiques, mais vise uniquement à restaurer l'allocation cible plutôt qu'à effectuer des changements opportunistes autour de celle-ci"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer les ajustements périodiques à un pouvoir discrétionnaire, sans voir que la question décrit spécifiquement une approche tactique complémentaire à la stratégie établie"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:50:27.390525",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:50:27.452033",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quels sont les trois principaux facteurs que doit considérer un conseiller lorsqu'il évalue l'incidence des coûts de détention de produits gérés sur le rendement net d'un client?",
+      "options": {
+        "A": "Les ratios de frais de gestion, la performance du gestionnaire et la liquidité",
+        "B": "La volatilité du marché, les frais de courtage et la diversification du portefeuille",
+        "C": "Les frais d'entrée, la capitalisation boursière et le rendement historique",
+        "D": "Les honoraires de gestion, le taux de rotation du portefeuille et les impôts"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les trois principaux facteurs qui affectent le rendement net des produits gérés sont les honoraires de gestion (coût direct récurrent), le taux de rotation du portefeuille (qui génère des frais de transaction à chaque achat/vente) et les impôts (qui réduisent le rendement après imposition). Ces trois éléments représentent les coûts de détention qui doivent être soustraits du rendement brut pour obtenir le rendement net réel que le client conserve.",
+      "concept_tested": "Facteurs affectant le rendement net des produits gérés",
+      "difficulty_notes": "Requiert l'identification des trois facteurs spécifiques et leur interaction, plutôt que simplement reconnaître que les frais réduisent le rendement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les facteurs de risque et de construction de portefeuille avec les coûts directs qui réduisent le rendement net. La volatilité et la diversification sont importantes pour la gestion du risque, mais ne sont pas des coûts de détention."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser aux frais d'entrée comme coût initial, mais ceux-ci ne sont pas des coûts de détention récurrents. La capitalisation et le rendement historique sont des caractéristiques du placement, non des coûts qui affectent le rendement net."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconnaître correctement les ratios de frais de gestion comme coût, mais confondre la performance du gestionnaire (qui détermine le rendement brut) et la liquidité (une caractéristique du produit) avec des coûts de détention réels."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:50:27.016717",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:50:27.452033",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Une conseillère évalue différentes structures de comptes pour un client qui détient plusieurs types de placements gérés. Elle considère un compte où un seul gestionnaire supervise l'ensemble des comptes gérés du client. Comment cette approche de gestion est-elle désignée et quelles compétences particulières requiert-elle?",
+      "options": {
+        "A": "La gestion consolidée, qui exige une expertise technique pour harmoniser les stratégies d'investissement et assurer une allocation cohérente entre les différents comptes",
+        "B": "La gestion transversale, qui nécessite des compétences spécialisées pour coordonner efficacement la supervision de plusieurs comptes gérés par un seul gestionnaire",
+        "C": "La gestion intégrée, qui nécessite des capacités analytiques pour assurer la cohérence des décisions d'investissement à travers tous les comptes du client",
+        "D": "La gestion centralisée, qui demande des compétences avancées en coordination pour superviser l'ensemble du portefeuille et optimiser la performance globale"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La gestion transversale est le terme réglementaire spécifique désignant la situation où un seul gestionnaire de patrimoine supervise plusieurs comptes gérés pour un même client. Cette approche requiert effectivement des compétences spécialisées particulières pour coordonner efficacement les différents comptes, assurer la cohérence des stratégies et optimiser la supervision globale. Les autres termes (consolidée, centralisée, intégrée) ne sont pas les désignations reconnues pour cette structure de gestion.",
+      "concept_tested": "Gestion transversale et ses exigences en matière de compétences",
+      "difficulty_notes": "Exige de comprendre non seulement la définition mais aussi les implications pratiques en termes de compétences requises pour le gestionnaire.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La gestion consolidée semble logique puisqu'on consolide plusieurs comptes, et l'harmonisation des stratégies est effectivement importante dans ce contexte"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le terme centralisé évoque bien l'idée d'un seul gestionnaire coordonnant tout, et les compétences mentionnées sont pertinentes pour ce type de supervision"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "L'intégration suggère un lien entre les comptes et la cohérence des décisions est un objectif réel de cette approche de gestion de patrimoine"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:50:27.027726",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:50:27.453033",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 3,
+  "timestamp": "2026-01-09T12:50:27.453033",
+  "normalization_stats": {
+    "length_balanced": 3,
+    "distribution_balanced": false
+  }
+}

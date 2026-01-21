@@ -1,0 +1,92 @@
+--- Page 1 ---
+Titres d’emprunt :
+détermination du cours, 22
+volatilité et stratégies
+SOMMAIRE
+Dans ce chapitre, nous vous présentons le lien entre la volatilité des cours, le temps à courir jusqu’à l’échéance, le
+rendement et le taux d’intérêt nominal. Nous décrivons également le fonctionnement des stratégies de gestion
+active et passive des titres d’emprunt.
+OBJECTIFS D’APPRENTISSAGE CONTENU
+1 |Expliquer le rôle des écarts de rendement Détermination du cours sur le
+et de la courbe de rendement des titres marché obligataire
+du gouvernement du Canada dans la
+détermination du cours des titres d’emprunt.
+2 |Décrire le lien entre la volatilité des cours, Volatilité du cours des obligations
+le temps à courir jusqu’à l’échéance, le
+rendement et le taux d’intérêt nominal.
+3 |Comparer les caractéristiques des stratégies Stratégies relatives aux titres d’emprunt
+de gestion active et passive des titres
+d’emprunt.
+© CSI
+
+--- Page 2 ---
+22 • 2 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+TERMES CLÉS
+La liste des termes clés cible certains concepts importants abordés dans le manuel. Ces termes clés
+figurent en caractères gras dans chaque chapitre, pour vous aider à orienter vos efforts vers ces notions
+importantes.
+arbitrage d’écarts intermarché échelonnement
+arbitrage d’écarts intramarché indexation
+concordance des flux de trésorerie méthode d’échantillonnage stratifié
+convexité méthode d’optimisation
+convexité négative opérations sur le marché libre
+duration politique relative aux taux d’intérêt
+duration de Macaulay stratégie active
+duration en dollars stratégie de placement à des fins particulières
+duration modifiée stratégie passive
+duration modifiée du portefeuille théorie de l’écart de crédit
+écart de crédit théorie de la volatilité des taux d’intérêt
+© CSI
+
+--- Page 3 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 3
+INTRODUCTION
+Ces titres représentent une composante de faible volatilité et de faible risque pour leurs portefeuilles. Les titres
+d’emprunt assurent en outre la diversification et l’efficience d’un portefeuille.
+Avant de commencer, lisez le scénario ci-dessous, qui soulève certaines questions que vous pourriez vous poser
+au sujet de la détermination du cours, de la volatilité et des stratégies liées aux titres d’emprunt. Réfléchissez à
+ces questions, mais ne vous inquiétez pas si les réponses ne viennent pas facilement. À la fin du chapitre, nous
+reviendrons sur ce scénario et apporterons des réponses récapitulant ce que vous aurez appris dans ce chapitre.
+COMPRENDRE LES TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET
+STRATÉGIES
+Votre client, Guy Miller, aimerait en savoir plus sur la volatilité et les stratégies relatives aux titres d’emprunt,
+afin de pouvoir éventuellement être à l’aise avec un portefeuille de titres individuels.
+• Quels sont les principaux moyens pour améliorer les rendements et réduire la volatilité des portefeuilles de titres
+d’emprunt?
+• Sachant que l’expérience de placement de l’investisseur dépend de la stratégie utilisée en matière de titres
+d’emprunt, et que chaque stratégie comporte des avantages, qu’est-ce qu’un client comme Guy devrait savoir
+afin de prendre des décisions éclairées pour son portefeuille?
+DÉTERMINATION DU COURS SUR LE MARCHÉ OBLIGATAIRE
+1 |Expliquer le rôle des écarts de rendement et de la courbe de rendement des titres du gouvernement du
+Canada dans la détermination du cours des titres d’emprunt.
+La courbe de rendement des titres du gouvernement canadien représente le rendement à l’échéance des sept
+émissions de référence du gouvernement du Canada : les bons du Trésor à trois mois, à six mois et à un an, et les
+obligations à deux ans, à cinq ans, à 10 ans et à 30 ans. Ces titres sont émis lors d’enchères qui se tiennent sur une
+base régulière. Lorsqu’un nouveau titre de référence est émis, il appartient à la nouvelle émission de référence pour
+cette échéance. Il supplante de ce fait les précédentes, qui entrent alors dans la catégorie des anciennes émissions.
+En raison du pouvoir du gouvernement du Canada de lever des impôts et d’imprimer des billets, ses obligations
+sont réputées ne comporter aucun risque de crédit. Aucun autre émetteur ne peut donc emprunter des dollars
+canadiens à un taux plus bas que le gouvernement du Canada. Par conséquent, les obligations d’anciennes émissions
+du gouvernement du Canada et les obligations émises par une entité autre que le gouvernement du Canada
+se négocient à un cours comportant un écart de rendement par rapport au cours de l’émission de référence du
+gouvernement du Canada.
+Le risque de crédit revêt une importance primordiale sur le marché obligataire. Tous les émetteurs autres que le
+gouvernement du Canada sont réputés comporter un certain degré de risque de crédit, même s’ils obtiennent la
+cote de crédit AAA que les agences d’évaluation du crédit accordent aux titres d’emprunt du gouvernement du
+Canada libellés en dollars canadiens. Une portion de l’écart de rendement servant à déterminer le cours d’une
+obligation émise par une entité autre que le gouvernement du Canada représente l’évaluation du risque de crédit de
+l’émetteur qu’en fait le marché.
+Nous reviendrons sur l’écart de rendement après avoir expliqué la détermination du rendement des titres du
+gouvernement du Canada.
+© CSI
+
+--- Page 4 ---
+22 • 4 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+DYNAMIQUE DE LA COURBE DE RENDEMENT DES TITRES
+DU GOUVERNEMENT DU CANADA
+Différentes théories relatives à la structure par terme des taux d’intérêt tentent d’expliquer la forme que peut
+prendre une courbe de rendement. Ces théories n’expliquent pas toutefois ce qui crée les anticipations de taux
+d’intérêt. Elles n’expliquent pas non plus les événements précis qui déclenchent des changements plus ou moins
+temporaires dans la forme d’une courbe.
+Au fil du temps, la courbe de rendement s’accentue, s’aplatit, s’inverse et prend parfois une forme irrégulière.
+Cette évolution

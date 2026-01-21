@@ -1,0 +1,103 @@
+iée prévoit une baisse de cours
+à 92,21 $ alors que le cours diminue en réalité à 92,56 $. Dans les deux cas, le cours prévu selon le calcul
+de la duration modifiée est inférieur au cours réel.
+© CSI
+
+--- Page 19 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 19
+DURATION MODIFIÉE
+Quelle obligation a la plus longue duration modifiée? Faites l’activité d’apprentissage en ligne pour
+évaluer vos connaissances.
+CONVEXITÉ
+L’asymétrie des changements de cours exprimés en pourcentage, dont la duration modifiée ne peut tenir compte,
+est directement liée à la convexité de la courbe cours-rendement. La figure 22.2 illustre la convexité de la courbe,
+ainsi que la ligne droite de la duration modifiée.
+REMARQUE
+Bien que la convexité soit décrite et appliquée dans cette section, le calcul réel dépasse la portée du cours et
+n’est pas matière à examen.
+Figure 22.2 | Illustration graphique de la duration et véritable relation cours-rendement
+Rendement
+© CSI
+sruoC
+Cours réel de l’obligation
+Marge
+d’erreur
+Cours approximatif
+de l’obligation, à
+partir de la duration Marge
+d’erreur
+La ligne droite représentant la duration est tangente à la courbe cours-rendement. En déplaçant le point de
+tangence à un point quelconque de la ligne droite, on peut estimer le nouveau cours de l’obligation pour une
+variation donnée de rendement. On peut ensuite utiliser le nouveau cours pour calculer un changement de cours
+en pourcentage.
+Lorsque les variations de rendement sont peu importantes, la ligne droite est un bon indicateur du changement
+de cours de l’obligation, car elle est près de la courbe cours-rendement. Toutefois, quand les variations de
+rendement sont plus importantes, les cours estimatifs sont de plus en plus erronés. La figure 22.2 confirme deux
+caractéristiques de la duration :
+• À mesure que le rendement diminue, la hausse de cours enregistrée est plus forte que le montant prévu par la
+ligne droite. En d’autres termes, la duration sous-estime le nouveau cours.
+• À mesure que le rendement augmente, la baisse de cours enregistrée est moins forte que le montant prévu par
+la ligne droite. Ici encore, la duration sous-estime le nouveau cours.
+
+--- Page 20 ---
+22 • 20 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+On peut améliorer le calcul de la duration en le rajustant pour tenir compte de la convexité de la courbe cours-
+rendement. L’outil utilisé à cette fin est la convexité de l’obligation. En ajoutant au pourcentage de changement
+de cours calculé à partir de la duration le pourcentage de rajustement imputable à la convexité, on obtient une
+estimation beaucoup plus juste du pourcentage de changement de cours. Si on connaît la convexité de l’obligation,
+l’équation 22.6 peut servir à calculer le pourcentage de rajustement imputable à la convexité.
+Équation 22.6 – Ajustement de la convexité
+Pourcentage de changement approximatif de cours imputable à la convexité
+=
+Convexité ´(Dy)2
+´100
+2
+EXEMPLE
+Une obligation à 10 ans à intérêt de 5 % payable semestriellement a une duration de 7,80 lorsque son rendement
+est de 5 %. La convexité de cette obligation est de 73,63. Si on introduit ce chiffre dans l’équation 22.6 et qu’on
+ajoute le résultat de l’équation au pourcentage de changement de cours imputable à la duration, on obtient un
+pourcentage de changement de cours estimatif de 3,99 % pour une baisse de rendement à 4,5 %. Voici le calcul :
+Pourcentage approximatif de cours d'une obligation
+= 7,80´(-0,005)´100 = 3,90%
+Pourcentage de changement approximatif de cours imputable à la convexité
+=
+73,63 ´(-0,005)2
+´100 = 0,09%
+2
+En additionnant les deux pourcentages de changement, on obtient une estimation du pourcentage total de
+changement de cours, comme suit :
+3,90 % + 0,09 % = 3,99 %
+Si le cours de l’obligation était au départ de 100 $, son cours estimatif, pour une baisse de rendement à 4,5 %,
+sera de 103,99 $. D’après le tableau 22.5, on constate que ce cours correspond au cours d’une obligation qui
+rapporte un rendement de 4,5 %.
+Voici les propriétés de la convexité dans le cas des obligations sans option enchâssée :
+• Un changement de valeur imputable à la convexité est toujours un chiffre positif.
+• Pour une série d’obligations dont le taux d’intérêt nominal et le rendement à l’échéance sont identiques, plus le
+temps à courir jusqu’à l’échéance est important, plus la convexité est importante.
+Dans la prochaine section, vous verrez que les titres d’emprunt avec options enchâssées peuvent parfois avoir une
+convexité négative. Dans ce cas, pour une variation de rendement donnée, le calcul de la duration conduit à une
+surestimation du cours du titre.
+VOLATILITÉ DU COURS D’OBLIGATIONS AVEC OPTIONS ENCHÂSSÉES
+Les options de remboursement par anticipation et les options d’encaissement par anticipation influent sur la
+relation cours-rendement des obligations. Dans le cas d’une obligation remboursable par anticipation, si les taux
+de rendement du marché sont élevés, il y a peu de chances qu’il y ait remboursement anticipé. Les caractéristiques
+de volatilité du cours seront donc semblables à celles d’une obligation équivalente mais sans option enchâssée.
+Toutefois, en deçà d’un certain seuil de rendement, le risque que l’émetteur rembourse l’obligation augmente.
+À mesure que les taux poursuivent leur descente, ce risque s’accroît et limite la hausse de cours de l’obligation.
+La figure 22.3 illustre ce phénomène.
+© CSI
+
+--- Page 21 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 21
+Figure 22.3 | Relation cours-rendement d’une obligation remboursable par anticipation
+Rendement
+© CSI
+sruoC
+Légende :
+Obligation non remboursable
+par anticipation
+Obligation remboursable
+par anticipation
+La portion horizontale de l’obligation remboursable par anticipation indique un plafonnement des hausses de cours.
+Ce plafonnement signifie que l’obligation remboursable par anticipation a une convexité négative en deçà d’un
+certain rendement. Autrement d

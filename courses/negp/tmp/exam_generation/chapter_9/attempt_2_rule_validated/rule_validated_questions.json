@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Parmi les affirmations suivantes concernant les objectifs de la planification fiscale pour les clients canadiens, laquelle est INCORRECTE?",
+      "options": {
+        "A": "La planification fiscale consiste principalement \u00e0 diff\u00e9rer l'imp\u00f4t vers les ann\u00e9es de retraite.",
+        "B": "La planification fiscale vise surtout \u00e0 maximiser les d\u00e9ductions pour r\u00e9duire le revenu imposable.",
+        "C": "La planification fiscale cherche \u00e0 convertir les revenus ordinaires en gains en capital imposables.",
+        "D": "La planification fiscale vise \u00e0 \u00e9liminer compl\u00e8tement la charge fiscale des contribuables \u00e0 revenu \u00e9lev\u00e9."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. La planification fiscale ne vise jamais \u00e0 \u00e9liminer compl\u00e8tement la charge fiscale, ce qui serait irr\u00e9aliste et potentiellement ill\u00e9gal. L'objectif est plut\u00f4t de minimiser l\u00e9galement l'imp\u00f4t par des strat\u00e9gies comme le fractionnement du revenu, l'utilisation des r\u00e9gimes enregistr\u00e9s, et l'optimisation des d\u00e9ductions. Les conseillers doivent guider leurs clients vers une r\u00e9duction l\u00e9gitime de l'imp\u00f4t tout en respectant les obligations fiscales.",
+      "concept_tested": "Principes fondamentaux de la r\u00e9duction d'imp\u00f4t et r\u00f4le du conseiller",
+      "difficulty_notes": "La difficult\u00e9 r\u00e9side dans la nuance entre 'r\u00e9duire' et '\u00e9liminer' l'imp\u00f4t, une distinction importante pour comprendre les limites \u00e9thiques et l\u00e9gales de la planification fiscale.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le report d'imp\u00f4t est effectivement une strat\u00e9gie importante de planification fiscale (REER, etc.), mais ce n'est qu'une technique parmi d'autres, pas l'objectif principal global."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Maximiser les d\u00e9ductions est une tactique l\u00e9gitime de planification fiscale, mais cela repr\u00e9sente seulement un aspect plut\u00f4t que l'objectif global de minimisation l\u00e9gale de l'imp\u00f4t."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La conversion du revenu ordinaire en gains en capital (impos\u00e9s \u00e0 50%) est une strat\u00e9gie valide de planification fiscale, mais elle constitue une technique sp\u00e9cifique plut\u00f4t que l'objectif fondamental."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:21:28.389262",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:21:28.467298",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 1,
+  "timestamp": "2026-01-09T12:21:28.467298"
+}

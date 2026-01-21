@@ -1,0 +1,165 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre, 70 ans, est un avocat \u00e0 la retraite b\u00e9n\u00e9ficiant d'un r\u00e9gime de retraite \u00e0 prestations d\u00e9termin\u00e9es. Son \u00e9pouse Ruth, 65 ans, poss\u00e8de un REER qu'elle n'a pas encore converti. Concernant les comptes \u00e0 imp\u00f4t diff\u00e9r\u00e9 du couple, quelle mesure importante Pierre doit-il avoir prise avant la fin de l'ann\u00e9e de ses 71 ans?",
+      "options": {
+        "A": "Convertir le REER de Ruth en FERR avant le 31 d\u00e9cembre de l'ann\u00e9e de ses 71 ans",
+        "B": "Convertir son REER en FERR ou en rente avant le 31 d\u00e9cembre de l'ann\u00e9e de ses 71 ans",
+        "C": "Effectuer un retrait minimal obligatoire de son FERR avant le 31 d\u00e9cembre",
+        "D": "Transf\u00e9rer son REER au REER de son conjoint pour reporter la conversion"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La l\u00e9gislation fiscale canadienne exige que tout d\u00e9tenteur de REER convertisse son compte en FERR ou en rente viag\u00e8re au plus tard le 31 d\u00e9cembre de l'ann\u00e9e o\u00f9 il atteint 71 ans. Pierre ayant 70 ans, il doit obligatoirement effectuer cette conversion avant la fin de l'ann\u00e9e de ses 71 ans, faute de quoi la totalit\u00e9 du solde de son REER deviendrait imposable comme revenu. Le fait que Ruth n'ait que 65 ans lui laisse encore plusieurs ann\u00e9es avant d'\u00eatre assujettie \u00e0 cette m\u00eame obligation.",
+      "concept_tested": "R\u00e8gles de conversion obligatoire des REER \u00e0 71 ans",
+      "difficulty_notes": "Le candidat doit conna\u00eetre l'\u00e2ge limite de conversion des REER et les cons\u00e9quences du non-respect de cette r\u00e8gle.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'\u00e2ge limite de Pierre avec celui de Ruth, pensant que la conversion doit se faire \u00e0 71 ans pour Ruth \u00e9galement, alors qu'elle n'a que 65 ans"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre l'obligation de conversion du REER avec l'obligation de retrait minimal du FERR, appliquant une r\u00e8gle correcte mais dans le mauvais contexte temporel"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'un transfert au conjoint plus jeune permet de reporter l'\u00e9ch\u00e9ance de conversion, confondant avec les cotisations au REER du conjoint qui sont possibles jusqu'\u00e0 ses 71 ans"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:24:15.842469",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:24:15.920504",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un employeur offre un REER collectif \u00e0 ses employ\u00e9s plut\u00f4t qu'un r\u00e9gime de pension agr\u00e9\u00e9. Quelle est la principale diff\u00e9rence entre ces deux types de r\u00e9gimes en ce qui concerne l'impact sur les droits de cotisation REER de l'employ\u00e9?",
+      "options": {
+        "A": "Les cotisations au REER collectif g\u00e9n\u00e8rent un facteur d'\u00e9quivalence qui r\u00e9duit les droits REER, tout comme les cotisations \u00e0 un RPA",
+        "B": "Les cotisations \u00e0 un RPA r\u00e9duisent directement les droits REER de l'ann\u00e9e courante, tandis que le REER collectif g\u00e9n\u00e8re un facteur d'\u00e9quivalence",
+        "C": "Les cotisations au REER collectif ne r\u00e9duisent pas les droits de cotisation REER de l'employ\u00e9, contrairement aux cotisations \u00e0 un RPA",
+        "D": "Les cotisations au REER collectif r\u00e9duisent les droits de cotisation REER de l'employ\u00e9, tandis que les cotisations \u00e0 un RPA r\u00e9duisent le facteur d'\u00e9quivalence"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les cotisations \u00e0 un REER collectif utilisent directement les droits de cotisation REER disponibles de l'employ\u00e9 pour l'ann\u00e9e en cours, exactement comme un REER individuel. En revanche, les cotisations \u00e0 un r\u00e9gime de pension agr\u00e9\u00e9 (RPA) g\u00e9n\u00e8rent un facteur d'\u00e9quivalence (FE) qui est calcul\u00e9 par l'employeur et d\u00e9clar\u00e9 \u00e0 l'Agence du revenu du Canada. Ce FE vient ensuite r\u00e9duire les droits de cotisation REER de l'employ\u00e9 pour l'ann\u00e9e suivante, refl\u00e9tant la valeur de la prestation de retraite accumul\u00e9e dans le RPA.",
+      "concept_tested": "Distinction entre REER collectif et r\u00e9gime de pension agr\u00e9\u00e9 (RPA)",
+      "difficulty_notes": "Requiert de comprendre les m\u00e9canismes distincts d'impact sur les droits de cotisation selon le type de r\u00e9gime.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les m\u00e9canismes, croyant que tous les r\u00e9gimes parrain\u00e9s par l'employeur g\u00e9n\u00e8rent un facteur d'\u00e9quivalence, sans distinguer REER collectif et RPA"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire \u00e0 tort que les REER collectifs sont trait\u00e9s diff\u00e9remment des REER individuels en mati\u00e8re de droits de cotisation disponibles"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les m\u00e9canismes entre REER collectif et RPA, confondant la r\u00e9duction imm\u00e9diate des droits avec le m\u00e9canisme du facteur d'\u00e9quivalence"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:24:13.849308",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:24:15.920504",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant les r\u00e9gimes de retraite d'employeur \u00e0 imp\u00f4t diff\u00e9r\u00e9, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les cotisations de l'employeur \u00e0 un r\u00e9gime de retraite sont imposables comme revenu d'emploi",
+        "B": "Les retraits d'un r\u00e9gime de retraite d'employeur sont toujours exempts d'imp\u00f4t \u00e0 la retraite",
+        "C": "Les placements dans un r\u00e9gime de retraite d'employeur sont impos\u00e9s annuellement sur les gains r\u00e9alis\u00e9s",
+        "D": "Les cotisations salariales vers\u00e9es au r\u00e9gime de retraite ne sont pas d\u00e9ductibles d'imp\u00f4t"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les r\u00e9gimes de retraite d'employeur \u00e0 imp\u00f4t diff\u00e9r\u00e9 permettent une croissance des placements \u00e0 l'abri de l'imp\u00f4t. Les gains en capital, dividendes et int\u00e9r\u00eats ne sont pas impos\u00e9s annuellement pendant la phase d'accumulation. L'imp\u00f4t n'est payable qu'au moment des retraits, g\u00e9n\u00e9ralement \u00e0 la retraite lorsque le taux marginal d'imposition est souvent plus bas.",
+      "concept_tested": "Avantages fiscaux des r\u00e9gimes de retraite d'employeur",
+      "difficulty_notes": "Question pi\u00e8ge testant la compr\u00e9hension du report d'imp\u00f4t versus l'imposition courante des placements.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre avec les r\u00e8gles d'imposition des revenus d'emploi ordinaires, alors que les cotisations patronales aux r\u00e9gimes enregistr\u00e9s constituent un avantage imposable diff\u00e9r\u00e9"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait mal comprendre l'avantage fiscal, croyant que le report d'imp\u00f4t signifie une exemption permanente plut\u00f4t qu'un simple diff\u00e9r\u00e9"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre avec les r\u00e8gles applicables aux comptes d'\u00e9pargne ordinaires, ignorant que les cotisations aux r\u00e9gimes enregistr\u00e9s sont g\u00e9n\u00e9ralement d\u00e9ductibles"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:24:14.521566",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:24:15.920504",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 3,
+  "timestamp": "2026-01-09T12:24:15.920504"
+}

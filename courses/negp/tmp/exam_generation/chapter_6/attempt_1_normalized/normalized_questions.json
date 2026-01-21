@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine rencontre un couple non marié qui cohabite depuis 5 ans. Ils souhaitent comprendre les différences entre leur situation actuelle et celle d'un couple marié en cas de rupture. Quelle affirmation distingue le mieux les droits des conjoints non mariés par rapport aux conjoints mariés en Ontario?",
+      "options": {
+        "A": "Le partage des biens relève de la compétence fédérale pour tous les couples, tandis que la garde des enfants et la pension alimentaire relèvent de la compétence provinciale, ce qui crée une distinction importante entre conjoints mariés et non mariés.",
+        "B": "Les questions portant sur le partage des biens matrimoniaux relèvent de la compétence provinciale et ne s'appliquent pas automatiquement aux conjoints non mariés, tandis que la garde des enfants et la pension alimentaire pour enfants relèvent de la compétence provinciale pour les deux types de couples.",
+        "C": "Les conjoints non mariés peuvent réclamer une part égale des biens acquis durant la cohabitation selon la common law ontarienne, mais contrairement aux conjoints mariés, ils doivent d'abord démontrer une intention claire de partage des biens.",
+        "D": "Les conjoints non mariés ont les mêmes droits au partage des biens que les conjoints mariés après trois ans de cohabitation en Ontario, mais doivent prouver une contribution financière directe aux biens pour déclencher leur partage automatique lors de la rupture."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. En Ontario, la Loi sur le droit de la famille prévoit le partage automatique des biens matrimoniaux uniquement pour les couples mariés, relevant de la compétence provinciale. Les conjoints non mariés n'ont pas accès automatiquement à ce régime de partage, même après plusieurs années de cohabitation. Toutefois, la garde des enfants, l'accès et la pension alimentaire pour enfants relèvent de la compétence provinciale pour tous les couples, mariés ou non, dès qu'il y a des enfants communs. Cette distinction fondamentale protège différemment les intérêts patrimoniaux selon le statut matrimonial.",
+      "concept_tested": "Distinction entre les droits des conjoints mariés et non mariés en droit de la famille",
+      "difficulty_notes": "La distinction entre compétences fédérales et provinciales et leur application différente selon le statut matrimonial crée une complexité qui nécessite une compréhension nuancée du droit de la famille.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la définition de conjoint de fait pour la pension alimentaire (3 ans de cohabitation) avec les droits au partage des biens, croyant qu'un seuil temporel accorde automatiquement ces droits"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que certains aspects du droit de la famille relèvent du fédéral en raison de la Loi sur le divorce qui régit certaines questions matrimoniales, confondant les champs de compétence"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que les doctrines de fiducie par interprétation ou d'enrichissement injustifié créent un droit automatique similaire au régime matrimonial, ne comprenant pas que ces recours exigent une preuve substantielle sans application automatique"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:12:56.860274",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:13:15.062387",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Linda, cliente de longue date, informe son conseiller qu'elle se sépare de son mari Tony après 10 ans de mariage. Elle a signé un contrat de mariage avant leur union et a sacrifié sa carrière pour élever leurs enfants. Parmi les éléments suivants concernant la planification financière en cas de séparation, lequel est INCORRECT?",
+      "options": {
+        "A": "Le conseiller peut évaluer la situation financière globale de Linda mais doit référer à un avocat pour l'interprétation du contrat de mariage.",
+        "B": "Le conseiller en gestion de patrimoine peut se substituer à un avocat spécialisé en droit de la famille pour interpréter le contrat de mariage et conseiller Linda sur ses droits.",
+        "C": "Le conseiller devrait recommander à Linda de renoncer à ses droits découlant du contrat de mariage puisqu'elle a sacrifié sa carrière pendant 10 ans.",
+        "D": "Le conseiller doit analyser les implications fiscales de la séparation sans tenir compte du contrat de mariage signé avant l'union du couple."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le conseiller en gestion de patrimoine ne peut jamais se substituer à un avocat spécialisé en droit de la famille pour interpréter un contrat de mariage. Lors d'une séparation, le conseiller doit évaluer les implications financières et fiscales, mais l'interprétation juridique du contrat de mariage relève exclusivement de l'expertise d'un avocat en droit familial. Le conseiller doit référer Linda à un professionnel juridique compétent pour cette analyse.",
+      "concept_tested": "Rôle du conseiller et limites de ses compétences en matière de droit de la famille",
+      "difficulty_notes": "Le piège réside dans la confusion entre le rôle d'évaluation du conseiller et le rôle de conseil juridique réservé aux avocats spécialisés.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le sacrifice de carrière annule automatiquement les dispositions du contrat de mariage, sans comprendre que seul un avocat peut analyser la validité et les implications juridiques du contrat."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait séparer l'analyse fiscale de l'analyse juridique, sans réaliser que le contrat de mariage influence directement le partage des biens et donc les implications fiscales, et qu'un avocat doit d'abord l'interpréter."
+        },
+        {
+          "error_type": "regle_correcte_bon_contexte",
+          "plausibility": "Cette option est en fait correcte et respecte les limites de compétence du conseiller. Un candidat inattentif pourrait la rejeter en pensant que la question cherche une action plus directive du conseiller."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:12:54.231879",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:13:15.062387",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Qu'est-ce qu'une entente de cohabitation dans le contexte du droit de la famille canadien?",
+      "options": {
+        "A": "Une déclaration unilatérale déposée au tribunal pour établir la reconnaissance légale d'une union de fait et accorder les mêmes droits successoraux qu'aux époux légalement mariés.",
+        "B": "Un contrat familial obligatoire pour tous les couples vivant ensemble depuis plus de deux ans, établissant automatiquement des droits patrimoniaux équivalents à ceux du mariage.",
+        "C": "Un accord formel entre conjoints mariés pour définir le partage des biens matrimoniaux et les obligations alimentaires en cas de séparation ou de divorce.",
+        "D": "Un contrat familial utilisé par les couples non mariés pour établir leurs droits et obligations, principalement pour protéger les familles des conflits et frictions potentielles en cas de rupture."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. L'entente de cohabitation est un contrat familial volontaire utilisé spécifiquement par les couples non mariés (conjoints de fait) pour définir leurs droits et obligations respectifs. Son objectif principal est de prévenir les conflits et frictions en cas de rupture en établissant clairement les arrangements financiers et patrimoniaux. Contrairement aux couples mariés qui bénéficient automatiquement de droits patrimoniaux définis par la loi, les conjoints de fait doivent utiliser ce type de contrat pour créer leurs propres règles.",
+      "concept_tested": "Définition et fonction des contrats familiaux - entente de cohabitation",
+      "difficulty_notes": "La question teste la compréhension précise de ce type de contrat par rapport aux autres contrats familiaux comme le contrat de mariage ou l'entente de séparation.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'entente de cohabitation avec le statut de conjoint de fait reconnu automatiquement après un certain délai dans certaines provinces, sans comprendre que l'entente reste un contrat volontaire."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'entente de cohabitation avec un contrat de mariage ou une convention matrimoniale, deux types distincts de contrats familiaux destinés aux couples mariés."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que l'entente de cohabitation est un document déposé au tribunal pour obtenir automatiquement les droits matrimoniaux, confondant la nature contractuelle bilatérale avec une procédure judiciaire unilatérale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:12:54.298159",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:13:15.063422",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Selon les estimations citées concernant le transfert de patrimoine intergénérationnel au Canada, quel montant sera transféré de la cohorte des plus de 75 ans vers la génération suivante dans les dix prochaines années?",
+      "options": {
+        "A": "350 milliards de dollars",
+        "B": "500 milliards de dollars",
+        "C": "750 milliards de dollars",
+        "D": "1 trillion de dollars"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les estimations citées dans le matériel indiquent précisément que 750 milliards de dollars seront transférés de la cohorte des plus de 75 ans vers la génération des 50 à 75 ans au cours des dix prochaines années au Canada. Ce montant représente un transfert de patrimoine intergénérationnel majeur qui pose des défis importants pour les conseillers financiers en matière de rétention d'actifs, puisque les héritiers peuvent choisir de confier leur héritage à d'autres institutions financières.",
+      "concept_tested": "Transfert de patrimoine intergénérationnel et ses implications pour la gestion de patrimoine",
+      "difficulty_notes": "Question de connaissance factuelle qui teste la mémorisation d'un chiffre clé pour comprendre l'ampleur du défi du transfert intergénérationnel dans la pratique de gestion de patrimoine.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre ce montant avec la valeur totale du patrimoine détenu par la cohorte des plus de 75 ans plutôt que le montant spécifique qui sera transféré dans les dix prochaines années"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait retenir un montant représentant environ la moitié du transfert réel, pensant peut-être à un transfert sur une période de cinq ans plutôt que dix ans"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre ce montant avec des estimations alternatives ou des données provenant d'études différentes sur le transfert intergénérationnel, ou penser à un montant net après impôts"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:13:14.988381",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:13:15.063422",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T12:13:15.063422",
+  "normalization_stats": {
+    "length_balanced": 4,
+    "distribution_balanced": false
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en placement explique \u00e0 son client les diff\u00e9rents \u00e9metteurs de titres d'emprunt au Canada. Le client demande quels organismes \u00e9mettent des titres constituant des obligations directes du gouvernement f\u00e9d\u00e9ral. Parmi les organismes suivants, lequel \u00e9met des titres qui sont des obligations directes du gouvernement f\u00e9d\u00e9ral?",
+      "options": {
+        "A": "Hydro-Qu\u00e9bec",
+        "B": "La Banque de d\u00e9veloppement du Canada (BDC)",
+        "C": "La Soci\u00e9t\u00e9 canadienne d'hypoth\u00e8ques et de logement (SCHL)",
+        "D": "La Banque du Canada"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La SCHL est une soci\u00e9t\u00e9 d'\u00c9tat f\u00e9d\u00e9rale dont les titres d'emprunt constituent des obligations directes du gouvernement du Canada. Cela signifie que le gouvernement f\u00e9d\u00e9ral garantit pleinement le remboursement de ces titres. D'autres organismes f\u00e9d\u00e9raux comme Financement agricole Canada, Exportation et D\u00e9veloppement Canada et la BDC b\u00e9n\u00e9ficient \u00e9galement de ce statut d'obligation directe.",
+      "concept_tested": "Classification des \u00e9metteurs de titres d'emprunt - obligations directes du gouvernement f\u00e9d\u00e9ral",
+      "difficulty_notes": "N\u00e9cessite de distinguer entre les diff\u00e9rents types d'\u00e9metteurs publics et de conna\u00eetre lesquels b\u00e9n\u00e9ficient de la garantie directe du gouvernement f\u00e9d\u00e9ral.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la Banque du Canada, institution centrale qui \u00e9met la monnaie et les bons du Tr\u00e9sor, avec les soci\u00e9t\u00e9s d'\u00c9tat dont les dettes sont garanties directement par le f\u00e9d\u00e9ral. Bien qu'elle soit f\u00e9d\u00e9rale, la Banque du Canada n'\u00e9met pas de titres d'emprunt constituant des obligations directes du gouvernement."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'une soci\u00e9t\u00e9 d'\u00c9tat importante comme Hydro-Qu\u00e9bec \u00e9met des obligations gouvernementales directes. Cependant, Hydro-Qu\u00e9bec est une soci\u00e9t\u00e9 provinciale du Qu\u00e9bec, pas f\u00e9d\u00e9rale, et ses obligations sont garanties par le gouvernement provincial, non f\u00e9d\u00e9ral."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconna\u00eetre que la BDC est effectivement un organisme f\u00e9d\u00e9ral dont les dettes sont des obligations directes du gouvernement f\u00e9d\u00e9ral. Cette r\u00e9ponse serait techniquement correcte selon la justification fournie, cr\u00e9ant une ambigu\u00eft\u00e9 avec la SCHL comme r\u00e9ponse attendue."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:35.196677",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:44:58.550505",
+        "issues_found": 1,
+        "warnings": 4,
+        "length_balanced": false
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la diff\u00e9rence fondamentale entre les titres adoss\u00e9s \u00e0 des cr\u00e9ances (TAC) et les obligations de soci\u00e9t\u00e9s traditionnelles en ce qui concerne leur garantie?",
+      "options": {
+        "A": "Les TAC sont garantis par une notation de cr\u00e9dit d'une agence sp\u00e9cialis\u00e9e, tandis que les obligations de soci\u00e9t\u00e9s sont garanties par les flux de tr\u00e9sorerie futurs anticip\u00e9s de l'entreprise \u00e9mettrice.",
+        "B": "Les TAC sont garantis par des d\u00e9riv\u00e9s de cr\u00e9dit et des swaps, tandis que les obligations de soci\u00e9t\u00e9s sont garanties par la performance boursi\u00e8re et la capitalisation de l'entreprise \u00e9mettrice.",
+        "C": "Les TAC sont garantis par une structure de titrisation avec rehaussement de cr\u00e9dit, tandis que les obligations de soci\u00e9t\u00e9s sont garanties par des actifs corporels sp\u00e9cifiques de la soci\u00e9t\u00e9 \u00e9mettrice.",
+        "D": "Les TAC sont garantis par des blocs d'actifs financiers (cr\u00e9ances hypoth\u00e9caires, cartes de cr\u00e9dit, pr\u00eats automobiles), tandis que les obligations de soci\u00e9t\u00e9s sont garanties par le cr\u00e9dit g\u00e9n\u00e9ral de la soci\u00e9t\u00e9 \u00e9mettrice."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les titres adoss\u00e9s \u00e0 des cr\u00e9ances (TAC) sont des instruments dont la valeur et les paiements proviennent directement d'un portefeuille sp\u00e9cifique d'actifs financiers sous-jacents (cr\u00e9ances hypoth\u00e9caires, pr\u00eats automobiles, cr\u00e9ances de cartes de cr\u00e9dit). En revanche, les obligations de soci\u00e9t\u00e9s traditionnelles sont des titres de cr\u00e9ance non garantis dont le remboursement d\u00e9pend de la capacit\u00e9 g\u00e9n\u00e9rale de l'\u00e9metteur \u00e0 honorer ses obligations, sans affectation d'actifs sp\u00e9cifiques. Cette distinction fondamentale explique pourquoi l'analyse de cr\u00e9dit diff\u00e8re substantiellement entre ces deux types de titres.",
+      "concept_tested": "Distinction entre types de garanties des titres d'emprunt",
+      "difficulty_notes": "Requiert la compr\u00e9hension des structures de garantie diff\u00e9rentes et leur impact sur le profil de risque.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la notation de cr\u00e9dit (qui \u00e9value le risque) avec la garantie elle-m\u00eame, et associer les flux de tr\u00e9sorerie aux obligations traditionnelles sans distinguer la nature de la garantie sous-jacente."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconna\u00eetre correctement que les TAC utilisent la titrisation, mais confondre le rehaussement de cr\u00e9dit (m\u00e9canisme de protection) avec la garantie de base, et croire que les obligations sont des titres garantis par des actifs sp\u00e9cifiques."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les instruments financiers complexes parfois utilis\u00e9s dans la structuration des TAC avec leur garantie fondamentale, et associer incorrectement la valeur boursi\u00e8re \u00e0 la garantie des obligations."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:37.765829",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:44:58.550505",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Guy Miller souhaite diversifier son portefeuille avec des titres d'emprunt \u00e9mis par diff\u00e9rents paliers de gouvernement au Canada. Parmi les affirmations suivantes concernant les titres d'emprunt gouvernementaux, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les titres du gouvernement f\u00e9d\u00e9ral sont consid\u00e9r\u00e9s sans risque de d\u00e9faut au Canada.",
+        "B": "Les bons du Tr\u00e9sor f\u00e9d\u00e9raux sont \u00e9mis avec des \u00e9ch\u00e9ances maximales de 364 jours.",
+        "C": "Les titres \u00e9mis par les gouvernements provinciaux sont garantis par des actifs pr\u00e9cis de la province.",
+        "D": "Les obligations d'\u00e9pargne du Canada peuvent \u00eatre rachet\u00e9es en tout temps sans p\u00e9nalit\u00e9."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les titres \u00e9mis par les gouvernements provinciaux ne sont pas garantis par des actifs pr\u00e9cis mais plut\u00f4t par la foi et le cr\u00e9dit g\u00e9n\u00e9ral de la province \u00e9mettrice. Il s'agit d'obligations non garanties qui reposent sur la capacit\u00e9 fiscale et la solvabilit\u00e9 globale de la province. Cette caract\u00e9ristique distingue les titres gouvernementaux des obligations corporatives qui peuvent \u00eatre garanties par des actifs sp\u00e9cifiques.",
+      "concept_tested": "Caract\u00e9ristiques des titres d'emprunt gouvernementaux - nature de la garantie",
+      "difficulty_notes": "Question de type 'trouver l'incorrect' qui teste la compr\u00e9hension des m\u00e9canismes de garantie des titres gouvernementaux.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre avec les anciennes Obligations d'\u00e9pargne du Canada (OEC) qui avaient effectivement cette caract\u00e9ristique de rachat flexible, mais le programme a \u00e9t\u00e9 abandonn\u00e9 en 2017."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est correcte pour les bons du Tr\u00e9sor canadiens, ce qui la rend plausible comme \u00e9nonc\u00e9 v\u00e9ridique dans un contexte o\u00f9 on cherche l'affirmation incorrecte."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est vraie concernant les titres f\u00e9d\u00e9raux canadiens, ce qui la rend attractive pour un candidat qui cherche l'\u00e9nonc\u00e9 incorrect mais ne lit pas attentivement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:35.612685",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:44:58.551504",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Parmi les affirmations suivantes concernant l'ordre de priorit\u00e9 de remboursement en cas de faillite d'une soci\u00e9t\u00e9, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les dettes fiscales et salariales sont rembours\u00e9es avant les cr\u00e9anciers",
+        "B": "Les obligations convertibles ont priorit\u00e9 sur les actions privil\u00e9gi\u00e9es",
+        "C": "Les actionnaires privil\u00e9gi\u00e9s sont rembours\u00e9s avant les obligations non garanties",
+        "D": "Les cr\u00e9anciers garantis sont rembours\u00e9s avant les actionnaires ordinaires"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. L'ordre de priorit\u00e9 en cas de faillite est strictement hi\u00e9rarchis\u00e9 : (1) cr\u00e9ances prioritaires, (2) cr\u00e9anciers garantis, (3) obligations non garanties, (4) actions privil\u00e9gi\u00e9es, (5) actions ordinaires. L'affirmation que les actionnaires privil\u00e9gi\u00e9s sont rembours\u00e9s avant les obligations non garanties inverse cet ordre et est donc incorrecte. Les porteurs d'obligations, m\u00eame non garanties, conservent toujours la priorit\u00e9 sur tous les actionnaires.",
+      "concept_tested": "Ordre de priorit\u00e9 de remboursement de la structure du capital",
+      "difficulty_notes": "Confusion fr\u00e9quente entre le terme 'privil\u00e9gi\u00e9' qui sugg\u00e8re une priorit\u00e9 et la r\u00e9alit\u00e9 de la structure du capital o\u00f9 les dettes passent avant les actions.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est vraie et respecte l'ordre de priorit\u00e9, mais la question demande l'affirmation INCORRECTE. Un candidat press\u00e9 pourrait s\u00e9lectionner une affirmation vraie sans lire attentivement la consigne."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les obligations convertibles sont effectivement des titres d'emprunt qui ont priorit\u00e9 sur les actions privil\u00e9gi\u00e9es, rendant cette affirmation vraie. Un candidat pourrait confondre la nature hybride de ces instruments et croire que c'est incorrect."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette affirmation est correcte car les cr\u00e9ances prioritaires (fiscales, salariales) sont effectivement au rang 1, avant les cr\u00e9anciers garantis. Un candidat pourrait penser que cette inversion de l'ordre habituel est incorrecte."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:57.011138",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:44:58.551504",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Un gestionnaire de portefeuille examine un titre d'emprunt remboursable par anticipation dont le rendement cot\u00e9 est de 4,5%. Que repr\u00e9sente ce rendement cot\u00e9 pour ce type de titre?",
+      "options": {
+        "A": "Le rendement approximatif jusqu'\u00e0 la date de remboursement anticip\u00e9, supposant que l'\u00e9metteur exercera son option de rachat",
+        "B": "Le rendement au pire sc\u00e9nario, calcul\u00e9 en comparant tous les rendements possibles selon diff\u00e9rentes dates de rachat",
+        "C": "Le rendement jusqu'\u00e0 l'\u00e9ch\u00e9ance finale, en supposant que l'\u00e9metteur n'exercera pas son option de rachat anticip\u00e9",
+        "D": "Le rendement courant bas\u00e9 uniquement sur le coupon annuel divis\u00e9 par le prix actuel du titre sur le march\u00e9"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Pour les titres remboursables par anticipation (callable bonds), le rendement cot\u00e9 repr\u00e9sente g\u00e9n\u00e9ralement le rendement jusqu'au rachat (yield-to-call), qui suppose que l'\u00e9metteur exercera son option de remboursement anticip\u00e9 \u00e0 la premi\u00e8re date possible. Cette convention refl\u00e8te la r\u00e9alit\u00e9 \u00e9conomique : lorsque les taux d'int\u00e9r\u00eat baissent, l'\u00e9metteur a int\u00e9r\u00eat \u00e0 racheter l'obligation pour se refinancer \u00e0 moindre co\u00fbt. Le rendement cot\u00e9 int\u00e8gre donc cette probabilit\u00e9 de remboursement anticip\u00e9 plut\u00f4t que de supposer une d\u00e9tention jusqu'\u00e0 l'\u00e9ch\u00e9ance finale.",
+      "concept_tested": "Rendement des obligations remboursables par anticipation",
+      "difficulty_notes": "Distinction subtile entre le rendement \u00e0 l'\u00e9ch\u00e9ance standard et le rendement au remboursement pour les obligations avec clause de rachat anticip\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le rendement cot\u00e9 d'une obligation callable avec le yield-to-maturity (YTM) standard, qui suppose la d\u00e9tention jusqu'\u00e0 l'\u00e9ch\u00e9ance finale sans remboursement anticip\u00e9"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique correctement le concept de yield-to-worst, mais ce n'est pas ce que repr\u00e9sente syst\u00e9matiquement le rendement cot\u00e9, m\u00eame si c'est une mesure importante pour ces titres"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser au rendement courant (current yield), qui est une mesure simplifi\u00e9e mais ne tient pas compte du remboursement anticip\u00e9 ni de la valeur temporelle"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:44:58.475163",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:44:58.552530",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 5,
+  "timestamp": "2026-01-09T12:44:58.552530"
+}

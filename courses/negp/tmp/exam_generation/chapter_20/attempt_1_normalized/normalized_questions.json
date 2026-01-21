@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un client vous demande d'expliquer la différence entre les dividendes réguliers et les dividendes supplémentaires. Quelle affirmation distingue le mieux ces deux types de dividendes?",
+      "options": {
+        "A": "Les dividendes réguliers sont versés de façon récurrente et prévisible, tandis que les dividendes supplémentaires sont versés exceptionnellement lorsque l'entreprise dispose d'un excédent de trésorerie sans occasion d'investissement.",
+        "B": "Les dividendes réguliers sont versés en espèces selon un calendrier fixe, tandis que les dividendes supplémentaires sont généralement versés sous forme d'actions gratuites pour préserver la liquidité de l'entreprise.",
+        "C": "Les dividendes réguliers sont imposés comme revenus ordinaires, tandis que les dividendes supplémentaires bénéficient d'un traitement fiscal avantageux car ils proviennent de gains en capital réalisés par l'entreprise.",
+        "D": "Les dividendes réguliers sont déterminés par le conseil d'administration à chaque trimestre, tandis que les dividendes supplémentaires doivent être approuvés par vote des actionnaires lors d'une assemblée générale extraordinaire."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les dividendes réguliers constituent une politique de distribution stable et récurrente que le conseil d'administration maintient généralement constante, permettant aux investisseurs de prévoir leurs flux de revenus. Les dividendes supplémentaires (ou spéciaux) sont versés de manière ponctuelle lorsque l'entreprise génère des profits exceptionnels ou dispose d'excédents de trésorerie qu'elle ne peut réinvestir de façon profitable. Cette distinction est fondamentale car elle reflète la stratégie financière de l'entreprise et influence les attentes des investisseurs.",
+      "concept_tested": "Distinction entre les types de dividendes - politique de dividende",
+      "difficulty_notes": "La distinction est subtile car les deux types peuvent être versés en espèces; la différence réside dans la prévisibilité et les circonstances du versement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la distinction entre types de dividendes avec le traitement fiscal des dividendes, pensant que les dividendes supplémentaires ont un statut fiscal différent en raison de leur nature exceptionnelle."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les dividendes supplémentaires avec les dividendes en actions, pensant que la forme de paiement diffère plutôt que la fréquence et la prévisibilité de la distribution."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que les dividendes supplémentaires nécessitent une approbation différente en raison de leur caractère exceptionnel, confondant les processus de gouvernance avec la nature des dividendes."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:42:35.740384",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:42:58.947626",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les raisons suivantes pour lesquelles une entreprise peut émettre des actions ordinaires, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Diluer la participation des actionnaires existants pour réduire leur contrôle sur l'entreprise.",
+        "B": "Lever des capitaux propres sans créer d'obligations de remboursement pour l'entreprise.",
+        "C": "Garantir aux actionnaires un dividende fixe et prioritaire sur les bénéfices de l'entreprise.",
+        "D": "Financer des acquisitions en utilisant des actions comme moyen de paiement alternatif."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les actions ordinaires ne garantissent pas de dividende fixe ni de priorité sur les bénéfices, contrairement aux actions privilégiées. Les dividendes sur actions ordinaires sont discrétionnaires et leur versement dépend des décisions du conseil d'administration et de la performance de l'entreprise. Les entreprises émettent des actions ordinaires pour mobiliser des capitaux sans obligation de remboursement, financer des acquisitions, distribuer des dividendes-actions ou satisfaire aux obligations de conversion d'instruments convertibles.",
+      "concept_tested": "Caractéristiques et motifs d'émission des actions ordinaires",
+      "difficulty_notes": "Question piège qui requiert de distinguer les caractéristiques des actions ordinaires de celles des actions privilégiées.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre une conséquence possible de l'émission d'actions (la dilution) avec un motif légitime. La dilution est un effet secondaire, non un objectif recherché par l'entreprise."
+        },
+        {
+          "error_type": "regle_correcte_mauvais_contexte",
+          "plausibility": "Cette affirmation décrit correctement un avantage réel de l'émission d'actions ordinaires. Le candidat pourrait oublier que la question demande la raison INCORRECTE."
+        },
+        {
+          "error_type": "regle_correcte_mauvais_contexte",
+          "plausibility": "Ceci représente un motif valide et fréquent d'émission d'actions ordinaires. Un candidat distrait pourrait sélectionner cette option en oubliant que la question cherche la raison incorrecte."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:42:35.660445",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:42:58.948627",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Guy, un ingénieur qui détient un portefeuille géré axé sur la croissance, souhaite comprendre pourquoi le cours d'une action dans son portefeuille a récemment chuté. Le conseil d'administration de l'entreprise vient d'annoncer la suspension de son dividende trimestriel. Cette réaction du marché est-elle typique et pourquoi?",
+      "options": {
+        "A": "Oui, cette réaction est typique car la réduction ou l'arrêt du versement de dividendes entraîne généralement une réaction négative des actionnaires et une baisse du cours de l'action, sauf dans de rares circonstances.",
+        "B": "Oui, mais cette réaction est temporaire car les marchés efficients ajustent rapidement les attentes et le cours se stabilise généralement au niveau précédent une fois que les investisseurs comprennent les motifs stratégiques.",
+        "C": "Non, cette réaction n'est pas typique car les investisseurs axés sur la croissance privilégient l'appréciation du capital plutôt que les dividendes, et devraient donc accueillir favorablement cette décision de réinvestir.",
+        "D": "Non, cette réaction n'est pas typique car la suspension d'un dividende libère des liquidités pour la croissance future, ce qui devrait être perçu positivement par le marché et entraîner une hausse du cours de l'action."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La suspension ou la réduction de dividendes constitue généralement un signal négatif pour le marché, car les entreprises maintiennent habituellement une politique de dividende stable et croissante. Cette décision suggère des difficultés financières ou une performance décevante, ce qui provoque une réaction négative des actionnaires et une baisse du cours de l'action. Même pour un portefeuille axé sur la croissance, cette suspension indique des problèmes fondamentaux qui affectent la valorisation.",
+      "concept_tested": "Impact de la politique de dividende sur le cours des actions ordinaires",
+      "difficulty_notes": "Le scénario exige d'appliquer la théorie de la politique de dividende à une situation concrète et de comprendre les attentes des investisseurs.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la préférence théorique des investisseurs croissance pour le réinvestissement avec la réalité que la suspension de dividende signale généralement des difficultés financières, ce qui affecte négativement toutes les catégories d'investisseurs."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat applique partiellement la théorie selon laquelle réinvestir plutôt que distribuer peut favoriser la croissance, mais ignore que les marchés interprètent généralement une suspension comme un signal négatif sur la santé financière de l'entreprise."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique incorrectement la théorie des marchés efficients en supposant un retour automatique au niveau précédent, alors que la suspension de dividende reflète souvent une détérioration fondamentale justifiant la baisse durable du cours."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:42:39.263743",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:42:58.948627",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Selon la théorie de Miller et Modigliani sur la politique de distribution, quelle affirmation est correcte concernant l'impact des dividendes sur la valeur d'une entreprise?",
+      "options": {
+        "A": "La valeur d'une entreprise découle de sa capacité à produire des flux de trésorerie, et le choix entre verser des dividendes ou racheter des actions n'influe pas sur cette valeur dans des conditions de marché parfaites.",
+        "B": "Les rachats d'actions créent davantage de valeur que les dividendes car ils réduisent le nombre d'actions en circulation, augmentant ainsi mécaniquement le bénéfice par action et la valeur pour les actionnaires restants.",
+        "C": "Le choix de la politique de distribution affecte directement la valeur de l'entreprise en raison de l'effet de signal envoyé au marché, car les dividendes révèlent des informations sur la santé financière future.",
+        "D": "La valeur d'une entreprise augmente proportionnellement au montant des dividendes versés, car les investisseurs préfèrent recevoir des liquidités immédiates plutôt que des gains en capital futurs incertains."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Selon la théorie de Miller et Modigliani (proposition de 1961), dans un marché parfait sans taxes, coûts de transaction ou asymétrie d'information, la valeur d'une entreprise dépend uniquement de sa capacité à générer des flux de trésorerie futurs grâce à ses actifs et investissements. Le mode de distribution de ces flux (dividendes ou rachats d'actions) constitue simplement une décision financière neutre qui ne crée ni ne détruit de valeur. Cette neutralité découle du fait que les investisseurs peuvent créer leurs propres dividendes en vendant des actions si nécessaire.",
+      "concept_tested": "Théorie de Miller et Modigliani sur la politique de distribution et les flux de trésorerie disponibles",
+      "difficulty_notes": "La difficulté réside dans la compréhension de la condition théorique des marchés parfaits et la distinction entre la source de valeur (flux de trésorerie) et la méthode de distribution.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la théorie de Miller-Modigliani avec la théorie de l'oiseau dans la main (bird-in-hand theory) de Gordon et Lintner, qui suggère effectivement une préférence des investisseurs pour les dividendes immédiats"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait introduire les imperfections de marché (théorie du signal) alors que Miller-Modigliani supposent explicitement des marchés parfaits sans asymétrie d'information"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait se concentrer sur l'effet mécanique du BPA sans comprendre que sous des conditions de marché parfaites, la valeur totale reste inchangée selon Miller-Modigliani"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:42:58.880465",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:42:58.948627",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T12:42:58.949627",
+  "normalization_stats": {
+    "length_balanced": 4,
+    "distribution_balanced": false
+  }
+}

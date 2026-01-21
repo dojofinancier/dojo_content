@@ -1,0 +1,193 @@
+{
+  "case_id": "negp_cas_20260110_093500",
+  "generated_at": "2026-01-10T09:35:00.185003",
+  "model": "claude-sonnet-4-20250514",
+  "model_short": "Sonnet 4",
+  "theme": {
+    "name": "gestion_risques",
+    "description": "Assurance, gestion des risques, protection du patrimoine",
+    "chapters": [
+      20,
+      21,
+      22
+    ]
+  },
+  "client_type": "family",
+  "persona": {
+    "persona": {
+      "primary_client": {
+        "first_name": "Marie-Claude",
+        "last_name": "Bérubé",
+        "age": 42,
+        "occupation": "Directrice des ventes - Équipements industriels",
+        "employer": "TechnoMétal Solutions Inc.",
+        "annual_income": 145000,
+        "employment_benefits": {
+          "pension_plan": "REER collectif avec cotisation patronale de 4%",
+          "stock_options": "Options d'achat d'actions de l'entreprise (20% acquises par année)",
+          "group_insurance": "Assurance vie 3x le salaire, assurance invalidité 70% du salaire"
+        }
+      },
+      "spouse": {
+        "first_name": "David",
+        "last_name": "Bérubé",
+        "age": 44,
+        "occupation": "Enseignant au secondaire - Mathématiques",
+        "annual_income": 78000
+      },
+      "children": [
+        {
+          "name": "Camille",
+          "age": 16,
+          "situation": "Cégep l'an prochain - Programme en sciences pures"
+        },
+        {
+          "name": "Antoine",
+          "age": 14,
+          "situation": "Secondaire 3 - Intérêt pour l'ingénierie"
+        },
+        {
+          "name": "Léa",
+          "age": 11,
+          "situation": "Primaire 6 - Passion pour les arts"
+        }
+      ],
+      "marital_status": "Mariée",
+      "province": "Québec",
+      "residence": {
+        "type": "Maison unifamiliale à Lévis",
+        "ownership": "Propriétaire",
+        "value": 485000,
+        "mortgage_balance": 180000
+      }
+    },
+    "financial_history": {
+      "wealth_origin": "Épargne systématique sur 15 ans + promotion récente + héritage partiel du grand-père paternel",
+      "recent_events": [
+        "Héritage de 95 000$ en mars 2024",
+        "Promotion au poste de directrice en janvier 2024",
+        "Options d'achat d'actions qui arrivent à maturité en décembre 2024"
+      ],
+      "advisor_relationship": {
+        "duration_years": 6,
+        "context": "Rencontrée lors d'un séminaire sur la planification financière familiale"
+      }
+    },
+    "objectives": {
+      "short_term": [
+        {
+          "description": "Financer les études collégiales de Camille",
+          "target_amount": 35000,
+          "timeline": "2025-2027"
+        },
+        {
+          "description": "Rénovation de la cuisine et de la salle de bain",
+          "target_amount": 45000,
+          "timeline": "Été 2025"
+        }
+      ],
+      "medium_term": [
+        {
+          "description": "Remboursement accéléré de l'hypothèque",
+          "target_amount": 180000,
+          "timeline": "D'ici 10 ans au lieu de 15"
+        },
+        {
+          "description": "Financement des études universitaires des trois enfants",
+          "target_amount": 200000,
+          "timeline": "2026-2035"
+        }
+      ],
+      "long_term": [
+        {
+          "description": "Retraite confortable à 60 ans pour Marie-Claude et 62 ans pour David",
+          "target_amount": 1200000,
+          "timeline": "18-20 ans"
+        },
+        {
+          "description": "Acquisition d'un chalet familial",
+          "target_amount": 350000,
+          "timeline": "Dans 12-15 ans"
+        }
+      ]
+    },
+    "concerns": [
+      {
+        "topic": "Volatilité du marché boursier",
+        "description": "S'inquiète de la volatilité récente des marchés et de l'impact sur ses placements actions, surtout avec les études de Camille qui approchent",
+        "related_chapters": [
+          20,
+          22
+        ]
+      },
+      {
+        "topic": "Diversification du portefeuille",
+        "description": "Se demande si sa répartition actuelle (70% actions, 30% obligations) est appropriée compte tenu de ses objectifs à court terme",
+        "related_chapters": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "topic": "Gestion des options d'achat d'actions",
+        "description": "Ses options d'achat d'actions de l'entreprise arrivent à maturité et elle hésite entre les exercer maintenant ou attendre",
+        "related_chapters": [
+          20
+        ]
+      }
+    ],
+    "risk_profile": {
+      "risk_tolerance": "Modéré à légèrement agressif",
+      "risk_tolerance_score": 6,
+      "knowledge_level": "Intermédiaire - lit les rapports financiers mais préfère déléguer les décisions complexes",
+      "involvement_level": "Active dans les grandes décisions, suit régulièrement ses placements mensuellement",
+      "emotional_reactions": "Tend à être anxieuse lors de corrections majeures du marché mais reste disciplinée grâce aux conseils"
+    },
+    "advisor_recommendations_context": [
+      {
+        "recommendation_topic": "Répartition tactique des actifs",
+        "context": "Avec l'héritage récent et les objectifs à court terme, évaluer s'il faut ajuster temporairement la répartition vers plus d'obligations",
+        "related_chapters": [
+          21,
+          22
+        ]
+      },
+      {
+        "recommendation_topic": "Stratégie d'échelonnement obligataire",
+        "context": "Considérer une stratégie d'échelonnement pour les fonds destinés aux études de Camille afin de réduire le risque de taux d'intérêt",
+        "related_chapters": [
+          21,
+          22
+        ]
+      },
+      {
+        "recommendation_topic": "Analyse fondamentale des actions de l'employeur",
+        "context": "Évaluer si exercer les options d'achat d'actions basé sur l'analyse fondamentale de TechnoMétal Solutions",
+        "related_chapters": [
+          20
+        ]
+      }
+    ],
+    "narrative_hooks": [
+      "Options d'achat d'actions qui arrivent à maturité dans 8 mois avec un gain potentiel de 35%",
+      "Héritage récent qui change la donne financière familiale",
+      "Première enfant qui entre au cégep l'an prochain",
+      "Promotion récente qui améliore significativement le revenu familial",
+      "Couple d'éducateurs conscients de l'importance de la planification financière",
+      "Dilemme entre sécurité financière et croissance du patrimoine"
+    ]
+  },
+  "cost": {
+    "model": "claude-sonnet-4-20250514",
+    "input": "$0.0335",
+    "output": "$0.0271",
+    "embeddings": "$0.0000",
+    "total": "$0.0606"
+  },
+  "usage": {
+    "input_tokens": 11158,
+    "output_tokens": 1808,
+    "embedding_tokens": 0
+  }
+}

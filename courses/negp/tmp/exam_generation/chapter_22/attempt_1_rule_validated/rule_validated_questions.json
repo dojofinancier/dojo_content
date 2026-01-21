@@ -1,0 +1,271 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de portefeuille explique \u00e0 son client que les obligations du gouvernement du Canada servent de r\u00e9f\u00e9rence pour \u00e9valuer le cours des autres titres d'emprunt sur le march\u00e9 canadien. Quelle caract\u00e9ristique des obligations du gouvernement du Canada explique pourquoi aucun autre \u00e9metteur ne peut emprunter \u00e0 un taux plus bas?",
+      "options": {
+        "A": "Le volume \u00e9lev\u00e9 d'\u00e9missions d'obligations du gouvernement du Canada cr\u00e9e une liquidit\u00e9 sup\u00e9rieure qui r\u00e9duit la prime de liquidit\u00e9 exig\u00e9e.",
+        "B": "Le pouvoir du gouvernement du Canada de lever des imp\u00f4ts et d'imprimer des billets fait que ses obligations ne comportent aucun risque de cr\u00e9dit.",
+        "C": "La r\u00e9glementation canadienne oblige tous les \u00e9metteurs \u00e0 payer une prime au-dessus du taux des obligations du gouvernement du Canada.",
+        "D": "La cote de cr\u00e9dit AAA du gouvernement du Canada garantit qu'aucune autre entit\u00e9 ne peut obtenir une meilleure \u00e9valuation de cr\u00e9dit."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les obligations du gouvernement du Canada sont consid\u00e9r\u00e9es comme sans risque de cr\u00e9dit parce que le gouvernement poss\u00e8de le pouvoir souverain de lever des imp\u00f4ts et de contr\u00f4ler l'\u00e9mission de monnaie. Cette capacit\u00e9 unique garantit th\u00e9oriquement sa capacit\u00e9 de rembourser ses dettes, \u00e9tablissant ainsi le taux d'emprunt le plus bas possible sur le march\u00e9 canadien. Tous les autres \u00e9metteurs, qu'ils soient corporatifs ou provinciaux, comportent un risque de d\u00e9faut sup\u00e9rieur et doivent donc offrir un \u00e9cart de rendement positif pour compenser ce risque additionnel.",
+      "concept_tested": "\u00c9cart de rendement et r\u00f4le des titres de r\u00e9f\u00e9rence du gouvernement du Canada",
+      "difficulty_notes": "Requiert de comprendre le lien entre la capacit\u00e9 fiscale et mon\u00e9taire du gouvernement et l'absence de risque de cr\u00e9dit.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la liquidit\u00e9 avec le risque de cr\u00e9dit. Bien que les obligations du gouvernement soient tr\u00e8s liquides, c'est l'absence de risque de d\u00e9faut qui \u00e9tablit le taux plancher, pas la liquidit\u00e9."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire \u00e0 tort qu'il existe une r\u00e8gle formelle imposant cette structure de taux, alors que c'est le march\u00e9 qui \u00e9tablit naturellement cette hi\u00e9rarchie bas\u00e9e sur le risque."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait se concentrer sur la cote de cr\u00e9dit comme explication, ce qui est li\u00e9 mais incomplet. C'est le pouvoir souverain sous-jacent, pas simplement la cote, qui explique l'absence de risque."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:46:50.868390",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:12.148173",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les affirmations suivantes concernant les facteurs qui influencent la courbe de rendement des titres du gouvernement du Canada, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les th\u00e9ories relatives \u00e0 la structure par terme des taux d'int\u00e9r\u00eat expliquent pr\u00e9cis\u00e9ment les \u00e9v\u00e9nements qui d\u00e9clenchent les changements dans la forme de la courbe de rendement.",
+        "B": "Les modifications de la politique mon\u00e9taire de la Banque du Canada affectent uniquement la partie courte de la courbe sans influencer les taux \u00e0 long terme.",
+        "C": "La prime de liquidit\u00e9 demand\u00e9e par les investisseurs diminue \u00e0 mesure que l'\u00e9ch\u00e9ance des titres augmente, ce qui explique la pente ascendante habituelle de la courbe.",
+        "D": "Les anticipations des investisseurs concernant l'inflation future influencent principalement les taux \u00e0 court terme plut\u00f4t que les taux \u00e0 long terme de la courbe."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les th\u00e9ories de la structure par terme (th\u00e9orie des anticipations, th\u00e9orie de la prime de liquidit\u00e9, th\u00e9orie de la segmentation des march\u00e9s) expliquent pourquoi la courbe prend diff\u00e9rentes formes, mais elles ne permettent pas de pr\u00e9dire ou d'expliquer pr\u00e9cis\u00e9ment quels \u00e9v\u00e9nements sp\u00e9cifiques d\u00e9clencheront des changements dans la forme de la courbe. Ces th\u00e9ories sont descriptives et analytiques plut\u00f4t que pr\u00e9dictives quant aux d\u00e9clencheurs pr\u00e9cis des modifications.",
+      "concept_tested": "Dynamique et limites th\u00e9oriques de la courbe de rendement",
+      "difficulty_notes": "Question de type 'trouver l'incorrect' qui teste la nuance entre ce que les th\u00e9ories expliquent et ce qu'elles n'expliquent pas.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait inverser l'impact de l'inflation, sachant que les anticipations d'inflation affectent effectivement la courbe, mais en r\u00e9alit\u00e9 elles influencent davantage les taux \u00e0 long terme."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le concept de prime de liquidit\u00e9 qui augmente r\u00e9ellement avec l'\u00e9ch\u00e9ance, car les titres \u00e0 long terme sont g\u00e9n\u00e9ralement moins liquides et comportent plus de risque."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que la politique mon\u00e9taire n'a qu'un impact direct et imm\u00e9diat sur les taux courts, ignorant que les anticipations de politique future influencent \u00e9galement les taux longs."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:46:49.887680",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:12.148173",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Une conseill\u00e8re analyse l'impact potentiel sur le portefeuille obligataire de son client suite \u00e0 la publication de donn\u00e9es \u00e9conomiques montrant une inflation plus \u00e9lev\u00e9e que pr\u00e9vu. Quel effet cette publication aura-t-elle g\u00e9n\u00e9ralement sur le march\u00e9 des titres d'emprunt?",
+      "options": {
+        "A": "Un effet n\u00e9gatif temporaire sur les cours des titres d'emprunt, suivi d'une reprise rapide car les investisseurs r\u00e9allouent leurs actifs vers les obligations pour prot\u00e9ger leur capital contre l'inflation.",
+        "B": "Un effet positif sur les cours des titres d'emprunt, car l'inflation \u00e9rode la valeur r\u00e9elle des obligations existantes, ce qui augmente la demande pour de nouveaux titres offrant des rendements plus \u00e9lev\u00e9s.",
+        "C": "Un effet neutre sur les cours des titres d'emprunt, car les variations d'inflation sont d\u00e9j\u00e0 int\u00e9gr\u00e9es dans les pr\u00e9visions du march\u00e9 et n'affectent que les nouvelles \u00e9missions obligataires.",
+        "D": "Un effet n\u00e9gatif sur les cours des titres d'emprunt, car une inflation plus \u00e9lev\u00e9e risque d'influer sur l'offre et la demande de titres et, par cons\u00e9quent, sur les taux d'int\u00e9r\u00eat."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Une inflation plus \u00e9lev\u00e9e que pr\u00e9vu entra\u00eene g\u00e9n\u00e9ralement une hausse des taux d'int\u00e9r\u00eat par les banques centrales pour contr\u00f4ler cette inflation. Comme les cours des obligations existantes \u00e9voluent de fa\u00e7on inverse aux taux d'int\u00e9r\u00eat, une hausse des taux fait baisser les cours obligataires. De plus, l'inflation r\u00e9duit la valeur r\u00e9elle des flux de tr\u00e9sorerie futurs des obligations, ce qui diminue leur attractivit\u00e9 et exerce une pression \u00e0 la baisse sur les prix.",
+      "concept_tested": "Impact des facteurs \u00e9conomiques sur le march\u00e9 obligataire",
+      "difficulty_notes": "Sc\u00e9nario pratique testant la compr\u00e9hension de la relation inverse entre taux d'int\u00e9r\u00eat et cours des obligations.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'effet de l'inflation sur la valeur r\u00e9elle des obligations avec l'effet sur les cours de march\u00e9, pensant que l'\u00e9rosion du pouvoir d'achat stimule la demande."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que les march\u00e9s anticipent parfaitement l'inflation et que seules les surprises majeures ont un impact, n\u00e9gligeant l'effet imm\u00e9diat d'une inflation sup\u00e9rieure aux attentes."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre les obligations avec d'autres actifs consid\u00e9r\u00e9s comme des refuges contre l'inflation, comme l'immobilier ou les mati\u00e8res premi\u00e8res, et penser que les obligations prot\u00e8gent contre l'inflation."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:46:51.884624",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:12.149173",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Quelle est la fourchette cible d'inflation que la Banque du Canada vise \u00e0 maintenir pour mettre en \u0153uvre sa politique mon\u00e9taire?",
+      "options": {
+        "A": "Entre 2 % et 4 %, mesur\u00e9e selon l'\u00e9cart entre l'IPC et l'indice des prix de base excluant l'\u00e9nergie",
+        "B": "Entre 1 % et 3 %, mesur\u00e9e selon la hausse annuelle de l'indice des prix \u00e0 la consommation (IPC)",
+        "C": "Entre 0 % et 2 %, mesur\u00e9e selon la variation annuelle de l'indice des prix \u00e0 la consommation (IPC)",
+        "D": "Entre 1 % et 3 %, mesur\u00e9e selon la croissance annuelle du produit int\u00e9rieur brut (PIB) r\u00e9el"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La Banque du Canada maintient une fourchette cible d'inflation entre 1 % et 3 %, avec un point m\u00e9dian de 2 %, mesur\u00e9e par la variation annuelle de l'IPC. Cet objectif, \u00e9tabli conjointement avec le gouvernement f\u00e9d\u00e9ral, vise \u00e0 maintenir la stabilit\u00e9 des prix et contribue \u00e0 la croissance \u00e9conomique durable. Cette fourchette permet une certaine flexibilit\u00e9 tout en ancrant les anticipations d'inflation des m\u00e9nages et des entreprises.",
+      "concept_tested": "Objectifs de la politique mon\u00e9taire de la Banque du Canada",
+      "difficulty_notes": "N\u00e9cessite de conna\u00eetre les valeurs pr\u00e9cises de la fourchette cible et l'indicateur utilis\u00e9 (IPC), concepts souvent confondus avec d'autres mesures \u00e9conomiques.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre avec les fourchettes cibles d'autres banques centrales comme la Banque centrale europ\u00e9enne ou la R\u00e9serve f\u00e9d\u00e9rale am\u00e9ricaine qui visent des cibles diff\u00e9rentes"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait penser que la fourchette est plus \u00e9lev\u00e9e et bas\u00e9e sur un indice des prix excluant certains \u00e9l\u00e9ments volatils plut\u00f4t que sur l'IPC global"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'objectif d'inflation avec les objectifs de croissance \u00e9conomique, bien que les chiffres de la fourchette soient corrects"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:47:11.703330",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:12.149173",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Un conseiller explique \u00e0 son client les deux principaux outils de politique mon\u00e9taire utilis\u00e9s par la Banque du Canada. Lorsque la Banque du Canada vend des bons du Tr\u00e9sor sur le march\u00e9 libre, quel est l'effet recherch\u00e9 sur l'\u00e9conomie?",
+      "options": {
+        "A": "Injecter des fonds dans l'\u00e9conomie et augmenter la masse mon\u00e9taire",
+        "B": "Stimuler les investissements et la croissance \u00e9conomique",
+        "C": "Augmenter le taux directeur pour contr\u00f4ler l'inflation",
+        "D": "Retirer des fonds de l'\u00e9conomie et r\u00e9duire la masse mon\u00e9taire"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Lorsque la Banque du Canada vend des bons du Tr\u00e9sor sur le march\u00e9 libre, les acheteurs paient ces titres avec leurs fonds, ce qui retire de l'argent de la circulation. Cette op\u00e9ration r\u00e9duit donc la masse mon\u00e9taire disponible dans l'\u00e9conomie. C'est une mesure restrictive utilis\u00e9e notamment pour contr\u00f4ler l'inflation. \u00c0 l'inverse, lorsque la Banque du Canada ach\u00e8te des titres, elle injecte des fonds dans l'\u00e9conomie et augmente la masse mon\u00e9taire.",
+      "concept_tested": "Op\u00e9rations sur le march\u00e9 libre comme outil de politique mon\u00e9taire",
+      "difficulty_notes": "Requiert de comprendre la relation inverse entre vente/achat de titres et l'effet sur la masse mon\u00e9taire, une distinction souvent mal comprise par les candidats.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la vente et l'achat de titres. Cette r\u00e9ponse d\u00e9crit correctement l'effet de l'ACHAT de bons du Tr\u00e9sor par la Banque du Canada, inversant ainsi la direction du flux mon\u00e9taire."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond les deux principaux outils de politique mon\u00e9taire. Bien que la vente de titres et l'augmentation du taux directeur aient un effet restrictif similaire, ce sont des m\u00e9canismes diff\u00e9rents."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat inverse l'effet de la vente de titres. Cette r\u00e9ponse d\u00e9crit l'objectif d'une politique mon\u00e9taire EXPANSIONNISTE, alors que la vente de titres constitue une mesure RESTRICTIVE qui vise l'effet oppos\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:47:12.081044",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:12.149173",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 5,
+  "timestamp": "2026-01-09T12:47:12.149173"
+}

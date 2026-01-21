@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Francine, 20 ans, cotise 2 000 $ par ann\u00e9e \u00e0 son REER pendant 10 ans, puis cesse ses cotisations. Cathy, qui commence \u00e0 cotiser 2 000 $ par ann\u00e9e \u00e0 30 ans et continue jusqu'\u00e0 65 ans, aura cotis\u00e9 70 000 $ au total comparativement aux 20 000 $ de Francine. En supposant un rendement annuel de 7 %, laquelle des deux clientes aura accumul\u00e9 le plus d'\u00e9pargne \u00e0 65 ans et pourquoi?",
+      "options": {
+        "A": "Francine aura accumul\u00e9 plus d'\u00e9pargne (environ 295 015 $ contre 276 474 $ pour Cathy) gr\u00e2ce \u00e0 10 ann\u00e9es suppl\u00e9mentaires de capitalisation en franchise d'imp\u00f4t.",
+        "B": "Francine aura accumul\u00e9 plus (environ 295 015 $ contre 140 000 $ pour Cathy) car le REER offre des d\u00e9ductions fiscales qui doublent la valeur des cotisations pr\u00e9coces.",
+        "C": "Les deux clientes auront accumul\u00e9 sensiblement le m\u00eame montant (environ 285 000 $ chacune) puisque les cotisations sup\u00e9rieures de Cathy \u00e9quilibrent l'avantage temporel de Francine.",
+        "D": "Cathy aura accumul\u00e9 plus d'\u00e9pargne (environ 366 000 $ contre 295 015 $ pour Francine) car elle a cotis\u00e9 50 000 $ de plus, ce qui compense les ann\u00e9es de capitalisation manqu\u00e9es."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Francine cotise 2 000 $ par ann\u00e9e de 20 \u00e0 29 ans (10 ans \u00d7 2 000 $ = 20 000 $), puis laisse fructifier son capital de 30 \u00e0 65 ans (35 ans). Cathy cotise 2 000 $ par ann\u00e9e de 30 \u00e0 65 ans (35 ans \u00d7 2 000 $ = 70 000 $). Malgr\u00e9 des cotisations totales de 50 000 $ inf\u00e9rieures, Francine accumule environ 295 015 $ contre 276 474 $ pour Cathy gr\u00e2ce \u00e0 10 ann\u00e9es additionnelles de croissance compos\u00e9e \u00e0 7 %. Cet exemple illustre la puissance de commencer t\u00f4t: le temps de capitalisation surpasse le montant des cotisations.",
+      "concept_tested": "Puissance de la capitalisation et importance de cotiser t\u00f4t \u00e0 un REER",
+      "difficulty_notes": "Question contre-intuitive car on pourrait penser que cotiser plus longtemps et plus au total g\u00e9n\u00e8re plus d'\u00e9pargne. Teste la compr\u00e9hension de l'effet du temps sur la capitalisation.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait croire intuitivement que cotiser 3,5 fois plus (70 000 $ vs 20 000 $) g\u00e9n\u00e9rera n\u00e9cessairement plus d'\u00e9pargne, sans calculer l'effet r\u00e9el de la capitalisation sur 10 ann\u00e9es suppl\u00e9mentaires."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'il existe un point d'\u00e9quilibre o\u00f9 les cotisations additionnelles compensent exactement le temps de capitalisation perdu, sans faire les calculs pr\u00e9cis d\u00e9montrant la sup\u00e9riorit\u00e9 du d\u00e9marrage pr\u00e9coce."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'avantage de la capitalisation compos\u00e9e avec les d\u00e9ductions fiscales du REER, surestimant ainsi l'\u00e9cart entre les deux clientes et attribuant l'avantage au mauvais m\u00e9canisme fiscal."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:22:57.235557",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:23:16.851426",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Pierre Miller, 70 ans, et sa conjointe Ruth, 65 ans, poss\u00e8dent tous deux des REER et des comptes non enregistr\u00e9s. Ruth poss\u00e8de des \u0153uvres d'art de grande valeur, des bijoux et une collection de vin. Elle souhaite savoir si elle peut d\u00e9tenir l'un de ces articles dans son REER. Que devriez-vous lui r\u00e9pondre?",
+      "options": {
+        "A": "Les \u0153uvres d'art et bijoux ne sont pas admissibles, mais le vin peut \u00eatre d\u00e9tenu s'il est consid\u00e9r\u00e9 comme placement de collection r\u00e9pondant aux crit\u00e8res de l'ARC.",
+        "B": "Elle peut d\u00e9tenir ces articles si leur valeur totale ne d\u00e9passe pas 10% de la juste valeur marchande du REER et qu'ils sont \u00e9valu\u00e9s annuellement par un expert ind\u00e9pendant.",
+        "C": "Ces articles peuvent \u00eatre d\u00e9tenus dans un REER autog\u00e9r\u00e9 \u00e0 condition qu'ils soient entrepos\u00e9s chez un d\u00e9positaire agr\u00e9\u00e9 et assur\u00e9s contre le vol et les dommages.",
+        "D": "Ces articles ne constituent pas des placements admissibles dans un REER; seuls les placements admissibles d\u00e9finis par la r\u00e9glementation peuvent \u00eatre d\u00e9tenus dans un REER."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les REER ne peuvent d\u00e9tenir que des placements admissibles tels que d\u00e9finis par la Loi de l'imp\u00f4t sur le revenu et ses r\u00e8glements. Ces placements incluent notamment les actions, obligations, fonds communs, CPG et certains autres instruments financiers. Les biens personnels tangibles comme les \u0153uvres d'art, bijoux et collections de vin ne figurent pas parmi les cat\u00e9gories de placements admissibles, m\u00eame s'ils ont une valeur marchande importante.",
+      "concept_tested": "Placements admissibles dans un REER",
+      "difficulty_notes": "Teste la connaissance des restrictions sur les placements REER, un pi\u00e8ge courant pour les clients fortun\u00e9s qui voudraient y loger des actifs tangibles.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre avec les r\u00e8gles de diversification ou les limites de concentration qui s'appliquent \u00e0 certains placements admissibles, pensant qu'un seuil permettrait ces actifs."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre avec les exigences de garde d'actifs physiques admissibles comme l'or ou les lingots, qui n\u00e9cessitent effectivement un d\u00e9positaire agr\u00e9\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser que certaines cat\u00e9gories de biens de collection b\u00e9n\u00e9ficient d'un traitement fiscal pr\u00e9f\u00e9rentiel ou que des exceptions existent pour certains actifs tangibles."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:22:56.341013",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:23:16.851426",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un retrait\u00e9 de 67 ans re\u00e7oit un revenu de plusieurs sources : pension de l'employeur, S\u00e9curit\u00e9 de la vieillesse, FERR et compte non enregistr\u00e9. Son revenu total place potentiellement sa pension de SV en situation de r\u00e9cup\u00e9ration. Parmi les strat\u00e9gies suivantes, laquelle contribuerait \u00e0 r\u00e9duire l'incidence de la r\u00e9cup\u00e9ration de la SV?",
+      "options": {
+        "A": "Augmenter les retraits du FERR pour maximiser l'utilisation des cr\u00e9dits d'imp\u00f4t personnels et ainsi compenser la r\u00e9cup\u00e9ration de la SV.",
+        "B": "Transf\u00e9rer les actifs du compte non enregistr\u00e9 vers un REER pour reporter l'imp\u00f4t et r\u00e9duire le revenu imposable actuel du retrait\u00e9.",
+        "C": "Convertir les revenus de placement du compte non enregistr\u00e9 en gains en capital pour b\u00e9n\u00e9ficier de l'exon\u00e9ration cumulative des gains en capital.",
+        "D": "R\u00e9duire le revenu imposable sous le seuil de r\u00e9cup\u00e9ration gr\u00e2ce \u00e0 une planification fiscale appropri\u00e9e, comme le fractionnement du revenu de pension entre conjoints."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. La r\u00e9cup\u00e9ration de la SV s'applique lorsque le revenu net imposable d\u00e9passe un seuil \u00e9tabli (79 845 $ en 2023). Le fractionnement du revenu de pension admissible (pension de l'employeur et FERR) permet de transf\u00e9rer jusqu'\u00e0 50% de ce revenu au conjoint, r\u00e9duisant ainsi le revenu net individuel. Cette strat\u00e9gie peut maintenir le revenu sous le seuil de r\u00e9cup\u00e9ration ou en minimiser l'impact, pr\u00e9servant davantage la prestation de SV.",
+      "concept_tested": "Strat\u00e9gies fiscales pour \u00e9viter la r\u00e9cup\u00e9ration de la S\u00e9curit\u00e9 de la vieillesse",
+      "difficulty_notes": "N\u00e9cessite de comprendre le lien entre revenu imposable et r\u00e9cup\u00e9ration de la SV, ainsi que l'application du fractionnement de revenu de pension.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le candidat pourrait croire que maximiser les cr\u00e9dits d'imp\u00f4t compense la r\u00e9cup\u00e9ration, alors qu'augmenter les retraits du FERR accro\u00eet le revenu imposable et aggrave la r\u00e9cup\u00e9ration."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat confond les r\u00e8gles de cotisation REER qui cessent \u00e0 71 ans, rendant cette strat\u00e9gie impossible pour un retrait\u00e9 de 67 ans qui approche ou d\u00e9passe cette limite."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond l'exon\u00e9ration cumulative des gains en capital qui s'applique aux actions de petites entreprises et biens agricoles, non aux placements ordinaires, et les gains sont quand m\u00eame inclus \u00e0 50% dans le revenu."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:22:57.361120",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:23:16.851426",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Cathy commence \u00e0 cotiser \u00e0 son REER \u00e0 30 ans avec des versements annuels de 2 000 $ \u00e0 un taux de rendement de 7 %. Si elle souhaite accumuler le m\u00eame montant qu'une coll\u00e8gue qui a cotis\u00e9 2 000 $ par ann\u00e9e de 20 \u00e0 30 ans seulement, quel montant annuel Cathy devrait-elle cotiser jusqu'\u00e0 65 ans?",
+      "options": {
+        "A": "Environ 2 700 $ par ann\u00e9e",
+        "B": "Environ 2 134 $ par ann\u00e9e",
+        "C": "Environ 2 000 $ par ann\u00e9e",
+        "D": "Environ 1 467 $ par ann\u00e9e"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La coll\u00e8gue a cotis\u00e9 2 000 $ pendant 10 ans (de 20 \u00e0 30 ans), accumulant environ 27 633 $ \u00e0 30 ans, qui cro\u00eetra jusqu'\u00e0 295 015 $ \u00e0 65 ans gr\u00e2ce \u00e0 35 ann\u00e9es de capitalisation. Pour atteindre ce m\u00eame montant de 295 015 $ en commen\u00e7ant \u00e0 30 ans sans capital initial, Cathy doit cotiser environ 2 134 $ annuellement pendant 35 ans. Cela illustre l'avantage significatif de commencer t\u00f4t : les 10 ann\u00e9es suppl\u00e9mentaires de la coll\u00e8gue ne n\u00e9cessitent qu'une augmentation de 7 % des cotisations annuelles pour compenser le retard.",
+      "concept_tested": "Puissance de la capitalisation et impact du temps sur l'accumulation d'\u00e9pargne-retraite",
+      "difficulty_notes": "N\u00e9cessite la compr\u00e9hension que le temps a plus d'impact que le montant total cotis\u00e9, et l'application du concept de valeur temporelle de l'argent.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait croire que le m\u00eame montant annuel suffit, ne tenant pas compte du fait que la coll\u00e8gue a b\u00e9n\u00e9fici\u00e9 de 10 ann\u00e9es suppl\u00e9mentaires de capitalisation compos\u00e9e qui g\u00e9n\u00e8rent des rendements sur les rendements."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le candidat pourrait calculer le ratio des p\u00e9riodes (35 ans vs 45 ans) et surestimer l'ajustement n\u00e9cessaire en multipliant par un facteur trop \u00e9lev\u00e9, sans tenir compte de l'effet exact de la capitalisation sur les diff\u00e9rentes p\u00e9riodes."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait diviser incorrectement la valeur future par le nombre d'ann\u00e9es restantes ou confondre le calcul en pensant que moins d'ann\u00e9es de cotisation signifie automatiquement des cotisations r\u00e9duites, inversant la logique du probl\u00e8me."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:23:16.804611",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:23:16.851426",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:23:16.851426"
+}

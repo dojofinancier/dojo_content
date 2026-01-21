@@ -1,0 +1,63 @@
+{
+  "total_questions": 1,
+  "questions_with_issues": 0,
+  "questions_with_warnings": 0,
+  "length_balanced_count": 1,
+  "answer_distribution": {
+    "A": 1,
+    "B": 0,
+    "C": 0,
+    "D": 0
+  },
+  "answer_distribution_pct": {
+    "A": 100.0,
+    "B": 0.0,
+    "C": 0.0,
+    "D": 0.0
+  },
+  "individual_reports": [
+    {
+      "question_id": "q_0001",
+      "issues_found": [],
+      "fixes_applied": [],
+      "warnings": [],
+      "length_stats_before": {
+        "lengths": {
+          "A": 117,
+          "B": 109,
+          "C": 123,
+          "D": 116
+        },
+        "average": 116.25,
+        "min": 109,
+        "max": 123,
+        "variance_pct": {
+          "A": 0.6451612903225806,
+          "B": -6.236559139784946,
+          "C": 5.806451612903226,
+          "D": -0.21505376344086022
+        },
+        "within_20pct": true
+      },
+      "length_stats_after": {
+        "lengths": {
+          "A": 117,
+          "B": 116,
+          "C": 109,
+          "D": 123
+        },
+        "average": 116.25,
+        "min": 109,
+        "max": 123,
+        "variance_pct": {
+          "A": 0.6451612903225806,
+          "B": -0.21505376344086022,
+          "C": -6.236559139784946,
+          "D": 5.806451612903226
+        },
+        "within_20pct": true
+      }
+    }
+  ],
+  "distribution_balanced": false
+}

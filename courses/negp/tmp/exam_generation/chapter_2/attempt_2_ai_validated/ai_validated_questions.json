@@ -1,0 +1,83 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine fait face à une situation où les intérêts financiers de sa firme entrent en conflit avec les besoins réels de son client. Selon les principes éthiques du secteur financier canadien, quelle approche le conseiller doit-il privilégier?",
+      "options": {
+        "A": "Consulter son supérieur pour déterminer la meilleure solution pour toutes les parties",
+        "B": "Agir dans l'intérêt supérieur du client, même si cela va à l'encontre des intérêts de la firme",
+        "C": "Trouver un compromis équilibré entre les intérêts du client et ceux de la firme",
+        "D": "Divulguer le conflit au client et suivre les directives de la politique interne de la firme"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'obligation fiduciaire au Canada impose au conseiller de toujours placer l'intérêt du client au premier plan, sans compromis. Cette obligation découle du principe fondamental de confiance dans la relation client-conseiller et constitue le cœur de la réglementation canadienne en gestion de patrimoine. Aucun intérêt commercial de la firme ne peut justifier une action contraire aux meilleurs intérêts du client.",
+      "concept_tested": "Obligation fiduciaire et devoir d'agir dans l'intérêt supérieur du client",
+      "difficulty_notes": "La difficulté réside dans la reconnaissance que l'obligation envers le client prime sur les intérêts commerciaux de la firme, un dilemme éthique fréquent dans la pratique professionnelle.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire qu'une approche de compromis est acceptable, confondant la recherche d'équilibre commercial avec l'obligation fiduciaire absolue envers le client"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option semble prudente et professionnelle, mais elle dilue la responsabilité fiduciaire personnelle du conseiller et suggère que les intérêts de la firme peuvent influencer la décision"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "La divulgation est effectivement importante dans la gestion des conflits, mais elle ne remplace pas l'obligation d'agir dans l'intérêt supérieur du client, qui demeure prioritaire"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:07:06.366536",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:07:06.409036",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de bonne qualité et appropriée pour un examen de finance réglementaire canadienne. Elle teste un concept fondamental et critique : l'obligation fiduciaire et la primauté de l'intérêt du client. La question est bien formulée en français, les options sont claires et le scénario est réaliste. L'explication de la bonne réponse est solide et pédagogique, clarifiant l'obligation fiduciaire comme fondement de la réglementation canadienne.\n\nPoints forts :\n- Le scénario est professionnel et réaliste (conflit d'intérêts courant en gestion de patrimoine)\n- La bonne réponse (B) est clairement justifiée par le principe fiduciaire\n- L'explication ne contient pas de références au texte source\n- Le français est correct et professionnel\n- Les distracteurs testent des conceptions erronées communes (consulter le supérieur, compromis, divulgation sans priorité au client)\n- La question requiert une compréhension nuancée, pas seulement une récitation\n- Aucun élément numérique complexe n'est nécessaire (approprié pour une question conceptuelle)\n\nPoints à améliorer légèrement :\n- L'option D pourrait être distinguée plus clairement de B : la divulgation et la politique interne ne remplacent pas l'obligation fiduciaire de privilégier l'intérêt du client\n- Les distracteurs pourraient davantage refléter des erreurs de raisonnement spécifiques observées chez les candidats (bien que cela soit implicite)\n- L'explication pourrait mentionner brièvement pourquoi les options A, C et D sont insuffisantes ou trompeuses",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.84,
+          "_token_usage": {
+            "input_tokens": 2775,
+            "output_tokens": 1001
+          }
+        },
+        "timestamp": "2026-01-09T12:07:16.551560",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 1,
+  "timestamp": "2026-01-09T12:07:16.551560",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Ruth Miller, 65 ans, et son mari Pierre, 70 ans, pr\u00e9voient prendre leur retraite l'ann\u00e9e prochaine. Ruth n'a jamais demand\u00e9 sa pension de la S\u00e9curit\u00e9 de la vieillesse (SV) et souhaite comprendre ses options. Sachant que la pension de la SV peut \u00eatre report\u00e9e au-del\u00e0 de 65 ans, quelle est la cons\u00e9quence principale d'un tel report pour Ruth?",
+      "options": {
+        "A": "La pension de la SV accumulera des int\u00e9r\u00eats compos\u00e9s pour chaque mois de report apr\u00e8s 65 ans, cr\u00e9ant un montant forfaitaire payable \u00e0 70 ans, auquel s'ajoute la pension mensuelle r\u00e9guli\u00e8re.",
+        "B": "La pension de la SV est bonifi\u00e9e de 0,6% par mois de report apr\u00e8s 65 ans, mais Ruth devra rembourser une partie de cette bonification si son revenu d\u00e9passe le seuil de r\u00e9cup\u00e9ration fiscal.",
+        "C": "La pension de la SV est bonifi\u00e9e d'un pourcentage pour chaque mois de report apr\u00e8s 65 ans, jusqu'\u00e0 un maximum \u00e0 70 ans, ce qui augmente le montant mensuel permanent de ses prestations.",
+        "D": "La pension de la SV sera bonifi\u00e9e de 7,2% par ann\u00e9e de report, mais cette bonification est temporaire et prendra fin lorsque Pierre commencera \u00e0 recevoir sa propre pension de la SV."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Le report de la pension de la SV apr\u00e8s 65 ans entra\u00eene une bonification de 0,6% par mois (ou 7,2% par ann\u00e9e), jusqu'\u00e0 un maximum de 36% \u00e0 70 ans. Cette bonification augmente de fa\u00e7on permanente le montant mensuel de la pension que Ruth recevra pour le reste de sa vie. Il s'agit d'un avantage viager, non d'un paiement temporaire ou forfaitaire, et il est ind\u00e9pendant du revenu ou du statut de pension du conjoint.",
+      "concept_tested": "Report de la pension de la S\u00e9curit\u00e9 de la vieillesse et bonification des prestations",
+      "difficulty_notes": "La question exige de comprendre le m\u00e9canisme de bonification du report de la SV et d'\u00e9valuer si cette strat\u00e9gie convient \u00e0 la situation particuli\u00e8re d'un client proche de la retraite.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat peut confondre la bonification pour report avec le m\u00e9canisme de r\u00e9cup\u00e9ration fiscale de la SV, qui sont deux concepts distincts mais qui coexistent dans le programme."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait penser que le report accumule les paiements non re\u00e7us avec int\u00e9r\u00eats, comme un compte d'\u00e9pargne, plut\u00f4t qu'une bonification du montant mensuel futur."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut conna\u00eetre le taux de bonification annuel correct (7,2%) mais croire erron\u00e9ment que la bonification est temporaire ou li\u00e9e au statut de pension du conjoint."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:27:05.421863",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:27:05.484278",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 1,
+  "timestamp": "2026-01-09T12:27:05.484278"
+}

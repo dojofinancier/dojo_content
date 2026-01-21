@@ -1,0 +1,160 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine rencontre un nouveau client qui affirme posséder une résidence principale évaluée à 800 000 $, un chalet de 300 000 $, un portefeuille de placements de 950 000 $ et une hypothèque de 200 000 $. Selon les critères courants utilisés au Canada, ce client serait-il considéré comme un client à valeur nette élevée?",
+      "options": {
+        "A": "Non, car seuls les actifs de placement liquides sont considérés dans le calcul, excluant les biens immobiliers. Avec 950 000 $ d'actifs de placement, le client n'atteint pas le seuil d'un million de dollars.",
+        "B": "Oui, car la valeur nette totale (actifs moins passifs) est de 1 850 000 $. Le calcul inclut la résidence (800 000 $), le chalet (300 000 $) et le portefeuille (950 000 $), moins l'hypothèque (200 000 $).",
+        "C": "Oui, car les actifs totaux dépassent 2 millions de dollars. Le seuil de valeur nette élevée considère tous les actifs du client, incluant les biens immobiliers et le portefeuille de placements.",
+        "D": "Non, car la valeur nette après déduction de l'hypothèque de tous les actifs est de 1 850 000 $, ce qui est inférieur au seuil de 2 millions de dollars requis pour cette catégorie de clients."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Au Canada, le critère le plus courant pour définir un client à valeur nette élevée repose sur les actifs de placement liquides uniquement, excluant les biens immobiliers et les participations dans des sociétés fermées. Le seuil standard est de 1 million de dollars en actifs liquides. Dans ce cas, avec 950 000 $ en portefeuille de placements, le client se situe juste en dessous du seuil, malgré une valeur nette totale beaucoup plus élevée.",
+      "concept_tested": "Définition d'un client à valeur nette élevée et critères de calcul des actifs de placement",
+      "difficulty_notes": "Le piège réside dans la confusion entre valeur nette totale et actifs de placement liquides, ainsi que l'exclusion des biens immobiliers du calcul.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion entre valeur nette totale et actifs de placement liquides. Plusieurs candidats appliquent le concept comptable de valeur nette (actifs - passifs) plutôt que le critère réglementaire spécifique aux actifs liquides."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Erreur de seuil et d'inclusion des actifs. Le candidat confond le seuil d'un million avec deux millions et inclut incorrectement tous les types d'actifs dans le calcul de la valeur nette élevée."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Application d'un mauvais seuil monétaire. Le candidat effectue correctement un calcul de valeur nette mais applique un seuil de 2 millions plutôt que le critère réel d'un million en actifs liquides uniquement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:53:58.420440",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:54:16.580702",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente des problèmes fondamentaux qui la rendent inadéquate pour un examen de finance réglementaire canadienne.\n\n**Problèmes Majeurs:**\n\n1. **Alignement avec le Contenu (0.3):** La définition de « client à valeur nette élevée » n'est pas cohérente avec les standards réglementaires canadiens actuels. L'explication affirme que seuls les actifs de placement liquides sont considérés et que le seuil est de 1 million de dollars. Or, selon les organismes de réglementation canadiens (ACVM, IIROC), les définitions varient et incluent généralement les actifs TOTAUX (pas seulement liquides) avec divers seuils (1M$, 5M$, 15M$ selon le contexte). L'affirmation que les biens immobiliers sont EXCLUS est discutable et non universelle au Canada.\n\n2. **Qualité des Distracteurs (0.4):** Les distracteurs ne reflètent pas les erreurs cognitives courantes des candidats. Les options B et D sont basées sur des seuils incorrects (1.85M$ vs 2M$) qui ne correspondent pas aux critères réglementaires réels. Aucune option ne teste une confusion réelle (par exemple, confondre « valeur nette élevée » avec « client accrédité » ou « investisseur qualifié »). Les distracteurs semblent construits arbitrairement plutôt que sur des pièges cognitifs réalistes.\n\n3. **Explication de la Bonne Réponse (0.4):** L'explication cite un « critère le plus courant » sans référence normative. Elle affirme comme fait que les biens immobiliers sont exclus, mais cela n'est pas universellement vrai dans la réglementation canadienne. Aucune source (ACVM, IIROC, Loi) n'est citée. L'explication manque de rigueur réglementaire nécessaire pour un examen de conformité.\n\n4. **Pertinence Réglementaire:** La distinction entre « client à valeur nette élevée » (terme générique) et les définitions précises de la réglementation canadienne n'est pas clarifiée. Les critères de ACVM-IIROC pour les clients « sophistiqués » ou « accrédités » ne correspondent pas précisément à cette question.\n\n5. **Anti-modèles:** L'option A est notablement plus courte que B, et la bonne réponse (A) est la plus concise. Ceci crée un pattern suspect où la réponse correcte se distingue par sa longueur, ce qui peut biaiser les candidats.\n\n**Problèmes Mineurs:**\n\n- La question suppose une définition unique et nationale du terme « client à valeur nette élevée » qui n'existe pas de manière aussi uniforme au Canada.\n- Les calculs numériques sont corrects (1,850,000$ = 800k + 300k + 950k - 200k), mais le problème réside dans les prémisses réglementaires, pas dans les chiffres.\n- La difficulté est modérée (0.6) mais le problème fondamental n'est pas cognitif; c'est une question de fait réglementaire contestable.\n\n**Conclusion:** La question est basée sur une prémisse réglementaire non vérifiée ou incorrecte. Elle ne reflète pas les standards réels de la réglementation canadienne et les distracteurs ne testent pas les erreurs courantes des candidats. Elle ne devrait pas être utilisée dans un examen de conformité sans révision majeure et vérification des sources réglementaires.",
+        "scores": {
+          "content_alignment": 0.3,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.5,
+          "distractor_quality": 0.4,
+          "numerical_accuracy": 0.8,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.4,
+          "clarity": 0.8,
+          "overall": 0.52,
+          "_token_usage": {
+            "input_tokens": 2992,
+            "output_tokens": 1627
+          }
+        },
+        "timestamp": "2026-01-09T11:54:32.693671",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant les maisons de courtage traditionnel au Canada, laquelle est CORRECTE?",
+      "options": {
+        "A": "Les maisons de courtage traditionnel détenues par des banques doivent obligatoirement séparer leurs activités de gestion de patrimoine de leurs services bancaires pour respecter les exigences réglementaires.",
+        "B": "Les maisons de courtage traditionnel offrent exclusivement des services de placement en valeurs mobilières et délèguent les produits de crédit aux filiales bancaires de leur groupe financier.",
+        "C": "Les maisons de courtage traditionnel appartenant à des banques ciblent de plus en plus les clients à valeur nette élevée et offrent des produits de crédit et de trésorerie dans le cadre de programmes intégrés.",
+        "D": "Les maisons de courtage traditionnel indépendantes se concentrent principalement sur les clients institutionnels et offrent des services de courtage à escompte pour réduire leurs coûts opérationnels."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les maisons de courtage traditionnel appartenant à des banques ont évolué leur modèle d'affaires pour cibler stratégiquement les clients à valeur nette élevée. Elles offrent désormais des programmes intégrés combinant placement, crédit et trésorerie, capitalisant sur leur appartenance à de grands groupes financiers. Cette intégration leur permet de proposer une offre complète de gestion de patrimoine et de se distinguer dans le marché concurrentiel.",
+      "concept_tested": "Modèles d'affaires des maisons de courtage traditionnel en gestion de patrimoine",
+      "difficulty_notes": "La question teste la compréhension de l'intégration des services au sein des grandes institutions financières pour servir la clientèle fortunée.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les maisons de courtage traditionnel avec les courtiers à escompte ou les courtiers institutionnels, deux modèles d'affaires distincts dans l'industrie."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire qu'il existe une séparation obligatoire entre les divisions, alors qu'au contraire, l'intégration des services est une stratégie clé de ces institutions."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que les maisons de courtage se limitent aux valeurs mobilières traditionnelles, sans reconnaître l'expansion de leur offre vers des programmes intégrés incluant crédit et trésorerie."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:54:00.735244",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:54:16.582702",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs faiblesses importantes qui compromettent sa qualité pour un examen de finance réglementaire canadienne.\n\n**Problèmes majeurs:**\n\n1. **Alignement avec le contenu (0.5):** La question manque de fondement clair dans le matériel réglementaire canadien. Les affirmations concernant les maisons de courtage traditionnel et leurs modèles d'affaires semblent générales et ne reflètent pas clairement des exigences ou cadres réglementaires spécifiques (OCVM, ACCÈS, règles d'IIROC ou de l'ACFM). Sans documentation source clairement identifiable, il est impossible de vérifier l'exactitude des assertions.\n\n2. **Qualité des distracteurs (0.55):** Les distracteurs ne sont pas construits sur la base d'erreurs conceptuelles courantes des candidats. Ils contiennent plutôt des affirmations qui semblent absolues ou extrêmes:\n   - L'option A mentionne une séparation \"obligatoire\" qui ne semble pas fondée réglementairement\n   - L'option B utilise \"exclusivement\", un mot absolu suspect\n   - L'option D présente un comportement (courtage à escompte) comme stratégie de réduction de coûts sans context réel\n   Ces distracteurs semblent «fabriqués» plutôt que basés sur des malentendus réalistes.\n\n3. **Explication insuffisante (0.5):** L'explication de la bonne réponse (C) fait des affirmations non justifiées:\n   - \"Les maisons de courtage traditionnel appartenant à des banques ont évolué...\": Cette affirmation généralisante manque de spécificité réglementaire ou de source documentée\n   - Aucune référence aux exigences réglementaires canadiennes spécifiques\n   - Aucune explication du contexte dans lequel cette évolution s'est produite\n   - Pas d'explication pourquoi les distracteurs sont incorrects\n\n4. **Calibration de la difficulté (0.6):** La question dépend trop de connaissances sur les tendances du marché plutôt que sur des principes réglementaires testables. Un candidat ne peut pas résoudre cette question par raisonnement logique ou application de règles; il doit plutôt connaître des faits spécifiques sur l'évolution des maisons de courtage canadiennes. Cela s'apparente davantage à de la trivia qu'à une question d'examen réglementaire.\n\n5. **Réalisme du scénario (0.6):** Bien que le contexte des maisons de courtage soit professionnel, la question ne teste pas de compétence réglementaire ou opérationnelle spécifique. Elle teste plutôt une observation descriptive du marché qui pourrait changer avec le temps et n'est pas ancrée dans un cadre réglementaire durable.\n\n6. **Compétences cognitives (0.65):** La question demande principalement la connaissance de faits spécifiques sur les modèles d'affaires plutôt que l'application d'une règle, l'analyse d'un scénario, ou le calcul. Elle ne force pas vraiment la logique d'élimination systématique basée sur des principes.\n\n**Autres observations:**\n- La terminologie \"maisons de courtage traditionnel\" n'est pas une classification réglementaire standard en droit canadien\n- Les concepts de \"valeur nette élevée\" et \"programmes intégrés\" ne sont pas des termes réglementaires précis\n- La question serait plus forte si elle était ancrée dans des dispositions réglementaires spécifiques (par exemple, séparation des activités, conflits d'intérêts, normes de conduite)\n",
+        "scores": {
+          "content_alignment": 0.5,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.65,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.6,
+          "anti_pattern_detection": 0.65,
+          "explanation_quality": 0.5,
+          "clarity": 0.75,
+          "overall": 0.63,
+          "_token_usage": {
+            "input_tokens": 2834,
+            "output_tokens": 1776
+          }
+        },
+        "timestamp": "2026-01-09T11:54:32.752563",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 2,
+  "timestamp": "2026-01-09T11:54:33.137391",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

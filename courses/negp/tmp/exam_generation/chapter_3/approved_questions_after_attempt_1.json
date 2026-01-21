@@ -1,0 +1,158 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marie-Claire, conseillère en gestion de patrimoine inscrite auprès de l'OCRI, rencontre un nouveau client qui souhaite transférer son portefeuille de 500 000 $ d'une autre firme. Le client insiste pour que l'ouverture de compte se fasse rapidement et suggère de compléter les formalités réglementaires plus tard. Quelle obligation Marie-Claire doit-elle respecter avant d'accepter toute transaction?",
+      "options": {
+        "A": "Elle doit recueillir les informations KYC de base et peut accepter le transfert, puis compléter la vérification d'identité LRPCFAT lors de la première rencontre en personne avec le client.",
+        "B": "Elle doit obtenir tous les renseignements requis par la règle « Bien connaître son client » et vérifier l'identité du client conformément à la LRPCFAT avant d'effectuer toute opération.",
+        "C": "Elle peut ouvrir le compte immédiatement avec les informations de base et compléter la vérification KYC dans les 30 jours suivant la première transaction, conformément aux délais prévus par l'OCRI.",
+        "D": "Elle peut accepter le transfert en obtenant une attestation écrite du courtier précédent confirmant que la vérification KYC et LRPCFAT a déjà été effectuée pour ce client."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Avant d'effectuer toute opération pour un client, Marie-Claire doit obligatoirement respecter deux exigences fondamentales : obtenir tous les renseignements requis par la règle « Bien connaître son client » (KYC) et vérifier l'identité du client conformément à la Loi sur le recyclage des produits de la criminalité et le financement des activités terroristes (LRPCFAT). Ces obligations ne peuvent être reportées ou complétées après coup, même si le client exerce des pressions pour accélérer le processus. Aucune transaction ne peut être effectuée sans que ces vérifications soient complètes et documentées.",
+      "concept_tested": "Règle « Bien connaître son client » et exigences de vérification d'identité",
+      "difficulty_notes": "Le candidat doit comprendre que les obligations réglementaires ne peuvent être différées, même sous pression commerciale du client.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre avec les délais de mise à jour des informations client qui peuvent être progressifs, mais la vérification initiale KYC et d'identité doit être complète avant toute opération."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire que les exigences de vérification d'identité peuvent être dissociées du processus KYC initial, alors que les deux doivent être complétés avant toute transaction."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'il existe une réciprocité automatique entre institutions financières pour les vérifications réglementaires, mais chaque conseiller doit effectuer sa propre vérification KYC et d'identité."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:07:57.068447",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:08:20.577851",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de très bonne qualité et répond aux normes d'examen de finance réglementaire canadienne. Elle teste les obligations fondamentales en matière de conformité (KYC et LRPCFAT) dans un contexte réaliste d'ouverture de compte. Le scénario est crédible : un client qui exerce une pression pour accélérer le processus, ce qui reflète un vrai dilemme professionnel auquel les conseillers font face. La bonne réponse (B) est clairement correcte et énonce deux exigences incontournables sans compromis possible. L'explication est claire, pédagogique et complète. Les distracteurs sont bien construits et reflètent des erreurs courantes ou des interprétations erronées des règles (délais de 30 jours, reliance sur les vérifications antérieures, report des formalités). La question demande une application de règles plutôt qu'une simple reconnaissance de mots-clés, ce qui est approprié pour un examen d'un niveau intermédiaire à avancé. Aucune référence problématique au texte source n'est détectée. Le français est correct et professionnel tout au long.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2985,
+            "output_tokens": 665
+          }
+        },
+        "timestamp": "2026-01-09T12:08:28.213022",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Qu'est-ce que la règle « Bien connaître son client » (KYC) de l'OCRI?",
+      "options": {
+        "A": "La règle « Bien connaître son client » est l'exigence de l'OCRI que les conseillers maintiennent un contact régulier avec leurs clients pour s'assurer que le portefeuille demeure approprié et pour mettre à jour les informations du compte au moins annuellement.",
+        "B": "La règle « Bien connaître son client » est l'obligation réglementaire de l'OCRI exigeant que les sociétés membres et leurs conseillers obtiennent des renseignements minimaux sur leurs clients afin d'évaluer la convenance de chaque opération envisagée.",
+        "C": "La règle « Bien connaître son client » est le processus par lequel les sociétés membres évaluent la capacité financière de leurs clients potentiels avant d'approuver l'ouverture d'un compte pour s'assurer qu'ils possèdent les ressources suffisantes.",
+        "D": "La règle « Bien connaître son client » est l'obligation pour les conseillers de vérifier l'identité de leurs clients et de déclarer toute opération suspecte aux autorités compétentes afin de prévenir le blanchiment d'argent et le financement du terrorisme."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La règle KYC de l'OCRI impose aux sociétés membres et à leurs conseillers de recueillir des renseignements essentiels sur chaque client afin d'évaluer la convenance des opérations. Cette obligation s'applique tant aux opérations initiées par le client qu'à celles recommandées par le conseiller. Elle constitue un pilier fondamental de la protection des investisseurs en garantissant que les placements correspondent au profil de risque, aux objectifs et à la situation financière du client.",
+      "concept_tested": "Définition de la règle KYC de l'OCRI",
+      "difficulty_notes": "La question teste la compréhension fondamentale de l'objectif de la règle KYC, qui dépasse la simple collecte de données pour inclure l'évaluation de la convenance.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la règle KYC avec les obligations en matière de lutte contre le recyclage des produits de la criminalité (LRPC), qui concernent effectivement la vérification d'identité et la déclaration d'opérations suspectes."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat reconnaît que KYC implique la collecte d'informations sur le client, mais confond la collecte initiale obligatoire avec l'obligation distincte de révision périodique du profil client, qui est une exigence de mise à jour continue."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat comprend que KYC implique la collecte d'informations financières, mais réduit cette règle à une simple vérification de solvabilité ou d'approbation de crédit, ce qui est une application trop limitée et incorrecte de l'objectif réglementaire."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:08:20.502786",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:08:20.579851",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question évalue efficacement la compréhension de la règle KYC (Bien connaître son client) de l'OCRI, un concept fondamental en réglementation des valeurs mobilières au Canada. La question est bien alignée avec le contenu de la finance réglementaire canadienne et utilise la terminologie appropriée. Le français est correct et professionnel. La bonne réponse (B) capture précisément l'essence de l'obligation KYC : la collecte d'informations minimales pour évaluer la convenance des opérations. Les distracteurs sont de qualité relativement bonne car ils mélangent des éléments factuels corrects (suivi régulier, vérification d'identité, évaluation de la capacité financière) avec une application incorrecte ou une confusion avec d'autres obligations réglementaires (lutte au blanchiment d'argent, diligence raisonnable continue). La difficulté est appropriée pour un examen de niveau professionnel : elle nécessite une compréhension conceptuelle solide de la distinction entre KYC et d'autres obligations connexes. L'explication fournie est pédagogique et aide à clarifier pourquoi B est correct en mettant l'accent sur le rôle fondamental de KYC dans la protection des investisseurs. Aucune référence problématique au texte source n'a été détectée. La question ne contient pas d'anti-modèles majeurs et les options ont une longueur raisonnablement cohérente. La question demande une application véritable de la connaissance plutôt qu'une simple reconnaissance de mots-clés, bien que le niveau soit légèrement plus basique que des questions exigeant une analyse multi-étapes complexe.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.82,
+          "_token_usage": {
+            "input_tokens": 2938,
+            "output_tokens": 799
+          }
+        },
+        "timestamp": "2026-01-09T12:08:29.108012",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total": 2,
+  "attempt": 1,
+  "timestamp": "2026-01-09T12:08:38.952427",
+  "api": "claude"
+}

@@ -1,0 +1,556 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Luc, 60 ans, a toujours planifi\u00e9 prendre sa retraite \u00e0 65 ans avec une strat\u00e9gie ax\u00e9e sur l'accumulation de patrimoine. Suite \u00e0 l'accident invalidant de son fr\u00e8re, il d\u00e9cide de prendre une retraite anticip\u00e9e pour profiter de la vie, quitte \u00e0 r\u00e9duire l'h\u00e9ritage de ses enfants. Son conseiller doit r\u00e9\u00e9valuer la situation. Quelle action est la PLUS appropri\u00e9e dans ce contexte?",
+      "options": {
+        "A": "Maintenir la strat\u00e9gie d'accumulation actuelle car le client a encore 5 ans avant l'\u00e2ge de retraite pr\u00e9vu initialement",
+        "B": "Documenter le changement de tol\u00e9rance au risque suite \u00e0 l'\u00e9v\u00e9nement familial pour justifier une allocation plus conservatrice",
+        "C": "Augmenter l'allocation en actions de croissance pour compenser la p\u00e9riode de retraite plus longue et maintenir le patrimoine familial",
+        "D": "R\u00e9viser la politique de placement pour r\u00e9orienter le portefeuille vers la g\u00e9n\u00e9ration de revenus plut\u00f4t que l'accumulation de patrimoine"
+      },
+      "correct_answer": "D",
+      "concept_tested": "Suivi du portefeuille et adaptation aux changements de vie du client",
+      "difficulty_notes": "Le candidat doit reconna\u00eetre qu'un changement d'attitude (pas seulement financier) d\u00e9clenche une r\u00e9vision de la strat\u00e9gie de placement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser qu'une retraite anticip\u00e9e n\u00e9cessite plus de croissance pour compenser les ann\u00e9es suppl\u00e9mentaires, sans reconna\u00eetre que le changement d'objectif (profiter maintenant vs accumuler) n\u00e9cessite une orientation vers les revenus plut\u00f4t que la croissance"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait s'attacher \u00e0 l'horizon temporel initial (65 ans) plut\u00f4t qu'au changement fondamental d'objectif et de priorit\u00e9s du client, ignorant que la d\u00e9cision de retraite anticip\u00e9e modifie imm\u00e9diatement la politique de placement"
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre un changement d'objectif de vie (profiter maintenant) avec un changement de tol\u00e9rance au risque \u00e9motionnel, alors que le besoin principal est de r\u00e9orienter vers la g\u00e9n\u00e9ration de revenus imm\u00e9diats plut\u00f4t que de simplement r\u00e9duire le risque"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:00:23.043327",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Le changement de situation de Luc est fondamental : il passe d'un objectif d'accumulation (65 ans) \u00e0 un besoin imm\u00e9diat de revenus (retraite anticip\u00e9e), et modifie sa priorit\u00e9 successorale (accepte de r\u00e9duire l'h\u00e9ritage). La r\u00e9vision de la politique de placement pour r\u00e9orienter vers la g\u00e9n\u00e9ration de revenus r\u00e9pond directement \u00e0 ce nouveau besoin de d\u00e9caissement tout en respectant son horizon de vie raccourci en tant que retrait\u00e9. C'est l'application du principe de suivi continu : lorsqu'un \u00e9v\u00e9nement de vie majeur modifie les objectifs du client, le conseiller doit adapter la strat\u00e9gie de placement en cons\u00e9quence.\n\nPourquoi C est incorrecte: Augmenter les actions de croissance va \u00e0 l'encontre du nouveau besoin de revenus imm\u00e9diats et maintient un objectif (patrimoine familial) que le client a explicitement abandonn\u00e9.\n\nPourquoi A est incorrecte: Maintenir la strat\u00e9gie d'accumulation ignore le changement d\u00e9cisionnel du client qui veut prendre sa retraite maintenant, pas dans 5 ans.\n\nPourquoi B est incorrecte: Bien que la documentation soit importante, elle se concentre uniquement sur la tol\u00e9rance au risque alors que le changement principal concerne l'objectif de placement (revenus vs accumulation).",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Qu'est-ce que le rendement pond\u00e9r\u00e9 dans le temps permet de mesurer?",
+      "options": {
+        "A": "La capacit\u00e9 du gestionnaire \u00e0 optimiser le timing des transactions en fonction des entr\u00e9es et sorties de fonds",
+        "B": "Le rendement absolu du portefeuille par rapport \u00e0 son indice de r\u00e9f\u00e9rence en tenant compte des variations de liquidit\u00e9",
+        "C": "La performance totale du portefeuille incluant l'impact des d\u00e9cisions de timing des apports et retraits du client",
+        "D": "La performance du gestionnaire de portefeuille en \u00e9liminant l'effet des entr\u00e9es et sorties de fonds contr\u00f4l\u00e9es par le client"
+      },
+      "correct_answer": "D",
+      "concept_tested": "D\u00e9finition du rendement pond\u00e9r\u00e9 dans le temps",
+      "difficulty_notes": "Le candidat doit distinguer le rendement pond\u00e9r\u00e9 dans le temps du rendement pond\u00e9r\u00e9 en fonction de la valeur qui, lui, tient compte des flux.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond le rendement pond\u00e9r\u00e9 dans le temps avec le rendement pond\u00e9r\u00e9 en fonction du capital (money-weighted return), qui lui inclut effectivement l'effet des flux de tr\u00e9sorerie. Cette confusion est fr\u00e9quente car les deux m\u00e9thodes sont enseign\u00e9es ensemble."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "M\u00e9lange le concept de rendement pond\u00e9r\u00e9 dans le temps avec celui de rendement relatif (benchmarking). Un candidat pourrait croire que cette m\u00e9thode sert principalement \u00e0 la comparaison avec un indice plut\u00f4t qu'\u00e0 isoler la performance du gestionnaire."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Inverse la logique du rendement pond\u00e9r\u00e9 dans le temps en sugg\u00e9rant qu'il mesure l'habilet\u00e9 \u00e0 g\u00e9rer les flux plut\u00f4t que d'\u00e9liminer leur effet. Semble plausible car le timing est associ\u00e9 aux comp\u00e9tences de gestion."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:00:23.043327",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Le rendement pond\u00e9r\u00e9 dans le temps (time-weighted return) est con\u00e7u sp\u00e9cifiquement pour isoler et mesurer la performance pure du gestionnaire de portefeuille en neutralisant l'impact des flux de tr\u00e9sorerie (d\u00e9p\u00f4ts et retraits) effectu\u00e9s par le client. Cette m\u00e9thode calcule le rendement sur des sous-p\u00e9riodes entre chaque flux, puis les combine g\u00e9om\u00e9triquement, ce qui \u00e9limine l'effet du montant et du moment des contributions ou retraits du client. C'est la m\u00e9thode privil\u00e9gi\u00e9e pour \u00e9valuer l'habilet\u00e9 du gestionnaire, car elle ne p\u00e9nalise ni ne r\u00e9compense celui-ci pour des d\u00e9cisions de timing des flux qu'il ne contr\u00f4le pas.\n\nPourquoi C est incorrecte: Cette option d\u00e9crit plut\u00f4t le rendement pond\u00e9r\u00e9 par la valeur (money-weighted return ou TRI), qui inclut l'impact des d\u00e9cisions de timing des flux du client.\n\nPourquoi B est incorrecte: Le rendement pond\u00e9r\u00e9 dans le temps ne mesure pas le rendement absolu par rapport \u00e0 un indice, mais \u00e9limine simplement l'effet des flux de tr\u00e9sorerie sur la mesure de performance.\n\nPourquoi A est incorrecte: Le rendement pond\u00e9r\u00e9 dans le temps \u00e9limine justement l'effet du timing des flux, il ne mesure donc pas la capacit\u00e9 \u00e0 optimiser ce timing.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un conseiller utilise un syst\u00e8me de suivi de portefeuille pour ses clients. Parmi les \u00e9l\u00e9ments suivants, lequel n'est PAS une \u00e9tape d'un syst\u00e8me de suivi efficace?",
+      "options": {
+        "A": "Documenter syst\u00e9matiquement toutes les communications avec les clients dans le dossier",
+        "B": "Effectuer des transactions quotidiennes pour tous les clients afin de maximiser les rendements",
+        "C": "Analyser quotidiennement la performance de chaque titre pour identifier les opportunit\u00e9s",
+        "D": "R\u00e9viser les objectifs financiers lors de chaque transaction effectu\u00e9e pour le client"
+      },
+      "correct_answer": "B",
+      "concept_tested": "\u00c9tapes d'un syst\u00e8me efficace de suivi du portefeuille",
+      "difficulty_notes": "Question 'trouver l'incorrect' qui teste la compr\u00e9hension des composantes r\u00e9elles d'un syst\u00e8me de suivi versus une pratique inappropri\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait confondre la fr\u00e9quence appropri\u00e9e de r\u00e9vision des objectifs (p\u00e9riodique et structur\u00e9e) avec une r\u00e9vision syst\u00e9matique \u00e0 chaque transaction, ce qui serait inefficace et disproportionn\u00e9 dans un syst\u00e8me de suivi"
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait associer cette pratique de conformit\u00e9 r\u00e9glementaire essentielle avec les \u00e9tapes sp\u00e9cifiques d'un syst\u00e8me de suivi de portefeuille, alors qu'il s'agit plut\u00f4t d'une obligation de tenue de dossiers distincte"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait confondre un syst\u00e8me de suivi de portefeuille (orientation client et r\u00e9visions p\u00e9riodiques) avec une gestion active intensive ou du trading, qui implique une surveillance quotidienne des titres individuels"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:00:23.043327",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Cette option d\u00e9crit une pratique inefficace et inappropri\u00e9e car effectuer des transactions quotidiennes pour tous les clients ne respecte pas leurs objectifs individuels, g\u00e9n\u00e8re des co\u00fbts excessifs et constitue du \"churning\" potentiel. Un syst\u00e8me de suivi efficace se base sur les besoins sp\u00e9cifiques de chaque client et leur profil d'investisseur, pas sur une activit\u00e9 transactionnelle syst\u00e9matique visant \u00e0 maximiser les rendements \u00e0 court terme.\n\nPourquoi D est incorrecte: R\u00e9viser les objectifs lors des transactions fait partie des bonnes pratiques de suivi pour assurer la convenance continue.\n\nPourquoi A est incorrecte: La documentation syst\u00e9matique des communications est une \u00e9tape essentielle d'un syst\u00e8me de suivi conforme et efficace.\n\nPourquoi C est incorrecte: L'analyse r\u00e9guli\u00e8re de la performance des titres permet d'identifier les ajustements n\u00e9cessaires au portefeuille.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Lors d'une rencontre de suivi annuelle, un client indique que tout va bien et refuse de discuter de changements dans sa situation personnelle. Le conseiller remarque cependant que le client semble avoir perdu du poids et para\u00eet fatigu\u00e9. Quelle est la meilleure approche du conseiller dans cette situation?",
+      "options": {
+        "A": "Accepter la d\u00e9cision du client de ne pas discuter de sa situation personnelle et poursuivre la r\u00e9vision du portefeuille en fonction des objectifs initiaux",
+        "B": "Documenter les observations au dossier et recommander des placements plus conservateurs pour prot\u00e9ger le client si sa situation s'est d\u00e9t\u00e9rior\u00e9e",
+        "C": "Rappeler au client l'importance de divulguer tout changement pouvant avoir une incidence sur ses objectifs de placement, tout en respectant sa r\u00e9ticence \u00e0 partager des informations personnelles",
+        "D": "Insister avec tact pour obtenir des informations sur sa sant\u00e9, car des probl\u00e8mes m\u00e9dicaux peuvent n\u00e9cessiter des liquidit\u00e9s importantes et affecter la strat\u00e9gie de placement"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Suivi p\u00e9riodique et collecte d'information sur les changements de situation du client",
+      "difficulty_notes": "La question teste l'\u00e9quilibre entre le respect de la vie priv\u00e9e du client et l'obligation professionnelle de maintenir un profil \u00e0 jour, sans forcer la divulgation.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'il est justifi\u00e9 d'insister sur les changements de sant\u00e9 car ils ont effectivement des implications financi\u00e8res importantes. Cependant, cette approche ne respecte pas suffisamment la r\u00e9ticence du client et franchit les limites de la relation conseiller-client."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le respect de la vie priv\u00e9e avec l'obligation de suivi p\u00e9riodique. Bien que respecter le client soit important, le conseiller a l'obligation de s'assurer que l'information est \u00e0 jour, m\u00eame si le client est r\u00e9ticent."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Un candidat pourrait croire qu'il est prudent d'agir de fa\u00e7on pr\u00e9ventive bas\u00e9 sur des observations. Cependant, cette approche fait des hypoth\u00e8ses sans confirmation et modifie la strat\u00e9gie sans avoir v\u00e9rifi\u00e9 si des changements sont r\u00e9ellement survenus."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:01:08.315617",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Cette approche respecte l'obligation professionnelle du conseiller de maintenir \u00e0 jour l'information sur le client tout en respectant son autonomie et sa vie priv\u00e9e. Le conseiller remplit son devoir de rappeler l'importance de divulguer les changements pertinents sans franchir les limites professionnelles en insistant sur des d\u00e9tails m\u00e9dicaux personnels. Cette d\u00e9marche \u00e9quilibre les exigences r\u00e9glementaires du Know Your Client (KYC) continu avec le respect de la relation client-conseiller.\n\nPourquoi D est incorrecte: Insister pour obtenir des informations m\u00e9dicales d\u00e9passe le r\u00f4le du conseiller et peut \u00eatre per\u00e7u comme intrusif, compromettant la relation de confiance.\n\nPourquoi A est incorrecte: Accepter passivement sans rappeler l'importance de divulguer les changements manque au devoir professionnel d'actualisation du profil client.\n\nPourquoi B est incorrecte: Modifier la strat\u00e9gie de placement sans information confirm\u00e9e et sans consentement du client viole le principe de convenance et l'obligation d'agir selon les instructions du client.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Quelle est la distinction entre la mesure de la performance du rendement et l'\u00e9valuation des comp\u00e9tences du gestionnaire dans l'\u00e9valuation d'un portefeuille?",
+      "options": {
+        "A": "La mesure de la performance calcule le rendement ajust\u00e9 pour le risque, tandis que l'\u00e9valuation des comp\u00e9tences d\u00e9termine si le gestionnaire a respect\u00e9 la politique de placement \u00e9tablie",
+        "B": "La mesure de la performance calcule le rendement sur une p\u00e9riode donn\u00e9e, tandis que l'\u00e9valuation des comp\u00e9tences d\u00e9termine si les co\u00fbts de gestion sont justifi\u00e9s par le niveau de service re\u00e7u",
+        "C": "La mesure de la performance \u00e9value la qualit\u00e9 des d\u00e9cisions de placement, tandis que l'\u00e9valuation des comp\u00e9tences compare le rendement obtenu aux objectifs fix\u00e9s dans la politique de placement",
+        "D": "La mesure de la performance compare le rendement aux indices de r\u00e9f\u00e9rence, tandis que l'\u00e9valuation des comp\u00e9tences analyse la coh\u00e9rence entre la strat\u00e9gie appliqu\u00e9e et le profil de risque du client"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Distinction entre les deux \u00e9tapes de l'\u00e9valuation de la performance du portefeuille",
+      "difficulty_notes": "La confusion vient du fait que ces deux concepts sont souvent amalgam\u00e9s; il faut comprendre leur compl\u00e9mentarit\u00e9 dans l'\u00e9valuation globale.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les deux \u00e9tapes en inversant leurs r\u00f4les : associer la mesure \u00e0 l'analyse qualitative et l'\u00e9valuation des comp\u00e9tences \u00e0 la comparaison quantitative avec les objectifs, ce qui semble logique mais inverse la s\u00e9quence r\u00e9elle"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option utilise des concepts r\u00e9els li\u00e9s \u00e0 l'\u00e9valuation de portefeuille (rendement ajust\u00e9 au risque, respect de la politique), mais confond le contenu de chaque \u00e9tape en omettant l'analyse co\u00fbts-avantages centrale \u00e0 l'\u00e9valuation des comp\u00e9tences"
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer la comparaison avec les indices \u00e0 la mesure (concept valide) et l'ad\u00e9quation strat\u00e9gique \u00e0 l'\u00e9valuation des comp\u00e9tences, confondant ainsi l'\u00e9valuation des comp\u00e9tences avec l'analyse de convenance qui rel\u00e8ve d'un autre processus"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:01:08.315617",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. L'\u00e9valuation d'un portefeuille comporte deux \u00e9tapes distinctes : d'abord la mesure de la performance, qui calcule objectivement le rendement obtenu sur une p\u00e9riode donn\u00e9e (le \"quoi\"), puis l'\u00e9valuation des comp\u00e9tences, qui porte un jugement sur la qualit\u00e9 de la gestion en d\u00e9terminant si les co\u00fbts de gestion (honoraires, frais de transaction) sont justifi\u00e9s par le niveau de service et les r\u00e9sultats obtenus (le \"pourquoi\" et le \"comment\"). Cette distinction s\u00e9pare le calcul factuel du rendement de l'analyse qualitative de la valeur ajout\u00e9e par le gestionnaire.\n\nPourquoi C est incorrecte: Elle inverse les r\u00f4les en attribuant l'\u00e9valuation qualitative des d\u00e9cisions \u00e0 la mesure de performance et la comparaison aux objectifs \u00e0 l'\u00e9valuation des comp\u00e9tences.\n\nPourquoi A est incorrecte: L'ajustement pour le risque fait partie de la mesure de performance (ratio de Sharpe, alpha), pas seulement de l'\u00e9valuation des comp\u00e9tences, et le respect de la politique rel\u00e8ve davantage de la conformit\u00e9 que de l'\u00e9valuation des comp\u00e9tences.\n\nPourquoi D est incorrecte: La comparaison aux indices de r\u00e9f\u00e9rence fait partie de la mesure de performance, mais l'analyse de la coh\u00e9rence strat\u00e9gique d\u00e9crit plut\u00f4t une fonction de surveillance continue que l'\u00e9valuation des comp\u00e9tences au sens strict.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Un conseiller examine le rendement d'un fonds g\u00e9r\u00e9 d\u00e9tenu par son client. Selon les meilleures pratiques d'\u00e9valuation de performance, sur quelle p\u00e9riode devrait-il principalement \u00e9valuer le rendement du gestionnaire de fonds?",
+      "options": {
+        "A": "Sur des p\u00e9riodes glissantes de 12 mois pour refl\u00e9ter les conditions actuelles du march\u00e9",
+        "B": "Sur la totalit\u00e9 d'un cycle \u00e9conomique (environ trois \u00e0 cinq ans) ainsi que sur des p\u00e9riodes de cinq et dix ans",
+        "C": "Sur les p\u00e9riodes de 1 an et 3 ans pour identifier rapidement les gestionnaires sous-performants",
+        "D": "Depuis la cr\u00e9ation du fonds pour mesurer la performance cumulative totale du gestionnaire"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Horizon temporel appropri\u00e9 pour \u00e9valuer le rendement des gestionnaires de fonds",
+      "difficulty_notes": "La tentation est de se concentrer sur les rendements r\u00e9cents (trimestriels ou annuels), mais cela ne refl\u00e8te pas la comp\u00e9tence \u00e0 long terme du gestionnaire.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'\u00e9valuation de performance du gestionnaire avec le suivi de conformit\u00e9 r\u00e9glementaire qui utilise des p\u00e9riodes plus courtes (1 et 3 ans). Ces p\u00e9riodes sont r\u00e9elles dans d'autres contextes d'\u00e9valuation, mais insuffisantes pour juger la comp\u00e9tence d'un gestionnaire."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Le candidat pourrait croire que l'\u00e9valuation fr\u00e9quente sur des p\u00e9riodes r\u00e9centes est pr\u00e9f\u00e9rable pour capturer la performance actuelle. Bien que les p\u00e9riodes glissantes soient un outil valide, une p\u00e9riode de 12 mois est trop courte pour \u00e9valuer la comp\u00e9tence d'un gestionnaire \u00e0 travers diff\u00e9rents cycles."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que la p\u00e9riode depuis cr\u00e9ation offre la vue la plus compl\u00e8te de la performance. Bien que cette mesure soit utile, elle peut \u00eatre biais\u00e9e par les conditions de march\u00e9 initiales et ne permet pas de comparaison standardis\u00e9e entre gestionnaires."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:01:08.315617",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. L'\u00e9valuation sur un cycle \u00e9conomique complet (3-5 ans) et sur des p\u00e9riodes de 5 et 10 ans permet de mesurer la capacit\u00e9 du gestionnaire \u00e0 performer dans diff\u00e9rentes conditions de march\u00e9 (hausses, baisses, r\u00e9cessions, expansions). Cette approche \u00e9limine l'effet des fluctuations \u00e0 court terme et r\u00e9v\u00e8le la v\u00e9ritable comp\u00e9tence du gestionnaire \u00e0 cr\u00e9er de la valeur de mani\u00e8re consistante. Les meilleures pratiques en \u00e9valuation de performance privil\u00e9gient ces horizons longs car ils refl\u00e8tent mieux la capacit\u00e9 \u00e0 atteindre les objectifs \u00e0 long terme des investisseurs.\n\nPourquoi C est incorrecte: Les p\u00e9riodes de 1 et 3 ans sont trop courtes pour distinguer la comp\u00e9tence r\u00e9elle du gestionnaire de la chance ou de la volatilit\u00e9 temporaire du march\u00e9.\n\nPourquoi A est incorrecte: Les p\u00e9riodes glissantes de 12 mois amplifient l'impact des fluctuations \u00e0 court terme et ne permettent pas d'\u00e9valuer la consistance dans diff\u00e9rents environnements \u00e9conomiques.\n\nPourquoi D est incorrecte: La performance depuis la cr\u00e9ation peut \u00eatre biais\u00e9e par les conditions de march\u00e9 initiales et ne refl\u00e8te pas n\u00e9cessairement la capacit\u00e9 actuelle du gestionnaire, surtout si l'\u00e9quipe de gestion a chang\u00e9.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0007",
+      "question": "La valeur marchande d'un portefeuille est de 200 000 $ au d\u00e9but du trimestre et de 224 000 $ \u00e0 la fin. Le client a effectu\u00e9 un apport de 8 000 $ au d\u00e9but de cette p\u00e9riode. En utilisant l'\u00e9quation de rendement avec mouvements de fonds (hypoth\u00e8se que les apports sont faits au d\u00e9but), quel est le taux de rendement trimestriel du portefeuille?",
+      "options": {
+        "A": "7,69 %",
+        "B": "12,00 %",
+        "C": "8,00 %",
+        "D": "7,14 %"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Calcul du rendement d'un portefeuille avec mouvements de fonds",
+      "difficulty_notes": "Requiert l'application correcte de la formule et la compr\u00e9hension que les apports augmentent le d\u00e9nominateur car ils servent \u00e0 g\u00e9n\u00e9rer du rendement.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Le candidat calcule le rendement simple sans tenir compte de l'apport dans le d\u00e9nominateur: (224 000 - 200 000) / (200 000 + 8 000 + 8 000) = 24 000 / 300 000, ou il peut simplement diviser le gain apparent de 16 000 par 200 000. Cette erreur est plausible car elle utilise une logique de rendement simple mais ignore la pond\u00e9ration correcte de l'apport au d\u00e9but de la p\u00e9riode."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Le candidat oublie de soustraire l'apport du gain total et divise par la valeur initiale seulement: (224 000 - 200 000) / 200 000 = 24 000 / 200 000 = 12%. Cette erreur est fr\u00e9quente car elle traite l'apport comme s'il faisait partie du rendement plut\u00f4t qu'une contribution externe, n\u00e9gligeant l'ajustement n\u00e9cessaire pour les mouvements de fonds."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Le candidat utilise la formule correcte mais suppose que l'apport a \u00e9t\u00e9 fait \u00e0 la fin de la p\u00e9riode plut\u00f4t qu'au d\u00e9but, inversant ainsi le traitement: (224 000 - 200 000 - 8 000) / 224 000 = 16 000 / 224 000. Cette confusion sur le moment de l'apport est plausible car la formule change selon l'hypoth\u00e8se temporelle des mouvements de fonds."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:01:46.827111",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. La formule de rendement avec mouvements de fonds au d\u00e9but est : R = (Valeur finale - Valeur initiale - Apports) / (Valeur initiale + Apports). En appliquant : R = (224 000 $ - 200 000 $ - 8 000 $) / (200 000 $ + 8 000 $) = 16 000 $ / 208 000 $ = 0,0769 ou 7,69 %. Puisque l'apport est fait au d\u00e9but du trimestre, il est expos\u00e9 au rendement pendant toute la p\u00e9riode et doit \u00eatre ajout\u00e9 au d\u00e9nominateur, ce qui r\u00e9duit le taux de rendement par rapport au calcul sans ajustement.\n\nPourquoi C est incorrecte: Ce taux de 8,00 % r\u00e9sulterait d'un calcul qui n'ajuste pas correctement pour l'apport au d\u00e9nominateur.\n\nPourquoi B est incorrecte: Ce taux de 12,00 % r\u00e9sulterait d'un calcul qui ignore compl\u00e8tement l'apport de 8 000 $ dans la formule (24 000 $ / 200 000 $).\n\nPourquoi D est incorrecte: Ce taux de 7,14 % r\u00e9sulterait d'un calcul erron\u00e9 o\u00f9 l'apport serait soustrait du d\u00e9nominateur plut\u00f4t que d'y \u00eatre ajout\u00e9 (16 000 $ / 224 000 $).",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0008",
+      "question": "Un gestionnaire de portefeuille affirme que son syst\u00e8me calcule les rendements en supposant que tous les apports sont effectu\u00e9s au d\u00e9but de la p\u00e9riode et tous les retraits \u00e0 la fin. Dans quel cas cette m\u00e9thode de calcul sous-estime-t-elle le rendement r\u00e9el du portefeuille?",
+      "options": {
+        "A": "Lorsque les apports sont effectu\u00e9s plus t\u00f4t au cours de la p\u00e9riode ou que les retraits sont effectu\u00e9s plus tard",
+        "B": "Lorsque les apports sont effectu\u00e9s plus tard au cours de la p\u00e9riode ou que les retraits sont effectu\u00e9s plus t\u00f4t",
+        "C": "Lorsque la volatilit\u00e9 du portefeuille est \u00e9lev\u00e9e pendant la p\u00e9riode o\u00f9 les mouvements de fonds sont effectu\u00e9s",
+        "D": "Lorsque les apports sont effectu\u00e9s au d\u00e9but de la p\u00e9riode et les retraits \u00e0 la fin, comme le suppose la m\u00e9thode"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Limites de la m\u00e9thode de calcul du rendement avec hypoth\u00e8se de timing des mouvements de fonds",
+      "difficulty_notes": "Exige de comprendre l'impact du moment des mouvements de fonds sur le calcul du rendement et les biais potentiels de la m\u00e9thode.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les conditions r\u00e9elles avec les hypoth\u00e8ses de calcul, pensant que l'alignement avec la m\u00e9thode cause la sous-estimation plut\u00f4t que le d\u00e9salignement"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Un candidat pourrait inverser la logique en pensant qu'un capital pr\u00e9sent plus longtemps que suppos\u00e9 cr\u00e9erait une sous-estimation, alors que cela cause une surestimation du rendement"
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que la volatilit\u00e9 affecte la pr\u00e9cision du calcul avec timing fixe, confondant l'impact du timing des flux avec celui de la variance des rendements"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:01:46.827111",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Lorsque le syst\u00e8me suppose que les apports sont au d\u00e9but et les retraits \u00e0 la fin, mais qu'en r\u00e9alit\u00e9 les apports arrivent plus tard ou les retraits sortent plus t\u00f4t, cela cr\u00e9e un biais favorable artificiel dans le calcul. Le syst\u00e8me attribue au gestionnaire le rendement sur des fonds qui n'\u00e9taient pas r\u00e9ellement pr\u00e9sents pendant toute la p\u00e9riode (apports tardifs) ou qui \u00e9taient d\u00e9j\u00e0 sortis (retraits pr\u00e9coces), surestimant ainsi la performance. Quand la r\u00e9alit\u00e9 est inverse (apports r\u00e9ellement plus tardifs, retraits r\u00e9ellement plus pr\u00e9coces que suppos\u00e9), le syst\u00e8me sous-estime le rendement car il p\u00e9nalise le gestionnaire en supposant qu'il avait plus de capital \u00e0 g\u00e9rer qu'il n'en avait vraiment.\n\nPourquoi D est incorrecte: Lorsque la r\u00e9alit\u00e9 correspond exactement aux hypoth\u00e8ses du syst\u00e8me, il n'y a aucun biais de sous-estimation ou surestimation.\n\nPourquoi A est incorrecte: Cette situation cr\u00e9e une surestimation du rendement, car le syst\u00e8me suppose moins de capital pr\u00e9sent qu'il n'y en avait r\u00e9ellement.\n\nPourquoi C est incorrecte: La volatilit\u00e9 affecte la pr\u00e9cision des calculs de rendement pond\u00e9r\u00e9s, mais ne cause pas syst\u00e9matiquement une sous-estimation li\u00e9e au timing des flux.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0009",
+      "question": "Quelle distinction existe entre un rapport sur le portefeuille pr\u00e9par\u00e9 par un conseiller et le registre officiel des avoirs d'un client chez un courtier membre de l'OCRI?",
+      "options": {
+        "A": "Le registre officiel est communiqu\u00e9 sous forme de relev\u00e9s conformes \u00e0 la R\u00e8gle CPPC 3808 de l'OCRI et contient la liste des esp\u00e8ces et titres d\u00e9tenus ainsi que les op\u00e9rations conclues, tandis que le rapport sur le portefeuille pr\u00e9sente une analyse de performance incluant les rendements calcul\u00e9s",
+        "B": "Le rapport sur le portefeuille est un document l\u00e9gal requis mensuellement selon la R\u00e8gle CPPC 3808 incluant tous les avoirs et transactions, tandis que le relev\u00e9 officiel constitue une communication facultative du conseiller pr\u00e9sentant les rendements et analyses de performance",
+        "C": "Le relev\u00e9 officiel pr\u00e9sente les avoirs et transactions du client conform\u00e9ment aux exigences de l'OCRI, tandis que le rapport sur le portefeuille doit \u00e9galement respecter la R\u00e8gle CPPC 3808 mais ajoute des \u00e9l\u00e9ments d'analyse comme les taux de rendement",
+        "D": "Le registre officiel contient les avoirs et op\u00e9rations \u00e0 des fins fiscales et de d\u00e9claration \u00e0 l'ARC, tandis que le rapport sur le portefeuille du conseiller pr\u00e9sente une vue globale incluant l'analyse de performance et les recommandations strat\u00e9giques"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Distinction entre rapport sur le portefeuille et relev\u00e9 officiel des avoirs",
+      "difficulty_notes": "Requiert de distinguer les documents r\u00e9glementaires officiels des outils d'analyse de performance pr\u00e9par\u00e9s pour le conseil.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Inverse les deux documents en attribuant l'obligation r\u00e9glementaire au rapport de portefeuille plut\u00f4t qu'au relev\u00e9 officiel. Un candidat pourrait confondre les deux types de documents et leurs statuts respectifs."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Sugg\u00e8re incorrectement que le rapport sur le portefeuille est aussi soumis \u00e0 la R\u00e8gle CPPC 3808. Un candidat pourrait croire que tous les documents financiers remis au client sont r\u00e9glement\u00e9s de la m\u00eame fa\u00e7on."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confond l'objectif du relev\u00e9 officiel avec les exigences fiscales plut\u00f4t que r\u00e9glementaires. Un candidat pourrait associer le relev\u00e9 \u00e0 la d\u00e9claration d'imp\u00f4t puisqu'il contient des informations sur les transactions."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:01:46.827111",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Le registre officiel, fourni sous forme de relev\u00e9s conformes \u00e0 la R\u00e8gle CPPC 3808 de l'OCRI, constitue le document r\u00e9glementaire obligatoire qui liste les esp\u00e8ces et titres d\u00e9tenus ainsi que toutes les op\u00e9rations effectu\u00e9es dans le compte. Le rapport sur le portefeuille est un document compl\u00e9mentaire pr\u00e9par\u00e9 par le conseiller qui ajoute une couche d'analyse en pr\u00e9sentant les rendements calcul\u00e9s et une \u00e9valuation de la performance, sans remplacer l'obligation r\u00e9glementaire du relev\u00e9 officiel. Cette distinction est fondamentale : le relev\u00e9 officiel r\u00e9pond aux exigences de conformit\u00e9 de l'OCRI, tandis que le rapport sur le portefeuille est un outil de gestion et de communication entre le conseiller et son client.\n\nPourquoi B est incorrecte: Elle inverse les r\u00f4les en pr\u00e9sentant le rapport sur le portefeuille comme le document l\u00e9gal requis alors que c'est le relev\u00e9 officiel qui est obligatoire selon la R\u00e8gle CPPC 3808.\n\nPourquoi C est incorrecte: Elle affirme \u00e0 tort que le rapport sur le portefeuille doit \u00e9galement respecter la R\u00e8gle CPPC 3808, alors que seul le relev\u00e9 officiel est soumis \u00e0 cette exigence r\u00e9glementaire.\n\nPourquoi D est incorrecte: Elle d\u00e9finit incorrectement le registre officiel comme un document principalement fiscal pour l'ARC, alors qu'il s'agit d'un document r\u00e9glementaire de l'OCRI visant la protection des investisseurs.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0010",
+      "question": "La valeur d'un portefeuille est de 500 000 $ au 31 mars. Le portefeuille cro\u00eet de 8 % en avril (540 000 $), puis le client d\u00e9pose 10 000 $ le 30 avril. En mai, le portefeuille recule de 5 % (522 500 $), et le client d\u00e9pose 22 500 $ le 31 mai. En juin, le portefeuille cro\u00eet de 10 % pour atteindre 599 500 $. Pour calculer le rendement pond\u00e9r\u00e9 en fonction de la valeur sur cette p\u00e9riode de 3 mois, comment doit-on pond\u00e9rer l'apport de 22 500 $ effectu\u00e9 le 31 mai?",
+      "options": {
+        "A": "L'apport de 22 500 $ doit \u00eatre pond\u00e9r\u00e9 par un facteur de 1,00, car la pond\u00e9ration en fonction de la valeur attribue le poids complet \u00e0 tous les flux mon\u00e9taires.",
+        "B": "L'apport de 22 500 $ doit \u00eatre pond\u00e9r\u00e9 par un facteur de 0,00, car les mouvements de fonds effectu\u00e9s en fin de mois ne sont pas pris en compte dans le calcul du RPV.",
+        "C": "L'apport de 22 500 $ doit \u00eatre pond\u00e9r\u00e9 par un facteur de 0,67 (ou 2/3), car il reste investi pour les deux derniers mois de la p\u00e9riode de trois mois.",
+        "D": "L'apport de 22 500 $ doit \u00eatre pond\u00e9r\u00e9 par un facteur de 0,33 (ou 1/3), car il a \u00e9t\u00e9 investi pendant un mois sur les trois mois de la p\u00e9riode de mesure."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Calcul du rendement pond\u00e9r\u00e9 en fonction de la valeur (RPV) et pond\u00e9ration des mouvements de fonds",
+      "difficulty_notes": "Requiert la compr\u00e9hension de la logique de pond\u00e9ration temporelle des flux de tr\u00e9sorerie dans le calcul du RPV, avec application num\u00e9rique \u00e0 une situation concr\u00e8te.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Le candidat pourrait confondre la logique de pond\u00e9ration en comptant les mois restants apr\u00e8s le d\u00e9p\u00f4t plut\u00f4t que les mois o\u00f9 l'apport a effectivement \u00e9t\u00e9 investi. Le calcul 2/3 semble logique si on pense aux deux derniers mois sur trois."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait croire qu'un apport effectu\u00e9 le dernier jour du mois n'a pas d'impact sur le rendement de ce mois-l\u00e0, confondant avec la r\u00e8gle selon laquelle l'apport du 31 mai n'affecte pas le rendement de mai mais bien celui de juin."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait confondre le rendement pond\u00e9r\u00e9 en fonction de la valeur (RPV) avec le rendement pond\u00e9r\u00e9 en fonction du temps (RPT), o\u00f9 tous les flux sont effectivement consid\u00e9r\u00e9s sans pond\u00e9ration temporelle diff\u00e9renci\u00e9e."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-09T11:02:25.457045",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2": "claude-sonnet-4-5-20250929",
+          "stage3": "claude-sonnet-4-5-20250929"
+        },
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Dans le calcul du rendement pond\u00e9r\u00e9 en fonction de la valeur (RPV), chaque flux mon\u00e9taire est pond\u00e9r\u00e9 selon la proportion de temps qu'il reste investi durant la p\u00e9riode de mesure. L'apport de 22 500 $ effectu\u00e9 le 31 mai reste investi uniquement pendant le mois de juin, soit 1 mois sur une p\u00e9riode totale de 3 mois, ce qui correspond \u00e0 un facteur de pond\u00e9ration de 1/3 ou 0,33. Cette m\u00e9thode permet de refl\u00e9ter l'impact r\u00e9el de chaque mouvement de fonds sur le rendement global du portefeuille en fonction de sa dur\u00e9e d'investissement.\n\nPourquoi C est incorrecte: Le facteur de 0,67 inverserait la logique, car l'apport du 31 mai n'est investi que pendant 1 mois (juin), pas pendant 2 mois.\n\nPourquoi B est incorrecte: Les mouvements de fonds en fin de mois sont pris en compte dans le RPV avec une pond\u00e9ration appropri\u00e9e selon le temps restant, ils ne sont pas exclus du calcul.\n\nPourquoi A est incorrecte: La pond\u00e9ration compl\u00e8te (facteur 1,00) s'appliquerait \u00e0 un apport fait au d\u00e9but de la p\u00e9riode de mesure, pas \u00e0 un apport effectu\u00e9 aux deux tiers de la p\u00e9riode.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:02:34.453982",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 10,
+  "timestamp": "2026-01-09T11:02:34.453982"
+}

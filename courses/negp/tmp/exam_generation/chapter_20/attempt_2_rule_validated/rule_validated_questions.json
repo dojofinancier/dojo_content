@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en placement explique \u00e0 un nouveau client les diff\u00e9rentes approches d'analyse utilis\u00e9es pour \u00e9valuer les titres de participation. Le client demande quelle est la principale distinction entre l'analyse technique et l'analyse fondamentale. Quelle affirmation distingue le mieux ces deux approches?",
+      "options": {
+        "A": "L'analyse fondamentale utilise les ratios financiers \u00e0 court terme pour identifier les opportunit\u00e9s de n\u00e9gociation quotidiennes, tandis que l'analyse technique \u00e9value la sant\u00e9 financi\u00e8re \u00e0 long terme de l'entreprise en analysant ses \u00e9tats financiers et sa position concurrentielle.",
+        "B": "L'analyse technique examine les \u00e9tats financiers et les ratios de valorisation pour pr\u00e9dire les mouvements de prix futurs, alors que l'analyse fondamentale se base sur les indicateurs graphiques comme les moyennes mobiles et les niveaux de support et r\u00e9sistance.",
+        "C": "L'analyse fondamentale se concentre sur l'\u00e9valuation des gestionnaires et de la gouvernance d'entreprise, tandis que l'analyse technique analyse principalement les flux de tr\u00e9sorerie actualis\u00e9s et les projections de b\u00e9n\u00e9fices futurs pour d\u00e9terminer la valeur d'un titre.",
+        "D": "L'analyse fondamentale \u00e9value la valeur intrins\u00e8que d'une action en examinant les \u00e9tats financiers et les facteurs \u00e9conomiques, tandis que l'analyse technique se concentre sur l'\u00e9tude des tendances historiques des cours et des volumes de n\u00e9gociation."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. L'analyse fondamentale vise \u00e0 d\u00e9terminer la valeur intrins\u00e8que d'un titre en examinant les donn\u00e9es financi\u00e8res de l'entreprise (revenus, b\u00e9n\u00e9fices, actifs), les facteurs \u00e9conomiques sectoriels et macro\u00e9conomiques. L'analyse technique, quant \u00e0 elle, \u00e9tudie les graphiques de prix, les volumes de n\u00e9gociation et les tendances historiques pour identifier des configurations r\u00e9p\u00e9titives qui peuvent pr\u00e9dire les mouvements futurs. La distinction fondamentale r\u00e9side dans le fait que l'analyse fondamentale cherche \u00e0 r\u00e9pondre \u00e0 \u00ab Que vaut r\u00e9ellement cette entreprise? \u00bb tandis que l'analyse technique cherche \u00e0 r\u00e9pondre \u00e0 \u00ab Que fait le prix et que fera-t-il probablement? \u00bb",
+      "concept_tested": "Distinction entre analyse technique et analyse fondamentale",
+      "difficulty_notes": "La difficult\u00e9 r\u00e9side dans la compr\u00e9hension que ces deux approches utilisent des donn\u00e9es et m\u00e9thodologies fondamentalement diff\u00e9rentes, bien qu'elles visent toutes deux \u00e0 orienter les d\u00e9cisions d'investissement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce distracteur inverse les horizons temporels typiques des deux approches, ce qui peut confondre les candidats qui associent correctement les ratios financiers \u00e0 l'analyse fondamentale mais se trompent sur l'orientation temporelle de chaque m\u00e9thode."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce distracteur inverse compl\u00e8tement les d\u00e9finitions des deux approches, ce qui peut pi\u00e9ger les candidats qui connaissent les outils de chaque m\u00e9thode mais confondent leur attribution \u00e0 l'analyse technique ou fondamentale."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ce distracteur mentionne des \u00e9l\u00e9ments r\u00e9els de l'analyse fondamentale (gouvernance, flux de tr\u00e9sorerie) mais les attribue incorrectement, ce qui peut sembler plausible aux candidats ayant une compr\u00e9hension partielle des deux approches."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:43:55.743192",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:43:55.800733",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 1,
+  "timestamp": "2026-01-09T12:43:55.800733"
+}

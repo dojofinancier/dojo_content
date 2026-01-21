@@ -1,0 +1,1806 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0002",
+      "question": "Vous devez \u00e9valuer la performance d'un gestionnaire sans que les apports et retraits du client n'influencent le r\u00e9sultat. Quelle mesure devez-vous utiliser pour neutraliser l'effet des flux de tr\u00e9sorerie du client ?",
+      "options": {
+        "A": "Le rendement pond\u00e9r\u00e9 dans le temps (time-weighted return).",
+        "B": "Rendement annualis\u00e9 net de frais sur la p\u00e9riode",
+        "C": "Taux de croissance g\u00e9om\u00e9trique annualis\u00e9 (CAGR)",
+        "D": "Rendement pond\u00e9r\u00e9 en fonction de la valeur (IRR)"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Rendement pond\u00e9r\u00e9 dans le temps vs rendement pond\u00e9r\u00e9 en fonction de la valeur (money-weighted/IRR)",
+      "difficulty_notes": "Confusion fr\u00e9quente avec le taux de rendement interne (money-weighted) qui refl\u00e8te l\u2019impact des d\u00e9cisions de l\u2019investisseur plut\u00f4t que la performance du gestionnaire.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Plausible car l'IRR mesure la performance en int\u00e9grant les flux"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Plausible car annualiser et d\u00e9duire les frais est une pratique courante"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Plausible car le CAGR exprime la croissance moyenne sur la p\u00e9riode"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:34:33.563502",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Le rendement pond\u00e9r\u00e9 dans le temps neutralise l'effet des apports et retraits en calculant la performance sur chaque sous\u2011p\u00e9riode ind\u00e9pendante des flux puis en les encha\u00eenant g\u00e9om\u00e9triquement, de sorte que le calendrier et le montant des flux du client n'affectent pas la mesure de la comp\u00e9tence du gestionnaire. Pourquoi D est incorrecte: Le rendement pond\u00e9r\u00e9 en fonction de la valeur (IRR) incorpore les apports/retraits et refl\u00e8te la rentabilit\u00e9 pour le client, donc il est influenc\u00e9 par le calendrier des flux. Pourquoi B est incorrecte: Le rendement annualis\u00e9 net de frais donne la performance nette mais n'\u00e9limine pas automatiquement l'impact des flux externes. Pourquoi C est incorrecte: Le CAGR mesure la croissance globale sur la p\u00e9riode mais ne corrige pas pour les apports et retraits intervenus durant la p\u00e9riode.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.207693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Points forts :\n- La question porte directement sur un concept fondamental de mesure de performance (TWR vs MWR/IRR) et utilise une terminologie g\u00e9n\u00e9ralement reconnue en gestion de portefeuille ; elle est donc bien align\u00e9e avec le contenu r\u00e9glementaire/technique attendu.\n- Les distracteurs sont plausibles et refl\u00e8tent des confusions courantes chez les candidats (CAGR confondu avec neutralisation des flux, IRR/MWR confondu avec neutralisation, formulation vague \"annualis\u00e9 net de frais\"). Cela force un raisonnement utile pour l'examen.\n- L'explication fournie est claire et p\u00e9dagogique : elle explique pourquoi la TWR est correcte et pourquoi l'IRR/MWR est inappropri\u00e9e dans ce contexte. Les autres distracteurs sont aussi bri\u00e8vement justifi\u00e9s, ce qui aide l'apprentissage.\n- Pas de probl\u00e8mes num\u00e9riques ou d'hypoth\u00e8ses cach\u00e9es puisqu'il s'agit d'une question conceptuelle.\nAspects mineurs \u00e0 am\u00e9liorer :\n- L'option B (\u00ab Rendement annualis\u00e9 net de frais sur la p\u00e9riode \u00bb) est un peu vague : un candidat pourrait la interpr\u00e9ter de plusieurs mani\u00e8res (cela pourrait \u00eatre un TWR annualis\u00e9 si calcul\u00e9 correctement). Une formulation plus pr\u00e9cise aiderait \u00e0 \u00e9viter l'ambigu\u00eft\u00e9.\n- La d\u00e9nomination D \u00ab Rendement pond\u00e9r\u00e9 en fonction de la valeur (IRR) \u00bb est compr\u00e9hensible mais pourrait \u00eatre remplac\u00e9e par le terme usuel en fran\u00e7ais \u00ab rendement pond\u00e9r\u00e9 par l'argent \u00bb ou \u00ab taux de rentabilit\u00e9 interne (TRI) / money-weighted return \u00bb pour \u00eatre conforme au vocabulaire examinateur.\n- Le niveau de difficult\u00e9 est plut\u00f4t bas \u00e0 mod\u00e9r\u00e9 (rappel conceptuel) ; c'est acceptable pour v\u00e9rifier la ma\u00eetrise d'un concept fondamental, mais si l'objectif est un niveau plus \u00e9lev\u00e9, on pourrait ajouter un mini\u2011sc\u00e9nario chiffr\u00e9 obligeant le candidat \u00e0 choisir la m\u00e9thode appropri\u00e9e pour neutraliser un flux donn\u00e9.\nGlobalement, la question est de bonne qualit\u00e9 et adapt\u00e9e \u00e0 la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2195,
+            "completion_tokens": 1833,
+            "total_tokens": 4028
+          }
+        },
+        "timestamp": "2026-01-08T15:53:55.896693"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Vous comparez deux gestionnaires qui g\u00e8rent des portefeuilles bien diversifi\u00e9s. Quelle mesure du rendement ajust\u00e9 au risque est la plus appropri\u00e9e pour comparer leur performance ?",
+      "options": {
+        "A": "Le ratio d'information (surperformance active divis\u00e9e par l'\u00e9cart de suivi).",
+        "B": "Le ratio de Sharpe (rendement exc\u00e9dentaire divis\u00e9 par l'\u00e9cart-type).",
+        "C": "L'alpha de Jensen (rendement exc\u00e9dentaire ajust\u00e9 par la b\u00eata).",
+        "D": "Le ratio de Treynor (rendement exc\u00e9dentaire divis\u00e9 par la b\u00eata)."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Choix des mesures de performance ajust\u00e9es au risque : Treynor vs Sharpe",
+      "difficulty_notes": "Peut \u00eatre confondu avec le ratio de Sharpe qui utilise l\u2019\u00e9cart-type (risque total) et convient mieux \u00e0 des portefeuilles non diversifi\u00e9s.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Sharpe est une mesure bien connue de rendement ajust\u00e9 au risque total, souvent confondue avec Treynor."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Jensen ajuste le rendement par la b\u00eata mais donne un exc\u00e8s absolu, pas un ratio de rendement par unit\u00e9 de risque."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Le ratio d'information \u00e9value la performance active par rapport au benchmark, pertinent pour l'alpha actif mais pas pour risque syst\u00e9matique."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:34:33.563502",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Le ratio de Treynor mesure le rendement exc\u00e9dentaire par unit\u00e9 de risque syst\u00e9matique (b\u00eata), ce qui convient lorsque les portefeuilles sont bien diversifi\u00e9s et que le risque idiosyncratique est n\u00e9gligeable. Ainsi, pour comparer la performance de gestionnaires de portefeuilles diversifi\u00e9s, on compare leur rendement par unit\u00e9 de b\u00eata. Pourquoi B est incorrecte: le ratio de Sharpe utilise l'\u00e9cart-type (risque total) et p\u00e9nalise la variation idiosyncratique qui est ici diversifi\u00e9e. Pourquoi C est incorrecte: l'alpha de Jensen donne une surperformance absolue ajust\u00e9e par la b\u00eata, mais ce n'est pas un ratio normalis\u00e9 par unit\u00e9 de risque syst\u00e9matique pour faciliter la comparaison. Pourquoi A est incorrecte: le ratio d'information mesure la surperformance relative au benchmark par unit\u00e9 d'\u00e9cart de suivi (risque actif), utile pour \u00e9valuer l'activit\u00e9 active, pas pour comparer exposition syst\u00e9matique entre portefeuilles diversifi\u00e9s.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.208693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 global : La question est bien cibl\u00e9e, pertinente pour un examen de finance r\u00e9glementaire et formul\u00e9e en fran\u00e7ais correct. Elle \u00e9value la connaissance des mesures de rendement ajust\u00e9 au risque et de leur application selon le degr\u00e9 de diversification des portefeuilles. La bonne r\u00e9ponse (D, ratio de Treynor) est correcte et l'explication fournie est claire et p\u00e9dagogique.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement du contenu : excellent. Le vocabulaire (Sharpe, Treynor, alpha de Jensen, ratio d'information, b\u00eata, \u00e9cart-type, \u00e9cart de suivi) est appropri\u00e9 et conforme au domaine.\n- Calibration de la difficult\u00e9 : bien calibr\u00e9e pour un examen conceptuel. Toutefois, la pr\u00e9sence de l'indice \"bien diversifi\u00e9s\" rend la question quelque peu d\u00e9clenchante (mot-cl\u00e9) pour les candidats entra\u00een\u00e9s, ce qui la rend un peu plus facile que si un raisonnement plus long \u00e9tait requis.\n- Comp\u00e9tences cognitives : bonne (application/analyse). Le candidat doit comprendre la diff\u00e9rence entre risque syst\u00e9matique et risque total et appliquer cette compr\u00e9hension au choix d'une mesure.\n- Qualit\u00e9 des distracteurs : \u00e9lev\u00e9e. Chaque distracteur est plausible dans un autre contexte (Sharpe pour risque total, ratio d'information pour risque actif, alpha de Jensen pour surperformance absolue). Ils repr\u00e9sentent des erreurs courantes ou des confusions valides.\n- Pr\u00e9cision num\u00e9rique et computationnelle : adapt\u00e9e pour une question conceptuelle (aucun nombre requis). Aucune ambigu\u00eft\u00e9 cach\u00e9e.\n- R\u00e9alisme du sc\u00e9nario : tr\u00e8s r\u00e9aliste \u2014 comparer des gestionnaires de portefeuilles bien diversifi\u00e9s est une situation professionnelle fr\u00e9quente.\n- D\u00e9tection des anti-mod\u00e8les : aucun anti-mod\u00e8le apparent (pas d'absolus inappropri\u00e9s, format et longueur des options raisonnables, pas de r\u00e9p\u00e9tition suspecte du bon choix).\n- Qualit\u00e9 de l'explication : compl\u00e8te et p\u00e9dagogique. L'explication justifie pourquoi Treynor est appropri\u00e9 et pourquoi les autres mesures sont moins adapt\u00e9es pour des portefeuilles diversifi\u00e9s.\n- Clart\u00e9 : formulation professionnelle et claire.\n\nConclusion : La question est approuv\u00e9e pour utilisation en pr\u00e9paration d'examen. Elle remplit les exigences demand\u00e9es et les crit\u00e8res critiques d\u00e9passent les seuils sp\u00e9cifi\u00e9s.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.96,
+          "_token_usage": {
+            "prompt_tokens": 2242,
+            "completion_tokens": 1870,
+            "total_tokens": 4112
+          }
+        },
+        "timestamp": "2026-01-08T15:53:55.553040"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Un client vous signale que son gestionnaire de fonds a surperform\u00e9 les deux premi\u00e8res ann\u00e9es, puis sous\u2011perform\u00e9 les deux ann\u00e9es suivantes (horizon total de 4 ans) et demande s'il faut le remplacer imm\u00e9diatement. Quelle est l'\u00e9valuation ad\u00e9quate \u00e0 faire avant de recommander un changement de gestionnaire ?",
+      "options": {
+        "A": "\u00c9valuer la performance sur l'ensemble du cycle \u00e9conomique (3\u20135 ans), comparer aux indices de r\u00e9f\u00e9rence et aux rendements ajust\u00e9s du risque et tenir compte des co\u00fbts et de l'incidence d'un changement de gestionnaire.",
+        "B": "Se fonder sur les rendements ajust\u00e9s au risque (ratio de Sharpe ou d'information) et recommander le remplacement si ces ratios sont inf\u00e9rieurs, tout en n'\u00e9valuant pas compl\u00e8tement les co\u00fbts et l'incidence fiscale d'un changement de gestionnaire.",
+        "C": "Comparer la performance principalement \u00e0 un indice inadapt\u00e9 au mandat (par exemple, utiliser un indice actions pour un mandat obligataire) et d\u00e9cider du remplacement en se fondant sur cet \u00e9cart non pertinent.",
+        "D": "Se limiter \u00e0 la performance des deux derni\u00e8res ann\u00e9es et remplacer le gestionnaire si la sous\u2011performance persiste, en consid\u00e9rant que les r\u00e9sultats r\u00e9cents d\u00e9terminent la comp\u00e9tence future."
+      },
+      "correct_answer": "A",
+      "concept_tested": "\u00c9valuation de la performance du gestionnaire sur un cycle \u00e9conomique (3\u20135 ans) et importance des rendements ajust\u00e9s au risque",
+      "difficulty_notes": "N\u00e9cessite de r\u00e9sister \u00e0 la tentation d'agir sur la sous\u2011performance r\u00e9cente et d'int\u00e9grer \u00e9valuation sur plusieurs ann\u00e9es, ajustement risque/co\u00fbt et comparaison au benchmark.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "La tendance r\u00e9cente semble un indicateur \u00e9vident de comp\u00e9tence; un candidat peut privil\u00e9gier la r\u00e9activit\u00e9 aux r\u00e9sultats r\u00e9cents plut\u00f4t qu'une analyse sur un cycle complet."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Le choix du benchmark est crucial; un candidat peut comparer \u00e0 un indice courant sans v\u00e9rifier sa pertinence pour le mandat, conduisant \u00e0 une conclusion erron\u00e9e."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Les m\u00e9triques ajust\u00e9es au risque sont pertinentes, mais un candidat peut omettre l'analyse des co\u00fbts de transition et de l'impact fiscal, surestimant le b\u00e9n\u00e9fice d'un remplacement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:36:11.330655",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Il faut \u00e9valuer la performance sur un cycle \u00e9conomique complet (3\u20135 ans), la comparer aux indices de r\u00e9f\u00e9rence appropri\u00e9s et aux rendements ajust\u00e9s du risque, tout en tenant compte des co\u00fbts, de la fiscalit\u00e9 et des effets op\u00e9rationnels d\u2019un changement de gestionnaire. Cette d\u00e9marche permet de distinguer la performance due \u00e0 la chance \u00e0 court terme de la comp\u00e9tence durable et d\u2019appr\u00e9cier le v\u00e9ritable rapport rendement/risque avant de recommander un remplacement. Pourquoi D est incorrecte: Se limiter aux deux derni\u00e8res ann\u00e9es confond r\u00e9sultats r\u00e9cents et comp\u00e9tence durable et peut conduire \u00e0 des d\u00e9cisions fond\u00e9es sur le bruit. Pourquoi C est incorrecte: Utiliser un indice inadapt\u00e9 produit un \u00e9cart non pertinent et fausse l\u2019\u00e9valuation du mandat. Pourquoi B est incorrecte: Les ratios ajust\u00e9s au risque sont utiles mais, sans consid\u00e9rer co\u00fbts, fiscalit\u00e9 et incidence d\u2019un changement, la d\u00e9cision reste incompl\u00e8te.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.209693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur une comp\u00e9tence-cl\u00e9 de la gestion de portefeuille (\u00e9valuer si remplacer un gestionnaire), formul\u00e9e en bon fran\u00e7ais et r\u00e9aliste pour un examen de finance r\u00e9glementaire. Elle demande une appr\u00e9ciation et un jugement professionnel plut\u00f4t qu'un simple rep\u00e9rage de mot\u2011cl\u00e9, les distracteurs refl\u00e8tent des erreurs courantes, et l'explication fournie est p\u00e9dagogique et compl\u00e8te.\n\nCommentaires par crit\u00e8re :\n- Alignement au contenu (1.0) : La question utilise la terminologie appropri\u00e9e (cycle \u00e9conomique, indices de r\u00e9f\u00e9rence, rendements ajust\u00e9s du risque, co\u00fbts fiscaux/op\u00e9rationnels) et est manifestement raccord avec le champ \u00ab \u00e9valuation de la performance et gouvernance des mandats \u00bb. Aucun contenu hors sujet.\n- Calibration de la difficult\u00e9 (0.9) : La question exige un raisonnement en plusieurs \u00e9tapes (horizon d'observation, benchmark, ajustement du risque, co\u00fbts). Elle est r\u00e9alisable sous la contrainte de temps habituelle. Elle n'est pas triviale, mais reste accessible aux candidats pr\u00e9par\u00e9s.\n- Comp\u00e9tences cognitives (0.9) : Teste l'analyse et l'\u00e9valuation (niveau sup\u00e9rieur au simple rappel). N\u00e9cessite de combiner facteurs qualitatifs et quantitatifs (ajustement au risque, co\u00fbts).\n- Qualit\u00e9 des distracteurs (0.85) : B, C et D repr\u00e9sentent des erreurs plausibles : B (partiellement correcte mais incompl\u00e8te), D (pi\u00e8ge courant fond\u00e9 sur les r\u00e9cents r\u00e9sultats), C (indice inadapt\u00e9 \u2014 erreur manifeste mais raisonnable comme distracteur). Les distracteurs sont globalement cr\u00e9dibles et bas\u00e9s sur erreurs fr\u00e9quentes.\n- Pr\u00e9cision num\u00e9rique (1.0) : Aucun calcul chiffr\u00e9 n'est requis ; les \u00e9l\u00e9ments temporels (3\u20135 ans) sont clairement indiqu\u00e9s. Il n'y a pas d'ambigu\u00eft\u00e9 num\u00e9rique ni d'hypoth\u00e8se cach\u00e9e.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Situation tr\u00e8s vraisemblable en pratique professionnelle ; informations fournies sont celles qu'un conseiller demanderait avant de d\u00e9cider.\n- D\u00e9tection des anti\u2011mod\u00e8les (0.85) : Pas de mots absolus probl\u00e9matiques, pas de duplications. L'option A est plus longue que les autres \u2014 l\u00e9g\u00e8re diff\u00e9rence qui peut avantageusement signaler la bonne r\u00e9ponse \u00e0 certains candidats, mais l'\u00e9cart n'est pas excessif. Globalement faible risque d'anti\u2011pattern significatif.\n- Qualit\u00e9 de l'explication (1.0) : L'explication justifie clairement pourquoi A est correcte et pourquoi les autres options sont incorrectes ; elle est p\u00e9dagogique et non circulaire.\n- Clart\u00e9 (1.0) : Formulation professionnelle, lisible, sans r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou \u00ab mat\u00e9riel \u00bb. La question et les options sont compr\u00e9hensibles.\n\nConclusion : La question respecte les normes de qualit\u00e9 requises pour l'examen (scores critiques tous sup\u00e9rieurs \u00e0 0.7, anti\u2011pattern et clart\u00e9 au-dessus des seuils flexibles). Elle peut \u00eatre approuv\u00e9e telle quelle pour utilisation en examen ou en banque d'items.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.9444444444444444,
+          "_token_usage": {
+            "prompt_tokens": 2419,
+            "completion_tokens": 1951,
+            "total_tokens": 4370
+          }
+        },
+        "timestamp": "2026-01-08T15:54:04.186112"
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Un portefeuille a g\u00e9n\u00e9r\u00e9 des rendements annuels de +10 %, \u22125 % et +8 % sur trois ann\u00e9es cons\u00e9cutives. Quel est le taux de rendement compos\u00e9 annuel moyen (CAGR) pour cette p\u00e9riode ?",
+      "options": {
+        "A": "\u2248 4,12 % par an ([(1,10\u00d70,95\u00d71,08)^(1/3)]\u22121 \u2248 0,0412).",
+        "B": "\u2248 7,67 % par an (moyenne des valeurs absolues des rendements)",
+        "C": "\u2248 4,03 % par an (moyenne des rendements logarithmiques sans exponentiation)",
+        "D": "\u2248 4,33 % par an (moyenne arithm\u00e9tique des rendements)"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Calcul du rendement compos\u00e9 annuel moyen (moyenne g\u00e9om\u00e9trique) d'un portefeuille",
+      "difficulty_notes": "Pi\u00e8ge fr\u00e9quent : confondre avec la moyenne arithm\u00e9tique ; n\u00e9cessite calcul g\u00e9om\u00e9trique et pr\u00e9cision d'arrondi.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat peut confondre moyenne arithm\u00e9tique et moyenne g\u00e9om\u00e9trique."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "On peut \u00e0 tort prendre la moyenne des magnitudes plut\u00f4t que le rendement compos\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Certaines m\u00e9thodes log\u2011normales peuvent \u00eatre mal appliqu\u00e9es en omettant l'exponentiation."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:36:11.330655",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Le CAGR se calcule par la moyenne g\u00e9om\u00e9trique des facteurs de croissance : (1,10\u00d70,95\u00d71,08)^(1/3)\u22121 \u2248 4,12 % par an, ce qui donne le taux annualis\u00e9 effectif sur trois ans. Cette m\u00e9thode est appropri\u00e9e parce que les rendements se composent multiplicativement d'une ann\u00e9e \u00e0 l'autre, contrairement \u00e0 une moyenne arithm\u00e9tique qui ignore le r\u00e9investissement. \nPourquoi D est incorrecte: la moyenne arithm\u00e9tique (\u22484,33 %) ignore la composition des rendements et surestime souvent le taux annualis\u00e9 r\u00e9el. \nPourquoi B est incorrecte: la moyenne des valeurs absolues supprime l'information sur les pertes et n'a pas de signification comme taux compos\u00e9. \nPourquoi C est incorrecte: la moyenne des rendements logarithmiques doit \u00eatre exponenti\u00e9e (e^{moyenne des ln}\u22121) pour obtenir le CAGR, la laisser non exponenti\u00e9e donne un taux log moyen (~4,03 %) qui n'est pas le rendement annuel effectif.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.209693",
+        "issues_found": 1,
+        "warnings": 1,
+        "length_balanced": false
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nG\u00e9n\u00e9ral : La question est bien cibl\u00e9e pour un examen de finance (CAGR) et r\u00e9dig\u00e9e en fran\u00e7ais correct. Le format (trois rendements annuels, demande du taux compos\u00e9 annualis\u00e9) est directement pertinent et r\u00e9aliste pour la pratique professionnelle et les examens r\u00e9glementaires.\n\nCrit\u00e8res d\u00e9taill\u00e9s :\n- Alignement de contenu (1.0) : La question utilise la terminologie appropri\u00e9e (CAGR, moyenne g\u00e9om\u00e9trique) et rel\u00e8ve clairement du programme de finance. R\u00e9daction en fran\u00e7ais correcte.\n- Calibration de la difficult\u00e9 (0.90) : Exige un raisonnement en \u00e9tapes (conversion en facteurs, produit, racine cubique, soustraction de 1). Le niveau est appropri\u00e9 pour un QCM d'examen (\u224860\u201390 s). J'ai marqu\u00e9 l\u00e9g\u00e8rement en dessous de 1.0 car le calcul est standard ; il n'exige pas d'\u00e9l\u00e9ment conceptuel tr\u00e8s complexe.\n- Comp\u00e9tences cognitives (1.0) : Question demande application et calcul, et permet d'\u00e9liminer les distracteurs par compr\u00e9hension des m\u00e9thodes (arithm\u00e9tique vs g\u00e9om\u00e9trique vs logarithmique).\n- Qualit\u00e9 des distracteurs (0.95) : Tr\u00e8s bonne \u2014 chaque distracteur repr\u00e9sente une erreur courante plausible : moyenne arithm\u00e9tique (D), moyenne des valeurs absolues (B), moyenne des rendements logarithmiques sans exponentiation (C). Ils sont num\u00e9riquement coh\u00e9rents et non absurdes. L\u00e9g\u00e8re d\u00e9duction car l'option correcte (A) est un peu plus longue en raison de la formule affich\u00e9e, ce qui peut introduire un l\u00e9ger indice visuel.\n- Pr\u00e9cision num\u00e9rique (1.0) : Toutes les donn\u00e9es n\u00e9cessaires sont fournies, les unit\u00e9s sont claires (pourcentage annuel), et les valeurs num\u00e9riques pr\u00e9sent\u00e9es pour chaque option correspondent \u00e0 ce que produiraient les erreurs conceptuelles d\u00e9crites. Le r\u00e9sultat correct (\u22484.12 %) est arrondi de fa\u00e7on raisonnable.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario simple mais r\u00e9aliste \u2014 les rendements annuels successifs et la demande de taux annualis\u00e9 sont des cas fr\u00e9quemment rencontr\u00e9s.\n- D\u00e9tection des anti-mod\u00e8les (0.90) : Pas de formulations absolues probl\u00e9matiques ni de duplications confuses. L\u00e9g\u00e8re perte car l'option correcte est plus longue; toutefois ce n'est pas suffisamment marqu\u00e9 pour invalider la question.\n- Qualit\u00e9 de l'explication (1.0) : L'explication donn\u00e9e est claire, p\u00e9dagogique, et indique pourquoi les autres options sont incorrectes (avec justification conceptuelle pour chacune).\n- Clart\u00e9 (0.98) : Texte compr\u00e9hensible et professionnel. Aucun \u00e9l\u00e9ment ne fait r\u00e9f\u00e9rence \u00e0 un \u00ab texte source \u00bb ou similaire (conforme \u00e0 la consigne). Petite d\u00e9duction pour la pr\u00e9sence de s\u00e9quences d'\u00e9chappement Unicode dans la pr\u00e9sentation originale (par ex. \"/u2248\") \u2014 ceci est un artefact d'encodage mineur mais la version fournie est compr\u00e9hensible.\n\nConclusion : La question est de haute qualit\u00e9 et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. L'affirmation correcte (A) et les distracteurs sont p\u00e9dagogiques et bien construits. L'explication est compl\u00e8te et aide l'apprentissage.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 1.0,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.98,
+          "overall": 0.97,
+          "_token_usage": {
+            "prompt_tokens": 2264,
+            "completion_tokens": 2229,
+            "total_tokens": 4493
+          }
+        },
+        "timestamp": "2026-01-08T15:54:09.312706"
+      }
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Vous voulez isoler la comp\u00e9tence d'un gestionnaire ind\u00e9pendamment des apports et retraits effectu\u00e9s par le client. Quelle mesure du rendement devez\u2011vous utiliser ?",
+      "options": {
+        "A": "Le taux de rendement interne (money\u2011weighted), qui int\u00e8gre le timing des flux",
+        "B": "Un ratio de Sharpe calcul\u00e9 sur les rendements ajust\u00e9s pour les flux de tr\u00e9sorerie",
+        "C": "Le rendement annualis\u00e9 arithm\u00e9tique utilis\u00e9 pour comparer plusieurs p\u00e9riodes",
+        "D": "Le taux de rendement pond\u00e9r\u00e9 dans le temps (time\u2011weighted rate of return)."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Distinction entre taux de rendement pond\u00e9r\u00e9 dans le temps et taux de rendement interne (money\u2011weighted) pour \u00e9valuer la performance du gestionnaire",
+      "difficulty_notes": "Exige de conna\u00eetre la diff\u00e9rence fonctionnelle entre mesures de rendement (TWR vs MWR/IRR) et quand les appliquer.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond l'impact des flux avec l'isolation de la performance du gestionnaire ; le TRI refl\u00e8te le timing des apports/retraits."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Mesure r\u00e9elle de comparaison mais ignore la capitalisation et l'effet des flux, donc ne neutralise pas les apports/retraits."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise une mesure de performance corrig\u00e9e du risque pertinente, mais l'ajustement des flux n'\u00e9quivaut pas \u00e0 neutraliser l'effet des apports/retraits."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:36:11.330655",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Le taux de rendement pond\u00e9r\u00e9 dans le temps calcule la performance par p\u00e9riode en neutralisant l'effet des apports et des retraits, puis en les encha\u00eenant, de sorte que les flux externes du client n'influencent pas le rendement attribu\u00e9 au gestionnaire. C'est donc la mesure appropri\u00e9e pour isoler la comp\u00e9tence du gestionnaire et illustre la distinction cl\u00e9 entre time\u2011weighted et money\u2011weighted. Pourquoi A est incorrecte: Le taux de rendement interne (money\u2011weighted) int\u00e8gre le timing des flux et refl\u00e8te l'impact des apports/retraits du client, donc il ne s\u00e9pare pas la performance du gestionnaire. Pourquoi C est incorrecte: Le rendement annualis\u00e9 arithm\u00e9tique moyenne les rendements mais ne neutralise pas les flux ni ne g\u00e8re correctement la capitalisation multi\u2011p\u00e9riodes. Pourquoi B est incorrecte: Le ratio de Sharpe mesure le rendement ajust\u00e9 du risque et n'est pas la m\u00e9thode standard pour \u00e9liminer l'effet des flux de tr\u00e9sorerie sans \u00e9tapes suppl\u00e9mentaires complexes.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.210693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e, en fran\u00e7ais correct, et teste une diff\u00e9rence conceptuelle essentielle en mesure de performance (time\u2011weighted vs money\u2011weighted). La bonne r\u00e9ponse (D) est correcte et l'explication fournie est p\u00e9dagogique et compl\u00e8te. D\u00e9tail par crit\u00e8re :\n\n1) content_alignment (0.9) : La question emploie la terminologie attendue (apports/retraits, time\u2011weighted, money\u2011weighted). Elle est directement li\u00e9e au domaine de la mesure de performance et appropri\u00e9e pour le programme. Score l\u00e9g\u00e8rement en dessous de 1.0 uniquement parce qu'elle n'indique pas explicitement un chapitre ou un contexte d'apprentissage \u2014 ce qui n'est pas requis mais parfois souhaitable.\n\n2) difficulty_calibration (0.75) : Niveau examen raisonnable \u2014 connaissance conceptuelle attendue. La question est plut\u00f4t cibl\u00e9e sur la reconnaissance d'une relation (apports/retraits \u2192 time\u2011weighted) et peut \u00eatre r\u00e9solue rapidement par un candidat pr\u00e9par\u00e9 ; elle repose donc partiellement sur un mot\u2011cl\u00e9 (apports/retaits). Elle reste toutefois adapt\u00e9e au format MCQ du niveau r\u00e9glementaire.\n\n3) cognitive_skill (0.7) : L'item teste la compr\u00e9hension et l'application conceptuelle plut\u00f4t que le calcul. Il mobilise un raisonnement de distinction/attribution (qui influence la performance) mais n'exige pas d'analyse multi\u2011\u00e9tapes ou de calculs complexes.\n\n4) distractor_quality (0.9) : Les distracteurs sont plausibles et bas\u00e9s sur confusions r\u00e9elles : A (money\u2011weighted) est l'erreur la plus commune ; B (Sharpe) introduit une confusion risque/performance et est cr\u00e9dible ; C (arithm\u00e9tique) est une option trompeuse plausible. Aucun distracteur n'est absurde ni grammaticalement incorrect.\n\n5) numerical_accuracy (1.0) : Pas de donn\u00e9es num\u00e9riques requises; il n'y a donc pas d'ambigu\u00eft\u00e9 num\u00e9rique ni d'hypoth\u00e8se cach\u00e9e. Cela convient au type conceptuel de la question.\n\n6) scenario_realism (1.0) : Le contexte (isoler la comp\u00e9tence du gestionnaire des apports/retraits client) est r\u00e9aliste et professionnel. Formulation adapt\u00e9e aux situations de gestion de portefeuille.\n\n7) anti_pattern_detection (0.95) : Pas d'antipatterns marquants (pas d'absolus, pas de longueurs \u00e9videntes ou r\u00e9p\u00e9titions). Les options sont raisonnablement \u00e9quilibr\u00e9es en longueur et en style.\n\n8) explanation_quality (1.0) : L'explication fournie est claire et p\u00e9dagogique : elle explique pourquoi D est correcte et justifie pourquoi A, B et C sont incorrectes. Elle ne se contente pas d'\u00e9noncer la r\u00e8gle, mais retrace le m\u00e9canisme (neutralisation des flux par p\u00e9riode).\n\n9) clarity (1.0) : Langage clair et professionnel, question compr\u00e9hensible en une lecture. Aucune r\u00e9f\u00e9rence interdite \u00e0 un \u00ab texte \u00bb ou mat\u00e9riel source.\n\nConclusion : La question est de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne et peut \u00eatre approuv\u00e9e telle quelle.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2242,
+            "completion_tokens": 2082,
+            "total_tokens": 4324
+          }
+        },
+        "timestamp": "2026-01-08T15:54:30.519860"
+      }
+    },
+    {
+      "question_id": "q_0008",
+      "question": "Vous calculez le rendement d\u2019un portefeuille en supposant que tous les apports sont effectu\u00e9s au d\u00e9but de la p\u00e9riode. Si un client effectue un apport important juste avant la fin de la p\u00e9riode, comment cette hypoth\u00e8se affectera-t\u2011elle l\u2019estimation du taux de rendement r\u00e9el ?",
+      "options": {
+        "A": "L'annualisation annule l'effet du timing.",
+        "B": "Elle surestimera le rendement r\u00e9el.",
+        "C": "L'effet d\u00e9pendra surtout du montant apport\u00e9.",
+        "D": "Elle sous\u2011estimera le rendement r\u00e9el."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Impact du moment des mouvements de fonds sur le rendement calcul\u00e9 (limitation de l'hypoth\u00e8se d'apports au d\u00e9but)",
+      "difficulty_notes": "Contre\u2011intuition possible: ajouter des liquidit\u00e9s peut diminuer le taux apparent; il faut comprendre l'effet sur le d\u00e9nominateur.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Suppose que placer l'apport \u00e0 la fin r\u00e9duit le d\u00e9nominateur et augmente le rendement mesur\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Met l'accent sur la taille du flux et minimise l'importance du moment o\u00f9 il est effectu\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond l'ajustement d'\u00e9chelle (annualisation) avec la correction du placement temporel des flux."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:37:43.583797",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. En supposant que l'apport a \u00e9t\u00e9 effectu\u00e9 au d\u00e9but de la p\u00e9riode, on augmente artificiellement le capital expos\u00e9 \u00e0 la performance pendant toute la p\u00e9riode; un apport r\u00e9el effectu\u00e9 juste avant la fin n'a en fait pas b\u00e9n\u00e9fici\u00e9 de cette exposition. Le m\u00eame gain final r\u00e9parti sur un capital suppos\u00e9 plus grand dilue le taux calcul\u00e9, d'o\u00f9 une sous\u2011estimation du rendement r\u00e9el. Pourquoi B est incorrecte: l'effet attendu est l'inverse \u2014 on ne surestime pas le rendement en traitant un apport tardif comme pr\u00e9coce. Pourquoi C est incorrecte: le montant influence l'ampleur du biais mais pas sa direction, qui est une sous\u2011estimation pour un apport tardif trait\u00e9 comme pr\u00e9coce. Pourquoi A est incorrecte: l'annualisation change l'\u00e9chelle temporelle mais n'enl\u00e8ve pas l'erreur li\u00e9e au mauvais timing des flux.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.211694",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue pour un examen de finance r\u00e9glementaire : elle aborde un point conceptuel important (l'effet du timing des flux sur le calcul du rendement) de mani\u00e8re r\u00e9aliste et professionnelle, en fran\u00e7ais correct. Les distracteurs sont plausibles et refl\u00e8tent des erreurs conceptuelles commises par des candidats. L'explication fournie pour la bonne r\u00e9ponse est claire et p\u00e9dagogique.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement (0.90) : Le sujet (impact du timing des apports sur le calcul du rendement) est directement pertinent pour la mesure de performance et la gestion de portefeuille. La terminologie est ad\u00e9quate.\n- Calibration de la difficult\u00e9 (0.85) : La question exige un raisonnement qualitatif (comprendre comment la pr\u00e9somption d'un apport au d\u00e9but de la p\u00e9riode affecte le taux calcul\u00e9) et ne se r\u00e9sout pas par un mot\u2011cl\u00e9 seulement. Niveau appropri\u00e9 pour un QCM d'examen.\n- Comp\u00e9tences cognitives (0.85) : Elle teste l'application et l'analyse (raisonnement sur l'effet d'un biais de timing) plut\u00f4t que la simple m\u00e9morisation.\n- Qualit\u00e9 des distracteurs (0.80) : Les trois distracteurs sont plausibles et repr\u00e9sentent des confusions courantes. L'option A pourrait \u00eatre l\u00e9g\u00e8rement vague (formulation \u00ab annule \u00bb), mais globalement les distracteurs sont de bonne qualit\u00e9.\n- Pr\u00e9cision num\u00e9rique (0.80) : La question est volontairement qualitative et n'exige pas de donn\u00e9es num\u00e9riques. Il n'y a pas d'hypoth\u00e8ses cach\u00e9es majeures. Pour un exercice quantitatif, il faudrait ajouter des montants/temps pr\u00e9cis.\n- R\u00e9alisme (0.90) : Sc\u00e9nario client tr\u00e8s r\u00e9aliste \u2014 un apport important en fin de p\u00e9riode est une situation fr\u00e9quente en pratique.\n- Anti\u2011mod\u00e8les (0.90) : Pas de doublons \u00e9vidents, pas d'absolus probl\u00e9matiques. La longueur des options est raisonnablement \u00e9quilibr\u00e9e.\n- Qualit\u00e9 de l'explication (0.95) : L'explication explique clairement pourquoi la bonne r\u00e9ponse est correcte et indique bri\u00e8vement pourquoi les autres sont incorrectes, ce qui est p\u00e9dagogique.\n- Clart\u00e9 (0.95) : Formulation claire et fluide en fran\u00e7ais. Aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel \u00bb. L'intention et la port\u00e9e de la question sont transparentes.\n\nConclusion : La question r\u00e9pond aux normes de qualit\u00e9 et peut \u00eatre utilis\u00e9e telle quelle dans un examen ou une banque de questions. Elle pourrait \u00eatre l\u00e9g\u00e8rement am\u00e9lior\u00e9e pour renforcer la pr\u00e9cision et la discrimination, mais n'appelle pas de rejet.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.8,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "prompt_tokens": 2178,
+            "completion_tokens": 1998,
+            "total_tokens": 4176
+          }
+        },
+        "timestamp": "2026-01-08T15:54:32.814888"
+      }
+    },
+    {
+      "question_id": "q_0010",
+      "question": "Un conseiller g\u00e8re deux portefeuilles compos\u00e9s des m\u00eames titres et ayant les m\u00eames rendements mensuels. Le client A effectue un apport important juste avant un mois positif; le client B effectue le m\u00eame apport juste avant un mois n\u00e9gatif. Les valeurs finales diff\u00e8rent. Quelle mesure devez\u2011vous utiliser pour isoler la performance du conseiller ind\u00e9pendamment du moment des apports ?",
+      "options": {
+        "A": "Le rendement pond\u00e9r\u00e9 dans le temps (time\u2011weighted return).",
+        "B": "Utiliser l'alpha de Jensen pour isoler la performance du gestionnaire",
+        "C": "Ajuster les rendements par la moyenne g\u00e9om\u00e9trique mensuelle",
+        "D": "Le rendement pond\u00e9r\u00e9 en fonction de la valeur (IRR)"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Diff\u00e9rence entre rendement pond\u00e9r\u00e9 dans le temps et rendement pond\u00e9r\u00e9 en fonction de la valeur (isoler la performance du gestionnaire).",
+      "difficulty_notes": "N\u00e9cessite de comprendre que des flux identiques mais plac\u00e9s \u00e0 des dates diff\u00e9rentes modifient la performance money\u2011weighted mais pas la time\u2011weighted; confusion fr\u00e9quente entre les deux mesures.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond le rendement pond\u00e9r\u00e9 dans le temps avec l'IRR; l'IRR tient aux flux et semble corriger les apports."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La moyenne g\u00e9om\u00e9trique mesure le rendement compos\u00e9 mais n'\u00e9limine pas l'effet des flux de tr\u00e9sorerie."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "L'alpha \u00e9value la surperformance par rapport \u00e0 un benchmark, ce qui peut sembler mesurer le gestionnaire mais n'annule pas le timing des apports."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:39:51.445618",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Le rendement pond\u00e9r\u00e9 dans le temps neutralise l'effet des flux externes en calculant les rendements de chaque sous\u2011p\u00e9riode entre apports/retraits puis en les encha\u00eenant g\u00e9om\u00e9triquement, de sorte que la mesure refl\u00e8te uniquement la performance du conseiller. Le rendement pond\u00e9r\u00e9 en fonction de la valeur (IRR) varie selon le moment et le montant des apports, donc il serait affect\u00e9 par le fait qu'un apport arrive avant un mois positif ou n\u00e9gatif, ce que la TWR \u00e9vite.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.212693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Points forts :\n- La question cible clairement un concept fondamental de mesure de performance (distinction entre rendement pond\u00e9r\u00e9 dans le temps et rendement pond\u00e9r\u00e9 en fonction de la valeur/IRR). Ceci est directement pertinent pour la pratique de la gestion de portefeuille et les examens r\u00e9glementaires.\n- Le sc\u00e9nario est r\u00e9aliste et professionnel (apports/retaits au moment opportun influen\u00e7ant la performance rapport\u00e9e). La formulation en fran\u00e7ais est correcte et compr\u00e9hensible.\n- Les distracteurs sont plausibles et cr\u00e9dibles : l'alpha de Jensen, la moyenne g\u00e9om\u00e9trique et l'IRR/MPW sont des r\u00e9ponses que des candidats pourraient raisonnablement proposer, ce qui force un vrai raisonnement.\n- L'explication fournie pour la bonne r\u00e9ponse (TWR) est correcte : la TWR neutralise l'effet des flux externes en calculant des rendements par sous-p\u00e9riode puis en les cha\u00eenant g\u00e9om\u00e9triquement, tandis que l'IRR est sensible au moment des flux.\n\nPoints d'am\u00e9lioration mineurs :\n- La question est assez directe et peut \u00eatre r\u00e9solue par reconnaissance de mots\u2011cl\u00e9s (\u00ab moment des apports \u00bb \u2192 TWR). Pour certains niveaux d'examen, cela est acceptable ; pour d'autres, on pourrait chercher \u00e0 complexifier l\u00e9g\u00e8rement pour exiger un raisonnement plus approfondi.\n- La formulation de l'option D pourrait \u00eatre affin\u00e9e pour utiliser la terminologie francophone la plus courante : \u00ab Taux de rendement interne (TRI) \u00bb ou \u00ab rendement pond\u00e9r\u00e9 par les flux (money\u2011weighted return) \u00bb. Actuellement \u00ab rendement pond\u00e9r\u00e9 en fonction de la valeur (IRR) \u00bb est compr\u00e9hensible mais moins idiomatique.\n- L'explication pourrait bri\u00e8vement mentionner pourquoi les autres options sont incorrectes (par ex. : l'alpha de Jensen compare la performance \u00e0 un benchmark et ne neutralise pas les flux ; la moyenne g\u00e9om\u00e9trique des rendements mensuels ne tient pas compte des apports/retaits et n'isole pas l'impact des flux). Cela renforcerait l'apprentissage.\n\nConclusion : question de bonne qualit\u00e9, pertinente et approuvable pour un examen r\u00e9glementaire apr\u00e8s petites am\u00e9liorations de formulation et d'explication si d\u00e9sir\u00e9.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2148,
+            "completion_tokens": 1883,
+            "total_tokens": 4031
+          }
+        },
+        "timestamp": "2026-01-08T15:54:38.842800"
+      }
+    },
+    {
+      "question_id": "q_0012",
+      "question": "Vous calculez le rendement d'un portefeuille en incluant tous les apports et retraits comme flux de tr\u00e9sorerie et cherchez le taux qui \u00e9galise la valeur initiale et les flux actualis\u00e9s \u00e0 la valeur finale. Quelle d\u00e9finition correspond \u00e0 cette mesure ?",
+      "options": {
+        "A": "C'est le rendement actuariel (yield to maturity) du portefeuille, d\u00e9fini comme le taux qui \u00e9galise prix et flux contractuels, utile pour titres \u00e0 revenu fixe mais moins adapt\u00e9 aux flux externes.",
+        "B": "C'est le rendement g\u00e9om\u00e9trique annualis\u00e9 pond\u00e9r\u00e9 par les capitaux investis, obtenu en moyennant les rendements p\u00e9riodiques ajust\u00e9s des flux, ce qui suppose le r\u00e9investissement des flux au m\u00eame taux.",
+        "C": "Il s'agit du rendement pond\u00e9r\u00e9 en fonction de la valeur (money\u2011weighted return), qui est le taux de rendement interne (TRI) du portefeuille et d\u00e9pend fortement des apports et retraits.",
+        "D": "Il s'agit du rendement pond\u00e9r\u00e9 en fonction du temps (time\u2011weighted return), obtenu en multipliant les performances subp\u00e9riodes pour isoler la performance du gestionnaire ind\u00e9pendamment des flux."
+      },
+      "correct_answer": "C",
+      "concept_tested": "D\u00e9finition et caract\u00e9ristique du rendement pond\u00e9r\u00e9 en fonction de la valeur (\u00e9quivalence au TRI et sensibilit\u00e9 aux flux).",
+      "difficulty_notes": "Peut \u00eatre confondu avec le time\u2011weighted return; l'\u00e9nonc\u00e9 n\u00e9cessite d'identifier la notion d'IRR appliqu\u00e9e aux flux de portefeuille.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le time\u2011weighted est souvent pr\u00e9sent\u00e9 comme la mesure \u00ab pure \u00bb de la performance, donc un candidat peut confondre sa formule avec celle demandant un taux unique."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le YTM \u00e9galise prix et flux pour obligations; un candidat peut \u00e9tendre ce raisonnement au portefeuille sans tenir compte des apports et retraits discrets."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "L'approche g\u00e9om\u00e9trique annualis\u00e9e est famili\u00e8re et un candidat peut croire qu'en la pond\u00e9rant par les capitaux on capture correctement l'effet des apports et retraits."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:39:51.445618",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Cette mesure est le rendement pond\u00e9r\u00e9 en fonction de la valeur (money\u2011weighted return), qui est le taux interne de rendement (TRI) qui \u00e9galise la valeur initiale et les flux actualis\u00e9s \u00e0 la valeur finale. Comme le TRI incorpore le montant et le moment de chaque apport ou retrait, il est fortement sensible aux flux et refl\u00e8te l'impact des d\u00e9cisions de l'investisseur sur le rendement apparent du portefeuille. C'est pr\u00e9cis\u00e9ment la caract\u00e9ristique test\u00e9e : \u00e9quivalence au TRI et d\u00e9pendance aux flux externes.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.213693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e, en fran\u00e7ais correct, et cible un concept cl\u00e9 en gestion de portefeuille (distinction entre rendement pond\u00e9r\u00e9 par la valeur / money\u2011weighted return = TRI et rendement pond\u00e9r\u00e9 par le temps / time\u2011weighted return). Les distracteurs sont pertinents et refl\u00e8tent des confusions courantes parmi les candidats. L'explication fournie pour la bonne r\u00e9ponse est correcte et p\u00e9dagogique. D\u00e9tails par crit\u00e8re :\n\n1) Alignement du contenu (1.0) : La question utilise la terminologie appropri\u00e9e (valeur initiale, flux actualis\u00e9s, TRI, rendement pond\u00e9r\u00e9 en fonction de la valeur) et rel\u00e8ve directement du contenu attendu en finance de portefeuille/mesures de performance. Pas de r\u00e9f\u00e9rence interdite \u00e0 un texte source.\n\n2) Calibration de la difficult\u00e9 (0.9) : Niveau adapt\u00e9 \u00e0 un examen r\u00e9glementaire \u2014 il exige de distinguer deux mesures proches mais conceptuellement diff\u00e9rentes. Ce n'est pas excessivement complexe (attendu pour une MCQ), mais demande la connaissance et l'interpr\u00e9tation correcte du concept plut\u00f4t que du simple rep\u00e9rage d'un mot\u2011cl\u00e9.\n\n3) Ciblage des comp\u00e9tences cognitives (0.8) : La question teste principalement la compr\u00e9hension conceptuelle (analyse/comparaison) plut\u00f4t que un calcul. C'est appropri\u00e9 mais n'exige pas de r\u00e9solution num\u00e9rique multiphase, d'o\u00f9 un score l\u00e9g\u00e8rement inf\u00e9rieur \u00e0 la perfection.\n\n4) Qualit\u00e9 des distracteurs (0.9) : Les trois distracteurs sont plausibles et correspondent \u00e0 erreurs/types de confusion r\u00e9elles (YTM pour obligations, rendement g\u00e9om\u00e9trique/confusion TWR vs MWR, description correcte du TWR). Aucun distracteur n'est absurde ou grammaticalement incorrect. Ils pourraient toutefois \u00eatre un peu resserr\u00e9s pour r\u00e9duire une faible ambigu\u00eft\u00e9 dans la formulation de B.\n\n5) Pr\u00e9cision num\u00e9rique/ computationnelle (1.0) : Aucune donn\u00e9e chiffr\u00e9e n'\u00e9tait requise; il n'y a pas d'ambigu\u00eft\u00e9 num\u00e9rique ni d'hypoth\u00e8se cach\u00e9e. Conforme aux attentes pour une question conceptuelle.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Concept pr\u00e9sent\u00e9 de fa\u00e7on professionnelle et r\u00e9aliste; format appropri\u00e9 pour \u00e9valuer la compr\u00e9hension d'un praticien.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.9) : Les options sont distinctes en contenu et longueur comparable; pas d'utilisation abusive de termes absolus ni d'autres anti\u2011mod\u00e8les \u00e9vidents.\n\n8) Qualit\u00e9 de l'explication (0.9) : L'explication identifie correctement la bonne r\u00e9ponse et donne une justification claire (TRI, sensibilit\u00e9 aux flux). Pour \u00eatre encore plus p\u00e9dagogique, on pourrait bri\u00e8vement expliquer pourquoi chaque distracteur est incorrect.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : La formulation est claire, professionnelle, et sans r\u00e9f\u00e9rence interdite au texte source.\n\nConclusion : La question est approvable pour un examen de finance r\u00e9glementaire canadienne. Elle satisfait les seuils requis et apporte une bonne \u00e9valuation conceptuelle.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2298,
+            "completion_tokens": 2386,
+            "total_tokens": 4684
+          }
+        },
+        "timestamp": "2026-01-08T15:55:08.557103"
+      }
+    },
+    {
+      "question_id": "q_0013",
+      "question": "Un conseiller \u00e9tablit un portefeuille de r\u00e9f\u00e9rence avec 10 % en liquidit\u00e9s (rendement 0,8 %), 50 % en obligations (rendement 5,4 %) et 40 % en actions (rendement 11,2 %) sur la m\u00eame p\u00e9riode. Quel est le rendement du portefeuille de r\u00e9f\u00e9rence ?",
+      "options": {
+        "A": "6,86 %",
+        "B": "7,98 %",
+        "C": "7,26 %",
+        "D": "7,00 %"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Calcul du rendement du portefeuille de r\u00e9f\u00e9rence par pond\u00e9ration de l'allocation strat\u00e9gique",
+      "difficulty_notes": "Demande de transformer correctement poids et pourcentages et d'effectuer une moyenne pond\u00e9r\u00e9e; pi\u00e8ge fr\u00e9quent: erreur de position d\u00e9cimale ou de pond\u00e9ration.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Arrondissement des rendements individuels (1 %, 5 %, 11 %) avant pond\u00e9ration conduisant \u00e0 un calcul approch\u00e9"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Exclusion des liquidit\u00e9s et renormalisation des poids sur obligations/actions (50/40 \u2192 55,6/44,4 %) avant calcul"
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "D\u00e9duction erron\u00e9e d\u2019un frais de gestion fixe (\u22120,40 %) sur le rendement de r\u00e9f\u00e9rence qui doit rester brut"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:41:42.476586",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le rendement du portefeuille de r\u00e9f\u00e9rence se calcule comme la moyenne pond\u00e9r\u00e9e des rendements: 10%\u00d70,8% + 50%\u00d75,4% + 40%\u00d711,2% = 0,08% + 2,70% + 4,48% = 7,26%. Cela illustre le concept test\u00e9: on pondere chaque rendement par l'allocation strat\u00e9gique et on somme pour obtenir le rendement du portefeuille. Pourquoi D est incorrecte: 7,00% r\u00e9sulte d'un arrondi ou d'une multiplication incorrecte des pond\u00e9rations. Pourquoi B est incorrecte: 7,98% suppose des pond\u00e9rations ou des rendements plus \u00e9lev\u00e9s que ceux fournis. Pourquoi A est incorrecte: 6,86% sous-estime le total, indiquant une application incorrecte des poids ou des rendements.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.213693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e en fran\u00e7ais, math\u00e9matiquement correcte et appropri\u00e9e pour un examen de finance r\u00e9glementaire. Elle teste une comp\u00e9tence d'application essentielle (calcul du rendement d'un portefeuille benchmark) et les distracteurs sont plausibles et refl\u00e8tent des erreurs de calcul courantes.\n\nD\u00e9tails par crit\u00e8re :\n- content_alignment (1.0) : Sujet clairement pertinent (rendement pond\u00e9r\u00e9 d'un portefeuille). Terminologie correcte et pas de contenu hors sujet.\n- difficulty_calibration (0.80) : Niveau facile \u00e0 mod\u00e9r\u00e9 \u2014 demande un calcul (moyenne pond\u00e9r\u00e9e) mais reste simple et r\u00e9soluble en temps d'examen. Pour certains examens, on pourrait attendre plus de complexit\u00e9, mais le niveau est acceptable pour tester la comp\u00e9tence vis\u00e9e.\n- cognitive_skill (0.80) : Teste l'application et le calcul plut\u00f4t que la simple m\u00e9morisation. N\u00e9cessite une seule \u00e9tape de raisonnement (moyenne pond\u00e9r\u00e9e) \u2014 appropri\u00e9 mais pas de profondeur analytique \u00e9lev\u00e9e.\n- distractor_quality (0.90) : Les distracteurs sont num\u00e9riquement plausibles et coh\u00e9rents avec erreurs typiques (mauvaises conversions, arrondis, erreurs de poids). Aucun distracteur n'est absurde ou manifestement faux.\n- numerical_accuracy (1.00) : Toutes les donn\u00e9es n\u00e9cessaires sont fournies, unit\u00e9s claires (%) et calcul exact aboutit \u00e0 7,26 %. Pas d'ambigu\u00eft\u00e9 d'arrondi notable.\n- scenario_realism (0.90) : Sc\u00e9nario concis mais r\u00e9aliste (allocation par classes d'actifs). Pas de situation irr\u00e9aliste.\n- anti_pattern_detection (0.95) : Pas d'anti-mod\u00e8les d\u00e9tect\u00e9s (aucune option trop longue/courte, pas de formulation trompeuse, pas d'absolus).\n- explanation_quality (0.90) : L'explication fournie calcule correctement la moyenne pond\u00e9r\u00e9e et donne des commentaires succincts sur les distracteurs. Elle est p\u00e9dagogique, mais certaines explications des distracteurs sont vagues et pourraient \u00eatre plus pr\u00e9cises.\n- clarity (1.00) : Formulation claire et correcte en fran\u00e7ais. Aucune r\u00e9f\u00e9rence interdite \u00e0 un texte source.\n\nConclusion : La question peut \u00eatre utilis\u00e9e telle quelle dans un examen de niveau r\u00e9glementaire. Elle \u00e9value correctement la comp\u00e9tence vis\u00e9e et respecte les bonnes pratiques en mati\u00e8re d'items \u00e0 choix multiple.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2135,
+            "completion_tokens": 1993,
+            "total_tokens": 4128
+          }
+        },
+        "timestamp": "2026-01-08T15:55:14.255021"
+      }
+    },
+    {
+      "question_id": "q_0014",
+      "question": "Un client effectue des apports et des retraits fr\u00e9quents. Quelle exigence minimale doit satisfaire le syst\u00e8me de reporting pour permettre le calcul fiable du rendement pond\u00e9r\u00e9 dans le temps (RPT) ?",
+      "options": {
+        "A": "Valoriser le portefeuille \u00e0 chaque date o\u00f9 un mouvement de fonds survient (id\u00e9alement chaque jour de flux).",
+        "B": "Valoriser le portefeuille \u00e0 la cl\u00f4ture de chaque journ\u00e9e de march\u00e9 et imputer les mouvements intrajournaliers proportionnellement",
+        "C": "Valoriser le portefeuille \u00e0 intervalles hebdomadaires et interpoler les valeurs pour estimer les rendements aux dates de flux",
+        "D": "Valoriser \u00e0 chaque date de flux mais agr\u00e9ger les sous-rendements par moyenne arithm\u00e9tique au lieu d'une accumulation g\u00e9om\u00e9trique"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Exigence op\u00e9rationnelle pour le calcul du rendement pond\u00e9r\u00e9 dans le temps (valorisations aux dates de flux)",
+      "difficulty_notes": "Peut sembler suffisant d'avoir des valorisations mensuelles; la subtilit\u00e9 est que il faut des \u00e9valuations aux dates exactes des flux pour un RPT correct.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Appara\u00eet comme une proc\u00e9dure quotidienne raisonnable, mais ignore que les flux intrajournaliers exigent valorisations aux dates exactes."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Semble un compromis op\u00e9rationnel plausible (r\u00e9duire la fr\u00e9quence de valorisation) en supposant que l'interpolation refl\u00e8te fid\u00e8lement les sous-rendements."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Reconna\u00eet l'importance des valorisations aux dates de flux mais confond la m\u00e9thode d'agr\u00e9gation requise pour le RPT (g\u00e9om\u00e9trique vs arithm\u00e9tique)."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:41:42.476586",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Le RPT exige des valorisations \u00e0 chaque date de flux pour d\u00e9couper la p\u00e9riode en sous-p\u00e9riodes o\u00f9 les rendements sont calcul\u00e9s ind\u00e9pendamment des apports et des retraits; ces sous-rendements sont ensuite encha\u00een\u00e9s g\u00e9om\u00e9triquement pour obtenir le rendement pond\u00e9r\u00e9 dans le temps. Sans valorisations aux dates de flux, on ne peut pas isoler l'effet des flux et les interpolations ou moyennes arithm\u00e9tiques fausseraient le calcul du RPT.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.213693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur la mesure du rendement pond\u00e9r\u00e9 dans le temps (RPT) et utilise une formulation professionnelle en fran\u00e7ais. Elle exige une connaissance conceptuelle appliqu\u00e9e (identifier la condition minimale de reporting pour un calcul fiable du RPT) plut\u00f4t qu'une simple recherche de mot\u2011cl\u00e9. Les distracteurs sont plausibles et correspondent \u00e0 des erreurs typiques (valorisations insuffisantes, interpolation, usage d'une moyenne arithm\u00e9tique, m\u00e9thode d'imputation intrajournali\u00e8re), ce qui favorise le raisonnement par \u00e9limination. L'explication fournie est claire et p\u00e9dagogique : elle explique pourquoi A est correcte et pourquoi les alternatives faussent le calcul.\nD\u00e9tail des scores par crit\u00e8re :\n- Alignement du contenu (1.0) : La question est pleinement dans le p\u00e9rim\u00e8tre de la mesure de performance et emploie la terminologie ad\u00e9quate (valoriser, date de flux, RPT).\n- Calibration de la difficult\u00e9 (0.8) : Niveau adapt\u00e9 \u00e0 un examen professionnel \u2014 conceptualisation et compr\u00e9hension requises \u2014 mais relativement directe pour un candidat form\u00e9 au sujet (r\u00e9ponse souvent apprise par c\u0153ur). Niveau \u00ab examen \u00bb appropri\u00e9 toutefois.\n- Ciblage des comp\u00e9tences cognitives (0.9) : Teste l'application et l'analyse conceptuelle ; oblige \u00e0 \u00e9liminer des distracteurs plausibles.\n- Qualit\u00e9 des distracteurs (0.95) : Les options B, C et D sont cr\u00e9dibles et illustrent des erreurs r\u00e9elles. Elles sont homog\u00e8nes en longueur et claires.\n- Pr\u00e9cision num\u00e9rique (1.0) : Question conceptuelle sans besoin chiffr\u00e9 ; aucune ambig\u00fcit\u00e9 num\u00e9rique ou d'unit\u00e9.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario professionnel et r\u00e9aliste (flux fr\u00e9quents, besoin de reporting fiable).\n- D\u00e9tection des anti\u2011mod\u00e8les (0.95) : Pas d'anti\u2011mod\u00e8le notable (pas d'absolu inappropri\u00e9, options de longueur comparable, pas de formulation quasiment identique entre r\u00e9ponses).\n- Qualit\u00e9 de l'explication (0.9) : Explication correcte et p\u00e9dagogique; elle explicite la n\u00e9cessit\u00e9 de valorisations aux dates de flux et pourquoi interpolations/moyennes faussent le RPT. Elle pourrait toutefois pr\u00e9ciser bri\u00e8vement des alternatives acceptables quand la valorisation \u00e0 la date de flux est impossible (par ex. m\u00e9thodes approch\u00e9es et leurs limites).\n- Clart\u00e9 et lisibilit\u00e9 (0.95) : Textes et options en bon fran\u00e7ais, formulation professionnelle et compr\u00e9hensible.\nConclusion : La question peut \u00eatre approuv\u00e9e pour usage en banque/r\u00e9glementation financi\u00e8re au Canada. Elle r\u00e9pond aux crit\u00e8res \u00e9nonc\u00e9s et fournit une explication utile pour l'apprentissage.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2181,
+            "completion_tokens": 1786,
+            "total_tokens": 3967
+          }
+        },
+        "timestamp": "2026-01-08T15:55:11.332328"
+      }
+    },
+    {
+      "question_id": "q_0015",
+      "question": "Pour qu\u2019un portefeuille de r\u00e9f\u00e9rence \u00e9value correctement la valeur ajout\u00e9e d\u2019un gestionnaire, quelle propri\u00e9t\u00e9 est essentielle ?",
+      "options": {
+        "A": "Que le portefeuille de r\u00e9f\u00e9rence ait la m\u00eame composition sectorielle et g\u00e9ographique que le portefeuille du client.",
+        "B": "Que le niveau de risque du portefeuille de r\u00e9f\u00e9rence soit le m\u00eame et compatible avec celui du portefeuille du client.",
+        "C": "Que le portefeuille de r\u00e9f\u00e9rence suive la m\u00eame politique de liquidit\u00e9 et les m\u00eames contraintes op\u00e9rationnelles que le portefeuille du client.",
+        "D": "Que le portefeuille de r\u00e9f\u00e9rence pr\u00e9sente la m\u00eame volatilit\u00e9 historique (\u00e9cart\u2011type) que le portefeuille du client."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Pertinence du portefeuille de r\u00e9f\u00e9rence \u2014 compatibilit\u00e9 des niveaux de risque",
+      "difficulty_notes": "Difficile car plusieurs propri\u00e9t\u00e9s sont importantes (investissable, non ambigu, mesurable); ici l'accent porte sur la comparabilit\u00e9 du risque, souvent n\u00e9glig\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la similarit\u00e9 d'univers d'investissement avec l'alignement de risque : matching de composition semble logiquement comparable."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Utiliser l'\u00e9cart\u2011type comme indicateur unique de risque est courant ; un candidat peut croire qu'\u00e9galiser la volatilit\u00e9 suffit."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Les contraintes de liquidit\u00e9 et op\u00e9rationnelles sont des consid\u00e9rations r\u00e9elles ; un candidat peut les consid\u00e9rer comme l'essentiel du alignement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:41:42.476586",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Pour \u00e9valuer la valeur ajout\u00e9e d\u2019un gestionnaire, le portefeuille de r\u00e9f\u00e9rence doit pr\u00e9senter le m\u00eame niveau de risque afin que les \u00e9carts de rendement refl\u00e8tent la comp\u00e9tence du gestionnaire et non une prise de risque diff\u00e9rente. C\u2019est le principe de pertinence du benchmark : comparer des strat\u00e9gies \u00e0 risque comparable permet d\u2019isoler la performance ajust\u00e9e du risque. Pourquoi A est incorrecte: la similarit\u00e9 sectorielle/g\u00e9ographique aide la comparabilit\u00e9 mais n\u2019est pas suffisante si les niveaux de risque diff\u00e8rent. Pourquoi D est incorrecte: l\u2019\u00e9cart\u2011type historique seul ne capture pas toutes les dimensions du risque (exposition, duration, concentration) et peut \u00eatre trompeur. Pourquoi C est incorrecte: les contraintes de liquidit\u00e9 et op\u00e9rationnelles affectent la mise en \u0153uvre mais ne garantissent pas que le profil de risque soit comparable pour mesurer la valeur ajout\u00e9e.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.214693",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e, cibl\u00e9e et appropri\u00e9e pour un examen de finance r\u00e9glementaire. Elle \u00e9value correctement la compr\u00e9hension du r\u00f4le d\u2019un benchmark dans l\u2019\u00e9valuation de la valeur ajout\u00e9e d\u2019un gestionnaire et met en avant la notion essentielle d\u2019\u00e9quivalence de risque. Les distracteurs sont plausibles et fond\u00e9s sur des erreurs communes, et l\u2019explication fournie justifie clairement la bonne r\u00e9ponse tout en expliquant bri\u00e8vement pourquoi les autres options sont incorrectes.\n\nCommentaires par crit\u00e8re :\n- Alignement contenu : La question utilise la terminologie attendue (portefeuille de r\u00e9f\u00e9rence, niveau de risque, valeur ajout\u00e9e) et est en ad\u00e9quation avec le programme sur l\u2019\u00e9valuation de la performance et le r\u00f4le des benchmarks. Score \u00e9lev\u00e9.\n- Calibration de la difficult\u00e9 : Niveau appropri\u00e9 pour un examen professionnel \u2014 n\u00e9cessite compr\u00e9hension conceptuelle et jugement, mais reste accessible en 60\u201390 secondes. Ce n\u2019est pas un simple pi\u00e8ge lexical, mais la formulation pourrait \u00eatre l\u00e9g\u00e8rement plus exigeante pour un niveau avanc\u00e9. \n- Comp\u00e9tences cognitives : Teste l\u2019analyse et l\u2019\u00e9valuation (comparer pertinence d\u2019un benchmark), non seulement la m\u00e9morisation. \n- Qualit\u00e9 des distracteurs : A, C et D sont cr\u00e9dibles et repr\u00e9sentent des erreurs fr\u00e9quentes (survaloriser la similarit\u00e9 sectorielle, confondre contraintes op\u00e9rationnelles avec profil de risque, surestimer l\u2019\u00e9cart\u2011type historique). Aucun distracteur n\u2019est absurde ou grammaticalement incoh\u00e9rent. \n- Pr\u00e9cision num\u00e9rique : Question conceptuelle sans aspect num\u00e9rique \u2014 aucune ambigu\u00eft\u00e9 li\u00e9e aux nombres. \n- R\u00e9alisme : Concept pr\u00e9sent\u00e9 de fa\u00e7on professionnelle et r\u00e9aliste ; applicable en pratique. \n- Anti\u2011mod\u00e8les : Pas d\u2019absolus probl\u00e9matiques, pas de r\u00e9p\u00e9tition de pattern, longueur des options comparable. \n- Qualit\u00e9 de l\u2019explication : L\u2019explication explique correctement pourquoi B est la bonne r\u00e9ponse et pourquoi A, C et D sont insuffisantes. Elle est p\u00e9dagogique et utile pour l\u2019apprentissage. \n- Clart\u00e9 : Fran\u00e7ais correct et formulation claire. Seul point mineur : le texte d\u2019options contient des s\u00e9quences d\u2019\u00e9chappement JSON (ex. \"\\u00e9\") dans la version fournie, mais ceci est un artefact du formatage et non de la question elle\u2011m\u00eame.\n\nConclusion : La question peut \u00eatre approuv\u00e9e telle quelle pour un examen de finance r\u00e9glementaire canadienne. Elle respecte les principaux crit\u00e8res de qualit\u00e9 et d\u2019admissibilit\u00e9 d\u00e9finis.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2255,
+            "completion_tokens": 1819,
+            "total_tokens": 4074
+          }
+        },
+        "timestamp": "2026-01-08T15:55:50.902609"
+      }
+    },
+    {
+      "question_id": "q_0016",
+      "question": "Un conseiller utilise l'indice compos\u00e9 S&P/TSX pr\u00e9sent\u00e9 comme indice des cours (ne tenant pas compte du r\u00e9investissement des distributions) pour \u00e9valuer la performance d'un fonds canadien qui r\u00e9investit toutes ses distributions. Ce choix de r\u00e9f\u00e9rence est-il appropri\u00e9 pour mesurer la valeur ajout\u00e9e du gestionnaire ?",
+      "options": {
+        "A": "Pour des p\u00e9riodes courtes, l'indice de cours S&P/TSX donne une mesure proche de l'indice de rendement total; il est donc acceptable pour \u00e9valuer la valeur ajout\u00e9e sur un an.",
+        "B": "Non\u00a0: un indice de cours sous\u2011\u00e9value le rendement total puisqu\u2019il ne tient pas compte du r\u00e9investissement des distributions; il faut un indice de rendement total ou ajuster l\u2019indice.",
+        "C": "L'indice de cours S&P/TSX peut convenir si l'on compare la part actions du fonds, car il refl\u00e8te la variation des prix sans ajustements sur les distributions.",
+        "D": "On peut comparer au S&P/TSX de cours si l'on soustrait simplement les distributions du rendement du fonds, supposant que l'effet des r\u00e9investissements est n\u00e9gligeable."
+      },
+      "correct_answer": "B",
+      "concept_tested": "S\u00e9lection et pertinence du portefeuille de r\u00e9f\u00e9rence \u2014 diff\u00e9rence entre indice de cours et indice de rendement total",
+      "difficulty_notes": "Risque d\u2019erreur pratique lorsque les indices publics existent en versions prix et rendement total; il faut aussi v\u00e9rifier la concordance de style entre gestionnaire et indice.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Appuie sur l'id\u00e9e r\u00e9elle que l'indice de cours suit les variations de prix; un candidat peut croire qu'isoler la part actions rend la comparaison ad\u00e9quate."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Utilise un raisonnement de normalisation chiffr\u00e9e; un candidat peut estimer qu'en ajustant les flux on obtient des s\u00e9ries comparables."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond proximit\u00e9 temporelle et \u00e9quivalence conceptuelle; un candidat peut penser que sur de courtes fen\u00eatres les distributions ont peu d'impact."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:43:47.577632",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Un indice de cours ne tient pas compte des distributions (dividendes) et donc sous\u2011estime le rendement d\u2019un fonds qui r\u00e9investit ses distributions; pour mesurer la valeur ajout\u00e9e il faut un indice de rendement total ou un indice ajust\u00e9 qui capture ces distributions. C\u2019est une application du principe de s\u00e9lection de r\u00e9f\u00e9rence : le benchmark doit \u00eatre homog\u00e8ne au portefeuille \u00e9valu\u00e9 (m\u00eame traitement des distributions) pour que la comparaison soit pertinente.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.215229",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (en fran\u00e7ais):\n\n1) Alignement avec le contenu et le programme (0.90)\n- La question traite directement d'un principe fondamental en s\u00e9lection de benchmark : la comparaison homog\u00e8ne des traitements des distributions (price vs total return). La terminologie (\u00ab indice de cours \u00bb, \u00ab r\u00e9investit toutes ses distributions \u00bb, \u00ab valeur ajout\u00e9e \u00bb) est appropri\u00e9e et conforme au vocabulaire attendu. La formulation en fran\u00e7ais est correcte.\n\n2) Calibration de la difficult\u00e9 (0.80)\n- Le niveau est adapt\u00e9 \u00e0 un examen r\u00e9glementaire : il exige la connaissance du concept de rendement total vs indice de cours et l'application pour juger de l'ad\u00e9quation d'un benchmark. Ce n'est pas purement factuel (mot\u2011cl\u00e9) mais reste ex\u00e9cut\u00e9 en peu de temps, ce qui est conforme aux contraintes temporelles d'une QCM.\n\n3) Ciblage des comp\u00e9tences cognitives (0.90)\n- La question demande d'\u00e9valuer la pertinence d'un indice comme benchmark \u2014 c'est une t\u00e2che d'analyse/\u00e9valuation plut\u00f4t que du simple rappel. Elle force \u00e0 appliquer le principe d'homog\u00e9n\u00e9it\u00e9 des traitements des distributions.\n\n4) Qualit\u00e9 des distracteurs (0.90)\n- Les distracteurs sont plausibles et reproduisent des erreurs courantes (supposer que les distributions sont n\u00e9gligeables, confondre part actions et traitement des distributions, \u00ab corriger \u00bb \u00e0 post\u00e9riori en soustrayant distributions). Ils ne sont pas absurdes et offrent une bonne base d'\u00e9limination logique. Un l\u00e9ger ajustement de formulation (rendre les formulations de longueur plus homog\u00e8ne) pourrait encore am\u00e9liorer l'\u00e9quilibre.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.00)\n- Aucun calcul n'est exig\u00e9 et il n'y a pas de nombre manquant ou d'ambigu\u00eft\u00e9 chiffr\u00e9e. Par cons\u00e9quent ce crit\u00e8re est pleinement satisfait.\n\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (1.00)\n- Sc\u00e9nario professionnel et r\u00e9aliste : un conseiller comparant un fonds distribuant/r\u00e9investissant et le S&P/TSX est une situation courante en pratique de gestion et conformit\u00e9.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.90)\n- Les options sont distinctes et ne se diff\u00e9rencient pas seulement par la formulation. Il n'y a pas d'adverbes absolus probl\u00e9matiques ni d'indices de motif \u00e9vident (ex. B trop souvent correct). La longueur des options est globalement homog\u00e8ne.\n\n8) Qualit\u00e9 de l'explication (0.90)\n- L'explication fournie pour la bonne r\u00e9ponse est claire, p\u00e9dagogique et justifie pourquoi un indice de rendement total est pr\u00e9f\u00e9rable. Elle aurait pu ajouter bri\u00e8vement pourquoi chaque distracteur est incorrect pour renforcer l'apprentissage, mais la justification de la bonne r\u00e9ponse est satisfaisante.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95)\n- La question et les options sont formul\u00e9es clairement en fran\u00e7ais professionnel. Les seules petites imperfections sont des s\u00e9quences d'\u00e9chappement d'Unicode dans l'\u00e9nonc\u00e9 JSON initial (qui ne sont pas intrins\u00e8ques au contenu p\u00e9dagogique).\n\nConclusion g\u00e9n\u00e9rale : la question est bien con\u00e7ue et adapt\u00e9e aux examens de finance r\u00e9glementaire canadiens. Elle couvre un concept cl\u00e9 (benchmark homogeneity) avec des distracteurs plausibles et une explication p\u00e9dagogique. Elle peut \u00eatre approuv\u00e9e telle quelle, avec quelques am\u00e9liorations mineures sugg\u00e9r\u00e9es ci\u2011dessous.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2236,
+            "completion_tokens": 2098,
+            "total_tokens": 4334
+          }
+        },
+        "timestamp": "2026-01-08T15:55:58.802871"
+      }
+    },
+    {
+      "question_id": "q_0017",
+      "question": "Calcul : un indice de march\u00e9 affiche une hausse du cours de 10 % sur l\u2019ann\u00e9e et a vers\u00e9 des distributions repr\u00e9sentant 2 % de la valeur, r\u00e9investies. Calculez le rendement total de cet indice (arrondi au dixi\u00e8me) et dites de combien (en points de pourcentage) l\u2019indice de cours sous\u2011estime le rendement total.",
+      "options": {
+        "A": "Rendement total = 10 % + 2 % = 12,0 % ; l'indice de cours sous-estime le rendement total de 2,0 points de pourcentage.",
+        "B": "Rendement total = (1,10\u00d71,02)\u22121 = 12,2 % ; l\u2019indice de cours sous\u2011estime le rendement total de 2,2 points de pourcentage.",
+        "C": "Rendement total = 10 % + 2 %/1,10 \u2248 11,8 % ; l'indice de cours sous-estime le rendement total de 1,8 points de pourcentage.",
+        "D": "Rendement total = (1,10 x 1,02) - 1 = 12,3 % ; l'indice de cours sous-estime le rendement total de 2,3 points de pourcentage."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Calcul du rendement total \u00e0 partir du rendement en capital et des distributions r\u00e9investies",
+      "difficulty_notes": "Exige de passer du pourcentage simple au facteur multiplicatif; certains candidats confondent addition et multiplication des rendements.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Addition simple des deux pourcentages est un raisonnement arithm\u00e9tique courant quand on ignore le caract\u00e8re multiplicatif du r\u00e9investissement."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Supposer que la distribution de 2 % est exprim\u00e9e sur la valeur finale conduit \u00e0 un ajustement diff\u00e9rent\u2009; c'est une confusion fr\u00e9quente sur la base de calcul."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Application correcte de la formule mais arrondi interm\u00e9diaire erron\u00e9 (arrondir le facteur avant de soustraire 1) entra\u00eene une l\u00e9g\u00e8re surestimation."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:43:47.577632",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Le rendement total combine la variation du cours et le r\u00e9investissement des distributions, donc on multiplie les facteurs: (1,10 \u00d7 1,02) \u2212 1 = 0,122 soit 12,2 % arrondi au dixi\u00e8me. L'indice de cours (10,0 %) sous\u2011estime le rendement total de 12,2 % \u2212 10,0 % = 2,2 points de pourcentage. C'est l'application du concept test\u00e9 : les distributions r\u00e9investies produisent un effet multiplicatif (compounding), pas une simple addition.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.215229",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Question solide et appropri\u00e9e pour un examen de finance r\u00e9glementaire. Elle teste correctement le concept de rendement total avec r\u00e9investissement des distributions (effet multiplicatif) et exige un calcul simple mais non trivial. D\u00e9tails par crit\u00e8re :\n\n1) content_alignment (1.0) : La question utilise la terminologie attendue (rendement total, distributions r\u00e9investies) et rel\u00e8ve clairement du programme de finance/indices. Pas de contenu hors champ.\n\n2) difficulty_calibration (0.9) : La difficult\u00e9 est adapt\u00e9e \u00e0 un QCM d'examen (n\u00e9cessite deux \u00e9tapes de raisonnement : reconna\u00eetre le principe de r\u00e9investissement puis effectuer le calcul). Le temps requis est r\u00e9aliste (~60 s). Ce n'est pas trop \u00e9l\u00e9mentaire, mais reste accessible.\n\n3) cognitive_skill (0.9) : La question teste l'application d'un concept et un calcul num\u00e9rique \u2014 bon niveau cognitif pour un QCM financier. Elle emp\u00eache de r\u00e9pondre par simple rep\u00e9rage de mot\u2011cl\u00e9.\n\n4) distractor_quality (0.95) : Les distracteurs sont pertinents et repr\u00e9sentent des erreurs courantes (addition simple, erreur d'arrondi, manipulation incorrecte du pourcentage). Ils sont cr\u00e9dibles et non absurdes.\n\n5) numerical_accuracy (1.0) : Toutes les donn\u00e9es n\u00e9cessaires sont fournies, l'arrondi est indiqu\u00e9 (au dixi\u00e8me), et l'option correcte correspond au calcul exact (1,10 \u00d7 1,02 \u2212 1 = 0,122 \u2192 12,2 %). Aucune hypoth\u00e8se cach\u00e9e.\n\n6) scenario_realism (0.9) : Le contexte est r\u00e9aliste et professionnel \u2014 refl\u00e8te une situation courante (comparaison entre indice cours et indice rendement total). Aucune information irr\u00e9aliste.\n\n7) anti_pattern_detection (0.9) : Pas d'anti\u2011mod\u00e8les notables : les options ont des longueurs semblables et aucune formulation trompeuse du type \u00ab toujours/ jamais \u00bb. Le bon choix n'est pas notablement plus long.\n\n8) explanation_quality (1.0) : L'explication fournie est claire, p\u00e9dagogique et explique pourquoi la multiplication des facteurs est n\u00e9cessaire (effet de compounding). Elle montre aussi clairement le calcul de l'\u00e9cart en points de pourcentage.\n\n9) clarity (1.0) : Le fran\u00e7ais est correct et la formulation est claire. Il n'y a aucune r\u00e9f\u00e9rence interdite (\u00ab selon le texte \u00bb, etc.).\n\nConclusion : La question peut \u00eatre approuv\u00e9e pour l'utilisation dans des banques de questions d'examen ou de pr\u00e9paration aux examens r\u00e9glementaires canadiens. Elle respecte les exigences p\u00e9dagogiques et techniques cl\u00e9s.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.95,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.95,
+          "_token_usage": {
+            "prompt_tokens": 2256,
+            "completion_tokens": 1668,
+            "total_tokens": 3924
+          }
+        },
+        "timestamp": "2026-01-08T15:55:54.801225"
+      }
+    },
+    {
+      "question_id": "q_0018",
+      "question": "Parmi les types de normes de r\u00e9f\u00e9rence (indices compos\u00e9s, indices ax\u00e9s sur le style, portefeuilles normaux, valeurs de r\u00e9f\u00e9rence de Sharpe), quelle norme permet le mieux d\u2019analyser statistiquement le style d\u2019un gestionnaire et de d\u00e9tecter une d\u00e9rive de style ?",
+      "options": {
+        "A": "\u00c9valuer le style en comparant \u00e0 un indice compos\u00e9 large et attribuer l'\u00e9cart aux choix de style sans analyse factorielle",
+        "B": "Les valeurs de r\u00e9f\u00e9rence de Sharpe (benchmarks de Sharpe) bas\u00e9es sur des analyses de r\u00e9gression multiple.",
+        "C": "Comparer au portefeuille normal moyen en supposant que sa composition refl\u00e8te le style du gestionnaire sur la p\u00e9riode",
+        "D": "Utiliser des indices ax\u00e9s sur le style pour estimer les expositions via une r\u00e9gression simple sur un seul facteur"
+      },
+      "correct_answer": "B",
+      "concept_tested": "M\u00e9thode des valeurs de r\u00e9f\u00e9rence de Sharpe pour l\u2019analyse de style et la d\u00e9tection de d\u00e9rive de style",
+      "difficulty_notes": "Bien que puissantes, ces m\u00e9thodes peuvent \u00eatre instables statistiquement et d\u00e9pendre du choix des indices et de la p\u00e9riode d\u2019estimation.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les indices de style et une r\u00e9gression unifactorielle semblent permettre d'estimer le style, mais n\u00e9gligent la d\u00e9composition multi\u2011facteurs."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Utiliser un portefeuille moyen para\u00eet naturel pour d\u00e9tecter un glissement, mais suppose que la composition moyenne capture toutes les expositions."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Comparer \u00e0 un indice large est une approche famili\u00e8re pour l'attribution, mais elle omet l'analyse factorielle n\u00e9cessaire pour identifier une d\u00e9rive de style."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:43:47.577632",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Les valeurs de r\u00e9f\u00e9rence de Sharpe s'appuient sur des analyses de r\u00e9gression multiple pour d\u00e9composer les rendements d'un gestionnaire en expositions \u00e0 plusieurs facteurs de style et fournir des tests statistiques sur ces expositions. Cette m\u00e9thode permet de quantifier formellement le style et de d\u00e9tecter une d\u00e9rive en observant des changements significatifs des coefficients ou des r\u00e9sidus au fil du temps. \n\nPourquoi D est incorrecte: Une r\u00e9gression simple sur un seul facteur ne capture pas les expositions multiples et peut masquer une d\u00e9rive de style. \nPourquoi C est incorrecte: Comparer au portefeuille normal moyen suppose que sa composition refl\u00e8te exactement le style et n'offre pas de test statistique pour isoler ni mesurer la d\u00e9rive. \nPourquoi A est incorrecte: Comparer \u00e0 un indice large sans analyse factorielle attribue arbitrairement l'\u00e9cart au style et ne distingue pas la d\u00e9rive de style des d\u00e9cisions de s\u00e9lection.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.216230",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente pour l\u2019\u00e9valuation des connaissances en attribution de performance et en analyse de style. Elle utilise une terminologie professionnelle (indices de style, portefeuille normal, analyse de Sharpe) et demande au candidat d'identifier la m\u00e9thode la mieux adapt\u00e9e pour analyser statistiquement le style et d\u00e9tecter une d\u00e9rive de style \u2014 ce qui requiert une compr\u00e9hension conceptuelle et un raisonnement d'application. Points forts :\n- Alignement au contenu professionnel et terminologie appropri\u00e9e (score \u00e9lev\u00e9). \n- Niveau de difficult\u00e9 adapt\u00e9 \u00e0 un examen professionnel : la question n\u00e9cessite raisonnement et connaissance m\u00e9thodologique, pas seulement rep\u00e9rage de mot-cl\u00e9. \n- Distracteurs de bonne qualit\u00e9 : chaque option repr\u00e9sente une approche plausible (et donc pi\u00e8ge plausible) plut\u00f4t qu'une proposition absurde. \n- L'explication fournie est claire et p\u00e9dagogique : elle explique pourquoi la r\u00e9gression multiple (m\u00e9thode de Sharpe) est pr\u00e9f\u00e9rable et pourquoi les autres options sont insuffisantes.\nPoints mineurs \u00e0 am\u00e9liorer :\n- L\u2019expression \u00ab valeurs de r\u00e9f\u00e9rence de Sharpe (benchmarks de Sharpe) \u00bb peut pr\u00eater \u00e0 confusion pour certains lecteurs; le terme plus courant est \u00ab analyse du style de Sharpe \u00bb ou \u00ab m\u00e9thode de Sharpe (r\u00e9gression multiple sur indices de style) \u00bb. \n- L\u2019option A est l\u00e9g\u00e8rement plus longue que les autres ; bien que ce ne soit pas critique, il est pr\u00e9f\u00e9rable d\u2019harmoniser la longueur et la structure des options pour \u00e9viter tout biais de test. \n- L\u2019option D pourrait pr\u00e9ciser \u00ab r\u00e9gression simple sur un seul indice de style \u00bb pour \u00eatre plus exacte vis-\u00e0-vis du concept que vous voulez contraster.\nConclusion : La question respecte les standards requis pour approbation (scores critiques sup\u00e9rieurs \u00e0 0,7, score global \u00e9lev\u00e9). Elle est approuv\u00e9e pour un examen de finance r\u00e9glementaire canadienne apr\u00e8s de petites am\u00e9liorations de formulation pour homog\u00e9n\u00e9iser les choix et clarifier le libell\u00e9 technique.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.9,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2276,
+            "completion_tokens": 1906,
+            "total_tokens": 4182
+          }
+        },
+        "timestamp": "2026-01-08T15:55:48.390954"
+      }
+    },
+    {
+      "question_id": "q_0019",
+      "question": "Un gestionnaire d\u2019un fonds d\u2019actions de grande capitalisation commence \u00e0 acheter des titres de faible capitalisation pour am\u00e9liorer ses r\u00e9sultats par rapport \u00e0 l\u2019indice de r\u00e9f\u00e9rence large de grandes capitalisations. Quel est le principal probl\u00e8me soulev\u00e9 par cette strat\u00e9gie ?",
+      "options": {
+        "A": "La surperformance traduit une meilleure s\u00e9lection: les small caps offrent souvent une prime de rendement, donc l'achat hors indice d\u00e9montrerait la comp\u00e9tence du g\u00e9rant plut\u00f4t qu'un changement de risque.",
+        "B": "La strat\u00e9gie pose un risque de liquidit\u00e9: les petites capitalisations ont souvent des spreads et co\u00fbts de transaction plus \u00e9lev\u00e9s, ce qui peut d\u00e9t\u00e9riorer les rendements nets et compliquer la r\u00e9plication de l'indice.",
+        "C": "La performance refl\u00e8te la prise de risque hors de l\u2019univers de r\u00e9f\u00e9rence (mismatch de benchmark), donc elle n\u2019indique pas n\u00e9cessairement une meilleure s\u00e9lection de titres adapt\u00e9e au mandat.",
+        "D": "Cela constitue une possible violation du mandat: investir en dehors de l'univers de grandes capitalisations peut modifier les limites sectorielles et d'exposition pr\u00e9vues, n\u00e9cessitant une approbation ou r\u00e9vision formelle."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Correspondance entre univers de r\u00e9f\u00e9rence et prise de risque / d\u00e9rive de style",
+      "difficulty_notes": "N\u00e9cessite de distinguer s\u00e9lection de titres (comp\u00e9tence) et prise de risque par rapport au benchmark; pi\u00e8ge courant: confondre performance brute et performance attributable au style mandat\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "S'appuie sur l'id\u00e9e r\u00e9elle d'une prime small cap; un candidat pourrait attribuer la surperformance \u00e0 la comp\u00e9tence plut\u00f4t qu'\u00e0 un d\u00e9placement du profil de risque."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Met en avant un probl\u00e8me r\u00e9el (liquidit\u00e9 et co\u00fbts) li\u00e9 aux small caps; un candidat peut juger que ces effets expliquent la faiblesse de la performance relative plut\u00f4t que le mismatch de benchmark."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "\u00c9voque des contraintes de mandat et conformit\u00e9, un raisonnement plausible pour un candidat qui confond l'enjeu principal (mismatch de risque) avec un \u00e9ventuel manquement aux limites contractuelles."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:45:33.077801",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. En achetant des titres de faible capitalisation hors de l'univers de grandes capitalisations, le g\u00e9rant change le profil de risque : la surperformance peut simplement provenir d'une exposition au facteur taille plut\u00f4t que d'une meilleure s\u00e9lection dans l'univers mandat\u00e9. Cela rend la performance non comparable au benchmark et illustre une d\u00e9rive de style, emp\u00eachant d'\u00e9valuer correctement la comp\u00e9tence du g\u00e9rant selon le mandat. Pourquoi A est incorrecte: elle confond prime li\u00e9e aux small caps et preuve de comp\u00e9tence, sans tenir compte du changement de risque par rapport au benchmark. Pourquoi B est incorrecte: le risque de liquidit\u00e9 existe mais n'est pas le probl\u00e8me principal demand\u00e9, qui porte sur la comparabilit\u00e9 de la performance. Pourquoi D est incorrecte: investir hors univers peut violer le mandat, mais l'enjeu central ici est la d\u00e9rive de style et la prise de risque hors benchmark.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.216871",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 global : La question est bien con\u00e7ue pour tester la compr\u00e9hension de la d\u00e9rive de style et du mismatch de benchmark en gestion d'actifs. Le libell\u00e9 est professionnel et r\u00e9aliste, les distracteurs sont plausibles et la bonne r\u00e9ponse (C) est correctement justifi\u00e9e. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu et le programme (1.0) : La question utilise la terminologie appropri\u00e9e (indice de r\u00e9f\u00e9rence, petites/ grandes capitalisations, univers de r\u00e9f\u00e9rence, mandat) et rel\u00e8ve directement d'un th\u00e8me standard en gestion de portefeuille \u2014 la comparabilit\u00e9 de la performance au benchmark et la d\u00e9rive de style. Le fran\u00e7ais est correct.\n\n2) Calibration de la difficult\u00e9 (0.9) : La question exige un raisonnement (identifier que la surperformance peut venir d'un changement de profil de risque plut\u00f4t que d'une vraie comp\u00e9tence). Le niveau est adapt\u00e9 pour un examen (\u224860\u201390 s). Elle n'est pas trivia; l'unique raison de d\u00e9cote mineure est que le sc\u00e9nario est court \u2014 mais suffisant.\n\n3) Ciblage des comp\u00e9tences cognitives (0.9) : La question \u00e9value l'analyse et l'\u00e9valuation (capacit\u00e9 \u00e0 relier exposition au facteur taille et comparabilit\u00e9 au benchmark). Elle force un raisonnement d'\u00e9limination entre plusieurs cons\u00e9quences plausibles.\n\n4) Qualit\u00e9 des distracteurs (0.9) : Les distracteurs A, B et D sont cr\u00e9dibles et repr\u00e9sentent des erreurs ou pr\u00e9occupations r\u00e9elles (confusion prime taille/comp\u00e9tence, risque de liquidit\u00e9, violation de mandat). Ils correspondent \u00e0 erreurs courantes et ne sont pas absurdes. Ils sont l\u00e9g\u00e8rement in\u00e9gaux en longueur mais acceptables.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : Pas de calcul requis ; aucune donn\u00e9e manquante ni ambigu\u00eft\u00e9 num\u00e9rique. Crit\u00e8re rempli de fa\u00e7on appropri\u00e9e pour une question conceptuelle.\n\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (1.0) : Tr\u00e8s r\u00e9aliste \u2014 situation fr\u00e9quemment rencontr\u00e9e en gestion d'actifs (gestion active d'un fonds large-cap tent\u00e9e par small caps). Les implications pratiques sont pertinentes.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Aucune utilisation probl\u00e9matique d'absolus, pas de r\u00e9p\u00e9tition de patterns incoh\u00e9rents. Les options sont distinctes conceptuellement. Petite d\u00e9cote pour une diff\u00e9rence l\u00e9g\u00e8re de longueur et pour le fait que B et D pourraient \u00eatre interpr\u00e9t\u00e9es comme presque aussi importantes selon l'angle de lecture \u2014 mais ce n'est pas fatal.\n\n8) Qualit\u00e9 de l'explication (0.9) : L'explication fournie pour la bonne r\u00e9ponse est claire et p\u00e9dagogique (style drift, facteur taille). Les commentaires sur A, B et D sont succincts mais pertinents. Une explication un peu plus d\u00e9velopp\u00e9e sur pourquoi B et D sont secondaires renforcerait l'apprentissage.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : Formulation professionnelle et compr\u00e9hensible. Aucune r\u00e9f\u00e9rence interdite \u00e0 un texte source. Seul point pratique : dans l'exemple fourni originalement, quelques s\u00e9quences d'\u00e9chappement Unicode apparaissaient (ex. \"\\u00e9\"); il conviendrait de s'assurer que le texte final affiche correctement les caract\u00e8res accentu\u00e9s.\n\nConclusion : Question apte \u00e0 l'usage en pr\u00e9paration d'examen r\u00e9glementaire; elle remplit les crit\u00e8res essentiels et poss\u00e8de une bonne valeur p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.94,
+          "_token_usage": {
+            "prompt_tokens": 2384,
+            "completion_tokens": 1950,
+            "total_tokens": 4334
+          }
+        },
+        "timestamp": "2026-01-08T15:55:56.560339"
+      }
+    },
+    {
+      "question_id": "q_0020",
+      "question": "Un client d\u00e9tient 5 % de liquidit\u00e9s dans son portefeuille tandis que l\u2019indice de r\u00e9f\u00e9rence utilis\u00e9 pour l\u2019\u00e9valuer exclut les liquidit\u00e9s. En p\u00e9riode de forte hausse du march\u00e9, quel effet ceci aura-t-il sur l\u2019\u00e9valuation relative du gestionnaire ?",
+      "options": {
+        "A": "La d\u00e9tention de 5 % de liquidit\u00e9s r\u00e9duira la volatilit\u00e9, ce qui peut conduire \u00e0 une notation comportementale plus favorable du gestionnaire.",
+        "B": "L\u2019indice de r\u00e9f\u00e9rence surestimera les rendements relatifs par rapport au portefeuille (le gestionnaire para\u00eetra sous-performer).",
+        "C": "Les liquidit\u00e9s feront baisser le rendement en march\u00e9 haussier, cependant l\u2019\u00e9valuation sur la performance nette apr\u00e8s frais peut masquer en partie l\u2019\u00e9cart.",
+        "D": "L\u2019absence de liquidit\u00e9s dans l\u2019indice rel\u00e8ve le rendement de r\u00e9f\u00e9rence, toutefois l\u2019\u00e9valuation par alpha ajust\u00e9 au risque att\u00e9nuera l\u2019\u00e9cart apparent."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Traitement des liquidit\u00e9s dans les indices de r\u00e9f\u00e9rence et impact sur l\u2019\u00e9valuation de la performance",
+      "difficulty_notes": "Exige la compr\u00e9hension de l\u2019effet asym\u00e9trique des liquidit\u00e9s selon la direction du march\u00e9; facile de se tromper en inversant l\u2019effet pour march\u00e9s baissiers/haussiers.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la r\u00e9duction du risque (volatilit\u00e9) avec une am\u00e9lioration automatique de l'\u00e9valuation de performance."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Suppose que l\u2019ajustement au risque corrigera enti\u00e8rement le biais de rendement induit par l\u2019exclusion des liquidit\u00e9s."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Suppose \u00e0 tort qu\u2019un traitement net des frais r\u00e9duira l\u2019impact du cash drag sur la comparaison avec l\u2019indice."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:45:33.077801",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Quand l\u2019indice de r\u00e9f\u00e9rence exclut les liquidit\u00e9s, un portefeuille qui garde 5 % en liquidit\u00e9s subira un \u00ab cash drag \u00bb : ces liquidit\u00e9s, \u00e0 rendement g\u00e9n\u00e9ralement faible, ne participent pas \u00e0 la hausse du march\u00e9, ce qui r\u00e9duit le rendement du portefeuille par rapport \u00e0 l\u2019indice en p\u00e9riode haussi\u00e8re. Cela illustre le concept test\u00e9 \u2014 le traitement des liquidit\u00e9s dans les indices peut faire para\u00eetre un gestionnaire en sous-performance m\u00eame si la gestion respecte une allocation en cash.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.217422",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement du contenu (1.0) : La question porte directement sur un concept fondamental de mesure de performance (le \"cash drag\" quand un indice exclut les liquidit\u00e9s). Ceci est pleinement pertinent pour un examen de finance r\u00e9glementaire et emploie une terminologie professionnelle appropri\u00e9e.\n\n2) Calibration de la difficult\u00e9 (0.8) : La question demande une compr\u00e9hension conceptuelle et l'application d'un principe (comment les liquidit\u00e9s affectent la mesure relative). C'est d'un niveau adapt\u00e9 pour un examen professionnel. Elle est plut\u00f4t directe (raisonnement en une \u00e9tape) mais reste adapt\u00e9e au temps imparti (~60\u201390 s).\n\n3) Comp\u00e9tences cognitives (0.8) : La question teste l'application/raisonnement (identifier l'effet relatif d'une position en cash par rapport \u00e0 un indice qui l'exclut). Elle n\u00e9cessite un raisonnement raisonnable et ne se contente pas d'un mot-cl\u00e9 unique.\n\n4) Qualit\u00e9 des distracteurs (0.85) : Les distracteurs sont globalement plausibles et repr\u00e9sentatifs d'erreurs courantes (p. ex. confondre volatilit\u00e9 et rendement, introduire le r\u00f4le des frais ou des ajustements du risque). Ils ne sont pas manifestement absurdes. Quelques formulations pourraient \u00eatre clarifi\u00e9es (voir suggestions) pour \u00e9viter des interpr\u00e9tations multiples.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (0.9) : Les donn\u00e9es n\u00e9cessaires (5 % liquidit\u00e9s, indice excluant cash) sont fournies ; aucun calcul complexe n'est requis. Il n'y a pas d'ambigu\u00eft\u00e9 d'unit\u00e9s. Le seul point mineur : l'absence d'indication sur l'horizon (intrajournalier, annuel) n'affecte pas le concept test\u00e9 ici.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario r\u00e9aliste et professionnel \u2014 gestionnaire d\u00e9tenant du cash face \u00e0 un indice sans cash est une situation fr\u00e9quente en pratique.\n\n7) D\u00e9tection d'anti-mod\u00e8les (0.8) : Les options sont d'une longueur comparable et n'utilisent pas d'absolus probl\u00e9matiques. Deux distracteurs (C et D) envisagent des facteurs att\u00e9nuants (frais, alpha ajust\u00e9 au risque) qui se recoupent conceptuellement mais ne constituent pas un anti-mod\u00e8le majeur. La formulation de A est un peu vague (\"notation comportementale\").\n\n8) Qualit\u00e9 de l'explication (0.9) : L'explication fournie identifie correctement le m\u00e9canisme (cash drag) et explique pourquoi B est correcte. Elle pourrait \u00eatre enrichie en expliquant bri\u00e8vement pourquoi les autres options sont incorrectes ou incompl\u00e8tes pour renforcer l'apprentissage.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.9) : La question et les options sont compr\u00e9hensibles et en bon fran\u00e7ais. Quelques formulations m\u00e9riteraient un l\u00e9ger nettoyage stylistique (voir suggestions). Aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel \u00bb n'appara\u00eet.\n\nConclusion : La question est solide et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle met en jeu un concept important (traitement des liquidit\u00e9s dans la mesure de performance) et les distracteurs sont cr\u00e9dibles. L'explication est correcte mais pourrait \u00eatre l\u00e9g\u00e8rement \u00e9toff\u00e9e pour usage p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.8833333333,
+          "_token_usage": {
+            "prompt_tokens": 2264,
+            "completion_tokens": 2320,
+            "total_tokens": 4584
+          }
+        },
+        "timestamp": "2026-01-08T15:56:29.109265"
+      }
+    },
+    {
+      "question_id": "q_0021",
+      "question": "Une firme d\u2019indices propose un sous\u2011indice tr\u00e8s restreint correspondant pr\u00e9cis\u00e9ment au style d\u2019un gestionnaire. Quel compromis principal r\u00e9sulte de l\u2019utilisation d\u2019un tel sous\u2011indice pour comparer la performance ?",
+      "options": {
+        "A": "Meilleure ad\u00e9quation au style mais accro\u00eet la sensibilit\u00e9 aux erreurs de s\u00e9lection et aux variations ponctuelles, ce qui peut biaiser les classements \u00e0 court terme.",
+        "B": "Meilleure correspondance de style mais \u00e9chantillon r\u00e9duit; la comparaison devient plus repr\u00e9sentative du style mais moins fiable statistiquement.",
+        "C": "Sous\u2011indice plus proche du style augmente l'exposition syst\u00e9matique et la corr\u00e9lation de l'indice avec le march\u00e9, rendant les \u00e9carts de performance moins informatifs.",
+        "D": "Restreindre l'indice r\u00e9duit le bruit de l'univers et, en concentrant les titres, diminue suppos\u00e9ment la variance, donnant une comparaison statistiquement plus stable."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Trade\u2011off entre repr\u00e9sentativit\u00e9 du style et fiabilit\u00e9 statistique des indices universels / sous\u2011indices",
+      "difficulty_notes": "N\u00e9cessite d\u2019\u00e9valuer un compromis conceptuel (exactitude vs puissance statistique) plut\u00f4t qu\u2019un simple fait; certains candidats confondent meilleure ad\u00e9quation avec meilleure fiabilit\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Semble logique\u00a0: restreindre l'univers r\u00e9duit le bruit idiosyncratique, d'o\u00f9 l'id\u00e9e (erron\u00e9e ici) que la variance diminue."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Plausible car on pourrait confondre repr\u00e9sentativit\u00e9 de style et accroissement de l'exposition aux facteurs de march\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Attire un candidat\u00a0: les petits \u00e9chantillons amplifient les erreurs ponctuelles, mais l'option omet l'impact statistique global d\u00e9crit dans la bonne r\u00e9ponse."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:45:33.077801",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Un sous\u2011indice tr\u00e8s restreint correspond mieux au style du gestionnaire mais contient peu de titres, ce qui r\u00e9duit la puissance statistique et rend les mesures de performance (\u00e9carts de rendement) moins fiables. C'est le compromis classique entre repr\u00e9sentativit\u00e9 du style (biais r\u00e9duit) et fiabilit\u00e9 statistique (incertitude/variance d'estimation accrue). Pourquoi D est incorrecte: R\u00e9duire l'univers diminue parfois le \u00abbruit\u00bb th\u00e9matique mais une plus petite taille augmente l'incertitude et ne garantit pas une baisse de la variance. Pourquoi C est incorrecte: Un sous\u2011indice cibl\u00e9 augmente souvent le risque idiosyncratique et peut r\u00e9duire, non accro\u00eetre, la corr\u00e9lation avec le march\u00e9 global. Pourquoi A est incorrecte: La sensibilit\u00e9 aux erreurs de s\u00e9lection existe, mais l'\u00e9nonc\u00e9 met l'accent sur des biais \u00e0 court terme plut\u00f4t que sur le compromis essentiel repr\u00e9sentativit\u00e9 vs fiabilit\u00e9 statistique.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.217422",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e, en fran\u00e7ais correct, et teste un compromis central et pertinent en mati\u00e8re de construction de benchmarks (repr\u00e9sentativit\u00e9 du style vs puissance statistique). Elle est appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne et l'explication fournie est claire et p\u00e9dagogique.\n\nCommentaires d\u00e9taill\u00e9s par crit\u00e8re :\n- Alignement au contenu (0.95) : La question utilise la terminologie pertinente (sous\u2011indice, style, repr\u00e9sentativit\u00e9, fiabilit\u00e9 statistique) et rel\u00e8ve directement d'un th\u00e8me attendu dans le programme (\u00e9valuation relative de la performance et choix de benchmark). Aucun \u00e9l\u00e9ment hors sujet d\u00e9tect\u00e9.\n- Calibration de la difficult\u00e9 (0.90) : Exige du candidat une compr\u00e9hension conceptuelle et un raisonnement (compromis entre correspondance de style et puissance statistique). Niveau appropri\u00e9 pour une question \u00e0 choix multiple (\u224860\u201390 s).\n- Ciblage des comp\u00e9tences cognitives (0.90) : Teste l'analyse et l'\u00e9valuation conceptuelle plut\u00f4t que la simple m\u00e9morisation; la formulation n\u00e9cessite d'\u00e9liminer des distracteurs plausibles.\n- Qualit\u00e9 des distracteurs (0.82) : Les distracteurs sont majoritairement plausibles et refl\u00e8tent des erreurs courantes. Toutefois A et B se recouvrent partiellement (tous deux \u00e9voquent meilleure ad\u00e9quation de style), ce qui r\u00e9duit l\u00e9g\u00e8rement la force discriminante. C et D sont cr\u00e9dibles mais D est plus facilement r\u00e9futable pour un candidat averti.\n- Pr\u00e9cision num\u00e9rique / computationnelle (1.00) : La question n'implique pas de calcul chiffr\u00e9; il n'y a donc pas de probl\u00e8me d'informations num\u00e9riques manquantes ou d'hypoth\u00e8ses cach\u00e9es.\n- R\u00e9alisme du sc\u00e9nario (1.00) : Sc\u00e9nario professionnel et r\u00e9aliste (firme d'indices, sous\u2011indice restreint, gestionnaire). Convient tr\u00e8s bien au contexte d'examen r\u00e9glementaire.\n- D\u00e9tection des anti\u2011mod\u00e8les (0.90) : Pas d'usage probl\u00e9matique de termes absolus. Les options sont de longueur et style similaires; l'unique faiblesse est le chevauchement conceptuel A vs B, mais ce n'est pas fatal.\n- Qualit\u00e9 de l'explication (0.90) : L'explication fournie identifie correctement le compromis (repr\u00e9sentativit\u00e9 vs puissance statistique) et explique pourquoi les autres options sont incorrectes. Pour \u00eatre parfaite, elle pourrait expliciter davantage le concept de puissance statistique/erreur d'\u00e9chantillonnage et la relation entre taille d'\u00e9chantillon et variance d'estimation.\n- Clart\u00e9 et lisibilit\u00e9 (0.95) : Formulation professionnelle et claire. Pas de r\u00e9f\u00e9rences interdites au \u00abtexte\u00bb ou \u00abmat\u00e9riel\u00bb. La question est ais\u00e9ment compr\u00e9hensible.\n\nConclusion : La question peut \u00eatre approuv\u00e9e telle quelle pour un examen. Elle est pertinente, claire et p\u00e9dagogique. Les am\u00e9liorations possibles visent \u00e0 affiner les distracteurs pour renforcer la discrimination et \u00e9viter le chevauchement conceptuel entre r\u00e9ponses.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.82,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2311,
+            "completion_tokens": 1932,
+            "total_tokens": 4243
+          }
+        },
+        "timestamp": "2026-01-08T15:56:26.674143"
+      }
+    },
+    {
+      "question_id": "q_0022",
+      "question": "Un gestionnaire de caisses de retraite compare la performance de plusieurs gestionnaires \u00e0 l'aide d'un indice universel. Quel est le principal inconv\u00e9nient de s'appuyer uniquement sur cet indice pour \u00e9valuer la performance nette des gestionnaires ?",
+      "options": {
+        "A": "S'appuyer sur un indice ajust\u00e9 selon l'allocation d'actifs du r\u00e9gime; cet ajustement restitue la politique d'investissement et neutralise les diff\u00e9rences de style entre gestionnaires.",
+        "B": "Juguler la comparaison sur la base du tracking error vis-\u00e0-vis de l'indice; un faible tracking error est pr\u00e9sent\u00e9 comme indicateur d'efficience et de faibles co\u00fbts, neutralisant le besoin d'ajustement des frais.",
+        "C": "Mesurer la performance par rendements de l'indice ajust\u00e9s pour le risque; l'ajustement volatilit\u00e9 est souvent pr\u00e9sent\u00e9 comme substitut \u00e0 l'ajustement des frais et des biais m\u00e9thodologiques.",
+        "D": "Les indices universels ne d\u00e9duisent pas les frais de gestion et sont affect\u00e9s par un biais de survie et des m\u00e9thodologies h\u00e9t\u00e9rog\u00e8nes, ce qui rend les comparaisons de performance nette peu fiables."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Limitations des indices universels comme r\u00e9f\u00e9rence (frais non d\u00e9duits, biais de survie, diff\u00e9rences m\u00e9thodologiques)",
+      "difficulty_notes": "N\u00e9cessite de synth\u00e9tiser plusieurs limites (frais, survie, m\u00e9thodologie) plut\u00f4t que de choisir une seule caract\u00e9ristique; pi\u00e8ge fr\u00e9quent : confondre indices bruts et indices ajust\u00e9s.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut penser qu'en corrigeant l'allocation et le style on neutralise les diff\u00e9rences, donc l'indice ajust\u00e9 suffit pour comparer la performance nette."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La confusion entre performances ajust\u00e9es pour le risque et performances nettes (apr\u00e8s frais/biais) rend cette option plausible pour un candidat focalis\u00e9 sur m\u00e9triques risk\u2011adjust\u00e9es."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "On sait que le tracking error est un vrai indicateur de proximit\u00e9 avec l'indice, donc un candidat peut l'interpr\u00e9ter \u00e0 tort comme proxy des co\u00fbts et de la performance nette."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:47:41.624861",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Un indice universel affiche la performance brute sans d\u00e9duire les frais de gestion et il peut sur\u00e9valuer les rendements en raison du biais de survie et de m\u00e9thodologies h\u00e9t\u00e9rog\u00e8nes entre fournisseurs, ce qui rend les comparaisons de performance nette peu fiables. Par cons\u00e9quent, s'appuyer uniquement sur cet indice masque l'impact des frais et des diff\u00e9rences de construction d'indice, emp\u00eachant une \u00e9valuation nette et \u00e9quitable des gestionnaires.\nPourquoi A est incorrecte: L'ajustement selon l'allocation d'actifs peut am\u00e9liorer la pertinence de la r\u00e9f\u00e9rence, mais n'\u00e9limine pas les frais non d\u00e9duits ni les biais m\u00e9thodologiques.\nPourquoi C est incorrecte: L'ajustement pour le risque traite la volatilit\u00e9 mais ne compense pas les frais de gestion ni le biais de survie des indices.\nPourquoi B est incorrecte: Un faible tracking error montre une proximit\u00e9 avec l'indice mais n'informe pas sur l'impact des co\u00fbts ou des biais m\u00e9thodologiques sur la performance nette.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.218423",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur un concept pertinent pour l'\u00e9valuation de la performance des gestionnaires de r\u00e9gimes de retraite (risques li\u00e9s aux indices universels, frais non d\u00e9duits, biais de survie). Elle est formul\u00e9e en fran\u00e7ais correct et l'explication fournie pour la bonne r\u00e9ponse est p\u00e9dagogique et compl\u00e8te. D\u00e9tail par crit\u00e8re :\n\n- Alignement contenu (0.9) : Le sujet est directement pertinent pour la gestion de caisses de retraite et emploie la terminologie attendue (indice universel, tracking error, biais de survie). Tr\u00e8s bon alignement avec le programme typique sur l'\u00e9valuation des performances de gestionnaires.\n\n- Calibration difficult\u00e9 (0.8) : Niveau adapt\u00e9 \u00e0 un examen professionnel. La question exige une compr\u00e9hension conceptuelle et un jugement professionnel mais n'implique pas plusieurs \u00e9tapes de calcul. Elle est appropri\u00e9e pour une dur\u00e9e de r\u00e9ponse de 60\u201390 secondes.\n\n- Comp\u00e9tences cognitives (0.85) : Teste l'analyse/\u00e9valuation (identifier le principal inconv\u00e9nient d'une m\u00e9thodologie). N\u00e9cessite de comparer concepts et d'exclure des distracteurs plausibles plut\u00f4t que de rep\u00e9rer un mot-cl\u00e9.\n\n- Qualit\u00e9 des distracteurs (0.9) : A, B et C sont des distracteurs plausibles bas\u00e9s sur des erreurs courantes ou des confusions conceptuelles. Ils sont factuellement sens\u00e9s dans d'autres contextes, bien formul\u00e9s et comparables en longueur et en complexit\u00e9.\n\n- Pr\u00e9cision num\u00e9rique (1.0) : Question conceptuelle ne n\u00e9cessitant pas de donn\u00e9es num\u00e9riques \u2014 attribution pleine pour la cat\u00e9gorie (aucune donn\u00e9e manquante ou ambigu\u00eft\u00e9 computationnelle).\n\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario professionnel et r\u00e9aliste (gestionnaires de caisses de retraite compar\u00e9s \u00e0 l'aide d'un indice universel). Informations fournies et contraintes sont plausibles.\n\n- D\u00e9tection anti-mod\u00e8les (0.9) : Aucune utilisation probl\u00e9matique de termes absolus, pas de r\u00e9p\u00e9tition suspecte de patterns. La bonne r\u00e9ponse (D) est l\u00e9g\u00e8rement plus longue mais justifi\u00e9e par son contenu; l'impact est faible.\n\n- Qualit\u00e9 de l'explication (1.0) : L'explication donn\u00e9e pour D est claire, compl\u00e8te et p\u00e9dagogique, et les raisons pour lesquelles A, B et C sont incorrectes sont bri\u00e8vement \u00e9nonc\u00e9es.\n\n- Clart\u00e9 (0.9) : Formulation lisible et professionnelle. Quelques formulations (notamment A) pourraient pr\u00eater \u00e0 ambigu\u00eft\u00e9 quant \u00e0 savoir si elles d\u00e9crivent un avantage ou un inconv\u00e9nient \u2014 mais globalement la question est claire.\n\nConclusion : La question satisfait les crit\u00e8res d'acceptation (scores critiques > 0.7, anti-pattern et clart\u00e9 > 0.6, score global > 0.75). Elle est approuv\u00e9e pour usage en pr\u00e9paration d'examen de finance r\u00e9glementaire canadienne.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2397,
+            "completion_tokens": 2148,
+            "total_tokens": 4545
+          }
+        },
+        "timestamp": "2026-01-08T15:56:29.084012"
+      }
+    },
+    {
+      "question_id": "q_0023",
+      "question": "Un portefeuille a g\u00e9n\u00e9r\u00e9 12 % de rendement moyen sur une p\u00e9riode donn\u00e9e, son b\u00eata est de 0,8, le rendement moyen du march\u00e9 est 9 % et le rendement moyen sans risque est 2 %. Quelle est l'alpha de Jensen du gestionnaire ?",
+      "options": {
+        "A": "Alpha de Jensen = 4,4 %.",
+        "B": "Alpha = 10% \u2212 7,2% = 2,8%",
+        "C": "Alpha de Jensen = 4,8 %",
+        "D": "Alpha de Jensen = 6,4 %"
+      },
+      "correct_answer": "A",
+      "concept_tested": "Calcul et interpr\u00e9tation de l'alpha de Jensen",
+      "difficulty_notes": "Exige l'application correcte de la formule et la distinction entre rendement total, rendement sans risque et prime de march\u00e9; erreurs courantes : inversion des termes ou omission du rendement sans risque.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "R\u00e9sulte d'un calcul appliquant Rp \u2212 \u03b2\u00d7Rm (on ne tient pas compte de Rf dans l'ajustement)"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique \u03b2 au rendement march\u00e9 (\u03b2\u00d7Rm) puis soustrait s\u00e9par\u00e9ment Rf au lieu d'utiliser \u03b2\u00d7(Rm\u2212Rf)"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion entre formules : calcule Rp \u2212 \u03b2\u00d7(Rm\u2212Rf) sans retrancher d'abord Rf, donnant un alpha surestim\u00e9"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:47:41.624861",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. L'alpha de Jensen se calcule par alpha = Rp \u2212 [Rf + \u03b2*(Rm \u2212 Rf)] = 12% \u2212 [2% + 0,8*(9% \u2212 2%)] = 12% \u2212 7,6% = 4,4%. Pourquoi C est incorrecte: 4,8% refl\u00e8te une erreur de calcul du rendement attendu (mauvais produit ou arrondi). Pourquoi B est incorrecte: elle utilise 10% comme rendement du portefeuille au lieu de 12%, d'o\u00f9 un alpha sous-estim\u00e9. Pourquoi D est incorrecte: 6,4% correspond \u00e0 12% \u2212 5,6% (on a soustrait seulement \u03b2*(Rm \u2212 Rf)), ce qui omet d'ajouter le taux sans risque dans le rendement attendu.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.218423",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 et justification\nLa question \u00e9value correctement le calcul de l'alpha de Jensen (Jensen's alpha) en demandant l'application de la formule alpha = Rp \u2212 [Rf + \u03b2*(Rm \u2212 Rf)]. Les donn\u00e9es num\u00e9riques n\u00e9cessaires (Rp = 12 %, \u03b2 = 0,8, Rm = 9 %, Rf = 2 %) sont fournies et clairement exprim\u00e9es en pourcentages. Le calcul donn\u00e9 dans l'explication est correct : rendement attendu = 2 % + 0,8*(9 % \u2212 2 %) = 7,6 % ; alpha = 12 % \u2212 7,6 % = 4,4 %. \nPoints forts\n- Alignement p\u00e9dagogique : la terminologie (alpha de Jensen, b\u00eata, rendement du march\u00e9, taux sans risque) est appropri\u00e9e et conforme au contenu attendu pour un examen de finance.\n- Niveau d'effort cognitif : n\u00e9cessite une application directe d'une formule, donc adapt\u00e9 pour un QCM d'examen (\u2248 60\u201390 s).\n- Distracteurs : bien construits et p\u00e9dagogiques \u2014 chaque distracteur refl\u00e8te une erreur plausible (mauvais Rp, erreur de produit/arrondi, omission du taux sans risque). Ils sont de longueur comparable et plausibles.\n- Pr\u00e9cision num\u00e9rique : aucun \u00e9l\u00e9ment manquant, pas d'ambigu\u00eft\u00e9 d'unit\u00e9s ni d'arrondi probl\u00e9matique.\n- Explication : la bonne r\u00e9ponse est expliqu\u00e9e clairement et les distracteurs incorrects sont bri\u00e8vement justifi\u00e9s, ce qui aide l'apprentissage.\nAspects mineurs \u00e0 surveiller\n- Difficile de rendre la question plus complexe sans alourdir l'\u00e9nonc\u00e9 ; elle est cependant parfaitement adapt\u00e9e comme question de calcul cibl\u00e9.\n- L'option B dans l'\u00e9nonc\u00e9 original contient la formule sous forme \u00ab 10% \u2212 7,2% = 2,8% \u00bb \u2014 c'est un distracteur valable, mais le \u00ab 10 % \u00bb n'est pas motiv\u00e9 dans l'\u00e9nonc\u00e9 et correspond \u00e0 l'erreur typique d'utiliser 10 % comme rendement du portefeuille au lieu de 12 %.\nConclusion\nLa question satisfait aux crit\u00e8res de qualit\u00e9 pour un examen de finance r\u00e9glementaire. Elle est approuvable telle quelle, \u00e9ventuellement avec de l\u00e9g\u00e8res am\u00e9liorations de pr\u00e9sentation (voir suggestions).",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 1.0,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.98,
+          "_token_usage": {
+            "prompt_tokens": 2151,
+            "completion_tokens": 1685,
+            "total_tokens": 3836
+          }
+        },
+        "timestamp": "2026-01-08T15:56:27.285848"
+      }
+    },
+    {
+      "question_id": "q_0025",
+      "question": "Trois fonds actions sont \u00e9valu\u00e9s sur cinq ans. Fonds A : rendement moyen 9,2 %, b\u00eata 1,10. Fonds B : rendement moyen 8,0 %, b\u00eata 0,80. Fonds C : rendement moyen 10,5 %, b\u00eata 1,80. Le taux sans risque moyen est 1,5 %. Quel fonds pr\u00e9sente le plus haut ratio de Treynor ?",
+      "options": {
+        "A": "Fonds A \u2014 Rendement brut 9,2% utilis\u00e9 au lieu de (R\u2212Rf)",
+        "B": "Fonds B \u2014 Ratio de Treynor \u2248 (8,0%\u22121,5%)/0,80 = 8,13%",
+        "C": "Fonds B \u2014 (8,0%\u22121,5%)/1,00 en supposant \u03b2 du march\u00e9=1",
+        "D": "Fonds C \u2014 Calcul bas\u00e9 sur l'\u00e9cart-type (Sharpe) plut\u00f4t que \u03b2"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Calcul et interpr\u00e9tation du ratio de Treynor (rendement exc\u00e9dentaire par unit\u00e9 de risque syst\u00e9matique)",
+      "difficulty_notes": "N\u00e9cessite calcul num\u00e9rique et compr\u00e9hension que le meilleur r\u00e9sultat n'est pas forc\u00e9ment le rendement absolu le plus \u00e9lev\u00e9 mais le rendement par unit\u00e9 de b\u00eata.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond Treynor et Sharpe en utilisant l'\u00e9cart\u2011type; plausible pour qui pense \u00e0 la performance ajust\u00e9e au risque total."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Suppose \u00e0 tort que le rendement brut suffit pour comparer fonds, omettant la soustraction du taux sans risque."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique la simplification \u03b2=1 du march\u00e9 au fonds; tentant comme raccourci mais ignore le \u03b2 sp\u00e9cifique du fonds."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:50:21.668016",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Le ratio de Treynor = (R\u2212Rf)/\u03b2; en calculant: Fonds B = (8,0%\u22121,5%)/0,80 = 8,13%, Fonds A = (9,2%\u22121,5%)/1,10 = 7,00%, Fonds C = (10,5%\u22121,5%)/1,80 = 5,00%, donc le Fonds B (Option B) a le plus haut Treynor. Le Treynor compare le rendement exc\u00e9dentaire par unit\u00e9 de risque syst\u00e9matique (\u03b2), d'o\u00f9 la conclusion claire. \nPourquoi D est incorrecte: elle confond Treynor et Sharpe en citant l'\u00e9cart\u2011type (Sharpe) plut\u00f4t que \u03b2. \nPourquoi A est incorrecte: elle utilise le rendement brut de Fonds A sans soustraire le taux sans risque. \nPourquoi C est incorrecte: elle remplace \u00e0 tort \u03b2 par 1,00 (\u03b2 du march\u00e9) au lieu d'utiliser la \u03b2 r\u00e9elle de 0,80 pour Fonds B.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.219422",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral\nLa question teste correctement la formule et l'application du ratio de Treynor et est adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire. Les donn\u00e9es num\u00e9riques sont compl\u00e8tes et coh\u00e9rentes, le calcul attendu est simple mais demande plusieurs \u00e9tapes (soustraction du taux sans risque puis division par \u03b2), et l'explication fournie est claire et p\u00e9dagogique. Il n'y a aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel source \u00bb. Les formulations sont en bon fran\u00e7ais.\nD\u00e9tails par crit\u00e8re\n1) Alignement au contenu (1.0) : La question porte directement sur le ratio de Treynor, une notion pertinente et standard en gestion de portefeuilles. La terminologie est correcte et il n'y a pas de hors\u2011sujet.\n2) Calibration de la difficult\u00e9 (0.9) : La question exige un calcul et une comparaison entre trois r\u00e9sultats \u2014 niveau appropri\u00e9 pour 60\u201390 s. Elle est un peu m\u00e9canique mais n\u00e9cessite tout de m\u00eame l'application correcte de la formule; note l\u00e9g\u00e8rement r\u00e9duite car l'exercice reste relativement simple.\n3) Ciblage des comp\u00e9tences cognitives (1.0) : Teste l'application et l'analyse num\u00e9rique; oblige \u00e0 calculer trois ratios et \u00e0 les comparer \u2014 comp\u00e9tences cognitives pertinentes.\n4) Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont bien construits et bas\u00e9s sur erreurs courantes (oublier Rf, confondre \u03b2 et \u00e9cart\u2011type, remplacer \u03b2 par 1). Ils sont plausibles et p\u00e9dagogiques. Petite r\u00e9serve : deux options (B et C) portent la m\u00eame d\u00e9signation \u00ab Fonds B \u00bb, ce qui est inhabituel et peut semer une l\u00e9g\u00e8re confusion.\n5) Pr\u00e9cision num\u00e9rique (1.0) : Tous les chiffres n\u00e9cessaires sont fournis, les calculs et arrondis dans l'explication sont corrects, et les unit\u00e9s (%) sont claires. Pas d'hypoth\u00e8se cach\u00e9e majeure.\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario conceptuel r\u00e9aliste et professionnel; mention d'une moyenne sur cinq ans est acceptable ici.\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.9) : Pas de mots absolus ni d'options identiques formul\u00e9es diff\u00e9remment. L'unique anti\u2011mod\u00e8le mineur est la duplication du libell\u00e9 \u00ab Fonds B \u00bb pour deux options, ce qui pourrait \u00eatre per\u00e7u comme un pattern inattendu.\n8) Qualit\u00e9 de l'explication (1.0) : L'explication donne la formule, calcule chaque ratio et justifie pourquoi les distracteurs sont erron\u00e9s \u2014 p\u00e9dagogique et compl\u00e8te.\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : Question et options sont compr\u00e9hensibles et en bon fran\u00e7ais. Petites am\u00e9liorations possibles sur la pr\u00e9sentation (\u00e9viter des cha\u00eenes d'\u00e9chappement Unicode dans l'\u00e9nonc\u00e9 fourni au format brut), et \u00e9viter la duplication d'\u00e9tiquette entre options.\nConclusion\nLa question est solide, p\u00e9dagogique et appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne. Elle peut \u00eatre approuv\u00e9e telle quelle avec quelques petites recommandations d'am\u00e9lioration (voir dessous).",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 1.0,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.96,
+          "_token_usage": {
+            "prompt_tokens": 2328,
+            "completion_tokens": 2653,
+            "total_tokens": 4981
+          }
+        },
+        "timestamp": "2026-01-08T15:57:14.274404"
+      }
+    },
+    {
+      "question_id": "q_0026",
+      "question": "Dans quel cas les classements selon le ratio de Sharpe et le ratio de Treynor seront-ils identiques pour plusieurs portefeuilles ?",
+      "options": {
+        "A": "Lorsque tous les portefeuilles ont la m\u00eame volatilit\u00e9 totale (\u03c3), on pourrait attendre que les classements Sharpe et Treynor correspondent.",
+        "B": "Lorsque les portefeuilles pr\u00e9sentent le m\u00eame b\u00eata, les classements selon Sharpe et Treynor tendent \u00e0 \u00eatre semblables malgr\u00e9 des diff\u00e9rences de volatilit\u00e9 sp\u00e9cifique.",
+        "C": "Lorsque les portefeuilles sont pleinement diversifi\u00e9s de sorte que le risque total (\u03c3) est essentiellement \u00e9gal au risque syst\u00e9matique (\u03b2).",
+        "D": "Si tous les portefeuilles utilisent le m\u00eame taux sans risque pour le calcul des exc\u00e8s de rendement, les classements Sharpe et Treynor pourraient appara\u00eetre identiques."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Relation entre Sharpe et Treynor et r\u00f4le de la diversification (risque total vs risque syst\u00e9matique)",
+      "difficulty_notes": "Exige de relier la notion de diversification au fait que le risque non syst\u00e9matique devient n\u00e9gligeable, nuance souvent mal comprise.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat peut conclure que partager le m\u00eame b\u00eata \u00e9galise le risque syst\u00e9matique et donc rapproche les deux ratios, en sous-estimant l'impact de la volatilit\u00e9 idiosyncratique sur le Sharpe."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "L'id\u00e9e que le m\u00eame taux sans risque harmonise les num\u00e9rateurs peut sembler raisonnable, mais elle n\u00e9glige que les d\u00e9nominateurs (\u03c3 vs \u03b2) restent diff\u00e9rents et affectent le classement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut appliquer partiellement le raisonnement que \u03c3 identique \u00e9galise l'exposition au risque, sans tenir compte que Treynor d\u00e9pend du b\u00eata plut\u00f4t que de la volatilit\u00e9 totale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:50:21.668016",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Lorsque les portefeuilles sont pleinement diversifi\u00e9s, le risque sp\u00e9cifique est n\u00e9gligeable et le risque total \u03c3 co\u00efncide essentiellement avec le risque syst\u00e9matique mesur\u00e9 par \u03b2. Le ratio de Sharpe divise l'exc\u00e8s de rendement par \u03c3 et le ratio de Treynor le divise par \u03b2, donc si \u03c3 \u2248 \u03b2 pour tous les portefeuilles les deux ratios deviennent proportionnels et donnent le m\u00eame classement. C'est pr\u00e9cis\u00e9ment le lien entre diversification et l'\u00e9quivalence des mesures de performance bas\u00e9es sur le risque total ou le risque syst\u00e9matique.\n\nPourquoi B est incorrecte: Avoir le m\u00eame \u03b2 n'emp\u00eache pas des diff\u00e9rences de volatilit\u00e9 sp\u00e9cifique qui modifient le d\u00e9nominateur du Sharpe et peuvent changer le classement. \nPourquoi D est incorrecte: Utiliser le m\u00eame taux sans risque affecte tous les num\u00e9rateurs de fa\u00e7on identique mais n'aligne pas les d\u00e9nominateurs (\u03c3 vs \u03b2), donc les classements peuvent rester diff\u00e9rents. \nPourquoi A est incorrecte: Avoir la m\u00eame \u03c3 ne garantit pas des \u03b2 \u00e9gaux, et Treynor classe selon \u03b2, donc l'\u00e9galit\u00e9 de \u03c3 n'implique pas des classements identiques.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.220423",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e, pertinente pour un examen de finance (rapports de performance : Sharpe vs Treynor), r\u00e9dig\u00e9e en bon fran\u00e7ais et n\u00e9cessite une compr\u00e9hension conceptuelle \u2014 elle convient \u00e0 un niveau d'examen professionnel.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement du contenu (1.0) : La question utilise la terminologie correcte (\u03c3, \u03b2, ratio de Sharpe, ratio de Treynor) et est directement li\u00e9e aux notions de diversification et de risque syst\u00e9matique/total.\n- Calibration de la difficult\u00e9 (0.9) : Niveau appropri\u00e9 pour un examen professionnel \u2014 exige raisonnement conceptuel mais reste faisable en 60\u201390 s. Tr\u00e8s faible possibilit\u00e9 de r\u00e9solution par mot-cl\u00e9 seulement.\n- Ciblage des comp\u00e9tences cognitives (0.9) : Demande d'analyser la relation entre mesures de risque et d'inf\u00e9rer quand deux ratios donneront le m\u00eame classement \u2014 bonne \u00e9valuation de l'application/raisonnement.\n- Qualit\u00e9 des distracteurs (0.9) : Les trois distracteurs sont plausibles et refl\u00e8tent des erreurs communes (confusion entre \u03c3 et \u03b2, influence du taux sans risque). Aucun distracteur n'est manifestement absurde ; longueur et style coh\u00e9rents.\n- Pr\u00e9cision num\u00e9rique/compute (1.0) : Question conceptuelle \u2014 pas de nombres requis ; aucune ambigu\u00eft\u00e9 cach\u00e9e issue de l'absence de donn\u00e9es num\u00e9riques.\n- R\u00e9alisme professionnel (1.0) : Sc\u00e9nario conceptuel r\u00e9aliste et fr\u00e9quemment rencontr\u00e9 en pratique d'\u00e9valuation de performance.\n- D\u00e9tection des anti-mod\u00e8les (1.0) : Pas d'absolutismes impropres, pas de formulations presque identiques entre options, longueur uniforme des options.\n- Qualit\u00e9 de l'explication (1.0) : L'explication fournie justifie correctement pourquoi C est la bonne r\u00e9ponse et donne des raisons concises pour \u00e9carter les autres options. P\u00e9dagogique et claire.\n- Clart\u00e9 et lisibilit\u00e9 (1.0) : Libell\u00e9 clair en fran\u00e7ais ; symboles financiers correctement utilis\u00e9s.\n\nPoints mineurs d'am\u00e9lioration :\n- L'explication dit que \u201c\u03c3 co\u00efncide essentiellement avec \u03b2\u201d. Pour \u00eatre strict, \u03c3 et \u03b2 ne sont pas strictement identiques (diff\u00e9rences d'unit\u00e9s) : il serait pr\u00e9f\u00e9rable de dire que le risque total est essentiellement syst\u00e9matique ou que \u03c3 est proportionnel \u00e0 \u03b2 pour les portefeuilles pleinement diversifi\u00e9s. Ceci n'affecte pas la validit\u00e9 p\u00e9dagogique, mais am\u00e9liore la pr\u00e9cision terminologique.\n- L'option A contient la tournure \u201con pourrait attendre que\u2026\u201d, un peu h\u00e9sitante : la formulation pourrait \u00eatre plus nette pour \u00e9viter toute ambigu\u00eft\u00e9 lors de l'\u00e9valuation des distracteurs.\n\nConclusion : la question est de bonne qualit\u00e9 et peut \u00eatre approuv\u00e9e telle quelle pour un examen, \u00e9ventuellement avec la petite pr\u00e9cision terminologique ci\u2011dessus.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.96,
+          "_token_usage": {
+            "prompt_tokens": 2377,
+            "completion_tokens": 2175,
+            "total_tokens": 4552
+          }
+        },
+        "timestamp": "2026-01-08T15:57:28.491504"
+      }
+    },
+    {
+      "question_id": "q_0027",
+      "question": "Vous devez \u00e9valuer si un gestionnaire actif ajoute de la valeur par rapport \u00e0 un portefeuille passif. Le gestionnaire vous fournit des rendements bruts (avant frais). Quelle d\u00e9marche est n\u00e9cessaire pour une comparaison valable ?",
+      "options": {
+        "A": "Comparer les rendements bruts du gestionnaire au rendement du portefeuille passif en ajustant les \u00e9carts par des mesures de risque (par ex. ratio de Sharpe), sans ajuster les rendements pour les frais.",
+        "B": "Ajuster le benchmark passif en appliquant un taux forfaitaire de frais moyen aux rendements bruts du passif pour comparer aux rendements bruts du gestionnaire, en supposant que ce taux refl\u00e8te les frais r\u00e9els.",
+        "C": "Comparer les rendements nets de frais du gestionnaire au rendement du portefeuille passif brut, puis attribuer toute surperformance \u00e0 l'habilet\u00e9 sans ajuster le benchmark pour la structure de frais du passif.",
+        "D": "Comparer les rendements nets de frais du gestionnaire au rendement du portefeuille passif (ou ajuster le benchmark passif pour tenir compte des frais), en utilisant des mesures ajust\u00e9es du risque."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Impact des frais sur l'\u00e9valuation de la performance et obligation de comparer sur une base homog\u00e8ne (nets vs bruts)",
+      "difficulty_notes": "Complexit\u00e9 li\u00e9e aux diff\u00e9rents modes de facturation (frais sur actif vs frais de performance) qui exigent des ajustements pour assurer une comparabilit\u00e9 juste.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut estimer que l'ajustement du risque suffit pour juger de la valeur ajout\u00e9e, car les ratios comme le Sharpe sont des mesures courantes de performance."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "On peut confondre les bases de comparaison et penser qu'une surperformance nette implique automatiquement une comp\u00e9tence, en n\u00e9gligeant l'harmonisation des bases frais/bruts."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Un candidat peut croire qu'un frais moyen sert de proxy simple pour harmoniser les comparaisons, sans reconna\u00eetre que les frais effectifs et la structure importent."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:50:21.668016",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Il faut comparer les rendements nets de frais du gestionnaire au rendement du portefeuille passif (ou ajuster le benchmark passif pour tenir compte des frais) et utiliser des mesures ajust\u00e9es du risque, parce que les frais r\u00e9duisent directement le rendement r\u00e9alis\u00e9 par l'investisseur et peuvent effacer toute surperformance brute. Comparer des rendements bruts sans tenir compte des frais ou du risque donne une comparaison non homog\u00e8ne et peut conduire \u00e0 une mauvaise attribution d'habilet\u00e9. Pourquoi A est incorrecte: Elle ignore l'impact des frais en comparant des rendements bruts, ce qui peut surestimer la performance du gestionnaire. Pourquoi C est incorrecte: Comparer le rendement net du gestionnaire au passif brut biaise la comparaison et attribue \u00e0 tort l'\u00e9cart \u00e0 l'habilet\u00e9 sans neutraliser les frais du benchmark. Pourquoi B est incorrecte: Appliquer un taux forfaitaire moyen au passif ne garantit pas une base nette pr\u00e9cise puisque les co\u00fbts r\u00e9els et leur incidence varient, la comparaison doit \u00eatre faite sur une base homog\u00e8ne nette de frais.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.221422",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nG\u00e9n\u00e9ral : La question est bien construite et pertinente pour l'\u00e9valuation de la performance active vs passive. Elle cible un concept professionnel important (la n\u00e9cessit\u00e9 de comparer des bases homog\u00e8nes \u2014 nettes de frais \u2014 et d'ajuster le risque) et la bonne r\u00e9ponse (D) est correcte. Le langage est en fran\u00e7ais correct et il n'y a pas de r\u00e9f\u00e9rence inappropri\u00e9e au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel \u00bb. Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes des candidats (ignorer les frais, appliquer un taux forfaitaire, comparer des bases non homog\u00e8nes).\n\nPar crit\u00e8re :\n- Alignement du contenu : La question correspond clairement au th\u00e8me de l'\u00e9valuation de performance et utilise la terminologie ad\u00e9quate (rendements bruts/net, benchmark, mesures ajust\u00e9es du risque).\n- Calibration de la difficult\u00e9 : Niveau adapt\u00e9 \u00e0 un examen r\u00e9glementaire \u2014 exige de comprendre l'importance des frais et du risque mais reste r\u00e9alisable en 60\u201390 s.\n- Comp\u00e9tences cognitives : Demande d'\u00e9valuer et d'appliquer des principes plut\u00f4t que de reconna\u00eetre un mot-cl\u00e9 ; elle exige un raisonnement de type \u00e9limination.\n- Qualit\u00e9 des distracteurs : Les distracteurs sont r\u00e9alistes et bas\u00e9s sur erreurs courantes. Ils ne sont pas absurdes et ont des formulations comparables.\n- Pr\u00e9cision num\u00e9rique : La question est conceptuelle et n'exige pas de nombres ; il n'y a donc pas d'ambigu\u00eft\u00e9 num\u00e9rique cach\u00e9e.\n- R\u00e9alisme : Sc\u00e9nario professionnel et plausible pour la pratique de gestion d'actifs.\n- Anti-mod\u00e8les : Pas de formulation dupliqu\u00e9e ou absolue incorrecte, et les longueurs d'option sont similaires.\n- Explication : L'explication fournie est claire, p\u00e9dagogique et justifie pourquoi D est correcte et pourquoi les autres options sont inappropri\u00e9es.\n- Clart\u00e9 : Formulation claire ; seule la tournure de B pourrait \u00eatre l\u00e9g\u00e8rement affin\u00e9e pour am\u00e9liorer la pr\u00e9cision.\n\nEn somme, la question est appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne et m\u00e9rite d'\u00eatre approuv\u00e9e telle quelle, avec quelques am\u00e9liorations mineures possibles pour renforcer la pr\u00e9cision p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2341,
+            "completion_tokens": 1713,
+            "total_tokens": 4054
+          }
+        },
+        "timestamp": "2026-01-08T15:57:18.602987"
+      }
+    },
+    {
+      "question_id": "q_0028",
+      "question": "Les Miller paient des frais pour une gestion active. Pour d\u00e9terminer si le gestionnaire a r\u00e9ellement ajout\u00e9 de la valeur au portefeuille sur la p\u00e9riode consid\u00e9r\u00e9e, quelle approche est la plus appropri\u00e9e?",
+      "options": {
+        "A": "Comparer le rendement net de frais du gestionnaire \u00e0 celui de l'indice en utilisant l'\u00e9cart annuel net (exc\u00e9dent simple), en privil\u00e9giant l'\u00e9cart absolu plut\u00f4t qu'un ajustement explicite du risque.",
+        "B": "Utiliser le ratio de Sharpe net de frais du portefeuille seul pour juger de la valeur ajout\u00e9e, en se fondant sur la volatilit\u00e9 totale plut\u00f4t que sur l'exposition au march\u00e9.",
+        "C": "Comparer le rendement brut du gestionnaire \u00e0 un indice de r\u00e9f\u00e9rence puis soustraire les frais s\u00e9par\u00e9ment pour \u00e9valuer la valeur ajout\u00e9e du gestionnaire.",
+        "D": "Comparer le rendement net de frais du gestionnaire \u00e0 un indice de r\u00e9f\u00e9rence appropri\u00e9 en utilisant une mesure de rendement ajust\u00e9e du risque (p. ex. alpha de Jensen)."
+      },
+      "correct_answer": "D",
+      "concept_tested": "\u00c9valuation de la performance : utilisation d'une mesure du rendement ajust\u00e9 en fonction du risque et comparaison nette de frais \u00e0 un benchmark appropri\u00e9.",
+      "difficulty_notes": "N\u00e9cessite de distinguer rendement brut vs net et de comprendre pourquoi un simple \u00e9cart de rendement n'est pas suffisant sans ajustement du risque; confusion possible avec Sharpe ou Treynor qui mesurent diff\u00e9remment.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Un candidat peut penser qu'isoler les frais apr\u00e8s coup permet d'\u00e9valuer le co\u00fbt de la gestion tout en gardant un benchmark familier."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le ratio de Sharpe est une mesure connue d'efficacit\u00e9 ajust\u00e9e du risque; on peut confondre une mesure absolue avec une \u00e9valuation relative au benchmark."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut estimer qu'un exc\u00e9dent net annuel suffit pour mesurer la surperformance et consid\u00e9rer l'ajustement pour le risque comme secondaire."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:53:08.878167",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Il faut comparer le rendement net de frais du gestionnaire \u00e0 un indice appropri\u00e9 en utilisant une mesure ajust\u00e9e du risque (p.ex. alpha de Jensen) parce que les frais r\u00e9duisent directement le rendement per\u00e7u par le client et l'alpha isole la contribution du gestionnaire en neutralisant l'exposition au march\u00e9 (beta). Cela r\u00e9pond au concept test\u00e9: \u00e9valuer la performance en tenant compte \u00e0 la fois des frais et du risque pris pour g\u00e9n\u00e9rer la surperformance.\n\nPourquoi C est incorrecte: Soustraire les frais apr\u00e8s avoir compar\u00e9 le rendement brut peut masquer que la surperformance brute r\u00e9sultait d'une prise de risque et ne corrige pas l'exposition au march\u00e9. \nPourquoi B est incorrecte: Le ratio de Sharpe net utilise la volatilit\u00e9 totale et n'attribue pas la surperformance \u00e0 la s\u00e9lection active par rapport au risque syst\u00e9matique. \nPourquoi A est incorrecte: L'\u00e9cart absolu net ignore l'ajustement explicite du risque et peut favoriser des gestionnaires plus volatils plut\u00f4t que plus habiles.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.221422",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e, pertinente pour l'\u00e9valuation de la performance des gestionnaires actifs et conforme aux attentes d'un examen de finance r\u00e9glementaire. Le bon choix (D) est clairement justifi\u00e9 : comparer le rendement net de frais \u00e0 un indice de r\u00e9f\u00e9rence appropri\u00e9 en utilisant une mesure ajust\u00e9e du risque (par ex. alpha de Jensen) isole la contribution de s\u00e9lection du gestionnaire en neutralisant l'exposition march\u00e9 et tient compte de l'effet des frais.\n\nCommentaires par crit\u00e8re :\n- Alignement du contenu (1.0) : La question utilise la terminologie appropri\u00e9e (rendement net de frais, indice de r\u00e9f\u00e9rence, alpha de Jensen) et se situe clairement dans le domaine de l'\u00e9valuation de la performance d'un gestionnaire actif.\n- Calibration de la difficult\u00e9 (0.9) : Niveau appropri\u00e9 pour examen professionnel : n\u00e9cessite compr\u00e9hension conceptuelle et \u00e9limination des distracteurs plausibles. Ce n'est pas un calcul trivial, mais reste accessible en 60\u201390 s.\n- Comp\u00e9tence cognitive (0.9) : Teste l'analyse et l'\u00e9valuation (raisonnement sur ajustement au risque et traitement des frais) plut\u00f4t que la simple m\u00e9morisation.\n- Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont cr\u00e9dibles et repr\u00e9sentent des erreurs conceptuelles courantes (ignorance de l'ajustement au risque, mauvaise s\u00e9quence brut/payant). Aucun distracteur n'est manifestement absurde.\n- Pr\u00e9cision num\u00e9rique (1.0) : Question essentiellement conceptuelle \u2014 aucune donn\u00e9e num\u00e9rique manquante ni hypoth\u00e8se cach\u00e9e; pas d'erreur li\u00e9e aux unit\u00e9s ou arrondis.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario simple mais professionnel (client payant des frais, \u00e9valuation de la valeur ajout\u00e9e d'un gestionnaire) \u2014 r\u00e9aliste et pertinent.\n- D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d'utilisation d'absolus probl\u00e9matiques, formulations distinctes ; la longueur de D est l\u00e9g\u00e8rement sup\u00e9rieure mais justifi\u00e9e par le contenu.\n- Qualit\u00e9 de l'explication (0.9) : L'explication fournie est correcte et p\u00e9dagogique \u2014 elle justifie bien pourquoi D est la meilleure option et donne des raisons concises pour le rejet des autres r\u00e9ponses. Elle pourrait toutefois \u00eatre un peu plus d\u00e9velopp\u00e9e sur les diff\u00e9rences concr\u00e8tes entre mesures (ex. Sharpe vs alpha).\n- Clart\u00e9 (1.0) : Formulation claire en fran\u00e7ais correct; pas de r\u00e9f\u00e9rence interdite \u00e0 un \u00ab texte \u00bb ou \u00ab mat\u00e9riel \u00bb.\n\nConclusion : La question est de haute qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne et peut \u00eatre approuv\u00e9e telle quelle. Elle \u00e9value correctement la compr\u00e9hension de l'impact des frais et de l'ajustement du risque dans l'\u00e9valuation de la performance active.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.95,
+          "_token_usage": {
+            "prompt_tokens": 2378,
+            "completion_tokens": 1752,
+            "total_tokens": 4130
+          }
+        },
+        "timestamp": "2026-01-08T15:57:20.775561"
+      }
+    },
+    {
+      "question_id": "q_0029",
+      "question": "Vous \u00e9valuez le gestionnaire d'un portefeuille qui a connu d'importants apports et retraits pendant l'ann\u00e9e. Quelle m\u00e9thode de mesure du rendement doit-on privil\u00e9gier pour isoler la performance du gestionnaire de l'effet des flux de tr\u00e9sorerie du client?",
+      "options": {
+        "A": "Le rendement pond\u00e9r\u00e9 selon l'argent (money-weighted/IRR).",
+        "B": "Le rendement pond\u00e9r\u00e9 dans le temps (time-weighted return).",
+        "C": "Rendement cumulatif annualis\u00e9 des positions actives du portefeuille.",
+        "D": "La performance brute avant frais et flux de tr\u00e9sorerie."
+      },
+      "correct_answer": "B",
+      "concept_tested": "M\u00e9thodes de mesure du rendement : distinction entre rendement pond\u00e9r\u00e9 dans le temps et rendement pond\u00e9r\u00e9 selon l'argent (money-weighted/IRR).",
+      "difficulty_notes": "Les candidats peuvent confondre avec le rendement money-weighted qui refl\u00e8te l'exp\u00e9rience de l'investisseur; il faut savoir quand chaque m\u00e9thode est appropri\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "L'IRR int\u00e8gre les flux; un candidat peut penser qu'il refl\u00e8te la performance du g\u00e9rant."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "L'alpha annualis\u00e9 des positions actives para\u00eet attribuer la performance au g\u00e9rant, sans tenir compte du calendrier des flux."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Comparer la performance brute semble isoler la gestion avant frais, ce qui peut sembler pertinent face aux apports et retraits."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:53:08.878167",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Le rendement pond\u00e9r\u00e9 dans le temps calcule la performance en divisant la p\u00e9riode en sous-p\u00e9riodes et en composant les rendements p\u00e9riodiques, de fa\u00e7on \u00e0 neutraliser l'effet des apports et retraits; ainsi il refl\u00e8te la performance pure des d\u00e9cisions de gestion. C'est la m\u00e9thode privil\u00e9gi\u00e9e pour \u00e9valuer un gestionnaire lorsque les flux clients sont importants, car elle isole la comp\u00e9tence du gestionnaire du timing et de l'ampleur des flux de tr\u00e9sorerie. Pourquoi A est incorrecte: le rendement pond\u00e9r\u00e9 selon l'argent (IRR) int\u00e8gre les flux et mesure le rendement du point de vue du client, pas la comp\u00e9tence du gestionnaire. Pourquoi C est incorrecte: le rendement cumulatif annualis\u00e9 des positions actives peut ne pas neutraliser les flux et manque de la normalisation temporelle du TWR. Pourquoi D est incorrecte: la performance brute avant frais et flux de tr\u00e9sorerie n'\u00e9limine pas l'impact des apports/retraits et peut fausser l'\u00e9valuation du gestionnaire.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.222422",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur un concept fondamental et fr\u00e9quemment \u00e9valu\u00e9 en finance de portefeuille (neutraliser l'effet des flux de tr\u00e9sorerie pour mesurer la comp\u00e9tence du gestionnaire). La bonne r\u00e9ponse (rendement pond\u00e9r\u00e9 dans le temps) est correcte et l'explication fournie est claire et p\u00e9dagogique. D\u00e9tails par crit\u00e8re :\n\n- Alignement du contenu (1.0) : La question utilise la terminologie appropri\u00e9e (TWR, IRR) et porte sur un th\u00e8me central des mesures de performance. Elle est enti\u00e8rement dans le p\u00e9rim\u00e8tre attendu d'un examen de finance r\u00e9glementaire.\n\n- Calibration de la difficult\u00e9 (0.8) : Niveau adapt\u00e9 \u00e0 un examen professionnel ; il s'agit d'un item conceptuel qui demande plus que du rep\u00e9rage de mot-cl\u00e9 mais reste accessible (temps de r\u00e9ponse r\u00e9aliste ~60 s). Pour augmenter la difficult\u00e9, on pourrait pr\u00e9senter un petit sc\u00e9nario chiffr\u00e9 ou introduire une m\u00e9thode approch\u00e9e (p. ex. Modified Dietz) comme distracteur.\n\n- Comp\u00e9tences cognitives test\u00e9es (0.9) : L'item exige compr\u00e9hension et application conceptuelle (isoler la performance du gestionnaire des flux clients), ce qui rel\u00e8ve d'un niveau d'analyse plut\u00f4t que de simple m\u00e9morisation.\n\n- Qualit\u00e9 des distracteurs (0.75) : Les distracteurs sont globalement pertinents : A (IRR) est une erreur courante plausible; C est vaguement formul\u00e9e mais peut semer le doute; D est moins pr\u00e9cis et pourrait sembler maladroit (la formulation \"avant frais et flux de tr\u00e9sorerie\" est ambigu\u00eb). Quelques distracteurs pourraient \u00eatre am\u00e9lior\u00e9s pour \u00eatre plus r\u00e9alistes et conformes aux erreurs typiques.\n\n- Pr\u00e9cision num\u00e9rique (1.0) : Question conceptuelle \u2014 absence de chiffres n'est pas un probl\u00e8me ici. Il n'y a pas d'ambigu\u00eft\u00e9 computationnelle.\n\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario r\u00e9aliste et professionnel (gestionnaire avec apports/retraits importants).\n\n- D\u00e9tection des anti-mod\u00e8les (0.95) : Pas de mots absolus probl\u00e9matiques, pas de r\u00e9p\u00e9tition de pattern \u00e9vident, longueur des options comparable. L\u00e9g\u00e8re pr\u00e9sence d'anglais entre parenth\u00e8ses mais cela n'entra\u00eene pas d'ambigu\u00eft\u00e9 conceptuelle.\n\n- Qualit\u00e9 de l'explication (1.0) : L'explication explique clairement pourquoi la TWR est la bonne m\u00e9thode et pourquoi l'IRR est incorrecte pour \u00e9valuer la comp\u00e9tence du gestionnaire; elle pr\u00e9cise aussi bri\u00e8vement pourquoi C et D sont inappropri\u00e9s.\n\n- Clart\u00e9 (0.95) : Formulation claire et professionnelle en fran\u00e7ais. Seule remarque mineure : m\u00e9lange occasionnel d'anglais entre parenth\u00e8ses (\"money-weighted/IRR\", \"time-weighted return\") \u2014 non probl\u00e9matique mais on peut franciser pour la coh\u00e9rence.\n\nConclusion : La question peut \u00eatre utilis\u00e9e telle quelle pour la pr\u00e9paration aux examens. Elle respecte les standards requis et l'explication p\u00e9dagogique renforce l'apprentissage.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2228,
+            "completion_tokens": 2396,
+            "total_tokens": 4624
+          }
+        },
+        "timestamp": "2026-01-08T15:57:44.910901"
+      }
+    },
+    {
+      "question_id": "q_0030",
+      "question": "Le portefeuille d'un client vaut 300 000 $ au d\u00e9but de la p\u00e9riode. Les actions repr\u00e9sentent 65 % et rapportent 10 % sur la p\u00e9riode; les obligations repr\u00e9sentent 35 % et rapportent 3 %. Quel est le rendement du portefeuille sur la p\u00e9riode?",
+      "options": {
+        "A": "Rendement \u00e9gal pond\u00e9r\u00e9 = (10% + 3%) / 2 = 6,5 %",
+        "B": "Rendement du portefeuille = 0,65\u00d710 % + 0,35\u00d73 % = 7,55 %. ",
+        "C": "Rendement combin\u00e9 par capitalisation = (1+0,10)(1+0,03)-1 = 13,3 %",
+        "D": "Rendement du portefeuille = 0,65\u00d710 % + 0,35\u00d73 % = 7,4 %"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Calcul du rendement de portefeuille par moyenne pond\u00e9r\u00e9e des rendements des composantes selon leur pond\u00e9ration en valeur marchande.",
+      "difficulty_notes": "Exige de savoir utiliser les pond\u00e9rations en valeur marchande plut\u00f4t que des pond\u00e9rations \u00e9gales; attention aux erreurs d'arrondi et \u00e0 l'application incorrecte des poids.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Moyenne arithm\u00e9tique des rendements sans tenir compte des poids en valeur marchande."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Calcul de moyenne pond\u00e9r\u00e9e correct en m\u00e9thode mais erreur d'arithm\u00e9tique sur la contribution obligataire."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Application de la capitalisation compos\u00e9es entre composantes (concept valide) au lieu d'une moyenne pond\u00e9r\u00e9e par poids."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-08T15:53:08.878167",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Le rendement du portefeuille se calcule par la moyenne pond\u00e9r\u00e9e des rendements des composantes selon leur poids en valeur marchande\u00a0: on multiplie chaque rendement par sa pond\u00e9ration et on additionne. Ici 0,65\u00d710% + 0,35\u00d73% = 6,5% + 1,05% = 7,55%. Pourquoi A est incorrecte: elle utilise une moyenne non pond\u00e9r\u00e9e alors que les pond\u00e9rations sont 65/35, pas \u00e9gales. Pourquoi D est incorrecte: elle donne le m\u00eame mod\u00e8le que A mais commet une erreur de calcul (7,4% est incorrect). Pourquoi C est incorrecte: elle applique une capitalisation s\u00e9quentielle comme si les deux rendements s'appliquaient successivement au m\u00eame montant, ce qui ne d\u00e9crit pas une allocation simultan\u00e9e entre actifs.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-08T15:53:28.222422",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle porte sur le calcul du rendement d'un portefeuille par moyenne pond\u00e9r\u00e9e, utilise une formulation claire en fran\u00e7ais, fournit toutes les donn\u00e9es n\u00e9cessaires et comporte des distracteurs plausibles bas\u00e9s sur des erreurs courantes.\n\nD\u00e9tails par crit\u00e8re :\n- Alignement du contenu (1.0) : La question couvre un concept fondamental (rendement pond\u00e9r\u00e9 d'un portefeuille) pertinent pour le programme; la terminologie est correcte et la langue est bonne.\n- Calibration de la difficult\u00e9 (0.8) : Niveau adapt\u00e9 \u00e0 un QCM d'examen (calcul simple, ~60 secondes). Ce n'est pas une question complexe \u00e0 plusieurs \u00e9tapes, mais elle demande une application correcte du concept et \u00e9vite d'\u00eatre purement triviale.\n- Ciblage des comp\u00e9tences cognitives (0.9) : Teste l'application pratique d'un concept financier (calcul pond\u00e9r\u00e9). Le candidat doit ex\u00e9cuter un calcul et \u00e9liminer des r\u00e9ponses bas\u00e9es sur erreurs typiques \u2014 exige une vraie compr\u00e9hension.\n- Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont plausibles et correspondent \u00e0 erreurs fr\u00e9quentes : moyenne non pond\u00e9r\u00e9e (A), erreur de calcul (D) et application inappropri\u00e9e de la capitalisation s\u00e9quentielle (C). Ils ne sont pas absurdes et sont grammaticalement corrects.\n- Pr\u00e9cision num\u00e9rique (1.0) : Toutes les donn\u00e9es n\u00e9cessaires sont pr\u00e9sentes, pas d'ambigu\u00eft\u00e9 d'unit\u00e9s, et le calcul correct est donn\u00e9 dans l'explication (7,55 %). L'arrondi n'est pas probl\u00e9matique ici.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Le contexte (valeur du portefeuille, pond\u00e9rations, rendements) est r\u00e9aliste et suffisant pour la question.\n- D\u00e9tection des anti-mod\u00e8les (0.8) : L'option D reprend le m\u00eame mod\u00e8le de calcul que B mais affiche un r\u00e9sultat erron\u00e9 \u2014 c'est acceptable car repr\u00e9sente une erreur de calcul plausible, mais deux choix tr\u00e8s similaires peuvent \u00eatre l\u00e9g\u00e8rement probl\u00e9matiques pour la clart\u00e9. Aucune utilisation d'absolus ni pattern \u00e9vident de biais.\n- Qualit\u00e9 de l'explication (1.0) : L'explication fournie est claire, p\u00e9dagogique et indique pourquoi les distracteurs sont incorrects; elle explique bien la m\u00e9thode (moyenne pond\u00e9r\u00e9e).\n- Clart\u00e9 et lisibilit\u00e9 (1.0) : Formulation concise et claire, pas de r\u00e9f\u00e9rences interdites au texte source.\n\nPoints mineurs \u00e0 noter :\n- L'\u00e9nonc\u00e9 mentionne la valeur initiale de 300 000 $ qui n'est pas strictement n\u00e9cessaire pour le calcul (les poids en % suffisent). Ce n'est pas probl\u00e9matique mais la valeur totale pourrait \u00eatre omise pour plus de concision.\n- L'option D reproduit la m\u00eame formule que B mais avec un r\u00e9sultat num\u00e9rique diff\u00e9rent ; cela refl\u00e8te une erreur de calcul plausible mais peut \u00eatre per\u00e7u comme redondant. Cela reste acceptable car p\u00e9dagogique (rep\u00e9rer erreurs de calcul), mais on peut l'am\u00e9liorer (voir suggestions).",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2237,
+            "completion_tokens": 2034,
+            "total_tokens": 4271
+          }
+        },
+        "timestamp": "2026-01-08T15:57:55.690986"
+      }
+    }
+  ],
+  "total": 25,
+  "export_timestamp": "2026-01-08T15:59:14.501902"
+}

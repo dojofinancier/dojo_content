@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un client vous demande d'expliquer la diff\u00e9rence entre les dividendes r\u00e9guliers et les dividendes suppl\u00e9mentaires. Quelle affirmation distingue le mieux ces deux types de dividendes?",
+      "options": {
+        "A": "Les dividendes r\u00e9guliers sont vers\u00e9s de fa\u00e7on r\u00e9currente et pr\u00e9visible, tandis que les dividendes suppl\u00e9mentaires sont vers\u00e9s exceptionnellement lorsque l'entreprise dispose d'un exc\u00e9dent de tr\u00e9sorerie sans occasion d'investissement.",
+        "B": "Les dividendes r\u00e9guliers sont vers\u00e9s en esp\u00e8ces selon un calendrier fixe, tandis que les dividendes suppl\u00e9mentaires sont g\u00e9n\u00e9ralement vers\u00e9s sous forme d'actions gratuites pour pr\u00e9server la liquidit\u00e9 de l'entreprise.",
+        "C": "Les dividendes r\u00e9guliers sont impos\u00e9s comme revenus ordinaires, tandis que les dividendes suppl\u00e9mentaires b\u00e9n\u00e9ficient d'un traitement fiscal avantageux car ils proviennent de gains en capital r\u00e9alis\u00e9s par l'entreprise.",
+        "D": "Les dividendes r\u00e9guliers sont d\u00e9termin\u00e9s par le conseil d'administration \u00e0 chaque trimestre, tandis que les dividendes suppl\u00e9mentaires doivent \u00eatre approuv\u00e9s par vote des actionnaires lors d'une assembl\u00e9e g\u00e9n\u00e9rale extraordinaire."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les dividendes r\u00e9guliers constituent une politique de distribution stable et r\u00e9currente que le conseil d'administration maintient g\u00e9n\u00e9ralement constante, permettant aux investisseurs de pr\u00e9voir leurs flux de revenus. Les dividendes suppl\u00e9mentaires (ou sp\u00e9ciaux) sont vers\u00e9s de mani\u00e8re ponctuelle lorsque l'entreprise g\u00e9n\u00e8re des profits exceptionnels ou dispose d'exc\u00e9dents de tr\u00e9sorerie qu'elle ne peut r\u00e9investir de fa\u00e7on profitable. Cette distinction est fondamentale car elle refl\u00e8te la strat\u00e9gie financi\u00e8re de l'entreprise et influence les attentes des investisseurs.",
+      "concept_tested": "Distinction entre les types de dividendes - politique de dividende",
+      "difficulty_notes": "La distinction est subtile car les deux types peuvent \u00eatre vers\u00e9s en esp\u00e8ces; la diff\u00e9rence r\u00e9side dans la pr\u00e9visibilit\u00e9 et les circonstances du versement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la distinction entre types de dividendes avec le traitement fiscal des dividendes, pensant que les dividendes suppl\u00e9mentaires ont un statut fiscal diff\u00e9rent en raison de leur nature exceptionnelle."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les dividendes suppl\u00e9mentaires avec les dividendes en actions, pensant que la forme de paiement diff\u00e8re plut\u00f4t que la fr\u00e9quence et la pr\u00e9visibilit\u00e9 de la distribution."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que les dividendes suppl\u00e9mentaires n\u00e9cessitent une approbation diff\u00e9rente en raison de leur caract\u00e8re exceptionnel, confondant les processus de gouvernance avec la nature des dividendes."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:42:35.740384",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:42:58.947626",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les raisons suivantes pour lesquelles une entreprise peut \u00e9mettre des actions ordinaires, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Diluer la participation des actionnaires existants pour r\u00e9duire leur contr\u00f4le sur l'entreprise.",
+        "B": "Lever des capitaux propres sans cr\u00e9er d'obligations de remboursement pour l'entreprise.",
+        "C": "Garantir aux actionnaires un dividende fixe et prioritaire sur les b\u00e9n\u00e9fices de l'entreprise.",
+        "D": "Financer des acquisitions en utilisant des actions comme moyen de paiement alternatif."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les actions ordinaires ne garantissent pas de dividende fixe ni de priorit\u00e9 sur les b\u00e9n\u00e9fices, contrairement aux actions privil\u00e9gi\u00e9es. Les dividendes sur actions ordinaires sont discr\u00e9tionnaires et leur versement d\u00e9pend des d\u00e9cisions du conseil d'administration et de la performance de l'entreprise. Les entreprises \u00e9mettent des actions ordinaires pour mobiliser des capitaux sans obligation de remboursement, financer des acquisitions, distribuer des dividendes-actions ou satisfaire aux obligations de conversion d'instruments convertibles.",
+      "concept_tested": "Caract\u00e9ristiques et motifs d'\u00e9mission des actions ordinaires",
+      "difficulty_notes": "Question pi\u00e8ge qui requiert de distinguer les caract\u00e9ristiques des actions ordinaires de celles des actions privil\u00e9gi\u00e9es.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre une cons\u00e9quence possible de l'\u00e9mission d'actions (la dilution) avec un motif l\u00e9gitime. La dilution est un effet secondaire, non un objectif recherch\u00e9 par l'entreprise."
+        },
+        {
+          "error_type": "regle_correcte_mauvais_contexte",
+          "plausibility": "Cette affirmation d\u00e9crit correctement un avantage r\u00e9el de l'\u00e9mission d'actions ordinaires. Le candidat pourrait oublier que la question demande la raison INCORRECTE."
+        },
+        {
+          "error_type": "regle_correcte_mauvais_contexte",
+          "plausibility": "Ceci repr\u00e9sente un motif valide et fr\u00e9quent d'\u00e9mission d'actions ordinaires. Un candidat distrait pourrait s\u00e9lectionner cette option en oubliant que la question cherche la raison incorrecte."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:42:35.660445",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:42:58.948627",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Guy, un ing\u00e9nieur qui d\u00e9tient un portefeuille g\u00e9r\u00e9 ax\u00e9 sur la croissance, souhaite comprendre pourquoi le cours d'une action dans son portefeuille a r\u00e9cemment chut\u00e9. Le conseil d'administration de l'entreprise vient d'annoncer la suspension de son dividende trimestriel. Cette r\u00e9action du march\u00e9 est-elle typique et pourquoi?",
+      "options": {
+        "A": "Oui, cette r\u00e9action est typique car la r\u00e9duction ou l'arr\u00eat du versement de dividendes entra\u00eene g\u00e9n\u00e9ralement une r\u00e9action n\u00e9gative des actionnaires et une baisse du cours de l'action, sauf dans de rares circonstances.",
+        "B": "Oui, mais cette r\u00e9action est temporaire car les march\u00e9s efficients ajustent rapidement les attentes et le cours se stabilise g\u00e9n\u00e9ralement au niveau pr\u00e9c\u00e9dent une fois que les investisseurs comprennent les motifs strat\u00e9giques.",
+        "C": "Non, cette r\u00e9action n'est pas typique car les investisseurs ax\u00e9s sur la croissance privil\u00e9gient l'appr\u00e9ciation du capital plut\u00f4t que les dividendes, et devraient donc accueillir favorablement cette d\u00e9cision de r\u00e9investir.",
+        "D": "Non, cette r\u00e9action n'est pas typique car la suspension d'un dividende lib\u00e8re des liquidit\u00e9s pour la croissance future, ce qui devrait \u00eatre per\u00e7u positivement par le march\u00e9 et entra\u00eener une hausse du cours de l'action."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La suspension ou la r\u00e9duction de dividendes constitue g\u00e9n\u00e9ralement un signal n\u00e9gatif pour le march\u00e9, car les entreprises maintiennent habituellement une politique de dividende stable et croissante. Cette d\u00e9cision sugg\u00e8re des difficult\u00e9s financi\u00e8res ou une performance d\u00e9cevante, ce qui provoque une r\u00e9action n\u00e9gative des actionnaires et une baisse du cours de l'action. M\u00eame pour un portefeuille ax\u00e9 sur la croissance, cette suspension indique des probl\u00e8mes fondamentaux qui affectent la valorisation.",
+      "concept_tested": "Impact de la politique de dividende sur le cours des actions ordinaires",
+      "difficulty_notes": "Le sc\u00e9nario exige d'appliquer la th\u00e9orie de la politique de dividende \u00e0 une situation concr\u00e8te et de comprendre les attentes des investisseurs.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la pr\u00e9f\u00e9rence th\u00e9orique des investisseurs croissance pour le r\u00e9investissement avec la r\u00e9alit\u00e9 que la suspension de dividende signale g\u00e9n\u00e9ralement des difficult\u00e9s financi\u00e8res, ce qui affecte n\u00e9gativement toutes les cat\u00e9gories d'investisseurs."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat applique partiellement la th\u00e9orie selon laquelle r\u00e9investir plut\u00f4t que distribuer peut favoriser la croissance, mais ignore que les march\u00e9s interpr\u00e8tent g\u00e9n\u00e9ralement une suspension comme un signal n\u00e9gatif sur la sant\u00e9 financi\u00e8re de l'entreprise."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique incorrectement la th\u00e9orie des march\u00e9s efficients en supposant un retour automatique au niveau pr\u00e9c\u00e9dent, alors que la suspension de dividende refl\u00e8te souvent une d\u00e9t\u00e9rioration fondamentale justifiant la baisse durable du cours."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:42:39.263743",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:42:58.948627",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Selon la th\u00e9orie de Miller et Modigliani sur la politique de distribution, quelle affirmation est correcte concernant l'impact des dividendes sur la valeur d'une entreprise?",
+      "options": {
+        "A": "La valeur d'une entreprise d\u00e9coule de sa capacit\u00e9 \u00e0 produire des flux de tr\u00e9sorerie, et le choix entre verser des dividendes ou racheter des actions n'influe pas sur cette valeur dans des conditions de march\u00e9 parfaites.",
+        "B": "Les rachats d'actions cr\u00e9ent davantage de valeur que les dividendes car ils r\u00e9duisent le nombre d'actions en circulation, augmentant ainsi m\u00e9caniquement le b\u00e9n\u00e9fice par action et la valeur pour les actionnaires restants.",
+        "C": "Le choix de la politique de distribution affecte directement la valeur de l'entreprise en raison de l'effet de signal envoy\u00e9 au march\u00e9, car les dividendes r\u00e9v\u00e8lent des informations sur la sant\u00e9 financi\u00e8re future.",
+        "D": "La valeur d'une entreprise augmente proportionnellement au montant des dividendes vers\u00e9s, car les investisseurs pr\u00e9f\u00e8rent recevoir des liquidit\u00e9s imm\u00e9diates plut\u00f4t que des gains en capital futurs incertains."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Selon la th\u00e9orie de Miller et Modigliani (proposition de 1961), dans un march\u00e9 parfait sans taxes, co\u00fbts de transaction ou asym\u00e9trie d'information, la valeur d'une entreprise d\u00e9pend uniquement de sa capacit\u00e9 \u00e0 g\u00e9n\u00e9rer des flux de tr\u00e9sorerie futurs gr\u00e2ce \u00e0 ses actifs et investissements. Le mode de distribution de ces flux (dividendes ou rachats d'actions) constitue simplement une d\u00e9cision financi\u00e8re neutre qui ne cr\u00e9e ni ne d\u00e9truit de valeur. Cette neutralit\u00e9 d\u00e9coule du fait que les investisseurs peuvent cr\u00e9er leurs propres dividendes en vendant des actions si n\u00e9cessaire.",
+      "concept_tested": "Th\u00e9orie de Miller et Modigliani sur la politique de distribution et les flux de tr\u00e9sorerie disponibles",
+      "difficulty_notes": "La difficult\u00e9 r\u00e9side dans la compr\u00e9hension de la condition th\u00e9orique des march\u00e9s parfaits et la distinction entre la source de valeur (flux de tr\u00e9sorerie) et la m\u00e9thode de distribution.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la th\u00e9orie de Miller-Modigliani avec la th\u00e9orie de l'oiseau dans la main (bird-in-hand theory) de Gordon et Lintner, qui sugg\u00e8re effectivement une pr\u00e9f\u00e9rence des investisseurs pour les dividendes imm\u00e9diats"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait introduire les imperfections de march\u00e9 (th\u00e9orie du signal) alors que Miller-Modigliani supposent explicitement des march\u00e9s parfaits sans asym\u00e9trie d'information"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait se concentrer sur l'effet m\u00e9canique du BPA sans comprendre que sous des conditions de march\u00e9 parfaites, la valeur totale reste inchang\u00e9e selon Miller-Modigliani"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:42:58.880465",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:42:58.948627",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:42:58.949627"
+}

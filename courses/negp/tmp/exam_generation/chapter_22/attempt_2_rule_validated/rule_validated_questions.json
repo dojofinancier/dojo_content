@@ -1,0 +1,112 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pourquoi les obligations \u00e9mises par des entit\u00e9s autres que le gouvernement du Canada se n\u00e9gocient-elles toujours avec un \u00e9cart de rendement positif par rapport aux \u00e9missions de r\u00e9f\u00e9rence du gouvernement du Canada?",
+      "options": {
+        "A": "Parce que les obligations du gouvernement du Canada b\u00e9n\u00e9ficient d'une notation AAA des agences de cr\u00e9dit, alors que les autres \u00e9metteurs obtiennent des notations inf\u00e9rieures qui n\u00e9cessitent une prime de risque.",
+        "B": "Parce que le gouvernement du Canada peut lever des imp\u00f4ts et imprimer des billets, ses obligations sont r\u00e9put\u00e9es sans risque de cr\u00e9dit, ce qui signifie qu'aucun autre \u00e9metteur ne peut emprunter \u00e0 un taux plus bas.",
+        "C": "Parce que la Banque du Canada agit comme pr\u00eateur en dernier ressort pour le gouvernement f\u00e9d\u00e9ral, garantissant le remboursement de ses obligations en cas de difficult\u00e9 financi\u00e8re temporaire.",
+        "D": "Parce que le gouvernement du Canada \u00e9met des volumes d'obligations plus importants que les autres \u00e9metteurs, cr\u00e9ant une liquidit\u00e9 sup\u00e9rieure sur le march\u00e9 secondaire qui justifie des rendements plus bas."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le gouvernement du Canada poss\u00e8de deux pouvoirs souverains fondamentaux : la capacit\u00e9 de lever des imp\u00f4ts aupr\u00e8s de ses citoyens et le contr\u00f4le sur l'\u00e9mission de monnaie canadienne. Ces pouvoirs \u00e9liminent virtuellement le risque de d\u00e9faut sur ses obligations libell\u00e9es en dollars canadiens, \u00e9tablissant ainsi le taux sans risque de r\u00e9f\u00e9rence. Tout autre \u00e9metteur (soci\u00e9t\u00e9s, municipalit\u00e9s, provinces) pr\u00e9sente un risque de cr\u00e9dit additionnel car il ne dispose pas de ces pouvoirs, ce qui n\u00e9cessite une compensation sous forme d'\u00e9cart de rendement positif.",
+      "concept_tested": "\u00c9cart de rendement et risque de cr\u00e9dit des titres d'emprunt",
+      "difficulty_notes": "La question exige de comprendre le lien entre le pouvoir souverain du gouvernement et l'absence de risque de cr\u00e9dit, concept fondamental mais souvent mal compris.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La liquidit\u00e9 influence effectivement les \u00e9carts de rendement, et les obligations du gouvernement canadien sont tr\u00e8s liquides, ce qui peut amener \u00e0 confondre liquidit\u00e9 et absence de risque de cr\u00e9dit comme facteur principal."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Les notations de cr\u00e9dit sont effectivement li\u00e9es aux \u00e9carts de rendement, mais cette r\u00e9ponse inverse la causalit\u00e9 : c'est le statut souverain unique du gouvernement qui justifie sa notation, pas l'inverse."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "La Banque du Canada joue un r\u00f4le dans le syst\u00e8me financier et peut acheter des obligations gouvernementales, ce qui pourrait \u00eatre confondu avec une garantie de remboursement, alors que le concept cl\u00e9 est le pouvoir souverain intrins\u00e8que."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:47:55.539797",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:55.586957",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un gestionnaire de portefeuille souhaite r\u00e9duire la volatilit\u00e9 de son portefeuille de titres d'emprunt tout en maintenant une exposition au march\u00e9 obligataire canadien. Quelle strat\u00e9gie serait la plus appropri\u00e9e pour atteindre cet objectif selon les principes de gestion des titres d'emprunt?",
+      "options": {
+        "A": "Une strat\u00e9gie passive comme l'indexation ou l'\u00e9chelonnement, qui vise \u00e0 reproduire un indice de r\u00e9f\u00e9rence ou \u00e0 r\u00e9partir les \u00e9ch\u00e9ances de fa\u00e7on r\u00e9guli\u00e8re, permettant ainsi de r\u00e9duire la volatilit\u00e9 par rapport \u00e0 une gestion active.",
+        "B": "Une strat\u00e9gie active de rotation sectorielle concentr\u00e9e sur les obligations corporatives de qualit\u00e9 sup\u00e9rieure, permettant de capturer les \u00e9carts de rendement tout en maintenant un profil de risque contr\u00f4l\u00e9 par une s\u00e9lection rigoureuse des \u00e9metteurs.",
+        "C": "Une strat\u00e9gie d'anticipation des taux d'int\u00e9r\u00eat combin\u00e9e \u00e0 des ajustements tactiques de la duration du portefeuille, exploitant les pr\u00e9visions macro\u00e9conomiques pour positionner le portefeuille avant les mouvements de taux anticip\u00e9s.",
+        "D": "Une strat\u00e9gie de s\u00e9lection de titres individuels bas\u00e9e sur l'analyse fondamentale approfondie des \u00e9metteurs, permettant d'identifier les obligations sous-\u00e9valu\u00e9es et de g\u00e9n\u00e9rer de l'alpha tout en diversifiant le portefeuille."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les strat\u00e9gies passives comme l'indexation et l'\u00e9chelonnement visent \u00e0 r\u00e9pliquer un indice de r\u00e9f\u00e9rence ou \u00e0 r\u00e9partir uniform\u00e9ment les \u00e9ch\u00e9ances, ce qui r\u00e9duit la volatilit\u00e9 associ\u00e9e aux d\u00e9cisions de gestion active. Ces approches \u00e9liminent le risque de mauvaises d\u00e9cisions tactiques et offrent une exposition stable et pr\u00e9visible au march\u00e9 obligataire canadien. Les strat\u00e9gies actives (rotation sectorielle, anticipation de taux, s\u00e9lection de titres) augmentent g\u00e9n\u00e9ralement la volatilit\u00e9 en introduisant des paris directionnels et des risques de mauvaise ex\u00e9cution.",
+      "concept_tested": "Distinction entre strat\u00e9gies actives et passives de gestion des titres d'emprunt",
+      "difficulty_notes": "Le candidat doit distinguer les caract\u00e9ristiques des strat\u00e9gies passives (indexation, \u00e9chelonnement) des strat\u00e9gies actives et comprendre leur impact sur la volatilit\u00e9 du portefeuille.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire qu'une gestion active ciblant des titres de qualit\u00e9 r\u00e9duit automatiquement la volatilit\u00e9, confondant qualit\u00e9 de cr\u00e9dit et volatilit\u00e9 du portefeuille global."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que pr\u00e9voir correctement les taux r\u00e9duit la volatilit\u00e9, sans r\u00e9aliser que cette approche active augmente en r\u00e9alit\u00e9 le risque de volatilit\u00e9 en cas d'erreur de pr\u00e9vision."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que la diversification par s\u00e9lection de titres r\u00e9duit la volatilit\u00e9, n\u00e9gligeant que cette approche active introduit des risques de gestion et d'erreur de s\u00e9lection."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:47:55.161073",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:55.586957",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 2,
+  "timestamp": "2026-01-09T12:47:55.586957"
+}

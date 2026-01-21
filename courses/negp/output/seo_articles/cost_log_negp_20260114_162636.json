@@ -1,0 +1,2423 @@
+{
+  "tokens": {
+    "gpt5_nano_input": 0,
+    "gpt5_nano_output": 0,
+    "gpt5_mini_input": 658026,
+    "gpt5_mini_output": 344158,
+    "embedding": 1562,
+    "total": 1003746
+  },
+  "costs": {
+    "gpt5_nano_input": 0.0,
+    "gpt5_nano_output": 0.0,
+    "gpt5_nano_total": 0.0,
+    "gpt5_mini_input": 0.1645065,
+    "gpt5_mini_output": 0.688316,
+    "gpt5_mini_total": 0.8528225,
+    "embedding": 3.124e-05,
+    "total": 0.85285374
+  },
+  "api_calls": [
+    {
+      "timestamp": "2026-01-14T19:58:08.449207",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 18,
+      "output_tokens": 0,
+      "total_tokens": 18,
+      "context": {
+        "article_index": 1,
+        "keyword": "Frais d'homologation et stratégies de réduction",
+        "course": "negp",
+        "module": 15
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:59:16.011719",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 2713,
+      "output_tokens": 4076,
+      "total_tokens": 6789,
+      "context": {
+        "article_index": 1,
+        "keyword": "Frais d'homologation et stratégies de réduction",
+        "course": "negp",
+        "module": 15,
+        "title": "Comprendre Frais d'homologation et stratégies de réduction : Guide Complet pour Investisseurs",
+        "context_words": 968
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:59:18.001433",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 23,
+      "output_tokens": 0,
+      "total_tokens": 23,
+      "context": {
+        "article_index": 2,
+        "keyword": "Directives anticipées en matière de soins de santé (testament biologique)",
+        "course": "negp",
+        "module": 15
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:00:33.487947",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10855,
+      "output_tokens": 4440,
+      "total_tokens": 15295,
+      "context": {
+        "article_index": 2,
+        "keyword": "Directives anticipées en matière de soins de santé (testament biologique)",
+        "course": "negp",
+        "module": 15,
+        "title": "Comprendre Directives anticipées en matière de soins de santé (testament biologique) : Guide Complet pour Investisseurs",
+        "context_words": 6504
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:00:35.425824",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 16,
+      "output_tokens": 0,
+      "total_tokens": 16,
+      "context": {
+        "article_index": 3,
+        "keyword": "Procurations perpétuelles et mandats de protection",
+        "course": "negp",
+        "module": 15
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:01:40.030560",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 5202,
+      "output_tokens": 4498,
+      "total_tokens": 9700,
+      "context": {
+        "article_index": 3,
+        "keyword": "Procurations perpétuelles et mandats de protection",
+        "course": "negp",
+        "module": 15,
+        "title": "Comprendre Procurations perpétuelles et mandats de protection : Guide Complet pour Investisseurs",
+        "context_words": 2760
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:01:41.820102",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 12,
+      "output_tokens": 0,
+      "total_tokens": 12,
+      "context": {
+        "article_index": 4,
+        "keyword": "Gel successoral (estate freeze)",
+        "course": "negp",
+        "module": 16
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:02:37.503356",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11197,
+      "output_tokens": 3915,
+      "total_tokens": 15112,
+      "context": {
+        "article_index": 4,
+        "keyword": "Gel successoral (estate freeze)",
+        "course": "negp",
+        "module": 16,
+        "title": "Comprendre Gel successoral (estate freeze) : Guide Complet pour Investisseurs",
+        "context_words": 6763
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:02:39.361185",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 8,
+      "output_tokens": 0,
+      "total_tokens": 8,
+      "context": {
+        "article_index": 5,
+        "keyword": "Gel successoral",
+        "course": "negp",
+        "module": 16
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:03:33.828500",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 2548,
+      "output_tokens": 3640,
+      "total_tokens": 6188,
+      "context": {
+        "article_index": 5,
+        "keyword": "Gel successoral",
+        "course": "negp",
+        "module": 16,
+        "title": "Comprendre Gel successoral : Guide Complet pour Investisseurs",
+        "context_words": 955
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:03:35.788659",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 18,
+      "output_tokens": 0,
+      "total_tokens": 18,
+      "context": {
+        "article_index": 6,
+        "keyword": "Fiducie admissible pour personne handicapée (FAPH)",
+        "course": "negp",
+        "module": 16
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:05:20.648684",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 7214,
+      "output_tokens": 5247,
+      "total_tokens": 12461,
+      "context": {
+        "article_index": 6,
+        "keyword": "Fiducie admissible pour personne handicapée (FAPH)",
+        "course": "negp",
+        "module": 16,
+        "title": "Comprendre Fiducie admissible pour personne handicapée (FAPH) : Guide Complet pour Investisseurs",
+        "context_words": 3793
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:05:22.364853",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 22,
+      "output_tokens": 0,
+      "total_tokens": 22,
+      "context": {
+        "article_index": 7,
+        "keyword": "Règle des 21 ans (disposition réputée des fiducies)",
+        "course": "negp",
+        "module": 16
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:06:20.649135",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11664,
+      "output_tokens": 3832,
+      "total_tokens": 15496,
+      "context": {
+        "article_index": 7,
+        "keyword": "Règle des 21 ans (disposition réputée des fiducies)",
+        "course": "negp",
+        "module": 16,
+        "title": "Comprendre Règle des 21 ans (disposition réputée des fiducies) : Guide Complet pour Investisseurs",
+        "context_words": 6634
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:06:22.379667",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 23,
+      "output_tokens": 0,
+      "total_tokens": 23,
+      "context": {
+        "article_index": 8,
+        "keyword": "Techniques post-mortem (pipeline, majoration du PBR, report de perte)",
+        "course": "negp",
+        "module": 16
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:07:25.527064",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 8364,
+      "output_tokens": 3952,
+      "total_tokens": 12316,
+      "context": {
+        "article_index": 8,
+        "keyword": "Techniques post-mortem (pipeline, majoration du PBR, report de perte)",
+        "course": "negp",
+        "module": 16,
+        "title": "Comprendre Techniques post-mortem (pipeline, majoration du PBR, report de perte) : Guide Complet pour Investisseurs",
+        "context_words": 4849
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:07:27.544708",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 23,
+      "output_tokens": 0,
+      "total_tokens": 23,
+      "context": {
+        "article_index": 9,
+        "keyword": "Engagement actionnarial, propositions d'actionnaires et vote par procuration (ESG)",
+        "course": "negp",
+        "module": 17
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:08:45.062240",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 8276,
+      "output_tokens": 5129,
+      "total_tokens": 13405,
+      "context": {
+        "article_index": 9,
+        "keyword": "Engagement actionnarial, propositions d'actionnaires et vote par procuration (ESG)",
+        "course": "negp",
+        "module": 17,
+        "title": "Comprendre Engagement actionnarial, propositions d'actionnaires et vote par procuration (ESG) : Guide Complet pour Investisseurs",
+        "context_words": 4625
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:08:46.881908",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 21,
+      "output_tokens": 0,
+      "total_tokens": 21,
+      "context": {
+        "article_index": 10,
+        "keyword": "FNB à bêta intelligent (smart beta) et facteurs boursiers",
+        "course": "negp",
+        "module": 17
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:09:51.422599",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 7165,
+      "output_tokens": 3831,
+      "total_tokens": 10996,
+      "context": {
+        "article_index": 10,
+        "keyword": "FNB à bêta intelligent (smart beta) et facteurs boursiers",
+        "course": "negp",
+        "module": 17,
+        "title": "Comprendre FNB à bêta intelligent (smart beta) et facteurs boursiers : Guide Complet pour Investisseurs",
+        "context_words": 3925
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:09:53.178728",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 23,
+      "output_tokens": 0,
+      "total_tokens": 23,
+      "context": {
+        "article_index": 11,
+        "keyword": "Robots-conseillers (robo-advisors) et modèles d'affaires",
+        "course": "negp",
+        "module": 17
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:10:58.526945",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 8263,
+      "output_tokens": 4582,
+      "total_tokens": 12845,
+      "context": {
+        "article_index": 11,
+        "keyword": "Robots-conseillers (robo-advisors) et modèles d'affaires",
+        "course": "negp",
+        "module": 17,
+        "title": "Comprendre Robots-conseillers (robo-advisors) et modèles d'affaires : Guide Complet pour Investisseurs",
+        "context_words": 4672
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:11:00.353886",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 21,
+      "output_tokens": 0,
+      "total_tokens": 21,
+      "context": {
+        "article_index": 12,
+        "keyword": "Intelligence artificielle et mégadonnées en gestion d'actifs",
+        "course": "negp",
+        "module": 17
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:11:49.728266",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 8335,
+      "output_tokens": 3458,
+      "total_tokens": 11793,
+      "context": {
+        "article_index": 12,
+        "keyword": "Intelligence artificielle et mégadonnées en gestion d'actifs",
+        "course": "negp",
+        "module": 17,
+        "title": "Comprendre Intelligence artificielle et mégadonnées en gestion d'actifs : Guide Complet pour Investisseurs",
+        "context_words": 4733
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:11:52.887251",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 11,
+      "output_tokens": 0,
+      "total_tokens": 11,
+      "context": {
+        "article_index": 13,
+        "keyword": "FNB à bêta intelligent",
+        "course": "negp",
+        "module": 17
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:12:56.393083",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 8508,
+      "output_tokens": 3912,
+      "total_tokens": 12420,
+      "context": {
+        "article_index": 13,
+        "keyword": "FNB à bêta intelligent",
+        "course": "negp",
+        "module": 17,
+        "title": "Comprendre FNB à bêta intelligent : Guide Complet pour Investisseurs",
+        "context_words": 4848
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:12:58.203011",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 21,
+      "output_tokens": 0,
+      "total_tokens": 21,
+      "context": {
+        "article_index": 14,
+        "keyword": "Modèle d’évaluation des actifs financiers (MEDAF / CAPM)",
+        "course": "negp",
+        "module": 18
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:13:54.182030",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 4274,
+      "output_tokens": 4262,
+      "total_tokens": 8536,
+      "context": {
+        "article_index": 14,
+        "keyword": "Modèle d’évaluation des actifs financiers (MEDAF / CAPM)",
+        "course": "negp",
+        "module": 18,
+        "title": "Comprendre Modèle d’évaluation des actifs financiers (MEDAF / CAPM) : Guide Complet pour Investisseurs",
+        "context_words": 1998
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:13:55.968684",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 13,
+      "output_tokens": 0,
+      "total_tokens": 13,
+      "context": {
+        "article_index": 15,
+        "keyword": "Placement international et gestion du risque de change",
+        "course": "negp",
+        "module": 18
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:15:23.225584",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 5111,
+      "output_tokens": 4633,
+      "total_tokens": 9744,
+      "context": {
+        "article_index": 15,
+        "keyword": "Placement international et gestion du risque de change",
+        "course": "negp",
+        "module": 18,
+        "title": "Comprendre Placement international et gestion du risque de change : Guide Complet pour Investisseurs",
+        "context_words": 2579
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:15:25.149819",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 20,
+      "output_tokens": 0,
+      "total_tokens": 20,
+      "context": {
+        "article_index": 16,
+        "keyword": "Placement international : risques (devise, souverain, comptable)",
+        "course": "negp",
+        "module": 18
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:16:37.211326",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 4081,
+      "output_tokens": 4876,
+      "total_tokens": 8957,
+      "context": {
+        "article_index": 16,
+        "keyword": "Placement international : risques (devise, souverain, comptable)",
+        "course": "negp",
+        "module": 18,
+        "title": "Comprendre Placement international : risques (devise, souverain, comptable) : Guide Complet pour Investisseurs",
+        "context_words": 1853
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:16:39.449780",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 18,
+      "output_tokens": 0,
+      "total_tokens": 18,
+      "context": {
+        "article_index": 17,
+        "keyword": "Répartition stratégique des actifs et rééquilibrage",
+        "course": "negp",
+        "module": 18
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:17:38.931964",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 2751,
+      "output_tokens": 3978,
+      "total_tokens": 6729,
+      "context": {
+        "article_index": 17,
+        "keyword": "Répartition stratégique des actifs et rééquilibrage",
+        "course": "negp",
+        "module": 18,
+        "title": "Comprendre Répartition stratégique des actifs et rééquilibrage : Guide Complet pour Investisseurs",
+        "context_words": 1004
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:17:40.752121",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 13,
+      "output_tokens": 0,
+      "total_tokens": 13,
+      "context": {
+        "article_index": 18,
+        "keyword": "Gestion active vs passive et coûts",
+        "course": "negp",
+        "module": 18
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:18:45.676709",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 3775,
+      "output_tokens": 4103,
+      "total_tokens": 7878,
+      "context": {
+        "article_index": 18,
+        "keyword": "Gestion active vs passive et coûts",
+        "course": "negp",
+        "module": 18,
+        "title": "Comprendre Gestion active vs passive et coûts : Guide Complet pour Investisseurs",
+        "context_words": 1822
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:18:47.517016",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 15,
+      "output_tokens": 0,
+      "total_tokens": 15,
+      "context": {
+        "article_index": 19,
+        "keyword": "Répartition stratégique des actifs (RSA)",
+        "course": "negp",
+        "module": 19
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:19:52.115624",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10731,
+      "output_tokens": 4186,
+      "total_tokens": 14917,
+      "context": {
+        "article_index": 19,
+        "keyword": "Répartition stratégique des actifs (RSA)",
+        "course": "negp",
+        "module": 19,
+        "title": "Comprendre Répartition stratégique des actifs (RSA) : Guide Complet pour Investisseurs",
+        "context_words": 6413
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:19:53.978071",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 17,
+      "output_tokens": 0,
+      "total_tokens": 17,
+      "context": {
+        "article_index": 20,
+        "keyword": "Optimisation moyenne‑variance et limites pratiques",
+        "course": "negp",
+        "module": 19
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:20:58.631802",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 9496,
+      "output_tokens": 4051,
+      "total_tokens": 13547,
+      "context": {
+        "article_index": 20,
+        "keyword": "Optimisation moyenne‑variance et limites pratiques",
+        "course": "negp",
+        "module": 19,
+        "title": "Comprendre Optimisation moyenne‑variance et limites pratiques : Guide Complet pour Investisseurs",
+        "context_words": 5438
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:21:00.343055",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 15,
+      "output_tokens": 0,
+      "total_tokens": 15,
+      "context": {
+        "article_index": 21,
+        "keyword": "Répartition tactique des actifs (RTA)",
+        "course": "negp",
+        "module": 19
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:22:31.615536",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10882,
+      "output_tokens": 5395,
+      "total_tokens": 16277,
+      "context": {
+        "article_index": 21,
+        "keyword": "Répartition tactique des actifs (RTA)",
+        "course": "negp",
+        "module": 19,
+        "title": "Comprendre Répartition tactique des actifs (RTA) : Guide Complet pour Investisseurs",
+        "context_words": 6524
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:22:33.387023",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 24,
+      "output_tokens": 0,
+      "total_tokens": 24,
+      "context": {
+        "article_index": 22,
+        "keyword": "Optimisation moyenne‑variance (MVO) et attentes par rapport aux marchés",
+        "course": "negp",
+        "module": 19
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:23:51.066463",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 3806,
+      "output_tokens": 5130,
+      "total_tokens": 8936,
+      "context": {
+        "article_index": 22,
+        "keyword": "Optimisation moyenne‑variance (MVO) et attentes par rapport aux marchés",
+        "course": "negp",
+        "module": 19,
+        "title": "Comprendre Optimisation moyenne‑variance (MVO) et attentes par rapport aux marchés : Guide Complet pour Investisseurs",
+        "context_words": 1761
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:23:52.952330",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 11,
+      "output_tokens": 0,
+      "total_tokens": 11,
+      "context": {
+        "article_index": 23,
+        "keyword": "Obligation fiduciaire",
+        "course": "negp",
+        "module": 2
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:25:13.473326",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 5322,
+      "output_tokens": 4408,
+      "total_tokens": 9730,
+      "context": {
+        "article_index": 23,
+        "keyword": "Obligation fiduciaire",
+        "course": "negp",
+        "module": 2,
+        "title": "Comprendre Obligation fiduciaire : Guide Complet pour Investisseurs",
+        "context_words": 2758
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:25:15.639724",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 17,
+      "output_tokens": 0,
+      "total_tokens": 17,
+      "context": {
+        "article_index": 24,
+        "keyword": "Conflits d'intérêts et produits propriétaires",
+        "course": "negp",
+        "module": 2
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:26:25.002591",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 5344,
+      "output_tokens": 3244,
+      "total_tokens": 8588,
+      "context": {
+        "article_index": 24,
+        "keyword": "Conflits d'intérêts et produits propriétaires",
+        "course": "negp",
+        "module": 2,
+        "title": "Comprendre Conflits d'intérêts et produits propriétaires : Guide Complet pour Investisseurs",
+        "context_words": 2831
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:26:26.772552",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 18,
+      "output_tokens": 0,
+      "total_tokens": 18,
+      "context": {
+        "article_index": 25,
+        "keyword": "Obligation fiduciaire et présomption de mandat",
+        "course": "negp",
+        "module": 2
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:27:38.962508",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 8080,
+      "output_tokens": 4084,
+      "total_tokens": 12164,
+      "context": {
+        "article_index": 25,
+        "keyword": "Obligation fiduciaire et présomption de mandat",
+        "course": "negp",
+        "module": 2,
+        "title": "Comprendre Obligation fiduciaire et présomption de mandat : Guide Complet pour Investisseurs",
+        "context_words": 4645
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:27:40.822521",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 17,
+      "output_tokens": 0,
+      "total_tokens": 17,
+      "context": {
+        "article_index": 26,
+        "keyword": "Dilemmes éthiques et conformité opérationnelle",
+        "course": "negp",
+        "module": 2
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:29:06.343445",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10794,
+      "output_tokens": 5130,
+      "total_tokens": 15924,
+      "context": {
+        "article_index": 26,
+        "keyword": "Dilemmes éthiques et conformité opérationnelle",
+        "course": "negp",
+        "module": 2,
+        "title": "Comprendre Dilemmes éthiques et conformité opérationnelle : Guide Complet pour Investisseurs",
+        "context_words": 6501
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:29:08.108870",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 23,
+      "output_tokens": 0,
+      "total_tokens": 23,
+      "context": {
+        "article_index": 27,
+        "keyword": "Règle « Bien connaître son client » (KYC) et adéquation",
+        "course": "negp",
+        "module": 2
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:30:01.964031",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10659,
+      "output_tokens": 3474,
+      "total_tokens": 14133,
+      "context": {
+        "article_index": 27,
+        "keyword": "Règle « Bien connaître son client » (KYC) et adéquation",
+        "course": "negp",
+        "module": 2,
+        "title": "Comprendre Règle « Bien connaître son client » (KYC) et adéquation : Guide Complet pour Investisseurs",
+        "context_words": 6487
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:30:04.203429",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 12,
+      "output_tokens": 0,
+      "total_tokens": 12,
+      "context": {
+        "article_index": 28,
+        "keyword": "Rotation sectorielle et cycles économiques",
+        "course": "negp",
+        "module": 20
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:31:19.058290",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 2463,
+      "output_tokens": 4700,
+      "total_tokens": 7163,
+      "context": {
+        "article_index": 28,
+        "keyword": "Rotation sectorielle et cycles économiques",
+        "course": "negp",
+        "module": 20,
+        "title": "Comprendre Rotation sectorielle et cycles économiques : Guide Complet pour Investisseurs",
+        "context_words": 915
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:31:20.733504",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 13,
+      "output_tokens": 0,
+      "total_tokens": 13,
+      "context": {
+        "article_index": 29,
+        "keyword": "Analyse des états financiers et ratios",
+        "course": "negp",
+        "module": 20
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:32:10.604909",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 6564,
+      "output_tokens": 4060,
+      "total_tokens": 10624,
+      "context": {
+        "article_index": 29,
+        "keyword": "Analyse des états financiers et ratios",
+        "course": "negp",
+        "module": 20,
+        "title": "Comprendre Analyse des états financiers et ratios : Guide Complet pour Investisseurs",
+        "context_words": 3590
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:32:12.452743",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 19,
+      "output_tokens": 0,
+      "total_tokens": 19,
+      "context": {
+        "article_index": 30,
+        "keyword": "Utilisation des options pour réduire le risque systématique",
+        "course": "negp",
+        "module": 20
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:33:17.037746",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10752,
+      "output_tokens": 4949,
+      "total_tokens": 15701,
+      "context": {
+        "article_index": 30,
+        "keyword": "Utilisation des options pour réduire le risque systématique",
+        "course": "negp",
+        "module": 20,
+        "title": "Comprendre Utilisation des options pour réduire le risque systématique : Guide Complet pour Investisseurs",
+        "context_words": 6326
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:33:18.727082",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 10,
+      "output_tokens": 0,
+      "total_tokens": 10,
+      "context": {
+        "article_index": 31,
+        "keyword": "Actions privilégiées",
+        "course": "negp",
+        "module": 20
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:34:30.096417",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 2586,
+      "output_tokens": 5382,
+      "total_tokens": 7968,
+      "context": {
+        "article_index": 31,
+        "keyword": "Actions privilégiées",
+        "course": "negp",
+        "module": 20,
+        "title": "Comprendre Actions privilégiées : Guide Complet pour Investisseurs",
+        "context_words": 934
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:34:31.868652",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 20,
+      "output_tokens": 0,
+      "total_tokens": 20,
+      "context": {
+        "article_index": 32,
+        "keyword": "Modèle d'actualisation des flux de trésorerie (DCF)",
+        "course": "negp",
+        "module": 20
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:36:00.412005",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 2542,
+      "output_tokens": 6000,
+      "total_tokens": 8542,
+      "context": {
+        "article_index": 32,
+        "keyword": "Modèle d'actualisation des flux de trésorerie (DCF)",
+        "course": "negp",
+        "module": 20,
+        "title": "Comprendre Modèle d'actualisation des flux de trésorerie (DCF) : Guide Complet pour Investisseurs",
+        "context_words": 905
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:36:02.127801",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 22,
+      "output_tokens": 0,
+      "total_tokens": 22,
+      "context": {
+        "article_index": 33,
+        "keyword": "Négociation, courtage et liquidité des titres d’emprunt",
+        "course": "negp",
+        "module": 21
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:37:27.557903",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10123,
+      "output_tokens": 5736,
+      "total_tokens": 15859,
+      "context": {
+        "article_index": 33,
+        "keyword": "Négociation, courtage et liquidité des titres d’emprunt",
+        "course": "negp",
+        "module": 21,
+        "title": "Comprendre Négociation, courtage et liquidité des titres d’emprunt : Guide Complet pour Investisseurs",
+        "context_words": 5813
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:37:29.202647",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 21,
+      "output_tokens": 0,
+      "total_tokens": 21,
+      "context": {
+        "article_index": 34,
+        "keyword": "Structure du capital, ordre de priorité et taux de recouvrement",
+        "course": "negp",
+        "module": 21
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:38:32.525314",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10555,
+      "output_tokens": 3167,
+      "total_tokens": 13722,
+      "context": {
+        "article_index": 34,
+        "keyword": "Structure du capital, ordre de priorité et taux de recouvrement",
+        "course": "negp",
+        "module": 21,
+        "title": "Comprendre Structure du capital, ordre de priorité et taux de recouvrement : Guide Complet pour Investisseurs",
+        "context_words": 6004
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:38:34.288217",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 22,
+      "output_tokens": 0,
+      "total_tokens": 22,
+      "context": {
+        "article_index": 35,
+        "keyword": "Évaluation du crédit et agences (DBRS, S&P, Moody's)",
+        "course": "negp",
+        "module": 21
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:39:27.704828",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10355,
+      "output_tokens": 3855,
+      "total_tokens": 14210,
+      "context": {
+        "article_index": 35,
+        "keyword": "Évaluation du crédit et agences (DBRS, S&P, Moody's)",
+        "course": "negp",
+        "module": 21,
+        "title": "Comprendre Évaluation du crédit et agences (DBRS, S&P, Moody's) : Guide Complet pour Investisseurs",
+        "context_words": 5881
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:39:29.491116",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 26,
+      "output_tokens": 0,
+      "total_tokens": 26,
+      "context": {
+        "article_index": 36,
+        "keyword": "Titres adossés à des créances hypothécaires (MBS) et obligations structurées",
+        "course": "negp",
+        "module": 21
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:40:37.529537",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10382,
+      "output_tokens": 4730,
+      "total_tokens": 15112,
+      "context": {
+        "article_index": 36,
+        "keyword": "Titres adossés à des créances hypothécaires (MBS) et obligations structurées",
+        "course": "negp",
+        "module": 21,
+        "title": "Comprendre Titres adossés à des créances hypothécaires (MBS) et obligations structurées : Guide Complet pour Investisseurs",
+        "context_words": 5846
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:40:39.319564",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 21,
+      "output_tokens": 0,
+      "total_tokens": 21,
+      "context": {
+        "article_index": 37,
+        "keyword": "Structure par terme des taux d'intérêt (courbe de rendement)",
+        "course": "negp",
+        "module": 21
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:41:48.926867",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10912,
+      "output_tokens": 5077,
+      "total_tokens": 15989,
+      "context": {
+        "article_index": 37,
+        "keyword": "Structure par terme des taux d'intérêt (courbe de rendement)",
+        "course": "negp",
+        "module": 21,
+        "title": "Comprendre Structure par terme des taux d'intérêt (courbe de rendement) : Guide Complet pour Investisseurs",
+        "context_words": 6190
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:41:50.625953",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 20,
+      "output_tokens": 0,
+      "total_tokens": 20,
+      "context": {
+        "article_index": 38,
+        "keyword": "Obligations à option enchâssée et convexité négative",
+        "course": "negp",
+        "module": 22
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:42:53.865440",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11685,
+      "output_tokens": 4459,
+      "total_tokens": 16144,
+      "context": {
+        "article_index": 38,
+        "keyword": "Obligations à option enchâssée et convexité négative",
+        "course": "negp",
+        "module": 22,
+        "title": "Comprendre Obligations à option enchâssée et convexité négative : Guide Complet pour Investisseurs",
+        "context_words": 6579
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:42:55.861888",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 23,
+      "output_tokens": 0,
+      "total_tokens": 23,
+      "context": {
+        "article_index": 39,
+        "keyword": "Stratégies passives : indexation, échantillonnage stratifié et optimisation",
+        "course": "negp",
+        "module": 22
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:43:59.476057",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11308,
+      "output_tokens": 3955,
+      "total_tokens": 15263,
+      "context": {
+        "article_index": 39,
+        "keyword": "Stratégies passives : indexation, échantillonnage stratifié et optimisation",
+        "course": "negp",
+        "module": 22,
+        "title": "Comprendre Stratégies passives : indexation, échantillonnage stratifié et optimisation : Guide Complet pour Investisseurs",
+        "context_words": 6504
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:44:01.169687",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 17,
+      "output_tokens": 0,
+      "total_tokens": 17,
+      "context": {
+        "article_index": 40,
+        "keyword": "Concordance des flux de trésorerie et immunisation",
+        "course": "negp",
+        "module": 22
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:44:52.556246",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 6998,
+      "output_tokens": 4167,
+      "total_tokens": 11165,
+      "context": {
+        "article_index": 40,
+        "keyword": "Concordance des flux de trésorerie et immunisation",
+        "course": "negp",
+        "module": 22,
+        "title": "Comprendre Concordance des flux de trésorerie et immunisation : Guide Complet pour Investisseurs",
+        "context_words": 3706
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:44:54.654085",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 19,
+      "output_tokens": 0,
+      "total_tokens": 19,
+      "context": {
+        "article_index": 41,
+        "keyword": "Écart de rendement (credit spread) et courbe souveraine",
+        "course": "negp",
+        "module": 22
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:45:43.570339",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11714,
+      "output_tokens": 3723,
+      "total_tokens": 15437,
+      "context": {
+        "article_index": 41,
+        "keyword": "Écart de rendement (credit spread) et courbe souveraine",
+        "course": "negp",
+        "module": 22,
+        "title": "Comprendre Écart de rendement (credit spread) et courbe souveraine : Guide Complet pour Investisseurs",
+        "context_words": 6576
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:45:45.373702",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 15,
+      "output_tokens": 0,
+      "total_tokens": 15,
+      "context": {
+        "article_index": 42,
+        "keyword": "Duration modifiée, convexité et duration en dollars",
+        "course": "negp",
+        "module": 22
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:46:44.430469",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 12514,
+      "output_tokens": 3639,
+      "total_tokens": 16153,
+      "context": {
+        "article_index": 42,
+        "keyword": "Duration modifiée, convexité et duration en dollars",
+        "course": "negp",
+        "module": 22,
+        "title": "Comprendre Duration modifiée, convexité et duration en dollars : Guide Complet pour Investisseurs",
+        "context_words": 6964
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:46:46.142972",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 12,
+      "output_tokens": 0,
+      "total_tokens": 12,
+      "context": {
+        "article_index": 43,
+        "keyword": "Placements basés sur un résultat",
+        "course": "negp",
+        "module": 23
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:47:39.998285",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 2542,
+      "output_tokens": 3946,
+      "total_tokens": 6488,
+      "context": {
+        "article_index": 43,
+        "keyword": "Placements basés sur un résultat",
+        "course": "negp",
+        "module": 23,
+        "title": "Comprendre Placements basés sur un résultat : Guide Complet pour Investisseurs",
+        "context_words": 939
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:47:41.965937",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 16,
+      "output_tokens": 0,
+      "total_tokens": 16,
+      "context": {
+        "article_index": 44,
+        "keyword": "Fonds de couverture — diligence, structure et accès",
+        "course": "negp",
+        "module": 23
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:48:42.647978",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10656,
+      "output_tokens": 3906,
+      "total_tokens": 14562,
+      "context": {
+        "article_index": 44,
+        "keyword": "Fonds de couverture — diligence, structure et accès",
+        "course": "negp",
+        "module": 23,
+        "title": "Comprendre Fonds de couverture — diligence, structure et accès : Guide Complet pour Investisseurs",
+        "context_words": 6484
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:48:44.733206",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 22,
+      "output_tokens": 0,
+      "total_tokens": 22,
+      "context": {
+        "article_index": 45,
+        "keyword": "Fonds négociés en bourse (FNB) — structures et risques",
+        "course": "negp",
+        "module": 23
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:49:49.419797",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11419,
+      "output_tokens": 4327,
+      "total_tokens": 15746,
+      "context": {
+        "article_index": 45,
+        "keyword": "Fonds négociés en bourse (FNB) — structures et risques",
+        "course": "negp",
+        "module": 23,
+        "title": "Comprendre Fonds négociés en bourse (FNB) — structures et risques : Guide Complet pour Investisseurs",
+        "context_words": 6646
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:49:51.179092",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 17,
+      "output_tokens": 0,
+      "total_tokens": 17,
+      "context": {
+        "article_index": 46,
+        "keyword": "Gestion transversale / comptes de gestion unifiée",
+        "course": "negp",
+        "module": 23
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:51:05.647916",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 3888,
+      "output_tokens": 3905,
+      "total_tokens": 7793,
+      "context": {
+        "article_index": 46,
+        "keyword": "Gestion transversale / comptes de gestion unifiée",
+        "course": "negp",
+        "module": 23,
+        "title": "Comprendre Gestion transversale / comptes de gestion unifiée : Guide Complet pour Investisseurs",
+        "context_words": 1828
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:51:07.677977",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 16,
+      "output_tokens": 0,
+      "total_tokens": 16,
+      "context": {
+        "article_index": 47,
+        "keyword": "FNB synthétiques et risque de contrepartie",
+        "course": "negp",
+        "module": 23
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:51:58.792601",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11579,
+      "output_tokens": 4079,
+      "total_tokens": 15658,
+      "context": {
+        "article_index": 47,
+        "keyword": "FNB synthétiques et risque de contrepartie",
+        "course": "negp",
+        "module": 23,
+        "title": "Comprendre FNB synthétiques et risque de contrepartie : Guide Complet pour Investisseurs",
+        "context_words": 6771
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:52:00.543064",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 23,
+      "output_tokens": 0,
+      "total_tokens": 23,
+      "context": {
+        "article_index": 48,
+        "keyword": "Rendement brut vs net, structures de frais et impact sur l'évaluation des gestionnaires",
+        "course": "negp",
+        "module": 24
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:52:53.760181",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11774,
+      "output_tokens": 4054,
+      "total_tokens": 15828,
+      "context": {
+        "article_index": 48,
+        "keyword": "Rendement brut vs net, structures de frais et impact sur l'évaluation des gestionnaires",
+        "course": "negp",
+        "module": 24,
+        "title": "Comprendre Rendement brut vs net, structures de frais et impact sur l'évaluation des gestionnaires : Guide Complet pour Investisseurs",
+        "context_words": 6749
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:52:55.541969",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 19,
+      "output_tokens": 0,
+      "total_tokens": 19,
+      "context": {
+        "article_index": 49,
+        "keyword": "Erreur systématique de survie (survivorship bias)",
+        "course": "negp",
+        "module": 24
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:53:48.158397",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 2586,
+      "output_tokens": 3659,
+      "total_tokens": 6245,
+      "context": {
+        "article_index": 49,
+        "keyword": "Erreur systématique de survie (survivorship bias)",
+        "course": "negp",
+        "module": 24,
+        "title": "Comprendre Erreur systématique de survie (survivorship bias) : Guide Complet pour Investisseurs",
+        "context_words": 926
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:53:50.104538",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 24,
+      "output_tokens": 0,
+      "total_tokens": 24,
+      "context": {
+        "article_index": 50,
+        "keyword": "Normes de référence et indices (indices composés, indices de style, indice universel)",
+        "course": "negp",
+        "module": 24
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:54:54.138151",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11219,
+      "output_tokens": 4470,
+      "total_tokens": 15689,
+      "context": {
+        "article_index": 50,
+        "keyword": "Normes de référence et indices (indices composés, indices de style, indice universel)",
+        "course": "negp",
+        "module": 24,
+        "title": "Comprendre Normes de référence et indices (indices composés, indices de style, indice universel) : Guide Complet pour Investisseurs",
+        "context_words": 6679
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:54:56.221878",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 27,
+      "output_tokens": 0,
+      "total_tokens": 27,
+      "context": {
+        "article_index": 51,
+        "keyword": "Rendement pondéré dans le temps vs pondéré en fonction de la valeur (TWR vs MWR)",
+        "course": "negp",
+        "module": 24
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:55:42.715440",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 12431,
+      "output_tokens": 3443,
+      "total_tokens": 15874,
+      "context": {
+        "article_index": 51,
+        "keyword": "Rendement pondéré dans le temps vs pondéré en fonction de la valeur (TWR vs MWR)",
+        "course": "negp",
+        "module": 24,
+        "title": "Comprendre Rendement pondéré dans le temps vs pondéré en fonction de la valeur (TWR vs MWR) : Guide Complet pour Investisseurs",
+        "context_words": 7134
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:55:44.636430",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 26,
+      "output_tokens": 0,
+      "total_tokens": 26,
+      "context": {
+        "article_index": 52,
+        "keyword": "Mesures du rendement ajusté en fonction du risque (Sharpe, Jensen, Treynor)",
+        "course": "negp",
+        "module": 24
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:56:38.861094",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11195,
+      "output_tokens": 3980,
+      "total_tokens": 15175,
+      "context": {
+        "article_index": 52,
+        "keyword": "Mesures du rendement ajusté en fonction du risque (Sharpe, Jensen, Treynor)",
+        "course": "negp",
+        "module": 24,
+        "title": "Comprendre Mesures du rendement ajusté en fonction du risque (Sharpe, Jensen, Treynor) : Guide Complet pour Investisseurs",
+        "context_words": 6670
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:56:40.582746",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 15,
+      "output_tokens": 0,
+      "total_tokens": 15,
+      "context": {
+        "article_index": 53,
+        "keyword": "Exploration des questions d'ordre émotionnel",
+        "course": "negp",
+        "module": 3
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:57:38.444009",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 3898,
+      "output_tokens": 3603,
+      "total_tokens": 7501,
+      "context": {
+        "article_index": 53,
+        "keyword": "Exploration des questions d'ordre émotionnel",
+        "course": "negp",
+        "module": 3,
+        "title": "Comprendre Exploration des questions d'ordre émotionnel : Guide Complet pour Investisseurs",
+        "context_words": 1949
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:57:40.133023",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 15,
+      "output_tokens": 0,
+      "total_tokens": 15,
+      "context": {
+        "article_index": 54,
+        "keyword": "Processus de connaissance approfondie du client",
+        "course": "negp",
+        "module": 3
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:58:45.720981",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10373,
+      "output_tokens": 3873,
+      "total_tokens": 14246,
+      "context": {
+        "article_index": 54,
+        "keyword": "Processus de connaissance approfondie du client",
+        "course": "negp",
+        "module": 3,
+        "title": "Comprendre Processus de connaissance approfondie du client : Guide Complet pour Investisseurs",
+        "context_words": 6626
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:58:47.522774",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 19,
+      "output_tokens": 0,
+      "total_tokens": 19,
+      "context": {
+        "article_index": 55,
+        "keyword": "Règle « Bien connaître son client » et obligations réglementaires",
+        "course": "negp",
+        "module": 3
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:59:47.172139",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10446,
+      "output_tokens": 4178,
+      "total_tokens": 14624,
+      "context": {
+        "article_index": 55,
+        "keyword": "Règle « Bien connaître son client » et obligations réglementaires",
+        "course": "negp",
+        "module": 3,
+        "title": "Comprendre Règle « Bien connaître son client » et obligations réglementaires : Guide Complet pour Investisseurs",
+        "context_words": 6640
+      }
+    },
+    {
+      "timestamp": "2026-01-14T20:59:48.892261",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 23,
+      "output_tokens": 0,
+      "total_tokens": 23,
+      "context": {
+        "article_index": 56,
+        "keyword": "Règle « Bien connaître son client » (KYC) et obligations réglementaires",
+        "course": "negp",
+        "module": 3
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:00:41.423316",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10454,
+      "output_tokens": 4162,
+      "total_tokens": 14616,
+      "context": {
+        "article_index": 56,
+        "keyword": "Règle « Bien connaître son client » (KYC) et obligations réglementaires",
+        "course": "negp",
+        "module": 3,
+        "title": "Comprendre Règle « Bien connaître son client » (KYC) et obligations réglementaires : Guide Complet pour Investisseurs",
+        "context_words": 6640
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:00:43.123823",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 28,
+      "output_tokens": 0,
+      "total_tokens": 28,
+      "context": {
+        "article_index": 57,
+        "keyword": "Exploration des questions d'ordre émotionnel et les quatre volets de la planification du patrimoine",
+        "course": "negp",
+        "module": 3
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:01:30.578258",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10590,
+      "output_tokens": 3437,
+      "total_tokens": 14027,
+      "context": {
+        "article_index": 57,
+        "keyword": "Exploration des questions d'ordre émotionnel et les quatre volets de la planification du patrimoine",
+        "course": "negp",
+        "module": 3,
+        "title": "Comprendre Exploration des questions d'ordre émotionnel et les quatre volets de la planification du patrimoine : Guide Complet pour Investisseurs",
+        "context_words": 6654
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:01:32.585221",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 24,
+      "output_tokens": 0,
+      "total_tokens": 24,
+      "context": {
+        "article_index": 58,
+        "keyword": "Fonds d'urgence et options de financement (marge, REER, CPG)",
+        "course": "negp",
+        "module": 4
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:02:52.990224",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 2641,
+      "output_tokens": 4636,
+      "total_tokens": 7277,
+      "context": {
+        "article_index": 58,
+        "keyword": "Fonds d'urgence et options de financement (marge, REER, CPG)",
+        "course": "negp",
+        "module": 4,
+        "title": "Comprendre Fonds d'urgence et options de financement (marge, REER, CPG) : Guide Complet pour Investisseurs",
+        "context_words": 992
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:02:54.712039",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 22,
+      "output_tokens": 0,
+      "total_tokens": 22,
+      "context": {
+        "article_index": 59,
+        "keyword": "Valeur temporelle de l'argent (VTA) et calculs financiers",
+        "course": "negp",
+        "module": 4
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:03:51.598771",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 12043,
+      "output_tokens": 4249,
+      "total_tokens": 16292,
+      "context": {
+        "article_index": 59,
+        "keyword": "Valeur temporelle de l'argent (VTA) et calculs financiers",
+        "course": "negp",
+        "module": 4,
+        "title": "Comprendre Valeur temporelle de l'argent (VTA) et calculs financiers : Guide Complet pour Investisseurs",
+        "context_words": 6948
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:03:53.722192",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 28,
+      "output_tokens": 0,
+      "total_tokens": 28,
+      "context": {
+        "article_index": 60,
+        "keyword": "États des flux de trésorerie projetés et mise en œuvre des plans d'épargne",
+        "course": "negp",
+        "module": 4
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:05:18.017222",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11117,
+      "output_tokens": 5010,
+      "total_tokens": 16127,
+      "context": {
+        "article_index": 60,
+        "keyword": "États des flux de trésorerie projetés et mise en œuvre des plans d'épargne",
+        "course": "negp",
+        "module": 4,
+        "title": "Comprendre États des flux de trésorerie projetés et mise en œuvre des plans d'épargne : Guide Complet pour Investisseurs",
+        "context_words": 6722
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:05:19.944054",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 22,
+      "output_tokens": 0,
+      "total_tokens": 22,
+      "context": {
+        "article_index": 61,
+        "keyword": "État des flux de trésorerie projetés et planification budgétaire",
+        "course": "negp",
+        "module": 4
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:06:29.504776",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 5455,
+      "output_tokens": 4454,
+      "total_tokens": 9909,
+      "context": {
+        "article_index": 61,
+        "keyword": "État des flux de trésorerie projetés et planification budgétaire",
+        "course": "negp",
+        "module": 4,
+        "title": "Comprendre État des flux de trésorerie projetés et planification budgétaire : Guide Complet pour Investisseurs",
+        "context_words": 2921
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:06:31.266355",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 15,
+      "output_tokens": 0,
+      "total_tokens": 15,
+      "context": {
+        "article_index": 62,
+        "keyword": "Gestion des liquidités et fonds d'urgence",
+        "course": "negp",
+        "module": 4
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:07:28.748242",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 3968,
+      "output_tokens": 4044,
+      "total_tokens": 8012,
+      "context": {
+        "article_index": 62,
+        "keyword": "Gestion des liquidités et fonds d'urgence",
+        "course": "negp",
+        "module": 4,
+        "title": "Comprendre Gestion des liquidités et fonds d'urgence : Guide Complet pour Investisseurs",
+        "context_words": 1934
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:07:30.555839",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 23,
+      "output_tokens": 0,
+      "total_tokens": 23,
+      "context": {
+        "article_index": 63,
+        "keyword": "Coefficients d'ABD (GDS) et d'ATD (TDS)",
+        "course": "negp",
+        "module": 5
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:08:59.944543",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 4346,
+      "output_tokens": 5505,
+      "total_tokens": 9851,
+      "context": {
+        "article_index": 63,
+        "keyword": "Coefficients d'ABD (GDS) et d'ATD (TDS)",
+        "course": "negp",
+        "module": 5,
+        "title": "Comprendre Coefficients d'ABD (GDS) et d'ATD (TDS) : Guide Complet pour Investisseurs",
+        "context_words": 2024
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:09:01.593553",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 27,
+      "output_tokens": 0,
+      "total_tokens": 27,
+      "context": {
+        "article_index": 64,
+        "keyword": "Accès à la valeur nette du logement : prêts hypothécaires inversés et HELOC",
+        "course": "negp",
+        "module": 5
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:10:08.631648",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11299,
+      "output_tokens": 5189,
+      "total_tokens": 16488,
+      "context": {
+        "article_index": 64,
+        "keyword": "Accès à la valeur nette du logement : prêts hypothécaires inversés et HELOC",
+        "course": "negp",
+        "module": 5,
+        "title": "Comprendre Accès à la valeur nette du logement : prêts hypothécaires inversés et HELOC : Guide Complet pour Investisseurs",
+        "context_words": 6572
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:10:10.293054",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 17,
+      "output_tokens": 0,
+      "total_tokens": 17,
+      "context": {
+        "article_index": 65,
+        "keyword": "Simulation de crise (stress test) et taux admissible",
+        "course": "negp",
+        "module": 5
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:11:04.274774",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 7307,
+      "output_tokens": 3621,
+      "total_tokens": 10928,
+      "context": {
+        "article_index": 65,
+        "keyword": "Simulation de crise (stress test) et taux admissible",
+        "course": "negp",
+        "module": 5,
+        "title": "Comprendre Simulation de crise (stress test) et taux admissible : Guide Complet pour Investisseurs",
+        "context_words": 3903
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:11:06.190326",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 26,
+      "output_tokens": 0,
+      "total_tokens": 26,
+      "context": {
+        "article_index": 66,
+        "keyword": "Marché secondaire hypothécaire et titres adossés à des créances hypothécaires",
+        "course": "negp",
+        "module": 5
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:12:49.403025",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11265,
+      "output_tokens": 6000,
+      "total_tokens": 17265,
+      "context": {
+        "article_index": 66,
+        "keyword": "Marché secondaire hypothécaire et titres adossés à des créances hypothécaires",
+        "course": "negp",
+        "module": 5,
+        "title": "Comprendre Marché secondaire hypothécaire et titres adossés à des créances hypothécaires : Guide Complet pour Investisseurs",
+        "context_words": 6539
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:12:51.421339",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 22,
+      "output_tokens": 0,
+      "total_tokens": 22,
+      "context": {
+        "article_index": 67,
+        "keyword": "Assurance hypothécaire (CMHC, Sagen, Canada Guaranty)",
+        "course": "negp",
+        "module": 5
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:13:56.868677",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11457,
+      "output_tokens": 4164,
+      "total_tokens": 15621,
+      "context": {
+        "article_index": 67,
+        "keyword": "Assurance hypothécaire (CMHC, Sagen, Canada Guaranty)",
+        "course": "negp",
+        "module": 5,
+        "title": "Comprendre Assurance hypothécaire (CMHC, Sagen, Canada Guaranty) : Guide Complet pour Investisseurs",
+        "context_words": 6621
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:13:58.779877",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 27,
+      "output_tokens": 0,
+      "total_tokens": 27,
+      "context": {
+        "article_index": 68,
+        "keyword": "Contrats familiaux (contrat de mariage, entente de cohabitation, entente de séparation)",
+        "course": "negp",
+        "module": 6
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:15:02.731024",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10780,
+      "output_tokens": 4756,
+      "total_tokens": 15536,
+      "context": {
+        "article_index": 68,
+        "keyword": "Contrats familiaux (contrat de mariage, entente de cohabitation, entente de séparation)",
+        "course": "negp",
+        "module": 6,
+        "title": "Comprendre Contrats familiaux (contrat de mariage, entente de cohabitation, entente de séparation) : Guide Complet pour Investisseurs",
+        "context_words": 6676
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:15:05.783275",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 25,
+      "output_tokens": 0,
+      "total_tokens": 25,
+      "context": {
+        "article_index": 69,
+        "keyword": "Désignations de bénéficiaires sur REER, FERR, rentes et assurance vie",
+        "course": "negp",
+        "module": 6
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:16:01.270493",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10764,
+      "output_tokens": 4031,
+      "total_tokens": 14795,
+      "context": {
+        "article_index": 69,
+        "keyword": "Désignations de bénéficiaires sur REER, FERR, rentes et assurance vie",
+        "course": "negp",
+        "module": 6,
+        "title": "Comprendre Désignations de bénéficiaires sur REER, FERR, rentes et assurance vie : Guide Complet pour Investisseurs",
+        "context_words": 6722
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:16:03.020347",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 18,
+      "output_tokens": 0,
+      "total_tokens": 18,
+      "context": {
+        "article_index": 70,
+        "keyword": "Divorce chez les personnes âgées et conséquences financières",
+        "course": "negp",
+        "module": 6
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:17:00.222139",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10762,
+      "output_tokens": 4315,
+      "total_tokens": 15077,
+      "context": {
+        "article_index": 70,
+        "keyword": "Divorce chez les personnes âgées et conséquences financières",
+        "course": "negp",
+        "module": 6,
+        "title": "Comprendre Divorce chez les personnes âgées et conséquences financières : Guide Complet pour Investisseurs",
+        "context_words": 6708
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:17:02.354175",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 27,
+      "output_tokens": 0,
+      "total_tokens": 27,
+      "context": {
+        "article_index": 71,
+        "keyword": "Conflits d'intérêts, confidentialité et devoirs du conseiller lors d'une séparation",
+        "course": "negp",
+        "module": 6
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:17:48.994662",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10782,
+      "output_tokens": 3572,
+      "total_tokens": 14354,
+      "context": {
+        "article_index": 71,
+        "keyword": "Conflits d'intérêts, confidentialité et devoirs du conseiller lors d'une séparation",
+        "course": "negp",
+        "module": 6,
+        "title": "Comprendre Conflits d'intérêts, confidentialité et devoirs du conseiller lors d'une séparation : Guide Complet pour Investisseurs",
+        "context_words": 6708
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:17:50.883108",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 24,
+      "output_tokens": 0,
+      "total_tokens": 24,
+      "context": {
+        "article_index": 72,
+        "keyword": "Partage de la valeur nette des biens du patrimoine familial et résidence familiale",
+        "course": "negp",
+        "module": 6
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:18:34.713079",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10811,
+      "output_tokens": 3761,
+      "total_tokens": 14572,
+      "context": {
+        "article_index": 72,
+        "keyword": "Partage de la valeur nette des biens du patrimoine familial et résidence familiale",
+        "course": "negp",
+        "module": 6,
+        "title": "Comprendre Partage de la valeur nette des biens du patrimoine familial et résidence familiale : Guide Complet pour Investisseurs",
+        "context_words": 6733
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:18:36.500503",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 19,
+      "output_tokens": 0,
+      "total_tokens": 19,
+      "context": {
+        "article_index": 73,
+        "keyword": "Approche intégrée de préservation stratégique du patrimoine",
+        "course": "negp",
+        "module": 7
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:19:30.985983",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 6586,
+      "output_tokens": 3899,
+      "total_tokens": 10485,
+      "context": {
+        "article_index": 73,
+        "keyword": "Approche intégrée de préservation stratégique du patrimoine",
+        "course": "negp",
+        "module": 7,
+        "title": "Comprendre Approche intégrée de préservation stratégique du patrimoine : Guide Complet pour Investisseurs",
+        "context_words": 3784
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:19:32.952689",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 27,
+      "output_tokens": 0,
+      "total_tokens": 27,
+      "context": {
+        "article_index": 74,
+        "keyword": "Mesures du risque : écart type, risque de manque à gagner et Monte‑Carlo",
+        "course": "negp",
+        "module": 7
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:20:24.728686",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 8113,
+      "output_tokens": 4291,
+      "total_tokens": 12404,
+      "context": {
+        "article_index": 74,
+        "keyword": "Mesures du risque : écart type, risque de manque à gagner et Monte‑Carlo",
+        "course": "negp",
+        "module": 7,
+        "title": "Comprendre Mesures du risque : écart type, risque de manque à gagner et Monte‑Carlo : Guide Complet pour Investisseurs",
+        "context_words": 4765
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:20:26.666047",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 12,
+      "output_tokens": 0,
+      "total_tokens": 12,
+      "context": {
+        "article_index": 75,
+        "keyword": "Capital humain et protection du revenu",
+        "course": "negp",
+        "module": 7
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:21:18.193203",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 2580,
+      "output_tokens": 4478,
+      "total_tokens": 7058,
+      "context": {
+        "article_index": 75,
+        "keyword": "Capital humain et protection du revenu",
+        "course": "negp",
+        "module": 7,
+        "title": "Comprendre Capital humain et protection du revenu : Guide Complet pour Investisseurs",
+        "context_words": 950
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:21:20.105314",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 11,
+      "output_tokens": 0,
+      "total_tokens": 11,
+      "context": {
+        "article_index": 76,
+        "keyword": "Capital humain et cycle de vie",
+        "course": "negp",
+        "module": 7
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:22:31.173379",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 4094,
+      "output_tokens": 4604,
+      "total_tokens": 8698,
+      "context": {
+        "article_index": 76,
+        "keyword": "Capital humain et cycle de vie",
+        "course": "negp",
+        "module": 7,
+        "title": "Comprendre Capital humain et cycle de vie : Guide Complet pour Investisseurs",
+        "context_words": 1998
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:22:33.487932",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 22,
+      "output_tokens": 0,
+      "total_tokens": 22,
+      "context": {
+        "article_index": 77,
+        "keyword": "Mesure du risque (écart type, Monte‑Carlo, VaR)",
+        "course": "negp",
+        "module": 7
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:23:34.885706",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 6692,
+      "output_tokens": 4738,
+      "total_tokens": 11430,
+      "context": {
+        "article_index": 77,
+        "keyword": "Mesure du risque (écart type, Monte‑Carlo, VaR)",
+        "course": "negp",
+        "module": 7,
+        "title": "Comprendre Mesure du risque (écart type, Monte‑Carlo, VaR) : Guide Complet pour Investisseurs",
+        "context_words": 3793
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:23:36.803253",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 14,
+      "output_tokens": 0,
+      "total_tokens": 14,
+      "context": {
+        "article_index": 78,
+        "keyword": "Avantages sociaux imposables et non imposables",
+        "course": "negp",
+        "module": 8
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:24:30.277998",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11184,
+      "output_tokens": 4014,
+      "total_tokens": 15198,
+      "context": {
+        "article_index": 78,
+        "keyword": "Avantages sociaux imposables et non imposables",
+        "course": "negp",
+        "module": 8,
+        "title": "Comprendre Avantages sociaux imposables et non imposables : Guide Complet pour Investisseurs",
+        "context_words": 6413
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:24:32.010489",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 24,
+      "output_tokens": 0,
+      "total_tokens": 24,
+      "context": {
+        "article_index": 79,
+        "keyword": "Imposition du revenu de placement (intérêts, dividendes, gains en capital)",
+        "course": "negp",
+        "module": 8
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:25:48.781584",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11007,
+      "output_tokens": 4976,
+      "total_tokens": 15983,
+      "context": {
+        "article_index": 79,
+        "keyword": "Imposition du revenu de placement (intérêts, dividendes, gains en capital)",
+        "course": "negp",
+        "module": 8,
+        "title": "Comprendre Imposition du revenu de placement (intérêts, dividendes, gains en capital) : Guide Complet pour Investisseurs",
+        "context_words": 6328
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:25:50.621609",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 23,
+      "output_tokens": 0,
+      "total_tokens": 23,
+      "context": {
+        "article_index": 80,
+        "keyword": "Régimes d'options d'achat d'actions et traitement fiscal des avantages imposables",
+        "course": "negp",
+        "module": 8
+      }
+    },
+    {
+      "timestamp": "2026-01-14T21:26:36.016227",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11060,
+      "output_tokens": 3764,
+      "total_tokens": 14824,
+      "context": {
+        "article_index": 80,
+        "keyword": "Régimes d'options d'achat d'actions et traitement fiscal des avantages imposables",
+        "course": "negp",
+        "module": 8,
+        "title": "Comprendre Régimes d'options d'achat d'actions et traitement fiscal des avantages imposables : Guide Complet pour Investisseurs",
+        "context_words": 6369
+      }
+    }
+  ],
+  "total_calls": 160
+}

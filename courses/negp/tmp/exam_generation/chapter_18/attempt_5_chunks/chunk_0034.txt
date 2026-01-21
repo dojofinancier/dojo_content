@@ -1,0 +1,41 @@
+bêta de tout autre titre pourra afficher
+n’importe quelle valeur :
+• Si un titre a un bêta de 1, le risque systématique qu’il comporte est égal à celui du marché. Par conséquent, son
+rendement espéré sera égal à celui du portefeuille de marché.
+• Si un titre a un bêta supérieur à 1, le risque systématique qu’il comporte est supérieur à celui du marché. Par
+conséquent, son rendement espéré sera supérieur à celui du portefeuille de marché. C’est logique, car un bêta
+élevé reflète un risque supérieur à celui du marché. À mesure que le risque augmente, le rendement espéré
+devrait aussi augmenter.
+• Si un titre a un bêta inférieur à 1, son risque systématique est inférieur à celui du marché. Par conséquent, son
+rendement espéré est inférieur à celui du portefeuille de marché. Un bêta moins élevé signifie que le risque est
+moins élevé et donc que le rendement espéré est moins élevé.
+© CSI
+
+--- Page 21 ---
+CHAPITRE 18 GESTION DE PLACEMENTS 18 • 21
+Comme le titre sans risque ne comporte aucun risque, son bêta est de 0.
+BÊTA D’UN PORTEFEUILLE
+Le bêta d’un portefeuille est la moyenne pondérée des coefficients bêta des titres qui en font partie. L’équation 18.4
+illustre cette formule.
+Équation 18.4 – Bêta d’un portefeuille
+n
+b = åw ´b
+P i i
+i=1
+Où :
+W = la pondération d'un titre dans le portefeuille
+i
+b = le bêta d'un titre
+i
+EXEMPLE
+Si un portefeuille se compose à 50 % d’un titre au bêta de 1,2 et à 50 % d’un titre au bêta de 0,7, le bêta du
+portefeuille sera de 0,95, calculé comme suit :
+((0,5´1,2)+(0,5´0,7))
+= 0,6 +0,35
+= 0,95
+CALCUL DU BÊTA
+On se fonde souvent sur les bêtas antérieurs pour prédire les bêtas futurs. Ils sont calculés à l’aide d’une analyse
+de régression simple, qui est un moyen statistique de déterminer la relation linéaire entre deux variables à partir de
+données historiques. Généralement effectuée sur ordinateur à l’aide d’un logiciel statistique, l’analyse nécessite de
+nombreux calculs. On peut aussi l’effectuer au moyen d’un tableur.
+Lors du calcul du

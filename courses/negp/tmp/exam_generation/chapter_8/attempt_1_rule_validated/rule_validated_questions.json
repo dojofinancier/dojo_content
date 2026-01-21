@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre Miller demande \u00e0 son conseiller d'expliquer la diff\u00e9rence entre une d\u00e9duction fiscale et un cr\u00e9dit d'imp\u00f4t. Quelle affirmation distingue le mieux ces deux concepts?",
+      "options": {
+        "A": "Une d\u00e9duction fiscale s'applique apr\u00e8s le calcul de l'imp\u00f4t pour r\u00e9duire le montant d\u00fb, tandis qu'un cr\u00e9dit d'imp\u00f4t r\u00e9duit le revenu imposable avant le calcul de l'imp\u00f4t.",
+        "B": "Une d\u00e9duction fiscale offre un avantage identique \u00e0 tous les contribuables, tandis qu'un cr\u00e9dit d'imp\u00f4t offre un avantage proportionnel au taux marginal d'imposition.",
+        "C": "Une d\u00e9duction fiscale r\u00e9duit le revenu imposable avant le calcul de l'imp\u00f4t, tandis qu'un cr\u00e9dit d'imp\u00f4t r\u00e9duit directement le montant d'imp\u00f4t \u00e0 payer apr\u00e8s le calcul.",
+        "D": "Une d\u00e9duction fiscale et un cr\u00e9dit d'imp\u00f4t r\u00e9duisent tous deux le revenu imposable, mais la d\u00e9duction s'applique aux revenus d'emploi uniquement, tandis que le cr\u00e9dit s'applique \u00e0 tous les revenus."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La diff\u00e9rence fondamentale r\u00e9side dans le moment d'application: la d\u00e9duction fiscale r\u00e9duit le revenu imposable avant que l'imp\u00f4t ne soit calcul\u00e9, tandis que le cr\u00e9dit d'imp\u00f4t r\u00e9duit directement le montant d'imp\u00f4t apr\u00e8s son calcul. Cette distinction est cruciale car une d\u00e9duction de 1000$ n'a pas la m\u00eame valeur pour tous les contribuables (elle vaut plus pour ceux ayant un taux marginal \u00e9lev\u00e9), alors qu'un cr\u00e9dit de 1000$ r\u00e9duit l'imp\u00f4t du m\u00eame montant pour tous. Par exemple, une d\u00e9duction de 1000$ \u00e9conomise 500$ \u00e0 un taux marginal de 50%, mais seulement 200$ \u00e0 un taux de 20%, tandis qu'un cr\u00e9dit de 1000$ \u00e9conomise exactement 1000$ dans les deux cas.",
+      "concept_tested": "Distinction entre d\u00e9duction fiscale et cr\u00e9dit d'imp\u00f4t",
+      "difficulty_notes": "Cette distinction est souvent confondue car les deux m\u00e9canismes r\u00e9duisent l'imp\u00f4t, mais leur impact varie selon la tranche d'imposition du contribuable.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option inverse compl\u00e8tement les d\u00e9finitions de d\u00e9duction et cr\u00e9dit, une confusion fr\u00e9quente chez les candidats qui m\u00e9morisent mal l'ordre d'application de ces deux concepts."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option inverse la logique d'impact: les candidats peuvent croire que les d\u00e9ductions sont uniformes et les cr\u00e9dits proportionnels, alors que c'est pr\u00e9cis\u00e9ment l'inverse."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option applique incorrectement une restriction de type de revenu et confond le m\u00e9canisme fondamental en affirmant que les deux r\u00e9duisent le revenu imposable, n\u00e9gligeant que le cr\u00e9dit r\u00e9duit l'imp\u00f4t lui-m\u00eame."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:18:44.281430",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:02.297283",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un client souhaite accumuler du patrimoine \u00e0 l'abri de l'imp\u00f4t pour sa retraite. Son conseiller lui recommande d'utiliser un CELI. Parmi les \u00e9nonc\u00e9s suivants concernant le CELI, lequel est CORRECT?",
+      "options": {
+        "A": "Les cotisations au CELI sont d\u00e9ductibles du revenu imposable et tous les revenus g\u00e9n\u00e9r\u00e9s dans le compte sont libres d'imp\u00f4t, mais les retraits sont imposables comme revenu ordinaire.",
+        "B": "Les cotisations au CELI ne sont pas d\u00e9ductibles du revenu imposable, mais tous les revenus g\u00e9n\u00e9r\u00e9s dans le compte et tous les retraits sont enti\u00e8rement libres d'imp\u00f4t.",
+        "C": "Les cotisations au CELI ne sont pas d\u00e9ductibles du revenu imposable, mais les revenus g\u00e9n\u00e9r\u00e9s dans le compte ne sont impos\u00e9s qu'au moment du retrait \u00e0 titre de gain en capital.",
+        "D": "Les cotisations au CELI sont d\u00e9ductibles du revenu imposable jusqu'\u00e0 la limite annuelle, et les revenus g\u00e9n\u00e9r\u00e9s dans le compte sont imposables uniquement au moment du retrait."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le CELI est un v\u00e9hicule de placement o\u00f9 les cotisations sont vers\u00e9es en dollars apr\u00e8s imp\u00f4t (donc non d\u00e9ductibles), mais o\u00f9 tous les revenus de placement (int\u00e9r\u00eats, dividendes, gains en capital) s'accumulent \u00e0 l'abri de l'imp\u00f4t et o\u00f9 tous les retraits sont compl\u00e8tement libres d'imp\u00f4t. Cela en fait une strat\u00e9gie d'\u00e9limination de l'imp\u00f4t, contrairement au REER qui est une strat\u00e9gie de report d'imp\u00f4t avec cotisations d\u00e9ductibles mais retraits imposables.",
+      "concept_tested": "Caract\u00e9ristiques fiscales du CELI - strat\u00e9gie d'\u00e9limination de l'imp\u00f4t",
+      "difficulty_notes": "Le pi\u00e8ge r\u00e9side dans la confusion entre les avantages \u00e0 l'entr\u00e9e (pas de d\u00e9duction) et les avantages \u00e0 la sortie (pas d'imposition), contrairement au REER.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les caract\u00e9ristiques du CELI avec celles du REER, o\u00f9 les cotisations sont d\u00e9ductibles et l'imposition est report\u00e9e au retrait."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que seule la premi\u00e8re partie de l'avantage fiscal s'applique (cotisations non d\u00e9ductibles) et appliquer incorrectement les r\u00e8gles d'imposition des placements hors r\u00e9gime aux retraits."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les caract\u00e9ristiques fiscales du CELI et du REER, cr\u00e9ant un hybride confus qui m\u00e9lange la d\u00e9duction \u00e0 l'entr\u00e9e du REER avec l'imposition \u00e0 la sortie."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:18:42.745181",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:02.297283",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Ruth Miller, dont le revenu est significativement plus \u00e9lev\u00e9 que celui de son conjoint Pierre, cherche \u00e0 r\u00e9duire la facture fiscale globale de leur m\u00e9nage. Quelle strat\u00e9gie de planification fiscale son conseiller devrait-il lui sugg\u00e9rer?",
+      "options": {
+        "A": "Fractionner le revenu de retraite avec Pierre ou utiliser un pr\u00eat \u00e0 taux prescrit pour transf\u00e9rer du revenu vers le conjoint ayant un revenu plus faible.",
+        "B": "Utiliser un compte d'\u00e9pargne libre d'imp\u00f4t (CELI) au nom de Ruth pour g\u00e9n\u00e9rer des revenus de placement \u00e0 l'abri de l'imp\u00f4t pour le m\u00e9nage.",
+        "C": "Transf\u00e9rer directement des revenus d'int\u00e9r\u00eats et de dividendes de Ruth \u00e0 Pierre pour profiter de son taux d'imposition marginal plus faible.",
+        "D": "Cotiser le maximum permis au REER de Ruth pour reporter l'imp\u00f4t et maximiser les d\u00e9ductions fiscales disponibles au taux marginal le plus \u00e9lev\u00e9."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le fractionnement du revenu de retraite permet de transf\u00e9rer jusqu'\u00e0 50% du revenu de pension admissible au conjoint \u00e0 faible revenu. Le pr\u00eat \u00e0 taux prescrit permet de transf\u00e9rer des actifs g\u00e9n\u00e9rateurs de revenus au conjoint sans d\u00e9clencher les r\u00e8gles d'attribution, \u00e0 condition que l'int\u00e9r\u00eat au taux prescrit soit pay\u00e9 annuellement. Ces strat\u00e9gies exploitent la progressivit\u00e9 du syst\u00e8me fiscal canadien: en r\u00e9partissant le revenu entre deux contribuables plut\u00f4t qu'un seul, le m\u00e9nage paie moins d'imp\u00f4t total puisque davantage de revenu est impos\u00e9 aux tranches inf\u00e9rieures.",
+      "concept_tested": "Strat\u00e9gie de r\u00e9duction de l'imp\u00f4t par fractionnement du revenu",
+      "difficulty_notes": "La difficult\u00e9 r\u00e9side dans l'identification de la bonne strat\u00e9gie parmi les trois types (\u00e9limination, r\u00e9duction, report) et la compr\u00e9hension du m\u00e9canisme de fractionnement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les cotisations REER sont effectivement une strat\u00e9gie fiscale valide, mais elles ne fractionnent pas le revenu entre conjoints et ne profitent pas de la progressivit\u00e9 des taux pour r\u00e9duire l'imp\u00f4t total du m\u00e9nage."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette strat\u00e9gie semble logique pour fractionner le revenu, mais les r\u00e8gles d'attribution fiscale emp\u00eachent les transferts directs de revenu de placement entre conjoints sans m\u00e9canisme appropri\u00e9 comme le pr\u00eat \u00e0 taux prescrit."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le CELI est un excellent outil de planification fiscale, mais il ne permet pas de fractionner le revenu avec le conjoint \u00e0 faible revenu et ne r\u00e9duit pas l'imp\u00f4t d\u00e9j\u00e0 pay\u00e9 sur le revenu \u00e9lev\u00e9 de Ruth."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:18:45.277122",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:02.297283",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Parmi les affirmations suivantes concernant les strat\u00e9gies de planification fiscale au Canada, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les cotisations \u00e0 un CELI sont d\u00e9ductibles du revenu imposable du contribuable.",
+        "B": "Les retraits d'un REER apr\u00e8s 71 ans sont enti\u00e8rement exempts d'imp\u00f4t.",
+        "C": "Le revenu de placement dans un REEE est impos\u00e9 \u00e0 l'ouverture du compte.",
+        "D": "Les droits de cotisation inutilis\u00e9s au REER expirent apr\u00e8s 5 ans."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les cotisations \u00e0 un CELI ne sont jamais d\u00e9ductibles du revenu imposable, contrairement aux cotisations REER. Le CELI offre plut\u00f4t l'avantage d'une croissance libre d'imp\u00f4t et de retraits non imposables. Les cotisations sont faites avec des dollars apr\u00e8s imp\u00f4t, ce qui constitue la principale diff\u00e9rence avec le REER o\u00f9 les cotisations r\u00e9duisent le revenu imposable de l'ann\u00e9e.",
+      "concept_tested": "Distinction entre les caract\u00e9ristiques fiscales du CELI et du REER",
+      "difficulty_notes": "Cette question teste la confusion fr\u00e9quente entre le traitement fiscal des cotisations REER (d\u00e9ductibles) et CELI (non d\u00e9ductibles). Le format 'trouver l'incorrect' n\u00e9cessite d'\u00e9valuer chaque affirmation.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les r\u00e8gles du CELI (retraits non imposables) avec celles du REER, ou croire qu'apr\u00e8s l'\u00e2ge de conversion obligatoire en FERR, les r\u00e8gles fiscales changent."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre avec d'autres d\u00e9lais de prescription fiscale ou croire qu'il existe une limite temporelle aux droits de cotisation accumul\u00e9s, alors qu'ils sont reportables ind\u00e9finiment."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait mal comprendre le moment d'imposition dans les r\u00e9gimes enregistr\u00e9s, confondant le traitement fiscal \u00e0 l'entr\u00e9e versus \u00e0 la sortie, alors que c'est au retrait que l'imposition s'applique."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:19:02.250358",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:02.297283",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:19:02.297283"
+}

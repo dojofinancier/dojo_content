@@ -1,0 +1,236 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marc Lewis et Carl Maier, un couple retraité avec d'importants portefeuilles enregistrés et non enregistrés, souhaitent générer un revenu après impôts substantiel tout en préservant leur capital pour leurs héritiers. Leur conseiller considère l'utilisation de produits gérés. Parmi les affirmations suivantes concernant les produits gérés, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les produits gérés comportent des frais de gestion généralement supérieurs aux fonds négociés en bourse (FNB).",
+        "B": "Les produits gérés nécessitent une gestion active continue par l'investisseur pour maintenir l'allocation d'actifs désirée.",
+        "C": "Les produits gérés offrent une diversification automatique mais génèrent toujours des gains en capital imposables annuellement.",
+        "D": "Les produits gérés conviennent uniquement aux personnes fortunées et ne sont pas accessibles aux petits investisseurs."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. L'affirmation selon laquelle les produits gérés conviennent uniquement aux personnes fortunées est INCORRECTE, ce qui en fait la bonne réponse à cette question. Les produits gérés, historiquement réservés aux investisseurs fortunés, sont maintenant accessibles à la plupart des investisseurs grâce à des minimums d'investissement réduits. Cette démocratisation permet aux petits investisseurs de bénéficier de la gestion professionnelle et de la diversification qu'offrent ces produits.",
+      "concept_tested": "Accessibilité et caractéristiques des produits gérés",
+      "difficulty_notes": "Le candidat doit reconnaître l'évolution historique de l'accessibilité des produits gérés et distinguer cette affirmation incorrecte des caractéristiques actuelles du marché.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les caractéristiques fiscales des produits gérés avec celles des fonds communs qui distribuent obligatoirement les gains en capital, sans reconnaître que certains produits gérés permettent un report d'impôt."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que tous les produits d'investissement exigent une gestion active de la part de l'investisseur, sans comprendre que les produits gérés offrent justement une gestion professionnelle déléguée."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait connaître les structures de frais comparatives mais appliquer incorrectement cette connaissance en pensant que cela rend l'affirmation incorrecte, alors que c'est généralement vrai et ne répond pas à la question sur l'accessibilité."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:48:47.188066",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.324216",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs faiblesses critiques qui la rendent inadéquate pour un examen de finance réglementaire canadienne:\n\n**Problèmes majeurs:**\n\n1. **Qualité des distracteurs faible (0.5):** Les options A, B et C contiennent des affirmations factuellement correctes (frais supérieurs aux FNB, gestion requise, gains imposables). Cependant, l'option C est particulièrement problématique car elle contient une généralisation excessive avec le mot \"toujours\". Les distracteurs ne reflètent pas des erreurs conceptuelles courantes des candidats mais plutôt des affirmations relativement basiques.\n\n2. **Compétence cognitive insuffisante (0.4):** La question teste essentiellement la mémorisation d'un fait (l'accessibilité des produits gérés) plutôt que l'application, l'analyse ou l'évaluation. Un candidat peut résoudre cette question en simples recherche de mots-clés (\"uniquement aux personnes fortunées\") sans véritable raisonnement.\n\n3. **Calibration de difficulté inadéquate (0.5):** Cette question ne demande pas de raisonnement en plusieurs étapes. Elle ne teste pas la compréhension nuancée des compromis entre produits gérés et alternatives. Un candidat perspicace éliminera rapidement l'option D comme \"trop absolue\" ou dépassée.\n\n4. **Anti-patterns détectés (0.4):** L'option D est notablement plus longue que les autres, ce qui la rend visuellement distinctive. De plus, l'utilisation du mot \"uniquement\" rend l'option trop évidemment fausse, ne reflétant pas l'évolution réelle du marché de façon subtile.\n\n5. **Contexte du scénario surutilisé (0.7):** Bien que Marc et Carl soient des clients réalistes, les détails fournis (couples retraités, portefeuilles importants) n'influencent pas vraiment la question qui porte sur les généralités des produits gérés. La question serait identique sans ce contexte.\n\n6. **Qualité d'explication modérée (0.6):** L'explication affirme que les produits gérés sont \"maintenant accessibles\" mais ne cite pas de minimums d'investissement spécifiques ou ne fournit pas de preuves concrètes. Elle reste assez générale et pourrait être renforcée par des références à des pratiques actuelles du marché canadien.\n\n**Problèmes mineurs:**\n\n7. **Alignement du contenu (0.6):** Bien que la question porte sur les produits gérés (sujet pertinent), elle teste un aspect très spécifique (accessibilité) plutôt que des caractéristiques plus substantielles ou des applications pratiques pour la planification financière.",
+        "scores": {
+          "content_alignment": 0.6,
+          "difficulty_calibration": 0.5,
+          "cognitive_skill": 0.4,
+          "distractor_quality": 0.5,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.4,
+          "explanation_quality": 0.6,
+          "clarity": 0.7,
+          "overall": 0.58,
+          "_token_usage": {
+            "input_tokens": 2854,
+            "output_tokens": 1537
+          }
+        },
+        "timestamp": "2026-01-09T12:49:50.308804",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Qu'est-ce qu'un produit géré selon sa définition fondamentale?",
+      "options": {
+        "A": "Un regroupement de plusieurs investisseurs qui confient leur capital à une société de gestion, laquelle investit dans divers actifs financiers en fonction des opportunités du marché et de l'expertise de son équipe de gestionnaires professionnels.",
+        "B": "Un bloc de capitaux regroupés et investis dans un portefeuille de titres individuels, conformément à un mandat bien précis, exécuté et surveillé par un gestionnaire professionnel moyennant des frais de gestion.",
+        "C": "Un véhicule d'investissement collectif où les investisseurs détiennent des parts proportionnelles, géré par une institution financière qui prend les décisions d'achat et de vente selon les conditions du marché et ses propres objectifs de rendement.",
+        "D": "Un compte de placement où un conseiller financier effectue des transactions pour le compte d'un client, en sélectionnant des titres individuels selon le profil de risque et les objectifs financiers, avec rémunération basée sur les commissions de transaction."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Un produit géré repose sur trois piliers essentiels qui le distinguent des autres véhicules d'investissement: premièrement, le regroupement de capitaux provenant de multiples investisseurs; deuxièmement, l'existence d'un mandat d'investissement bien défini qui établit les paramètres et objectifs; troisièmement, la supervision continue par un gestionnaire professionnel qui est rémunéré par des frais de gestion plutôt que par commissions. Cette structure assure une gestion cohérente et transparente conforme aux attentes des investisseurs.",
+      "concept_tested": "Définition d'un produit géré",
+      "difficulty_notes": "Question de définition qui requiert la compréhension des trois composantes essentielles d'un produit géré.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette définition décrit certains aspects d'un produit géré (regroupement, gestion professionnelle) mais omet l'élément essentiel du mandat d'investissement précis qui guide les décisions du gestionnaire et les frais de gestion explicites."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette description correspond davantage à un compte de courtage discrétionnaire qu'à un produit géré, car elle met l'accent sur les transactions individuelles et la rémunération par commissions plutôt que sur les frais de gestion d'un portefeuille collectif."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette définition capture l'idée de regroupement de capitaux et de gestion professionnelle, mais ne mentionne pas le mandat d'investissement précis ni la structure de frais de gestion, éléments fondamentaux qui encadrent la relation contractuelle."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:48:49.472206",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.324216",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente des faiblesses significatives qui la rendent inadéquate pour un examen de finance réglementaire canadienne, notamment au niveau de la calibration de difficulté et des compétences cognitives ciblées.\n\n**Critère 1 - Alignement avec le contenu (0.75):** La question porte sur la définition fondamentale d'un produit géré, qui est un concept fondamental en finance réglementaire canadienne. La terminologie est appropriée et en français correct. Cependant, sans accès au matériel source spécifique, il est difficile de confirmer l'alignement exact avec le programme.\n\n**Critère 2 - Calibration de difficulté (0.55):** C'est le problème majeur. La question se résout essentiellement par reconnaissance/mémorisation d'une définition. Elle ne nécessite ni interprétation, ni application, ni raisonnement en plusieurs étapes. Un candidat peut identifier la bonne réponse simplement en reconnaissant les mots-clés « mandat bien précis » et « frais de gestion », sans comprendre réellement les implications. La difficulté est trop élémentaire pour un examen professionnel.\n\n**Critère 3 - Compétences cognitives (0.50):** La question teste uniquement le rappel/reconnaissance (niveau Bloom 1). Elle ne force pas d'analyse comparative approfondie entre les options, même si techniquement il y a une logique d'élimination. Les candidats peuvent réussir par simple reconnaissance de mots-clés sans vraie compréhension des distinctions conceptuelles entre un produit géré, un compte discrétionnaire géré et un fonds collectif.\n\n**Critère 4 - Qualité des distracteurs (0.60):** Les distracteurs présentent des concepts connexes mais avec des défauts manifestes:\n- L'option A mentionne « opportunités du marché » plutôt qu'un mandat défini, ce qui est trop obvie.\n- L'option C décrit un fonds collectif mais manque de clarté sur le mandat défini.\n- L'option D décrit clairement un compte discrétionnaire (commissions vs frais de gestion), ce qui est une bonne distinction.\nCependant, les différences sont trop évidentes et ne reflètent pas les erreurs conceptuelles subtiles que commettent les vrais candidats. Les distracteurs pourraient mieux cibler les confusions réelles (ex: entre un produit géré et un fonds d'investissement structuré).\n\n**Critère 5 - Précision numérique (1.0):** N'applicable pas - question définitionnelle sans chiffres.\n\n**Critère 6 - Réalisme du scénario (0.70):** Comme question définitionnelle conceptuelle, elle est présentée de manière professionnelle. Les concepts sont réalistes. Cependant, une question de définition pure est moins engageante qu'un scénario applicatif qui placerait le candidat face à un choix professionnel réel.\n\n**Critère 7 - Anti-modèles (0.65):** Plusieurs observations:\n- Les options A, B et C sont substantiellement plus longues que l'option D (anti-modèle mineur).\n- Les options A, B et C partagent une structure très similaire (« un regroupement/bloc/véhicule de... »), ce qui crée une familiarité de pattern qui aide indûment l'élimination.\n- Les trois premières options traitent d'investissements collectifs avec des variations, tandis que D se distingue clairement (compte individuel). Cela facilite trop l'élimination.\n\n**Critère 8 - Qualité de l'explication (0.80):** L'explication est correcte et identifie les « trois piliers essentiels ». Elle explique pourquoi B est correct. Cependant:\n- Elle ne contredit pas explicitement pourquoi les autres options échouent (optionnel mais aurait aidé).\n- L'explication pourrait être plus pédagogique en élaborant sur pourquoi chaque élément (regroupement, mandat, frais de gestion) est essentiel à la définition.\n\n**Critère 9 - Clarté (0.85):** La question est clara en français, bien formulée, sans références inadéquates au texte source. La terminologie est professionnelle.\n\n**Conclusion:** Le score global de 0.68 reflète une question fondamentalement trop facile pour un examen professionnel, malgré une bonne clarté et une explication adéquate. Elle teste la mémorisation plutôt que la compréhension appliquée.",
+        "scores": {
+          "content_alignment": 0.75,
+          "difficulty_calibration": 0.55,
+          "cognitive_skill": 0.5,
+          "distractor_quality": 0.6,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.65,
+          "explanation_quality": 0.8,
+          "clarity": 0.85,
+          "overall": 0.68,
+          "_token_usage": {
+            "input_tokens": 2889,
+            "output_tokens": 1909
+          }
+        },
+        "timestamp": "2026-01-09T12:49:54.133873",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Parmi les affirmations suivantes concernant les fonds négociés sur plateforme (FNP), laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les FNP sont évalués à leur valeur liquidative calculée une seule fois par jour de bourse.",
+        "B": "Les FNP offrent une diversification instantanée en détenant un panier de titres sous-jacents.",
+        "C": "Les FNP peuvent être achetés et vendus sans frais de transaction dans certains comptes.",
+        "D": "Les FNP sont négociés en temps réel tout au long de la journée de bourse, comme les actions ordinaires."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les FNP (fonds négociés sur plateforme) sont effectivement négociés à la valeur liquidative établie à la clôture du marché chaque jour, et NON en temps réel. Cette affirmation est donc INCORRECTE, ce qui en fait la bonne réponse à la question posée. Cette caractéristique distingue fondamentalement les FNP des FNB (fonds négociés en bourse), qui eux se négocient en continu durant les heures de bourse comme des actions ordinaires.",
+      "concept_tested": "Caractéristiques distinctives des fonds négociés sur plateforme (FNP)",
+      "difficulty_notes": "Confusion fréquente entre FNP et FNB en raison de leur cotation en bourse; les candidats doivent comprendre que le mécanisme de tarification diffère fondamentalement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette affirmation décrit correctement les FNB (fonds négociés en bourse), que les candidats peuvent confondre avec les FNP. Les deux acronymes similaires créent une confusion fréquente."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette caractéristique s'applique davantage aux fonds communs de placement sans frais d'acquisition. Les candidats peuvent confondre les structures de frais des différents véhicules de placement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette affirmation est en fait VRAIE pour les FNP, ce qui rend ce distracteur piégeux. Les candidats qui connaissent cette caractéristique distinctive pourraient la sélectionner en cherchant une affirmation incorrecte."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:49:14.716865",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.325216",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente des problèmes fondamentaux qui la rendent inappropriée pour un examen de finance réglementaire canadienne. \n\n1. **Erreur conceptuelle critique (Critère 1 - Alignement):** L'explication fournie contient une confusion majeure entre les FNP (Fonds Négociés sur Plateforme) et les FNB (Fonds Négociés en Bourse). Les termes utilisés dans la question ne correspondent pas à la terminologie canadienne standard. Au Canada, les termes utilisés sont typiquement ETF (Exchange-Traded Funds) ou « fonds négociés en bourse ». L'explication mentionne que « les FNP se négocient à la valeur liquidative établie à la clôture du marché chaque jour, NON en temps réel », ce qui contraste avec sa description des FNB. Ceci crée une confusion terminologique grave.\n\n2. **Contenu factuellement incorrect (Critère 1):** L'explication affirme que l'option D est incorrecte parce que les FNP se négocient à la VL à la clôture, pas en temps réel. Cependant, cela décrit précisément le comportement des fonds communs de placement traditionnels, PAS des fonds négociés en bourse (ETF/FNB) qui se négocient effectivement en temps réel. La question semble mélanger deux catégories de produits financiers distincts.\n\n3. **Problèmes avec les distracteurs (Critère 4):** Les options A, B et C sont toutes factuellement correctes pour les ETF/FNB canadiens, mais l'option D décrit également un comportement réel (négociation en temps réel) qui est une caractéristique CORRECTE des vrais fonds négociés en bourse. Ceci rend la réponse désignée comme « incorrecte » en fait CORRECTE, ce qui invalide la logique de la question.\n\n4. **Raisonnement cognitif faible (Critères 2 et 3):** La question ne teste que la mémorisation d'une définition plutôt que l'analyse ou l'application. Elle ne requiert pas de raisonnement multi-étapes et repose sur le repérage d'un détail spécifique sans véritable logique d'élimination.\n\n5. **Explication pédagogiquement défaillante (Critère 8):** L'explication introduit les FNB comme concept de contraste sans clarifier d'abord ce que sont réellement les FNP. Elle ne corrige pas les candidats sur pourquoi les autres affirmations sont correctes. L'explication crée plus de confusion qu'elle n'en résout.\n\n6. **Imprécision terminologique dans le contexte canadien (Critère 6):** La question utilise une terminologie (FNP vs FNB) qui n'est pas standardisée dans les examens de finance réglementaire canadiens et crée une ambiguïté dangereuse pour les candidats.",
+        "scores": {
+          "content_alignment": 0.3,
+          "difficulty_calibration": 0.4,
+          "cognitive_skill": 0.3,
+          "distractor_quality": 0.4,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.5,
+          "anti_pattern_detection": 0.6,
+          "explanation_quality": 0.2,
+          "clarity": 0.7,
+          "overall": 0.4,
+          "_token_usage": {
+            "input_tokens": 2755,
+            "output_tokens": 1473
+          }
+        },
+        "timestamp": "2026-01-09T12:49:48.920461",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 3,
+  "timestamp": "2026-01-09T12:49:57.682896",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

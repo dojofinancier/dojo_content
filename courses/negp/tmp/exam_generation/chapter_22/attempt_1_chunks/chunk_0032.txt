@@ -1,0 +1,33 @@
+à la convexité
+=
+Convexité ´(Dy)2
+´100
+2
+EXEMPLE
+Une obligation à 10 ans à intérêt de 5 % payable semestriellement a une duration de 7,80 lorsque son rendement
+est de 5 %. La convexité de cette obligation est de 73,63. Si on introduit ce chiffre dans l’équation 22.6 et qu’on
+ajoute le résultat de l’équation au pourcentage de changement de cours imputable à la duration, on obtient un
+pourcentage de changement de cours estimatif de 3,99 % pour une baisse de rendement à 4,5 %. Voici le calcul :
+Pourcentage approximatif de cours d'une obligation
+= 7,80´(-0,005)´100 = 3,90%
+Pourcentage de changement approximatif de cours imputable à la convexité
+=
+73,63 ´(-0,005)2
+´100 = 0,09%
+2
+En additionnant les deux pourcentages de changement, on obtient une estimation du pourcentage total de
+changement de cours, comme suit :
+3,90 % + 0,09 % = 3,99 %
+Si le cours de l’obligation était au départ de 100 $, son cours estimatif, pour une baisse de rendement à 4,5 %,
+sera de 103,99 $. D’après le tableau 22.5, on constate que ce cours correspond au cours d’une obligation qui
+rapporte un rendement de 4,5 %.
+Voici les propriétés de la convexité dans le cas des obligations sans option enchâssée :
+• Un changement de valeur imputable à la convexité est toujours un chiffre positif.
+• Pour une série d’obligations dont le taux d’intérêt nominal et le rendement à l’échéance sont identiques, plus le
+temps à courir jusqu’à l’échéance est important, plus la convexité est importante.
+Dans la prochaine section, vous verrez que les titres d’emprunt avec options enchâssées peuvent parfois avoir une
+convexité négative. Dans ce cas, pour une variation de rendement donnée, le calcul de la duration conduit à une
+surestimation du cours du titre.
+VOLATILITÉ DU COURS D’OBLIGATIONS AVEC OPTIONS ENCHÂSSÉES
+Les options de remboursement par anticipation et les options d’encaissement par anticipation influent sur la
+relation cours-rendement des obligations. Dans le cas d’une obligation remboursable par anticipation,

@@ -1,0 +1,58 @@
+{
+  "questions": [
+    {
+      "question": "Une cliente appelle son conseiller et demande d\u2019acheter un titre tr\u00e8s volatil \u00ab tout de suite \u00bb. Le compte est d\u00e9j\u00e0 ouvert depuis un an et les renseignements KYC de base sont au dossier. Dans quel objectif principal les renseignements KYC sont-ils utilis\u00e9s lorsqu\u2019on \u00e9value l\u2019op\u00e9ration envisag\u00e9e?",
+      "options": {
+        "A": "D\u00e9terminer si l\u2019op\u00e9ration est convenable pour la cliente, qu\u2019elle soit initi\u00e9e par elle ou propos\u00e9e par le conseiller.",
+        "B": "D\u00e9cider si l\u2019op\u00e9ration doit \u00eatre d\u00e9clar\u00e9e automatiquement comme op\u00e9ration importante \u00e0 l\u2019autorit\u00e9 de surveillance financi\u00e8re.",
+        "C": "\u00c9tablir le taux d\u2019imposition applicable \u00e0 l\u2019op\u00e9ration et produire les feuillets fiscaux appropri\u00e9s avant l\u2019ex\u00e9cution.",
+        "D": "Remplacer l\u2019obligation de v\u00e9rifier l\u2019identit\u00e9 de la cliente, puisque le compte est d\u00e9j\u00e0 ouvert."
+      },
+      "correct_answer": "A",
+      "explanation": "La r\u00e9ponse A est correcte, car la collecte de renseignements KYC sert notamment \u00e0 \u00e9valuer la convenance de chaque op\u00e9ration envisag\u00e9e, qu\u2019elle vienne du client (transaction dirig\u00e9e par le client) ou qu\u2019elle soit recommand\u00e9e par le conseiller. Le point cl\u00e9 est l\u2019usage des informations client pour juger l\u2019ad\u00e9quation de l\u2019op\u00e9ration au profil et \u00e0 la situation.\n\nPourquoi B est incorrecte : la d\u00e9claration d\u2019op\u00e9rations importantes ou suspectes rel\u00e8ve d\u2019un cadre de lutte contre le blanchiment/financement des activit\u00e9s terroristes et d\u00e9pend de crit\u00e8res de surveillance et de d\u00e9tection, pas de la convenance d\u2019un placement.\n\nPourquoi C est incorrecte : la fiscalit\u00e9 et la production de feuillets sont des consid\u00e9rations importantes, mais ce n\u2019est pas l\u2019objectif principal des renseignements KYC pour d\u00e9cider d\u2019ex\u00e9cuter une op\u00e9ration \u00e0 titre de convenance.\n\nPourquoi D est incorrecte : l\u2019identit\u00e9 doit \u00eatre v\u00e9rifi\u00e9e selon les proc\u00e9dures applicables; le fait d\u2019avoir un compte ouvert ne transforme pas le KYC en substitut de l\u2019identification, et des mises \u00e0 jour peuvent \u00eatre n\u00e9cessaires selon les circonstances.",
+      "generation_metadata": {
+        "batch": 1,
+        "model": "gpt-5.2",
+        "timestamp": "2026-01-06T05:15:52.786355",
+        "chunk_index": 0,
+        "total_chunks": 60,
+        "token_usage": {
+          "prompt_tokens": 4137,
+          "completion_tokens": 2516,
+          "total_tokens": 6653
+        },
+        "total_session_tokens": {
+          "prompt_tokens": 4137,
+          "completion_tokens": 2516,
+          "total_tokens": 6653
+        }
+      },
+      "question_id": "q_0002",
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "1) Alignement contenu/programme: Tr\u00e8s bon alignement avec les exigences r\u00e9glementaires canadiennes li\u00e9es au KYC et \u00e0 l\u2019\u00e9valuation de la convenance (suitability) au moment d\u2019une op\u00e9ration, y compris lorsqu\u2019elle est initi\u00e9e par le client. Terminologie ad\u00e9quate (KYC, convenable). Fran\u00e7ais correct.\n\n2) Calibration de la difficult\u00e9: Niveau examen ad\u00e9quat sans \u00eatre du trivia. Le candidat doit comprendre l\u2019objectif principal du KYC dans le contexte d\u2019une transaction demand\u00e9e \u00ab tout de suite \u00bb et distinguer convenance vs AML vs fiscalit\u00e9 vs identification. Cela reste toutefois relativement direct (concept central), donc difficult\u00e9 mod\u00e9r\u00e9e.\n\n3) Comp\u00e9tences cognitives: Teste l\u2019application/raisonnement conceptuel (\u00e0 quoi sert le KYC au moment d\u2019\u00e9valuer une op\u00e9ration). N\u00e9cessite une logique d\u2019exclusion raisonnable. On peut n\u00e9anmoins r\u00e9pondre assez vite si on conna\u00eet la r\u00e8gle de convenance.\n\n4) Qualit\u00e9 des distracteurs: Distracteurs globalement plausibles et bas\u00e9s sur confusions fr\u00e9quentes:\n- B m\u00e9lange KYC et obligations AML/ATF (confusion courante).\n- C m\u00e9lange KYC et fiscalit\u00e9/feuillets (moins fr\u00e9quent mais plausible).\n- D confond KYC et v\u00e9rification d\u2019identit\u00e9 (erreur fr\u00e9quente).\nIls ne sont pas absurdes et restent grammaticalement coh\u00e9rents. A n\u2019est pas artificiellement plus longue au point de trahir la r\u00e9ponse.\n\n5) Pr\u00e9cision num\u00e9rique: Sans objet ici; aucun calcul requis. Aucun probl\u00e8me de donn\u00e9es manquantes.\n\n6) R\u00e9alisme du sc\u00e9nario: Situation professionnelle r\u00e9aliste (client press\u00e9, titre volatil, compte existant, KYC au dossier). Le contexte refl\u00e8te bien la pratique (\u00e9valuer la convenance m\u00eame sur ordre du client, et consid\u00e9rer la mise \u00e0 jour KYC au besoin).\n\n7) Anti-mod\u00e8les: Aucun anti-mod\u00e8le d\u00e9tect\u00e9. Pas de formulations quasi identiques entre r\u00e9ponses, pas d\u2019absolus trompeurs, pas de r\u00e9f\u00e9rence au \u00ab texte source \u00bb, et la bonne r\u00e9ponse n\u2019est pas manifestement r\u00e9v\u00e9l\u00e9e par un pattern.\n\n8) Qualit\u00e9 de l\u2019explication: Explication solide: justifie A et explique pourquoi chaque distracteur est incorrect, sans circularit\u00e9 ni appel \u00e0 l\u2019autorit\u00e9. Bonne distinction entre convenance, AML et identification.\n\n9) Clart\u00e9/lisibilit\u00e9: \u00c9nonc\u00e9 clair, options compr\u00e9hensibles, et aucune mention interdite du type \u00ab selon le texte \u00bb. Le terme \u00ab op\u00e9ration importante \u00bb en B pourrait \u00eatre interpr\u00e9t\u00e9 de diverses fa\u00e7ons, mais l\u2019explication recadre bien (AML), donc la clart\u00e9 demeure \u00e9lev\u00e9e.",
+        "scores": {
+          "content_alignment": 0.92,
+          "difficulty_calibration": 0.78,
+          "cognitive_skill": 0.76,
+          "distractor_quality": 0.82,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.86,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.86,
+          "_token_usage": {
+            "prompt_tokens": 2139,
+            "completion_tokens": 888,
+            "total_tokens": 3027
+          }
+        },
+        "timestamp": "2026-01-06T05:16:41.887559"
+      }
+    }
+  ],
+  "total": 1,
+  "export_timestamp": "2026-01-06T05:21:18.334765"
+}

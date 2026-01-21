@@ -1,0 +1,83 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine travaille avec un couple de 62 ans qui prévoit prendre sa retraite dans 3 ans. Lors de l'analyse de leur situation, le conseiller doit calculer le rendement nécessaire sur leurs placements pour maintenir leur niveau de vie. Le couple souhaite un revenu annuel de 75 000$ en dollars constants pendant 30 ans, avec une inflation prévue de 2,5% et un taux d'imposition marginal de 35%. Quel concept le conseiller doit-il utiliser pour déterminer le rendement minimal requis qui préserve réellement le pouvoir d'achat du couple après considération de tous les facteurs?",
+      "options": {
+        "A": "Le taux de rendement nominal après impôts, qui intègre l'impact fiscal sur les revenus de placement et assure que le couple dispose du montant net requis pour leurs dépenses",
+        "B": "Le taux de rendement réel avant impôts, qui ajuste le rendement nominal pour l'inflation anticipée et garantit le maintien du pouvoir d'achat en dollars constants sur 30 ans",
+        "C": "Le taux de rendement nominal avant impôts, qui reflète le rendement brut des placements et permet de comparer directement les différentes options de placement disponibles",
+        "D": "Le taux de rendement réel après impôts, qui correspond au rendement nominal moins l'inflation et l'impact fiscal, permettant d'évaluer la croissance réelle du patrimoine"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le taux de rendement réel après impôts est l'indicateur essentiel en planification de retraite car il combine deux ajustements critiques : la soustraction de l'inflation (pour mesurer le gain en pouvoir d'achat réel) et la prise en compte de l'impact fiscal (réduisant le rendement disponible). Pour ce couple, seul ce taux permet de déterminer si leurs placements généreront suffisamment de revenus pour maintenir leur niveau de vie de 75 000$ en dollars constants. Les autres options omettent soit l'inflation, soit la fiscalité, conduisant à une sous-estimation dangereuse des besoins de rendement.",
+      "concept_tested": "Taux de rendement réel après impôts dans la planification de la retraite",
+      "difficulty_notes": "La question exige de distinguer entre plusieurs types de rendement (nominal, réel, après impôts) et de comprendre que seule la combinaison des ajustements pour inflation ET impôts permet une planification adéquate face au risque de longévité sur 30 ans.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que le rendement nominal brut est suffisant pour évaluer les besoins, oubliant que l'inflation et les impôts réduisent significativement ce rendement"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette approche considère correctement l'impact fiscal mais ignore l'inflation, donnant une fausse impression de sécurité financière alors que le pouvoir d'achat s'érode avec le temps"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait croire que l'ajustement pour l'inflation suffit, négligeant que les impôts réduisent encore davantage le rendement disponible pour financer la retraite"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:28:38.103853",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:28:38.157490",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et répond aux normes d'examens de finance réglementaire canadienne. Voici les points forts et quelques observations:\n\n**Points Forts:**\n1. **Contenu et Alignement (0.9):** La question porte sur un concept fondamental en planification de retraite - le rendement réel après impôts - qui est explicitement couvert dans les programmes de certification en finances personnelles et gestion de patrimoine au Canada. La terminologie est appropriée et cohérente.\n\n2. **Difficulté Calibrée (0.85):** La question nécessite une analyse multifactorielle (inflation, impôts, horizon temporel, pouvoir d'achat). Elle n'est pas resoluble par simple repérage de mots-clés. Les candidats doivent comprendre l'interrelation entre rendement nominal, rendement réel et impact fiscal. Temps estimé: 60-75 secondes - approprié pour un examen.\n\n3. **Compétences Cognitives (0.9):** La question teste l'application et l'analyse. Elle force une comparaison logique entre quatre concepts apparemment similaires mais fondamentalement différents. Les candidats doivent éliminer les distracteurs par un raisonnement cognitif solide, pas par simple reconnaissance.\n\n4. **Qualité des Distracteurs (0.85):** Tous les distracteurs sont basés sur des erreurs courantes:\n   - A: Ignore l'inflation - erreur très courante chez les candidats\n   - B: Teste une confusion entre rendement nominal et réel (omission de la fiscalité)\n   - C: Représente une approche d'analyse d'investissements sans considération de retraite\n   Chaque distracteur est factuellement correct dans un autre contexte, ce qui rend leur élimination difficile et pédagogique.\n\n5. **Précision Numérique (0.9):** Tous les chiffres pertinents sont fournis (75 000$, 3 ans, 30 ans, 2,5%, 35%). Les données sont cohérentes et réalistes pour un couple approchant la retraite. Les hypothèses sont claires.\n\n6. **Réalisme du Scénario (0.95):** Le profil client (couple de 62 ans en préretraite) est très réaliste. Les paramètres (revenu souhaité, horizon d'accumulation de 3 ans, période de distribution de 30 ans, taux d'imposition) reflètent des situations authentiques en planification patrimoniale canadienne.\n\n7. **Détection des Anti-Modèles (0.85):** Les quatre options ont une longueur et une structure cohérentes. La réponse D est légèrement plus longue, mais justifiée par sa complexité conceptuelle. La bonne réponse n'est pas évidente par sélection simpliste. Aucun mot absolu problématique détecté.\n\n8. **Qualité de l'Explication (0.9):** L'explication clarifie pourquoi D est correcte (combinaison d'ajustements pour inflation ET fiscalité) et pourquoi les autres réponses sont insuffisantes. L'explication est pédagogique et aide à comprendre la relation entre les trois concepts (rendement nominal, inflation, fiscalité). Elle pourrait bénéficier d'une mention explicite des formules (ex: Rendement Réel Après Impôts = (Rendement Nominal × (1 - Taux Fiscal)) - Inflation), mais l'explication textuelle est claire et suffisante.\n\n9. **Clarté et Lisibilité (0.95):** La question est bien structurée, le français est correct et professionnel. Le contexte est clair. Aucune référence problématique au \"texte source\" ou au matériel pédagogique détectée.\n\n**Observations Mineures:**\n- La question suppose une certaine compréhension des concepts de fiscalité et d'inflation. C'est approprié pour un candidat en certification de gestion patrimoniale, mais pourrait poser problème à un candidat très junior.\n- L'explication pourrait mentionner spécifiquement pourquoi 30 ans (l'horizon de distribution) est important pour cette analyse, bien que le contexte le rend implicite.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "input_tokens": 2994,
+            "output_tokens": 1675
+          }
+        },
+        "timestamp": "2026-01-09T12:28:54.711245",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 1,
+  "timestamp": "2026-01-09T12:28:54.712084",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

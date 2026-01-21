@@ -1,0 +1,233 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un client vous demande d'expliquer la différence entre les dividendes réguliers et les dividendes supplémentaires. Quelle affirmation distingue le mieux ces deux types de dividendes?",
+      "options": {
+        "A": "Les dividendes réguliers sont versés de façon récurrente et prévisible, tandis que les dividendes supplémentaires sont versés exceptionnellement lorsque l'entreprise dispose d'un excédent de trésorerie sans occasion d'investissement.",
+        "B": "Les dividendes réguliers sont versés en espèces selon un calendrier fixe, tandis que les dividendes supplémentaires sont généralement versés sous forme d'actions gratuites pour préserver la liquidité de l'entreprise.",
+        "C": "Les dividendes réguliers sont imposés comme revenus ordinaires, tandis que les dividendes supplémentaires bénéficient d'un traitement fiscal avantageux car ils proviennent de gains en capital réalisés par l'entreprise.",
+        "D": "Les dividendes réguliers sont déterminés par le conseil d'administration à chaque trimestre, tandis que les dividendes supplémentaires doivent être approuvés par vote des actionnaires lors d'une assemblée générale extraordinaire."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les dividendes réguliers constituent une politique de distribution stable et récurrente que le conseil d'administration maintient généralement constante, permettant aux investisseurs de prévoir leurs flux de revenus. Les dividendes supplémentaires (ou spéciaux) sont versés de manière ponctuelle lorsque l'entreprise génère des profits exceptionnels ou dispose d'excédents de trésorerie qu'elle ne peut réinvestir de façon profitable. Cette distinction est fondamentale car elle reflète la stratégie financière de l'entreprise et influence les attentes des investisseurs.",
+      "concept_tested": "Distinction entre les types de dividendes - politique de dividende",
+      "difficulty_notes": "La distinction est subtile car les deux types peuvent être versés en espèces; la différence réside dans la prévisibilité et les circonstances du versement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la distinction entre types de dividendes avec le traitement fiscal des dividendes, pensant que les dividendes supplémentaires ont un statut fiscal différent en raison de leur nature exceptionnelle."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les dividendes supplémentaires avec les dividendes en actions, pensant que la forme de paiement diffère plutôt que la fréquence et la prévisibilité de la distribution."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que les dividendes supplémentaires nécessitent une approbation différente en raison de leur caractère exceptionnel, confondant les processus de gouvernance avec la nature des dividendes."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:42:35.740384",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:42:58.947626",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de qualité solide et répond aux normes d'un examen de finance réglementaire canadienne. Voici les points forts et les domaines à améliorer:\n\n**Points Forts:**\n- Alignement du contenu: La distinction entre dividendes réguliers et supplémentaires est un concept fondamental en finance d'entreprise et en droit des valeurs mobilières canadien, bien aligné avec les programmes IIROC/CSI.\n- Clarté: La question est bien formulée en français correct, sans ambiguïté, et le scénario (client posant une question) est réaliste et professionnel.\n- Explication: L'explication de la bonne réponse (A) est claire, complète et pédagogique. Elle explique le rationnel derrière chaque type de dividende et leur impact sur les attentes des investisseurs.\n- Réalisme: Le contexte est entièrement réaliste - c'est une situation que rencontrerait un conseiller financier ou un représentant en valeurs mobilières.\n- Pas de références au texte: La question ne contient aucune référence circulaire au \"texte source\".\n- Précision: Il n'y a pas de calculs numériques impliqués, donc aucune ambiguïté possible.\n\n**Domaines à Améliorer:**\n- Qualité des distracteurs (0.75): Bien que les distracteurs (B, C, D) soient tous incorrects et reflètent des erreurs ou malentendus plausibles, ils pourraient être renforcés. Spécifiquement:\n  * L'option B (dividendes supplémentaires versés en actions) est une possibilité théorique mais moins courante en pratique canadienne, ce qui la rend partiellement plausible mais distincte.\n  * L'option C (imposition différentielle) est incorrect mais mérite une meilleure ancrage dans les erreurs communes des candidats.\n  * L'option D (processus d'approbation) existe mais n'est pas la distinction définitoire principale.\n  Les distracteurs ne sont pas basés sur des erreurs cognitives assez fortes ou assez représentatives.\n\n- Difficulté de calibration (0.85): La question est relativement facile pour un candidat bien préparé car la distinction est conceptuellement directe. Elle ne nécessite pas d'application multi-étapes ou de raisonnement complexe. Le temps requis (30-45 secondes) est inférieur à la moyenne de 60-90 secondes, ce qui suggère une difficulté légèrement inférieure aux normes d'examen avancé.\n\n- Compétences cognitives (0.8): La question teste principalement la mémorisation et la compréhension (taxonomie Bloom: niveaux 1-2) plutôt que l'application ou l'analyse (niveaux 3-4). Un examen de finance réglementaire avancé bénéficierait davantage de questions exigeant l'application de ces concepts à des scénarios spécifiques.\n\n**Observations Supplémentaires:**\n- Longueur des options: L'option A est légèrement plus longue que C et D, mais cela est justifié par sa complétude substantielle et ne constitue pas un anti-modèle significatif.\n- Pas de mots absolus problématiques ('toujours', 'jamais') n'ayant pas de justification.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2918,
+            "output_tokens": 1788
+          }
+        },
+        "timestamp": "2026-01-09T12:43:16.782526",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les raisons suivantes pour lesquelles une entreprise peut émettre des actions ordinaires, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Diluer la participation des actionnaires existants pour réduire leur contrôle sur l'entreprise.",
+        "B": "Lever des capitaux propres sans créer d'obligations de remboursement pour l'entreprise.",
+        "C": "Garantir aux actionnaires un dividende fixe et prioritaire sur les bénéfices de l'entreprise.",
+        "D": "Financer des acquisitions en utilisant des actions comme moyen de paiement alternatif."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les actions ordinaires ne garantissent pas de dividende fixe ni de priorité sur les bénéfices, contrairement aux actions privilégiées. Les dividendes sur actions ordinaires sont discrétionnaires et leur versement dépend des décisions du conseil d'administration et de la performance de l'entreprise. Les entreprises émettent des actions ordinaires pour mobiliser des capitaux sans obligation de remboursement, financer des acquisitions, distribuer des dividendes-actions ou satisfaire aux obligations de conversion d'instruments convertibles.",
+      "concept_tested": "Caractéristiques et motifs d'émission des actions ordinaires",
+      "difficulty_notes": "Question piège qui requiert de distinguer les caractéristiques des actions ordinaires de celles des actions privilégiées.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre une conséquence possible de l'émission d'actions (la dilution) avec un motif légitime. La dilution est un effet secondaire, non un objectif recherché par l'entreprise."
+        },
+        {
+          "error_type": "regle_correcte_mauvais_contexte",
+          "plausibility": "Cette affirmation décrit correctement un avantage réel de l'émission d'actions ordinaires. Le candidat pourrait oublier que la question demande la raison INCORRECTE."
+        },
+        {
+          "error_type": "regle_correcte_mauvais_contexte",
+          "plausibility": "Ceci représente un motif valide et fréquent d'émission d'actions ordinaires. Un candidat distrait pourrait sélectionner cette option en oubliant que la question cherche la raison incorrecte."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:42:35.660445",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:42:58.948627",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est bien construite et répond aux normes de qualité pour un examen de finance réglementaire canadienne. Elle utilise le format « trouver l'incorrect » de manière efficace pour tester la compréhension des caractéristiques des actions ordinaires.\n\n**Points forts:**\n\n1. **Alignement du contenu (0.9):** La question traite un sujet fondamental des examens de finance canadienne (caractéristiques des instruments d'équité). La terminologie est appropriée et cohérente avec le matériel réglementaire.\n\n2. **Calibration de la difficulté (0.85):** La question requiert une compréhension solide des différences entre actions ordinaires et actions privilégiées. Elle ne peut pas être résolue par simple reconnaissance de mots-clés. Le format « incorrect » demande une pensée critique supplémentaire. Le temps de résolution estimé (60-75 secondes) est approprié.\n\n3. **Compétences cognitives (0.85):** Teste l'application et l'analyse des caractéristiques des instruments d'équité. Force une logique d'élimination efficace. Les candidats doivent évaluer chaque proposition plutôt que de simplement mémoriser une réponse.\n\n4. **Qualité des distracteurs (0.8):** Les trois distracteurs (A, B, D) sont tous des raisons légitimes et factuellement correctes pour émettre des actions ordinaires, reflétant des erreurs courantes ou des malentendus plausibles:\n   - A (dilution): Concept correct mais perçu parfois négativement par les candidats\n   - B (levée de capitaux): Raison primaire classique et bien connue\n   - D (acquisitions): Stratégie réaliste et couramment utilisée\n   La réponse C cible une erreur conceptuelle fréquente (confusion avec les actions privilégiées).\n\n5. **Précision numérique (1.0):** Question conceptuelle sans calculs. Pas d'ambiguïtés numériques.\n\n6. **Réalisme du scénario (0.9):** Format « trouver l'incorrect » approprié pour les concepts réglementaires. Toutes les affirmations sont réalistes et professionnelles. Reflète les pratiques canadiennes standards.\n\n7. **Anti-modèles (0.85):** Les quatre options présentent une longueur relativement uniforme (A: 9 mots, B: 11 mots, C: 15 mots, D: 11 mots). Bien que C soit légèrement plus long, cela n'est pas excessif et justifié par la complexité de la formulation requise pour exprimer correctement le concept. Aucun mot absolu problématique. Aucune répétition de pattern détectée.\n\n8. **Qualité de l'explication (0.9):** L'explication clarifie excellemment pourquoi C est incorrect en distinguant actions ordinaires (dividendes discrétionnaires) et actions privilégiées (dividendes fixes). Elle explique également les véritables raisons d'émettre des actions ordinaires, ce qui renforce l'apprentissage sans être condescendante.\n\n9. **Clarté (0.95):** Question formulée en français correct et professionnel. Aucune référence au matériel source. Le format est transparent et compréhensible. Pas d'ambiguïtés de formulation.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2745,
+            "output_tokens": 1254
+          }
+        },
+        "timestamp": "2026-01-09T12:43:11.414539",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Selon la théorie de Miller et Modigliani sur la politique de distribution, quelle affirmation est correcte concernant l'impact des dividendes sur la valeur d'une entreprise?",
+      "options": {
+        "A": "La valeur d'une entreprise découle de sa capacité à produire des flux de trésorerie, et le choix entre verser des dividendes ou racheter des actions n'influe pas sur cette valeur dans des conditions de marché parfaites.",
+        "B": "Les rachats d'actions créent davantage de valeur que les dividendes car ils réduisent le nombre d'actions en circulation, augmentant ainsi mécaniquement le bénéfice par action et la valeur pour les actionnaires restants.",
+        "C": "Le choix de la politique de distribution affecte directement la valeur de l'entreprise en raison de l'effet de signal envoyé au marché, car les dividendes révèlent des informations sur la santé financière future.",
+        "D": "La valeur d'une entreprise augmente proportionnellement au montant des dividendes versés, car les investisseurs préfèrent recevoir des liquidités immédiates plutôt que des gains en capital futurs incertains."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Selon la théorie de Miller et Modigliani (proposition de 1961), dans un marché parfait sans taxes, coûts de transaction ou asymétrie d'information, la valeur d'une entreprise dépend uniquement de sa capacité à générer des flux de trésorerie futurs grâce à ses actifs et investissements. Le mode de distribution de ces flux (dividendes ou rachats d'actions) constitue simplement une décision financière neutre qui ne crée ni ne détruit de valeur. Cette neutralité découle du fait que les investisseurs peuvent créer leurs propres dividendes en vendant des actions si nécessaire.",
+      "concept_tested": "Théorie de Miller et Modigliani sur la politique de distribution et les flux de trésorerie disponibles",
+      "difficulty_notes": "La difficulté réside dans la compréhension de la condition théorique des marchés parfaits et la distinction entre la source de valeur (flux de trésorerie) et la méthode de distribution.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la théorie de Miller-Modigliani avec la théorie de l'oiseau dans la main (bird-in-hand theory) de Gordon et Lintner, qui suggère effectivement une préférence des investisseurs pour les dividendes immédiats"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait introduire les imperfections de marché (théorie du signal) alors que Miller-Modigliani supposent explicitement des marchés parfaits sans asymétrie d'information"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait se concentrer sur l'effet mécanique du BPA sans comprendre que sous des conditions de marché parfaites, la valeur totale reste inchangée selon Miller-Modigliani"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:42:58.880465",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:42:58.948627",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de très bonne qualité et répond aux normes requises pour un examen de finance réglementaire canadienne.\n\nATOUTS:\n- Contenu aligné: La question aborde directement la théorie fondamentale de Miller et Modigliani (1961), un sujet clé en finance d'entreprise et en politique de distribution. La terminologie est précise et appropriée.\n- Difficulté calibrée: La question ne peut pas être résolue par simple repérage de mots-clés. Elle exige une compréhension approfondie des hypothèses de marché parfait et de la proposition d'indifférence de M&M, ce qui dépasse la mémorisation.\n- Compétences cognitives: La question teste l'analyse et l'évaluation critique. Les candidats doivent distinguer entre les conditions de marché parfait (proposition M&M) et les réalités du marché (taxes, signaux, asymétries d'information). Cela force une logique d'élimination rigoureuse.\n- Distracteurs de qualité: Chaque distracteur (B, C, D) représente une erreur conceptuelle courante et réaliste: \n  - B: Confusion entre augmentation du BPA mécanique et création de valeur (une erreur typique)\n  - C: Théorie correcte du signal de Spence, mais inapplicable à la proposition M&M stricte\n  - D: Préférence des investisseurs pour les liquidités immédiates (biais comportemental courant)\n- Explication excellent: L'explication explique clairement pourquoi A est correct (dépendance des actifs et investissements, neutralité de la distribution) et justifie implicitement pourquoi les autres approches sont fausses dans le contexte M&M.\n- Clarté: Aucune référence problématique au texte source. La question est autonome et professionnellement formulée. Le français est correct et précis.\n- Pas d'anti-modèles majeurs: Les options varient suffisamment en longueur et en contenu. Aucun pattern de réponse n'est apparent. Les mots absolus ne sont pas utilisés de manière problématique.\n\nAMÉLIORATIONS MINEURES:\n- L'option A pourrait être légèrement plus concise (elle est la plus longue, ce qui pourrait influencer subtilement les candidats), mais la différence n'est pas substantielle.\n- Une mention optionnelle dans l'explication sur pourquoi les distracteurs B, C et D échouent serait pédagogiquement enrichissante (bien que non obligatoire).\n\nRECONNAISSANCE:\nCette question démontre une maîtrise solide de la conception MCQ et est appropriée pour un examen de niveau professionnel ou universitaire avancé en finance réglementaire.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.88,
+          "distractor_quality": 0.82,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.92,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "input_tokens": 2922,
+            "output_tokens": 1199
+          }
+        },
+        "timestamp": "2026-01-09T12:43:31.167119",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 3,
+  "timestamp": "2026-01-09T12:43:35.150171",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

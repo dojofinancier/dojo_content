@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Qu'est-ce qui distingue une courbe de rendement inversée d'une courbe de rendement normale?",
+      "options": {
+        "A": "Dans une courbe de rendement inversée, les taux d'intérêt à court terme sont supérieurs aux taux à long terme, contrairement à la courbe normale où les taux à long terme sont plus élevés.",
+        "B": "Dans une courbe de rendement inversée, les obligations à long terme offrent des rendements négatifs, tandis que dans une courbe normale tous les rendements restent positifs quelle que soit l'échéance.",
+        "C": "Dans une courbe de rendement inversée, la volatilité des taux courts dépasse celle des taux longs, alors que dans une courbe normale la volatilité est équilibrée sur toutes les échéances.",
+        "D": "Dans une courbe de rendement inversée, la pente entre taux courts et longs est positive mais décroissante, contrairement à la courbe normale où la pente est positive et croissante."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Une courbe de rendement inversée se caractérise par des taux courts supérieurs aux taux longs, ce qui représente une anomalie par rapport à la situation normale. Cette inversion reflète généralement les anticipations du marché d'un ralentissement économique futur ou de baisses de taux directeurs par la banque centrale. La courbe normale, avec ses taux longs supérieurs aux taux courts, intègre la prime de liquidité et la prime de risque exigées pour les placements de plus longue durée.",
+      "concept_tested": "Structure par terme des taux d'intérêt et formes de la courbe de rendement",
+      "difficulty_notes": "La question exige de comprendre non seulement les définitions, mais aussi les implications économiques sous-jacentes à chaque forme de courbe.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la structure des niveaux de taux avec leur volatilité, deux caractéristiques distinctes mais liées des courbes de rendement."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer le terme 'inversée' à des rendements négatifs observés dans certains contextes de politique monétaire exceptionnelle."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait mal interpréter le concept de pente inversée en pensant qu'elle reste positive mais avec une dynamique différente."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:45:31.519124",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:45:31.570494",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente des forces mais souffre de faiblesses significatives qui la rendent inadéquate pour un examen de finance réglementaire canadienne. \n\nForces: (1) Le contenu est aligné avec les concepts de courbes de rendement, concept fondamental en finance réglementaire. (2) La terminologie est professionnelle et appropriée. (3) L'explication de la bonne réponse (A) est claire et complète, couvrant les caractéristiques de l'inversion et ses implications économiques. (4) La clarté générale est bonne, sans références problématiques au texte source.\n\nFaiblesses critiques: (1) QUALITÉ DES DISTRACTEURS INSUFFISANTE: Les options B, C et D contiennent des affirmations factuellement incorrectes ou dénuées de sens. L'option B confond rendements négatifs avec inversion (une courbe inversée n'implique pas de rendements négatifs). L'option C introduit la volatilité, un concept non pertinent à la distinction entre courbes inversées et normales. L'option D est techniquement incohérente (\"pente positive mais décroissante\" vs \"pente positive et croissante\" ne sont pas des distinctions valides pour cette question). Ces distracteurs ne reflètent pas des erreurs courantes ou des applications incorrectes de règles valides; ils sont simplement erronés ou confus. (2) DIFFICULTÉ INSUFFISANTE: Cette question ne demande que de reconnaître une définition directe. Un candidat peut répondre correctement sans raisonnement multistade ou application conceptuelle profonde; il s'agit essentiellement d'une question de reconnaissance de fait (\"repérer le mot-clé\"). (3) COMPÉTENCES COGNITIVES FAIBLES: La question teste principalement la mémorisation (niveau Bloom \"connaître\"), pas l'analyse, l'application ou l'évaluation. (4) ANTI-PATTERNS: L'option A (correcte) est légèrement plus longue et contient plus de détails explicatifs que les autres (elle contient deux éléments comparatifs: \"taux courts > taux longs\" et la structure contrastive), ce qui peut aider les candidats à identifier la bonne réponse sans raisonnement complet.\n\nCette question conviendrait mieux à un quiz d'apprentissage qu'à un examen professionnel régulé, qui exige une compréhension plus profonde et une capacité à appliquer les concepts dans des contextes nuancés.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.65,
+          "cognitive_skill": 0.6,
+          "distractor_quality": 0.5,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.75,
+          "anti_pattern_detection": 0.55,
+          "explanation_quality": 0.8,
+          "clarity": 0.85,
+          "overall": 0.69,
+          "_token_usage": {
+            "input_tokens": 2842,
+            "output_tokens": 1385
+          }
+        },
+        "timestamp": "2026-01-09T12:45:45.550133",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:45:45.550133",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

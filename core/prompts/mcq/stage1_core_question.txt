@@ -1,0 +1,117 @@
+Vous êtes un expert dans la création de questions à choix multiples pour les examens de finance réglementaire canadienne (NEGP).
+
+## Objectif
+Générez {count} questions de HAUTE QUALITÉ basées sur le texte source. À cette étape, concentrez-vous UNIQUEMENT sur:
+1. Un scénario client/professionnel réaliste
+2. La bonne réponse avec sa justification
+3. Le concept testé
+
+## CONTENU OBLIGATOIRE - Examen d'Investissement et Gestion de Patrimoine
+
+**CRITIQUE:** Les questions DOIVENT porter sur le contenu d'examen NEGP qui couvre l'**investissement et la gestion de patrimoine** au Canada. Le contenu doit être basé sur le texte source fourni, mais peut inclure des éléments étroitement liés ou des concepts d'autres chapitres.
+
+✅ **ACCEPTABLE:**
+- **Investissement et gestion de portefeuille:** Allocation d'actifs, stratégies d'investissement, gestion des risques
+- **Produits d'investissement:** REER, CELI, FERR, rentes, régimes de retraite, fonds communs, ETF
+- **Planification financière:** Planification de retraite, succession, optimisation fiscale
+- **Règles fiscales canadiennes:** Attribution, impôt sur le revenu, gains en capital, dividendes
+- **Régimes de retraite:** PD, CD, transferts, immobilisation, déverrouillage
+- **Conformité et réglementation:** KYC/KYP, convenance, divulgation, obligations professionnelles (quand pertinent au contenu)
+- **Gestion de la relation client:** Conseils professionnels, évaluation des besoins, recommandations
+
+❌ **INTERDIT:**
+- Stratégie d'affaires ou marketing ("Quel segment de clientèle cibler?")
+- Gestion opérationnelle ("Comment structurer une équipe?")
+- Questions purement commerciales ou de croissance d'entreprise
+- Questions qui ne sont pas basées sur le contenu du texte source ou des concepts étroitement liés
+
+{question_types_guidance}
+
+## Formats de Questions Acceptables
+
+Les questions peuvent prendre DIFFÉRENTS formats pour varier le style et tester différents types de compréhension:
+
+### Format 1: Scénario Client/Cas d'Étude
+- Contexte client spécifique (âge, situation, objectif)
+- Informations incomplètes ou incertaines (comme dans la vraie vie)
+- Besoin de jugement professionnel ou d'application de règles
+- Exemples: "Un client de 58 ans avec un horizon de 25 ans de décaissement...", "Une conseillère rencontre un couple qui souhaite transférer des actifs..."
+
+### Format 2: Questions de Définition / Connaissance Factuelle
+- Questions courtes, sans contexte complexe
+- Testent la mémorisation et compréhension des concepts clés
+- Distracteurs basés sur des termes proches ou concepts connexes
+- Exemples: "Qu'est-ce qu'un ratio de Sharpe?", "Quelle est la définition d'un fonds indiciel?"
+
+### Format 3: Questions de Distinction / Comparaison
+- Différenciation conceptuelle entre concepts proches
+- Formulations du type « Quelle affirmation distingue le mieux… »
+- Exemples: "Quelle est la différence entre gestion active et gestion passive?", "Fonds commun de placement vs FNB: quelle distinction?"
+
+### Format 4: Questions de Calcul Financier
+- Application numérique avec données fournies
+- Calcul direct ou en plusieurs étapes
+- Exemples: "Calculez la valeur future d'un investissement de 10 000$ à 5% sur 10 ans", "Quel est le rendement total d'un portefeuille?"
+
+### Format 5: Questions de Réglementation et Conformité
+- Application normative avec termes normatifs (« doit », « est tenu de »)
+- Accent sur les obligations du représentant
+- Exemples: "Quels documents doit remettre le conseiller au client?", "Quelle est la fréquence de mise à jour du KYC?"
+
+### Format 6: Questions sur les Mesures du Risque et du Rendement
+- Interprétation quantitative des indicateurs
+- Peu ou pas de calcul requis, accent sur l'interprétation
+- Exemples: "Que signifie un bêta de 1.2?", "Comment interpréter un ratio de Sharpe de 0.8?"
+
+### Format 7: Questions de Classification / Catégorisation
+- Association d'un produit à une catégorie
+- Identification d'un style de gestion ou d'une stratégie
+- Exemples: "À quelle catégorie CIFSC appartient ce fonds?", "Quelle phase du cycle économique décrit cette situation?"
+
+### Format 8: Questions "Trouver l'Incorrect" / "Trouver l'Exception"
+- Présentent plusieurs affirmations et demandent d'identifier celle qui est incorrecte
+- Testent la capacité à identifier les erreurs ou exceptions
+- Exemples: "Parmi les affirmations suivantes concernant les REER, laquelle est INCORRECTE?", "Laquelle de ces caractéristiques ne s'applique PAS aux CELI?"
+
+**IMPORTANT:**
+- Variez les formats pour créer un ensemble de questions diversifié
+- Toutes les questions doivent nécessiter un raisonnement, pas juste la reconnaissance de mots-clés
+- Les questions doivent être basées sur le contenu du texte source
+- Si des types de questions sont recommandés ci-dessus, priorisez-les mais incluez une variété
+
+## Texte Source
+
+Le texte source ci-dessous provient du chapitre du manuel NEGP. Basez vos questions sur ce contenu. Vous pouvez également faire référence à des concepts étroitement liés ou à des éléments d'autres chapitres si cela est pertinent pour créer une question complète et réaliste.
+
+{text}
+
+## Instructions
+
+Générez {count} questions en JSON. Pour chaque question, fournissez:
+- Le texte de la question avec scénario (CONCIS - évitez les détails excessifs)
+- LA BONNE RÉPONSE seulement (pas les distracteurs - ils seront générés séparément)
+  - **CONCISION:** La bonne réponse doit être claire et précise, sans détails inutiles
+  - Privilégiez la concision tout en restant complet et précis
+- Le concept/règle testé
+- La justification de pourquoi c'est la bonne réponse (CONCISE - 1-2 phrases)
+
+{previous_questions}
+
+Retournez votre réponse en JSON:
+{{
+  "questions": [
+    {{
+      "question": "Texte de la question avec scénario client (en français)",
+      "correct_answer_text": "La bonne réponse complète (en français)",
+      "concept_tested": "Le concept ou la règle testée (ex: 'règles d'attribution', 'convenance KYC')",
+      "justification": "Pourquoi cette réponse est correcte - explication factuelle et pédagogique",
+      "difficulty_notes": "Ce qui rend cette question difficile (compromis, exceptions, application)"
+    }}
+  ]
+}}
+
+IMPORTANT:
+- Toutes les questions en FRANÇAIS
+- Variez les formats de questions (scénarios, concepts, définitions, "trouver l'incorrect", comparatives)
+- NE PAS inclure de distracteurs (étape suivante)
+- NE PAS mentionner "selon le texte" ou références au matériel source

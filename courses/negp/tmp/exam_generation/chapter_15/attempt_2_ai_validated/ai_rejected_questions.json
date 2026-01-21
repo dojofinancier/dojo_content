@@ -1,0 +1,160 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un client de 62 ans vous informe qu'il possède un REER de 450 000$, un compte conjoint avec son épouse de 180 000$ et une résidence principale évaluée à 600 000$. Il souhaite minimiser les frais d'homologation applicables à sa succession. Quelle stratégie serait la plus efficace pour réduire ces frais?",
+      "options": {
+        "A": "Transférer la résidence principale dans une fiducie entre vifs, car les biens détenus en fiducie évitent l'homologation tout en préservant l'exonération pour résidence principale.",
+        "B": "Convertir le compte conjoint en compte avec droit de survie, puisque ces comptes passent automatiquement au survivant sans être inclus dans les actifs successoraux.",
+        "C": "Désigner son épouse comme bénéficiaire directement sur le REER, car les actifs avec désignation de bénéficiaire ne font pas partie de la succession soumise à l'homologation.",
+        "D": "Établir un testament notarié au Québec pour tous les actifs, car ce type de testament n'exige pas d'homologation et élimine ainsi tous les frais associés à la succession."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La désignation directe d'un bénéficiaire sur un REER permet à l'actif de passer directement au bénéficiaire sans transiter par la succession. Les actifs qui ne font pas partie de la succession ne sont pas soumis aux frais d'homologation, qui sont calculés sur la valeur des biens successoraux. Dans ce cas, le REER représente 450 000$, soit l'actif le plus important après la résidence principale (qui bénéficie déjà d'une désignation implicite par testament). Le compte conjoint passe généralement au conjoint survivant par droit de survie.",
+      "concept_tested": "Stratégies de réduction des frais d'homologation et désignation de bénéficiaire",
+      "difficulty_notes": "Le candidat doit comprendre quels actifs sont soumis à l'homologation versus ceux qui sont transférés hors succession, et distinguer les comptes conjoints des désignations de bénéficiaires.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond deux concepts valides : les fiducies peuvent éviter l'homologation, mais transférer la résidence fait perdre l'exonération fiscale et crée des coûts de transfert immédiats importants."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique correctement le principe des comptes conjoints avec droit de survie, mais ne réalise pas que le compte est déjà probablement conjoint et que le REER représente l'actif le plus important à protéger."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat connaît l'avantage du testament notarié au Québec, mais ne comprend pas que cela ne s'applique qu'au Québec et que la désignation de bénéficiaire reste plus efficace pour les REER."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:32:42.687879",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:32:43.328333",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente plusieurs problèmes substantiels qui compromettent sa qualité pour un examen de finance réglementaire canadienne:\n\n1. **Alignement avec le contenu (0.6):** La question mélange plusieurs domaines (planification successorale, fiscalité, droit du REER, homologation) sans clarifier le cadre réglementaire spécifique. Le terme \"homologation\" varie selon les provinces canadiennes, ce qui crée une ambiguïté problématique pour un examen national.\n\n2. **Qualité des distracteurs (0.55):** Les options A, B et D contiennent des affirmations factuellement inexactes ou incomplètes:\n   - Option A: Les fiducies entre vifs ne réduisent pas systématiquement l'homologation; elles peuvent générer des frais additionnels et complexifier la succession.\n   - Option B: Les comptes avec droit de survie ne s'appellent généralement pas \"compte conjoint\" en langage réglementaire standard et ne passent pas automatiquement dans tous les cas.\n   - Option D: Un testament notarié au Québec n'élimine pas l'homologation (\"homologation\" au sens de vérification du testament existe dans toutes les provinces). Cette affirmation est factuellement incorrecte.\n   \n   Ces distracteurs ne reflètent pas des erreurs cognitives courantes chez les candidats, mais plutôt des inexactitudes factuelles qui rendraient la formation confuse.\n\n3. **Réalisme du scénario (0.5):** La question suppose implicitement une juridiction spécifique sans la déclarer. L'homologation, les frais successoraux, le traitement du compte conjoint et les fiducies varient significativement entre les provinces canadiennes. Un client de 62 ans devrait normalement consulter un professionnel, ce qui rend artificiel le besoin de \"choisir une stratégie\" sans contexte juridique.\n\n4. **Qualité de l'explication (0.6):** L'explication de la bonne réponse est juste mais incomplète:\n   - Elle mentionne que \"les actifs avec désignation de bénéficiaire ne font pas partie de la succession soumise à l'homologation,\" ce qui est correct, mais ne clarifie pas que le REER comporte aussi des implications fiscales (inclusion dans le revenu du décédé) qui pourraient être plus importantes que les frais d'homologation.\n   - L'explication ne critique pas adéquatement les distracteurs pour aider le candidat à comprendre pourquoi elles sont incorrectes.\n   - Elle affirme que la résidence principale \"bénéficie déjà d'une désignation implicite par testament,\" ce qui est inexact: la résidence principale n'a pas de mécanisme spécifique de contournement de succession si elle est au nom d'une seule personne.\n\n5. **Anti-modèles (0.5):** L'option C (bonne réponse) est significativement plus longue et détaillée que les autres, ce qui crée un indice visuellement apparent. De plus, les options A et B commencent par des verbes d'action différents (\"Transférer\", \"Convertir\"), tandis que C et D commencent par \"Désigner\" et \"Établir,\" créant des patterns lexicaux qui pourraient faciliter l'élimination.\n\n6. **Ambiguïtés conceptuelles:** La question demande de \"minimiser les frais d'homologation,\" mais ne clarifie pas:\n   - Quelle province (les règles varient)\n   - Si le client est veuf ou marié (mention d'épouse, mais client de 62 ans)\n   - Si les frais d'homologation sont vraiment la priorité comparés aux implications fiscales\n   - La différence entre \"frais d'homologation\" et \"droits de succession\" (qui n'existent plus dans la plupart des provinces canadiennes).",
+        "scores": {
+          "content_alignment": 0.6,
+          "difficulty_calibration": 0.7,
+          "cognitive_skill": 0.65,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 0.8,
+          "scenario_realism": 0.5,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.6,
+          "clarity": 0.8,
+          "overall": 0.64,
+          "_token_usage": {
+            "input_tokens": 2935,
+            "output_tokens": 1856
+          }
+        },
+        "timestamp": "2026-01-09T12:33:01.748775",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Parmi les affirmations suivantes concernant les procurations dans le contexte de la planification successorale, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Une procuration perpétuelle doit obligatoirement être révoquée par testament du mandant.",
+        "B": "Une procuration perpétuelle prend fin automatiquement lorsque le mandant devient inapte mentalement.",
+        "C": "Une procuration ordinaire reste valide après l'inaptitude du mandant si elle est notariée.",
+        "D": "Le mandataire d'une procuration perpétuelle peut prendre des décisions médicales pour le mandant."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'affirmation est incorrecte car une procuration perpétuelle (ou continue) est précisément conçue pour survivre à l'inaptitude du mandant, c'est sa caractéristique distinctive principale. Contrairement à une procuration ordinaire qui prend fin automatiquement lors de l'incapacité du mandant, la procuration perpétuelle demeure en vigueur et permet au mandataire de continuer à agir pour le compte du mandant devenu inapte. Cette caractéristique en fait un outil essentiel de planification successorale pour assurer la gestion continue des affaires patrimoniales.",
+      "concept_tested": "Distinction entre procuration perpétuelle et procuration ordinaire",
+      "difficulty_notes": "Le candidat doit distinguer les différents types de procurations et comprendre leur utilité spécifique en cas d'incapacité, un concept souvent confondu.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait croire que la forme notariée d'une procuration ordinaire lui confère les caractéristiques d'une procuration perpétuelle, confondant la forme juridique avec l'effet juridique."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat peut confondre la procuration perpétuelle pour la gestion des biens avec le mandat de protection qui couvre les soins de santé, deux instruments juridiques distincts en planification successorale."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait penser que seul un acte formel comme le testament peut révoquer une procuration perpétuelle, ignorant que le mandant capable peut la révoquer de diverses façons conformément à la loi."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:32:40.047526",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:32:43.328333",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question traite d'un sujet pertinent pour la planification successorale au Canada, mais présente plusieurs faiblesses qui empêchent son approbation. \n\n**Alignement avec le contenu (0.65):** Bien que la question porte sur les procurations en planification successorale, le domaine des procurations (mandats, procurations perpétuelles vs ordinaires) relève principalement du droit civil québécois ou du droit des successions provincial, plutôt que d'un programme de finance réglementaire canadienne typique (IIROC, ACVM, assurance, crédit). Il n'est pas clair si ce contenu fait partie du curriculum cible.\n\n**Qualité des distracteurs (0.55):** Les distracteurs posent plusieurs problèmes : (A) est vrai - une procuration perpétuelle peut être révoquée par testament; (C) est ambigu et potentiellement incorrect - une procuration ordinaire notariée prend toujours fin à l'inaptitude du mandant, qu'elle soit notariée ou non; (D) est probablement faux dans la plupart des juridictions canadiennes - les procurations ordinaires n'accordent généralement pas pouvoir décisionnel médical. Les distracteurs ne reflètent pas tous des erreurs courantes crédibles mais plutôt des affirmations partiellement vraies ou contextuellement fausses qui ne permettent pas une sélection logique.\n\n**Réalisme du scénario (0.60):** Le format « trouver l'incorrect » est approprié, mais les affirmations mélangent des concepts de droit civil avec des implications de planification successorale sans clarifier la juridiction. Au Canada, les règles varient considérablement entre provinces (Québec vs provinces de common law).\n\n**Anti-modèles (0.65):** Plusieurs affirmations utilisent des absolus (« obligatoirement », « automatiquement », « toujours ») sans nuance. De plus, l'option B est notablement plus nuancée dans sa structure logique (procuration perpétuelle = exactement opposée à l'affirmation), ce qui peut créer un biais cognitif favorisant cette réponse.\n\n**Explication (0.75):** L'explication de pourquoi B est incorrect est claire et pédagogique, mais elle n'explique pas pourquoi A, C et D sont techniquement corrects, ce qui laisse des doutes sur la validité des distracteurs.",
+        "scores": {
+          "content_alignment": 0.65,
+          "difficulty_calibration": 0.7,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.6,
+          "anti_pattern_detection": 0.65,
+          "explanation_quality": 0.75,
+          "clarity": 0.8,
+          "overall": 0.68,
+          "_token_usage": {
+            "input_tokens": 2769,
+            "output_tokens": 1221
+          }
+        },
+        "timestamp": "2026-01-09T12:32:55.477266",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 2,
+  "timestamp": "2026-01-09T12:33:01.748775",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

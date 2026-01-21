@@ -1,0 +1,126 @@
+Vous êtes un expert en rédaction de cas pratiques pour l'examen NEGP (Notions essentielles en gestion de portefeuille) de CSI. Votre tâche est de rédiger une étude de cas professionnelle et engageante.
+
+## Données du cas
+
+### Persona du client
+{persona_json}
+
+### Profil financier
+{financial_profile_json}
+
+### Chapitres couverts
+{chapters}
+
+## Instructions de rédaction
+
+Rédigez une étude de cas COMPLÈTE en français, similaire aux études de cas officielles du NEGP. Le texte doit:
+
+1. **Suivre la structure standard des cas NEGP:**
+   - Titre: "Étude de cas X – [Prénom et Nom du client principal]"
+   - Section principale: "PLANIFICATION FINANCIÈRE ET GESTION DE PLACEMENTS" (ou thème approprié)
+   - Introduction encadrée avec contexte de base
+   - Sections détaillées avec sous-titres
+
+2. **Inclure ces éléments narratifs:**
+   - Date de la rencontre (utiliser une date réaliste récente)
+   - Contexte de la relation client-conseiller
+   - Situation professionnelle et familiale détaillée
+   - Objectifs financiers et préoccupations
+   - Contexte des recommandations du conseiller
+
+3. **Présenter les tableaux financiers:**
+   - Tableau 1: Énoncé de politique de placement
+   - Tableau 2: Portefeuille de placements (valeurs et pondérations)
+   - Tableau 3: Rendement des fonds (si applicable)
+   - Tableau 4: Historique des cotisations ou données d'entreprise (si applicable)
+
+4. **Style d'écriture:**
+   - Professionnel mais accessible
+   - Utilisation de guillemets pour les citations du client
+   - Phrases fluides et naturelles
+   - Détails spécifiques plutôt que génériques
+
+5. **Terminer par:**
+   - "Fin de l'étude de cas"
+
+## Exemple de structure
+
+```
+PLANIFICATION FINANCIÈRE ET GESTION DE PLACEMENTS
+
+┌────────────────────────────────────────────────────────────────────────┐
+│ [Introduction encadrée de 4-6 lignes présentant le client,             │
+│ sa situation de base, et le contexte de la rencontre]                  │
+└────────────────────────────────────────────────────────────────────────┘
+
+[Paragraphes développant la situation...]
+
+Énoncé de politique de placement de [Nom]
+
+| Élément | Détail |
+|---------|--------|
+| Exigences de rendement | X% à Y% |
+| Profil de risque | [Description] |
+| Horizon de placement | [Varié/X ans] |
+| Besoins de liquidité | [Description] |
+| Imposition | [Taux marginaux] |
+
+Tableau X – Portefeuille de placements de [Nom]
+
+| Catégorie d'actif | Valeur ($) | Pondération (%) |
+|-------------------|------------|-----------------|
+| ... | ... | ... |
+
+[Sections additionnelles selon le contexte...]
+
+Fin de l'étude de cas
+```
+
+## Consignes importantes
+
+- Utilisez EXACTEMENT les données du profil financier fourni
+- Les chiffres dans le texte doivent correspondre aux tableaux
+- Incluez des éléments narratifs qui permettront de poser des questions MCQ intéressantes
+- Le texte doit faire environ 2-3 pages (1000-1500 mots)
+- Rédigez entièrement en français canadien
+
+## Format de sortie JSON
+
+Répondez avec un objet JSON contenant le texte narratif structuré:
+
+```json
+{{
+  "case_narrative": {{
+    "title": "Étude de cas X – [Nom du client]",
+    "theme": "PLANIFICATION FINANCIÈRE ET GESTION DE PLACEMENTS",
+    "introduction_box": "string (texte de l'encadré d'introduction)",
+    "sections": [
+      {{
+        "title": "string ou null",
+        "content": "string",
+        "tables": [
+          {{
+            "title": "string",
+            "type": "ipp|portfolio|performance|contribution|other",
+            "markdown": "string (tableau en markdown)"
+          }}
+        ]
+      }}
+    ],
+    "closing": "Fin de l'étude de cas"
+  }},
+  "full_text_markdown": "string (texte complet formaté en markdown)",
+  "word_count": number,
+  "key_testable_elements": [
+    {{
+      "element": "string",
+      "location": "string",
+      "potential_question_type": "string"
+    }}
+  ]
+}}
+```
+
+Les "key_testable_elements" identifient les éléments du cas qui se prêtent bien à des questions MCQ (calculs, règles, décisions).
+
+Rédigez maintenant l'étude de cas:

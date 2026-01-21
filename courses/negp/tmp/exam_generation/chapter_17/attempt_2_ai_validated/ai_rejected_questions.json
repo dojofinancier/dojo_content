@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0003",
+      "question": "Marc envisage d'intégrer des critères d'investissement responsable dans son portefeuille. Quels sont les trois piliers principaux qu'il devrait considérer dans cette approche?",
+      "options": {
+        "A": "La rentabilité, la liquidité et la solvabilité financière",
+        "B": "La diversification, l'horizon temporel et la tolérance au risque",
+        "C": "Les actions, les obligations et les produits alternatifs",
+        "D": "Les questions environnementales, sociales et de gouvernance (ESG)"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. L'investissement responsable repose sur les trois piliers ESG : l'environnement (changements climatiques, gestion des ressources), le social (droits humains, conditions de travail, relations communautaires) et la gouvernance (éthique, rémunération des dirigeants, structure du conseil). Ces critères permettent d'évaluer les pratiques durables des entreprises au-delà des seuls indicateurs financiers. L'intégration ESG vise à identifier les risques et opportunités non financiers qui peuvent influencer la performance à long terme.",
+      "concept_tested": "Investissement responsable et critères ESG",
+      "difficulty_notes": "Le candidat doit connaître les trois composantes ESG et comprendre qu'elles forment un cadre intégré pour l'investissement responsable, au-delà de simples exclusions sectorielles.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les critères ESG de l'investissement responsable avec les critères traditionnels d'analyse financière fondamentale, qui sont effectivement importants mais ne constituent pas les piliers de l'approche responsable"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Ces trois éléments sont effectivement des piliers essentiels de la planification de portefeuille et de la politique de placement, mais ils relèvent de la gestion traditionnelle plutôt que de l'approche d'investissement responsable spécifique"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les piliers conceptuels de l'investissement responsable avec les catégories d'actifs principales d'un portefeuille, bien que ces classes d'actifs soient importantes pour la construction de portefeuille"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:37:15.524431",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:37:15.594774",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente plusieurs faiblesses significatives qui la rendent inadéquate pour un examen de finance réglementaire canadienne :\n\n1. **Alignement avec le contenu (0.6)** : Bien que le concept ESG soit pertinent en finance réglementaire, la question formule de manière vague les \"trois piliers principaux\" que Marc \"devrait considérer\". Elle ne spécifie pas le contexte réglementaire canadien (OSC, ACVM, ou exigences spécifiques) ni ne mentionne d'où provient cette directive. La question semble être une définition générale plutôt qu'une application de règles canadiennes.\n\n2. **Calibration de difficulté (0.5)** : La question est excessivement simple et de nature purement définitionnelle. Il suffit de mémoriser les trois piliers ESG pour répondre correctement. Aucune interprétation, application ou raisonnement multi-étapes n'est nécessaire. Un candidat peut trouver la bonne réponse en 15 secondes simplement en repérant le mot-clé \"ESG\". Cela ne teste pas les compétences requises pour les examens de finance réglementaire.\n\n3. **Ciblage des compétences cognitives (0.5)** : La question ne teste que la connaissance factuelle/la mémorisation (niveau Bloom : \"Remembering\"), pas l'application ou l'analyse. Elle ne force pas la logique d'élimination ni n'exige un raisonnement complexe. Aucune évaluation de la capacité du candidat à appliquer les critères ESG dans une situation réelle n'est effectuée.\n\n4. **Qualité des distracteurs (0.4)** : Les distracteurs A, B et C ne sont pas des erreurs courantes ou des concepts mal appliqués. Ce sont simplement d'autres ensembles de facteurs d'investissement. Les distracteurs manquent de plausibilité :\n   - L'option A (rentabilité, liquidité, solvabilité) mélange des concepts d'analyse financière avec un contexte d'investissement responsable, ce qui n'est pas une vraie confusion.\n   - L'option B (diversification, horizon temporel, tolérance au risque) est une liste de facteurs de gestion de portefeuille standard, non liée à \"l'investissement responsable\".\n   - L'option C (actions, obligations, produits alternatifs) est une classification d'actifs, totalement hors de propos.\n   Aucune de ces options ne représente une confusion réaliste ou une application incorrecte d'une règle.\n\n5. **Précision numérique (1.0)** : Aucun calcul n'est impliqué. Les informations fournies sont claires et sans ambiguïté.\n\n6. **Réalisme du scénario (0.7)** : Le scénario est basique mais acceptable. Marc est un candidat, mais la situation manque de contexte professionnel réaliste (pourquoi envisage-t-il ESG ? Y a-t-il des contraintes ou des objectifs spécifiques ?). La question n'imite pas les dilemmes ou les décisions réelles que les professionnels de la finance réglementaire rencontrent.\n\n7. **Détection des anti-modèles (0.6)** : La bonne réponse (option D) est légèrement plus longue que les autres mais n'est pas excessivement disproportionnée. Elle contient une explication parenthétique (ESG) qui justifie la longueur. Cela ne constitue pas un anti-modèle majeur, mais la longueur différente est notable.\n\n8. **Qualité de l'explication (0.8)** : L'explication est claire, complète et pédagogique. Elle explique bien pourquoi la bonne réponse est correcte, fournit des exemples pour chaque pilier (changements climatiques, droits humains, structure du conseil) et justifie l'approche ESG. Cependant, elle ne discute pas pourquoi les distracteurs sont faux, bien que ce ne soit pas strictement obligatoire.\n\n9. **Clarté et lisibilité (0.8)** : La question est rédigée en français correct et est professionnelle. Aucune référence à un \"texte source\" n'est détectée. La formulation est compréhensible.\n\n**Problème majeur global** : Cette question teste uniquement la mémorisation d'une définition ESG, pas la compréhension de la réglementation canadienne en matière de finance ou l'application des critères ESG. Elle ne convient pas à un examen de finance réglementaire canadienne qui devrait exiger une application pratique et une compréhension du contexte réglementaire spécifique (ACVM, OSC, divulgations, responsabilités fiduciaires).",
+        "scores": {
+          "content_alignment": 0.6,
+          "difficulty_calibration": 0.5,
+          "cognitive_skill": 0.5,
+          "distractor_quality": 0.4,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.6,
+          "explanation_quality": 0.8,
+          "clarity": 0.8,
+          "overall": 0.63,
+          "_token_usage": {
+            "input_tokens": 2734,
+            "output_tokens": 2009
+          }
+        },
+        "timestamp": "2026-01-09T12:37:34.416976",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:37:34.418784",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

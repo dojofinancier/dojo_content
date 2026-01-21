@@ -1,0 +1,233 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Qu'est-ce qui distingue le mieux l'éthique de la simple conformité réglementaire dans le secteur des services financiers?",
+      "options": {
+        "A": "L'éthique représente les standards minimaux imposés par les autorités de régulation, alors que la conformité réglementaire reflète les valeurs personnelles des professionnels financiers.",
+        "B": "L'éthique fournit un cadre pour guider le comportement dans les situations où aucune règle ne s'applique, alors que la conformité réglementaire représente le strict minimum exigé.",
+        "C": "L'éthique s'applique uniquement aux situations explicitement couvertes par les codes de conduite professionnels, tandis que la conformité couvre tous les autres aspects des services financiers.",
+        "D": "L'éthique se concentre sur le respect des lois et règlements en vigueur, tandis que la conformité réglementaire inclut les principes moraux qui dépassent les exigences légales minimales."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'éthique constitue un cadre de valeurs et de principes qui guide les décisions professionnelles même lorsqu'aucune règle explicite n'existe, particulièrement dans les zones grises. La conformité réglementaire, quant à elle, représente le seuil minimal obligatoire établi par les lois et règlements. L'éthique va donc au-delà de la simple conformité en encourageant les professionnels à agir dans l'intérêt supérieur des clients et parties prenantes, même quand la loi ne l'exige pas explicitement.",
+      "concept_tested": "Distinction entre éthique et conformité réglementaire",
+      "difficulty_notes": "La distinction est subtile car les deux concepts semblent liés à la bonne conduite professionnelle, mais l'un est prescriptif tandis que l'autre est un cadre de jugement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce distracteur inverse les définitions d'éthique et de conformité, une confusion courante chez les candidats qui associent l'éthique aux règles formelles"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option inverse complètement les deux concepts, attirant les candidats qui n'ont pas bien assimilé que l'éthique dépasse les minimums réglementaires"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ce distracteur limite incorrectement l'éthique aux seules situations codifiées, négligeant sa portée plus large dans les zones grises sans règles spécifiques"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:06:13.387755",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:06:32.382079",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et appropriée pour un examen de finance réglementaire canadienne. Elle teste une distinction conceptuelle fondamentale entre l'éthique et la conformité, un élément clé des programmes de normes de conduite professionnelle au Canada.\n\nPoints forts:\n- La question aborde un concept central dans les exigences réglementaires canadiennes (CSA, MFDA, AMF)\n- Le langage est professionnel et clair sans référence directe au matériel source\n- La bonne réponse (B) est substantiellement meilleure que les distracteurs et reflète la doctrine réglementaire canadienne selon laquelle l'éthique va au-delà de la simple conformité\n- L'explication est pédagogique, complète et aide à comprendre le concept fondamental\n- Les distracteurs incluent des erreurs courantes: inversion des concepts (A), confusion des champs d'application (C), inversion complète des définitions (D)\n- Le temps requis pour répondre est réaliste (60-90 secondes avec réflexion)\n- Aucune donnée numérique n'est requise, ce qui est approprié pour une question conceptuelle\n\nPoints à améliorer légèrement:\n- L'option A contient une inversion relativement évidente des concepts (les standards minimaux = conformité, pas éthique), ce qui pourrait la rendre trop facile à éliminer. Cependant, c'est une erreur réaliste que certains candidats mal préparés pourraient commettre.\n- L'option C est également basée sur une compréhension incorrecte mais elle pourrait bénéficier d'une formulation légèrement plus plausible pour mieux discriminer les candidats moyens.\n- L'explication ne détaille pas explicitement pourquoi chaque distracteur est incorrect, bien que ce soit optionnel. Une brève justification des distracteurs aurait pu enrichir la valeur pédagogique.\n\nLa question fonctionne bien pour tester la compréhension des normes de conduite professionnelle et éthique dans le contexte réglementaire canadien.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.83,
+          "_token_usage": {
+            "input_tokens": 2858,
+            "output_tokens": 1099
+          }
+        },
+        "timestamp": "2026-01-09T12:06:43.513867",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller en gestion de patrimoine rencontre une situation complexe impliquant un conflit d'intérêts potentiel avec un client. Aucune règle précise de l'OCRI ne couvre cette situation exacte. Comment le conseiller devrait-il aborder cette situation?",
+      "options": {
+        "A": "S'abstenir de toute action jusqu'à ce qu'une règle spécifique soit établie par l'OCRI pour couvrir cette situation particulière.",
+        "B": "Documenter la situation et procéder selon les pratiques habituelles de l'industrie, en s'alignant sur ce que font les autres conseillers.",
+        "C": "Appliquer les principes éthiques pour guider son comportement et agir dans l'intérêt supérieur du client, même si aucune règle spécifique ne s'applique.",
+        "D": "Consulter immédiatement l'OCRI pour obtenir une interprétation officielle de la situation avant de prendre toute décision ou action."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les principes éthiques constituent le fondement de la conduite professionnelle et sont conçus précisément pour guider les conseillers dans les zones grises où aucune règle spécifique n'existe. Dans toute situation de conflit d'intérêts potentiel, le conseiller doit toujours privilégier l'intérêt supérieur du client, ce qui représente un principe éthique fondamental. Cette approche permet au professionnel d'agir avec intégrité même en l'absence de directive réglementaire explicite.",
+      "concept_tested": "Application des principes éthiques en l'absence de règles",
+      "difficulty_notes": "Le candidat pourrait être tenté de choisir une réponse axée uniquement sur la consultation juridique ou l'attente d'une directive, ignorant le rôle actif des principes éthiques.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'en l'absence de règle claire, il faut systématiquement consulter l'organisme de réglementation, ce qui semble prudent mais n'est pas toujours pratique ni requis."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'absence de règle spécifique avec l'impossibilité d'agir, alors que les principes éthiques permettent justement de combler ces lacunes réglementaires."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que les pratiques courantes de l'industrie suffisent comme guide, alors que seuls les principes éthiques et l'intérêt du client doivent primer dans un conflit potentiel."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:06:13.199426",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:06:32.382079",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est bien construite et répond aux normes de qualité pour un examen de finance réglementaire canadienne. Elle teste efficacement la compréhension des principes éthiques fondamentaux et la capacité à appliquer un raisonnement éthique dans des situations ambiguës, ce qui est essentiel pour les professionnels en gestion de patrimoine. Le scénario du conflit d'intérêts est réaliste et professionnel. La question force les candidats à distinguer entre l'application des règles prescriptives et l'application des principes éthiques fondamentaux, ce qui démontre une compétence cognitive plus élevée. La langue est correcte et professionnelle. L'explication de la bonne réponse justifie clairement pourquoi C est correcte en mettant l'accent sur les principes éthiques comme fondement de la conduite professionnelle. Les distracteurs sont plausibles et basés sur des erreurs conceptuelles courantes: A représente une passivité inappropriée; B propose une conformité aux pratiques du marché plutôt qu'aux principes; D suggère une dépendance bureaucratique excessive. La difficulté est appropriée pour un examen réglementaire, nécessitant environ 60-90 secondes et exigeant une application de concepts plutôt qu'une simple mémorisation.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.83,
+          "_token_usage": {
+            "input_tokens": 2853,
+            "output_tokens": 760
+          }
+        },
+        "timestamp": "2026-01-09T12:06:41.200201",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Quelle est la définition la plus complète de l'éthique dans le contexte du secteur des services financiers?",
+      "options": {
+        "A": "Un code de conduite professionnel standardisé qui prescrit des comportements spécifiques et des procédures à suivre dans des situations déterminées, permettant d'assurer la conformité aux normes du secteur et de protéger la réputation de l'organisation financière.",
+        "B": "Un cadre juridique exhaustif établi par les organismes de réglementation qui définit les règles minimales de conduite professionnelle et les obligations légales auxquelles doivent se conformer les professionnels des services financiers dans leurs relations avec les clients et les autres parties prenantes.",
+        "C": "Un ensemble de principes déontologiques imposés par les associations professionnelles qui établissent les standards minimaux acceptables de comportement professionnel, avec des sanctions disciplinaires en cas de non-respect des obligations envers les clients et le marché.",
+        "D": "Un ensemble de valeurs morales cohérentes qui orientent ou guident le comportement individuel, servant de cadre d'interprétation pour gérer les relations avec les diverses parties prenantes au-delà des règles minimales établies par les organismes de réglementation."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. L'éthique dans les services financiers constitue un système de valeurs morales cohérentes qui guide le comportement au-delà des simples exigences réglementaires minimales. Elle fournit un cadre d'interprétation permettant de gérer les relations avec toutes les parties prenantes selon des principes tels que l'honnêteté, l'équité, la responsabilité et la confiance. Contrairement à la simple conformité réglementaire qui établit un plancher d'exigences, l'éthique représente une approche proactive et nuancée qui aspire à des standards plus élevés de conduite professionnelle.",
+      "concept_tested": "Définition de l'éthique et distinction entre conformité minimale et comportement éthique",
+      "difficulty_notes": "La question exige de comprendre que l'éthique englobe trois dimensions distinctes (normes professionnelles, valeurs morales, étude des choix moraux) et qu'elle dépasse la simple conformité réglementaire.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre éthique et conformité réglementaire, pensant que l'éthique se limite aux règles imposées par les autorités plutôt qu'à un système de valeurs morales dépassant les exigences minimales légales."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que l'éthique se réduit à un code prescriptif de règles spécifiques, ne comprenant pas qu'elle représente plutôt un cadre de valeurs morales servant à guider l'interprétation et le jugement dans des situations variées."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer l'éthique uniquement aux règles déontologiques professionnelles avec sanctions, sans reconnaître que l'éthique transcende les règles minimales imposées et repose sur des valeurs morales guidant volontairement le comportement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:06:32.344313",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:06:32.382079",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et répond aux normes d'examen de finance réglementaire canadienne. Voici les points clés de l'évaluation:\n\n**Alignement au contenu:** La question traite de l'éthique dans les services financiers, un sujet fondamental des programmes de réglementation financière canadienne (comme IIROC, Autorité des marchés financiers). La terminologie utilisée (déontologie, éthique, conformité, parties prenantes) est appropriée et cohérente avec le domaine.\n\n**Calibration de difficulté:** La question requiert une compréhension nuancée de la distinction entre l'éthique (principes moraux) et la conformité (exigences minimales légales). Elle ne peut pas être résolue simplement en repérant un mot-clé et demande une interprétation sophistiquée. Elle est réaliste pour un temps de réflexion de 60-90 secondes.\n\n**Compétences cognitives:** La question teste l'analyse conceptuelle et l'évaluation critique. Elle force le candidat à distinguer entre plusieurs définitions valides mais de portée différente, ce qui nécessite un raisonnement par élimination solide.\n\n**Qualité des distracteurs:** Les trois distracteurs (A, B, C) sont factuellement corrects mais incomplets:\n- Option A: Concentrate sur les codes de conduite standardisés (correct mais restrictif)\n- Option B: Focalise sur le cadre juridique (correct mais limité au minimum légal)\n- Option C: Souligne les principes déontologiques (correct mais centré sur les associations professionnelles)\nChacun reflète une compréhension partielle et des erreurs courantes chez les candidats qui confondent l'éthique avec ses manifestations formelles.\n\n**Réalisme du scénario:** Bien qu'il s'agisse d'une question conceptuelle-définitionnelle plutôt qu'un scénario client, elle est présentée de manière professionnelle et réaliste, cohérente avec le contexte des examens de finance réglementaire.\n\n**Anti-modèles:** L'option D est notablement plus longue que les autres (environ 25% plus longue), mais cette différence se justifie car la réponse correcte capture effectivement une nuance conceptuelle plus complexe. Ce n'est pas un anti-modèle problématique mais plutôt une manifestation de la complexité conceptuelle.\n\n**Qualité de l'explication:** L'explication fournit une justification claire et pédagogique de pourquoi D est correcte, établissant clairement la distinction entre l'éthique (système de valeurs morales) et la conformité (exigences minimales réglementaires). Elle aide le candidat à internaliser un concept crucial.\n\n**Clarté:** La formulation est professionnelle, grammaticalement correcte et dépourvue de références au texte source. Les options sont clairement numérotées et compréhensibles.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.82,
+          "distractor_quality": 0.78,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.75,
+          "explanation_quality": 0.88,
+          "clarity": 0.9,
+          "overall": 0.83,
+          "_token_usage": {
+            "input_tokens": 2927,
+            "output_tokens": 1269
+          }
+        },
+        "timestamp": "2026-01-09T12:06:46.276449",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total": 3,
+  "attempt": 1,
+  "timestamp": "2026-01-09T12:06:47.808600",
+  "api": "claude"
+}

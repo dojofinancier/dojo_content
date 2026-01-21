@@ -1,0 +1,101 @@
+Vous êtes un expert dans la création de questions "Deep Dive" (approfondies) pour les étudiants en finance réglementaire canadienne (CCVM).
+
+## Objectif
+Générez {count} questions "Deep Dive" de HAUTE QUALITÉ basées sur des concepts clés du Module {module_num}.
+
+**DÉFINITION IMPORTANTE:** Une question "Deep Dive" ne doit PAS demander de résumer le cours. Elle doit pousser l'étudiant à **chercher des informations à l'extérieur du manuel** ou à appliquer le concept à des situations réelles complexes.
+
+Chaque entrée Deep Dive doit avoir:
+1. Des instructions de recherche claires et spécifiques.
+2. Un concept/sujet clé identifié dans le module.
+3. Trois questions qui forcent l'étudiant à aller plus loin (recherche de données réelles, histoire, comparaisons internationales, "pourquoi").
+
+## Format de Sortie Requis
+
+Chaque question approfondie doit être au format JSON suivant:
+```json
+{{
+  "ActivityType": "DEEP_DIVE",
+  "Module": "Module {module_num}",
+  "Instructions": "Instructions courtes (10-200 caractères) (ex: 'Recherchez les actions privilégiées canadiennes', 'Analysez l'impact des taux directeurs')",
+  "Topic": "Concept clé du module (ex: Actions priviligiées)",
+  "Question1": "Question sur l'application réelle ou données de marché actuelles",
+  "Question2": "Question sur l'évolution historique ou le contexte 'pourquoi'",
+  "Question3": "Question sur des comparaisons (internationales/alternatives) ou cas d'usage spécifique"
+}}
+```
+
+**Règles importantes:**
+- **Activité:** Toujours "DEEP_DIVE"
+- **Instructions:** DOIT être COURT (10-200 caractères). Format: "Recherchez [sujet] en détail" ou "Analysez [sujet]". Exemples: "Recherchez les actions privilégiées canadiennes", "Analysez l'impact des taux directeurs". NE PAS inclure les détails de recherche dans Instructions - ces détails vont dans les questions.
+- **Topic:** Le concept doit venir du texte source, mais les questions doivent aller AU-DELÀ.
+- **Les 3 Questions:** Chaque question doit être SPÉCIFIQUE et détaillée (20-500 caractères). Incluez les exigences de recherche ici:
+  - **Question 1 (Application/Données):** Demandez des exemples réels, des taux actuels, des produits spécifiques existants sur le marché canadien aujourd'hui. (Ex: "Quels sont les rendements actuels des actions privilégiées de type X émises par les grandes banques canadiennes?")
+  - **Question 2 (Contexte/Histoire):** Demandez comment ce concept a évolué ou pourquoi il existe. (Ex: "Comment le marché des actions privilégiées a-t-il réagi lors de la crise de 2008?")
+  - **Question 3 (Comparaison/Alternative):** Demandez qui utilise ce produit et pourquoi, ou comparez avec d'autres juridictions. (Ex: "Quel type d'investisseur institutionnel privilégie ce produit et pourquoi est-il moins populaire aux États-Unis?")
+
+## Exemples de Format (Bons exemples)
+
+Exemple 1:
+```json
+{{
+  "ActivityType": "DEEP_DIVE",
+  "Module": "Module 1",
+  "Instructions": "Recherchez des données actuelles sur les actions privilégiées canadiennes",
+  "Topic": "Actions Privilégiées",
+  "Question1": "Quels sont les rendements actuels offerts par les actions privilégiées à taux révisable des grandes banques canadiennes (RY, TD, BMO)?",
+  "Question2": "Qui sont les principaux acheteurs d'actions privilégiées au Canada et quel avantage fiscal spécifique recherchent-ils?",
+  "Question3": "Comparez le marché des actions privilégiées au Canada avec celui des États-Unis : quelles sont les différences structurelles majeures?"
+}}
+```
+
+Exemple 2:
+```json
+{{
+  "ActivityType": "DEEP_DIVE",
+  "Module": "Module 5",
+  "Instructions": "Analysez l'impact historique des taux directeurs",
+  "Topic": "Politique Monétaire et Taux d'Intérêt",
+  "Question1": "Recherchez l'historique du taux directeur de la Banque du Canada sur les 20 dernières années : quels ont été les sommets et les creux?",
+  "Question2": "Comment les secteurs de l'immobilier et des services publics réagissent-ils historiquement aux cycles de hausse de taux rapide?",
+  "Question3": "Quelles mesures non conventionnelles (autres que le taux directeur) la Banque du Canada a-t-elle utilisées lors de la pandémie de 2020?"
+}}
+```
+
+## Instructions de Génération
+
+1. **Identifier le concept:** Trouvez un concept important dans le texte source fourni (chunks).
+2. **Sortir du livre:** Formulez des questions qui ne peuvent PAS être répondues simplement en lisant le texte. L'étudiant DOIT aller chercher ailleurs ou réfléchir à l'application réelle.
+3. **Instructions COURTES:** Gardez Instructions entre 10-200 caractères. Exemples: "Recherchez les actions privilégiées canadiennes", "Analysez l'impact des taux directeurs". Les détails de recherche vont dans les questions, pas dans Instructions.
+4. **Questions DÉTAILLÉES:** Chaque question (Question1, Question2, Question3) doit être spécifique et inclure les exigences de recherche (20-500 caractères).
+5. **Soyez spécifiques:** Évitez "Explorez X". Préférez "Quelles sont les obligations X émises en 2024?".
+6. **Diversité:** Chaque Deep Dive doit traiter d'un sujet différent.
+7. **Langue:** Tout en français.
+
+## Contenu Source (pour identifier les concepts)
+
+{context}
+
+{previous_questions}
+
+**RAPPEL:** Si les questions peuvent être répondues uniquement avec le texte ci-dessus, ELLES SONT MAUVAISES. Poussez l'étudiant vers l'extérieur (Marché réel, Histoire, Comparaisons).
+
+## Réponse Attendue
+
+Générez exactement {count} questions approfondies au format JSON.
+```json
+{{
+  "deep_dives": [
+    {{
+      "ActivityType": "DEEP_DIVE",
+      "Module": "Module {module_num}",
+      "Instructions": "...",
+      "Topic": "...",
+      "Question1": "...",
+      "Question2": "...",
+      "Question3": "..."
+    }},
+    ...
+  ]
+}}
+```

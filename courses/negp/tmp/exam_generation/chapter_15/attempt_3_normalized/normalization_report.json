@@ -1,0 +1,111 @@
+{
+  "total_questions": 2,
+  "questions_with_issues": 0,
+  "questions_with_warnings": 1,
+  "length_balanced_count": 2,
+  "answer_distribution": {
+    "A": 1,
+    "B": 1,
+    "C": 0,
+    "D": 0
+  },
+  "answer_distribution_pct": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 0.0,
+    "D": 0.0
+  },
+  "individual_reports": [
+    {
+      "question_id": "q_0001",
+      "issues_found": [],
+      "fixes_applied": [],
+      "warnings": [],
+      "length_stats_before": {
+        "lengths": {
+          "A": 146,
+          "B": 128,
+          "C": 133,
+          "D": 119
+        },
+        "average": 131.5,
+        "min": 119,
+        "max": 146,
+        "variance_pct": {
+          "A": 11.02661596958175,
+          "B": -2.6615969581749046,
+          "C": 1.1406844106463878,
+          "D": -9.505703422053232
+        },
+        "within_20pct": true
+      },
+      "length_stats_after": {
+        "lengths": {
+          "A": 146,
+          "B": 133,
+          "C": 128,
+          "D": 119
+        },
+        "average": 131.5,
+        "min": 119,
+        "max": 146,
+        "variance_pct": {
+          "A": 11.02661596958175,
+          "B": 1.1406844106463878,
+          "C": -2.6615969581749046,
+          "D": -9.505703422053232
+        },
+        "within_20pct": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "issues_found": [],
+      "fixes_applied": [
+        "randomized_answer: A -> B",
+        "updated_explanation_letters"
+      ],
+      "warnings": [
+        "Option C contains absolute terms: ['automatiquement']",
+        "Option D contains absolute terms: ['tous']"
+      ],
+      "length_stats_before": {
+        "lengths": {
+          "A": 243,
+          "B": 230,
+          "C": 247,
+          "D": 247
+        },
+        "average": 241.75,
+        "min": 230,
+        "max": 247,
+        "variance_pct": {
+          "A": 0.5170630816959669,
+          "B": -4.860392967942089,
+          "C": 2.1716649431230612,
+          "D": 2.1716649431230612
+        },
+        "within_20pct": true
+      },
+      "length_stats_after": {
+        "lengths": {
+          "A": 247,
+          "B": 243,
+          "C": 247,
+          "D": 230
+        },
+        "average": 241.75,
+        "min": 230,
+        "max": 247,
+        "variance_pct": {
+          "A": 2.1716649431230612,
+          "B": 0.5170630816959669,
+          "C": 2.1716649431230612,
+          "D": -4.860392967942089
+        },
+        "within_20pct": true
+      }
+    }
+  ],
+  "distribution_balanced": false
+}

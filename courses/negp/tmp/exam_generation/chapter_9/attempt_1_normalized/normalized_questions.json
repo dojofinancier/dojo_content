@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marc transfère un portefeuille d'actions d'une valeur de 100 000 $ à son épouse Sylvie, qui se situe dans une tranche d'imposition inférieure. Trois ans plus tard, Sylvie vend ces actions avec un gain en capital de 25 000 $. À qui ce gain en capital sera-t-il attribué aux fins de l'impôt?",
+      "options": {
+        "A": "Le gain en capital sera attribué à Marc, l'auteur du transfert initial, en vertu des règles d'attribution du revenu.",
+        "B": "Le gain sera partagé également entre Marc et Sylvie selon les règles de fractionnement du revenu entre conjoints.",
+        "C": "Le gain en capital sera attribué à Sylvie puisque le délai de trois ans dépasse la période d'attribution de deux ans.",
+        "D": "Le gain en capital sera attribué à Sylvie puisqu'elle est propriétaire légale des actions au moment de la vente."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Selon le paragraphe 74.2(1) de la Loi de l'impôt sur le revenu, les gains en capital réalisés sur des biens transférés à un conjoint sont attribués à l'auteur du transfert. Cette règle d'attribution s'applique sans limite de temps tant que les parties demeurent mariées et que le bien n'a pas été transféré à sa juste valeur marchande. Dans ce cas, Marc doit donc déclarer le gain en capital de 25 000 $ même si Sylvie a effectué la vente.",
+      "concept_tested": "Règles d'attribution du revenu - gains en capital entre conjoints",
+      "difficulty_notes": "Le candidat doit savoir que les règles d'attribution s'appliquent aux gains en capital pour les transferts entre conjoints, contrairement aux transferts à des enfants mineurs où cette règle ne s'applique pas.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre avec d'autres règles fiscales ayant des délais prescrits, croyant qu'il existe une limite temporelle aux règles d'attribution entre conjoints."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les règles d'attribution avec les règles de fractionnement du revenu de pension ou d'autres mécanismes de partage du revenu entre conjoints."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que la propriété légale au moment de la disposition prime sur les règles d'attribution, appliquant le principe général sans considérer l'exception des transferts entre conjoints."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:20:32.115895",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:20:52.952908",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Caroline souhaite transférer des obligations à son fils de 14 ans dans le but de fractionner le revenu familial. Les intérêts générés par ces obligations seront imposés entre les mains de qui?",
+      "options": {
+        "A": "Les intérêts seront imposés entre les mains du fils, mais soumis à l'impôt sur le revenu fractionné (IRF), car les règles d'attribution ne visent que les transferts entre conjoints et non entre parents et enfants.",
+        "B": "Les intérêts seront attribués à Caroline et imposés entre ses mains, car les règles d'attribution s'appliquent au revenu d'intérêts gagné par un enfant mineur sur un bien transféré par un parent.",
+        "C": "Les intérêts seront imposés entre les mains du fils, car les règles d'attribution ne s'appliquent qu'aux gains en capital, et non aux revenus d'intérêts ou de dividendes provenant de biens transférés.",
+        "D": "Les intérêts seront partagés entre Caroline et son fils selon leurs taux marginaux respectifs, car les règles de fractionnement du revenu permettent cette optimisation fiscale pour les mineurs."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les règles d'attribution du revenu prévoient que lorsqu'un parent transfère un bien à un enfant mineur, le revenu d'intérêts et les dividendes générés par ce bien sont attribués au parent auteur du transfert. Ces règles visent précisément à empêcher le fractionnement du revenu familial par le transfert d'actifs aux enfants mineurs. Seuls les gains en capital réalisés par l'enfant mineur échappent à l'attribution et sont imposés entre ses mains.",
+      "concept_tested": "Règles d'attribution du revenu - transferts aux enfants mineurs",
+      "difficulty_notes": "Le candidat doit distinguer le traitement fiscal des intérêts (attribués au parent) de celui des gains en capital (non attribués au parent) pour les transferts aux enfants mineurs.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les types de revenus visés par les règles d'attribution, pensant que seuls les gains en capital sont attribués au parent alors que c'est l'inverse"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que l'objectif déclaré de fractionnement du revenu est permis par la loi fiscale, ignorant que les règles d'attribution empêchent justement cette stratégie"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les règles d'attribution avec l'impôt sur le revenu fractionné (IRF), ou croire que les règles d'attribution s'appliquent uniquement aux transferts entre conjoints"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:20:32.240727",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:20:52.952908",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les situations suivantes concernant les règles d'attribution du revenu, laquelle représente une exception où ces règles NE S'APPLIQUENT PAS?",
+      "options": {
+        "A": "Lorsque le conjoint bénéficiaire utilise les fonds transférés pour investir dans des REER.",
+        "B": "Lorsqu'un prêt sans intérêt est consenti entre conjoints pour financer un bien locatif.",
+        "C": "Lorsque les conjoints vivent séparément en raison d'une rupture de mariage et répondent à des critères précis.",
+        "D": "Lorsqu'un conjoint transfère des biens à l'autre à leur juste valeur marchande sans documentation."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les règles d'attribution cessent de s'appliquer lorsque les conjoints vivent séparément en raison d'une rupture de mariage et répondent aux critères établis par la Loi de l'impôt sur le revenu. Cette exception reconnaît que la relation conjugale est effectivement terminée. Les autres situations présentées sont en fait des cas où les règles d'attribution s'appliquent, nécessitant des mesures spécifiques pour les éviter.",
+      "concept_tested": "Exceptions aux règles d'attribution du revenu",
+      "difficulty_notes": "Le candidat doit connaître les exceptions aux règles d'attribution, qui constituent une nuance importante pour la planification fiscale lors de séparations conjugales.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser qu'un prêt sans intérêt échappe aux règles d'attribution, alors que c'est justement une situation où elles s'appliquent pleinement pour attribuer le revenu au prêteur."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'exception liée aux cotisations REER au nom du conjoint avec les transferts directs, alors que les règles d'attribution s'appliquent aux transferts non REER."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le transfert à la juste valeur marchande suffit, oubliant qu'il faut aussi un taux d'intérêt prescrit et une documentation appropriée pour éviter l'attribution."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:20:32.506383",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:20:52.952908",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Robert, un contribuable à revenu élevé, souhaite prêter 200 000 $ à son épouse pour qu'elle investisse dans un portefeuille diversifié. Il veut éviter que les revenus de placement générés lui soient attribués. Quelle condition doit être respectée pour que les règles d'attribution ne s'appliquent pas à ce prêt?",
+      "options": {
+        "A": "Le prêt doit être documenté par écrit et porter intérêt au taux du marché en vigueur au moment de l'octroi du prêt, avec paiement des intérêts avant la fin de l'année.",
+        "B": "Les intérêts doivent être calculés au taux prescrit en vigueur ou plus et payés dans les 30 jours suivant la fin de chaque année durant laquelle le prêt est en cours.",
+        "C": "Le prêt doit être remboursable sur demande et les intérêts calculés au taux commercial raisonnable doivent être payés au moins une fois par année avant le 31 décembre.",
+        "D": "Les intérêts doivent être calculés au taux prescrit fixé au moment de l'octroi du prêt et payés mensuellement ou trimestriellement selon les termes du contrat de prêt."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Pour éviter l'attribution du revenu de placement lors d'un prêt entre conjoints, la Loi de l'impôt sur le revenu exige que le prêt porte intérêt au taux prescrit minimum en vigueur (fixé au moment de l'octroi) et que ces intérêts soient payés au plus tard le 30 janvier de l'année suivante. Si ces conditions sont respectées, le revenu généré sera imposé entre les mains du conjoint emprunteur. Le non-respect de cette échéance de 30 jours, même une seule année, entraînera l'attribution de tous les revenus futurs au conjoint prêteur.",
+      "concept_tested": "Prêt à taux prescrit et exception aux règles d'attribution",
+      "difficulty_notes": "Le candidat doit connaître les deux conditions cumulatives (taux prescrit ET paiement dans les 30 jours) pour bénéficier de l'exception aux règles d'attribution.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le taux prescrit spécifique aux règles d'attribution avec le taux du marché utilisé pour d'autres transactions entre personnes liées, et croire que la documentation écrite est la condition principale."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait correctement identifier le taux prescrit mais se tromper sur la fréquence de paiement requise, pensant qu'une fréquence régulière autre qu'annuelle satisfait aux exigences fiscales."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre les conditions d'un prêt commercial standard avec les exigences spécifiques du prêt à taux prescrit, et mal interpréter la date limite de paiement des intérêts."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:20:52.890438",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:20:52.952908",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T12:20:52.952908",
+  "normalization_stats": {
+    "length_balanced": 4,
+    "distribution_balanced": false
+  }
+}

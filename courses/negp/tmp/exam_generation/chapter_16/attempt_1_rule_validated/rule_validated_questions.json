@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Mme Tremblay souhaite \u00e9tablir une fiducie entre vifs au Qu\u00e9bec pour le b\u00e9n\u00e9fice de ses petits-enfants. Elle d\u00e9sire agir elle-m\u00eame comme fiduciaire unique pour contr\u00f4ler les investissements. Est-ce permis selon les r\u00e8gles applicables au Qu\u00e9bec?",
+      "options": {
+        "A": "Oui, le constituant peut agir comme fiduciaire unique si la fiducie est r\u00e9vocable et qu'il conserve le droit de r\u00e9voquer la fiducie en tout temps.",
+        "B": "Oui, le constituant peut \u00eatre fiduciaire unique d'une fiducie entre vifs, contrairement \u00e0 une fiducie testamentaire qui requiert un fiduciaire tiers.",
+        "C": "Non, au Qu\u00e9bec, le constituant ou le b\u00e9n\u00e9ficiaire doit agir conjointement avec un fiduciaire qui n'est ni le constituant ni un b\u00e9n\u00e9ficiaire.",
+        "D": "Oui, mais seulement si les petits-enfants sont mineurs et que Mme Tremblay obtient une autorisation \u00e9crite de tous les parents des b\u00e9n\u00e9ficiaires."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Le Code civil du Qu\u00e9bec impose qu'un fiduciaire ind\u00e9pendant (qui n'est ni le constituant ni un b\u00e9n\u00e9ficiaire) soit nomm\u00e9 conjointement lorsque le constituant ou un b\u00e9n\u00e9ficiaire souhaite agir comme fiduciaire. Mme Tremblay ne peut donc pas agir seule comme fiduciaire unique; elle doit nommer au moins un co-fiduciaire ind\u00e9pendant. Cette r\u00e8gle vise \u00e0 prot\u00e9ger l'int\u00e9grit\u00e9 de la fiducie et \u00e0 assurer une supervision objective de la gestion des biens.",
+      "concept_tested": "R\u00e8gles particuli\u00e8res aux fiducies au Qu\u00e9bec concernant la nomination des fiduciaires",
+      "difficulty_notes": "Cette r\u00e8gle est sp\u00e9cifique au Qu\u00e9bec et diff\u00e8re des r\u00e8gles de common law applicables dans les autres provinces canadiennes.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les r\u00e8gles sur la r\u00e9vocabilit\u00e9 des fiducies avec les r\u00e8gles sur la nomination des fiduciaires, pensant qu'une fiducie r\u00e9vocable permet plus de contr\u00f4le au constituant."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'une autorisation parentale ou le statut de mineur des b\u00e9n\u00e9ficiaires pourrait contourner l'exigence d'un fiduciaire ind\u00e9pendant au Qu\u00e9bec."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que les r\u00e8gles diff\u00e8rent selon le type de fiducie (entre vifs vs testamentaire) alors que l'exigence d'un fiduciaire ind\u00e9pendant s'applique dans les deux cas au Qu\u00e9bec."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:34:24.900021",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:34:46.220652",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller explique \u00e0 son client les r\u00f4les dans une fiducie. Parmi les affirmations suivantes, laquelle d\u00e9crit correctement la relation entre le constituant, le fiduciaire et le b\u00e9n\u00e9ficiaire?",
+      "options": {
+        "A": "Le fiduciaire transf\u00e8re des actifs au constituant qui d\u00e9tient le titre l\u00e9gal, tandis que le b\u00e9n\u00e9ficiaire conserve l'int\u00e9r\u00eat b\u00e9n\u00e9ficiaire.",
+        "B": "Le constituant transf\u00e8re des actifs au fiduciaire qui d\u00e9tient le titre l\u00e9gal, tandis que le b\u00e9n\u00e9ficiaire d\u00e9tient l'int\u00e9r\u00eat b\u00e9n\u00e9ficiaire sur ces actifs.",
+        "C": "Le constituant conserve le titre l\u00e9gal des actifs transf\u00e9r\u00e9s, tandis que le fiduciaire et le b\u00e9n\u00e9ficiaire partagent l'int\u00e9r\u00eat b\u00e9n\u00e9ficiaire.",
+        "D": "Le constituant transf\u00e8re des actifs au b\u00e9n\u00e9ficiaire qui d\u00e9tient le titre l\u00e9gal, tandis que le fiduciaire g\u00e8re l'int\u00e9r\u00eat b\u00e9n\u00e9ficiaire."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Dans une fiducie, le constituant (settlor) transf\u00e8re la propri\u00e9t\u00e9 d'actifs au fiduciaire (trustee) qui en d\u00e9tient le titre l\u00e9gal et les g\u00e8re selon les termes de la fiducie. Le b\u00e9n\u00e9ficiaire d\u00e9tient l'int\u00e9r\u00eat b\u00e9n\u00e9ficiaire, soit le droit de profiter des avantages \u00e9conomiques des actifs. Cette s\u00e9paration entre titre l\u00e9gal et int\u00e9r\u00eat b\u00e9n\u00e9ficiaire constitue l'essence m\u00eame d'une structure fiduciaire. Le constituant se dessaisit g\u00e9n\u00e9ralement de tout contr\u00f4le direct sur les actifs une fois la fiducie \u00e9tablie.",
+      "concept_tested": "Structure et r\u00f4les fondamentaux d'une fiducie",
+      "difficulty_notes": "La distinction entre titre l\u00e9gal (fiduciaire) et int\u00e9r\u00eat b\u00e9n\u00e9ficiaire (b\u00e9n\u00e9ficiaire) est souvent source de confusion.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le sens du transfert initial en inversant les r\u00f4les du constituant et du fiduciaire dans l'\u00e9tablissement de la fiducie."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre qui d\u00e9tient le titre l\u00e9gal versus l'int\u00e9r\u00eat b\u00e9n\u00e9ficiaire, pensant que le b\u00e9n\u00e9ficiaire poss\u00e8de les deux aspects."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le constituant garde un contr\u00f4le l\u00e9gal m\u00eame apr\u00e8s le transfert, ne comprenant pas le dessaisissement complet requis."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:34:23.012760",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:34:46.221652",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "M. Lavoie transf\u00e8re un portefeuille de placements d'une valeur de 500 000 $ \u00e0 une fiducie entre vifs dont sa fille est b\u00e9n\u00e9ficiaire. Le co\u00fbt initial du portefeuille \u00e9tait de 300 000 $. Quelle cons\u00e9quence fiscale ce transfert peut-il entra\u00eener pour M. Lavoie?",
+      "options": {
+        "A": "Le co\u00fbt de 300 000 $ est transf\u00e9r\u00e9 \u00e0 la fiducie sans cons\u00e9quence fiscale imm\u00e9diate pour M. Lavoie.",
+        "B": "Le transfert entra\u00eene un gain en capital de 500 000 $ pour M. Lavoie, calcul\u00e9 sur la juste valeur marchande totale.",
+        "C": "Le transfert est impos\u00e9 comme un revenu ordinaire de 500 000 $ pour M. Lavoie, puisque la fiducie est un tiers.",
+        "D": "Le transfert peut d\u00e9clencher la r\u00e8gle de la disposition r\u00e9put\u00e9e, cr\u00e9ant un gain en capital de 200 000 $ pour M. Lavoie."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Lors du transfert d'actifs \u00e0 une fiducie entre vifs (autre qu'une fiducie au profit du conjoint), la r\u00e8gle de la disposition r\u00e9put\u00e9e s'applique automatiquement. M. Lavoie est r\u00e9put\u00e9 avoir dispos\u00e9 du portefeuille \u00e0 sa juste valeur marchande de 500 000 $, cr\u00e9ant un gain en capital de 200 000 $ (500 000 $ - 300 000 $). Ce gain doit \u00eatre d\u00e9clar\u00e9 dans la d\u00e9claration de revenus de M. Lavoie pour l'ann\u00e9e du transfert, et 50 % de ce montant (100 000 $) sera imposable.",
+      "concept_tested": "R\u00e8gle de la disposition r\u00e9put\u00e9e lors du transfert d'actifs \u00e0 une fiducie",
+      "difficulty_notes": "Le transfert \u00e0 une fiducie au profit du conjoint permettrait un roulement, mais ce n'est pas le cas ici puisque la b\u00e9n\u00e9ficiaire est sa fille.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la disposition r\u00e9put\u00e9e avec les r\u00e8gles d'attribution du revenu ou croire que la valeur totale transf\u00e9r\u00e9e constitue un revenu imposable plut\u00f4t qu'un gain en capital."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait confondre la valeur marchande totale avec le gain en capital r\u00e9alis\u00e9, oubliant que seule la diff\u00e9rence entre la JVM et le co\u00fbt d'origine est imposable."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer incorrectement les r\u00e8gles de roulement \u00e0 imposition diff\u00e9r\u00e9e r\u00e9serv\u00e9es aux fiducies au profit du conjoint, croyant qu'elles s'appliquent \u00e0 toutes les fiducies entre vifs."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:34:24.481000",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:34:46.222652",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Mme Dubois, \u00e2g\u00e9e de 72 ans, souhaite cr\u00e9er une fiducie en faveur de soi-m\u00eame pour prot\u00e9ger ses actifs tout en conservant un certain contr\u00f4le. Elle vous demande quelle caract\u00e9ristique particuli\u00e8re distingue ce type de fiducie des autres fiducies entre vifs. Quelle affirmation d\u00e9crit correctement cette distinction?",
+      "options": {
+        "A": "Dans une fiducie en faveur de soi-m\u00eame, le constituant conserve le droit de r\u00e9voquer la fiducie \u00e0 tout moment sans formalit\u00e9s, ce qui la distingue des fiducies irr\u00e9vocables entre vifs.",
+        "B": "Dans une fiducie en faveur de soi-m\u00eame, les actifs transf\u00e9r\u00e9s \u00e9chappent imm\u00e9diatement aux cr\u00e9anciers du constituant, contrairement aux autres fiducies entre vifs qui offrent moins de protection.",
+        "C": "Dans une fiducie en faveur de soi-m\u00eame, le constituant transfert ses actifs au fiduciaire mais conserve un droit de regard sur toutes les d\u00e9cisions administratives importantes du patrimoine.",
+        "D": "Dans une fiducie en faveur de soi-m\u00eame, le constituant peut \u00eatre \u00e0 la fois le fiduciaire et le b\u00e9n\u00e9ficiaire, ce qui constitue une exception \u00e0 la r\u00e8gle g\u00e9n\u00e9rale voulant que le constituant ne soit ni l'un ni l'autre."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. La caract\u00e9ristique distinctive de la fiducie en faveur de soi-m\u00eame (aussi appel\u00e9e fiducie alter ego pour les 65 ans et plus) est que le constituant peut l\u00e9galement cumuler les trois r\u00f4les : constituant, fiduciaire et b\u00e9n\u00e9ficiaire. Cette structure constitue une exception importante aux r\u00e8gles fiscales habituelles qui imposent normalement que le constituant ne soit ni le fiduciaire ni le b\u00e9n\u00e9ficiaire pour \u00e9viter que la fiducie soit consid\u00e9r\u00e9e comme un simple prolongement du constituant. Cette particularit\u00e9 permet \u00e0 Mme Dubois, \u00e0 72 ans, de conserver un contr\u00f4le total sur ses actifs tout en b\u00e9n\u00e9ficiant des avantages d'une structure fiduciaire.",
+      "concept_tested": "Caract\u00e9ristiques distinctives de la fiducie en faveur de soi-m\u00eame versus les autres types de fiducies",
+      "difficulty_notes": "Requiert de distinguer une exception sp\u00e9cifique \u00e0 la r\u00e8gle g\u00e9n\u00e9rale concernant les r\u00f4les dans une fiducie, testant la compr\u00e9hension des nuances entre diff\u00e9rents types de fiducies.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la fiducie en faveur de soi-m\u00eame avec la fiducie r\u00e9vocable. Bien que plusieurs fiducies en faveur de soi-m\u00eame soient r\u00e9vocables, la r\u00e9vocabilit\u00e9 n'est pas la caract\u00e9ristique distinctive principale de ce type de fiducie."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat comprend qu'il y a conservation de contr\u00f4le mais ne saisit pas que le constituant peut \u00eatre lui-m\u00eame le fiduciaire, ce qui est la v\u00e9ritable distinction. Il applique partiellement le concept de contr\u00f4le sans identifier le cumul des r\u00f4les."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique une r\u00e8gle de protection des actifs qui existe pour certaines fiducies, mais confond l'objectif avec la caract\u00e9ristique juridique distinctive. La protection contre les cr\u00e9anciers n'est pas garantie automatiquement dans une fiducie en faveur de soi-m\u00eame."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:34:46.169513",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:34:46.222652",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:34:46.222652"
+}

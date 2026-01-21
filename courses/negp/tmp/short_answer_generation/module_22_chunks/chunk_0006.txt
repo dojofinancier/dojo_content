@@ -1,0 +1,95 @@
+de toute obligation sans option enchâssée est la relation inverse qui existe
+entre le cours et le rendement. Ainsi, toutes choses étant égales par ailleurs, lorsque le rendement de l’obligation
+© CSI
+
+--- Page 11 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 11
+augmente, son cours diminue et, à l’inverse, lorsque le rendement de l’obligation diminue, son cours augmente. Le
+tableau 22.5 illustre cette relation pour neuf obligations semestrielles sans option enchâssée. Le reste de la section
+portera presque exclusivement sur les obligations sans option enchâssée.
+Tableau 22.5 | Cours des obligations selon différents taux de rendement
+Cours par 100 $ de valeur nominale
+Rendement 0 % 0 % 0 % 5 % 5 % 5 % 10 % 10 % 10 %
+(%) 2 ans 10 ans 20 ans 2 ans 10 ans 20 ans 2 ans 10 ans 20 ans
+4,00 92,38 67,30 45,29 101,90 108,18 113,68 111,42 149,05 182,07
+4,50 91,48 64,08 41,06 100,95 103,99 106,55 110,41 143,90 172,03
+4,90 90,77 61,63 37,98 100,19 100,78 101,27 109,60 139,94 164,55
+4,99 90,61 61,09 37,32 100,02 100,08 100,13 109,42 139,07 162,94
+5,00 90,60 61,03 37,24 100,00 100,00 100,00 109,40 138,97 162,76
+5,01 90,58 60,97 37,17 99,98 99,92 99,87 109,38 138,88 162,58
+5,10 90,42 60,43 36,52 99,81 99,22 98,76 109,21 138,01 160,99
+5,50 89,72 58,13 33,79 99,07 96,19 93,98 108,41 134,26 154,18
+6,00 88,85 55,37 30,66 98,14 92,56 88,44 107,43 129,75 146,23
+En représentant la relation cours-rendement de l’une ou l’autre de ces obligations à l’aide d’un graphique, on obtient
+une ligne semblable à celle de la figure 22.1.
+Figure 22.1 | Relation cours-rendement d’obligations non remboursables par anticipation
+À mesure que le rendement diminue,
+le cours augmente à un rythme croissant
+À mesure que le rendement augmente,
+le cours diminue à un rythme décroissant
+Rendement
+© CSI
+sruoC
+Cette relation inverse entre le cours et le rendement d’une obligation n’est pas linéaire. Elle est plutôt convexe.
+Cette forme indique une propriété distincte de la volatilité du cours des obligations. La courbe cours-rendement est
+convexe uniquement en cas de variation de rendement instantanée.
+
+--- Page 12 ---
+22 • 12 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+La volatilité du cours d’une obligation se mesure à partir du changement de cours, en dollars ou en pourcentage,
+résultant d’une variation de rendement donnée. Supposons que le rendement des neuf obligations du tableau 22.5
+était au départ de 5 %. Le tableau 22.6 indique le pourcentage de changement de cours par suite d’une variation
+instantanée de rendement au taux indiqué dans la première colonne.
+Tableau 22.6 | Pourcentage de changement de cours d’une obligation lors d’une variation de rendement
+instantanée
+Cours par 100 $ de valeur nominale
+Rendement 0 % 0 % 0 % 5 % 5 % 5 % 10 % 10 % 10 %
+(%) 2 ans 10 ans 20 ans 2 ans 10 ans 20 ans 2 ans 10 ans 20 ans
+4,00 1,98 10,27 21,60 1,90 8,18 13,68 1,84 7,25 11,86
+4,50 0,98 5,01 10,26 0,95 3,99 6,55 0,92 3,55 5,70
+4,90 0,20 0,98 1,97 0,19 0,78 1,27 0,18 0,70 1,10
+4,99 0,02 0,10 0,20 0,02 0,08 0,13 0,02 0,07 0,11
+5,01 −0,02 −0,10 −0,19 −0,02 −0,08 −0,13 −0,02 −0,07 −0,11
+5,10 −0,19 −0,97 −1,93 −0,19 −0,78 −1,24 −0,18 −0,69 −1,09
+5,50 −0,97 −4,76 −9,28 −0,93 −3,81 −6,02 −0,91 −3,39 −5,27
+6,00 −1,93 −9,27 −17,69 −1,86 −7,44 −11,56 −1,80 −6,63 −10,15
+Le tableau 22.6 révèle ce qui suit :
+• Pour des obligations ayant un même taux d’intérêt nominal et un même rendement, une variation de
+rendement donnée se traduira par un pourcentage de changement de cours plus élevé pour les obligations à
+plus long terme que pour les obligations à plus court terme.
+EXEMPLE
+Pour une baisse de rendement de 5 % à 4,5 %, le pourcentage de changement de cours de l’obligation 5 % à
+20 ans sera supérieur à celui de l’obligation 5 % à 10 ans. De même, le pourcentage de changement de cours
+de l’obligation 5 % à 10 ans sera supérieur à celui de l’obligation 5 % à deux ans.
+• Pour des obligations ayant un même rendement et une même échéance, une variation de rendement donnée se
+traduira par un pourcentage de changement de cours plus élevé pour les obligations ayant un taux nominal plus
+bas que pour les obligations ayant un taux nominal plus élevé.
+EXEMPLE
+Pour une baisse de rendement de 5 % à 4,5 %, le pourcentage de changement de cours de l’obligation 0 % à
+10 ans sera supérieur à celui de l’obligation 5 % à 10 ans. De même, le pourcentage de changement de cours
+de l’obligation 5 % à 10 ans sera supérieur à celui de l’obligation 10 % à 10 ans.
+Ces caractéristiques sont valables pour les changements de cours exprimés en pourcentage, mais pas
+nécessairement pour les changements de cours exprimés en dollars.
+© CSI
+
+--- Page 13 ---
+CHAPITRE 22 TITRES D’EMPRUNT : DÉTERMINATION DU COURS, VOLATILITÉ ET STRATÉGIES 22 • 13
+MESURE DE LA VOLATILITÉ DU COURS DES OBLIGATIONS : LA DURATION
+ET LA CONVEXITÉ
+La volatilité du cours des obligations, mesurée par un changement de cours instantané exprimé en pourcentage,
+dépend surtout de deux des caractéristiques des obligations, soit le taux d’intérêt nominal et le temps à courir
+jusqu’à l’échéance.
+Observons quel sera le changement de cours en dollars et en pourcentage des obligations à 10 ans figurant au
+tableau 22.5, pour une variation de rendement de 5 % à 4,5 %. Le tableau 22.7 illustre les différences de cours
+résultant de cette variation de rendement.
+Tableau 22.7 | Changement de cours en dollars et en pourcentage de trois obligations à 10 ans
+Taux
+nominal Changement
+(taux du Cours pour un Cours pour un Changement de de cours,
+coupon) rendement de 5 % rendement de 4,5 % cours, en dollars en pourcentage*
+0 % 61,03 $ 64,08 $ 3,05 $ 5,01 %
+5 % 100,00 $ 103,99 $ 3,99 $ 3,99 %
+10 % 138,97 $ 143,90 $ 4,93 $ 3,55 %
+* Par exemple, pour l’obligation à 10 %, le calcul est le suivant : (143,90 $ − 138,97 $) ÷ 138,97 $ = 0,03547, puis 0,03547 × 100 = 3,547 %
+(arrondi à 3,55 %).
+Même si le changement de cours en dollars de l’obligation à taux nominal plus élevé est plus grand, le

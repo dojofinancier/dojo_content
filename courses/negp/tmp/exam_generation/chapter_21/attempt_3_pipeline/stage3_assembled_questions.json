@@ -1,0 +1,73 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller explique à son client les différentes formes que peut prendre la courbe de rendement. Le client demande quelle situation serait généralement considérée comme un signal précurseur d'une récession économique potentielle. Parmi les configurations de courbe de rendement suivantes, laquelle correspond à ce signal?",
+      "options": {
+        "A": "Une courbe de rendement inversée, où les taux d'intérêt à court terme sont supérieurs aux taux d'intérêt à long terme",
+        "B": "Une courbe de rendement plate, où les taux d'intérêt à court terme sont égaux aux taux d'intérêt à long terme",
+        "C": "Une courbe de rendement pentue, où les taux d'intérêt à long terme sont significativement supérieurs aux taux à court terme",
+        "D": "Une courbe de rendement en bosse, où les taux d'intérêt à moyen terme sont supérieurs aux taux à court et long terme"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Une courbe de rendement inversée se produit lorsque les taux courts dépassent les taux longs, reflétant les anticipations du marché d'un ralentissement économique futur et d'une baisse des taux directeurs par la banque centrale. Historiquement, cette configuration a précédé la plupart des récessions économiques, en faisant un indicateur avancé fiable. Les investisseurs exigent alors des rendements plus élevés sur les obligations à court terme en raison des risques immédiats, tout en acceptant des rendements inférieurs à long terme par anticipation de conditions économiques plus faibles.",
+      "concept_tested": "Structure par terme des taux d'intérêt et interprétation des différentes formes de courbes de rendement",
+      "difficulty_notes": "La question exige de distinguer entre trois types de courbes (normale, inversée, plate) et de comprendre l'implication économique de chacune, pas simplement de mémoriser des définitions.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Une courbe plate indique effectivement une transition économique et précède parfois une inversion, ce qui peut créer une confusion sur le signal réel de récession"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait confondre l'interprétation, pensant qu'une forte différence entre taux courts et longs signale une anomalie économique préoccupante"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette configuration inhabituelle pourrait être perçue comme anormale et donc associée à tort à des anticipations négatives sur l'économie"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:46:03.987209",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 1,
+  "timestamp": "2026-01-09T12:46:03.987209",
+  "stats": {
+    "stage1": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 4238,
+      "output_tokens": 328,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 1031,
+      "output_tokens": 510
+    },
+    "content_analysis": {
+      "success": 0,
+      "failed": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "total_questions_in": 1,
+    "total_questions_out": 1
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

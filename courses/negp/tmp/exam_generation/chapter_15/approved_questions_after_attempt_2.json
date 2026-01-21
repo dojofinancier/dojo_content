@@ -1,0 +1,158 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0002",
+      "question": "Sonia n'a jamais rédigé de testament et décède subitement. Elle laisse deux enfants adultes issus d'une union précédente et son nouveau conjoint Michel. Dans les provinces de common law, comment sa succession sera-t-elle distribuée?",
+      "options": {
+        "A": "La succession sera distribuée selon les règles de succession ab intestat prévues par la législation provinciale applicable, ce qui peut ne pas refléter les volontés de Sonia.",
+        "B": "Les deux enfants adultes se partageront la succession à parts égales puisqu'ils sont les héritiers légaux directs, Michel n'ayant aucun droit en l'absence de testament désignant le conjoint.",
+        "C": "Michel, en tant que conjoint survivant, hérite de la totalité de la succession en vertu du droit prioritaire du conjoint survivant prévu dans toutes les provinces de common law.",
+        "D": "La succession sera distribuée selon les volontés présumées de Sonia, le tribunal déterminant la répartition équitable entre Michel et les enfants après audition des parties concernées."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. En l'absence de testament valide, Sonia décède ab intestat et la distribution de sa succession est déterminée par les règles de succession intestat de la province applicable. Ces règles prévoient généralement une répartition spécifique entre le conjoint survivant et les enfants, selon des formules législatives prédéterminées qui varient d'une province à l'autre. Cette distribution légale peut ne pas correspondre aux souhaits réels qu'aurait eus Sonia, d'où l'importance de rédiger un testament. Les options B et C présentent des scénarios absolutistes qui ne reflètent pas la complexité des règles ab intestat, tandis que D suggère incorrectement une intervention discrétionnaire du tribunal.",
+      "concept_tested": "Succession ab intestat et distribution légale en l'absence de testament",
+      "difficulty_notes": "Teste la compréhension des conséquences juridiques de l'absence de testament et l'application automatique des règles légales.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le conjoint survivant a automatiquement priorité absolue sur tous les autres héritiers, sans tenir compte de la présence d'enfants issus d'une union précédente."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les règles successorales avec une hiérarchie incorrecte, croyant que les enfants biologiques excluent automatiquement le nouveau conjoint dans tous les cas."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre la succession ab intestat avec une procédure de partage judiciaire discrétionnaire, alors que les règles législatives provinciales s'appliquent automatiquement sans interprétation des volontés."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:30:44.512328",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:31:08.668287",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est bien construite et répond aux normes de qualité pour un examen de finance réglementaire canadienne. Elle teste la compréhension du droit successoral ab intestat, un concept fondamental en planification financière et successorale au Canada.\n\n**Forces principales:**\n\n1. **Alignement du contenu (0.9):** La question porte directement sur un sujet pertinent aux examens de finance réglementaire canadienne - les règles de succession ab intestat dans les provinces de common law. La terminologie est appropriée (ab intestat, conjoint survivant, héritiers légaux directs).\n\n2. **Calibration de la difficulté (0.85):** La question requiert une compréhension conceptuelle solide et une application du raisonnement. Elle n'est pas résolue par simple repérage de mots-clés. Le scénario avec deux enfants adultes d'une union précédente et un nouveau conjoint présente une situation réelle et complexe qui demande une réflexion approfondie. Temps de résolution estimé: 60-90 secondes.\n\n3. **Compétences cognitives ciblées (0.85):** La question force l'analyse et l'application, pas simplement la mémorisation. Elle exige de comprendre comment les règles de succession varient selon les circonstances familiales. L'élimination des distracteurs requiert un vrai raisonnement logique.\n\n4. **Qualité des distracteurs (0.8):** Les distracteurs sont bien construits:\n   - Option B représente une erreur courante (supposer que les enfants héritent toujours avant le conjoint)\n   - Option C représente une autre erreur courante (présumer que le conjoint a des droits absolus)\n   - Option D reflète une mauvaise compréhension du rôle du tribunal (confusion entre succession ab intestat et contestation de testament)\n   Chaque distracteur teste une compréhension erronée plausible.\n\n5. **Précision numérique (1.0):** Bien que cette question soit qualitative plutôt que quantitative, il n'y a pas d'ambiguïtés, d'hypothèses cachées ou de données manquantes.\n\n6. **Réalisme du scénario (0.9):** Le scénario est profondément réaliste. Les situacions de décès sans testament avec familles recomposées sont courantes dans la pratique. Le contexte professionnel est approprié pour un conseiller en finances réglementaires.\n\n7. **Détection des anti-modèles (0.85):** Pas d'anti-modèles significatifs. Les options ont des longueurs légèrement différentes, mais cela reflète le contenu substantiel plutôt qu'un pattern de conception problématique. La bonne réponse (A) n'est pas notablement plus courte ou plus longue.\n\n8. **Qualité de l'explication (0.9):** L'explication clarifie pourquoi la réponse A est correcte en expliquant le concept de succession ab intestat et la variabilité provinciale. Elle explique également brièvement pourquoi les autres options sont incorrectes, ce qui renforce l'apprentissage. L'explication souligne l'importance pratique du testament.\n\n9. **Clarté et lisibilité (0.95):** La question est formulée de manière professionnelle et claire. Le français est correct. Aucune référence aux matériaux sources. Tous les éléments du scénario sont compréhensibles.\n\n**Observations mineures:**\nLa question pourrait potentiellement mentionner des lois spécifiques de provinces (p. ex., \"selon la Loi sur les successions du Québec\"), mais l'approche générale aux provinces de common law est appropriée pour un examen pancanadien.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2910,
+            "output_tokens": 1439
+          }
+        },
+        "timestamp": "2026-01-09T12:31:22.255911",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Une conseillère rencontre une cliente âgée de 78 ans qui souhaite modifier ses placements pour donner accès à son compte à son petit-fils qui l'aide dans ses tâches quotidiennes. Le petit-fils insiste pour être présent à toutes les rencontres et répond souvent aux questions à la place de sa grand-mère. Quelle obligation de conformité la conseillère doit-elle prioriser?",
+      "options": {
+        "A": "Procéder avec les modifications demandées après avoir obtenu une procuration notariée du petit-fils, car cela formalise légalement son autorité pour agir au nom de sa grand-mère dans les transactions financières.",
+        "B": "Demander une évaluation de la capacité mentale de la cliente par un médecin avant de poursuivre, car l'âge avancé et la dépendance envers un tiers constituent des indicateurs d'incapacité à gérer ses finances.",
+        "C": "Accepter la présence du petit-fils aux rencontres tout en documentant soigneusement les instructions de la cliente, car un membre de la famille peut légitimement assister une personne âgée dans ses décisions financières.",
+        "D": "S'assurer de communiquer directement avec la cliente en privé pour évaluer si elle prend ses décisions de façon autonome et vérifier s'il y a des signes de maltraitance financière envers une personne vulnérable."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Dans ce scénario, plusieurs signaux d'alerte indiquent une potentielle maltraitance financière : le petit-fils qui contrôle la communication, répond à la place de sa grand-mère, et insiste pour être présent. Les réformes axées sur le client exigent que les conseillers détectent les signes d'influence indue et protègent les clients vulnérables. La conseillère doit donc rencontrer la cliente seule pour vérifier son autonomie décisionnelle et évaluer la situation avant de procéder à toute modification de compte. Cette approche respecte l'obligation de vigilance envers les personnes vulnérables tout en permettant une évaluation appropriée de la situation.",
+      "concept_tested": "Considérations de conformité avec les clients vulnérables et détection de la maltraitance des personnes âgées",
+      "difficulty_notes": "Le candidat doit reconnaître les signaux d'alarme de maltraitance potentielle et comprendre ses obligations de conformité envers les clients vulnérables, au-delà du simple traitement de la transaction demandée.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'il suffit de documenter les instructions sans identifier les signaux d'alerte d'influence indue, négligeant l'obligation de détecter la maltraitance financière potentielle."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la formalisation légale d'une procuration avec l'obligation de vérifier d'abord l'autonomie décisionnelle de la cliente et l'absence d'influence indue avant toute modification."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire qu'une évaluation médicale formelle est la première étape requise, alors que le conseiller doit d'abord évaluer directement l'autonomie décisionnelle et les signes de maltraitance avant d'escalader."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:32:43.281406",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:32:43.328333",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Excellente question sur la protection des clients vulnérables et la détection de la maltraitance financière. La question traite d'enjeux critiques en finance réglementaire canadienne : obligations de diligence envers les clients vulnérables, détection des signaux d'alerte, et respect des réformes axées sur le client. Le scénario est réaliste et nuancé, présentant plusieurs signaux d'alerte (âge avancé, présence insistante du tiers, réponses à la place de la cliente) qui nécessitent une évaluation professionnelle attentive. La question force un raisonnement en plusieurs étapes : identifier les signaux d'alerte, comprendre les obligations réglementaires, et sélectionner l'action appropriée. Les distracteurs sont de qualité relativement bonne : A représente une fausse assurance légale basée sur une procuration; B applique une règle correcte (évaluation médicale) mais incorrectement (l'âge seul n'exige pas une évaluation systématique); C propose une approche superficiellement raisonnable mais qui ignore les signaux d'alerte graves. La bonne réponse D est correcte et nécessaire. Le français est correct et professionnel. L'explication est claire, complète et pédagogique. Aucune référence inappropriée au texte source détectée.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.75,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2998,
+            "output_tokens": 745
+          }
+        },
+        "timestamp": "2026-01-09T12:32:51.161694",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total": 2,
+  "attempt": 2,
+  "timestamp": "2026-01-09T12:33:01.811226",
+  "api": "claude"
+}

@@ -1,0 +1,30 @@
+versements périodiques différés. La façon la plus simple
+de résoudre ce problème est de procéder en deux temps. Il peut également être utile de tracer un schéma
+chronologique afin de bien suivre les versements et le moment où ils surviennent.
+Si 0 correspond à aujourd’hui, le schéma chronologique ressemblerait à celui-ci pour le problème que nous
+tentons de résoudre :
+0 ..............1 ................2 ..............3 ...............4 ..............5 ...............6 .............7 ................8 ..............9
+? 0 0 0 0 10 000 10 000 10 000 10 000 0
+La première étape consiste à trouver la valeur des versements périodiques différés comme s’ils commençaient
+aujourd’hui (l’équivalent de versements de début de période). La seconde consiste à trouver la valeur en date
+d’aujourd’hui de la valeur actualisée des versements de début de période déterminée à l’étape précédente.
+Le processus en deux étapes figure ci-dessous.
+A. Valeur actualisée des versements de début de période
+Il s’agit de quatre versements de 10 000 $ effectués dès le début de la première période. Les fonds investis
+rapporteront 7 %.
+Réglez la calculatrice au mode BGN, puis effectuez le calcul suivant :
+1. Saisissez 4, puis appuyez sur N pour obtenir 4
+2. Saisissez 7, puis appuyez sur I/Y pour obtenir 7
+3. Saisissez −10 000, puis appuyez sur PMT pour obtenir −10 000
+4. Saisissez 0, puis appuyez sur FV pour obtenir 0
+5. Appuyez sur COMP PV pour obtenir 36 243,16044
+© CSI
+
+--- Page 35 ---
+CHAPITRE 4 ÉVALUER LA SITUATION FINANCIÈRE ACTUELLE DU CLIENT 4 • 35
+EXEMPLE
+(suite)
+Par conséquent, dans cinq ans, Dev aura besoin de 36 243,16 $ pour payer quatre années d’études universitaires.
+B. Valeur actualisée, à la date du jour, de la valeur actualisée des versements de début de période
+Vous devez maintenant établir le montant que Dev devra investir aujourd’hui afin de disposer de 36 243,16 $
+dans cinq ans. Il s’agit là d’un calcul simple de valeur actualisée dans lequel la valeur capitalisée est 36 243,16 $.

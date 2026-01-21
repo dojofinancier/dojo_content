@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller rencontre Michel, propri\u00e9taire d'une petite entreprise, qui lui explique avoir t\u00e9l\u00e9charg\u00e9 un mod\u00e8le de testament sur Internet qu'il a personnalis\u00e9, imprim\u00e9 et sign\u00e9 lui-m\u00eame avant son mariage. Michel croit que ce document remplace son ancien testament r\u00e9dig\u00e9 avant son divorce. Quelle pr\u00e9occupation principale le conseiller devrait-il soulever concernant la validit\u00e9 de ce testament?",
+      "options": {
+        "A": "Le divorce de Michel a automatiquement r\u00e9voqu\u00e9 son ancien testament, donc le nouveau testament t\u00e9l\u00e9charg\u00e9 devient valide par d\u00e9faut m\u00eame sans formalit\u00e9s, puisqu'il manifeste clairement sa volont\u00e9 testamentaire.",
+        "B": "Le mariage de Michel peut avoir r\u00e9voqu\u00e9 automatiquement son testament pr\u00e9c\u00e9dent, et le nouveau testament t\u00e9l\u00e9charg\u00e9 pourrait \u00eatre invalide s'il ne respecte pas les exigences formelles requises par la loi applicable.",
+        "C": "Le testament t\u00e9l\u00e9charg\u00e9 pourrait \u00eatre invalide car Michel aurait d\u00fb le faire authentifier par notaire avant son mariage, mais son ancien testament demeure valide puisque le mariage ne r\u00e9voque pas automatiquement les testaments.",
+        "D": "Michel devrait actualiser son testament apr\u00e8s le mariage car les lois fiscales changent pour les couples mari\u00e9s, et un testament r\u00e9dig\u00e9 avant le mariage ne refl\u00e8te pas les nouvelles d\u00e9ductions fiscales disponibles."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Dans les provinces de common law, le mariage r\u00e9voque automatiquement tout testament ant\u00e9rieur, sauf exceptions sp\u00e9cifiques. L'ancien testament de Michel est donc probablement invalide. De plus, un testament doit respecter des exigences formelles strictes (signature du testateur, pr\u00e9sence de t\u00e9moins qualifi\u00e9s, etc.) pour \u00eatre valide. Un testament t\u00e9l\u00e9charg\u00e9 sur Internet et personnalis\u00e9 sans supervision juridique risque de ne pas satisfaire ces exigences l\u00e9gales, laissant potentiellement Michel sans testament valide (intestat). Le conseiller doit recommander une consultation juridique urgente.",
+      "concept_tested": "R\u00e9vocation du testament par mariage et exigences de validit\u00e9 d'un testament",
+      "difficulty_notes": "Requiert de comprendre l'effet juridique du mariage sur un testament existant et les risques li\u00e9s aux testaments non professionnels.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'effet du divorce (qui r\u00e9voque certaines dispositions en faveur de l'ex-conjoint) avec l'effet du mariage (qui r\u00e9voque le testament entier), et croire qu'un nouveau testament est automatiquement valide s'il exprime une intention claire."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait correctement identifier un probl\u00e8me de validit\u00e9 formelle du nouveau testament, mais ignorer l'effet r\u00e9vocatoire du mariage sur l'ancien testament en common law, confondant peut-\u00eatre avec les r\u00e8gles du droit civil qu\u00e9b\u00e9cois."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait se concentrer sur les implications fiscales du mariage plut\u00f4t que sur les exigences juridiques de validit\u00e9 testamentaire, appliquant des pr\u00e9occupations de planification fiscale dans un contexte de validit\u00e9 formelle."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:30:45.742866",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:31:08.667255",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Sonia n'a jamais r\u00e9dig\u00e9 de testament et d\u00e9c\u00e8de subitement. Elle laisse deux enfants adultes issus d'une union pr\u00e9c\u00e9dente et son nouveau conjoint Michel. Dans les provinces de common law, comment sa succession sera-t-elle distribu\u00e9e?",
+      "options": {
+        "A": "La succession sera distribu\u00e9e selon les r\u00e8gles de succession ab intestat pr\u00e9vues par la l\u00e9gislation provinciale applicable, ce qui peut ne pas refl\u00e9ter les volont\u00e9s de Sonia.",
+        "B": "Les deux enfants adultes se partageront la succession \u00e0 parts \u00e9gales puisqu'ils sont les h\u00e9ritiers l\u00e9gaux directs, Michel n'ayant aucun droit en l'absence de testament d\u00e9signant le conjoint.",
+        "C": "Michel, en tant que conjoint survivant, h\u00e9rite de la totalit\u00e9 de la succession en vertu du droit prioritaire du conjoint survivant pr\u00e9vu dans toutes les provinces de common law.",
+        "D": "La succession sera distribu\u00e9e selon les volont\u00e9s pr\u00e9sum\u00e9es de Sonia, le tribunal d\u00e9terminant la r\u00e9partition \u00e9quitable entre Michel et les enfants apr\u00e8s audition des parties concern\u00e9es."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. En l'absence de testament valide, Sonia d\u00e9c\u00e8de ab intestat et la distribution de sa succession est d\u00e9termin\u00e9e par les r\u00e8gles de succession intestat de la province applicable. Ces r\u00e8gles pr\u00e9voient g\u00e9n\u00e9ralement une r\u00e9partition sp\u00e9cifique entre le conjoint survivant et les enfants, selon des formules l\u00e9gislatives pr\u00e9d\u00e9termin\u00e9es qui varient d'une province \u00e0 l'autre. Cette distribution l\u00e9gale peut ne pas correspondre aux souhaits r\u00e9els qu'aurait eus Sonia, d'o\u00f9 l'importance de r\u00e9diger un testament. Les options B et C pr\u00e9sentent des sc\u00e9narios absolutistes qui ne refl\u00e8tent pas la complexit\u00e9 des r\u00e8gles ab intestat, tandis que D sugg\u00e8re incorrectement une intervention discr\u00e9tionnaire du tribunal.",
+      "concept_tested": "Succession ab intestat et distribution l\u00e9gale en l'absence de testament",
+      "difficulty_notes": "Teste la compr\u00e9hension des cons\u00e9quences juridiques de l'absence de testament et l'application automatique des r\u00e8gles l\u00e9gales.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le conjoint survivant a automatiquement priorit\u00e9 absolue sur tous les autres h\u00e9ritiers, sans tenir compte de la pr\u00e9sence d'enfants issus d'une union pr\u00e9c\u00e9dente."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les r\u00e8gles successorales avec une hi\u00e9rarchie incorrecte, croyant que les enfants biologiques excluent automatiquement le nouveau conjoint dans tous les cas."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre la succession ab intestat avec une proc\u00e9dure de partage judiciaire discr\u00e9tionnaire, alors que les r\u00e8gles l\u00e9gislatives provinciales s'appliquent automatiquement sans interpr\u00e9tation des volont\u00e9s."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:30:44.512328",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:31:08.668287",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Sonia vit avec une maladie d\u00e9bilitante et son conseiller lui recommande de pr\u00e9parer certains documents juridiques en urgence. Parmi les documents suivants relatifs \u00e0 la planification successorale et \u00e0 l'incapacit\u00e9, lequel permet de d\u00e9signer un substitut pour la prise de d\u00e9cisions concernant ses soins personnels en cas d'incapacit\u00e9?",
+      "options": {
+        "A": "Une procuration relative aux soins de la personne (ou testament biologique / directives pr\u00e9alables en mati\u00e8re de soins de sant\u00e9).",
+        "B": "Un mandat de protection (mandat en cas d'inaptitude) qui couvre exclusivement la gestion des affaires financi\u00e8res.",
+        "C": "Une procuration perp\u00e9tuelle (ou procuration continue) pour g\u00e9rer les finances et les biens patrimoniaux.",
+        "D": "Un testament notari\u00e9 qui d\u00e9signe les b\u00e9n\u00e9ficiaires et le liquidateur de la succession apr\u00e8s le d\u00e9c\u00e8s."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La procuration relative aux soins de la personne (aussi appel\u00e9e testament biologique ou directives pr\u00e9alables en mati\u00e8re de soins de sant\u00e9 selon la juridiction) permet sp\u00e9cifiquement de d\u00e9signer un mandataire qui prendra les d\u00e9cisions concernant les soins personnels et m\u00e9dicaux si Sonia devient incapable de les prendre elle-m\u00eame. Ce document est distinct de la procuration pour les biens qui concerne uniquement les d\u00e9cisions financi\u00e8res et patrimoniales. \u00c9tant donn\u00e9 la maladie d\u00e9bilitante de Sonia, ce document est prioritaire pour assurer que ses volont\u00e9s en mati\u00e8re de soins seront respect\u00e9es.",
+      "concept_tested": "Procuration relative aux soins de la personne et planification en cas d'incapacit\u00e9",
+      "difficulty_notes": "Requiert de distinguer entre la procuration pour les affaires financi\u00e8res et celle relative aux soins de la personne.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les candidats peuvent confondre les deux types de procuration - celle pour les biens/finances et celle pour les soins personnels, car elles sont souvent pr\u00e9par\u00e9es ensemble dans la planification en cas d'incapacit\u00e9."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le testament fait partie de la planification successorale et est souvent pr\u00e9par\u00e9 en m\u00eame temps, mais il ne prend effet qu'au d\u00e9c\u00e8s, pas en cas d'incapacit\u00e9 du vivant de la personne."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un mandat de protection peut effectivement \u00eatre utilis\u00e9 en cas d'incapacit\u00e9, mais s'il est limit\u00e9 aux affaires financi\u00e8res, il ne couvre pas les d\u00e9cisions relatives aux soins personnels et m\u00e9dicaux."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:30:42.999195",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:31:08.668287",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Michel a r\u00e9dig\u00e9 un testament avant son divorce il y a trois ans, puis a t\u00e9l\u00e9charg\u00e9 et sign\u00e9 un nouveau mod\u00e8le de testament sur Internet juste avant son mariage avec Sonia. Quel probl\u00e8me juridique majeur ce nouveau testament pourrait-il poser lors de la succession?",
+      "options": {
+        "A": "Le testament en ligne pourrait \u00eatre contest\u00e9 pour d\u00e9faut de capacit\u00e9 testamentaire, car Michel l'a sign\u00e9 juste avant son mariage, p\u00e9riode o\u00f9 il pourrait \u00eatre consid\u00e9r\u00e9 sous influence indue de sa nouvelle conjointe Sonia.",
+        "B": "Le testament t\u00e9l\u00e9charg\u00e9 sur Internet pourrait \u00eatre invalide car il ne respecte pas n\u00e9cessairement les exigences formelles de validit\u00e9 d'un testament (t\u00e9moins, forme notari\u00e9e selon la province), ce qui pourrait entra\u00eener une succession ab intestat.",
+        "C": "Le divorce d'il y a trois ans a automatiquement r\u00e9voqu\u00e9 toutes les dispositions du premier testament en faveur de l'ex-conjoint, mais le nouveau testament t\u00e9l\u00e9charg\u00e9 pourrait cr\u00e9er des conflits d'interpr\u00e9tation entre les deux documents.",
+        "D": "Le testament est automatiquement r\u00e9voqu\u00e9 par le mariage avec Sonia, ce qui signifie que Michel est d\u00e9c\u00e9d\u00e9 sans testament valide et que sa succession sera r\u00e9gie par les r\u00e8gles de d\u00e9volution l\u00e9gale de la province."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Un testament doit respecter des exigences formelles strictes pour \u00eatre valide : pr\u00e9sence de t\u00e9moins qualifi\u00e9s, signatures appropri\u00e9es, et respect des formes l\u00e9gales sp\u00e9cifiques \u00e0 chaque province (testament olographe, devant t\u00e9moins, ou notari\u00e9). Un mod\u00e8le t\u00e9l\u00e9charg\u00e9 sur Internet et simplement sign\u00e9 sans ces formalit\u00e9s risque fortement d'\u00eatre d\u00e9clar\u00e9 invalide par les tribunaux. Si le testament est invalide, la succession sera r\u00e9gie par les r\u00e8gles de d\u00e9volution ab intestat (sans testament), ce qui peut ne pas correspondre aux volont\u00e9s de Michel.",
+      "concept_tested": "Validit\u00e9 formelle des testaments et formes requises",
+      "difficulty_notes": "Le candidat doit comprendre que la forme du testament est aussi importante que son contenu, et qu'un document informel peut mener \u00e0 une distribution ab intestat contraire aux volont\u00e9s du d\u00e9funt.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat confond la r\u00e8gle de r\u00e9vocation automatique par mariage (qui existe dans certaines juridictions mais ne s'applique pas uniform\u00e9ment) avec le probl\u00e8me principal de validit\u00e9 formelle du testament"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat identifie correctement l'effet du divorce sur un testament (r\u00e9vocation des legs \u00e0 l'ex-conjoint) mais ne reconna\u00eet pas que le probl\u00e8me principal concerne la validit\u00e9 formelle du nouveau testament lui-m\u00eame"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat confond les motifs de contestation d'un testament (capacit\u00e9, influence indue) avec les exigences formelles de validit\u00e9, bien que l'influence indue soit un motif valide mais non le probl\u00e8me principal ici"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:31:08.616057",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:31:08.669294",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:31:08.669294"
+}

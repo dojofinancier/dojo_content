@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Mme Tremblay souhaite établir une fiducie entre vifs au Québec pour le bénéfice de ses petits-enfants. Elle désire agir elle-même comme fiduciaire unique pour contrôler les investissements. Est-ce permis selon les règles applicables au Québec?",
+      "options": {
+        "A": "Non, au Québec, le constituant ou le bénéficiaire doit agir conjointement avec un fiduciaire qui n'est ni le constituant ni un bénéficiaire.",
+        "B": "Oui, le constituant peut agir comme fiduciaire unique si la fiducie est révocable et qu'il conserve le droit de révoquer la fiducie en tout temps.",
+        "C": "Oui, mais seulement si les petits-enfants sont mineurs et que Mme Tremblay obtient une autorisation écrite de tous les parents des bénéficiaires.",
+        "D": "Oui, le constituant peut être fiduciaire unique d'une fiducie entre vifs, contrairement à une fiducie testamentaire qui requiert un fiduciaire tiers."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le Code civil du Québec impose qu'un fiduciaire indépendant (qui n'est ni le constituant ni un bénéficiaire) soit nommé conjointement lorsque le constituant ou un bénéficiaire souhaite agir comme fiduciaire. Mme Tremblay ne peut donc pas agir seule comme fiduciaire unique; elle doit nommer au moins un co-fiduciaire indépendant. Cette règle vise à protéger l'intégrité de la fiducie et à assurer une supervision objective de la gestion des biens.",
+      "concept_tested": "Règles particulières aux fiducies au Québec concernant la nomination des fiduciaires",
+      "difficulty_notes": "Cette règle est spécifique au Québec et diffère des règles de common law applicables dans les autres provinces canadiennes.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les règles sur la révocabilité des fiducies avec les règles sur la nomination des fiduciaires, pensant qu'une fiducie révocable permet plus de contrôle au constituant."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser qu'une autorisation parentale ou le statut de mineur des bénéficiaires pourrait contourner l'exigence d'un fiduciaire indépendant au Québec."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que les règles diffèrent selon le type de fiducie (entre vifs vs testamentaire) alors que l'exigence d'un fiduciaire indépendant s'applique dans les deux cas au Québec."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:34:24.900021",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller explique à son client les rôles dans une fiducie. Parmi les affirmations suivantes, laquelle décrit correctement la relation entre le constituant, le fiduciaire et le bénéficiaire?",
+      "options": {
+        "A": "Le constituant transfère des actifs au fiduciaire qui détient le titre légal, tandis que le bénéficiaire détient l'intérêt bénéficiaire sur ces actifs.",
+        "B": "Le fiduciaire transfère des actifs au constituant qui détient le titre légal, tandis que le bénéficiaire conserve l'intérêt bénéficiaire.",
+        "C": "Le constituant transfère des actifs au bénéficiaire qui détient le titre légal, tandis que le fiduciaire gère l'intérêt bénéficiaire.",
+        "D": "Le constituant conserve le titre légal des actifs transférés, tandis que le fiduciaire et le bénéficiaire partagent l'intérêt bénéficiaire."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Dans une fiducie, le constituant (settlor) transfère la propriété d'actifs au fiduciaire (trustee) qui en détient le titre légal et les gère selon les termes de la fiducie. Le bénéficiaire détient l'intérêt bénéficiaire, soit le droit de profiter des avantages économiques des actifs. Cette séparation entre titre légal et intérêt bénéficiaire constitue l'essence même d'une structure fiduciaire. Le constituant se dessaisit généralement de tout contrôle direct sur les actifs une fois la fiducie établie.",
+      "concept_tested": "Structure et rôles fondamentaux d'une fiducie",
+      "difficulty_notes": "La distinction entre titre légal (fiduciaire) et intérêt bénéficiaire (bénéficiaire) est souvent source de confusion.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le sens du transfert initial en inversant les rôles du constituant et du fiduciaire dans l'établissement de la fiducie."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre qui détient le titre légal versus l'intérêt bénéficiaire, pensant que le bénéficiaire possède les deux aspects."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le constituant garde un contrôle légal même après le transfert, ne comprenant pas le dessaisissement complet requis."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:34:23.012760",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "M. Lavoie transfère un portefeuille de placements d'une valeur de 500 000 $ à une fiducie entre vifs dont sa fille est bénéficiaire. Le coût initial du portefeuille était de 300 000 $. Quelle conséquence fiscale ce transfert peut-il entraîner pour M. Lavoie?",
+      "options": {
+        "A": "Le transfert peut déclencher la règle de la disposition réputée, créant un gain en capital de 200 000 $ pour M. Lavoie.",
+        "B": "Le transfert est imposé comme un revenu ordinaire de 500 000 $ pour M. Lavoie, puisque la fiducie est un tiers.",
+        "C": "Le transfert entraîne un gain en capital de 500 000 $ pour M. Lavoie, calculé sur la juste valeur marchande totale.",
+        "D": "Le coût de 300 000 $ est transféré à la fiducie sans conséquence fiscale immédiate pour M. Lavoie."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Lors du transfert d'actifs à une fiducie entre vifs (autre qu'une fiducie au profit du conjoint), la règle de la disposition réputée s'applique automatiquement. M. Lavoie est réputé avoir disposé du portefeuille à sa juste valeur marchande de 500 000 $, créant un gain en capital de 200 000 $ (500 000 $ - 300 000 $). Ce gain doit être déclaré dans la déclaration de revenus de M. Lavoie pour l'année du transfert, et 50 % de ce montant (100 000 $) sera imposable.",
+      "concept_tested": "Règle de la disposition réputée lors du transfert d'actifs à une fiducie",
+      "difficulty_notes": "Le transfert à une fiducie au profit du conjoint permettrait un roulement, mais ce n'est pas le cas ici puisque la bénéficiaire est sa fille.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la disposition réputée avec les règles d'attribution du revenu ou croire que la valeur totale transférée constitue un revenu imposable plutôt qu'un gain en capital."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait confondre la valeur marchande totale avec le gain en capital réalisé, oubliant que seule la différence entre la JVM et le coût d'origine est imposable."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer incorrectement les règles de roulement à imposition différée réservées aux fiducies au profit du conjoint, croyant qu'elles s'appliquent à toutes les fiducies entre vifs."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:34:24.481000",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Mme Dubois, âgée de 72 ans, souhaite créer une fiducie en faveur de soi-même pour protéger ses actifs tout en conservant un certain contrôle. Elle vous demande quelle caractéristique particulière distingue ce type de fiducie des autres fiducies entre vifs. Quelle affirmation décrit correctement cette distinction?",
+      "options": {
+        "A": "Dans une fiducie en faveur de soi-même, le constituant peut être à la fois le fiduciaire et le bénéficiaire, ce qui constitue une exception à la règle générale voulant que le constituant ne soit ni l'un ni l'autre.",
+        "B": "Dans une fiducie en faveur de soi-même, le constituant conserve le droit de révoquer la fiducie à tout moment sans formalités, ce qui la distingue des fiducies irrévocables entre vifs.",
+        "C": "Dans une fiducie en faveur de soi-même, le constituant transfert ses actifs au fiduciaire mais conserve un droit de regard sur toutes les décisions administratives importantes du patrimoine.",
+        "D": "Dans une fiducie en faveur de soi-même, les actifs transférés échappent immédiatement aux créanciers du constituant, contrairement aux autres fiducies entre vifs qui offrent moins de protection."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La caractéristique distinctive de la fiducie en faveur de soi-même (aussi appelée fiducie alter ego pour les 65 ans et plus) est que le constituant peut légalement cumuler les trois rôles : constituant, fiduciaire et bénéficiaire. Cette structure constitue une exception importante aux règles fiscales habituelles qui imposent normalement que le constituant ne soit ni le fiduciaire ni le bénéficiaire pour éviter que la fiducie soit considérée comme un simple prolongement du constituant. Cette particularité permet à Mme Dubois, à 72 ans, de conserver un contrôle total sur ses actifs tout en bénéficiant des avantages d'une structure fiduciaire.",
+      "concept_tested": "Caractéristiques distinctives de la fiducie en faveur de soi-même versus les autres types de fiducies",
+      "difficulty_notes": "Requiert de distinguer une exception spécifique à la règle générale concernant les rôles dans une fiducie, testant la compréhension des nuances entre différents types de fiducies.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la fiducie en faveur de soi-même avec la fiducie révocable. Bien que plusieurs fiducies en faveur de soi-même soient révocables, la révocabilité n'est pas la caractéristique distinctive principale de ce type de fiducie."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat comprend qu'il y a conservation de contrôle mais ne saisit pas que le constituant peut être lui-même le fiduciaire, ce qui est la véritable distinction. Il applique partiellement le concept de contrôle sans identifier le cumul des rôles."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique une règle de protection des actifs qui existe pour certaines fiducies, mais confond l'objectif avec la caractéristique juridique distinctive. La protection contre les créanciers n'est pas garantie automatiquement dans une fiducie en faveur de soi-même."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:34:46.169513",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 4,
+  "timestamp": "2026-01-09T12:34:46.169513",
+  "stats": {
+    "stage1": {
+      "success": 4,
+      "failed": 0,
+      "input_tokens": 9499,
+      "output_tokens": 1241,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 4,
+      "failed": 0,
+      "input_tokens": 4122,
+      "output_tokens": 2394
+    },
+    "content_analysis": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 4096,
+      "output_tokens": 1009
+    },
+    "total_questions_in": 4,
+    "total_questions_out": 4
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

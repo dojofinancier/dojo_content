@@ -1,0 +1,73 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en placement explique à un nouveau client les différentes approches d'analyse utilisées pour évaluer les titres de participation. Le client demande quelle est la principale distinction entre l'analyse technique et l'analyse fondamentale. Quelle affirmation distingue le mieux ces deux approches?",
+      "options": {
+        "A": "L'analyse fondamentale évalue la valeur intrinsèque d'une action en examinant les états financiers et les facteurs économiques, tandis que l'analyse technique se concentre sur l'étude des tendances historiques des cours et des volumes de négociation.",
+        "B": "L'analyse fondamentale utilise les ratios financiers à court terme pour identifier les opportunités de négociation quotidiennes, tandis que l'analyse technique évalue la santé financière à long terme de l'entreprise en analysant ses états financiers et sa position concurrentielle.",
+        "C": "L'analyse technique examine les états financiers et les ratios de valorisation pour prédire les mouvements de prix futurs, alors que l'analyse fondamentale se base sur les indicateurs graphiques comme les moyennes mobiles et les niveaux de support et résistance.",
+        "D": "L'analyse fondamentale se concentre sur l'évaluation des gestionnaires et de la gouvernance d'entreprise, tandis que l'analyse technique analyse principalement les flux de trésorerie actualisés et les projections de bénéfices futurs pour déterminer la valeur d'un titre."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. L'analyse fondamentale vise à déterminer la valeur intrinsèque d'un titre en examinant les données financières de l'entreprise (revenus, bénéfices, actifs), les facteurs économiques sectoriels et macroéconomiques. L'analyse technique, quant à elle, étudie les graphiques de prix, les volumes de négociation et les tendances historiques pour identifier des configurations répétitives qui peuvent prédire les mouvements futurs. La distinction fondamentale réside dans le fait que l'analyse fondamentale cherche à répondre à « Que vaut réellement cette entreprise? » tandis que l'analyse technique cherche à répondre à « Que fait le prix et que fera-t-il probablement? »",
+      "concept_tested": "Distinction entre analyse technique et analyse fondamentale",
+      "difficulty_notes": "La difficulté réside dans la compréhension que ces deux approches utilisent des données et méthodologies fondamentalement différentes, bien qu'elles visent toutes deux à orienter les décisions d'investissement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce distracteur inverse les horizons temporels typiques des deux approches, ce qui peut confondre les candidats qui associent correctement les ratios financiers à l'analyse fondamentale mais se trompent sur l'orientation temporelle de chaque méthode."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce distracteur inverse complètement les définitions des deux approches, ce qui peut piéger les candidats qui connaissent les outils de chaque méthode mais confondent leur attribution à l'analyse technique ou fondamentale."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ce distracteur mentionne des éléments réels de l'analyse fondamentale (gouvernance, flux de trésorerie) mais les attribue incorrectement, ce qui peut sembler plausible aux candidats ayant une compréhension partielle des deux approches."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:43:55.743192",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 1,
+  "timestamp": "2026-01-09T12:43:55.743192",
+  "stats": {
+    "stage1": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 3676,
+      "output_tokens": 331,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 1030,
+      "output_tokens": 697
+    },
+    "content_analysis": {
+      "success": 0,
+      "failed": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "total_questions_in": 1,
+    "total_questions_out": 1
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

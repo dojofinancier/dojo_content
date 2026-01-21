@@ -1,0 +1,89 @@
+Vous êtes un expert dans l'évaluation de la qualité des questions à réponse courte pour les examens de finance réglementaire canadienne (CCVM).
+
+Évaluez la question à réponse courte suivante et déterminez si elle répond aux normes de qualité.
+
+## Question à Évaluer:
+
+**Question:** {question}
+
+**Module:** {module}
+
+**Réponses Correctes:**
+- CorrectAnswer1: {correct_answer1}
+- CorrectAnswer2: {correct_answer2}
+- CorrectAnswer3: {correct_answer3}
+
+## Critères d'Évaluation:
+
+1. **Alignement avec le Contenu et le Module (0.0-1.0):**
+   - La question est-elle explicitement liée au Module {module}?
+   - Utilise-t-elle la terminologie du contenu source?
+   - Ne contient-elle pas de contenu hors du champ du module?
+   - La question est-elle en français correct?
+   - Le module référencé correspond-il au module attendu?
+
+2. **Qualité du Contenu (0.0-1.0):**
+   - La question est-elle claire et précise?
+   - Teste-t-elle une compréhension réelle (pas juste mémorisation)?
+   - La question est-elle appropriée pour un examen de finance réglementaire?
+   - La question est-elle auto-suffisante (pas de références au texte source)?
+
+3. **Exactitude des Réponses (0.0-1.0):**
+   - CorrectAnswer1 est-il factuellement correct?
+   - CorrectAnswer2-3 sont-ils des variations valides (pas des doublons)?
+   - Les réponses sont-elles appropriées pour une question à réponse courte?
+   - Les réponses sont-elles concises (1-200 caractères)?
+
+4. **Variations de Réponses (0.0-1.0):**
+   - Si plusieurs réponses sont fournies, sont-elles des variations valides?
+   - Les variations reflètent-elles différentes formulations acceptables?
+   - Les réponses ne sont-elles pas des doublons (même sens, mots différents)?
+
+5. **Clarté et Lisibilité (0.0-1.0):**
+   - La question est-elle claire et compréhensible?
+   - La formulation est-elle professionnelle?
+   - La question se termine-t-elle par une ponctuation appropriée (?, ., !)?
+   - **AUCUNE référence au texte source:** La question ne doit JAMAIS mentionner "selon le texte", "selon le texte source", "décrit dans le texte", "le texte indique", "selon le matériel", ou toute référence similaire. Si détecté, score = 0.0 et rejet automatique.
+
+6. **Format et Structure (0.0-1.0):**
+   - ActivityType = "SHORT_ANSWER"?
+   - Module au format "Module X"?
+   - Au moins une réponse correcte fournie?
+   - Longueur de question appropriée (20-500 caractères)?
+   - Longueur des réponses appropriée (1-200 caractères)?
+
+## Instructions:
+
+Évaluez la question sur chaque critère et fournissez:
+1. Un score (0.0-1.0) pour chaque critère
+2. Une décision d'approbation globale (true/false)
+3. Des commentaires détaillés expliquant votre évaluation
+4. Des suggestions spécifiques d'amélioration si rejetée
+
+**IMPORTANT:** 
+- Si la question mentionne "selon le texte", "selon le texte source", "décrit dans le texte", "le texte indique", "selon le matériel", ou toute référence similaire, la question doit être automatiquement rejetée (score clarté = 0.0).
+- Le module référencé doit correspondre au module attendu.
+
+Retournez votre réponse sous forme d'objet JSON avec la structure suivante:
+{{
+  "approved": true/false,
+  "scores": {{
+    "content_alignment": 0.0-1.0,
+    "content_quality": 0.0-1.0,
+    "answer_accuracy": 0.0-1.0,
+    "answer_variations": 0.0-1.0,
+    "clarity": 0.0-1.0,
+    "format_structure": 0.0-1.0,
+    "overall": 0.0-1.0
+  }},
+  "feedback": "Commentaires détaillés expliquant votre évaluation (en français)",
+  "suggestions": "Suggestions spécifiques d'amélioration si nécessaire (en français)"
+}}
+
+La question doit être approuvée seulement si:
+- Les scores individuels critiques sont supérieurs à 0.7 (content_alignment, content_quality, answer_accuracy, clarity, format_structure)
+- Le score "answer_variations" peut être plus flexible (minimum 0.6) si seulement une réponse est fournie
+- Le score global est supérieur à 0.75
+- La question est appropriée pour la préparation aux examens de finance réglementaire canadienne (CCVM)
+- La question est en français correct
+- Le module référencé correspond au module attendu

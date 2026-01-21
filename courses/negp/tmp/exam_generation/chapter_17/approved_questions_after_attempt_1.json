@@ -1,0 +1,83 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de portefeuille utilise un système qui analyse des données historiques de marché pour identifier des tendances et faire des prédictions sur les mouvements futurs des prix. Le système s'améliore automatiquement à mesure qu'il traite de nouvelles données sans nécessiter de reprogrammation. Quel type de technologie ce système utilise-t-il?",
+      "options": {
+        "A": "Un système expert basé sur des règles prédéfinies, qui applique une logique conditionnelle programmée par des experts pour analyser les données de marché et générer des recommandations d'investissement automatisées.",
+        "B": "L'apprentissage automatique, un sous-domaine de l'intelligence artificielle qui permet aux algorithmes d'apprendre et de s'améliorer avec l'expérience en s'appuyant sur des données sans programmation explicite.",
+        "C": "L'intelligence artificielle générale, qui reproduit la capacité cognitive humaine complète pour comprendre et résoudre n'importe quel problème financier de manière autonome sans intervention humaine ni données d'entraînement.",
+        "D": "L'exploration de données (data mining), une technique d'analyse statistique qui examine de grands volumes de données historiques pour découvrir des patterns cachés et des corrélations utiles à la prise de décision."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'apprentissage automatique (machine learning) se caractérise précisément par sa capacité à apprendre automatiquement à partir de données et à améliorer ses performances au fil du temps sans nécessiter de reprogrammation explicite. Le système décrit présente ces deux caractéristiques clés : il analyse des données historiques pour faire des prédictions et s'améliore automatiquement avec de nouvelles données. C'est un sous-domaine de l'intelligence artificielle qui distingue cette approche des systèmes traditionnels nécessitant une programmation manuelle des règles.",
+      "concept_tested": "Définition et caractéristiques de l'apprentissage automatique (machine learning)",
+      "difficulty_notes": "Distinguer l'apprentissage automatique de l'IA générale et de la programmation traditionnelle requiert une compréhension précise des définitions.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le data mining analyse aussi des données historiques pour identifier des tendances, mais il ne s'améliore pas automatiquement avec de nouvelles données sans reprogrammation, contrairement à l'apprentissage automatique."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Les systèmes experts peuvent analyser des données et faire des prédictions, mais ils nécessitent une programmation explicite des règles et ne s'améliorent pas automatiquement avec l'expérience."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "L'IA est mentionnée dans la bonne réponse, mais l'IA générale n'existe pas encore et le système décrit utilise spécifiquement l'apprentissage automatique, un sous-domaine plus restreint de l'IA."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:36:11.285004",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:36:28.326715",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et appropriée pour un examen de finance réglementaire canadienne. Elle évalue la compréhension des technologies d'IA et d'apprentissage automatique, un sujet relevant dans le contexte réglementaire moderne (ACVM, AMF, normes de gouvernance). La question est bien formulée en français avec une terminologie correcte et professionnelle.\n\n**Alignement du contenu (0.85):** La question aborde les technologies d'IA/ML, pertinentes aux examens de finance réglementaire canadienne. Cependant, sans accès au chapitre source exact, on suppose que ce contenu est couvert dans les sections sur la technologie et la gestion de portefeuille.\n\n**Calibration de la difficulté (0.80):** La question nécessite une analyse comparative des technologies et une application du raisonnement pour distinguer le machine learning des alternatives. Elle ne peut pas être résolue en 60-90 secondes par un candidat non préparé, mais est résolvable pour ceux qui comprennent les concepts clés. La formulation du scénario est claire et directe.\n\n**Compétences cognitives (0.82):** La question teste l'application et la discrimination entre concepts similaires (systèmes experts vs ML vs IA générale vs data mining). Elle force une logique d'élimination raisonnée. Les candidats doivent identifier les caractéristiques clés du ML (apprentissage automatique sans reprogrammation) plutôt que de reconnaître simplement un mot-clé.\n\n**Qualité des distracteurs (0.78):** Les distracteurs sont généralement de bonne qualité. L'option A (systèmes experts) est factuellement correcte mais s'applique à un mauvais scénario - c'est une confusion courante et pertinente. L'option C (IA générale) inclut des affirmations excessives (\"capacité cognitive humaine complète\") ce qui le rend moins raffiné comme distracteur. L'option D (data mining) est correcte mais incomplète - le data mining est une technique d'analyse, pas d'apprentissage automatique. Ces distracteurs reflètent des confusions réalistes mais l'option C pourrait être plus subtile.\n\n**Précision numérique (1.0):** Cette question conceptuelle n'implique pas de calculs numériques. Aucune ambiguïté numérique n'est présente. Score maximal approprié.\n\n**Réalisme du scénario (0.85):** Le scénario d'un gestionnaire de portefeuille utilisant des systèmes d'analyse prédictive est réaliste et directement pertinent à la finance canadienne. Les détails sur l'amélioration automatique et l'absence de reprogrammation sont des caractéristiques authentiques du ML en finance. Bien que ce ne soit pas un scénario client complexe, le format conceptuel est professionnel et approprié.\n\n**Détection des anti-modèles (0.82):** Les options varient légèrement en longueur, la réponse B étant plus concise que A et C. Cependant, la longueur de B correspond à sa nature - elle fournit une explication directe sans surcharge. Les options ne diffèrent pas seulement par la formulation; elles proposent des concepts distincts. Aucun mot absolu inapproprié. Pattern acceptable.\n\n**Qualité de l'explication (0.88):** L'explication justifie correctement pourquoi B est correcte en identifiant les deux caractéristiques clés du ML mentionnées dans le scénario: (1) apprentissage à partir de données et (2) amélioration sans reprogrammation. L'explication contraste également avec l'approche des systèmes traditionnels. La réponse aurait pu bénéficier d'une explication brève de pourquoi A (systèmes experts) est incorrect - c'est une confusion courante en finance. L'absence de cette clarification réduit légèrement le score.\n\n**Clarté et lisibilité (0.90):** La question est formulée clairement avec une introduction contextuelle appropriée. Le français est correct et professionnel. Les options sont lisibles et bien structurées. Aucune référence au texte source n'est présente. La terminologie est appropriée aux examens canadiens.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.82,
+          "distractor_quality": 0.78,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.82,
+          "explanation_quality": 0.88,
+          "clarity": 0.9,
+          "overall": 0.84,
+          "_token_usage": {
+            "input_tokens": 2927,
+            "output_tokens": 1737
+          }
+        },
+        "timestamp": "2026-01-09T12:36:46.832266",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total": 1,
+  "attempt": 1,
+  "timestamp": "2026-01-09T12:36:46.904144",
+  "api": "claude"
+}

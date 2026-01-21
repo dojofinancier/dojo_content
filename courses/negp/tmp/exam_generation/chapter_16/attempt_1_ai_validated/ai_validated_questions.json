@@ -1,0 +1,233 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller explique à son client les rôles dans une fiducie. Parmi les affirmations suivantes, laquelle décrit correctement la relation entre le constituant, le fiduciaire et le bénéficiaire?",
+      "options": {
+        "A": "Le fiduciaire transfère des actifs au constituant qui détient le titre légal, tandis que le bénéficiaire conserve l'intérêt bénéficiaire.",
+        "B": "Le constituant transfère des actifs au fiduciaire qui détient le titre légal, tandis que le bénéficiaire détient l'intérêt bénéficiaire sur ces actifs.",
+        "C": "Le constituant conserve le titre légal des actifs transférés, tandis que le fiduciaire et le bénéficiaire partagent l'intérêt bénéficiaire.",
+        "D": "Le constituant transfère des actifs au bénéficiaire qui détient le titre légal, tandis que le fiduciaire gère l'intérêt bénéficiaire."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Dans une fiducie, le constituant (settlor) transfère la propriété d'actifs au fiduciaire (trustee) qui en détient le titre légal et les gère selon les termes de la fiducie. Le bénéficiaire détient l'intérêt bénéficiaire, soit le droit de profiter des avantages économiques des actifs. Cette séparation entre titre légal et intérêt bénéficiaire constitue l'essence même d'une structure fiduciaire. Le constituant se dessaisit généralement de tout contrôle direct sur les actifs une fois la fiducie établie.",
+      "concept_tested": "Structure et rôles fondamentaux d'une fiducie",
+      "difficulty_notes": "La distinction entre titre légal (fiduciaire) et intérêt bénéficiaire (bénéficiaire) est souvent source de confusion.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le sens du transfert initial en inversant les rôles du constituant et du fiduciaire dans l'établissement de la fiducie."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre qui détient le titre légal versus l'intérêt bénéficiaire, pensant que le bénéficiaire possède les deux aspects."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le constituant garde un contrôle légal même après le transfert, ne comprenant pas le dessaisissement complet requis."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:34:23.012760",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:34:46.221652",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de bonne qualité et bien adaptée aux examens de finance réglementaire canadienne. Elle cible un concept fondamental des fiducies (fiducie) qui est central au programme. La terminologie utilisée (constituant, fiduciaire, bénéficiaire, titre légal, intérêt bénéficiaire) est précise et conforme à la pratique canadienne. La question est en français correct et professionnel.\n\nSur le plan de la difficulté, la question nécessite une compréhension conceptuelle solide de la structure fiduciaire plutôt que simplement identifier un mot-clé. Elle teste l'application de connaissances sur les trois rôles et leurs responsabilités respectives.\n\nLes distracteurs (A, C, D) sont généralement bien construits car ils représentent des erreurs courantes :\n- L'option A inverse les rôles du constituant et du fiduciaire\n- L'option C confond la rétention de titre légal par le constituant\n- L'option D assigne incorrectement le titre légal au bénéficiaire\n\nToutefois, la qualité des distracteurs pourrait être légèrement améliorée. L'option A est relativement évidente comme incorrecte (elle inverse complètement les rôles), ce qui pourrait permettre aux candidats moins préparés d'éliminer rapidement cette option sans raisonnement complet.\n\nL'explication fournit une justification claire et complète de la bonne réponse. Elle explique correctement pourquoi B est correct en décrivant la séparation entre titre légal et intérêt bénéficiaire, qui est l'essence même d'une structure fiduciaire. L'explication pourrait bénéficier d'une brève mention de pourquoi les autres options sont incorrectes, bien que cela ne soit pas essentiel.\n\nAucune référence au texte source n'a été détectée. La question ne contient pas d'anti-modèles majeurs : les options ne diffèrent pas seulement par la formulation, aucun mot absolu problématique n'est utilisé, et les longueurs sont raisonnablement équilibrées.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2892,
+            "output_tokens": 1155
+          }
+        },
+        "timestamp": "2026-01-09T12:34:57.306750",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "M. Lavoie transfère un portefeuille de placements d'une valeur de 500 000 $ à une fiducie entre vifs dont sa fille est bénéficiaire. Le coût initial du portefeuille était de 300 000 $. Quelle conséquence fiscale ce transfert peut-il entraîner pour M. Lavoie?",
+      "options": {
+        "A": "Le coût de 300 000 $ est transféré à la fiducie sans conséquence fiscale immédiate pour M. Lavoie.",
+        "B": "Le transfert entraîne un gain en capital de 500 000 $ pour M. Lavoie, calculé sur la juste valeur marchande totale.",
+        "C": "Le transfert est imposé comme un revenu ordinaire de 500 000 $ pour M. Lavoie, puisque la fiducie est un tiers.",
+        "D": "Le transfert peut déclencher la règle de la disposition réputée, créant un gain en capital de 200 000 $ pour M. Lavoie."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Lors du transfert d'actifs à une fiducie entre vifs (autre qu'une fiducie au profit du conjoint), la règle de la disposition réputée s'applique automatiquement. M. Lavoie est réputé avoir disposé du portefeuille à sa juste valeur marchande de 500 000 $, créant un gain en capital de 200 000 $ (500 000 $ - 300 000 $). Ce gain doit être déclaré dans la déclaration de revenus de M. Lavoie pour l'année du transfert, et 50 % de ce montant (100 000 $) sera imposable.",
+      "concept_tested": "Règle de la disposition réputée lors du transfert d'actifs à une fiducie",
+      "difficulty_notes": "Le transfert à une fiducie au profit du conjoint permettrait un roulement, mais ce n'est pas le cas ici puisque la bénéficiaire est sa fille.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la disposition réputée avec les règles d'attribution du revenu ou croire que la valeur totale transférée constitue un revenu imposable plutôt qu'un gain en capital."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Un candidat pourrait confondre la valeur marchande totale avec le gain en capital réalisé, oubliant que seule la différence entre la JVM et le coût d'origine est imposable."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer incorrectement les règles de roulement à imposition différée réservées aux fiducies au profit du conjoint, croyant qu'elles s'appliquent à toutes les fiducies entre vifs."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:34:24.481000",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:34:46.222652",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et bien adaptée à un examen de finance réglementaire canadienne. Elle évalue la compréhension d'un concept fiscal fondamental et complexe : la règle de la disposition réputée lors du transfert d'actifs à une fiducie entre vifs. Voici les points forts : (1) Contenu : La question traite correctement de la fiscalité des fiducies, concept clé pour les professionnels de la finance réglementaire au Canada. La terminologie (\"disposition réputée\", \"juste valeur marchande\", \"gain en capital\", \"fiducie entre vifs\") est appropriée et conforme à la Loi de l'impôt sur le revenu. (2) Difficulté : La question requiert une compréhension nuancée de la règle de la disposition réputée et implique un raisonnement multi-étapes : identifier que c'est une fiducie entre vifs (pas une fiducie au profit du conjoint), appliquer la règle de disposition réputée, calculer le gain en capital. Elle ne peut pas être résolue par simple repérage de mots-clés. (3) Compétences cognitives : La question mélange application conceptuelle et calcul numérique, forçant l'élimination logique des distracteurs. (4) Distracteurs : Les quatre options sont bien construites. L'option A (pas de conséquence fiscale) représente une erreur courante. L'option B (500 000 $ comme gain) reflète une mauvaise application du concept (confusion entre JVM et gain). L'option C (revenu ordinaire) représente une mauvaise interprétation de la nature du revenu. Tous les distracteurs sont basés sur des erreurs réalistes de candidats. (5) Précision numérique : Les nombres sont clairs et suffisants pour résoudre : coût initial 300 000 $, JVM 500 000 $, gain de capital = 200 000 $. Le calcul du gain imposable (50 %) est mentionné dans l'explication mais pas obligatoire pour identifier la bonne réponse. (6) Réalisme : Le scénario est très réaliste et représente une situation courante en pratique. (7) Explication : L'explication est claire, complète et pédagogique. Elle identifie la règle applicable, explique son fonctionnement et illustre le calcul. Elle mentionne également l'inclusion du gain à la déclaration de revenus et le traitement du gain imposable (50 %), ce qui enrichit l'apprentissage. (8) Aucune référence au texte source n'est présente. (9) Le français est correct et professionnel. Un seul point minor : l'option D est légèrement plus longue que les autres, mais cette différence est justifiée par la complexité conceptuelle et n'altère pas significativement la qualité.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.9,
+          "_token_usage": {
+            "input_tokens": 2895,
+            "output_tokens": 1089
+          }
+        },
+        "timestamp": "2026-01-09T12:34:57.166631",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Mme Dubois, âgée de 72 ans, souhaite créer une fiducie en faveur de soi-même pour protéger ses actifs tout en conservant un certain contrôle. Elle vous demande quelle caractéristique particulière distingue ce type de fiducie des autres fiducies entre vifs. Quelle affirmation décrit correctement cette distinction?",
+      "options": {
+        "A": "Dans une fiducie en faveur de soi-même, le constituant conserve le droit de révoquer la fiducie à tout moment sans formalités, ce qui la distingue des fiducies irrévocables entre vifs.",
+        "B": "Dans une fiducie en faveur de soi-même, les actifs transférés échappent immédiatement aux créanciers du constituant, contrairement aux autres fiducies entre vifs qui offrent moins de protection.",
+        "C": "Dans une fiducie en faveur de soi-même, le constituant transfert ses actifs au fiduciaire mais conserve un droit de regard sur toutes les décisions administratives importantes du patrimoine.",
+        "D": "Dans une fiducie en faveur de soi-même, le constituant peut être à la fois le fiduciaire et le bénéficiaire, ce qui constitue une exception à la règle générale voulant que le constituant ne soit ni l'un ni l'autre."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. La caractéristique distinctive de la fiducie en faveur de soi-même (aussi appelée fiducie alter ego pour les 65 ans et plus) est que le constituant peut légalement cumuler les trois rôles : constituant, fiduciaire et bénéficiaire. Cette structure constitue une exception importante aux règles fiscales habituelles qui imposent normalement que le constituant ne soit ni le fiduciaire ni le bénéficiaire pour éviter que la fiducie soit considérée comme un simple prolongement du constituant. Cette particularité permet à Mme Dubois, à 72 ans, de conserver un contrôle total sur ses actifs tout en bénéficiant des avantages d'une structure fiduciaire.",
+      "concept_tested": "Caractéristiques distinctives de la fiducie en faveur de soi-même versus les autres types de fiducies",
+      "difficulty_notes": "Requiert de distinguer une exception spécifique à la règle générale concernant les rôles dans une fiducie, testant la compréhension des nuances entre différents types de fiducies.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond la fiducie en faveur de soi-même avec la fiducie révocable. Bien que plusieurs fiducies en faveur de soi-même soient révocables, la révocabilité n'est pas la caractéristique distinctive principale de ce type de fiducie."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat comprend qu'il y a conservation de contrôle mais ne saisit pas que le constituant peut être lui-même le fiduciaire, ce qui est la véritable distinction. Il applique partiellement le concept de contrôle sans identifier le cumul des rôles."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat applique une règle de protection des actifs qui existe pour certaines fiducies, mais confond l'objectif avec la caractéristique juridique distinctive. La protection contre les créanciers n'est pas garantie automatiquement dans une fiducie en faveur de soi-même."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:34:46.169513",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:34:46.222652",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question est de bonne qualité et bien alignée avec les normes d'examen de finance réglementaire canadienne.\n\n**Points forts:**\n1. **Alignement au contenu (0.9):** La question couvre un concept fondamental du droit fiduciaire canadien - la fiducie en faveur de soi-même (alter ego trust). Utilise une terminologie appropriée et précise. Le français est correct et idiomatique.\n\n2. **Calibration de la difficulté (0.85):** La question nécessite une compréhension nuancée de la structure fiduciaire. Elle ne peut pas être résolue par simple mémorisation - elle demande de distinguer la fiducie en faveur de soi-même d'autres structures. Réaliste en termes de temps de réponse (60-90 secondes).\n\n3. **Compétences cognitives (0.85):** Force l'analyse comparative et la compréhension d'une exception réglementaire importante. Requiert de distinguer entre les règles générales et les cas exceptionnels. Nécessite un raisonnement d'élimination efficace.\n\n4. **Qualité des distracteurs (0.8):** Tous les distracteurs sont factuellement plausibles et basés sur des erreurs courantes:\n   - A: Confond avec la révocation (applicable à plusieurs fiducies)\n   - B: Représente une erreur commune concernant la protection créancière\n   - C: Mélange un concept correct (contrôle) avec une description inexacte du mécanisme\n   Les distracteurs sont réalistes et non absurdes.\n\n5. **Précision numérique (1.0):** N'apply - question conceptuelle. Aucun calcul ni ambiguïté numérique.\n\n6. **Réalisme du scénario (0.9):** Présentation réaliste avec un client type (Mme Dubois, 72 ans), contexte professionnel approprié. L'indication d'âge établit le contexte pour la fiducie alter ego (65 ans minimum).\n\n7. **Anti-modèles (0.85):** La réponse D est légèrement plus longue que les autres (+ 20-25%), mais cette longueur supplémentaire est justifiée par la complexité du concept expliqué. Aucun mot absolu incorrect. Pas de pattern de réponses répétitif apparent.\n\n8. **Qualité de l'explication (0.9):** L'explication clarifie efficacement pourquoi D est correcte en expliquant l'exception réglementaire et ses implications. Elle contextualise l'exception aux règles générales. Pédagogiquement solide sans appel à l'autorité brut.\n\n9. **Clarté (0.95):** La question est bien formulée, professionnelle et compréhensible. Les options sont claires. Aucune référence inappropriée au texte source. Français impeccable.\n\n**Points mineurs à améliorer (non critiques):**\n- L'explication pourrait brièvement mentionner l'impact fiscal de cette structure (imposition réputée au décès du constituant selon l'article 104 de la LIR).\n- On pourrait clarifier que cette fiducie s'appelle aussi \"fiducie alter ego\" au Canada.\n- Les distracteurs A, B et C pourraient bénéficier d'une courte explication de pourquoi ils sont incorrects dans l'explication (optionnel, car pas obligatoire selon les critères).",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2984,
+            "output_tokens": 1465
+          }
+        },
+        "timestamp": "2026-01-09T12:35:00.794874",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 3,
+  "timestamp": "2026-01-09T12:35:00.794874",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

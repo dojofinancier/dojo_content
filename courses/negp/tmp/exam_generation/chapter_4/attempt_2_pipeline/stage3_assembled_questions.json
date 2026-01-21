@@ -1,0 +1,110 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en gestion de patrimoine utilise la valeur temporelle de l'argent pour aider un client à planifier l'achat d'une résidence secondaire dans 5 ans. Le client dispose de 50 000 $ aujourd'hui et souhaite savoir combien il aura accumulé s'il obtient un rendement annuel composé de 6 %. Quelle est la valeur future de cet investissement?",
+      "options": {
+        "A": "66 911,28 $ (calculé comme 50 000 $ × (1,06)^5)",
+        "B": "65 000 $ (calculé comme 50 000 $ + (50 000 $ × 0,06 × 5))",
+        "C": "69 185,78 $ (calculé avec capitalisation mensuelle: 50 000 $ × (1,005)^60)",
+        "D": "37 363,77 $ (calculé comme 50 000 $ ÷ (1,06)^5 en actualisant)"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La valeur future se calcule avec la formule VF = VA × (1 + r)^n, où VA est la valeur actuelle, r le taux de rendement et n le nombre de périodes. Ici: 50 000 $ × (1,06)^5 = 50 000 $ × 1,338226 = 66 911,28 $. Ce calcul utilise l'intérêt composé annuellement, permettant au client de connaître précisément le capital accumulé dans 5 ans pour son projet immobilier.",
+      "concept_tested": "Valeur temporelle de l'argent - calcul de la valeur future",
+      "difficulty_notes": "Requiert l'application correcte de la formule de capitalisation avec exposant, concept fondamental pour tout gestionnaire de patrimoine.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond l'intérêt composé avec l'intérêt simple, calculant 50 000 $ + 15 000 $ d'intérêts non composés sur 5 ans, ce qui est une erreur fréquente en valeur temporelle de l'argent"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypothese",
+          "plausibility": "Le candidat suppose une capitalisation mensuelle plutôt qu'annuelle, divisant le taux par 12 et multipliant les périodes par 12, ce qui donne un résultat plus élevé mais ne correspond pas aux données de la question"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat inverse le calcul en actualisant plutôt qu'en capitalisant, utilisant la formule de valeur actuelle au lieu de valeur future, confondant les deux concepts symétriques de la valeur temporelle"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:11:05.456274",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller prépare l'état de la valeur nette d'un nouveau client. Parmi les éléments suivants, lequel représente correctement la définition de la valeur nette utilisée en planification de patrimoine?",
+      "options": {
+        "A": "La différence entre l'actif total et le passif total d'un particulier, d'une famille ou d'une entreprise",
+        "B": "La somme de tous les actifs liquides moins les dettes à court terme d'un particulier ou d'une famille",
+        "C": "L'ensemble des actifs d'un particulier ou d'une famille, excluant les biens personnels non liquides",
+        "D": "La capacité d'emprunt résiduelle calculée selon les actifs disponibles moins les obligations existantes"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La valeur nette représente l'équation fondamentale en planification financière : Actif total - Passif total = Valeur nette. Cette mesure inclut tous les actifs (liquides, immobiliers, placements, biens personnels) et tous les passifs (hypothèques, prêts, dettes) sans exception. Elle constitue le portrait financier global du client à un moment précis et sert de point de départ pour établir des stratégies d'accumulation de patrimoine.",
+      "concept_tested": "Définition de la valeur nette en planification financière",
+      "difficulty_notes": "Question de définition fondamentale qui teste la compréhension précise d'un concept de base en gestion de patrimoine, souvent confondu avec d'autres mesures financières.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la valeur nette avec le fonds de roulement personnel ou la liquidité nette, concepts qui se concentrent uniquement sur les éléments à court terme plutôt que sur l'ensemble du patrimoine"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que la valeur nette ne considère que les actifs sans soustraire les passifs, ou qu'elle exclut certaines catégories d'actifs comme les biens personnels"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre la valeur nette avec la capacité d'endettement ou le ratio d'endettement, qui sont des concepts distincts utilisés pour l'analyse du crédit plutôt que pour mesurer le patrimoine"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:11:05.511178",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 2,
+  "timestamp": "2026-01-09T12:11:05.511178",
+  "stats": {
+    "stage1": {
+      "success": 2,
+      "failed": 0,
+      "input_tokens": 4889,
+      "output_tokens": 566,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 2,
+      "failed": 0,
+      "input_tokens": 2015,
+      "output_tokens": 1054
+    },
+    "content_analysis": {
+      "success": 0,
+      "failed": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "total_questions_in": 2,
+    "total_questions_out": 2
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

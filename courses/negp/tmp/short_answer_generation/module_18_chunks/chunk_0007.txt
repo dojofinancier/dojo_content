@@ -1,0 +1,85 @@
+, en partie parce que les investisseurs ne le
+perçoivent pas tous de la même manière. Aux fins de la théorie du portefeuille, le risque est censé représenter la
+volatilité des rendements, aussi connue sous le nom d’écart type des rendements. L’écart type permet de mesurer
+la dispersion d’un rendement par rapport au rendement espéré. Plus le rendement individuel s’éloigne du rendement
+espéré, plus la volatilité du rendement et l’écart type sont élevés.
+Comme un portefeuille se compose de plusieurs titres, l’écart type d’un portefeuille est fonction de l’écart type de
+chacun de ces titres. Toutefois, contrairement au rendement espéré d’un portefeuille, l’écart type d’un portefeuille
+n’équivaut pas à la moyenne pondérée des écarts types de tous les titres dont il est constitué. Il est possible en
+théorie que l’écart type d’un portefeuille soit égal à la moyenne pondérée des écarts types de tous les titres qui le
+composent. Cependant, dans presque tous les cas, l’écart type du portefeuille est inférieur à la moyenne pondérée
+des écarts types de tous les titres qu’il contient. Comme l’a démontré Markowitz, l’écart type d’un portefeuille
+dépend non seulement de l’écart type de chaque titre qu’il contient, mais aussi du coefficient de corrélation entre
+les rendements de chaque paire de titres.
+EXEMPLE
+Supposons que l’écart type des obligations est de 8 %, et celui des actions, de 12 %. L’écart type d’un portefeuille
+composé à 40 % d’obligations et à 60 % d’actions sera presque toujours inférieur à 10,4 % [(0,4 × 8 %) +
+(0,6 × 12 %)], soit la moyenne pondérée des écarts types des titres qu’il contient.
+COEFFICIENT DE CORRÉLATION
+Le coefficient de corrélation (ou simplement corrélation) entre deux titres mesure la force de la relation entre leur
+rendement respectif. En d’autres termes, il mesure le degré auquel les rendements des titres s’éloignent de leurs
+rendements espérés à un moment donné. Le coefficient de corrélation est toujours compris entre +1 et −1.
+• Lorsque deux titres affichent une corrélation positive, un rendement positif de l’un des titres s’accompagne
+habituellement d’un rendement positif de l’autre. Plus le coefficient de corrélation s’approche de +1, plus il est
+probable que les rendements de ces titres pour une quelconque période seront tous deux soit positifs, soit négatifs.
+• Lorsque deux titres affichent une corrélation négative, un rendement positif de l’un des titres s’accompagne
+habituellement d’un rendement négatif de l’autre. Plus le coefficient de corrélation s’approche de −1, plus il est
+probable que, pour une quelconque période, l’un de ces titres aura un rendement positif, l’autre négatif.
+• Lorsque deux titres affichent une corrélation nulle, leurs rendements sont indépendants, c’est-à-dire qu’un
+rendement positif de l’un des titres peut coïncider avec un rendement positif ou négatif de l’autre.
+Un coefficient de corrélation de +1 entre deux titres indique que leurs rendements évoluent en même temps, de
+manière parfaitement linéaire. Cela ne veut pas dire que les rendements des deux titres sont exactement les mêmes
+en tout temps, mais plutôt que le rendement d’un titre évolue de manière linéaire par rapport à celui de l’autre.
+EXEMPLE
+Lorsqu’une hausse de rendement d’un titre de l’ordre de 1,5 % correspond toujours à une hausse de rendement de
+1 % d’un autre titre, le coefficient de corrélation entre les deux est de +1. De même, la corrélation entre deux titres
+sera de +1 si le rendement de l’un d’eux augmente toujours de 2 % quand le rendement de l’autre augmente de 1 %.
+Une corrélation de −1 entre deux titres indique que leurs rendements évoluent en sens opposé, de manière
+parfaitement linéaire. Encore une fois, cela ne signifie pas que les rendements se contrebalancent toujours
+parfaitement.
+© CSI
+
+--- Page 13 ---
+CHAPITRE 18 GESTION DE PLACEMENTS 18 • 13
+EXEMPLE
+Le rendement d’un titre augmente toujours de 1 % lorsque le rendement de l’autre enregistre une baisse de
+2,5 %. Ainsi, le coefficient de corrélation entre ces titres est de −1.
+Vous devriez maintenant comprendre pourquoi la corrélation joue un rôle si important dans la détermination du
+risque inhérent à un portefeuille. Si deux titres n’ont pas une corrélation positive parfaite, l’un d’eux peut avoir un
+rendement plus élevé que prévu lorsque l’autre a un rendement moins élevé que prévu. Ces écarts de rendement se
+traduisent pour chacun des titres par une plus grande volatilité, laquelle peut être neutralisée si les deux titres sont
+détenus dans un même portefeuille.
+Enfin, bien que le coefficient de corrélation signale la direction et la force de la relation linéaire entre les rendements
+de deux titres, il ne signifie pas que c’est l’évolution du rendement d’un titre qui entraîne une variation donnée du
+rendement de l’autre.
+NOUVEL ÉCLAIRAGE SUR LE RISQUE INHÉRENT AU PORTEFEUILLE
+L’équation 18.2 montre comment le coefficient de corrélation peut servir à déterminer l’écart type d’un portefeuille
+composé de deux titres.
+Équation 18.2 – Écart type d’un portefeuille à deux titres
+s = w2s2 +w2s2 +2ww ss r
+P i i j j i j i j ij
+Où :
+s = l'écart type du portefeuille
+p
+s = l'écart type du titre i
+i
+s = l'écart type du titre j
+j
+w = la part de la valeur du marché du portefeuille affectée au titre i
+i
+w = la part de la valeur du marché du portefeuille affectée au titre j
+j
+r = le coefficient de corrélation entre les rendements des titres i et j
+ij
+EXEMPLE
+Supposons e le coefficient de corrélation entre les actions et les obligations est de +0,5. Si l’écart type des
+obligations est de 8 % et l’écart type des actions est de 12 %, l’écart type d’un portefeuille composé à 40 %
+d’obligations et à 60 % d’actions sera alors de 9,23 %, calculé comme suit :
+s = w2s2 +w2s2 +2w w s s r
+P O O A A O A O A OA
+= 0,42´82 +0,62´122 +2´0,4´0,6´8´12´0,5
+= 10,24 +51,84 +23,04
+= 85,12
+= 9,23%
+Bien que ce résultat soit supérieur à l’écart type des obligations, il est inférieur à celui des actions. Il faut également
+noter que l’écart

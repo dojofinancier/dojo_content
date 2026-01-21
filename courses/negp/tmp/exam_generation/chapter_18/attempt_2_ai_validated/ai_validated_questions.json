@@ -1,0 +1,83 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de portefeuille explique à un client que son fonds d'actions canadiennes a généré un rendement de 12% l'an dernier, alors que l'indice S&P/TSX a affiché un rendement de 10%. Le gestionnaire mentionne que le coefficient de détermination (R²) du fonds par rapport à l'indice est de 0,85. Quelle interprétation de ce R² est correcte?",
+      "options": {
+        "A": "Le fonds est corrélé à 85% avec l'indice S&P/TSX, ce qui indique que 85% des titres en portefeuille sont les mêmes que ceux de l'indice et que 15% représentent des positions distinctes.",
+        "B": "La performance du fonds dépend à 85% des mouvements de l'indice, ce qui signifie que seulement 15% du rendement de 12% (soit 1,8%) provient réellement des décisions du gestionnaire.",
+        "C": "Le fonds a surperformé l'indice de 2% avec un niveau de confiance de 85%, ce qui signifie que le gestionnaire a ajouté de la valeur par ses décisions d'investissement dans 85% des cas.",
+        "D": "85% de la variation du rendement du fonds peut être expliquée par les mouvements de l'indice S&P/TSX, tandis que 15% est attribuable à d'autres facteurs comme la sélection de titres par le gestionnaire."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le coefficient de détermination (R²) mesure la proportion de la variance (variation) du rendement du portefeuille qui est expliquée par la variable indépendante, soit l'indice de référence. Un R² de 0,85 signifie que 85% des fluctuations du fonds s'expliquent par les mouvements du marché (bêta systématique), tandis que les 15% restants proviennent de facteurs spécifiques comme la sélection de titres, le timing ou d'autres risques idiosyncratiques. Le R² ne mesure pas la corrélation directe (qui serait √0,85 ≈ 0,92) ni ne s'applique au niveau de rendement absolu, mais bien à la variance des rendements.",
+      "concept_tested": "Coefficient de détermination (R²) et son interprétation dans l'analyse de portefeuille",
+      "difficulty_notes": "Requiert la compréhension conceptuelle du R² comme mesure de la part du risque systématique versus non systématique, et non simplement sa définition technique.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond le R² avec une mesure de surperformance ou un niveau de confiance statistique, ce qui semble logique puisque le fonds a effectivement battu l'indice et que 0,85 ressemble à un pourcentage de réussite."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat confond R² avec le coefficient de corrélation ou la composition du portefeuille, une erreur fréquente car R² dérive effectivement de la corrélation (r²) et un R² élevé suggère une similarité."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat applique incorrectement le R² au niveau de rendement absolu plutôt qu'à la variation, ce qui semble plausible car il tente de quantifier la contribution du gestionnaire en termes de rendement."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:40:01.649844",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:40:01.723032",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et bien adaptée aux examens de finance réglementaire canadienne. Elle cible correctement le coefficient de détermination (R²), un concept fondamental en gestion de portefeuille et en évaluation de performance, domaines clés des réglementations canadiennes (AMF, IIROC).\n\n**Points forts:**\n\n1. **Alignement avec le contenu:** La question couvre un concept central de la théorie financière canadienne - le R² et son interprétation dans l'analyse de performance des fonds. La terminologie est appropriée et conforme aux standards de l'industrie.\n\n2. **Calibration de la difficulté:** La question ne peut pas être résolue par simple reconnaissance de mots-clés. Elle nécessite une compréhension nuancée de la différence entre corrélation, explication de variance et attribution de rendement. Elle devrait prendre 60-90 secondes pour un candidat préparé.\n\n3. **Compétences cognitives:** Excellent mélange d'analyse et d'application. Les candidats doivent:\n   - Comprendre ce que mesure le R² (variance expliquée, pas corrélation)\n   - Distinguer R² de la corrélation (r)\n   - Appliquer ce concept à un scénario réel de gestion de portefeuille\n   - Rejeter les interprétations erronées courantes\n\n4. **Qualité des distracteurs:** Tous les distracteurs reflètent des erreurs courantes des candidats:\n   - A: Confond corrélation avec composition du portefeuille (erreur très courante)\n   - B: Tente de déduire le rendement attribuable au gestionnaire du R², ce qui montre une confusion entre variance et rendement absolu\n   - C: Confond R² avec un intervalle de confiance/seuil de performance\n   Les distracteurs sont plausibles, pas absurdes, et représentent des erreurs d'interprétation authentiques.\n\n5. **Précision numérique:** Les chiffres fournis (12%, 10%, 0,85) sont clairs et suffisants. Les calculs mentionnés dans l'explication (√0,85 ≈ 0,92 pour la corrélation) sont exacts et aident à distinguer R² de r.\n\n6. **Réalisme du scénario:** Scénario entièrement réaliste - un gestionnaire de portefeuille expliquant la performance à un client avec des données de benchmark. Les éléments contextuels (fonds d'actions canadiennes, S&P/TSX) sont authentiques.\n\n7. **Anti-modèles:** \n   - Les longueurs des options varient légèrement (A et D un peu plus longues que B et C), mais cela est justifié par la nature des réponses et n'induit pas de biais systématique.\n   - La bonne réponse (D) n'est pas disproportionnément longue - elle est proportionnée à son contenu.\n   - Pas de pattern dans les positions de réponse.\n   - Pas de mots absolus utilisés de manière inappropriée.\n\n8. **Qualité de l'explication:** L'explication est excellente. Elle:\n   - Affirme clairement ce que R² mesure (proportion de variance expliquée)\n   - Explique l'interprétation correcte du 0,85\n   - Distingue explicitement R² de la corrélation (calcul de √0,85)\n   - Clarifie que R² ne s'applique pas aux rendements absolus\n   - Donne un contexte sur l'attribution des 15% restants\n   - Mentionne implicitement pourquoi les autres réponses sont incorrectes par le fait de clarifier le concept\n\n9. **Clarté et lisibilité:** \n   - Question en français correct et professionnel\n   - Terminologie précise sans jargon inutile\n   - Pas de référence au texte source\n   - Structure claire et logique\n\n**Points de vigilance mineurs:**\nAucun. La question est bien construite et n'a pas d'erreurs ou d'ambiguïtés détectables.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.92,
+          "clarity": 0.95,
+          "overall": 0.9,
+          "_token_usage": {
+            "input_tokens": 3033,
+            "output_tokens": 1441
+          }
+        },
+        "timestamp": "2026-01-09T12:40:16.200153",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 1,
+  "timestamp": "2026-01-09T12:40:16.200153",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

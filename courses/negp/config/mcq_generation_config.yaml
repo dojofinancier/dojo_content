@@ -1,0 +1,80 @@
+# Multiple Choice Question Generation Configuration
+
+# Generation settings
+generation:
+  # Number of questions to generate
+  default_count: 50
+  
+  # Batch size for API calls (questions per call)
+  batch_size: 5
+  
+  # OpenAI model to use
+  model: "gpt-5-mini"
+  
+  # Temperature for generation (0.0-2.0)
+  temperature: 0.7
+  
+  # Coverage and optimization
+  coverage:
+    # Enable chunk rotation to ensure coverage across all sections
+    ensure_coverage: true
+    
+    # Maximum characters per chunk to send (token optimization)
+    # Larger = more context but higher token cost
+    # Smaller = lower cost but less context per question
+    max_chunk_length: 8000
+
+# Text processing
+text_processing:
+  # Chunk size for long documents (characters)
+  chunk_size: 2000
+  
+  # Overlap between chunks (characters)
+  chunk_overlap: 200
+  
+  # Minimum text length required (characters)
+  min_text_length: 300
+
+# Question format
+question_format:
+  # Number of options per question
+  num_options: 4
+  
+  # Option labels
+  option_labels: ["A", "B", "C", "D"]
+  
+  # Require explanation
+  require_explanation: true
+  
+  # Question text length limits (French questions can be longer)
+  question_min_length: 20
+  question_max_length: 2000  # Increased for French content
+  
+  # Option text length limits (French options can be longer)
+  option_min_length: 5
+  # No maximum length limit - options can be as long as needed for clarity
+
+# Retry settings
+retry:
+  # Maximum retry attempts for failed questions
+  max_retries: 3
+  
+  # Retry delay in seconds (exponential backoff base)
+  retry_delay_base: 2
+
+# API settings
+api:
+  # Timeout in seconds
+  timeout: 60
+  
+  # Maximum retries for API calls
+  max_api_retries: 3
+
+# Output settings
+output:
+  # Default output formats
+  formats: ["json", "csv", "markdown"]
+  
+  # Save rejected questions
+  save_rejected: true
+

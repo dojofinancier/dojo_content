@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0002",
+      "question": "Concernant les compétences juridictionnelles en matière de droit de la famille au Canada, laquelle des affirmations suivantes est CORRECTE?",
+      "options": {
+        "A": "Le divorce et la pension alimentaire pour conjoint relèvent de la compétence fédérale, tandis que le partage des biens matrimoniaux relève de la compétence provinciale.",
+        "B": "Le divorce, la pension alimentaire pour conjoint et le partage des biens matrimoniaux relèvent tous de la compétence provinciale pour les conjoints de fait.",
+        "C": "Le divorce et le partage des biens matrimoniaux relèvent de la compétence fédérale, tandis que la pension alimentaire pour conjoint relève de la compétence provinciale.",
+        "D": "Le divorce relève de la compétence fédérale, tandis que la pension alimentaire pour conjoint et le partage des biens matrimoniaux relèvent tous deux de la compétence provinciale."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. En vertu de la Constitution canadienne, le gouvernement fédéral détient la compétence exclusive en matière de mariage et divorce (article 91(26)), ce qui inclut le divorce lui-même et ses conséquences alimentaires comme la pension pour conjoint. En revanche, les provinces ont compétence sur la propriété et les droits civils (article 92(13)), ce qui englobe le partage des biens matrimoniaux. Cette division des compétences explique pourquoi la Loi sur le divorce est fédérale, tandis que chaque province possède sa propre législation sur le partage des biens.",
+      "concept_tested": "Répartition des compétences fédérales et provinciales en droit de la famille canadien",
+      "difficulty_notes": "Le candidat doit distinguer clairement les domaines de compétence fédérale (divorce, pensions alimentaires) des domaines provinciaux (partage des biens), ce qui est souvent source de confusion.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre la juridiction sur le partage des biens avec celle du divorce, croyant que toutes les conséquences patrimoniales du mariage relèvent du même niveau de compétence que le divorce lui-même."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait identifier correctement que le divorce est fédéral et le partage des biens provincial, mais conclure à tort que la pension alimentaire suit la même règle que le partage des biens puisque les deux concernent des aspects financiers."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait confondre les règles applicables aux conjoints de fait (qui relèvent effectivement du droit provincial) avec celles des conjoints mariés, sans distinguer que le divorce n'existe que pour les mariages formels régis par le droit fédéral."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:14:25.328350",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:14:47.524156",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente un problème critique qui entraîne son rejet automatique : elle ne teste PAS la finance réglementaire canadienne, mais plutôt le droit constitutionnel et familial canadien. Cela sort complètement du domaine des examens de finance réglementaire (comme les examens CSI, IIROC, AMF). Les examens de finance réglementaire portent sur la réglementation des valeurs mobilières, des fonds communs de placement, de la gestion de portefeuille, de la conformité, et non sur les compétences juridictionnelles en droit de la famille. Cette question serait appropriée pour un examen de droit constitutionnel ou de droit familial, mais pas pour un candidat en finance réglementaire canadienne.\n\nDe plus, il y a une référence implicite au matériel source (l'explication invoque les articles 91(26) et 92(13) de la Constitution) sans contexte d'apprentissage approprié pour un candidat en finance.\n\nSur le plan technique : (1) L'alignement avec le contenu est extrêmement faible car le sujet est hors champ; (2) La calibration de difficulté est modérée - nécessite une connaissance spécialisée, mais pas de raisonnement multi-étapes typique des MCQ de finance; (3) Les distracteurs (B, C, D) sont plausibles et reflètent des erreurs communes concernant les compétences, mais sans contexte de finance; (4) L'explication est claire et bien structurée, mais elle ne s'inscrit pas dans un programme de finance réglementaire.\n\nLa question elle-même ne contient pas l'expression interdite \"selon le texte\", donc le score de clarté n'est pas de 0.0 pour cette raison, mais elle doit être rejetée pour raison d'inadéquation fondamentale au domaine d'étude.",
+        "scores": {
+          "content_alignment": 0.3,
+          "difficulty_calibration": 0.5,
+          "cognitive_skill": 0.4,
+          "distractor_quality": 0.5,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.6,
+          "anti_pattern_detection": 0.6,
+          "explanation_quality": 0.7,
+          "clarity": 0.0,
+          "overall": 0.38,
+          "_token_usage": {
+            "input_tokens": 2849,
+            "output_tokens": 916
+          }
+        },
+        "timestamp": "2026-01-09T12:14:57.100022",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:15:05.457210",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

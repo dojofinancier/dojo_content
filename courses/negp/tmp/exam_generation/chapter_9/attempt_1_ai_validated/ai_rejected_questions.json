@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marc transfère un portefeuille d'actions d'une valeur de 100 000 $ à son épouse Sylvie, qui se situe dans une tranche d'imposition inférieure. Trois ans plus tard, Sylvie vend ces actions avec un gain en capital de 25 000 $. À qui ce gain en capital sera-t-il attribué aux fins de l'impôt?",
+      "options": {
+        "A": "Le gain en capital sera attribué à Marc, l'auteur du transfert initial, en vertu des règles d'attribution du revenu.",
+        "B": "Le gain sera partagé également entre Marc et Sylvie selon les règles de fractionnement du revenu entre conjoints.",
+        "C": "Le gain en capital sera attribué à Sylvie puisque le délai de trois ans dépasse la période d'attribution de deux ans.",
+        "D": "Le gain en capital sera attribué à Sylvie puisqu'elle est propriétaire légale des actions au moment de la vente."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Selon le paragraphe 74.2(1) de la Loi de l'impôt sur le revenu, les gains en capital réalisés sur des biens transférés à un conjoint sont attribués à l'auteur du transfert. Cette règle d'attribution s'applique sans limite de temps tant que les parties demeurent mariées et que le bien n'a pas été transféré à sa juste valeur marchande. Dans ce cas, Marc doit donc déclarer le gain en capital de 25 000 $ même si Sylvie a effectué la vente.",
+      "concept_tested": "Règles d'attribution du revenu - gains en capital entre conjoints",
+      "difficulty_notes": "Le candidat doit savoir que les règles d'attribution s'appliquent aux gains en capital pour les transferts entre conjoints, contrairement aux transferts à des enfants mineurs où cette règle ne s'applique pas.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait confondre avec d'autres règles fiscales ayant des délais prescrits, croyant qu'il existe une limite temporelle aux règles d'attribution entre conjoints."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les règles d'attribution avec les règles de fractionnement du revenu de pension ou d'autres mécanismes de partage du revenu entre conjoints."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que la propriété légale au moment de la disposition prime sur les règles d'attribution, appliquant le principe général sans considérer l'exception des transferts entre conjoints."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:20:32.115895",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:20:52.952908",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question aborde un sujet pertinent en finance réglementaire canadienne (les règles d'attribution de revenu en vertu de la Loi de l'impôt sur le revenu), qui est un concept important pour les examens de finance réglementaire. Cependant, plusieurs faiblesses importantes limitent sa qualité globale:\n\n**Problèmes majeurs:**\n\n1. **Qualité des distracteurs insuffisante (0.5):** Les options B et C contiennent des erreurs évidentes qui les rendent peu crédibles comme pièges pédagogiques:\n   - L'option B mentionne un \"fractionnement du revenu entre conjoints\" avec partage égal, concept qui n'existe pas dans cette forme et qui est trop clairement erroné.\n   - L'option C invente une \"période d'attribution de deux ans\" qui ne correspond pas à la loi. Cette limite temporelle fictive est trop évidemment fausse.\n   - L'option D est la meilleure distracteur (basée sur la propriété légale), mais elle est la seule véritablement crédible.\n\n2. **Anti-modèles détectés (0.4):** La bonne réponse (A) est notablement plus longue et détaillée que les autres options, ce qui crée un indice visuel facilitant le repérage de la réponse correcte sans raisonnement complet. Les options B et C sont également structurées de manière similaire (fausse prémisse introduite par un mot-clé légal), créant un pattern prévisible.\n\n3. **Explication de qualité modérée (0.6):** L'explication cite correctement l'article 74.2(1) et explique pourquoi la bonne réponse est correcte. Cependant:\n   - Elle ne déconstruit pas les erreurs courantes que les candidats pourraient commettre.\n   - Elle ne clarifie pas pourquoi la propriété légale (option D) n'est pas pertinente aux fins fiscales.\n   - Elle assume que le candidat comprend déjà que les transferts entre conjoints activent automatiquement les règles d'attribution, sans vraiment expliquer le raisonnement sous-jacent.\n\n4. **Difficulté de calibration modérée (0.6):** Pour un candidat connaissant les règles d'attribution, cette question est simple (reconnaissance de la règle 74.2). Pour un candidat qui ne maîtrise pas ce sujet, les distracteurs ne fournissent pas de véritables pièges réflexifs. Le délai de trois ans mentionné dans l'option C pourrait induire en erreur certains candidats, mais cet élément n'est pas suffisamment crédible.\n\n5. **Compétences cognitives limitées (0.7):** La question teste principalement la connaissance et la reconnaissance (niveau Bloom's 1-2), avec peu de demande pour l'application ou l'analyse. Le scénario ne présente pas de complications ou d'exceptions qui forcerait un raisonnement plus profond.\n\n**Points positifs:**\n\n- Le scénario client est réaliste et contextuelisé.\n- Les montants et chiffres sont clairs et pertinents.\n- L'alignement avec le contenu de la finance réglementaire canadienne est solide.\n- Le français est correct et professionnel.\n- Aucune référence inappropriée au texte source n'est présente.",
+        "scores": {
+          "content_alignment": 0.8,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.5,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.8,
+          "anti_pattern_detection": 0.4,
+          "explanation_quality": 0.6,
+          "clarity": 0.8,
+          "overall": 0.66,
+          "_token_usage": {
+            "input_tokens": 2856,
+            "output_tokens": 1571
+          }
+        },
+        "timestamp": "2026-01-09T12:21:08.211451",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 1,
+  "timestamp": "2026-01-09T12:21:08.211451",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

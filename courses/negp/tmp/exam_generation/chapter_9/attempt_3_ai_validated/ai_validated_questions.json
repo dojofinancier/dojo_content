@@ -1,0 +1,83 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Quel est l'avantage principal qui distingue le compte d'épargne libre d'impôt (CELI) des autres régimes enregistrés comme le REER en ce qui concerne le traitement fiscal des revenus de placement?",
+      "options": {
+        "A": "Les revenus de placement du CELI sont imposables annuellement, mais les retraits ne le sont pas, contrairement au REER où tout est imposable au retrait.",
+        "B": "Les revenus de placement et les retraits du CELI ne sont jamais imposables, contrairement au REER où les retraits sont ajoutés au revenu imposable.",
+        "C": "Les revenus de placement du CELI bénéficient d'un crédit d'impôt pour dividendes, contrairement au REER où les revenus sont pleinement imposables.",
+        "D": "Les cotisations au CELI sont déductibles d'impôt et les retraits sont imposables, mais à un taux réduit comparativement au REER où le taux est plein."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le CELI offre un avantage fiscal unique : les revenus de placement (intérêts, dividendes, gains en capital) croissent à l'abri de l'impôt et les retraits sont entièrement libres d'impôt, peu importe le montant ou le moment. En revanche, bien que les cotisations au REER soient déductibles du revenu imposable, tous les retraits sont imposés comme revenu ordinaire au taux marginal du particulier. Cette différence fondamentale fait du CELI un véhicule particulièrement avantageux pour l'épargne flexible.",
+      "concept_tested": "Caractéristiques fiscales du CELI vs autres régimes enregistrés",
+      "difficulty_notes": "Requiert une compréhension comparative des traitements fiscaux différents entre deux véhicules d'épargne couramment utilisés, avec distinction entre le moment de l'imposition (entrée vs sortie).",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le CELI avec un compte non enregistré où les revenus sont imposables annuellement, tout en retenant correctement que les retraits du CELI sont libres d'impôt."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les caractéristiques fiscales du CELI et du REER, confondant lequel offre la déduction à la cotisation et l'imposition au retrait."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer incorrectement le traitement fiscal des dividendes des comptes non enregistrés au CELI, pensant que le crédit d'impôt s'applique à l'intérieur du régime."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:22:02.605496",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:22:02.652345",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question présente une excellente qualité globale et répond aux normes d'examen pour la finance réglementaire canadienne. La question porte sur une distinction fondamentale et testable entre le CELI et le REER, deux régimes enregistrés essentiels du système fiscal canadien. Le contenu est aligné avec les programmes de certification en finance (comme CSI, IIROC). La langue française est correcte et professionnelle. La bonne réponse (B) est clairement établie et fondamentalement correcte : les revenus de placement du CELI croissent sans imposition et les retraits sont libres d'impôt, tandis que les retraits du REER sont imposables. L'explication de la bonne réponse est pédagogique et complète, expliquant clairement la différence structurelle entre les deux régimes. Les distracteurs sont basés sur des erreurs ou des malentendus courants : A inverse la structure fiscale (erreur courante des candidats), C introduit le concept réel mais erroné des crédits d'impôt pour dividendes (confusion avec l'imposition des revenus), et D mélange les caractéristiques réelles des deux régimes de manière confuse. La difficulté est appropriée : elle nécessite une compréhension conceptuelle et comparative, pas simplement la mémorisation. Le scénario est réaliste et contextuel pour un examen de finance canadienne. Les points faibles mineurs : (1) Les distracteurs pourraient bénéficier d'une explication explicite de leurs erreurs dans la section d'explication pour renforcer l'apprentissage. (2) L'option A pourrait être légèrement plus nuancée pour mieux refléter une erreur courante (par exemple, mentionner les gains en capital spécifiquement). (3) La longueur de la bonne réponse (B) est légèrement plus longue que certains distracteurs, mais cette différence est justifiée par la complexité du concept expliqué et ne constitue pas un problème significatif.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.87,
+          "_token_usage": {
+            "input_tokens": 2876,
+            "output_tokens": 1033
+          }
+        },
+        "timestamp": "2026-01-09T12:22:13.893976",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 1,
+  "timestamp": "2026-01-09T12:22:13.893976",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

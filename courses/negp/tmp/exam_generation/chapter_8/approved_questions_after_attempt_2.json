@@ -1,0 +1,308 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre Miller demande à son conseiller d'expliquer la différence entre une déduction fiscale et un crédit d'impôt. Quelle affirmation distingue le mieux ces deux concepts?",
+      "options": {
+        "A": "Une déduction fiscale s'applique après le calcul de l'impôt pour réduire le montant dû, tandis qu'un crédit d'impôt réduit le revenu imposable avant le calcul de l'impôt.",
+        "B": "Une déduction fiscale offre un avantage identique à tous les contribuables, tandis qu'un crédit d'impôt offre un avantage proportionnel au taux marginal d'imposition.",
+        "C": "Une déduction fiscale réduit le revenu imposable avant le calcul de l'impôt, tandis qu'un crédit d'impôt réduit directement le montant d'impôt à payer après le calcul.",
+        "D": "Une déduction fiscale et un crédit d'impôt réduisent tous deux le revenu imposable, mais la déduction s'applique aux revenus d'emploi uniquement, tandis que le crédit s'applique à tous les revenus."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La différence fondamentale réside dans le moment d'application: la déduction fiscale réduit le revenu imposable avant que l'impôt ne soit calculé, tandis que le crédit d'impôt réduit directement le montant d'impôt après son calcul. Cette distinction est cruciale car une déduction de 1000$ n'a pas la même valeur pour tous les contribuables (elle vaut plus pour ceux ayant un taux marginal élevé), alors qu'un crédit de 1000$ réduit l'impôt du même montant pour tous. Par exemple, une déduction de 1000$ économise 500$ à un taux marginal de 50%, mais seulement 200$ à un taux de 20%, tandis qu'un crédit de 1000$ économise exactement 1000$ dans les deux cas.",
+      "concept_tested": "Distinction entre déduction fiscale et crédit d'impôt",
+      "difficulty_notes": "Cette distinction est souvent confondue car les deux mécanismes réduisent l'impôt, mais leur impact varie selon la tranche d'imposition du contribuable.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option inverse complètement les définitions de déduction et crédit, une confusion fréquente chez les candidats qui mémorisent mal l'ordre d'application de ces deux concepts."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option inverse la logique d'impact: les candidats peuvent croire que les déductions sont uniformes et les crédits proportionnels, alors que c'est précisément l'inverse."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option applique incorrectement une restriction de type de revenu et confond le mécanisme fondamental en affirmant que les deux réduisent le revenu imposable, négligeant que le crédit réduit l'impôt lui-même."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:18:44.281430",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:02.297283",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et bien adaptée aux examens de finance réglementaire canadienne. Elle teste un concept fondamental en fiscalité canadienne - la distinction critique entre déductions fiscales et crédits d'impôt - qui est essentiel pour les conseillers en placements et professionnels de la finance.\n\n**Strengths:**\n1. **Alignement du contenu:** La question aborde un concept clé de la fiscalité canadienne, fondamental pour tout professionnel de la finance réglementaire. La terminologie utilisée (déduction fiscale, crédit d'impôt, revenu imposable, taux marginal) est standard et appropriée.\n\n2. **Calibration de la difficulté:** La question demande une compréhension conceptuelle du timing et du mécanisme d'application, pas simplement une définition mémorisée. Elle nécessite un raisonnement sur l'ordre des opérations fiscales et l'impact différentiel sur les contribuables.\n\n3. **Compétences cognitives:** La question teste l'analyse et la compréhension appliquée. Le candidat doit comprendre le flux d'impôt (revenu → déduction → impôt → crédit) plutôt que de simplement reconnaître une définition.\n\n4. **Qualité des distracteurs:** Les distracteurs sont bien construits et représentent des erreurs conceptuelles courantes:\n   - A: Inverse complètement les définitions (distracteur basé sur une confusion courante)\n   - B: Affirme une fausse équivalence en termes d'uniformité des avantages\n   - D: Ajoute une restriction (revenus d'emploi) qui est factuellement incorrecte et crée une confusion supplémentaire\n\n5. **Explication pédagogique:** L'explication est excellente. Elle non seulement justifie la bonne réponse avec une explication claire du timing et du mécanisme, mais fournit également un exemple numérique concret (1000$ à 50% vs 20%) qui illustre pourquoi cette distinction est cruciale. Cela aide les candidats à internaliser le concept au-delà de la simple mémorisation.\n\n6. **Scénario réaliste:** L'utilisation d'un client (Pierre Miller) posant une question au conseiller crée un contexte professionnel authentique et réaliste pour un examen de conseiller en placements.\n\n7. **Absence de problèmes de clarté:** La question est formulée en français correct, professionnelle et facile à comprendre. Aucune référence à un texte source.\n\n**Domaines mineurs d'amélioration:**\n- La option B pourrait être légèrement plus piégante si elle mentionnait des exemples de crédits non-remboursables vs remboursables, mais ce n'est pas critique.\n- L'explication pourrait optionnellement ajouter un bref commentaire sur pourquoi les distracteurs sont incorrects (bien que ce ne soit pas obligatoire).\n\n**Longueur des réponses:** Option C est légèrement plus longue que A et B, mais D est plus longue encore, ce qui atténue le pattern. La différence de longueur est justifiée par la complexité du concept et ne constitue pas un anti-modèle.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2969,
+            "output_tokens": 1308
+          }
+        },
+        "timestamp": "2026-01-09T12:19:15.530483",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un client souhaite accumuler du patrimoine à l'abri de l'impôt pour sa retraite. Son conseiller lui recommande d'utiliser un CELI. Parmi les énoncés suivants concernant le CELI, lequel est CORRECT?",
+      "options": {
+        "A": "Les cotisations au CELI sont déductibles du revenu imposable et tous les revenus générés dans le compte sont libres d'impôt, mais les retraits sont imposables comme revenu ordinaire.",
+        "B": "Les cotisations au CELI ne sont pas déductibles du revenu imposable, mais tous les revenus générés dans le compte et tous les retraits sont entièrement libres d'impôt.",
+        "C": "Les cotisations au CELI ne sont pas déductibles du revenu imposable, mais les revenus générés dans le compte ne sont imposés qu'au moment du retrait à titre de gain en capital.",
+        "D": "Les cotisations au CELI sont déductibles du revenu imposable jusqu'à la limite annuelle, et les revenus générés dans le compte sont imposables uniquement au moment du retrait."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le CELI est un véhicule de placement où les cotisations sont versées en dollars après impôt (donc non déductibles), mais où tous les revenus de placement (intérêts, dividendes, gains en capital) s'accumulent à l'abri de l'impôt et où tous les retraits sont complètement libres d'impôt. Cela en fait une stratégie d'élimination de l'impôt, contrairement au REER qui est une stratégie de report d'impôt avec cotisations déductibles mais retraits imposables.",
+      "concept_tested": "Caractéristiques fiscales du CELI - stratégie d'élimination de l'impôt",
+      "difficulty_notes": "Le piège réside dans la confusion entre les avantages à l'entrée (pas de déduction) et les avantages à la sortie (pas d'imposition), contrairement au REER.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les caractéristiques du CELI avec celles du REER, où les cotisations sont déductibles et l'imposition est reportée au retrait."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que seule la première partie de l'avantage fiscal s'applique (cotisations non déductibles) et appliquer incorrectement les règles d'imposition des placements hors régime aux retraits."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les caractéristiques fiscales du CELI et du REER, créant un hybride confus qui mélange la déduction à l'entrée du REER avec l'imposition à la sortie."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:18:42.745181",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:02.297283",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et bien adaptée aux examens de finance réglementaire canadienne. Elle évalue correctement les connaissances fondamentales sur le Compte d'épargne libre d'impôt (CELI), un produit central du curriculum canadien.\n\nPoints forts:\n- Alignement excellent avec le contenu réglementaire canadien. Le CELI est un sujet standard et obligatoire dans tous les examens de finance réglementaire au Canada (CSI, CFP, etc.).\n- La terminologie est précise et appropriée (cotisations, revenus générés, retraits, libres d'impôt).\n- La question utilise un format efficace de «trouver le bon énoncé», approprié pour tester la compréhension conceptuelle.\n- Les distracteurs reflètent des erreurs courantes: confusion avec le REER (options A et D), confusion sur le timing d'imposition des gains en capital (option C).\n- L'explication clarifie bien la distinction fondamentale entre le CELI (cotisations après impôt, revenus et retraits libres d'impôt) et le REER (cotisations déductibles, retraits imposables), ce qui est pédagogiquement pertinent.\n- Pas de références problématiques au «texte source».\n- Le français est correct et professionnel.\n\nPoints de légère amélioration:\n- La difficulté est modérée: pour un candidat bien préparé, cette question est relativement directe car il s'agit de définitions fondamentales. Elle ne requiert pas d'application multi-étapes ou de raisonnement complexe, mais cela reste approprié pour un examen d'entrée de gamme.\n- Les compétences cognitives testées sont principalement la compréhension et la mémorisation plutôt que l'analyse ou l'application critique. Cependant, la question force une comparaison implicite entre le CELI et le REER, ce qui ajoute de la valeur.\n- La longueur des options varie légèrement (B et A sont plus courtes que C et D), mais les différences ne sont pas significatives et ne créent pas de biais apparent.\n- L'explication pourrait bénéficier d'une mention explicite de pourquoi les options A, C et D sont incorrectes, bien que l'explication actuelle soit adéquate.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.86,
+          "_token_usage": {
+            "input_tokens": 2886,
+            "output_tokens": 1134
+          }
+        },
+        "timestamp": "2026-01-09T12:19:14.683231",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Ruth Miller, dont le revenu est significativement plus élevé que celui de son conjoint Pierre, cherche à réduire la facture fiscale globale de leur ménage. Quelle stratégie de planification fiscale son conseiller devrait-il lui suggérer?",
+      "options": {
+        "A": "Fractionner le revenu de retraite avec Pierre ou utiliser un prêt à taux prescrit pour transférer du revenu vers le conjoint ayant un revenu plus faible.",
+        "B": "Utiliser un compte d'épargne libre d'impôt (CELI) au nom de Ruth pour générer des revenus de placement à l'abri de l'impôt pour le ménage.",
+        "C": "Transférer directement des revenus d'intérêts et de dividendes de Ruth à Pierre pour profiter de son taux d'imposition marginal plus faible.",
+        "D": "Cotiser le maximum permis au REER de Ruth pour reporter l'impôt et maximiser les déductions fiscales disponibles au taux marginal le plus élevé."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le fractionnement du revenu de retraite permet de transférer jusqu'à 50% du revenu de pension admissible au conjoint à faible revenu. Le prêt à taux prescrit permet de transférer des actifs générateurs de revenus au conjoint sans déclencher les règles d'attribution, à condition que l'intérêt au taux prescrit soit payé annuellement. Ces stratégies exploitent la progressivité du système fiscal canadien: en répartissant le revenu entre deux contribuables plutôt qu'un seul, le ménage paie moins d'impôt total puisque davantage de revenu est imposé aux tranches inférieures.",
+      "concept_tested": "Stratégie de réduction de l'impôt par fractionnement du revenu",
+      "difficulty_notes": "La difficulté réside dans l'identification de la bonne stratégie parmi les trois types (élimination, réduction, report) et la compréhension du mécanisme de fractionnement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les cotisations REER sont effectivement une stratégie fiscale valide, mais elles ne fractionnent pas le revenu entre conjoints et ne profitent pas de la progressivité des taux pour réduire l'impôt total du ménage."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette stratégie semble logique pour fractionner le revenu, mais les règles d'attribution fiscale empêchent les transferts directs de revenu de placement entre conjoints sans mécanisme approprié comme le prêt à taux prescrit."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le CELI est un excellent outil de planification fiscale, mais il ne permet pas de fractionner le revenu avec le conjoint à faible revenu et ne réduit pas l'impôt déjà payé sur le revenu élevé de Ruth."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:18:45.277122",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:02.297283",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et bien adaptée aux examens de finance réglementaire canadienne.\n\n**Points forts:**\n\n1. **Alignement du contenu (0.9):** La question couvre explicitement des stratégies de planification fiscale canadiennes authentiques: fractionnement du revenu de retraite, prêts à taux prescrit, CELI et REER. La terminologie est précise et professionnelle. Le français est correct.\n\n2. **Calibration de la difficulté (0.85):** La question nécessite une compréhension nuancée de plusieurs stratégies fiscales et leur application contextuelle. Elle ne peut pas être résolue par simple reconnaissance de mots-clés. Un candidat doit distinguer entre des stratégies légitimes et des approches qui violeraient les règles d'attribution. Le temps estimé (70-90 secondes) est approprié.\n\n3. **Compétences cognitives (0.85):** La question teste l'application et l'analyse plutôt que le simple mémorisation. Elle force une logique d'élimination: le candidat doit identifier pourquoi certaines approches (transfert direct de revenus, utilisation du CELI comme outil de report d'impôt) échouent malgré leur apparence logique, et pourquoi les stratégies correctes (fractionnement + prêt à taux prescrit) fonctionnent légalement.\n\n4. **Qualité des distracteurs (0.8):** \n   - Option B (CELI): Correct en soi mais ne répond pas au problème d'attribution des revenus d'intérêts/dividendes; c'est un concept réel mais mal appliqué au scénario.\n   - Option C (transfert direct): Reflète une erreur commune - ignorer les règles d'attribution du revenu de placement.\n   - Option D (REER): Stratégie légitime mais suboptimale pour ce scénario spécifique car elle retarde simplement l'impôt sans résoudre le problème de progressivité fiscale du ménage.\n   Tous les distracteurs sont des stratégies réelles, pas absurdes, et basés sur des incompréhensions courantes.\n\n5. **Précision numérique (0.95):** Aucune donnée numérique n'est requise pour cette question conceptuelle. Les règles mentionnées (fractionnement jusqu'à 50%, paiement annuel du taux prescrit) sont exactes. Pas d'ambiguïté ou d'hypothèses cachées.\n\n6. **Réalisme du scénario (0.9):** Le profil client est réaliste: couple avec revenus différents, objectif légitime de réduction fiscale. Les nombres sont implicites mais contextuellement clairs. Aucun comportement irréaliste. Le scénario reflète un cas d'usage courant en conseils financiers.\n\n7. **Détection des anti-modèles (0.85):** \n   - Les options ne différent que par la formulation mais testent des concepts distincts, ce qui est approprié.\n   - Option A est légèrement plus longue que les autres (14-15 mots vs 10-12), mais cette différence est justifiée car elle contient deux stratégies complémentaires expliquées brièvement. Ce n'est pas un anti-modèle majeur.\n   - Pas de mots absolus inappropriés.\n   - Aucune répétition de pattern.\n\n8. **Qualité de l'explication (0.9):** L'explication est excellente:\n   - Explique clairement pourquoi A est correct (mécanisme du fractionnement, fonctionnement du prêt à taux prescrit, évitement des règles d'attribution).\n   - Justifie pédagogiquement: lien explicite avec la progressivité du système fiscal canadien.\n   - Évite les appels à l'autorité; fournit le raisonnement logique.\n   - Serait améliorée par une brève mention de pourquoi C échoue (règles d'attribution), mais ce n'est pas obligatoire.\n\n9. **Clarté et lisibilité (0.95):** \n   - La question est professionnelle, bien formulée, sans jargon inutile.\n   - Les options sont claires et distinctes.\n   - AUCUNE référence problématique au \"texte source\" ou au matériel. ✓\n   - Français correct et naturel.\n\n**Évaluation globale:** La question atteint 0.88/1.0 et mérite approbation. Elle teste efficacement la compréhension des stratégies de planification fiscale canadiennes, inclut des distracteurs de qualité basés sur des erreurs réelles, et est appropriée pour un examen de niveau réglementaire.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2897,
+            "output_tokens": 1762
+          }
+        },
+        "timestamp": "2026-01-09T12:19:19.624915",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0001",
+      "question": "Pierre Miller demande à son conseiller d'expliquer la différence entre une déduction fiscale et un crédit d'impôt. Quelle affirmation distingue le mieux ces deux mécanismes fiscaux?",
+      "options": {
+        "A": "Une déduction fiscale s'applique après le calcul de l'impôt pour réduire la facture finale, tandis qu'un crédit d'impôt réduit le revenu imposable avant le calcul.",
+        "B": "Une déduction fiscale et un crédit d'impôt réduisent tous deux le revenu imposable, mais la déduction s'applique avant et le crédit après les autres ajustements.",
+        "C": "Une déduction fiscale offre un avantage fixe indépendant du revenu, tandis qu'un crédit d'impôt varie selon le taux marginal d'imposition du contribuable.",
+        "D": "Une déduction fiscale réduit le revenu imposable avant le calcul de l'impôt, tandis qu'un crédit d'impôt réduit directement le montant d'impôt à payer après le calcul."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Une déduction fiscale réduit d'abord le revenu imposable (la base de calcul), ce qui signifie que l'économie d'impôt dépend du taux marginal du contribuable. Un crédit d'impôt s'applique après que l'impôt ait été calculé et réduit directement le montant à payer, dollar pour dollar. Par exemple, une déduction de 1000$ pour quelqu'un imposé à 40% économise 400$, tandis qu'un crédit de 1000$ économise toujours 1000$.",
+      "concept_tested": "Distinction entre déduction fiscale et crédit d'impôt",
+      "difficulty_notes": "Cette distinction fondamentale est souvent confondue par les clients. La compréhension de l'impact différentiel selon le taux marginal ajoute de la complexité.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Ce distracteur inverse les définitions de déduction et crédit d'impôt, une confusion fréquente chez les contribuables qui mélangent l'ordre d'application de ces mécanismes."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ce distracteur reconnaît correctement une séquence d'application, mais commet l'erreur d'affirmer que les deux mécanismes affectent le revenu imposable plutôt que de distinguer revenu imposable et impôt à payer."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Ce distracteur inverse correctement les caractéristiques d'avantage variable et fixe, mais les attribue aux mauvais mécanismes, ce qui peut tromper ceux qui connaissent partiellement la relation avec le taux marginal."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:19:42.172645",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:19:42.234907",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et bien alignée avec les normes d'examen en finance réglementaire canadienne. \n\n**Points forts:**\n\n1. **Alignement au contenu:** La distinction entre déductions fiscales et crédits d'impôt est un concept fondamental de la fiscalité canadienne, pertinent pour tous les examens de finance réglementaire (CSC, CFA, etc.). La terminologie est précise et conforme à la nomenclature fiscale canadienne.\n\n2. **Calibration de la difficulté:** La question ne peut pas être résolue par simple reconnaissance de mots-clés. Elle exige une compréhension nuancée de la mécanique fiscale : comprendre l'ordre d'application (avant vs après calcul) et l'impact différencié sur la facture fiscale. Le délai de résolution estimé (60-80 secondes) est approprié pour un examen standardisé.\n\n3. **Compétences cognitives ciblées:** La question teste l'application et l'analyse. Un candidat doit comprendre la séquence de calcul fiscal et évaluer l'impact relatif de chaque mécanisme. Le raisonnement par élimination est possible (p. ex., éliminer rapidement A car il inverse clairement les définitions).\n\n4. **Qualité des distracteurs:**\n   - **A:** Inverse complètement les définitions (crédit avant calcul, déduction après). C'est une erreur conceptuelle courante pour les novices et ne souffre pas d'une fausseté trop évidente.\n   - **B:** Mélange partiellement les concepts et introduit un timing différent pour chaque mécanisme. Les candidats qui confondent l'ordre d'application pourraient choisir cette option.\n   - **C:** Énonce une distinction partiellement vraie (les déductions donnent un avantage proportionnel au taux marginal) mais de manière incorrecte et moins distinctive. C'est une distinction réelle mais non la distinction primaire.\n\n5. **Précision numérique:** L'explication contient un exemple numérique concret (déduction de 1000$ à 40% = 400$ d'économie vs crédit de 1000$ = 1000$ d'économie). Ces chiffres sont exacts et illustrent efficacement la différence d'impact fiscal.\n\n6. **Réalisme du scénario:** Le scénario client (Pierre Miller demandant une explication à son conseiller) est réaliste et professionnel. C'est un dialogue courant dans la pratique de la planification financière.\n\n7. **Anti-modèles:** Aucun anti-modèle détecté. Les options varient en longueur de manière naturelle et non suspecte. La bonne réponse (D) est légèrement plus longue mais cela reflète une explication plus complète et non une manipulation d'indices visuels.\n\n8. **Qualité de l'explication:** L'explication clarifie complètement la bonne réponse en deux points essentiels : (1) la déduction s'applique au revenu imposable (avant impôt), et (2) le crédit s'applique à l'impôt lui-même (après calcul). L'exemple numérique renforce cette distinction de manière mémorable. L'explication n'explique pas spécifiquement pourquoi A, B et C sont incorrects, mais cela n'est pas nécessaire étant donné que la bonne réponse est suffisamment claire.\n\n9. **Clarté:** La question, les options et l'explication sont toutes rédigées en français correct, professionnel et sans référence à un matériel source. Aucun problème de lisibilité ni d'ambiguïté.\n\n**Points mineurs à noter:**\n\n- L'option C, bien qu'incorrecte, contient une vérité partiellement vraie (l'avantage d'une déduction dépend du taux marginal), ce qui pourrait créer une confusion supplémentaire pour certains candidats. Cependant, cette complexité n'est pas indésirable; elle renforce plutôt le niveau cognitif de la question.\n- L'explication pourrait théoriquement bénéficier d'une brève mention de pourquoi C est séduisant mais inexact (par exemple, « bien qu'une déduction offre en effet un avantage dépendant du taux marginal, cela ne distingue pas fondamentalement les deux mécanismes »). Cependant, ce niveau de détail n'est pas obligatoire.\n\n**Conclusion:** La question répond à tous les critères de qualité et devrait être approuvée sans modifications.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2886,
+            "output_tokens": 1336
+          }
+        },
+        "timestamp": "2026-01-09T12:19:56.332178",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total": 4,
+  "attempt": 2,
+  "timestamp": "2026-01-09T12:19:56.379026",
+  "api": "claude"
+}

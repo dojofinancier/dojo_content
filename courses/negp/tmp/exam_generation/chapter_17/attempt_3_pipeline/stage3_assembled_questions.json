@@ -1,0 +1,73 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en placement explique à son client les caractéristiques des FNB à bêta intelligent par rapport aux FNB indiciels traditionnels. Quelle affirmation décrit le mieux la distinction entre ces deux types de produits?",
+      "options": {
+        "A": "Les FNB à bêta intelligent utilisent des facteurs boursiers spécifiques pour sélectionner et pondérer les titres, contrairement aux FNB indiciels traditionnels qui répliquent passivement un indice pondéré selon la capitalisation boursière.",
+        "B": "Les FNB à bêta intelligent offrent une gestion active discrétionnaire où le gestionnaire sélectionne les titres selon son jugement, alors que les FNB indiciels traditionnels suivent une approche passive sans intervention humaine dans la sélection.",
+        "C": "Les FNB à bêta intelligent détiennent exclusivement des produits dérivés pour répliquer la performance d'un indice, tandis que les FNB indiciels traditionnels investissent directement dans les titres sous-jacents de l'indice de référence.",
+        "D": "Les FNB à bêta intelligent génèrent automatiquement des rendements supérieurs grâce à leur rééquilibrage fréquent, contrairement aux FNB indiciels traditionnels qui maintiennent une allocation statique sans ajustements périodiques."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les FNB à bêta intelligent (smart beta) utilisent des approches systématiques basées sur des facteurs boursiers spécifiques comme la valeur, le momentum, la qualité ou la faible volatilité pour sélectionner et pondérer les titres. En revanche, les FNB indiciels traditionnels répliquent passivement un indice de référence en respectant sa pondération par capitalisation boursière, sans critères de sélection additionnels. Cette distinction fondamentale positionne les FNB à bêta intelligent entre la gestion passive pure et la gestion active discrétionnaire.",
+      "concept_tested": "Distinction entre FNB à bêta intelligent et FNB indiciels traditionnels",
+      "difficulty_notes": "La difficulté réside dans la compréhension nuancée entre deux approches de gestion passive qui diffèrent par leur méthodologie de construction de portefeuille, et non par leur objectif de suivre un indice.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les FNB à bêta intelligent avec les FNB activement gérés, car les deux s'écartent de la simple réplication indicielle, sans comprendre que le bêta intelligent reste une approche systématique basée sur des règles."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer l'innovation des FNB à bêta intelligent à l'utilisation de produits dérivés, confondant la stratégie de construction du portefeuille avec les méthodes de réplication synthétique utilisées par certains FNB."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que le rééquilibrage systématique des FNB à bêta intelligent garantit une surperformance, sans comprendre que ces produits visent à capturer des primes de risque spécifiques sans promesse de rendements supérieurs garantis."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:37:55.915852",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      }
+    }
+  ],
+  "total": 1,
+  "timestamp": "2026-01-09T12:37:55.915852",
+  "stats": {
+    "stage1": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 4764,
+      "output_tokens": 349,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "stage2_3": {
+      "success": 1,
+      "failed": 0,
+      "input_tokens": 1047,
+      "output_tokens": 682
+    },
+    "content_analysis": {
+      "success": 0,
+      "failed": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "total_questions_in": 1,
+    "total_questions_out": 1
+  },
+  "api": "claude",
+  "models": {
+    "content_analysis": "claude-haiku-4-5-20251001",
+    "stage1": "claude-opus-4-5-20251101",
+    "stage2_3": "claude-sonnet-4-5-20250929"
+  }
+}

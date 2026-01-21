@@ -1,0 +1,158 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de patrimoine utilise des produits gérés pour effectuer des ajustements périodiques dans les portefeuilles de ses clients, en complément de la répartition stratégique des actifs établie lors de la planification initiale. Quelle utilisation des produits gérés cette approche illustre-t-elle?",
+      "options": {
+        "A": "La répartition stratégique des actifs, qui établit l'allocation de base à long terme selon le profil de risque",
+        "B": "La répartition tactique des actifs, qui permet des ajustements à court terme autour de la répartition stratégique de base",
+        "C": "La gestion discrétionnaire, qui permet au gestionnaire de modifier l'allocation selon son jugement exclusif",
+        "D": "Le rééquilibrage de portefeuille, qui ramène les pondérations aux cibles initiales après dérive des marchés"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. La répartition tactique des actifs consiste à effectuer des ajustements à court terme autour de l'allocation stratégique de base pour exploiter des opportunités de marché ou gérer des risques temporaires. Cette approche complète la répartition stratégique établie lors de la planification initiale, plutôt que de la remplacer. Les ajustements périodiques mentionnés dans la question sont caractéristiques de cette gestion tactique qui permet de s'adapter aux conditions changeantes tout en maintenant le cadre stratégique à long terme.",
+      "concept_tested": "Distinction entre répartition stratégique et répartition tactique des actifs avec produits gérés",
+      "difficulty_notes": "Exige de comprendre la distinction entre les deux types de répartition et comment les produits gérés facilitent l'approche tactique, pas seulement de reconnaître les termes.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les deux types de répartition, surtout si le terme 'planification initiale' dans la question le fait penser à la stratégie de base plutôt qu'aux ajustements périodiques mentionnés"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le rééquilibrage implique aussi des ajustements périodiques, mais vise uniquement à restaurer l'allocation cible plutôt qu'à effectuer des changements opportunistes autour de celle-ci"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer les ajustements périodiques à un pouvoir discrétionnaire, sans voir que la question décrit spécifiquement une approche tactique complémentaire à la stratégie établie"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:50:27.390525",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:50:27.452033",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de haute qualité et bien adaptée aux examens de finance réglementaire canadienne. Elle teste efficacement la compréhension d'un concept fondamental en gestion de portefeuille : la distinction entre répartition stratégique et tactique des actifs. La question est bien formulée en français, avec une terminologie appropriée et professionnelle. Le scénario est réaliste et reflète une pratique courante dans la gestion de patrimoine. La bonne réponse (B) est clairement correcte et justifiée. Les distracteurs sont de qualité : l'option A teste la confusion entre stratégique et tactique; l'option C introduit un concept connexe (gestion discrétionnaire) mais différent; l'option D décrit une activité connexe (rééquilibrage) qui pourrait être confondus avec les ajustements tactiques. La question nécessite une application et une analyse plutôt qu'une simple reconnaissance terminologique. L'explication fournie est claire, pédagogique et justifie adéquatement pourquoi B est correct. Aucune référence problématique au texte source n'a été détectée. La longueur des réponses est équilibrée.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2816,
+            "output_tokens": 559
+          }
+        },
+        "timestamp": "2026-01-09T12:50:33.605993",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Quels sont les trois principaux facteurs que doit considérer un conseiller lorsqu'il évalue l'incidence des coûts de détention de produits gérés sur le rendement net d'un client?",
+      "options": {
+        "A": "Les ratios de frais de gestion, la performance du gestionnaire et la liquidité",
+        "B": "La volatilité du marché, les frais de courtage et la diversification du portefeuille",
+        "C": "Les frais d'entrée, la capitalisation boursière et le rendement historique",
+        "D": "Les honoraires de gestion, le taux de rotation du portefeuille et les impôts"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les trois principaux facteurs qui affectent le rendement net des produits gérés sont les honoraires de gestion (coût direct récurrent), le taux de rotation du portefeuille (qui génère des frais de transaction à chaque achat/vente) et les impôts (qui réduisent le rendement après imposition). Ces trois éléments représentent les coûts de détention qui doivent être soustraits du rendement brut pour obtenir le rendement net réel que le client conserve.",
+      "concept_tested": "Facteurs affectant le rendement net des produits gérés",
+      "difficulty_notes": "Requiert l'identification des trois facteurs spécifiques et leur interaction, plutôt que simplement reconnaître que les frais réduisent le rendement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les facteurs de risque et de construction de portefeuille avec les coûts directs qui réduisent le rendement net. La volatilité et la diversification sont importantes pour la gestion du risque, mais ne sont pas des coûts de détention."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser aux frais d'entrée comme coût initial, mais ceux-ci ne sont pas des coûts de détention récurrents. La capitalisation et le rendement historique sont des caractéristiques du placement, non des coûts qui affectent le rendement net."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconnaître correctement les ratios de frais de gestion comme coût, mais confondre la performance du gestionnaire (qui détermine le rendement brut) et la liquidité (une caractéristique du produit) avec des coûts de détention réels."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:50:27.016717",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:50:27.452033",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est bien construite et appropriée pour les examens de finance réglementaire canadienne. Elle teste la compréhension des composantes critiques des coûts de détention de produits gérés, un concept fondamental en gestion de portefeuille et en conseil en investissement.\n\n**Points forts:**\n1. **Alignement du contenu:** La question aborde un sujet central dans les programmes de certification (CSI, IIROC). Les trois facteurs identifiés (honoraires de gestion, taux de rotation, impôts) sont reconnus dans la littérature canadienne sur les produits gérés et l'analyse de performance nette.\n2. **Difficulté calibrée:** La question nécessite une compréhension nuancée des coûts implicites et explicites affectant le rendement net. Elle n'est pas triviale et demande du raisonnement en plusieurs étapes (distinguer entre coûts directs, frais de transaction induits, et impacts fiscaux).\n3. **Compétences cognitives:** La question force à analyser et comparer plusieurs facteurs, puis à sélectionner l'ensemble qui affecte spécifiquement le rendement NET (pas brut). Elle demande une application du concept, pas une simple mémorisation.\n4. **Qualité des distracteurs:** \n   - Option A mélange des concepts valides mais moins directement liés aux coûts de détention (ratios de frais vs frais réels; performance du gestionnaire est un résultat, pas un coût).\n   - Option B inclut des éléments pertinents (frais de courtage) mais confond des facteurs de risque/structure avec les coûts de détention spécifiques.\n   - Option C combine des éléments partiellement valides mais mal alignés avec le concept de coûts de détention.\n5. **Explication:** L'explication fournie est pédagogique. Elle explique clairement pourquoi chaque élément de la réponse D est pertinent (coûts directs récurrents, frais de transaction induits, impacts fiscaux). Elle articule bien la distinction entre rendement brut et rendement net.\n6. **Clarté et langue:** La question est rédigée en français correct et professionnel. La terminologie est cohérente avec celle utilisée en finance canadienne.\n\n**Points à noter:**\n1. **Distracteurs modérément différenciés:** Bien que chaque distracteur soit plausible, les distinctions entre certains (A vs D notamment) pourraient être plus nuancées pour augmenter la difficulté. Cependant, le niveau actuel est acceptable.\n2. **Longueur des réponses:** Les quatre options ont des longueurs comparables et appropriées, sans biais vers la bonne réponse.\n3. **Absence de références au texte source:** Aucune mention de \"selon le texte\" ou de matériel source détecté.\n4. **Réalisme professionnel:** La question reflète une situation réaliste que les conseillers en placement rencontrent quotidiennement lors de l'évaluation des produits gérés pour leurs clients.",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.82,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.88,
+          "clarity": 0.9,
+          "overall": 0.83,
+          "_token_usage": {
+            "input_tokens": 2752,
+            "output_tokens": 1381
+          }
+        },
+        "timestamp": "2026-01-09T12:50:41.705107",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 2,
+  "timestamp": "2026-01-09T12:50:41.705107",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

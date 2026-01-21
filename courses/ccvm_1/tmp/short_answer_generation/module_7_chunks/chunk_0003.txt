@@ -1,0 +1,95 @@
+erme
+1,05. L’utilisation d’une calculatrice simplifie le calcul, car la plupart sont munies de la fonction yx ou yexp. Il suffit
+d’entrer 1,05, d’appuyer sur la touche yx ou yexp et d’entrer 8 comme puissance, puis de presser la touche « = » pour
+obtenir le résultat de 1,4775.
+1. Valeur actualisée des revenus
+La valeur actualisée des revenus générés par une obligation correspond à la somme des valeurs actualisées de
+tous les paiements d’intérêt. Par exemple, dans le cas de notre obligation de 4 ans à 9 % d’une valeur nominale
+de 100 $, il reste huit versements d’intérêt semestriels de 4,50 $ chacun pour un total de 36 $ de versements
+d’intérêt au fil du temps. La somme des valeurs actualisées de tous ces versements d’intérêt représente la
+valeur actualisée des revenus provenant de l’obligation.
+© CSI
+
+--- Page 6 ---
+7 • 6 COURS SUR LE COMMERCE DES VALEURS MOBILIÈRES AU CANADA VOLUME 1
+À l’aide d’une calculatrice financière, nous pouvons calculer la valeur actualisée des versements d’intérêt
+comme suit :
+1. Taper 8, puis presser N
+2. Taper 5, puis presser I/Y
+3. Taper 4,50, puis presser PMT
+4. Taper 0, puis presser FV (indique à la calculatrice que le capital n’est pas requis)
+5. Presser COMP, puis PV (certaines calculatrices financières sont assorties du bouton COMP, alors que
+d’autres sont équipées du bouton CPT)
+Réponse : −29,0845
+LE SAVIEZ-VOUS?
+Lorsque vous utilisez les fonctions de la valeur temporelle de l’argent sur votre calculatrice, une valeur
+négative indique une sortie de fonds, alors qu’une valeur positive indique une rentrée de fonds.
+Dans ce cas, −29,0845 indique que l’investisseur doit verser 29,0845 $ (sortie) pour acheter une série de huit
+versements d’intérêt de 4,50 $ (rentrée). Ces valeurs positives et négatives indiquent la manière dont la calculatrice
+fait le suivi des fonds qui entrent et sortent des poches de l’investisseur.
+Ce calcul nous indique que la valeur d’une série de huit versements d’intérêt totalisant 36 $ vaut 29,08 $
+aujourd’hui.
+2. Valeur actualisée du capital
+Comme le capital de l’obligation représente un flux de trésorerie unique à recevoir à une date future, nous
+pouvons calculer la valeur actualisée du capital de notre obligation comme suit :
+1. Taper 8, puis presser N
+2. Taper 5, puis presser I/Y
+3. Taper 0, puis presser PMT (indique à la calculatrice que les versements d’intérêt ne sont pas requis)
+4. Taper 100, puis presser FV
+5. Presser COMP, puis PV
+Réponse : −67,6839
+La valeur actualisée du capital est d’environ 67,68 $. Elle signifie que si vous investissez aujourd’hui 67,68 $ à un
+taux semestriel de 5 %, vous recevrez 100 $ dans quatre ans. Vous pouvez le vérifier sur votre calculatrice en entrant
+67,6839 $ + 5 % + 5 % + 5 % + 5 % + 5 % + 5 % + 5 % + 5 %.
+3. Valeur actualisée de l’obligation
+Le juste prix d’une obligation correspond à la somme des deux sources de valeur du titre, à savoir la valeur
+actualisée des versements d’intérêt et du capital.
+Dans l’exemple ci-dessus, les versements d’intérêt ont une valeur actualisée de 29,08 $ et le capital, une
+valeur actualisée de 67,68 $. Ainsi, à un taux d’actualisation de 10 %, cette obligation a aujourd’hui une valeur
+actualisée de 96,77 $ (29,0844 $ + 67,6839 $).
+Il est également facile de calculer la valeur actualisée de l’obligation en une seule étape, en utilisant une
+calculatrice financière.
+1. Taper 8, puis presser N
+2. Taper 5, puis presser I/Y
+© CSI
+
+--- Page 7 ---
+CHAPITRE 7 TITRES À REVENU FIXE : ÉTABLISSEMENT DES PRIX ET NÉGOCIATION 7 • 7
+3. Taper 4,50, puis presser PMT
+4. Taper 100, puis presser FV
+5. Presser COMP, puis PV
+Réponse : −96,7684
+Cette valeur de 96,77 $ est le prix auquel l’obligation sera cotée aux fins de négociation sur le marché secondaire. En
+d’autres mots, c’est la juste valeur de l’obligation, compte tenu des conditions actuelles du marché.
+La valeur d’une obligation est donc égale à la valeur actualisée totale de tous les coupons d’intérêt, plus la valeur
+actualisée du capital, ces valeurs étant déterminées à partir d’un taux d’actualisation approprié, en tenant compte
+des divers risques liés à l’obligation en question. Le taux d’actualisation approprié change selon la conjoncture
+économique et il reflète les attentes des investisseurs quant au rendement.
+Le calcul d’une valeur actualisée est simplifié par l’utilisation d’une calculatrice financière, mais il importe de bien
+comprendre comment les calculs sont effectués à la main. Nous présentons, à la figure 7.3, chacune des étapes du
+calcul de la valeur actualisée afin que vous puissiez vous familiariser avec toutes les opérations qu’elles comportent.
+Figure 7.3 | Calcul de la valeur actualisée d’une obligation
+Étape 1 : Valeur actualisée du capital
+Comme le capital de l’obligation représente un flux de trésorerie unique à recevoir à une date future, nous
+pouvons calculer la valeur actualisée du capital de notre obligation de 4 ans à intérêt semestriel d’une valeur
+nominale de 100 $ comme suit :
+VC 100 100
+VA = = = = 67,6839
+(1+ t)n (1+0,05)8 1,47746
+Par conséquent, la valeur actualisée du capital est de 67,68 $.
+Étape 2 – Méthode 1 : Valeur actualisée des revenus
+La valeur actualisée d’un versement d’intérêt futur se calcule à l’aide de la même formule que celle présentée plus
+haut :
+4,50 4,50
+VA = = = 4,2857
+(1+ 0,05)1 1,05
+Par conséquent, la valeur actualisée de l’intérêt à recevoir dans deux périodes de six mois est d’environ 4,29 $.
+Vous pouvez le vérifier sur votre calculatrice en entrant 4,2857 $ + 5 % = 4,50 $.
+Dans ce même exemple, la valeur actualisée du deuxième versement d’intérêt se calcule comme suit :
+4,50 4,50
+VA = = = 4,0816
+(1+ 0,05)2 1,1025
+Par conséquent, la valeur actualisée de l’intérêt à recevoir dans un an est d’environ 4,08 $. Vous pouvez le vérifier
+sur votre calculatrice en entrant 4,0816 $ + 5 % + 5 % = 4,50 $.
+Vous devez répéter ce processus pour chaque versement d’intérêt à recevoir, et additionner toutes les valeurs
+ainsi obtenues pour déterminer la valeur actualisée totale des

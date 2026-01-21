@@ -1,0 +1,66 @@
+{
+  "total_questions": 1,
+  "questions_with_issues": 0,
+  "questions_with_warnings": 0,
+  "length_balanced_count": 1,
+  "answer_distribution": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "D": 1
+  },
+  "answer_distribution_pct": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0.0,
+    "D": 100.0
+  },
+  "individual_reports": [
+    {
+      "question_id": "q_0001",
+      "issues_found": [],
+      "fixes_applied": [
+        "randomized_answer: A -> D",
+        "updated_explanation_letters"
+      ],
+      "warnings": [],
+      "length_stats_before": {
+        "lengths": {
+          "A": 250,
+          "B": 281,
+          "C": 262,
+          "D": 270
+        },
+        "average": 265.75,
+        "min": 250,
+        "max": 281,
+        "variance_pct": {
+          "A": -5.9266227657572905,
+          "B": 5.738476011288805,
+          "C": -1.4111006585136407,
+          "D": 1.5992474129821261
+        },
+        "within_20pct": true
+      },
+      "length_stats_after": {
+        "lengths": {
+          "A": 281,
+          "B": 262,
+          "C": 270,
+          "D": 250
+        },
+        "average": 265.75,
+        "min": 250,
+        "max": 281,
+        "variance_pct": {
+          "A": 5.738476011288805,
+          "B": -1.4111006585136407,
+          "C": 1.5992474129821261,
+          "D": -5.9266227657572905
+        },
+        "within_20pct": true
+      }
+    }
+  ],
+  "distribution_balanced": false
+}

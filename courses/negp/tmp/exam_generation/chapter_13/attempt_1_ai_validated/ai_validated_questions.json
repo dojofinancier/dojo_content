@@ -1,0 +1,158 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pierre Miller, 70 ans, et Ruth, 65 ans, planifient leur retraite avec des actifs diversifiés incluant des régimes d'État, des portefeuilles de placements et deux propriétés. Ils souhaitent maximiser leur revenu tout en laissant une succession importante. Avec une espérance de vie potentielle de 30 à 35 ans à la retraite, quel risque principal devrait être au cœur de leur stratégie de planification?",
+      "options": {
+        "A": "Le risque d'inflation érodant le pouvoir d'achat sur le long terme",
+        "B": "Le risque de succession inadéquate compromettant l'héritage familial",
+        "C": "Le risque de longévité, soit le risque de survivre à ses actifs de retraite",
+        "D": "Le risque de marché lié à la volatilité des portefeuilles de placements"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Avec une espérance de vie combinée pouvant s'étendre sur 30 à 35 ans, le risque de longévité constitue la menace principale pour Pierre et Ruth. Ce risque signifie qu'ils pourraient épuiser leurs actifs avant leur décès, compromettant à la fois leur sécurité financière et leur objectif successoral. Une retraite de cette durée nécessite une stratégie robuste intégrant des sources de revenus viagers garantis et une gestion prudente du taux de retrait pour éviter l'épuisement prématuré du capital.",
+      "concept_tested": "Risque de longévité en planification de retraite",
+      "difficulty_notes": "Requiert de comprendre que la durée prolongée de la retraite moderne crée un risque distinct des autres risques financiers.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait se concentrer sur les actifs mentionnés (portefeuilles de placements) et penser que leur volatilité est le risque principal, sans considérer l'horizon temporel exceptionnel de 30-35 ans"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait privilégier l'objectif de succession mentionné dans la question, mais cet objectif est secondaire face au besoin primordial d'assurer un revenu viager suffisant"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "L'inflation est effectivement un risque important sur 30-35 ans, mais elle représente un facteur aggravant du risque de longévité plutôt que le risque principal à gérer dans ce contexte"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:27:54.892231",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:27:57.191340",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Cette question est de bonne qualité et appropriée pour un examen de finance réglementaire canadienne. Elle teste efficacement la compréhension des risques critiques en planification de retraite, un sujet fondamental dans les cadres réglementaires canadiens (CSI, IIROC, AMF). Voici les points forts et faibles détectés:\n\n**POINTS FORTS:**\n1. **Alignement avec le contenu:** La question porte sur le risque de longévité, concept clé de la planification financière et retraite. La terminologie est professionnelle (\"risque de longévité\", \"taux de retrait\", \"sources de revenus viagers\").\n\n2. **Réalisme du scénario:** Le profil client (couples retraités, âges réalistes 70/65, plusieurs sources d'actifs, durée de retraite 30-35 ans) est authentique et reflète des situations pratiques rencontrées par les conseillers canadiens.\n\n3. **Calibration de difficulté:** La question nécessite une analyse multi-étapes: identifier le contexte (longue retraite), évaluer les risques en fonction de l'objectif (maximiser revenu ET laisser succession), et sélectionner le risque prioritaire. Elle ne peut pas être résolue par reconnaissance simple d'un mot-clé.\n\n4. **Qualité des distracteurs:** \n   - Option A (inflation) est factuellement correcte mais moins critique que la longévité sur 30-35 ans\n   - Option B (succession inadéquate) est directement liée au scénario mais confond la conséquence avec le risque principal\n   - Option D (volatilité marchés) est pertinente mais secondaire à la gestion du capital sur longue durée\n   Tous les distracteurs sont crédibles et basés sur des erreurs courantes.\n\n5. **Explication complète:** L'explication clarifie pourquoi C est correcte en liant l'espérance de vie au risque d'épuisement des actifs, et connecte à la stratégie (revenus viagers, taux de retrait). Elle établit le lien entre le risque identifié et les deux objectifs du couple.\n\n6. **Français correct:** Aucune erreur grammaticale ou orthographique détectée. Terminologie professionnelle appropriée.\n\n7. **Précision numérique:** Les données numériques (70 ans, 65 ans, 30-35 ans) sont claires et cohérentes. Aucune ambiguïté d'hypothèses cachées.\n\n**POINTS À AMÉLIORER LÉGÈREMENT:**\n1. **Longueur des options:** L'option C est légèrement plus longue que les autres, bien que cette différence soit mineure et justifiée par la nécessité d'expliquer le concept. Cela ne constitue pas un anti-modèle majeur.\n\n2. **Profondeur de l'explication des distracteurs:** L'explication ne détaille pas pourquoi A, B et D sont secondaires. Bien que l'explication de la bonne réponse soit solide, ajouter une phrase courte sur chaque distracteur améliorerait la valeur pédagogique.\n\n3. **Nuance contextuelle:** La question pourrait bénéficier d'une mention légère que d'autres risques sont pertinents, mais que le risque de longévité prime dans ce contexte spécifique (30-35 ans de retraite potentielle).\n\n**PAS D'ANTI-MODÈLES CRITIQUES DÉTECTÉS:**\n- Aucune double formulation de réponses\n- Aucun mot absolu inapproprié\n- Aucune pattern de réponses\n- La différence de longueur entre les options est mineure et justifiée\n\n**CONCLUSION:** La question répond aux normes d'examen. Elle teste l'application de concepts de planification financière dans un scénario réaliste, force le raisonnement éliminatoire (A et D sont vrais mais non-prioritaires, B confond cause et conséquence), et possède une explication pédagogique solide.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.85,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.95,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.85,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "input_tokens": 2840,
+            "output_tokens": 1642
+          }
+        },
+        "timestamp": "2026-01-09T12:28:13.976438",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Quelle distinction caractérise le mieux l'évolution de l'approche en planification de retraite pour les conseillers en gestion de patrimoine?",
+      "options": {
+        "A": "Le passage d'un accompagnement uniquement vers la retraite à une planification englobant les services aux retraités actuels avec une approche personnalisée axée sur les étapes de vie",
+        "B": "L'évolution d'une planification standardisée vers une approche segmentée selon l'âge avec services différenciés pour pré-retraités et retraités",
+        "C": "Le passage d'une approche basée sur l'accumulation d'actifs à une stratégie centrée sur la décumulation optimale avec gestion fiscale intégrée",
+        "D": "La transition d'un modèle transactionnel vers un modèle relationnel continu incluant la gestion des revenus de retraite et l'optimisation fiscale"
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. L'évolution majeure en planification de retraite représente un élargissement significatif du rôle du conseiller : historiquement concentrés sur l'accumulation d'actifs en vue de la retraite, les conseillers accompagnent maintenant aussi les clients déjà retraités. Cette approche moderne reconnaît que la retraite n'est plus un objectif final simple (loisirs et voyages), mais une période de vie complexe nécessitant une personnalisation selon les transitions individuelles, les dynamiques familiales et les préoccupations de santé évolutives.",
+      "concept_tested": "Évolution de l'approche de planification de retraite",
+      "difficulty_notes": "Exige de comprendre que la planification de retraite dépasse les aspects purement financiers pour inclure les dimensions émotionnelles et les étapes de vie.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette évolution représente effectivement un changement important en planification de retraite, mais elle concerne davantage les stratégies techniques de gestion d'actifs plutôt que l'évolution globale de l'approche client qui intègre maintenant tous les aspects de vie du retraité"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Ce changement vers un modèle relationnel est réel et important, mais cette option se concentre principalement sur les aspects financiers (revenus et fiscalité) sans capturer l'ampleur complète de l'approche personnalisée moderne qui englobe les étapes de vie et dimensions non-financières"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "La segmentation par âge représente une amélioration de service, mais cette approche reste trop simpliste comparée à la planification moderne qui personnalise selon les transitions de vie individuelles plutôt que selon des catégories d'âge prédéfinies"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:27:57.117282",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:27:57.191340",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "La question évalue efficacement la compréhension conceptuelle d'une évolution majeure dans la planification de retraite, un sujet pertinent pour les conseillers en gestion de patrimoine dans le contexte canadien. Elle teste la capacité du candidat à identifier et distinguer les changements d'approche stratégiques plutôt que de simplement mémoriser des définitions.\n\nPoints forts:\n- La question nécessite une analyse comparative et un raisonnement en plusieurs étapes pour distinguer entre quatre approches conceptuellement proches\n- La bonne réponse (A) est bien justifiée avec une explication qui contextualise l'élargissement du rôle du conseiller au-delà de l'accumulation d'actifs\n- Les distracteurs (B, C, D) sont tous factuellement valides et représentent des dimensions réelles de l'évolution de la planification de retraite, ce qui crée une véritable logique d'élimination\n- Le français est correct et professionnel\n- La question ne contient pas de références inappropriées au texte source\n- Le scénario et le contexte sont réalistes pour un environnement professionnel de gestion de patrimoine\n\nPoints faibles mineurs:\n- Les distracteurs, bien que de haute qualité conceptuelle, pourraient créer une certaine ambiguïté pour les candidats qui considèrent légitimement que C ou D capturent également des dimensions importantes de l'évolution mentionnée en A\n- L'option A est légèrement plus longue que les autres (anti-modèle subtil), bien que cette longueur contribue à la précision de la réponse\n- L'explication pourrait bénéficier d'une brève clarification sur pourquoi C et D, bien que corrects, ne capturent pas la distinction majeure identifiée par la question\n\nNotes de nuance:\nLes distracteurs B, C et D ne sont pas simplement plausibles ; ils reflètent tous des évolutions réelles et pertinentes dans la pratique de planification de retraite. Cependant, la bonne réponse A capture plus largement et plus fondamentalement le changement de paradigme demandé par la question (de l'accompagnement pré-retraite seulement à une approche holistique incluant les retraités).",
+        "scores": {
+          "content_alignment": 0.85,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.7,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.82,
+          "_token_usage": {
+            "input_tokens": 2835,
+            "output_tokens": 1088
+          }
+        },
+        "timestamp": "2026-01-09T12:28:08.458135",
+        "model": "claude-haiku-4-5-20251001"
+      }
+    }
+  ],
+  "total_approved": 2,
+  "timestamp": "2026-01-09T12:28:14.949270",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

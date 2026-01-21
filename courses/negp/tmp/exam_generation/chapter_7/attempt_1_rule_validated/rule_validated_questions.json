@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marc Lewis et Carl Maier, un couple en retraite anticip\u00e9e, s'inqui\u00e8tent que leurs portefeuilles de placements subissent des pertes irr\u00e9vocables comme lors de la crise de 2008-2009. Ils envisagent d'investir la totalit\u00e9 de leurs avoirs dans un portefeuille de titres \u00e0 revenu fixe pour \u00e9liminer le risque. Quelle distinction le conseiller doit-il faire comprendre \u00e0 ce couple concernant leur perception du risque?",
+      "options": {
+        "A": "Le conseiller doit distinguer entre le risque de march\u00e9 (volatilit\u00e9 des prix) et le risque de cr\u00e9dit (d\u00e9faut de l'\u00e9metteur), car un portefeuille de titres \u00e0 revenu fixe \u00e9limine le risque de march\u00e9 mais conserve le risque de cr\u00e9dit des \u00e9metteurs obligataires.",
+        "B": "Le conseiller doit distinguer entre le risque de volatilit\u00e9 \u00e0 court terme et le risque de capacit\u00e9 \u00e0 long terme, car les clients en retraite anticip\u00e9e doivent comprendre que leurs avoirs doivent g\u00e9n\u00e9rer un rendement suffisant pour maintenir leur pouvoir d'achat sur plusieurs d\u00e9cennies.",
+        "C": "Le conseiller doit distinguer entre le risque syst\u00e9matique (non diversifiable) et le risque non syst\u00e9matique (diversifiable), car un portefeuille de titres \u00e0 revenu fixe demeure expos\u00e9 au risque syst\u00e9matique de march\u00e9 et de taux d'int\u00e9r\u00eat.",
+        "D": "Le conseiller doit distinguer entre le risque objectif (risque r\u00e9el mesurable) et le risque subjectif (risque per\u00e7u par le client), car les clients ont souvent une perception peu r\u00e9aliste du risque qui peut les amener \u00e0 prendre des d\u00e9cisions sous-optimales."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le conseiller doit aider Marc Lewis et Carl Maier \u00e0 comprendre la diff\u00e9rence entre le risque objectif (mesurable statistiquement, fond\u00e9 sur des donn\u00e9es historiques) et le risque subjectif (leur perception \u00e9motionnelle influenc\u00e9e par l'exp\u00e9rience traumatisante de 2008-2009). Les clients ont souvent une perception amplifi\u00e9e ou d\u00e9form\u00e9e du risque apr\u00e8s des \u00e9v\u00e9nements marquants, ce qui peut les conduire \u00e0 des d\u00e9cisions sous-optimales comme abandonner compl\u00e8tement les actions. Le conseiller doit les aider \u00e0 \u00e9valuer rationnellement le niveau de risque n\u00e9cessaire pour atteindre leurs objectifs de retraite \u00e0 long terme, plut\u00f4t que de r\u00e9agir uniquement \u00e0 leur perception subjective.",
+      "concept_tested": "Distinction entre risque objectif et risque subjectif",
+      "difficulty_notes": "La difficult\u00e9 r\u00e9side dans l'application de concepts th\u00e9oriques (risque objectif vs subjectif) \u00e0 une situation pratique o\u00f9 la r\u00e9action \u00e9motionnelle du client peut mener \u00e0 des d\u00e9cisions financi\u00e8res inappropri\u00e9es.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette distinction est valide en th\u00e9orie de portefeuille, et les titres \u00e0 revenu fixe sont effectivement expos\u00e9s au risque syst\u00e9matique, ce qui pourrait sembler r\u00e9pondre \u00e0 la pr\u00e9occupation du couple concernant les pertes irr\u00e9vocables."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Ces deux types de risques sont pertinents pour les titres \u00e0 revenu fixe, et un candidat pourrait croire que c'est la distinction cl\u00e9 \u00e0 faire lorsque les clients envisagent d'investir exclusivement dans des obligations pour \u00e9viter les pertes."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette distinction aborde un enjeu r\u00e9el pour les retrait\u00e9s concernant l'horizon temporel et la capacit\u00e9 de risque, ce qui semble pertinent pour un couple inquiet de leurs portefeuilles et envisageant une strat\u00e9gie d\u00e9fensive \u00e0 long terme."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:16:29.814300",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:16:48.087374",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Qu'est-ce qui distingue le mieux le risque pur du risque sp\u00e9culatif dans le contexte de la gestion du risque personnel?",
+      "options": {
+        "A": "Le risque pur affecte un individu sp\u00e9cifique, tandis que le risque sp\u00e9culatif a un impact sur l'ensemble du march\u00e9 et touche plusieurs parties prenantes simultan\u00e9ment.",
+        "B": "Le risque pur est li\u00e9 aux \u00e9v\u00e9nements personnels (maladie, d\u00e9c\u00e8s), tandis que le risque sp\u00e9culatif concerne les d\u00e9cisions financi\u00e8res et les investissements en valeurs mobili\u00e8res.",
+        "C": "Le risque pur concerne uniquement la possibilit\u00e9 de perte (aucun gain possible), tandis que le risque sp\u00e9culatif implique la possibilit\u00e9 d'enregistrer soit des pertes, soit des gains.",
+        "D": "Le risque pur est mesurable et assurable, tandis que le risque sp\u00e9culatif est difficile \u00e0 quantifier et n\u00e9cessite des strat\u00e9gies d'investissement plut\u00f4t que d'assurance."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. La distinction fondamentale entre le risque pur et le risque sp\u00e9culatif repose sur les r\u00e9sultats possibles : le risque pur ne peut g\u00e9n\u00e9rer qu'une perte ou aucun changement (comme un incendie ou un d\u00e9c\u00e8s), tandis que le risque sp\u00e9culatif peut entra\u00eener soit une perte, soit un gain (comme un investissement en actions). Cette diff\u00e9rence dans les r\u00e9sultats potentiels d\u00e9termine les strat\u00e9gies de gestion appropri\u00e9es pour chaque type de risque.",
+      "concept_tested": "Distinction entre risque pur et risque sp\u00e9culatif",
+      "difficulty_notes": "Cette distinction conceptuelle est subtile et les candidats peuvent confondre ces termes avec d'autres classifications du risque comme syst\u00e9matique/non syst\u00e9matique.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option confond la distinction fondamentale entre les deux types de risques avec leurs caract\u00e9ristiques secondaires li\u00e9es \u00e0 l'assurabilit\u00e9 et \u00e0 la mesure, qui sont des cons\u00e9quences et non des d\u00e9finitions."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette option confond la nature des risques avec leurs domaines d'application typiques. Bien que les exemples soient souvent justes, la distinction fondamentale repose sur la possibilit\u00e9 de gain ou non."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option confond la port\u00e9e ou l'\u00e9tendue du risque avec sa nature intrins\u00e8que. Elle pourrait sembler plausible car certains risques sp\u00e9culatifs affectent effectivement plusieurs parties, mais ce n'est pas la distinction centrale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:16:27.957913",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:16:48.087374",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Un conseiller en gestion de patrimoine \u00e9labore un plan de gestion du risque personnel pour une famille. Parmi les \u00e9l\u00e9ments suivants, lequel NE fait PAS partie des risques relatifs aux actifs familiaux sous-jacents que le conseiller doit analyser?",
+      "options": {
+        "A": "Le risque de liquidit\u00e9 associ\u00e9 aux placements alternatifs du portefeuille",
+        "B": "Le risque de change sur les investissements internationaux de la famille",
+        "C": "Le risque de volatilit\u00e9 des titres \u00e0 revenu fixe d\u00e9tenus en portefeuille",
+        "D": "Le risque de corr\u00e9lation s\u00e9rielle des rendements des march\u00e9s boursiers"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les risques relatifs aux actifs familiaux sous-jacents se concentrent sur trois cat\u00e9gories principales : le capital humain (capacit\u00e9 de g\u00e9n\u00e9ration de revenus), les r\u00e9gimes de retraite (prestations futures) et le domicile familial (actif immobilier principal). La corr\u00e9lation s\u00e9rielle des rendements boursiers est une mesure statistique du comportement des march\u00e9s financiers qui rel\u00e8ve de l'analyse de portefeuille externe, non des actifs familiaux fondamentaux. Les autres options pr\u00e9sentent des risques de march\u00e9 ou de portefeuille qui ne font pas partie de l'analyse des actifs familiaux sous-jacents.",
+      "concept_tested": "Identification des risques li\u00e9s aux actifs familiaux sous-jacents",
+      "difficulty_notes": "Le candidat doit distinguer entre les risques sp\u00e9cifiques aux actifs familiaux et les mesures techniques du risque de march\u00e9, ce qui requiert une compr\u00e9hension approfondie de la classification des risques.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les risques de portefeuille d'investissement avec les risques sp\u00e9cifiques aux actifs familiaux sous-jacents (capital humain, retraite, domicile)"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que tous les risques d'actifs financiers sont pertinents, sans distinguer les actifs familiaux sous-jacents des actifs d'investissement"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait consid\u00e9rer le risque de change comme un risque d'actif familial alors qu'il s'agit d'un risque de portefeuille externe aux actifs sous-jacents"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:16:26.018236",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:16:48.088374",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Dans le cadre de la pr\u00e9servation strat\u00e9gique du patrimoine, quelle affirmation d\u00e9crit le mieux le r\u00f4le fondamental du conseiller en gestion de patrimoine?",
+      "options": {
+        "A": "R\u00e9duire au maximum le risque de voir les clients perdre de l'argent tout en leur donnant acc\u00e8s \u00e0 la gamme la plus vaste possible de solutions selon leurs ressources personnelles.",
+        "B": "\u00c9tablir une strat\u00e9gie de planification fiscale optimale permettant de r\u00e9duire la charge fiscale des clients tout en respectant les dispositions r\u00e9glementaires applicables.",
+        "C": "Maximiser le rendement des placements en fonction du profil de risque tout en assurant une diversification appropri\u00e9e des actifs selon les objectifs financiers des clients.",
+        "D": "Proposer des produits financiers performants adapt\u00e9s aux besoins sp\u00e9cifiques des clients en tenant compte de leur horizon de placement et de leur tol\u00e9rance au risque individuelle."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Le r\u00f4le fondamental du conseiller en gestion de patrimoine repose d'abord sur la gestion du risque et la protection du patrimoine des clients. Cette responsabilit\u00e9 principale doit \u00eatre combin\u00e9e \u00e0 une approche holistique qui consid\u00e8re l'ensemble de l'actif et du passif du client, tout en donnant acc\u00e8s \u00e0 la gamme la plus vaste de solutions adapt\u00e9es \u00e0 leurs ressources personnelles. La pr\u00e9servation strat\u00e9gique prime sur toute recherche de rendement ou optimisation fiscale.",
+      "concept_tested": "Pr\u00e9servation strat\u00e9gique du patrimoine et responsabilit\u00e9 principale du conseiller",
+      "difficulty_notes": "La question teste la compr\u00e9hension que le r\u00f4le va au-del\u00e0 de la simple protection du capital pour inclure une vision int\u00e9gr\u00e9e des besoins du client comme membre d'une famille.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser que le r\u00f4le principal est la maximisation des rendements, confondant ainsi l'optimisation du portefeuille avec la priorit\u00e9 fondamentale de pr\u00e9servation du patrimoine."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait consid\u00e9rer la planification fiscale comme le r\u00f4le principal, alors qu'elle n'est qu'une composante de l'approche holistique de gestion de patrimoine."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait croire que le r\u00f4le se concentre sur la s\u00e9lection de produits performants, n\u00e9gligeant ainsi la primaut\u00e9 de la gestion du risque et de la protection du patrimoine existant."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:16:48.042621",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:16:48.088374",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 4,
+  "timestamp": "2026-01-09T12:16:48.089374"
+}

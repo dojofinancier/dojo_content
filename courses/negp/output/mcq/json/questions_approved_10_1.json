@@ -1,0 +1,1374 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Deux clientes : Francine a cotis\u00e9 2 000 $ par ann\u00e9e dans un REER de 20 \u00e0 29 ans (10 ans) puis a cess\u00e9; Cathy a commenc\u00e9 \u00e0 30 ans et a cotis\u00e9 2 000 $ par ann\u00e9e jusqu\u2019\u00e0 65 ans (35 ans). Qui aura le solde le plus \u00e9lev\u00e9 \u00e0 65 ans et pourquoi?",
+      "options": {
+        "A": "Francine \u2014 elle aura un solde plus \u00e9lev\u00e9 gr\u00e2ce \u00e0 la capitalisation sur une p\u00e9riode plus longue malgr\u00e9 des cotisations totales plus faibles.",
+        "B": "Francine \u2014 son avantage n'est r\u00e9el que si les gains sont exon\u00e9r\u00e9s d'imp\u00f4t, confondant l'effet du CELI avec la fiscalit\u00e9 des cotisations REER.",
+        "C": "Cathy \u2014 elle aura le solde le plus \u00e9lev\u00e9 car ses cotisations totales sur 35 ans sont sup\u00e9rieures et compenseront l'effet du temps.",
+        "D": "Cathy \u2014 si les rendements sont tr\u00e8s faibles, ses cotisations r\u00e9guli\u00e8res peuvent aboutir \u00e0 un solde sup\u00e9rieur, privil\u00e9giant somme cumul\u00e9e plut\u00f4t que l'exponentiel."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Puissance de la capitalisation et importance du facteur temps dans les r\u00e9gimes enregistr\u00e9s",
+      "difficulty_notes": "Demande de bien comprendre l'effet du temps vs montant cotis\u00e9; tentation de choisir la personne ayant cotis\u00e9 davantage si on raisonne seulement sur le total vers\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Associe logiquement plus de cotisations \u00e0 un solde sup\u00e9rieur; plausible si l'on n\u00e9glige l'impact exponentiel du temps."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond traitements fiscaux REER/CELI; un candidat peut croire qu'exon\u00e9ration amplifie toujours l'effet du d\u00e9marrage pr\u00e9coce."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique un sc\u00e9nario limite (rendement faible) o\u00f9 la somme cotis\u00e9e p\u00e8se plus; semble plausible mais omet la croissance compos\u00e9e \u00e0 long terme."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:41:06.271685",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Francine b\u00e9n\u00e9ficie d'un effet de capitalisation beaucoup plus long : ses cotisations de 2 000 $ de 20 \u00e0 29 ans ont des d\u00e9cennies pour cro\u00eetre et g\u00e9n\u00e9rer des int\u00e9r\u00eats sur int\u00e9r\u00eats, ce qui d\u00e9passe les cotisations totales sup\u00e9rieures de Cathy qui ont moins de temps pour se composer. C'est l'illustration du pouvoir exponentiel du facteur temps dans un r\u00e9gime enregistr\u00e9, o\u00f9 commencer t\u00f4t l'emporte souvent sur le montant total cotis\u00e9 plus tard. Pourquoi C est incorrecte: bien que Cathy cotise davantage au total, elle n'a pas le m\u00eame horizon de capitalisation pour que l'effet exponentiel rattrape l'avance temporelle de Francine. Pourquoi B est incorrecte: l'argument fiscal confond les types de comptes et n'affecte pas le principe de la capitalisation temporelle dans la comparaison donn\u00e9e. Pourquoi D est incorrecte: seuls des rendements nuls ou n\u00e9gatifs annuleraient l'avantage du temps; m\u00eame \u00e0 rendements faibles, la capitalisation pr\u00e9coce favorise g\u00e9n\u00e9ralement Francine.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.318326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur le principe fondamental de la valeur temporelle de l'argent et de la capitalisation compos\u00e9es dans le contexte canadien (REER). La formulation est en fran\u00e7ais correct, le sc\u00e9nario est r\u00e9aliste et les distracteurs reproduisent des erreurs de raisonnement plausibles (confusion fiscalit\u00e9/CELI, mise en avant du montant cumul\u00e9, cas de rendements faibles). L'\u00e9nonc\u00e9 fournit suffisamment d'informations pour r\u00e9pondre qualitativement sans calcul num\u00e9rique explicite. D\u00e9tails par crit\u00e8re :\n\n1) content_alignment (0.9) : La question correspond clairement \u00e0 un chapitre sur la valeur temporelle/\u00e9pargne-retraite. La terminologie (REER, cotis\u00e9, capitalisation) est correcte. Elle n'est pas explicitement rattach\u00e9e \u00e0 un chapitre \u2014 ce n'est pas n\u00e9cessaire mais acceptable pour l'usage pr\u00e9vu.\n\n2) difficulty_calibration (0.8) : Niveau adapt\u00e9 \u00e0 un examen : il exige compr\u00e9hension du concept de capitalisation dans le temps et une comparaison qualitative. Ce n'est pas une simple piq\u00fbre de mot ; toutefois la r\u00e9solution est relativement directe pour un candidat form\u00e9, donc difficult\u00e9 mod\u00e9r\u00e9e plut\u00f4t que \u00e9lev\u00e9e.\n\n3) cognitive_skill (0.8) : Teste l'analyse conceptuelle (effet du temps vs montant total) et l'\u00e9limination des distracteurs fond\u00e9s sur des erreurs courantes. Il ne demande pas de calcul num\u00e9rique mais engage le raisonnement, ce qui est acceptable pour le format.\n\n4) distractor_quality (0.85) : Les distracteurs sont plausibles et fond\u00e9s sur erreurs typiques : B confond fiscalit\u00e9/CELI, C mise sur le montant total, D sur l'impact de rendements faibles. Ils ne sont pas absurdes et sont de longueur et de style comparables. Remarque : la formulation de B est l\u00e9g\u00e8rement maladroite (m\u00e9lange CELI/REER) \u2014 voir suggestions.\n\n5) numerical_accuracy (0.9) : Les donn\u00e9es n\u00e9cessaires pour une r\u00e9ponse qualitative sont pr\u00e9sentes (\u00e2ges, ann\u00e9es de cotisation, montants). Il existe une hypoth\u00e8se implicite (m\u00eame taux de rendement, m\u00eame moment des cotisations) \u2014 acceptable ici, mais \u00e0 expliciter si on veut transformer en question num\u00e9rique.\n\n6) scenario_realism (1.0) : Profil r\u00e9aliste (deux clientes, \u00e2ges typiques, cotisations annuelles), contexte professionnel cr\u00e9dible pour la finance r\u00e9glementaire canadienne.\n\n7) anti_pattern_detection (0.8) : Pas d'anti-mod\u00e8le majeur. Deux options favorisent Francine (A et B), mais B est une distracteur plausible qui n'est pas simplement une reformulation d'A. Aucune affirmation absolue mal utilis\u00e9e. Longueurs assez homog\u00e8nes.\n\n8) explanation_quality (0.9) : L'explication fournie est claire et p\u00e9dagogique : elle explique le r\u00f4le du temps et pourquoi les autres options sont incorrectes. Elle pourrait \u00eatre renforc\u00e9e par un exemple num\u00e9rique simple pour illustrer l'effet exponentiel.\n\n9) clart\u00e9 (0.95) : \u00c9nonc\u00e9 et options r\u00e9dig\u00e9s en bon fran\u00e7ais. Seule remarque mineure : dans la version fournie, certains caract\u00e8res ont des \u00e9chappements Unicode (ex. \\u2014) \u2014 vraisemblablement artefact technique, pas un probl\u00e8me de contenu.\n\nConclusion : La question est de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire canadienne et peut \u00eatre approuv\u00e9e. Elle respecte les principaux crit\u00e8res d'\u00e9valuation et l'explication est didactique.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.88,
+          "_token_usage": {
+            "prompt_tokens": 2421,
+            "completion_tokens": 2297,
+            "total_tokens": 4718
+          }
+        },
+        "timestamp": "2026-01-07T17:00:41.732582"
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Marc compare un placement dans un compte non enregistr\u00e9 et un placement \u00e9quivalent d\u00e9tenu dans un REER. Quelle diff\u00e9rence fiscale importante doit\u2011il retenir au moment du retrait ou de la vente?",
+      "options": {
+        "A": "Les retraits d'un REER sont impos\u00e9s comme revenu, mais on ne paie l'imp\u00f4t qu'\u00e0 un taux r\u00e9serv\u00e9 aux gains en capital si les fonds proviennent d'appr\u00e9ciation, alors que les cotisations restent non imposables.",
+        "B": "Hors REER, les gains en capital et les dividendes seraient tous inclus \u00e0 50% dans le revenu imposable; le cr\u00e9dit d'imp\u00f4t pour dividendes compenserait ensuite l'imp\u00f4t, rendant le traitement comparable au retrait REER.",
+        "C": "Les retraits d'un REER sont enti\u00e8rement inclus dans le revenu imposable; hors REER, seulement 50% d'un gain en capital est imposable et les dividendes admissibles peuvent donner droit au cr\u00e9dit d'imp\u00f4t pour dividendes.",
+        "D": "Les retraits d'un REER sont imposables, mais si une partie provient de placements qui versaient des dividendes admissibles, cette portion pourrait b\u00e9n\u00e9ficier du cr\u00e9dit d'imp\u00f4t pour dividendes au retrait."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Traitement fiscal des retraits REER vs imposition des gains en capital et dividendes hors REER",
+      "difficulty_notes": "N\u00e9cessite de distinguer l'imposition \u00e0 la source (retrait REER) et le traitement distinct des diff\u00e9rentes formes de revenu (gains en capital vs dividendes) en dehors d'un r\u00e9gime enregistr\u00e9.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confusion entre le cr\u00e9dit d'imp\u00f4t pour dividendes appliqu\u00e9 aux revenus g\u00e9n\u00e9r\u00e9s hors compte et le traitement d'un retrait; un candidat peut penser que le cr\u00e9dit suit les dividendes jusqu'au retrait."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond l'inclusion \u00e0 50% r\u00e9serv\u00e9e aux gains en capital avec le traitement des dividendes; plausible pour qui n\u00e9glige la majoration et le cr\u00e9dit d'imp\u00f4t pour dividendes."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement la r\u00e8gle des gains en capital au retrait REER en s\u00e9parant contributions et rendement; plausible pour un candidat qui consid\u00e8re distinctement capital investi et plus-value."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:43:21.765217",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Les retraits d'un REER sont enti\u00e8rement inclus dans le revenu imposable; hors REER, seuls 50 % des gains en capital sont imposables et les dividendes admissibles peuvent donner droit au cr\u00e9dit d'imp\u00f4t pour dividendes. Ainsi, un retrait REER est tax\u00e9 comme revenu ordinaire, alors que la fiscalit\u00e9 d'un compte non enregistr\u00e9 d\u00e9pend de la nature du gain (capital vs dividende), d'o\u00f9 la diff\u00e9rence test\u00e9e entre les deux traitements.\n\nPourquoi D est incorrecte: Dans un REER, les revenus perdent leur caract\u00e8re (dividende) au retrait, on ne peut pas r\u00e9clamer le cr\u00e9dit pour dividendes au moment du retrait. \nPourquoi B est incorrecte: Les dividendes ne sont pas automatiquement inclus \u00e0 50 % et le cr\u00e9dit pour dividendes ne rend pas l'imposition identique \u00e0 celle d'un retrait REER. \nPourquoi A est incorrecte: Les retraits REER ne b\u00e9n\u00e9ficient pas du taux pr\u00e9f\u00e9rentiel des gains en capital; ils sont impos\u00e9s comme revenu ordinaire.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.321326",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadiens. Elle aborde un point fiscal central et bien cibl\u00e9 (diff\u00e9rence de traitement entre REER et compte non enregistr\u00e9 au moment du retrait/vente). Le fran\u00e7ais est correct et l'explication fournie est claire et p\u00e9dagogique. D\u00e9tails par crit\u00e8re :\n\n- Alignement de contenu (1.0) : Le sujet (REER vs compte non enregistr\u00e9) est central en fiscalit\u00e9 de placement canadienne et la terminologie utilis\u00e9e est appropri\u00e9e.\n\n- Calibration de la difficult\u00e9 (0.8) : Niveau adapt\u00e9 \u00e0 un QCM d'examen : demande une connaissance factuelle et une application comparative. Ce n'est pas un raisonnement multi-\u00e9tapes complexe, mais c'est appropri\u00e9 pour tester la ma\u00eetrise d'un principe fiscal fondamental.\n\n- Comp\u00e9tences cognitives (0.8) : La question exige une comparaison et une application du concept fiscal (imposition au retrait vs nature des gains dans un compte non enregistr\u00e9). Elle n'est pas purement m\u00e9morisation de mot-cl\u00e9, mais reste de complexit\u00e9 mod\u00e9r\u00e9e.\n\n- Qualit\u00e9 des distracteurs (0.9) : Les trois distracteurs sont plausibles et repr\u00e9sentent des erreurs communes (confusion entre traitement des dividendes/gains et traitement au retrait d'un REER). Ils ne sont pas \u00e9videmment absurdes et ont une formulation similaire en longueur et complexit\u00e9.\n\n- Exactitude num\u00e9rique (1.0) : Pas de valeurs num\u00e9riques requises, aucune ambigu\u00eft\u00e9 de calcul ou d'unit\u00e9 cach\u00e9e.\n\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario simple mais r\u00e9aliste (comparaison de placements dans deux types de comptes). Convient pour \u00e9valuer la comp\u00e9tence vis\u00e9e.\n\n- D\u00e9tection des anti-mod\u00e8les (0.9) : Pas de pi\u00e8ges stylistiques majeurs (pas de \u00ab toujours/ jamais \u00bb mal employ\u00e9s, options de longueur comparable). Les formulations sont distinctes sans \u00eatre trompeusement similaires.\n\n- Qualit\u00e9 de l'explication (1.0) : L'explication justifie clairement pourquoi C est correcte et donne une br\u00e8ve raison pour laquelle les autres options sont fausses \u2014 utile p\u00e9dagogiquement.\n\n- Clart\u00e9 (0.95) : Enonc\u00e9 et options compr\u00e9hensibles; seule remarque mineure : certaines formulations pourraient \u00eatre l\u00e9g\u00e8rement resserr\u00e9es (par ex. la phrase de B est un peu lourde), mais cela n'affecte pas la compr\u00e9hensibilit\u00e9.\n\nConclusion : La question est approuvable telle quelle pour un examen de finance r\u00e9glementaire canadienne. Elle teste un concept cl\u00e9 et utilise des distracteurs p\u00e9dagogiquement utiles.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2396,
+            "completion_tokens": 2269,
+            "total_tokens": 4665
+          }
+        },
+        "timestamp": "2026-01-07T17:00:57.144437"
+      }
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Sophie s'inqui\u00e8te de la protection de son REER si elle fait face \u00e0 des probl\u00e8mes de solvabilit\u00e9. Quelle affirmation d\u00e9crit le mieux la protection contre les cr\u00e9anciers?",
+      "options": {
+        "A": "Les REER sont prot\u00e9g\u00e9s en cas de faillite, mais les montants retir\u00e9s puis recontribu\u00e9s peu avant la faillite (retrait-recontribution) peuvent \u00eatre consid\u00e9r\u00e9s comme non prot\u00e9g\u00e9s par le syndic.",
+        "B": "Les actifs d\u00e9tenus dans un REER sont g\u00e9n\u00e9ralement prot\u00e9g\u00e9s contre la saisie par les cr\u00e9anciers en cas de faillite, mais les cotisations effectu\u00e9es dans les 12 mois pr\u00e9c\u00e9dant la faillite ne sont pas prot\u00e9g\u00e9es.",
+        "C": "Le CELI b\u00e9n\u00e9ficie d'une protection semblable contre les cr\u00e9anciers en cas de faillite, mais les cotisations r\u00e9centes (p. ex. 12 mois) pourraient \u00eatre examin\u00e9es par le syndic et exclues de la protection.",
+        "D": "Les actifs dans un REER sont prot\u00e9g\u00e9s en cas de faillite, mais les cotisations effectu\u00e9es dans les 24 mois pr\u00e9c\u00e9dant la proc\u00e9dure ne sont pas prot\u00e9g\u00e9es, afin d'\u00e9viter les transferts pour contourner les cr\u00e9anciers."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Protection des actifs REER contre les cr\u00e9anciers et exception pour les cotisations r\u00e9centes",
+      "difficulty_notes": "La question est difficile car il faut conna\u00eetre l'existence de la protection tout en se rappeler l'exception temporelle des 12 mois; des variations provinciales peuvent aussi compliquer l'\u00e9valuation.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion fr\u00e9quente entre comptes enregistr\u00e9s; un candidat peut croire que la m\u00eame r\u00e8gle de protection s'applique au CELI alors que les r\u00e9gimes diff\u00e8rent."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement la notion de d\u00e9lai de contestation en \u00e9largissant la p\u00e9riode; plausible si l'on confond diff\u00e9rents d\u00e9lais ou juridictions."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "S'appuie sur une vraie pr\u00e9occupation sur les op\u00e9rations suspectes avant faillite; un candidat peut supposer \u00e0 tort que tout retrait/recontribution annule la protection."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:43:21.765217",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Les REER sont en principe prot\u00e9g\u00e9s contre la saisie par les cr\u00e9anciers en cas de faillite, mais la loi exclut explicitement les cotisations effectu\u00e9es dans les 12 mois pr\u00e9c\u00e9dant la faillite afin d'\u00e9viter des transferts r\u00e9cents visant \u00e0 mettre des fonds hors de port\u00e9e des cr\u00e9anciers. Le concept test\u00e9 est donc la protection g\u00e9n\u00e9rale des r\u00e9gimes enregistr\u00e9s avec une exception pour les cotisations r\u00e9centes.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.322326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien cibl\u00e9e sur un point cl\u00e9 de la protection des r\u00e9gimes enregistr\u00e9s au Canada (exemption des actifs de REER en cas de faillite, avec exclusion des cotisations r\u00e9centes) et est formul\u00e9e en bon fran\u00e7ais. Le bon choix (B) est factuellement correct et l'explication fournie identifie correctement la r\u00e8gle test\u00e9e.\n\nPoints forts :\n- Alignement : Le sujet (protection des REER face aux cr\u00e9anciers) est directement pertinent pour la r\u00e9glementation et l'examen, et la terminologie employ\u00e9e est appropri\u00e9e.\n- R\u00e9alisme : Le sc\u00e9nario (Sophie inqui\u00e8te pour son REER) est cr\u00e9dible et professionnel ; la question convient au format conceptuel attendu pour la pr\u00e9paration \u00e0 un examen r\u00e9glementaire.\n- Exactitude num\u00e9rique : L'utilisation de \u00ab 12 mois \u00bb comme seuil d'exclusion est correct et clairement exprim\u00e9.\n- Distracteurs : Les options sont plausibles et refl\u00e8tent des erreurs ou confusions courantes (p.ex. dur\u00e9e incorrecte, confusion avec CELI/TFSA, questions de retrait-recontribution), ce qui force l'\u00e9tudiant \u00e0 conna\u00eetre la r\u00e8gle pr\u00e9cise plut\u00f4t qu'\u00e0 deviner.\n- Clart\u00e9 et explication : L'explication donn\u00e9e pour B est correcte et p\u00e9dagogique quant au principe test\u00e9.\n\nPoints \u00e0 am\u00e9liorer / limites :\n- Niveau cognitif : la question est surtout de type m\u00e9morisation/compr\u00e9hension (conna\u00eetre l'exception des 12 mois). Pour accro\u00eetre la difficult\u00e9 (application/raisonnement), on pourrait demander au candidat d'appliquer la r\u00e8gle \u00e0 une date ou \u00e0 un exemple chiffr\u00e9 (p.ex. \u00ab Sophie a cotis\u00e9 X le 1er mars ; la faillite a \u00e9t\u00e9 d\u00e9clar\u00e9e le 1er octobre \u2014 cette contribution est-elle prot\u00e9g\u00e9e ? \u00bb).\n- Explication des distracteurs : l'explication fournie ne pr\u00e9cise pas pourquoi A, C et D sont incorrectes. Pour l'apprentissage, il serait utile d'ajouter une courte r\u00e9futation de chaque distracteur (p.ex. pourquoi 24 mois est faux, pourquoi la formulation sur retrait-recontribution est incompl\u00e8te ou risqu\u00e9e, clarifier le statut du CELI/TFSA afin d'\u00e9viter la confusion).\n- Pr\u00e9cision terminologique potentielle : l'option A \u00e9voque le \u00ab retrait-recontribution \u00bb \u2014 concept plausible mais impr\u00e9cis. Si vous conservez ce type d'option, il vaut mieux la formuler plus clairement (par ex. pr\u00e9ciser d\u00e9lai et m\u00e9canisme l\u00e9gal vis\u00e9 : transferts suspect\u00e9s de fraude envers les cr\u00e9anciers).\n- Distracteur C introduit le CELI/TFSA comme comparaison ; le statut des TFSA/ CELI face aux cr\u00e9anciers peut varier selon le contexte et peut pr\u00eater \u00e0 confusion. Si l'objectif n'est pas de tester le statut du CELI, il vaut mieux rendre cette option moins ambigu\u00eb (par ex. la pr\u00e9senter clairement fausse sans ambigu\u00eft\u00e9 juridique) ou remplacer par un autre distracteur nettement plausible mais incorrect.\n\nConclusion : La question est globalement de bonne qualit\u00e9 pour l'entra\u00eenement aux examens de finance r\u00e9glementaire canadienne. Elle r\u00e9pond aux crit\u00e8res exig\u00e9s et peut \u00eatre approuv\u00e9e telle quelle, bien qu'une l\u00e9g\u00e8re am\u00e9lioration p\u00e9dagogique (explication des distracteurs et/ou un petit sc\u00e9nario chiffr\u00e9) augmenterait sa valeur formative.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2355,
+            "completion_tokens": 2295,
+            "total_tokens": 4650
+          }
+        },
+        "timestamp": "2026-01-07T17:01:18.367254"
+      }
+    },
+    {
+      "question_id": "q_0007",
+      "question": "Julie a gagn\u00e9 120 000 $ en 2023. Son feuillet T4 pour 2023 indique un facteur d\u2019\u00e9quivalence (FE) de 8 000 $. Elle a 3 000 $ de droits de cotisation inutilis\u00e9s \u00e0 la fin de 2023. Quel est le montant maximal d\u00e9ductible qu\u2019elle peut cotiser \u00e0 son REER pour l\u2019ann\u00e9e fiscale 2024?",
+      "options": {
+        "A": "13 600 $",
+        "B": "21 600 $",
+        "C": "23 160 $",
+        "D": "16 600 $"
+      },
+      "correct_answer": "D",
+      "concept_tested": "Calcul du droit de cotisation REER : moindre de 18 % du revenu ou plafond, moins le FE, plus droits inutilis\u00e9s",
+      "difficulty_notes": "N\u00e9cessite d\u2019appliquer plusieurs \u00e9tapes (pourcentage, comparaison au plafond, soustraction du FE, ajout des droits inutilis\u00e9s) et de savoir quel montant (18 % ou plafond) est retenu.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Calcul correct de 18% moins le FE, omettant les droits inutilis\u00e9s"
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Applique 18% du revenu sans tenir compte du FE"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Calcule 18% apr\u00e8s soustraction du FE puis ajoute les droits inutilis\u00e9s (mauvaise application)"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:45:15.397318",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Calculer 18 % du revenu donne 0,18 \u00d7 120 000 = 21 600 $; on soustrait ensuite le facteur d\u2019\u00e9quivalence de 8 000 $ (21 600 \u2212 8 000 = 13 600) puis on ajoute les droits de cotisation inutilis\u00e9s de 3 000 $, ce qui donne 13 600 + 3 000 = 16 600 $. C\u2019est donc le montant maximal d\u00e9ductible pour 2024, correspondant \u00e0 l\u2019Option D.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.322326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien con\u00e7ue, r\u00e9aliste et approprie\u0301e pour un examen de finance re\u0301glementaire canadienne. Elle utilise la terminologie pertinente (REER, facteur d'e\u0301quite\u0301/FE, droits de cotisation inutilise\u0301s, feuillet T4), est re\u0301dige\u0301e en franc\u0327ais correct, et exige un raisonnement en plusieurs e\u0301tapes (calcule de 18 % du revenu, soustraction du FE, ajout des droits inutilise\u0301s). L'explication fournie est claire et montre le cheminement de calcul menant a\u0300 la bonne re\u0301ponse.\n\nPoints forts :\n- Contenu directement lie\u0301 aux re\u0300gles de calcul de la limite de cotisation REER (18 % du revenu, ajustement par le facteur d'e\u0301quivalence, ajout des droits inutilise\u0301s). \n- Calculs complets et chiffres fournis sans ambigu\u00eft\u00e9. \n- Niveau de difficulte\u0301 approprie\u0301 (application pratique en plusieurs e\u0301tapes, temps d'examen raisonnable). \n- Sc\u00e9nario re\u0301aliste et professionnalisme du libelle.\n\nPoints a\u0300 am\u00e9liorer :\n- Qualite\u0301 des distracteurs : trois distracteurs sont plausibles (ex. A = oubli d'ajouter les droits inutilise\u0301s; B = uniquement 18 % du revenu), mais l'option C (23 160 $) n'est pas e\u0301videmment de\u0301rive\u0301e d'une erreur commune et semble un peu arbitraire. Les distracteurs seraient plus efficaces s'ils repre\u0301sentaient explicitement des erreurs typiques (oublier FE, oublier droits inutilise\u0301s, soustraire les droits inutilise\u0301s par erreur, inverser l'ope\u0301ration avec FE, etc.).\n- L'explication pourrait e\u0302tre enrichie en indiquant brie\u0300vement pourquoi chaque distracteur est incorrect (utile pour l'apprentissage), par exemple : A repre\u0301sente le calcul avant d'ajouter les droits inutilise\u0301s; B repre\u0301sente l'omission du FE et des droits inutilise\u0301s; C ne correspond pas a\u0300 une erreur courante et devrait e\u0302tre remplace\u0301e par un distracteur plus pe\u0301dagogique.\n\nConclusion : La question est approuve\u0301e. Elle re\u0301pond aux exigences de contenu et de niveau d'un examen de finance re\u0301glementaire canadienne et peut e\u0302tre utilise\u0301e telle quelle apre\u0300s une le\u0301ge\u0300re re\u0301vision des distracteurs pour maximiser la valeur pe\u0301dagogique.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2089,
+            "completion_tokens": 2669,
+            "total_tokens": 4758
+          }
+        },
+        "timestamp": "2026-01-07T17:01:37.876964"
+      }
+    },
+    {
+      "question_id": "q_0008",
+      "question": "L\u00e9on transf\u00e8re des actions non enregistr\u00e9es dans son REER le 15 f\u00e9vrier; valeur marchande au transfert 50 000 $, prix de base rajust\u00e9 30 000 $. Quelle est l\u2019incidence fiscale imm\u00e9diate de cette cotisation en nature?",
+      "options": {
+        "A": "Traiter le transfert selon les r\u00e8gles du CELI : la valeur marchande de 50 000 $ serait consid\u00e9r\u00e9e comme la cotisation en nature sans disposition r\u00e9put\u00e9e imposable, et elle r\u00e9duirait l'espace de cotisation plut\u00f4t que de g\u00e9n\u00e9rer un gain en capital.",
+        "B": "Le gain n'est pas r\u00e9put\u00e9 r\u00e9alis\u00e9 au moment du transfert; l'imposition est diff\u00e9r\u00e9e et les gains ne sont impos\u00e9s que lorsque des actifs sont retir\u00e9s du REER, auquel cas les montants retir\u00e9s sont trait\u00e9s comme revenu ordinaire.",
+        "C": "Un gain en capital de 20 000 $ est r\u00e9put\u00e9 r\u00e9alis\u00e9 et 50 % (10 000 $) est inclus dans le revenu imposable de l\u2019ann\u00e9e du transfert; la d\u00e9duction REER pour la cotisation peut s\u2019appliquer \u00e0 l\u2019ann\u00e9e pr\u00e9c\u00e9dente si la cotisation est dans les 60 premiers jours.",
+        "D": "Un gain r\u00e9put\u00e9 de 20 000 $ est d\u00e9clar\u00e9 et la totalit\u00e9 de 20 000 $ est incluse dans le revenu imposable de l\u2019ann\u00e9e du transfert; la d\u00e9duction REER pour la cotisation peut \u00eatre demand\u00e9e dans l\u2019ann\u00e9e pr\u00e9c\u00e9dente si la cotisation est dans les 60 premiers jours."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Cotisations en nature au REER : disposition r\u00e9put\u00e9e, gain en capital imposable \u00e0 50 % et chronologie de la d\u00e9duction",
+      "difficulty_notes": "Combinaison de deux effets (r\u00e9alisation du gain et calendrier de la d\u00e9duction) peut pr\u00eater \u00e0 confusion; il faut distinguer ann\u00e9e de reconnaissance du gain et ann\u00e9e de la d\u00e9duction fiscale.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confusion fr\u00e9quente entre comptes enregistr\u00e9s\u2009; un candidat pourrait appliquer \u00e0 tort la logique de cotisation CELI (pas de disposition) au cas d\u2019un REER, donnant l\u2019impression d\u2019une exon\u00e9ration imm\u00e9diate."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Apparente logique arithm\u00e9tique correcte (20 000 $ de gain), mais le candidat confond le montant du gain et le taux d\u2019inclusion des gains en capital, conduisant \u00e0 une inclusion excessive."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion entre report d\u2019imp\u00f4t sur le rendement \u00e0 l\u2019int\u00e9rieur d\u2019un REER et la r\u00e8gle de disposition r\u00e9put\u00e9e lors d\u2019un apport en nature\u2009; plausible pour ceux qui pensent que tout gain est automatiquement diff\u00e9r\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:45:15.397318",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le transfert en nature d'actions non enregistr\u00e9es au REER est une disposition r\u00e9put\u00e9e \u00e0 la valeur marchande (50 000 $), g\u00e9n\u00e9rant un gain en capital de 20 000 $ (50 000 $ \u2212 30 000 $), et le taux d'inclusion des gains en capital est de 50 %, donc 10 000 $ est inclus dans le revenu imposable de l'ann\u00e9e du transfert; la d\u00e9duction REER pour cette cotisation peut \u00eatre r\u00e9clam\u00e9e pour l'ann\u00e9e pr\u00e9c\u00e9dente si la cotisation est faite dans les 60 premiers jours. Ce raisonnement illustre le concept test\u00e9 : cotisation en nature = disposition r\u00e9put\u00e9e \u2192 calcul du gain en capital \u2192 inclusion \u00e0 50 %, et r\u00e8gle de chronologie pour la d\u00e9duction. \n\nPourquoi A est incorrecte: Les r\u00e8gles du CELI ne s'appliquent pas au REER et un transfert au REER d\u00e9clenche une disposition r\u00e9put\u00e9e et un gain en capital imposable. \nPourquoi D est incorrecte: Elle inclut \u00e0 tort la totalit\u00e9 du gain dans le revenu alors que seul 50 % du gain en capital est imposable. \nPourquoi B est incorrecte: Elle affirme \u00e0 tort que l'imposition est diff\u00e9r\u00e9e jusqu'aux retraits alors que la disposition r\u00e9put\u00e9e au moment du transfert d\u00e9clenche l'imposition du gain en capital.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.323326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Question de bonne qualit\u00e9, directement pertinente aux r\u00e8gles fiscales canadiennes sur les cotisations en nature au REER. Points forts : terminologie fiscale correcte (REER, disposition r\u00e9put\u00e9e, prix de base rajust\u00e9, taux d'inclusion de 50 %), tous les nombres n\u00e9cessaires sont fournis, le raisonnement exig\u00e9 demande un calcul simple et l'application d'une r\u00e8gle temporelle (60 premiers jours), et l'explication fournie est claire et p\u00e9dagogique. D\u00e9tail par crit\u00e8re :\n- Alignement contenu (1.0) : Sujet parfaitement align\u00e9 avec le programme de fiscalit\u00e9 des comptes enregistr\u00e9s. La phraseologie est professionnelle et en bon fran\u00e7ais.\n- Calibration difficult\u00e9 (0.9) : Niveau examen appropri\u00e9 \u2014 demande plusieurs \u00e9tapes (calcul du gain, application du taux d'inclusion, connaissance de la r\u00e8gle des 60 jours). Plut\u00f4t accessible, mais pas triviale.\n- Comp\u00e9tences cognitives (1.0) : Teste application et calcul, oblige \u00e0 raisonner et \u00e9liminer des distracteurs plausibles.\n- Qualit\u00e9 des distracteurs (1.0) : Trois distracteurs r\u00e9alistes fond\u00e9s sur des erreurs communes (confusion CELI/REER, id\u00e9e fausse de report d'imposition, inclusion totale du gain). Ils sont cr\u00e9dibles et comparables en longueur.\n- Pr\u00e9cision num\u00e9rique (1.0) : Chiffres coh\u00e9rents et suffisants pour un calcul unique sans ambigu\u00eft\u00e9 d'arrondi.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Cas cr\u00e9dible (transfert d'actions non enregistr\u00e9es au REER) et date (15 f\u00e9vrier) raisonnable pour illustrer la r\u00e8gle des 60 jours.\n- Anti-mod\u00e8les (0.9) : Pas d'anti-mod\u00e8le majeur. L'option A est l\u00e9g\u00e8rement plus longue, mais cela ne biaise pas significativement la question.\n- Qualit\u00e9 de l'explication (1.0) : L'explication explique clairement pourquoi C est correcte et pourquoi les autres options sont erron\u00e9es \u2014 p\u00e9dagogique et non circulaire.\n- Clart\u00e9 (1.0) : Formulation claire, pas de r\u00e9f\u00e9rence \u00e0 un mat\u00e9riel source, question et options compr\u00e9hensibles.\nConclusion : La question est approuv\u00e9e telle quelle pour un examen de finance r\u00e9glementaire canadienne. Elle \u00e9value correctement la compr\u00e9hension des dispositions r\u00e9put\u00e9es et de l'imposition des gains en capital lors d'une cotisation en nature au REER.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 1.0,
+          "distractor_quality": 1.0,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.98,
+          "_token_usage": {
+            "prompt_tokens": 2642,
+            "completion_tokens": 2073,
+            "total_tokens": 4715
+          }
+        },
+        "timestamp": "2026-01-07T17:01:25.806777"
+      }
+    },
+    {
+      "question_id": "q_0010",
+      "question": "L'an dernier, Marc a vers\u00e9 1 800 $ de cotisation exc\u00e9dentaire \u00e0 son REER (inf\u00e9rieur \u00e0 la marge de 2 000 $). Cette ann\u00e9e, il ne cotise pas et demande la d\u00e9duction de ces 1 800 $ dans sa d\u00e9claration de revenus. Marc fait-il face \u00e0 une p\u00e9nalit\u00e9 pour cotisation exc\u00e9dentaire ?",
+      "options": {
+        "A": "Non \u2014 aucune p\u00e9nalit\u00e9 si l'exc\u00e9dent est \u2264 2 000 $; il peut l'utiliser comme cotisation ordinaire et la d\u00e9duire cette ann\u00e9e.",
+        "B": "Oui \u2014 l\u2019exc\u00e9dent est assujetti \u00e0 la p\u00e9nalit\u00e9 mensuelle de 1 % sur le solde exc\u00e9dentaire tant qu\u2019il n\u2019est pas utilis\u00e9.",
+        "C": "Non \u2014 il n\u2019y a pas de p\u00e9nalit\u00e9, mais l\u2019exc\u00e9dent doit \u00eatre report\u00e9 et il pourrait \u00eatre assujetti \u00e0 l\u2019imp\u00f4t sur les revenus g\u00e9n\u00e9r\u00e9s si retir\u00e9.",
+        "D": "Oui \u2014 il y a une p\u00e9nalit\u00e9 car la marge de 2 000 $ est une disposition des CELI et ne s\u2019appliquerait pas aux cotisations REER."
+      },
+      "correct_answer": "A",
+      "concept_tested": "R\u00e8gles sur les cotisations exc\u00e9dentaires aux REER (seuil de 2 000 $ et utilisation ult\u00e9rieure)",
+      "difficulty_notes": "Difficile parce qu'il faut distinguer cotisation exc\u00e9dentaire (amortie par la marge de 2 000 $) et exc\u00e9dent cumulatif qui entra\u00eene une p\u00e9nalit\u00e9 de 1 %/mois; il faut aussi savoir que l'exc\u00e9dent devient d\u00e9ductible plus tard si non utilis\u00e9e imm\u00e9diatement.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confusion entre r\u00e8gles de comptes enregistr\u00e9s; un candidat peut croire que la marge de 2 000 $ rel\u00e8ve d\u2019un autre r\u00e9gime."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "M\u00e9lange de notions de cotisation et de fiscalit\u00e9 des retraits; plausible si l\u2019on confond d\u00e9claration et p\u00e9nalit\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique correctement la r\u00e8gle de p\u00e9nalit\u00e9 mensuelle mais omet l\u2019exception de la marge de 2 000 $."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:47:05.534526",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. La marge de 2 000 $ constitue une exemption pour cotisations exc\u00e9dentaires aux REER, donc un exc\u00e9dent de 1 800 $ ne d\u00e9clenche pas la p\u00e9nalit\u00e9 mensuelle; cette cotisation peut \u00eatre trait\u00e9e comme une cotisation ordinaire et la d\u00e9duction peut \u00eatre demand\u00e9e dans une ann\u00e9e ult\u00e9rieure. C'est l'application directe de la r\u00e8gle sur les cotisations exc\u00e9dentaires aux REER qui permet de reporter et d\u00e9duire ce montant sans p\u00e9nalit\u00e9 tant que l'exc\u00e9dent total reste \u2264 2 000 $. Pourquoi D est incorrecte: la marge de 2 000 $ concerne bien les REER (REER/REER) et non uniquement les CELI. Pourquoi C est incorrecte: il n'y a pas d'imp\u00f4t sp\u00e9cifique au report de l'exc\u00e9dent \u2264 2 000 $; seul un retrait normal pourrait entra\u00eener de l'imp\u00f4t selon les r\u00e8gles usuelles. Pourquoi B est incorrecte: la p\u00e9nalit\u00e9 mensuelle de 1 % s'applique seulement sur l'exc\u00e9dent d\u00e9passant la marge de 2 000 $, pas quand l'exc\u00e9dent total est \u2264 2 000 $.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.324326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente, correcte et adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire canadienne portant sur les cotisations REER. Elle utilise la terminologie appropri\u00e9e (\u00ab cotisation exc\u00e9dentaire \u00bb, \u00ab marge de 2 000 $ \u00bb, \u00ab p\u00e9nalit\u00e9 mensuelle de 1 % \u00bb) et pr\u00e9sente un sc\u00e9nario r\u00e9aliste et simple \u00e0 juger. La bonne r\u00e9ponse (A) est exacte : une cotisation exc\u00e9dentaire totale de 1 800 $ est inf\u00e9rieure \u00e0 la marge non imposable de 2 000 $ et n'entra\u00eene pas la p\u00e9nalit\u00e9 mensuelle de 1 %; le montant peut \u00eatre report\u00e9 et d\u00e9duit ult\u00e9rieurement lorsque l'assur\u00e9 a du droit de cotisation disponible.\nD\u00e9tails par crit\u00e8re :\n- Alignement de contenu (1.0) : Sujet central aux connaissances fiscales/REER; vocabulaire appropri\u00e9.\n- Calibration de la difficult\u00e9 (0.8) : Question majoritairement de rappel/appli cation d'une r\u00e8gle cl\u00e9; adapt\u00e9e au niveau examen mais plut\u00f4t simple (r\u00e9solution rapide attendu en < 90s).\n- Comp\u00e9tences cognitives (0.8) : Teste l'application d'une r\u00e8gle d'exception; n\u00e9cessite plus que du mot-cl\u00e9 mais peu d'\u00e9tapes.\n- Qualit\u00e9 des distracteurs (0.85) : Distracteurs plausibles et d\u00e9riv\u00e9s d'erreurs communes (mauvaise application de la p\u00e9nalit\u00e9, confusion avec CELI, notion de report fiscal). Le distracteur C est l\u00e9g\u00e8rement ambigu car il introduit une id\u00e9e taxable sur \u00ab revenus g\u00e9n\u00e9r\u00e9s \u00bb qui peut pr\u00eater \u00e0 confusion.\n- Pr\u00e9cision num\u00e9rique (1.0) : Tous les montants et taux n\u00e9cessaires sont fournis; aucune ambig\u00fcit\u00e9 d'arrondi.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario simple mais professionnel et cr\u00e9dible.\n- D\u00e9tection des anti-mod\u00e8les (0.9) : Pas d'absolus trompeurs ou d'options presque identiques; l\u00e9g\u00e8res variations de longueur mais acceptables.\n- Qualit\u00e9 de l'explication (0.9) : L'explication justifie correctement la r\u00e9ponse A et indique bri\u00e8vement pourquoi les autres options sont incorrectes; p\u00e9dagogique et utile.\n- Clart\u00e9 (0.9) : Formulation en fran\u00e7ais correct; une parenth\u00e8se mineure dans l'explication (\u00ab (REER/REER) \u00bb) est un peu maladroite mais n'affecte pas la compr\u00e9hension.\nConclusion : La question respecte les normes de qualit\u00e9 et peut \u00eatre approuv\u00e9e telle quelle pour un examen de finance r\u00e9glementaire canadienne.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2487,
+            "completion_tokens": 2032,
+            "total_tokens": 4519
+          }
+        },
+        "timestamp": "2026-01-07T17:01:53.241950"
+      }
+    },
+    {
+      "question_id": "q_0011",
+      "question": "Qui r\u00e9clame la d\u00e9duction fiscale et qui paie l'imp\u00f4t au retrait lorsqu'une personne cotise \u00e0 un REER de conjoint ?",
+      "options": {
+        "A": "Le cotisant (revenu plus \u00e9lev\u00e9) r\u00e9clame la d\u00e9duction; le conjoint titulaire du REER paiera l'imp\u00f4t lorsqu'il retirera les fonds.",
+        "B": "Le conjoint titulaire du REER r\u00e9clame la d\u00e9duction; c'est ensuite le cotisant qui paiera l'imp\u00f4t au retrait si son revenu a augment\u00e9.",
+        "C": "Le cotisant r\u00e9clame la d\u00e9duction, et c'est le cotisant qui paiera l'imp\u00f4t au retrait si le REER reste enregistr\u00e9 \u00e0 son nom.",
+        "D": "Le cotisant r\u00e9clame la d\u00e9duction; les imp\u00f4ts au retrait sont partag\u00e9s entre les deux conjoints selon leurs revenus au moment du retrait."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Fonctionnement du REER de conjoint (m\u00e9canique de la d\u00e9duction et imposition au retrait)",
+      "difficulty_notes": "Pi\u00e9geant si l'on confond propri\u00e9taire du REER et cotisant; il faut aussi garder en t\u00eate les r\u00e8gles d'attribution applicables si des retraits surviennent peu apr\u00e8s la cotisation.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la titularit\u00e9 du compte et le droit \u00e0 la d\u00e9duction; plausible pour qui associe la d\u00e9duction au titulaire du REER."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique partiellement l'id\u00e9e que l'imposition suit la titularit\u00e9; plausible si l'on suppose que le compte peut rester au nom du cotisant."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Transpose le concept de partage de revenus/pension sur le REER de conjoint; plausible pour qui confond r\u00e8gles de fractionnement et imposition au retrait."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:47:05.534526",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Le cotisant qui verse dans un REER de conjoint r\u00e9clame la d\u00e9duction fiscale, et comme le REER est enregistr\u00e9 au nom du conjoint titulaire, c'est ce conjoint qui est impos\u00e9 au moment des retraits. Cela illustre la r\u00e8gle cl\u00e9 : la d\u00e9duction suit qui cotise et l'imposition suit le titulaire du compte; exception limit\u00e9e \u00e0 noter bri\u00e8vement : les r\u00e8gles d'attribution peuvent transf\u00e9rer l'imposition au cotisant si le retrait survient pendant la p\u00e9riode d'attribution (g\u00e9n\u00e9ralement les 3 premi\u00e8res ann\u00e9es). Pourquoi B est incorrecte: B inverse les r\u00f4les en faisant r\u00e9clamer la d\u00e9duction par le titulaire, ce qui est faux. Pourquoi C est incorrecte : C confond la propri\u00e9t\u00e9 du REER \u2014 un REER de conjoint reste au nom du conjoint titulaire, donc le cotisant ne paie pas automatiquement l'imp\u00f4t au retrait. Pourquoi D est incorrecte: D sugg\u00e8re un partage des imp\u00f4ts selon les revenus au retrait, alors que l'imp\u00f4t suit le titulaire du compte (sauf r\u00e8gles d'attribution limit\u00e9es).",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.325326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : la question est claire, bien cibl\u00e9e sur le concept de REER de conjoint (spousal RRSP) et la bonne r\u00e9ponse (A) est correcte. Le vocabulaire utilis\u00e9 est appropri\u00e9 pour un examen de finance r\u00e9glementaire canadienne, et l'explication fournie est concise et p\u00e9dagogique, incluant la mention utile de la r\u00e8gle d'attribution (p\u00e9riode de 3 ans). D\u00e9tails par crit\u00e8re :\n\n- content_alignment (1.0) : La question traite pr\u00e9cis\u00e9ment d'un point de fiscalit\u00e9 canadienne courant (REER de conjoint). La terminologie est correcte et pertinente.\n\n- difficulty_calibration (0.75) : Le niveau est plut\u00f4t fondamental (connaissance/compr\u00e9hension) \u2014 ad\u00e9quat pour un QCM r\u00e9glementaire. Ce n'est pas un exercice multi-\u00e9tapes complexe ; pour un examen de niveau sup\u00e9rieur on pourrait augmenter la difficult\u00e9 en int\u00e9grant un cas chiffr\u00e9 ou la r\u00e8gle d'attribution en tant que condition \u00e0 \u00e9valuer.\n\n- cognitive_skill (0.80) : La question teste principalement la compr\u00e9hension d'une r\u00e8gle fiscale (qui r\u00e9clame la d\u00e9duction vs qui est impos\u00e9 au retrait). C'est plut\u00f4t du niveau \"comprendre/appliquer\" plut\u00f4t que du niveau \"analyser/calculer\", mais demeure pertinent.\n\n- distractor_quality (0.80) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs conceptuelles communes (inversion des r\u00f4les, confusion sur la propri\u00e9t\u00e9 du compte, partage hypoth\u00e9tique de l'imp\u00f4t). Ce sont de bons pi\u00e8ges p\u00e9dagogiques m\u00eame si D est un peu moins plausible que B ou C.\n\n- numerical_accuracy (1.0) : La question n'exige pas de calculs num\u00e9riques; il n'y a donc pas de probl\u00e8me de chiffres ou d'unit\u00e9s.\n\n- scenario_realism (1.0) : Le sc\u00e9nario conceptuel est r\u00e9aliste et professionnel pour un contexte d'examen sur la fiscalit\u00e9 des REER.\n\n- anti_pattern_detection (0.90) : Pas d'anti-mod\u00e8le significatif. Les formulations d'options sont \u00e9quilibr\u00e9es ; aucune option n'est manifestement plus longue/complexe que les autres. Les formulations A\u2013D se distinguent clairement.\n\n- explanation_quality (0.90) : L'explication de la bonne r\u00e9ponse est correcte et p\u00e9dagogique. L'ajout d'une br\u00e8ve pr\u00e9cision sur la r\u00e8gle d'attribution est utile (mentionn\u00e9e). On pourrait toutefois pr\u00e9ciser la formulation exacte de la r\u00e8gle d'attribution pour une pr\u00e9cision totale.\n\n- clart\u00e9 (1.0) : R\u00e9daction en fran\u00e7ais correcte, question et options compr\u00e9hensibles.\n\nConclusion : la question est approuvable pour un QCM de pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne. Elle couvre un point fondamental et le mat\u00e9riel p\u00e9dagogique associ\u00e9 est ad\u00e9quat.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2329,
+            "completion_tokens": 2382,
+            "total_tokens": 4711
+          }
+        },
+        "timestamp": "2026-01-07T17:01:50.512437"
+      }
+    },
+    {
+      "question_id": "q_0012",
+      "question": "Une somme forfaitaire provenant d'un r\u00e9gime de pension agr\u00e9\u00e9 (RPA) est transf\u00e9r\u00e9e directement d'une institution \u00e0 une autre vers un REER. Ce transfert affecte-t-il le plafond normal de cotisation d\u00e9ductible au REER du b\u00e9n\u00e9ficiaire ?",
+      "options": {
+        "A": "Non \u2014 le transfert direct n'est pas imposable, mais il peut diminuer la marge de cotisation REER si des r\u00e8gles de conversion restreinte s'appliquent et qu'une portion doit \u00eatre trait\u00e9e comme cotisation plut\u00f4t que transfert.",
+        "B": "Non \u2014 un transfert direct d'un RPA vers un REER n'est pas inclus dans le revenu et n'affecte pas le plafond normal de cotisation d\u00e9ductible, sous r\u00e9serve des r\u00e8gles limitatives applicables aux transferts de RPA.",
+        "C": "Non \u2014 le montant transf\u00e9r\u00e9 n'est pas imposable, mais il r\u00e9duit le plafond de cotisation d\u00e9ductible du REER si le transfert constitue un r\u00e8glement en esp\u00e8ces ou si le b\u00e9n\u00e9ficiaire en prend possession avant le d\u00e9p\u00f4t au REER.",
+        "D": "Oui \u2014 un transfert direct d'un RPA vers un REER est trait\u00e9 comme une cotisation au REER et r\u00e9duit le plafond de cotisation d\u00e9ductible, sauf si des r\u00e8gles sp\u00e9cifiques de transfert limitent le montant admis."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Transferts entre r\u00e9gimes enregistr\u00e9s (RPA \u2192 REER) et effet sur les droits de cotisation",
+      "difficulty_notes": "Complexe car il faut conna\u00eetre l'exception (transferts directs exon\u00e9r\u00e9s) tout en \u00e9tant conscient des limites sp\u00e9cifiques li\u00e9es aux RPA qui peuvent cr\u00e9er des cotisations exc\u00e9dentaires si mal g\u00e9r\u00e9es.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La formulation assimile transfert et cotisation; un candidat peut confondre le mouvement de fonds vers un REER avec une contribution qui utilise la marge."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "S'appuie sur l'id\u00e9e r\u00e9elle qu'une prise de possession en esp\u00e8ces change le traitement; plausible si l'on oublie que le transfert direct conserve le caract\u00e8re non imposable."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confond des r\u00e8gles existantes de conversion/locked\u2011in avec l'effet sur la marge REER; para\u00eet cr\u00e9dible pour qui conna\u00eet les limites de transfert des RPA."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:47:05.534526",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Un transfert direct d'un RPA vers un REER est un roulement enregistr\u00e9 effectu\u00e9 institution \u00e0 institution : il n'est pas inclus dans le revenu et ne constitue pas une cotisation d\u00e9ductible, donc il n'affecte pas le plafond normal de cotisation REER. Des r\u00e8gles limitatives propres aux transferts de RPA peuvent restreindre les montants transf\u00e9rables, mais ces restrictions portent sur l'admissibilit\u00e9 du transfert et non sur la r\u00e9duction de la marge de cotisation REER.\n\nPourquoi D est incorrecte: D confond le roulement enregistr\u00e9 avec une cotisation en affirmant qu'il r\u00e9duit la marge REER, ce qui n'est pas vrai pour un transfert direct.\nPourquoi C est incorrecte: C m\u00e9lange les situations \u2014 un retrait en esp\u00e8ces ou une prise de possession avant d\u00e9p\u00f4t peut avoir des cons\u00e9quences, mais un transfert direct institution-\u00e0-institution n'entra\u00eene pas la r\u00e9duction du plafond.\nPourquoi A est incorrecte: D \u00e9voque une \u00abconversion restreinte\u00bb traitant une portion comme cotisation, alors qu'en pratique les transferts directs restent des roulements sauf si des montants sont effectivement pay\u00e9s au b\u00e9n\u00e9ficiaire.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.325326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente, bien cibl\u00e9e sur un point concret de la fiscalit\u00e9 des r\u00e9gimes de retraite canadiens (transfert direct RPA \u2192 REER) et utilise la terminologie appropri\u00e9e (RPA, REER, roulement/transfer institution \u00e0 institution). La bonne r\u00e9ponse (B) et l'explication fournie sont correctes et p\u00e9dagogiques : un transfert direct institution-\u00e0-institution est un roulement enregistr\u00e9 qui n'est pas inclus dans le revenu et n'affecte pas la marge de cotisation REER, sous r\u00e9serve seulement des r\u00e8gles limitatives qui plafonnent ce qui peut \u00eatre transf\u00e9r\u00e9. D\u00e9tails par crit\u00e8re :\n\n- Alignement avec le contenu (1.0) : La question correspond explicitement au champ (RPA \u2192 REER). La terminologie est correcte. Le fran\u00e7ais est globalement correct.\n\n- Calibration de la difficult\u00e9 (0.80) : Niveau appropri\u00e9 pour un examen r\u00e9glementaire \u2014 la question n'est pas purement trivia, elle exige de conna\u00eetre la nature d'un roulement vs. d'une cotisation et de reconna\u00eetre exceptions possibles. Elle reste relativement directe, d'o\u00f9 un score l\u00e9g\u00e8rement en dessous de 1.0.\n\n- Ciblage des comp\u00e9tences cognitives (0.85) : Teste l'application et l'\u00e9limination (raisonnement qualitatif). Pas de calcul, mais le niveau d'analyse exig\u00e9 est adapt\u00e9.\n\n- Qualit\u00e9 des distracteurs (0.85) : Les distracteurs refl\u00e8tent des erreurs fr\u00e9quentes (confusion entre roulement et cotisation; effets d'un retrait en esp\u00e8ces; r\u00e8gles limitatives). Ils sont cr\u00e9dibles et plausibles. Quelques formulations (voir suggestions) pourraient \u00eatre clarifi\u00e9es pour \u00e9viter toute ambigu\u00eft\u00e9.\n\n- Pr\u00e9cision num\u00e9rique/computationnelle (1.0) : Pas de valeurs num\u00e9riques requises; la question est correctement con\u00e7ue pour un item conceptuel \u2014 aucun \u00e9l\u00e9ment num\u00e9rique manquant ou ambigu.\n\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario r\u00e9aliste et fr\u00e9quent en pratique professionnelle.\n\n- D\u00e9tection des anti-mod\u00e8les (0.90) : Les options ne souffrent pas de fautes \u00e9videntes d'anti-mod\u00e8le (pas d'usage abusif d'absolus, pas d'option manifestement plus longue/plus courte de fa\u00e7on injustifi\u00e9e). Quelques options sont proches en contenu mais cela rel\u00e8ve davantage du test d'\u00e9limination que d'un anti-mod\u00e8le nuisible.\n\n- Qualit\u00e9 de l'explication (0.90) : L'explication explique correctement pourquoi B est correct et pourquoi D/C/A sont erron\u00e9es ou confuses. Elle est p\u00e9dagogique. On pourrait toutefois gagner en pr\u00e9cision en citant (sans r\u00e9f\u00e9rence \u00e0 un texte source) les motifs typiques \u2014 par ex. la notion de \u00abroulement enregistr\u00e9 institution \u00e0 institution\u00bb et la cons\u00e9quence fiscale d'un paiement en esp\u00e8ces au b\u00e9n\u00e9ficiaire.\n\n- Clart\u00e9 et lisibilit\u00e9 (0.90) : Le libell\u00e9 est clair et professionnel. Quelques formulations pourraient \u00eatre affin\u00e9es (p. ex. \u2018\u2018conversion restreinte\u2019\u2019 dans A n'est pas un terme standard et peut pr\u00eater \u00e0 confusion). Noter que dans l'exemple fourni les guillemets et certains tirets apparaissent comme \u00e9chapp\u00e9s (\u0000) \u2014 ce sont des artefacts d'encodage \u00e0 corriger lors de la mise en production.\n\nConclusion : la question est correcte et approuvable pour un examen de finance r\u00e9glementaire canadienne apr\u00e8s quelques petites am\u00e9liorations de style et de pr\u00e9cision terminologique.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2476,
+            "completion_tokens": 2213,
+            "total_tokens": 4689
+          }
+        },
+        "timestamp": "2026-01-07T17:02:01.480589"
+      }
+    },
+    {
+      "question_id": "q_0013",
+      "question": "Jean a vers\u00e9 2 000 $ dans le REER de son conjoint en janvier 2019, 3 000 $ en juin 2020 et 1 000 $ en f\u00e9vrier 2021. Le conjoint retire 4 000 $ en juin 2021. Quelle partie du retrait sera impos\u00e9e au nom de Jean (le cotisant) ?",
+      "options": {
+        "A": "4 000 $ seront attribu\u00e9s \u00e0 Jean et impos\u00e9s \u00e0 son nom.",
+        "B": "Les retraits suivent l\u2019ordre des cotisations les plus anciennes",
+        "C": "3 000 $ (cotisation 2020) seront attribu\u00e9s \u00e0 Jean",
+        "D": "Les retraits sont attribu\u00e9s aux cotisations de l\u2019ann\u00e9e"
+      },
+      "correct_answer": "A",
+      "concept_tested": "R\u00e8gles d'attribution des retraits d'un REER de conjoint (p\u00e9riode de trois ans et ordre des cotisations r\u00e9put\u00e9es retir\u00e9es)",
+      "difficulty_notes": "Exige de calculer les fen\u00eatres de trois ans en ann\u00e9es civiles et d\u2019appliquer la r\u00e8gle LIFO; facile erreur possible en comptant les jours plut\u00f4t que les ann\u00e9es civiles.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique la r\u00e8gle \u00e0 l\u2019ann\u00e9e courante uniquement, omettant la p\u00e9riode de deux ann\u00e9es pr\u00e9c\u00e9dentes."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Inverse l\u2019ordre r\u00e9put\u00e9 des retraits (confusion FIFO vs LIFO), ce qui semble logique pour certains candidats."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Suppose que seule la cotisation 2020 couvre le retrait, n\u00e9gligeant la cotisation de 2021 et l\u2019ordre LIFO."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:49:22.689110",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Pour un REER de conjoint, un retrait est impos\u00e9 au nom du cotisant dans la mesure des cotisations qu'il a vers\u00e9es pendant l'ann\u00e9e du retrait et les deux ann\u00e9es civiles pr\u00e9c\u00e9dentes; Jean a donc 2 000 $ (2019) + 3 000 $ (2020) + 1 000 $ (2021) = 6 000 $ dans cette fen\u00eatre, et le retrait de 4 000 $ est enti\u00e8rement imputable \u00e0 Jean. Ceci illustre l'application de la r\u00e8gle d'attribution sur trois ans pour les REER de conjoint, o\u00f9 le total des cotisations admissibles d\u00e9passe le montant retir\u00e9, entra\u00eenant l'imposition au nom du cotisant.\nPourquoi D est incorrecte: Elle limite l'attribution aux cotisations de l'ann\u00e9e seulement, alors que la p\u00e9riode inclut aussi les deux ann\u00e9es pr\u00e9c\u00e9dentes. Pourquoi D est incorrecte: L'erreur est de supposer un ordre \u00abplus anciennes d'abord\u00bb alors que l'essentiel est la somme des cotisations dans la fen\u00eatre de trois ans. Pourquoi D est incorrecte: Elle retient seulement la cotisation de 2020 (3 000 $) mais omet les autres cotisations admissibles qui portent le total au-del\u00e0 de 4 000 $.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.326326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Analyse d\u00e9taill\u00e9e par crit\u00e8re (en fran\u00e7ais) :\n\n1) Alignement avec le contenu et le programme (1.0) :\n- La question porte directement sur la r\u00e8gle canadienne d'attribution pour les REER de conjoint (fen\u00eatre de l'ann\u00e9e du retrait + deux ann\u00e9es civiles pr\u00e9c\u00e9dentes). La terminologie (\u00ab REER de conjoint \u00bb, \u00ab cotisant \u00bb, \u00ab retrait \u00bb, ann\u00e9es) est appropri\u00e9e et conforme au vocabulaire r\u00e9glementaire. Le fran\u00e7ais est correct.\n\n2) Calibration de la difficult\u00e9 (0.9) :\n- La question exige une sommation simple des cotisations dans une fen\u00eatre de temps puis une comparaison avec le retrait \u2014 c'est un raisonnement en deux \u00e9tapes r\u00e9aliste pour un examen. Elle est bien calibr\u00e9e pour un MCQ (\u2248 60\u201390 s). La note n'est pas maximale uniquement parce que l'arithm\u00e9tique est \u00e9l\u00e9mentaire.\n\n3) Ciblage des comp\u00e9tences cognitives (0.9) :\n- Teste l'application d'une r\u00e8gle, l'analyse d'une fen\u00eatre temporelle et un calcul. Le candidat doit appliquer la r\u00e8gle d'attribution, pas seulement rep\u00e9rer un mot-cl\u00e9 ; bonne exigence cognitive.\n\n4) Qualit\u00e9 des distracteurs (0.7) :\n- Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (ordre des cotisations, consid\u00e9rer seulement l'ann\u00e9e en cours, ne retenir qu'une cotisation sp\u00e9cifique). Toutefois :\n  - Quelques distracteurs sont un peu vagues ou se recoupent (C et D sont proches conceptuellement). \n  - La formulation des distracteurs pourrait \u00eatre am\u00e9lior\u00e9e pour \u00eatre plus parall\u00e9lis\u00e9e en style et longueur.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) :\n- Tous les montants sont fournis ; le calcul est direct et sans ambigu\u00eft\u00e9. Les unit\u00e9s ($) et les ann\u00e9es sont explicites. Les mauvaises r\u00e9ponses correspondent \u00e0 erreurs plausibles plut\u00f4t qu'\u00e0 des nombres al\u00e9atoires.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) :\n- Sc\u00e9nario professionnel et plausible (contributions \u00e0 un REER de conjoint r\u00e9parties sur plusieurs ann\u00e9es et retrait du conjoint). Convient parfaitement au contexte d'examen en finance r\u00e9glementaire.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.8) :\n- Pas d'utilisation abusive de mots absolus. Les options ne diff\u00e8rent pas seulement par la formulation, mais il y a une l\u00e9g\u00e8re variation de longueur et une petite redondance dans les distracteurs. Globalement acceptable.\n\n8) Qualit\u00e9 de l'explication (0.85) :\n- L'explication identifie correctement la r\u00e8gle (fen\u00eatre de trois ans), effectue le calcul (2 000 + 3 000 + 1 000 = 6 000) et montre que le retrait de 4 000 $ est enti\u00e8rement imputable au cotisant. \n- Points faibles mineurs : l'explication inclut trois r\u00e9p\u00e9titions \"Pourquoi D est incorrecte\" avec des raisons qui semblent destin\u00e9es \u00e0 diverses options (confusion mineure dans le formatage/r\u00e9daction). Il serait p\u00e9dagogique d'expliquer bri\u00e8vement pourquoi chacun des distracteurs est erron\u00e9.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.8) :\n- Question claire et professionnelle. Quelques options manquent de parall\u00e9lisme stylistique et une distracteur (D) est formul\u00e9 de fa\u00e7on un peu vague (\u00ab Les retraits sont attribu\u00e9s aux cotisations de l'ann\u00e9e \u00bb \u2014 quelle \"ann\u00e9e\" ?) ; cela diminue l\u00e9g\u00e8rement la lisibilit\u00e9.\n\nConclusion g\u00e9n\u00e9rale :\n- La question est globalement solide et appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne. Les scores critiques d\u00e9passent les seuils requis et l'ensemble est suffisamment p\u00e9dagogique. Les am\u00e9liorations recommand\u00e9es (voir ci\u2011dessous) portent surtout sur la formulation des distracteurs et la clarification de l'explication p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.7,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.85,
+          "clarity": 0.8,
+          "overall": 0.88,
+          "_token_usage": {
+            "prompt_tokens": 2312,
+            "completion_tokens": 2552,
+            "total_tokens": 4864
+          }
+        },
+        "timestamp": "2026-01-07T17:02:18.090271"
+      }
+    },
+    {
+      "question_id": "q_0015",
+      "question": "Quelle recommandation pratique r\u00e9duit le risque qu\u2019une cotisation faite au REER de conjoint soit attribu\u00e9e au cotisant si le conjoint b\u00e9n\u00e9ficiaire pourrait avoir besoin de retirer les fonds bient\u00f4t ?",
+      "options": {
+        "A": "Privil\u00e9gier la cotisation au CELI du conjoint plut\u00f4t qu\u2019au REER pour pr\u00e9server la flexibilit\u00e9 si le conjoint pourrait devoir retirer des fonds.",
+        "B": "Effectuer la cotisation en d\u00e9but d\u2019ann\u00e9e pour obtenir la d\u00e9duction plus t\u00f4t et rembourser le conjoint en cas de retrait imminent.",
+        "C": "Reporter la cotisation au REER du conjoint \u00e0 l\u2019ann\u00e9e suivante pour \u00e9viter l\u2019attribution si le conjoint risque un retrait prochain.",
+        "D": "Cotiser le plus tard possible dans l\u2019ann\u00e9e civile et \u00e9viter de cotiser durant les 60 premiers jours de l\u2019ann\u00e9e civile suivante."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Strat\u00e9gie de timing pour att\u00e9nuer l\u2019effet de la r\u00e8gle des trois ann\u00e9es civiles sur les REER de conjoint",
+      "difficulty_notes": "Requiert compr\u00e9hension que la p\u00e9riode est bas\u00e9e sur ann\u00e9es civiles et que les 60 premiers jours de l\u2019ann\u00e9e suivante prolongent effective\u00adment la p\u00e9riode d\u2019attribution si l\u2019on cotise t\u00f4t.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Semble raisonnable car d\u00e9placer la cotisation para\u00eet r\u00e9duire la p\u00e9riode d\u2019attribution, mais ignore que l\u2019attribution couvre plusieurs ann\u00e9es civiles."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Appara\u00eet logique car acc\u00e9l\u00e9rer la d\u00e9duction aide la tr\u00e9sorerie, mais pr\u00e9cipiter la cotisation augmente le risque d\u2019attribution si un retrait survient."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond deux v\u00e9hicules : le CELI \u00e9vite l\u2019attribution mais n\u2019offre pas la m\u00eame d\u00e9ductibilit\u00e9 fiscale que le REER dans le contexte de strat\u00e9gie fiscale vis\u00e9e."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:49:22.689110",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. En cotisant le plus tard possible dans l\u2019ann\u00e9e civile et en \u00e9vitant de cotiser durant les 60 premiers jours de l\u2019ann\u00e9e civile suivante (p\u00e9riode o\u00f9 une cotisation peut \u00eatre attribu\u00e9e \u00e0 l\u2019ann\u00e9e pr\u00e9c\u00e9dente), on r\u00e9duit la probabilit\u00e9 que cette contribution entre dans la fen\u00eatre des trois ann\u00e9es civiles utilis\u00e9e pour l\u2019attribution; ainsi il y aura moins de cotisations r\u00e9centes pouvant \u00eatre attribu\u00e9es au cotisant si le conjoint retire bient\u00f4t. C\u2019est une strat\u00e9gie de timing simple pour att\u00e9nuer l\u2019effet de la r\u00e8gle des trois ann\u00e9es sur les REER de conjoint.\nPourquoi C est incorrecte: Reporter la cotisation \u00e0 l\u2019ann\u00e9e suivante ne supprime pas la r\u00e8gle des trois ann\u00e9es et peut m\u00eame augmenter la probabilit\u00e9 d\u2019attribution si le retrait survient t\u00f4t l\u2019ann\u00e9e suivante. \nPourquoi B est incorrecte: Cotiser en d\u00e9but d\u2019ann\u00e9e augmente la probabilit\u00e9 que la cotisation figure dans la fen\u00eatre de trois ans et le fait de \u00ab rembourser \u00bb apr\u00e8s un retrait n\u2019emp\u00eache pas l\u2019attribution fiscale. \nPourquoi A est incorrecte: Bien que le CELI offre plus de flexibilit\u00e9 de retrait, cette option ne r\u00e9pond pas \u00e0 la question cibl\u00e9e sur la strat\u00e9gie de timing visant \u00e0 r\u00e9duire l\u2019attribution d\u2019une cotisation au REER de conjoint.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.327326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente pour un examen de finance r\u00e9glementaire canadienne (r\u00e8gle d\u2019attribution des REER de conjoint) et la bonne r\u00e9ponse D est correcte. La formulation est en fran\u00e7ais professionnel et l\u2019explication fournie est p\u00e9dagogique et utile. D\u00e9tails par crit\u00e8re :\n\n1) Alignement du contenu (0.95) : Le sujet (REER de conjoint, r\u00e8gle des trois ann\u00e9es et p\u00e9riode des 60 jours) est directement li\u00e9 au programme. La terminologie utilis\u00e9e est appropri\u00e9e.\n\n2) Calibration de la difficult\u00e9 (0.80) : La question demande une compr\u00e9hension conceptuelle et un raisonnement de niveau examen (identifier une strat\u00e9gie de timing pour \u00e9viter l\u2019attribution). Ce n\u2019est pas purement factuel mais reste accessible, convenant au format \u224860\u201390 s.\n\n3) Ciblage des comp\u00e9tences cognitives (0.80) : Teste l\u2019application d\u2019une r\u00e8gle fiscale \u00e0 une situation pratique (timing des cotisations). N\u00e9cessite raisonnement et \u00e9limination des distracteurs.\n\n4) Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (penser au CELI, rembourser, reporter). Ils ne sont pas absurdes et contribuent \u00e0 la distinction conceptuelle.\n\n5) Pr\u00e9cision num\u00e9rique/comp\u00e9tences computationnelles (1.00) : Aucune donn\u00e9e num\u00e9rique n\u2019est requise ; il n\u2019y a donc pas d\u2019ambigu\u00eft\u00e9 num\u00e9rique.\n\n6) R\u00e9alisme du sc\u00e9nario (0.90) : M\u00eame si la question est conceptuelle plut\u00f4t que bas\u00e9e sur un profil client, elle est r\u00e9aliste et professionnelle pour l\u2019exercice vis\u00e9.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.95) : Pas d\u2019anti-mod\u00e8les notables (pas d\u2019absolus inappropri\u00e9s, pas de duplication de r\u00e9ponses, tailles d\u2019options \u00e9quilibr\u00e9es).\n\n8) Qualit\u00e9 de l\u2019explication (0.90) : L\u2019explication justifie clairement pourquoi D est correcte et donne de courtes raisons pour lesquelles les autres options sont incorrectes. Elle est p\u00e9dagogique et non circulaire.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.85) : Formulation globalement claire ; cependant certaines phrases peuvent \u00eatre l\u00e9g\u00e8rement affin\u00e9es pour \u00e9viter toute ambigu\u00eft\u00e9 technique (voir suggestions). L\u2019encodage Unicode visible (par ex. \"cotisation au CELI du conjoint plut\u000142t qu\u000194au REER\") est \u00e0 corriger si pr\u00e9sent dans la mise en page finale.\n\nConclusion : La question est de bonne qualit\u00e9, adapt\u00e9e \u00e0 la pr\u00e9paration des examens et peut \u00eatre approuv\u00e9e avec quelques am\u00e9liorations mineures pour gagner en pr\u00e9cision et clart\u00e9 p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.85,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2371,
+            "completion_tokens": 2052,
+            "total_tokens": 4423
+          }
+        },
+        "timestamp": "2026-01-07T17:02:33.961469"
+      }
+    },
+    {
+      "question_id": "q_0016",
+      "question": "Lucie (63) et Marc (61) pr\u00e9voient prendre leur retraite avant 65 ans et d\u00e9pendront principalement de leurs avoirs REER pour le revenu. Leur conseiller h\u00e9site entre recommander le fractionnement du revenu de retraite seul ou ouvrir un REER de conjoint. Quelle recommandation concise doit-il faire ?",
+      "options": {
+        "A": "Recommander le REER de conjoint; il demeure utile pour \u00e9galiser les revenus de retraite avant 65 ans et permet d'aller au\u2011del\u00e0 de la limite de 50 % du fractionnement si n\u00e9cessaire.",
+        "B": "Recommander le REER de conjoint comme moyen de transf\u00e9rer l'espace de cotisation du partenaire \u00e0 taux \u00e9lev\u00e9, en supposant que les retraits du conjoint n'entra\u00eeneront pas d'attribution.",
+        "C": "Ouvrir un REER de conjoint pour que le conjoint plus jeune re\u00e7oive des retraits imposables plus faibles, en expliquant que cela permet de r\u00e9partir les revenus au-del\u00e0 de la limite de 50 % du fractionnement.",
+        "D": "Recommander le fractionnement du revenu de retraite seul, en s'appuyant sur la possibilit\u00e9 de r\u00e9partir 50 % du revenu de pension pour r\u00e9duire l'imp\u00f4t familial et \u00e9viter d'ouvrir un REER de conjoint."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Utilit\u00e9 du REER de conjoint vs fractionnement du revenu de retraite",
+      "difficulty_notes": "N\u00e9cessite de comprendre limite pratique du fractionnement (50 %) et la pertinence du REER de conjoint notamment pour retraites avant 65 ans; confusion possible entre options fiscales et risques l\u00e9gislatifs.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Apparente simplicit\u00e9 : le fractionnement \u00e0 50 % est une r\u00e8gle connue qui para\u00eet r\u00e9duire l'imp\u00f4t et \u00e9viter la complexit\u00e9 d'un REER de conjoint."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le REER de conjoint permet bien de transf\u00e9rer l'espace de cotisation; un candidat peut sous-estimer l'impact des r\u00e8gles d'attribution sur les retraits \u00e0 court terme."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion fr\u00e9quente : on peut croire qu'un REER de conjoint remplace ou \u00e9tend le fractionnement de pension, offrant ainsi une plus grande r\u00e9partition des revenus."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:51:27.806827",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Le REER de conjoint permet au cotisant de d\u00e9duire la cotisation tandis que le conjoint b\u00e9n\u00e9ficiaire effectue les retraits imposables \u00e0 son propre taux, ce qui \u00e9galise efficacement le revenu de retraite lorsque les deux prennent leur retraite avant 65 ans. Le fractionnement de revenu de pension est limit\u00e9 \u00e0 50 % et s'applique principalement aux revenus de pension admissibles, donc il ne couvre pas bien les retraits de REER/RRIF avant 65; le REER de conjoint offre donc plus de flexibilit\u00e9 et peut permettre, par planification, d'aller au\u2011del\u00e0 de la limite pratique du fractionnement.\n\nPourquoi D est incorrecte: Le fractionnement \u00e0 50 % ne s'applique pas efficacement aux retraits de REER/RRIF avant 65, donc il ne remplace pas un REER de conjoint. Pourquoi D est incorrecte: L'option suppose \u00e0 tort qu'il n'y aura pas de r\u00e8gle d'attribution; les retraits du REER de conjoint peuvent \u00eatre assujettis \u00e0 l'attribution si effectu\u00e9s dans la p\u00e9riode pertinente. Pourquoi D est incorrecte: Elle pr\u00e9sente comme automatique la possibilit\u00e9 de r\u00e9partir au\u2011del\u00e0 de 50 % sans mentionner les contraintes d'attribution et de calendrier, ce qui est trompeur.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.328326",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (par crit\u00e8re) :\n\n1) Alignement contenu (0.95) : La question porte directement sur des notions fiscales canadiennes pertinentes (REER de conjoint / attribution / fractionnement de revenu de pension). La terminologie fran\u00e7aise est correcte et adapt\u00e9e au sujet d'examen r\u00e9glementaire. Tr\u00e8s bon alignement g\u00e9n\u00e9ral.\n\n2) Calibration de la difficult\u00e9 (0.90) : Niveau d'examen appropri\u00e9 \u2014 la question exige une connaissance pratique des r\u00e8gles et une application contextuelle (retraite avant 65, limites du fractionnement). Elle est r\u00e9alisable dans le temps imparti pour un QCM (\u224860\u201390 s).\n\n3) Comp\u00e9tences cognitives test\u00e9es (0.90) : La question demande d'\u00e9valuer des options et de choisir une recommandation fond\u00e9e sur r\u00e8gles fiscales et contraintes temporelles \u2014 elle teste l'application et l'\u00e9valuation, pas uniquement la m\u00e9morisation.\n\n4) Qualit\u00e9 des distracteurs (0.80) : Les distracteurs sont g\u00e9n\u00e9ralement plausibles et reposent sur erreurs communes (mauvaise interpr\u00e9tation de l'attribution, confusion sur le \u00ab au\u2011del\u00e0 de 50 % \u00bb). Toutefois :\n   - B est r\u00e9aliste mais la condition \u00ab en supposant que les retraits... n'entra\u00eeneront pas d'attribution \u00bb rend l'affirmation trop conditionnelle et floue.\n   - C et D contiennent des impr\u00e9cisions qui pourraient \u00eatre clarifi\u00e9es (par ex. le m\u00e9canisme et les limites exactes du fractionnement de 50 % et l'impact de l'\u00e2ge). Les distracteurs sont acceptables mais pourraient \u00eatre retouch\u00e9s pour \u00eatre plus nets et uniformes en longueur/style.\n\n5) Pr\u00e9cision num\u00e9rique/computationnelle (1.00) : Aucune donn\u00e9e chiffr\u00e9e additionnelle n'est n\u00e9cessaire pour r\u00e9soudre la question ; il n'y a pas d'ambigu\u00eft\u00e9s num\u00e9riques ou d'hypoth\u00e8ses cach\u00e9es.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Profil client r\u00e9aliste (\u00e2ge, d\u00e9pendance aux REER, retraite avant 65). Donne suffisamment de contexte pertinent sans surcharger.\n\n7) D\u00e9tection anti\u2011mod\u00e8les (0.90) : Pas de mots absolus probl\u00e9matiques ni de pattern \u00e9vident (la bonne r\u00e9ponse n'est pas manifestement plus longue de fa\u00e7on abusive). Il y a une l\u00e9g\u00e8re variation de longueur entre options, mais cela n'est pas critique.\n\n8) Qualit\u00e9 de l'explication (0.75) : L'explication fournie explique correctement pourquoi A est pr\u00e9f\u00e9rable (REER de conjoint permet que le conjoint b\u00e9n\u00e9ficiaire paie l'imp\u00f4t sur les retraits). Elle mentionne \u00e0 bon droit la limite de 50 % du fractionnement et l'incapacit\u00e9 du fractionnement \u00e0 couvrir efficacement les retraits REER/RRIF avant 65. Points faibles :\n   - L'explication est r\u00e9p\u00e9titive (trois occurrences \u00ab Pourquoi D est incorrecte \u00bb) et gagnerait \u00e0 \u00eatre condens\u00e9e.\n   - Elle manque de pr\u00e9cisions utiles pour l'apprentissage : il faudrait citer la r\u00e8gle d'attribution (p\u00e9riode de 3 ans apr\u00e8s contribution \u00e0 un REER de conjoint) et pr\u00e9ciser les conditions d'admissibilit\u00e9 au fractionnement (par ex. r\u00e8gles d'\u00ab eligible pension income \u00bb et l'\u00e2ge de 65 pour certains revenus). Ces pr\u00e9cisions aident \u00e0 comprendre les exceptions et limites.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.85) : Formulation professionnelle et compr\u00e9hensible. Quelques formulations pourraient \u00eatre clarifi\u00e9es pour \u00e9viter toute interpr\u00e9tation erron\u00e9e (par ex. \u00ab permet d'aller au\u2011del\u00e0 de la limite de 50 % du fractionnement \u00bb dans l'option A est un peu vague/ambivalente sur le m\u00e9canisme exact). L'explication r\u00e9p\u00e9titive nuit aussi \u00e0 la lisibilit\u00e9.\n\nConclusion g\u00e9n\u00e9rale : La question est globalement de bonne qualit\u00e9 et adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire canadienne. Elle exige une connaissance appliqu\u00e9e des r\u00e8gles fiscales et pr\u00e9sente des distracteurs plausibles. Quelques am\u00e9liorations \u00e9ditoriales et d'exactitude factuelle de l'explication renforceraient sa valeur p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.75,
+          "clarity": 0.85,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2464,
+            "completion_tokens": 3953,
+            "total_tokens": 6417
+          }
+        },
+        "timestamp": "2026-01-07T17:02:48.861517"
+      }
+    },
+    {
+      "question_id": "q_0018",
+      "question": "Quel type de compte REER convient le mieux \u00e0 un \u00e9pargnant qui veut prendre personnellement toutes les d\u00e9cisions de placement et utilise un courtier ex\u00e9cutant ?",
+      "options": {
+        "A": "Un REER g\u00e9r\u00e9 discr\u00e9tionnaire \u2014 le gestionnaire prend les d\u00e9cisions de placement pour vous",
+        "B": "Un compte g\u00e9r\u00e9 avec droit de veto du titulaire \u2014 gestion professionnelle avec approbation du client",
+        "C": "Un REER autog\u00e9r\u00e9 (self-directed) \u2014 le titulaire assume toutes les d\u00e9cisions de placement.",
+        "D": "Un REER g\u00e9r\u00e9 (fonds maison) \u2014 cotisations investies dans des fonds s\u00e9lectionn\u00e9s par le gestionnaire"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Types de comptes REER : REER autog\u00e9r\u00e9 vs REER g\u00e9r\u00e9 (fonds) vs compte g\u00e9r\u00e9 discr\u00e9tionnaire",
+      "difficulty_notes": "Peut pr\u00eater \u00e0 confusion car le terme \u00ab g\u00e9r\u00e9 \u00bb est utilis\u00e9 pour des styles diff\u00e9rents (fonds collectif vs gestion discr\u00e9tionnaire); il faut distinguer contr\u00f4le du titulaire versus d\u00e9l\u00e9gation au gestionnaire.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Appara\u00eet adapt\u00e9 si l'on valorise la d\u00e9l\u00e9gation; confond gestion discr\u00e9tionnaire et contr\u00f4le personnel."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Semble raisonnable pour b\u00e9n\u00e9ficier d'une s\u00e9lection professionnelle, mais ignore le souhait de d\u00e9cision personnelle."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Plausible pour qui veut garder un mot \u00e0 dire; confond droit d'approbation ponctuel et contr\u00f4le d\u00e9cisionnel int\u00e9gral."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:51:27.806827",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Un REER autog\u00e9r\u00e9 donne au titulaire l'autorit\u00e9 compl\u00e8te pour choisir et placer les actifs, tandis qu'un courtier ex\u00e9cutant se contente d'ex\u00e9cuter les ordres sans prendre de d\u00e9cisions de gestion; c'est donc la structure qui correspond pr\u00e9cis\u00e9ment \u00e0 un \u00e9pargnant souhaitant d\u00e9cider personnellement de ses placements. Ce choix illustre la distinction cl\u00e9 test\u00e9e entre comptes autog\u00e9r\u00e9s (contr\u00f4le total par le client) et comptes g\u00e9r\u00e9s ou discr\u00e9tionnaires (d\u00e9cisions prises par un gestionnaire). Pourquoi A est incorrecte: un REER g\u00e9r\u00e9 discr\u00e9tionnaire confie la prise de d\u00e9cision au gestionnaire, donc n'est pas adapt\u00e9 \u00e0 un investisseur qui veut tout d\u00e9cider lui\u2011m\u00eame. Pourquoi D est incorrecte: un REER g\u00e9r\u00e9 (fonds maison) investit dans des fonds choisis par le gestionnaire, limitant le contr\u00f4le direct du titulaire. Pourquoi B est incorrecte: un compte g\u00e9r\u00e9 avec droit de veto implique une gestion professionnelle active n\u00e9cessitant approbation, ce qui diff\u00e8re d'un r\u00f4le purement d'ex\u00e9cution du courtier.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.330326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n- Alignement contenu (1.0) : La question utilise la terminologie appropri\u00e9e (REER autog\u00e9r\u00e9, g\u00e9r\u00e9 discr\u00e9tionnaire, courtier ex\u00e9cutant) et reste dans le champ des connaissances attendues pour la finance r\u00e9glementaire canadienne. La formulation est en fran\u00e7ais correct et il n'y a aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel \u00bb. \n\n- Calibration de la difficult\u00e9 (0.8) : La question \u00e9value principalement la connaissance et la compr\u00e9hension des types de comptes REER. Elle est plut\u00f4t de niveau fondamental/interpr\u00e9tatif (reconnaissance et application simple) plut\u00f4t que d'une probl\u00e9matique multi\u2011\u00e9tapes. Pour un examen r\u00e9glementaire, elle est acceptable comme question de connaissance/concept; elle n'est toutefois pas tr\u00e8s exigeante sur le plan du raisonnement complexe. \n\n- Comp\u00e9tences cognitives (0.8) : La question demande d'identifier l'option qui correspond \u00e0 un objectif client pr\u00e9cis \u2014 une application concr\u00e8te de concepts. Elle ne requiert pas de calcul mais sollicite l'analyse diff\u00e9renci\u00e9e des types de compte, convenable pour tester la compr\u00e9hension appliqu\u00e9e. \n\n- Qualit\u00e9 des distracteurs (0.9) : Les trois distracteurs sont plausibles et correspondent \u00e0 sc\u00e9narios r\u00e9alistes et distincts (compte discr\u00e9tionnaire, g\u00e9r\u00e9 avec veto, fonds maison). Ils refl\u00e8tent des erreurs courantes possibles chez les candidats et ne sont pas absurdes ni grammaticalement fautifs. \n\n- Pr\u00e9cision num\u00e9rique (1.0) : Crit\u00e8re applicable malgr\u00e9 l'absence de nombres \u2014 il n'y a pas d'ambigu\u00eft\u00e9 ni d'hypoth\u00e8se cach\u00e9e li\u00e9e aux donn\u00e9es num\u00e9riques. \n\n- R\u00e9alisme du sc\u00e9nario (1.0) : Le sc\u00e9nario (investisseur voulant prendre personnellement toutes les d\u00e9cisions utilisant un courtier ex\u00e9cutant) est r\u00e9aliste et courant en pratique. \n\n- D\u00e9tection des anti\u2011mod\u00e8les (0.9) : Il n'y a pas d'anti\u2011mod\u00e8les \u00e9vidents (pas d'absolus mal employ\u00e9s, pas de r\u00e9p\u00e9tition de pattern suspecte, les longueurs des options sont comparables). \n\n- Qualit\u00e9 de l'explication (1.0) : L'explication fournie est claire, p\u00e9dagogique et justifie pourquoi C est la bonne r\u00e9ponse ainsi que pourquoi les autres options ne conviennent pas \u2014 utile pour l'apprentissage. \n\n- Clart\u00e9 (1.0) : Formulation compr\u00e9hensible, professionnelle et sans ambigu\u00eft\u00e9. \n\nConclusion : La question est de bonne qualit\u00e9 pour un examen r\u00e9glementaire canadien. Elle couvre un concept cl\u00e9 (types de REER et degr\u00e9 de contr\u00f4le du titulaire) avec des distracteurs plausibles et une explication p\u00e9dagogique. Le niveau de difficult\u00e9 est plut\u00f4t basique \u00e0 interm\u00e9diaire \u2014 appropri\u00e9 pour tester la ma\u00eetrise des d\u00e9finitions et de l'application pratique, mais pas pour mesurer des comp\u00e9tences analytiques complexes.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2288,
+            "completion_tokens": 1774,
+            "total_tokens": 4062
+          }
+        },
+        "timestamp": "2026-01-07T17:02:46.781660"
+      }
+    },
+    {
+      "question_id": "q_0023",
+      "question": "Une cliente poss\u00e8de plusieurs CELIAPP et r\u00e9alise des cotisations totales sup\u00e9rieures \u00e0 son plafond cumul\u00e9. Quelle sanction fiscale s'applique sur la cotisation exc\u00e9dentaire ?",
+      "options": {
+        "A": "Une p\u00e9nalit\u00e9 forfaitaire de 12 % par ann\u00e9e est appliqu\u00e9e sur le montant exc\u00e9dentaire jusqu\u2019au retrait ou la compensation, calcul\u00e9e une fois \u00e0 la fin de l\u2019ann\u00e9e.",
+        "B": "Une p\u00e9nalit\u00e9 fiscale de 1 % par mois est appliqu\u00e9e sur le montant de la cotisation exc\u00e9dentaire jusqu\u2019\u00e0 ce que l\u2019exc\u00e9dent soit retir\u00e9 ou compens\u00e9 par des droits disponibles.",
+        "C": "Une p\u00e9nalit\u00e9 de 1 % par mois sur l\u2019exc\u00e9dent, mais seulement pour la portion d\u00e9passant 2 000 $ en raison de la tol\u00e9rance d\u2019exc\u00e9dent applicable aux REER, jusqu\u2019au retrait ou \u00e0 la compensation.",
+        "D": "L\u2019exc\u00e9dent est trait\u00e9 comme un revenu imposable et ajout\u00e9 au revenu de l\u2019ann\u00e9e, subissant l\u2019imposition au taux marginal jusqu\u2019\u00e0 retrait ou compensation."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Sanction pour cotisation exc\u00e9dentaire aux CELIAPP",
+      "difficulty_notes": "Les candidats doivent se rappeler que les plafonds s\u2019appliquent au total d\u00e9tenu dans tous les comptes et non \u00e0 chaque compte s\u00e9par\u00e9ment.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confusion fr\u00e9quente entre la tol\u00e9rance d\u2019exc\u00e9dent REER (montant non sanctionn\u00e9) et les r\u00e8gles des comptes nouveaux, rendant l\u2019option plausible."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Simplifie le calcul en transformant 1 %/mois en un taux annuel unique; logique apparente mais ignore le m\u00e9canisme mensuel."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la sanction administrative (p\u00e9nalit\u00e9 mensuelle) avec l\u2019imposition du revenu; assez plausible pour qui m\u00e9lange p\u00e9nalit\u00e9s et imp\u00f4ts."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:55:12.359608",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Une cotisation exc\u00e9dentaire aux CELIAPP entra\u00eene une p\u00e9nalit\u00e9 fiscale de 1 % par mois sur le montant exc\u00e9dentaire jusqu'\u00e0 ce que l'exc\u00e9dent soit retir\u00e9 ou compens\u00e9 par des droits de cotisation disponibles; les cotisations de tous les CELIAPP sont agr\u00e9g\u00e9es pour d\u00e9terminer l'exc\u00e8s. Il s'agit d'une sanction p\u00e9riodique visant \u00e0 encourager la correction rapide de l'exc\u00e9dent et non d'une imposition comme revenu. Pourquoi C est incorrecte: Il n'y a pas de tol\u00e9rance de 2 000 $ applicable aux CELIAPP (cette r\u00e8gle concerne les REER). Pourquoi A est incorrecte: La p\u00e9nalit\u00e9 n'est pas un taux forfaitaire annuel de 12 %, mais 1 % par mois recalcul\u00e9 sur l'exc\u00e9dent. Pourquoi D est incorrecte: L'exc\u00e9dent n'est pas simplement trait\u00e9 comme revenu imposable; il fait plut\u00f4t l'objet de la p\u00e9nalit\u00e9 mensuelle d\u00e9crite.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.332326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (par crit\u00e8re) :\n\n1) Alignement avec le contenu (1.0) :\n- La question utilise correctement la terminologie pertinente (CELIAPP, cotisation exc\u00e9dentaire, plafond cumul\u00e9) et reste dans le champ attendu d\u2019un examen de finance r\u00e9glementaire canadienne. La formulation est en fran\u00e7ais correct sans r\u00e9f\u00e9rence \u00e0 un texte source externe.\n\n2) Calibration de la difficult\u00e9 (0.80) :\n- La question demande une connaissance factuelle sp\u00e9cifique (sanction sur cotisation exc\u00e9dentaire). C\u2019est adapt\u00e9 pour un examen r\u00e9glementaire sachant que de nombreuses questions d\u2019examen \u00e9valuent la ma\u00eetrise des r\u00e8gles fiscales pr\u00e9cises. Elle est relativement simple (rappel) plut\u00f4t qu\u2019un raisonnement multi-\u00e9tapes, d\u2019o\u00f9 la note l\u00e9g\u00e8rement inf\u00e9rieure \u00e0 parfaite.\n\n3) Ciblage des comp\u00e9tences cognitives (0.75) :\n- La question teste principalement la connaissance et l\u2019application (savoir quelle sanction s\u2019applique), avec une l\u00e9g\u00e8re exigence de discrimination entre r\u00e8gles similaires (p.ex. tol\u00e9rance REER). Ce n\u2019est pas une question de calcul complexe ni d\u2019analyse approfondie ; toutefois, elle n\u00e9cessite suffisamment de raisonnement pour \u00e9viter la simple reconnaissance de mots-cl\u00e9s.\n\n4) Qualit\u00e9 des distracteurs (1.0) :\n- Les distracteurs sont plausibles et bas\u00e9s sur erreurs courantes : confusion avec la r\u00e8gle REER ($2 000), interpr\u00e9tation erron\u00e9e d\u2019un taux annuel fixe (12 %) ou croyance que l\u2019exc\u00e9dent devient revenu imposable. Ils sont grammaticalement corrects et de longueur comparable.\n\n5) Pr\u00e9cision num\u00e9rique et calcul (1.0) :\n- Les unit\u00e9s sont claires (1 % par mois) et il n\u2019y a pas d\u2019ambigu\u00eft\u00e9 cach\u00e9e. La question ne n\u00e9cessite pas de donn\u00e9es num\u00e9riques compl\u00e9mentaires pour r\u00e9pondre.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) :\n- Sc\u00e9nario plausible (cliente avec plusieurs CELIAPP). Le contexte est professionnel et r\u00e9aliste pour l\u2019examen.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.90) :\n- Pas d\u2019utilisation probl\u00e9matique de mots absolus, pas de r\u00e9p\u00e9tition de patterns \u00e9vidents, et les options ont des formulations distinctes mais \u00e9quilibr\u00e9es. Petite perte de points parce qu\u2019une option (A) pourrait \u00eatre interpr\u00e9t\u00e9e comme arithm\u00e9tiquement li\u00e9e \u00e0 B (12 % = 1 % \u00d7 12 mois), ce qui est intentionnel mais n\u00e9cessite vigilance pour \u00e9viter confusion.\n\n8) Qualit\u00e9 de l\u2019explication (1.0) :\n- L\u2019explication fournie est claire, p\u00e9dagogique et justifie pourquoi B est correct et pourquoi chaque autre option est incorrecte. Elle n\u2019appelle pas seulement \u00e0 l\u2019autorit\u00e9 et aide \u00e0 la compr\u00e9hension.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) :\n- Formulation professionnelle et claire. Aucun \u00e9l\u00e9ment ambigu majeur. Les options et l\u2019\u00e9nonc\u00e9 sont bien r\u00e9dig\u00e9s en fran\u00e7ais.\n\nConclusion : la question est de bonne qualit\u00e9 et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle respecte les crit\u00e8res demand\u00e9s et la bonne r\u00e9ponse et l\u2019explication sont correctes et p\u00e9dagogiques.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 1.0,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.83,
+          "_token_usage": {
+            "prompt_tokens": 2432,
+            "completion_tokens": 2170,
+            "total_tokens": 4602
+          }
+        },
+        "timestamp": "2026-01-07T17:03:14.575911"
+      }
+    },
+    {
+      "question_id": "q_0024",
+      "question": "Pierre d\u00e9c\u00e8de et laisse la valeur de son REER \u00e0 son fils adulte qui n'\u00e9tait pas \u00e0 sa charge financi\u00e8rement. Comment la valeur du REER est-elle trait\u00e9e fiscalement dans la d\u00e9claration du d\u00e9funt ?",
+      "options": {
+        "A": "La juste valeur marchande de tous les REER au d\u00e9c\u00e8s est incluse dans le revenu net du d\u00e9funt pour l\u2019ann\u00e9e du d\u00e9c\u00e8s, car un fils adulte non \u00e0 charge n\u2019est pas un b\u00e9n\u00e9ficiaire admissible.",
+        "B": "Si le REER avait \u00e9t\u00e9 converti en CELI avant le d\u00e9c\u00e8s, sa juste valeur ne serait pas incluse dans le revenu du d\u00e9funt, car les retraits et transferts CELI sont libres d'imp\u00f4t.",
+        "C": "La valeur du REER peut \u00eatre transf\u00e9r\u00e9e directement au FERR du fils b\u00e9n\u00e9ficiaire sans l'inclure dans le revenu du d\u00e9funt si le b\u00e9n\u00e9ficiaire est d\u00e9sign\u00e9 et re\u00e7oit le fonds en continuit\u00e9.",
+        "D": "La juste valeur est incluse dans le revenu du d\u00e9funt sauf si un conjoint en droit est nomm\u00e9 b\u00e9n\u00e9ficiaire, car dans ce cas un transfert au conjoint peut \u00eatre report\u00e9 et \u00e9vite l'inclusion imm\u00e9diate."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Traitement fiscal des REER au d\u00e9c\u00e8s et d\u00e9finition des b\u00e9n\u00e9ficiaires admissibles",
+      "difficulty_notes": "N\u00e9cessite distinguer b\u00e9n\u00e9ficiaires admissibles (conjoint, enfant mineur \u00e0 charge, enfant infirme) des b\u00e9n\u00e9ficiaires non admissibles et conna\u00eetre les cons\u00e9quences fiscales imm\u00e9diates.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Utilise la notion de transfert en continuit\u00e9 (roulement vers un FERR) mais applique une option de roulement r\u00e9serv\u00e9e au conjoint \u00e0 un fils majeur non \u00e0 charge."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond les r\u00e8gles fiscales du CELI (avantages fiscaux des retraits) avec le traitement des REER au d\u00e9c\u00e8s, donnant une explication plausible mais inapplicable."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Applique correctement l'exception du conjoint mais omet d'autres conditions et laisse penser que c'est la seule exception pertinente au traitement fiscal."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:55:12.359608",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. La juste valeur de tous les REER au d\u00e9c\u00e8s est en principe r\u00e9put\u00e9e encaiss\u00e9e et incluse dans le revenu du d\u00e9funt pour l\u2019ann\u00e9e du d\u00e9c\u00e8s, sauf si le b\u00e9n\u00e9ficiaire est admissible \u00e0 un roulement (p. ex. conjoint ou enfant financi\u00e8rement \u00e0 charge). Un fils adulte non \u00e0 charge n\u2019est pas un b\u00e9n\u00e9ficiaire admissible, donc le solde du REER est inclus dans le revenu du d\u00e9funt. \n\nPourquoi C est incorrecte: le transfert direct en continuit\u00e9 \u00e0 un FERR n\u2019est possible qu\u2019au profit d\u2019un conjoint ou d\u2019un enfant financi\u00e8rement \u00e0 charge, pas d\u2019un fils adulte ind\u00e9pendant. \nPourquoi B est incorrecte: convertir un REER en CELI n\u2019est pas un roulement neutre (des cons\u00e9quences fiscales surviennent au moment du retrait/convertissement), et la situation d\u00e9crite concerne un REER au d\u00e9c\u00e8s, pas un CELI pr\u00e9existant. \nPourquoi D est incorrecte: bien que le report soit possible si un conjoint est nomm\u00e9, cette exception ne s\u2019applique pas ici puisque le b\u00e9n\u00e9ficiaire est un fils adulte non \u00e0 charge.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.332326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : la question est pertinente, r\u00e9aliste et correctement formul\u00e9e en fran\u00e7ais. Elle porte sur une r\u00e8gle fiscale concr\u00e8te (inclusion des REER au d\u00e9c\u00e8s) et exige de l'examinateur qu'il applique la r\u00e8gle aux faits (b\u00e9n\u00e9ficiaire = fils adulte non \u00e0 charge), ce qui en fait un bon item pour un examen de finance r\u00e9glementaire canadienne.\n\nPoints forts :\n- Alignement au contenu : la terminologie (REER, FERR, CELI, b\u00e9n\u00e9ficiaire admissible) est correcte et directement pertinente aux r\u00e8gles de fiscalit\u00e9 successorale au Canada. \n- Difficult\u00e9 et comp\u00e9tence cognitive : la question demande l'application d'une r\u00e8gle et l'\u00e9limination de distracteurs plausibles \u2014 elle n'est pas purement factuelle ni triviale. \n- Distracteurs : bien construits \u2014 chaque distracteur repr\u00e9sente une erreur plausible (confusion CELI vs REER au d\u00e9c\u00e8s, id\u00e9e de continuit\u00e9 pour un FERR, exception pour le conjoint). \n- R\u00e9alisme : sc\u00e9nario familial simple et r\u00e9aliste. \n- Explication : l'explication fournie justifie la bonne r\u00e9ponse et explique pourquoi C, B et D sont inappropri\u00e9es dans ce cas.\n\nPoints d'attention mineurs :\n- L'option B \u00e9voque la \u00ab conversion \u00bb d'un REER en CELI ; techniquement, un REER ne peut pas \u00eatre \u00ab converti \u00bb en CELI sans retrait imposable puis cotisation au CELI (si droits de cotisation disponibles). Bien que l'option illustre une erreur courante, la formulation pourrait pr\u00eater \u00e0 confusion chez certains candidats si on la prend litt\u00e9ralement.\n- L'option D est factuellement correcte comme \u00e9nonc\u00e9 g\u00e9n\u00e9ral (exception pour le conjoint), mais n'est pas applicable au sc\u00e9nario donn\u00e9 : c'est acceptable comme distracteur, mais il faut veiller \u00e0 ce que la formulation indique clairement qu'il s'agit d'une exception g\u00e9n\u00e9rale et non de la situation de Pierre.\n\nConclusion : la question respecte les normes de qualit\u00e9 requises pour \u00eatre utilis\u00e9e dans la pr\u00e9paration d'examens de finance r\u00e9glementaire; elle peut \u00eatre approuv\u00e9e telle quelle avec des am\u00e9liorations mineures possibles sur la pr\u00e9cision terminologique de B et la clart\u00e9 de D.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2490,
+            "completion_tokens": 2100,
+            "total_tokens": 4590
+          }
+        },
+        "timestamp": "2026-01-07T17:03:19.723977"
+      }
+    },
+    {
+      "question_id": "q_0025",
+      "question": "Marie, 78 ans, d\u00e9c\u00e8de en ayant d\u00e9sign\u00e9 sa petite\u2011fille Madeleine, 10 ans et non infirme, b\u00e9n\u00e9ficiaire de son FERR de 400 000 $. Quel choix le tuteur de Madeleine peut\u2011il exercer pour le produit du FERR afin d'optimiser le traitement fiscal?",
+      "options": {
+        "A": "Transf\u00e9rer le FERR en capital \u00e0 un fiduciaire pour conserver le montant jusqu'\u00e0 la majorit\u00e9 de Madeleine; les retraits ult\u00e9rieurs seraient imposables au fiduciaire, \u00e9vitant que le produit soit inclus imm\u00e9diatement dans le revenu final.",
+        "B": "Souscrire une rente \u00e0 terme fixe vers\u00e9e \u00e0 Madeleine jusqu'\u00e0 ses 18 ans; les versements seront imposables au nom de Madeleine et le produit du FERR n'est pas inclus imm\u00e9diatement dans le revenu final du d\u00e9funt.",
+        "C": "Encaisser le FERR dans la succession puis distribuer des pr\u00e9l\u00e8vements annuels \u00e0 Madeleine depuis un compte non enregistr\u00e9, afin de profiter de ses faibles taux marginaux plut\u00f4t que d'inclure le montant dans le dernier revenu du d\u00e9funt.",
+        "D": "Convertir le FERR en revenu viager au tuteur, puis affecter les paiements \u00e0 Madeleine; ainsi l'imp\u00f4t serait \u00e9tal\u00e9 et les versements imposables au b\u00e9n\u00e9ficiaire mineur plut\u00f4t qu'inclus dans le revenu final du d\u00e9funt."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Traitement fiscal des produits d'un FERR/REER laiss\u00e9s \u00e0 un enfant ou petit\u2011enfant mineur non infirme (option de rente \u00e0 terme fixe).",
+      "difficulty_notes": "N\u00e9cessite de distinguer entre b\u00e9n\u00e9ficiaires infirmes vs non infirmes et de conna\u00eetre l'option sp\u00e9cifique de rente \u00e0 terme pour mineurs, ainsi que l'impact fiscal sur la succession.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Un candidat peut penser qu'un fiduciaire peut simplement retenir le capital pour la minorit\u00e9 et reporter l'imposition, car les trusts g\u00e8rent souvent des actifs pour des mineurs."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "L'id\u00e9e d'utiliser une rente viag\u00e8re pour \u00e9taler l'imp\u00f4t est vraie dans d'autres contextes, ce qui rend plausible la confusion entre titulaire (tuteur) et b\u00e9n\u00e9ficiaire final."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "On sait que r\u00e9partir des distributions peut r\u00e9duire l'imp\u00f4t; ici le raisonnement omet l'effet imm\u00e9diat d'inclusion au moment du retrait, mais para\u00eet fiscalement logique."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:57:10.094967",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. On peut souscrire une rente \u00e0 terme fixe payable \u00e0 Madeleine jusqu'\u00e0 sa majorit\u00e9; cette option transforme le capital en paiements p\u00e9riodiques imposables entre les mains de la b\u00e9n\u00e9ficiaire et \u00e9vite que le produit du FERR soit inclus imm\u00e9diatement dans le revenu terminal du d\u00e9funt. Cela permet d'\u00e9taler l'imp\u00f4t et de profiter des faibles taux marginaux du mineur jusqu'\u00e0 la majorit\u00e9.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.333326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 et commentaires d\u00e9taill\u00e9s :\n\n1) Alignement du contenu (1.0) : La question porte clairement sur le traitement fiscal des produits d'un FERR (RRIF) \u00e0 la suite du d\u00e9c\u00e8s du rentier lorsqu'un b\u00e9n\u00e9ficiaire mineur est nomm\u00e9. C'est un sujet pertinent et central pour la formation en fiscalit\u00e9/planification successorale au Canada. Le libell\u00e9 est en fran\u00e7ais correct.\n\n2) Calibration de la difficult\u00e9 (0.9) : La question exige une application concr\u00e8te des r\u00e8gles fiscales (conna\u00eetre l'option de la rente \u00e0 terme fixe pour un mineur) plut\u00f4t qu'une simple reconnaissance de mots\u2011cl\u00e9s. Le niveau est adapt\u00e9 pour un examen professionnel ; r\u00e9solution r\u00e9aliste sous contrainte de temps (~60\u201390 s).\n\n3) Ciblage des comp\u00e9tences cognitives (0.9) : La question demande l'application et l'analyse de r\u00e8gles fiscales/successorales et oblige \u00e0 \u00e9liminer des options plausibles \u2014 bon niveau cognitif (application/\u00e9valuation).\n\n4) Qualit\u00e9 des distracteurs (0.75) : Les distracteurs sont globalement plausibles et construits autour d'erreurs ou d'interpr\u00e9tations courantes, mais certains sont l\u00e9g\u00e8rement impr\u00e9cis ou juridiquement douteux (p. ex. A et D m\u00e9langent des m\u00e9canismes qui n'existent pas tels quels). Ils fonctionnent n\u00e9anmoins comme pi\u00e8ges utiles pour les candidats moins familiers avec le r\u00e9gime fiscal des FERR, mais pourraient \u00eatre am\u00e9lior\u00e9s pour \u00eatre plus factuellement coh\u00e9rents dans d'autres contextes.\n\n5) Pr\u00e9cision num\u00e9rique/computationnelle (0.9) : Le montant et les \u00e2ges fournis suffisent pour le sc\u00e9nario; aucun calcul d\u00e9taill\u00e9 n'est n\u00e9cessaire. L'absence de n\u00e9cessit\u00e9 de calcul est acceptable pour l'objectif de la question. Il n'y a pas d'ambigu\u00eft\u00e9 sur les unit\u00e9s.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Le profil (d\u00e9c\u00e8s d'une personne \u00e2g\u00e9e, b\u00e9n\u00e9ficiaire mineur non infirme, montant du FERR) est r\u00e9aliste et refl\u00e8te des situations professionnelles courantes.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.95) : Les options sont de longueur comparable, sans mots absolus probl\u00e9matiques ni r\u00e9p\u00e9tition de pattern \u00e9vident. La bonne r\u00e9ponse n'est pas notablement plus longue. Pas d'anti\u2011mod\u00e8le s\u00e9rieux d\u00e9tect\u00e9.\n\n8) Qualit\u00e9 de l'explication (0.8) : L'explication fournie justifie de fa\u00e7on concise pourquoi B est correcte \u2014 elle explique l'effet fiscal (\u00e9talement, imposition entre les mains du mineur). Toutefois, elle manque de pr\u00e9cisions juridiques et de limites (par ex. conditions \u00e0 remplir, cons\u00e9quences pratiques pour le tuteur, distinctions selon l'invalidit\u00e9 du b\u00e9n\u00e9ficiaire). Une explication enrichie renforcerait l'apprentissage.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.9) : Le texte est clair, professionnel et compr\u00e9hensible. Seul point mineur : l'option A et la D pourraient \u00eatre reformul\u00e9es pour \u00e9viter toute ambigu\u00eft\u00e9 technique (p. ex. \u00ab imposable au fiduciaire \u00bb vs \u00ab imposable dans la fiducie \u00bb).\n\nConclusion : la question est globalement de bonne qualit\u00e9 et adapt\u00e9e \u00e0 la pr\u00e9paration d'examens de finance r\u00e9glementaire au Canada. Elle peut \u00eatre approuv\u00e9e telle quelle, mais un l\u00e9ger enrichissement de l'explication et un raffinement des distracteurs la rendraient encore meilleure p\u00e9dagogiquement.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.8,
+          "clarity": 0.9,
+          "overall": 0.9,
+          "_token_usage": {
+            "prompt_tokens": 2343,
+            "completion_tokens": 2870,
+            "total_tokens": 5213
+          }
+        },
+        "timestamp": "2026-01-07T17:03:43.010074"
+      }
+    },
+    {
+      "question_id": "q_0027",
+      "question": "Quel type d'actif mentionn\u00e9 ci\u2011dessous ne peut pas \u00eatre d\u00e9tenu dans un REER?",
+      "options": {
+        "A": "FNB/ETF adoss\u00e9s \u00e0 l'immobilier plut\u00f4t que d\u00e9tention directe (placement non admissible)",
+        "B": "Actions de soci\u00e9t\u00e9s priv\u00e9es non cot\u00e9es d\u00e9tenues directement par le titulaire (placement non admissible)",
+        "C": "Pr\u00eats hypoth\u00e9caires d\u00e9tenus dans le REER, m\u00eame s'ils portent sur des immeubles tiers (placement non admissible)",
+        "D": "Biens meubles d\u00e9termin\u00e9s tels que \u0153uvres d'art, bijoux ou collection de vin (placements non admissibles)."
+      },
+      "correct_answer": "D",
+      "concept_tested": "\u00c9ligibilit\u00e9 des placements dans un REER \u2014 identification des placements non admissibles.",
+      "difficulty_notes": "Exige la connaissance pr\u00e9cise des cat\u00e9gories d'actifs admissibles vs non admissibles; les candidats peuvent confondre objets de valeur avec placements alternatifs admissibles.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion entre propri\u00e9t\u00e9 directe d'immeuble (souvent non admissible) et instruments cot\u00e9s adoss\u00e9s \u00e0 l'immobilier."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Rappelle la r\u00e8gle sur investissements li\u00e9s/parties li\u00e9es, appliqu\u00e9e \u00e0 tort comme interdiction g\u00e9n\u00e9rale des actions priv\u00e9es."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Oublie l'exception des pr\u00eats hypoth\u00e9caires arm's length; un candidat peut g\u00e9n\u00e9raliser l'interdiction des pr\u00eats \u00e0 parties li\u00e9es."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:57:10.095978",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Les biens meubles d\u00e9termin\u00e9s (\u0153uvres d'art, bijoux, collections de vin) sont des biens personnels tangibles non admis dans un REER parce qu'ils sont difficiles \u00e0 \u00e9valuer, susceptibles d'usage personnel et posent des probl\u00e8mes de conservation et de contr\u00f4le fiscal. Le concept test\u00e9 est l'admissibilit\u00e9 des placements : un REER n'accepte que des instruments transmissibles et \u00e9valuables de fa\u00e7on objective, ce qui exclut ces biens personnels.\n\nPourquoi A est incorrecte: Les FNB/ETF adoss\u00e9s \u00e0 l'immobilier sont des titres n\u00e9goci\u00e9s repr\u00e9sentant un fonds et sont g\u00e9n\u00e9ralement admissibles dans un REER, contrairement \u00e0 la d\u00e9tention directe d'immeuble.\nPourquoi B est incorrecte: Les actions de soci\u00e9t\u00e9s priv\u00e9es non cot\u00e9es ne sont pas automatiquement interdites et peuvent \u00eatre d\u00e9tenues dans un REER si elles sont \u00e9valuables et qu'il n'y a pas d'op\u00e9rations avec une personne li\u00e9e violant les r\u00e8gles.\nPourquoi C est incorrecte: Des pr\u00eats hypoth\u00e9caires peuvent figurer dans un REER (p. ex. hypoth\u00e8ques priv\u00e9es) \u00e0 condition qu'ils respectent les exigences d'\u00e9valuation, de documentation et d'absence d'op\u00e9rations interdites.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.334546",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est pertinente pour un examen sur l'admissibilit\u00e9 des placements dans un REER et utilise une terminologie professionnelle appropri\u00e9e. La bonne r\u00e9ponse (D) est correcte et l'explication fournie est globalement claire et p\u00e9dagogique. D\u00e9tails par crit\u00e8re :\n\n1) Alignement du contenu (0.95) : La question est directement li\u00e9e au sujet attendu (actifs admissibles/non admissibles dans un REER). La formulation est professionnelle. La seule r\u00e9serve mineure est la pr\u00e9sence, dans la version fournie, d'encodages JSON pour les caract\u00e8res accentu\u00e9s (p. ex. \"\\u00e9\") \u2014 cela n'affecte pas le fond mais doit \u00eatre corrig\u00e9 pour la pr\u00e9sentation finale.\n\n2) Calibration de la difficult\u00e9 (0.80) : La question exige plus que du simple rep\u00e9rage d'un mot\u2011cl\u00e9 parce que plusieurs options requi\u00e8rent une nuance (ex. diff\u00e9rence entre d\u00e9tention directe d'immobilier et FNB immobiliers; conditions sur actions priv\u00e9es ou pr\u00eats hypoth\u00e9caires). Elle reste accessible en 60\u201390 secondes, adapt\u00e9e au format examinal.\n\n3) Ciblage des comp\u00e9tences cognitives (0.80) : Le candidat doit appliquer des r\u00e8gles d'admissibilit\u00e9 et proc\u00e9der par \u00e9limination \u2014 c'est davantage de l'application/raisonnement que du pur rappel. Pas de calcul requis.\n\n4) Qualit\u00e9 des distracteurs (0.90) : Les distracteurs sont plausibles et refl\u00e8tent des erreurs courantes (confusion entre ETF immobilier et d\u00e9tention directe, m\u00e9connaissance des conditions entourant actions priv\u00e9es ou pr\u00eats hypoth\u00e9caires). Ils ne sont pas absurdes et sont bien formul\u00e9s.\n\n5) Pr\u00e9cision num\u00e9rique/computationnelle (1.00) : Non applicable ici (aucun calcul requis) ; aucune erreur de donn\u00e9es chiffr\u00e9es.\n\n6) R\u00e9alisme et contexte professionnel (1.00) : Question r\u00e9aliste et professionnelle pour le domaine r\u00e9glementaire canadien.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.95) : Pas de formulation trompeuse \u00e9vidente, pas d'absolus abusifs, longueur des options comparable. L'usage r\u00e9p\u00e9titif de la parenth\u00e8se \"(placement non admissible)\" dans les distracteurs est coh\u00e9rent et n'introduit pas de pattern nuisible.\n\n8) Qualit\u00e9 de l'explication (0.90) : L'explication principale (pourquoi D est correcte) est claire et p\u00e9dagogique. Les justifications pour les distracteurs sont utiles ; elles pourraient cependant \u00eatre l\u00e9g\u00e8rement plus pr\u00e9cises (par ex. pr\u00e9ciser les conditions d'admissibilit\u00e9 des actions priv\u00e9es et des pr\u00eats hypoth\u00e9caires \u2014 liens de d\u00e9pendance, exigences de valorisation/documentation).\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.90) : Formulation en bon fran\u00e7ais ; compr\u00e9hensible. Comme mentionn\u00e9, corriger les s\u00e9quences d'\u00e9chappement d'Unicode pour les accents dans le rendu final. Il n'y a aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou \u00ab mat\u00e9riel \u00bb.\n\nConclusion : La question est appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne et m\u00e9rite d'\u00eatre approuv\u00e9e apr\u00e8s quelques petites am\u00e9liorations de forme et de pr\u00e9cision p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2303,
+            "completion_tokens": 2496,
+            "total_tokens": 4799
+          }
+        },
+        "timestamp": "2026-01-07T17:04:05.803523"
+      }
+    },
+    {
+      "question_id": "q_0028",
+      "question": "Marc n\u2019a plus de droits de cotisation CELI inutilis\u00e9s. En avril, il retire 10 000 $ de son CELI puis, en novembre de la m\u00eame ann\u00e9e, il remet ces 10 000 $. Quelle est la bonne conduite ou cons\u00e9quence \u00e0 expliquer \u00e0 Marc ?",
+      "options": {
+        "A": "La p\u00e9nalit\u00e9 de 1 % par mois ne s'applique qu'aux exc\u00e9dents persistants au-del\u00e0 de 30 jours; si Marc replace les 10 000 $ avant la fin du mois, il n'encourra pas la charge mensuelle.",
+        "B": "Il aurait d\u00fb attendre l\u2019ann\u00e9e civile suivante pour remettre les 10 000 $; en les remettant la m\u00eame ann\u00e9e il risque une p\u00e9nalit\u00e9 de 1 % par mois sur le montant exc\u00e9dentaire.",
+        "C": "Les retraits d'un CELI recr\u00e9ent imm\u00e9diatement la marge de cotisation; Marc peut donc remettre les 10 000 $ la m\u00eame ann\u00e9e sans p\u00e9nalit\u00e9, car le retrait augmente son plafond disponible.",
+        "D": "Verser les 10 000 $ dans un REER la m\u00eame ann\u00e9e, en supposant que les droits REER reportables compenseront l\u2019exc\u00e8s CELI et \u00e9viteront des p\u00e9nalit\u00e9s associ\u00e9es au d\u00e9passement."
+      },
+      "correct_answer": "B",
+      "concept_tested": "R\u00e8gles de cotisation et p\u00e9nalit\u00e9s du CELI (recontribution la m\u00eame ann\u00e9e apr\u00e8s retrait).",
+      "difficulty_notes": "Trompeur car les clients pensent souvent pouvoir replacer imm\u00e9diatement un retrait; le point cl\u00e9 est le calendrier des droits de cotisation (ann\u00e9e civile suivante).",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confusion entre r\u00e8gles REER et CELI\u00a0: un candidat peut croire que les droits REER reportables peuvent corriger un d\u00e9passement CELI."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Mauvaise hypoth\u00e8se sur le d\u00e9lai d'application des p\u00e9nalit\u00e9s\u00a0: on peut penser qu'un d\u00e9lai de tol\u00e9rance \u00e9vite les mois de p\u00e9nalit\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Erreur fr\u00e9quente\u00a0: beaucoup pensent que la marge de cotisation est r\u00e9tablie imm\u00e9diatement apr\u00e8s un retrait, permettant une recontribution la m\u00eame ann\u00e9e."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:59:40.823866",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. En retirant 10 000 $ en avril puis en les remettant en novembre de la m\u00eame ann\u00e9e alors qu'il n'avait pas de droits disponibles, Marc a cr\u00e9\u00e9 une cotisation exc\u00e9dentaire; les retraits ne r\u00e9tablissent l'espace de cotisation qu'au d\u00e9but de l'ann\u00e9e civile suivante, donc la somme remise est assujettie \u00e0 la p\u00e9nalit\u00e9 de 1 % par mois sur l'exc\u00e9dent jusqu'\u00e0 son retrait ou jusqu'\u00e0 ce que le plafond soit r\u00e9tabli l'ann\u00e9e suivante. Cela illustre la r\u00e8gle fondamentale du CELI sur la reconstitution de la marge et le calcul des p\u00e9nalit\u00e9s. Pourquoi D est incorrecte: Les droits REER sont distincts et ne compensent pas un exc\u00e8s de cotisation au CELI. Pourquoi A est incorrecte: Il n'y a pas de p\u00e9riode de gr\u00e2ce de 30 jours; la p\u00e9nalit\u00e9 s'applique pour chaque mois civil o\u00f9 subsiste l'exc\u00e9dent. Pourquoi C est incorrecte: Les retraits n'ajoutent pas imm\u00e9diatement de marge utilisable la m\u00eame ann\u00e9e; l'espace revient l'ann\u00e9e suivante.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.335326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est bien construite et adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire canadienne. Elle porte sur une r\u00e8gle cl\u00e9 du CELI (CELI/CELI\u2014espace de cotisation reconstruit l'ann\u00e9e civile suivante et p\u00e9nalit\u00e9 de 1 % par mois en cas d'exc\u00e9dent) et utilise un sc\u00e9nario client r\u00e9aliste. Les distracteurs refl\u00e8tent des erreurs courantes et la bonne r\u00e9ponse est correctement justifi\u00e9e dans l'explication fournie.\n\nD\u00e9tails par crit\u00e8re :\n- content_alignment (0.95) : La question utilise la terminologie appropri\u00e9e (droits de cotisation, CELI, p\u00e9nalit\u00e9 1 % par mois, ann\u00e9e civile) et est directement li\u00e9e au domaine attendu pour ce type d'examen. Elle n'introduit pas de contenu hors-sujet. \n- difficulty_calibration (0.90) : Niveau de difficult\u00e9 appropri\u00e9 \u2014 n\u00e9cessite la connaissance d'une r\u00e8gle sp\u00e9cifique et son application au cas pr\u00e9sent\u00e9 (retrait en avril, remise en novembre). Temps requis raisonnable (~60\u201390 s). \n- cognitive_skill (0.85) : Teste l'application et le raisonnement (compr\u00e9hension du calendrier de reconstitution des droits et des cons\u00e9quences). Pas de calcul complexe mais exige une interpr\u00e9tation correcte de la r\u00e8gle. \n- distractor_quality (0.90) : Les distracteurs sont plausibles et bas\u00e9s sur des erreurs fr\u00e9quentes (p\u00e9riode de gr\u00e2ce inexistante, confusion avec REER, croyance que le retrait r\u00e9tablit imm\u00e9diatement l'espace). Aucun distracteur n'est manifestement absurde. \n- numerical_accuracy (1.00) : Les valeurs num\u00e9riques n\u00e9cessaires sont fournies (10 000 $; 1 % par mois) et il n'y a pas d'ambigu\u00eft\u00e9 dans l'usage des unit\u00e9s. \n- scenario_realism (1.00) : Situation cr\u00e9dible et professionnelle. Les dates (avril, novembre) posent un cas concret et r\u00e9aliste. \n- anti_pattern_detection (0.90) : Peu d'anti-mod\u00e8les pr\u00e9sents. Les options sont distinctes et la bonne r\u00e9ponse n'est pas r\u00e9v\u00e9l\u00e9e par une longueur excessive ou une formulation stylistiquement unique. \n- explanation_quality (0.95) : L'explication explique clairement pourquoi B est correcte et donne de br\u00e8ves raisons pour lesquelles les autres options sont incorrectes \u2014 p\u00e9dagogique et utile pour l'apprentissage. \n- clarity (0.95) : Langage clair et en fran\u00e7ais correct. La question et les options sont compr\u00e9hensibles et sans ambigu\u00eft\u00e9 majeure.\n\nPoints mineurs \u00e0 noter : la formulation de A \u00e9voque \u00ab 30 jours \u00bb/\u00ab fin du mois \u00bb \u2014 cela repr\u00e9sente une confusion possible pour les candidats (mais c'est acceptable comme distracteur si intentionnel). Les longueurs d'options sont l\u00e9g\u00e8rement in\u00e9gales mais cela n'affecte pas significativement la validit\u00e9 de la question.",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2466,
+            "completion_tokens": 2075,
+            "total_tokens": 4541
+          }
+        },
+        "timestamp": "2026-01-07T17:03:46.066688"
+      }
+    },
+    {
+      "question_id": "q_0029",
+      "question": "Sophie d\u00e9tient une action dans son compte non enregistr\u00e9 dont le prix de base rajust\u00e9 (PBR) est sup\u00e9rieur \u00e0 la juste valeur marchande actuelle. Elle souhaite cotiser cette action en nature \u00e0 son CELI pour conserver la position. Quelle r\u00e8gle fiscale importante doit-on lui expliquer ?",
+      "options": {
+        "A": "Une perte en capital r\u00e9sultant d\u2019une cotisation en nature au CELI ne peut pas \u00eatre d\u00e9clar\u00e9e; il faut plut\u00f4t vendre pour r\u00e9aliser la perte, cotiser le produit et, si on veut racheter le titre, attendre au moins 31 jours.",
+        "B": "Une cotisation en nature est pr\u00e9sum\u00e9e \u00eatre une disposition \u00e0 la juste valeur; la perte serait trait\u00e9e en ajustement du droit de cotisation du CELI, qu'on r\u00e9cup\u00e9rerait ensuite en retirant des titres plus tard.",
+        "C": "Traiter la cotisation en nature comme une acquisition au co\u00fbt pour le CELI permettrait de diff\u00e9rer la perte en capital; on l'utiliserait plus tard \u00e0 la disposition du CELI si on rachetait le titre apr\u00e8s 31 jours.",
+        "D": "Vendre d'abord pour r\u00e9aliser la perte, cotiser ensuite le produit au CELI et racheter le titre imm\u00e9diatement si d\u00e9sir\u00e9; la perte est alors r\u00e9alis\u00e9e et la r\u00e8gle des 31 jours ne s'appliquerait pas."
+      },
+      "correct_answer": "A",
+      "concept_tested": "R\u00e8gles relatives aux cotisations en nature au CELI et traitement des pertes en capital (et r\u00e8gle des 31 jours).",
+      "difficulty_notes": "Complexe car implique interaction entre cotisation en nature, traitement des gains/pertes en capital et la r\u00e8gle d\u2019attente de 31 jours pour \u00e9viter les pertes apparentes.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confusion entre le concept de prix de base rajust\u00e9 \u00e0 l'int\u00e9rieur d'un compte enregistr\u00e9 et le traitement fiscal des pertes; un candidat peut croire qu'on peut 'd\u00e9placer' la perte dans le CELI."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Raisonnement logique (vendre pour cristalliser la perte) mais mauvaise hypoth\u00e8se sur le d\u00e9lai de rachat; un candidat peut penser qu'une vente suffit sans consid\u00e9rer la r\u00e8gle de reprise apparente."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "M\u00e9lange de deux r\u00e8gles r\u00e9elles (disposition \u00e0 la JFM et r\u00e9tablissement du droit de cotisation apr\u00e8s retrait); un candidat averti peut confondre r\u00e9tablissement de droits et reconnaissance de pertes."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:59:40.823866",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Une cotisation en nature au CELI donne lieu \u00e0 une disposition r\u00e9put\u00e9e \u00e0 la juste valeur marchande, mais une perte ainsi r\u00e9sultante n'est pas exploit\u00e9e pour r\u00e9duire les gains imposables; pour obtenir une perte en capital utilisable, il faut vendre l'action dans un compte non-enregistr\u00e9, cotiser le produit au CELI, et si on veut racheter le titre attendre au moins 31 jours pour \u00e9viter la r\u00e8gle de perte superflue. Cela illustre les r\u00e8gles sp\u00e9cifiques sur les cotisations en nature et la pr\u00e9vention des pertes artificielles par la r\u00e8gle des 31 jours. Pourquoi C est incorrecte: on ne peut pas simplement traiter l'apport en nature comme une acquisition au co\u00fbt pour diff\u00e9rer une perte; la disposition r\u00e9put\u00e9e \u00e0 la juste valeur s'applique. Pourquoi D est incorrecte: racheter imm\u00e9diatement d\u00e9clenche la r\u00e8gle de perte superflue et annule la perte r\u00e9alis\u00e9e. Pourquoi B est incorrecte: la cotisation en nature ne cr\u00e9e pas un \u00abajustement du droit de cotisation\u00bb permettant de r\u00e9cup\u00e9rer la perte comme d\u00e9crit.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.335326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement du contenu (1.0) : La question porte directement sur une r\u00e8gle fiscale canadienne pr\u00e9cise (apports en nature au CELI/CELI et cons\u00e9quences fiscales), utilise la terminologie appropri\u00e9e (PBR, juste valeur marchande, CELI) et rel\u00e8ve clairement du programme de fiscalit\u00e9/placements r\u00e9glementaires. La formulation est en fran\u00e7ais correct et professionnelle.\n\n2) Calibration de la difficult\u00e9 (0.9) : La question exige une compr\u00e9hension et une application en plusieurs \u00e9tapes (disposition r\u00e9put\u00e9e, inutilit\u00e9 d'une perte r\u00e9sultante d'un apport en nature au CELI, strat\u00e9gie pratique pour r\u00e9aliser une perte utilisable et la r\u00e8gle des 31 jours). Ce niveau est adapt\u00e9 \u00e0 un examen r\u00e9glementaire. Elle n'est pas r\u00e9soluble par un simple mot-cl\u00e9 et devrait \u00eatre faisable en 60\u201390 secondes pour un candidat pr\u00e9par\u00e9.\n\n3) Comp\u00e9tences cognitives test\u00e9es (1.0) : La question \u00e9value l'application de r\u00e8gles fiscales, le raisonnement proc\u00e9dural et l'\u00e9limination d'options plausibles \u2014 elle cible bien l'analyse et l'\u00e9valuation plut\u00f4t que la simple m\u00e9morisation.\n\n4) Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont cr\u00e9dibles, chacun refl\u00e9tant une erreur plausible (mauvaise compr\u00e9hension de l'apport en nature, id\u00e9e erron\u00e9e d'un ajustement du droit de cotisation, confusion sur le traitement comme acquisition au co\u00fbt, m\u00e9connaissance de la r\u00e8gle des 31 jours). Ils ne sont pas absurdes, ni grammaticalement incorrects, et sont proches en longueur et style de la bonne r\u00e9ponse. Quelques formulations pourraient toutefois \u00eatre affin\u00e9es pour \u00eatre encore plus r\u00e9alistes.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : Aucune donn\u00e9e num\u00e9rique requise pour r\u00e9soudre la question ; il n'y a pas d'ambigu\u00eft\u00e9 num\u00e9rique ni d'hypoth\u00e8ses cach\u00e9es.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Le sc\u00e9nario (titulaire poss\u00e9dant un titre en compte non enregistr\u00e9 avec PBR sup\u00e9rieur \u00e0 la FMV et d\u00e9sirant transf\u00e9rer au CELI) est courant et professionnel; les contraintes pratiques (souhait de conserver la position, \u00e9viter la perte superficial) sont r\u00e9alistes.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Il n'y a pas d'antipatterns majeurs. Les options sont de longueur et de style comparables; aucun absolu trompeur. La formulation est \u00e9quilibr\u00e9e, donc faible risque d'indices non voulus.\n\n8) Qualit\u00e9 de l'explication fournie (1.0) : L'explication justifie correctement pourquoi A est la meilleure r\u00e9ponse (disposition r\u00e9put\u00e9e \u00e0 la juste valeur pour un apport en nature au CELI; perte ainsi r\u00e9sultante non utilisable; vendre et cotiser le produit puis attendre 31 jours pour racheter afin d'\u00e9viter la perte superficielle). Les justifications pour l'\u00e9limination des autres choix sont concises et p\u00e9dagogiques.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : La r\u00e9daction est claire, professionnelle et sans r\u00e9f\u00e9rences interdites. Le vocabulaire est appropri\u00e9. Un l\u00e9ger point : remplacer le terme \"perte superflue\" par \"perte superficielle\" rendrait la terminologie plus conforme \u00e0 l'usage fiscal courant.\n\nConclusion : La question est bien con\u00e7ue, p\u00e9dagogique et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle peut \u00eatre approuv\u00e9e avec quelques am\u00e9liorations mineures de formulation des distracteurs et d'un terme technique.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 1.0,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 1.0,
+          "clarity": 0.95,
+          "overall": 0.96,
+          "_token_usage": {
+            "prompt_tokens": 2463,
+            "completion_tokens": 2542,
+            "total_tokens": 5005
+          }
+        },
+        "timestamp": "2026-01-07T17:04:18.544158"
+      }
+    },
+    {
+      "question_id": "q_0030",
+      "question": "Un parent cotise 3 000 $ dans un REEE pour un b\u00e9n\u00e9ficiaire cette ann\u00e9e. Quel montant de Subvention canadienne pour l\u2019\u00e9pargne-\u00e9tudes (SCEE/CESG) sera vers\u00e9 directement dans le REEE pour cette ann\u00e9e selon le r\u00e9gime de base ?",
+      "options": {
+        "A": "400 $",
+        "B": "500 $",
+        "C": "750 $",
+        "D": "600 $"
+      },
+      "correct_answer": "B",
+      "concept_tested": "Calcul de la SCEE/CESG : 20 % de la premi\u00e8re tranche de 2 500 $ des cotisations annuelles au REEE.",
+      "difficulty_notes": "Peut induire en erreur car le montant cotis\u00e9 est sup\u00e9rieur \u00e0 la tranche \u00e9ligible; il faut se souvenir que la SCEE porte seulement sur les premiers 2 500 $ annuels (sous r\u00e9serve d\u2019autres bonifications pour faibles revenus).",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Applique 20 % \u00e0 la cotisation totale de 3 000 $ au lieu de la premi\u00e8re tranche admissible de 2 500 $."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Applique 20 % \u00e0 une tranche suppos\u00e9e de 2 000 $ (20 % \u00d7 2 000 = 400 $) en confondant la limite admissible."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond le taux de la SCEE avec un autre taux (25 %) et l\u2019applique \u00e0 3 000 $ (25 % \u00d7 3 000 = 750 $)."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T16:59:40.823866",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Le SCEE de base est \u00e9gal \u00e0 20 % de la premi\u00e8re tranche de 2 500 $ de cotisations annuelles; 20 % \u00d7 2 500 $ = 500 $ vers\u00e9s dans le REEE. Comme le parent a cotis\u00e9 3 000 $, seule la tranche admissible de 2 500 $ produit la subvention de base, le montant exc\u00e9dentaire n\u2019augmente pas la SCEE de base. Pourquoi D est incorrecte: 600 $ repr\u00e9senterait 20 % de 3 000 $ mais la subvention s\u2019applique seulement \u00e0 la premi\u00e8re tranche de 2 500 $. Pourquoi A est incorrecte: 400 $ correspond \u00e0 20 % de 2 000 $ et sous-estime la tranche admissible de 2 500 $. Pourquoi C est incorrecte: 750 $ ne d\u00e9coule pas du calcul de 20 % sur la tranche admissible (ce serait 30 % de 2 500 $), donc erron\u00e9.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T17:00:09.336326",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Question pertinente, claire et bien formul\u00e9e en fran\u00e7ais. Elle porte directement sur un point factuel et fr\u00e9quent des r\u00e9gimes enregistr\u00e9s d\u2019\u00e9pargne-\u00e9tudes (REEE/SCEE) \u2014 le calcul de la Subvention canadienne pour l\u2019\u00e9pargne-\u00e9tudes de base \u2014 et convient \u00e0 un examen de finance r\u00e9glementaire canadienne.\n\nD\u00e9tail par crit\u00e8re :\n- Alignement du contenu (1.0) : Utilise la terminologie appropri\u00e9e (REEE, SCEE/CESG, \u00ab r\u00e9gime de base \u00bb) et correspond au programme attendu sur les r\u00e8gles de subvention; pas de hors-sujet.\n- Calibration de la difficult\u00e9 (0.8) : Niveau plut\u00f4t \u00e9l\u00e9mentaire (rappel + calcul simple). Acceptable pour v\u00e9rifier la ma\u00eetrise d\u2019un point r\u00e9glementaire cl\u00e9, mais ce n\u2019est pas une question \u00e0 haute complexit\u00e9.\n- Ciblage des comp\u00e9tences cognitives (0.8) : Teste l\u2019application d\u2019une r\u00e8gle et un calcul rapide; demande un raisonnement limit\u00e9 (identifier la tranche admissible puis calculer 20 %). Convient comme question de base d\u2019examen.\n- Qualit\u00e9 des distracteurs (1.0) : Distracteurs plausibles et fond\u00e9s sur erreurs courantes (appliquer 20 % \u00e0 3 000 $, confondre tranche admissible, etc.). Pas absurdes ni incoh\u00e9rents.\n- Pr\u00e9cision num\u00e9rique (1.0) : Tous les nombres n\u00e9cessaires fournis, pas d\u2019ambigu\u00eft\u00e9 d\u2019arrondi, mauvaises r\u00e9ponses refl\u00e9tant erreurs de calcul r\u00e9elles.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario simple mais r\u00e9aliste et professionnel pour ce type de connaissances.\n- D\u00e9tection des anti-mod\u00e8les (1.0) : Pas d\u2019indices trahissant la bonne r\u00e9ponse (longueur comparable, pas d\u2019absolus), formulation \u00e9quilibr\u00e9e.\n- Qualit\u00e9 de l\u2019explication (1.0) : Explication claire et p\u00e9dagogique expliquant pourquoi la bonne r\u00e9ponse est correcte et pourquoi les distracteurs sont incorrects.\n- Clart\u00e9 (1.0) : Formulation professionnelle, compr\u00e9hensible et sans r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel \u00bb. \n\nConclusion : Question approuv\u00e9e. Elle est adapt\u00e9e pour tester la connaissance pratique de la SCEE de base dans un examen r\u00e9glementaire.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 1.0,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.96,
+          "_token_usage": {
+            "prompt_tokens": 2153,
+            "completion_tokens": 1774,
+            "total_tokens": 3927
+          }
+        },
+        "timestamp": "2026-01-07T17:04:12.703336"
+      }
+    }
+  ],
+  "total": 19,
+  "export_timestamp": "2026-01-07T17:07:12.865622"
+}

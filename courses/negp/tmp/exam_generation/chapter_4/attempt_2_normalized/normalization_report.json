@@ -1,0 +1,118 @@
+{
+  "total_questions": 2,
+  "questions_with_issues": 1,
+  "questions_with_warnings": 2,
+  "length_balanced_count": 1,
+  "answer_distribution": {
+    "A": 0,
+    "B": 1,
+    "C": 0,
+    "D": 1
+  },
+  "answer_distribution_pct": {
+    "A": 0.0,
+    "B": 50.0,
+    "C": 0.0,
+    "D": 50.0
+  },
+  "individual_reports": [
+    {
+      "question_id": "q_0001",
+      "issues_found": [
+        "length_imbalance"
+      ],
+      "fixes_applied": [
+        "randomized_answer: A -> D",
+        "updated_explanation_letters"
+      ],
+      "warnings": [
+        "Correct answer (A) is -21.7% from average - HIGH PRIORITY FIX",
+        "Option C is +23.3% from average"
+      ],
+      "length_stats_before": {
+        "lengths": {
+          "A": 47,
+          "B": 57,
+          "C": 74,
+          "D": 62
+        },
+        "average": 60.0,
+        "min": 47,
+        "max": 74,
+        "variance_pct": {
+          "A": -21.666666666666668,
+          "B": -5.0,
+          "C": 23.333333333333332,
+          "D": 3.3333333333333335
+        },
+        "within_20pct": false
+      },
+      "length_stats_after": {
+        "lengths": {
+          "A": 74,
+          "B": 57,
+          "C": 62,
+          "D": 47
+        },
+        "average": 60.0,
+        "min": 47,
+        "max": 74,
+        "variance_pct": {
+          "A": 23.333333333333332,
+          "B": -5.0,
+          "C": 3.3333333333333335,
+          "D": -21.666666666666668
+        },
+        "within_20pct": false
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "issues_found": [],
+      "fixes_applied": [
+        "randomized_answer: A -> B",
+        "updated_explanation_letters"
+      ],
+      "warnings": [
+        "Option B contains absolute terms: ['tous']"
+      ],
+      "length_stats_before": {
+        "lengths": {
+          "A": 104,
+          "B": 101,
+          "C": 99,
+          "D": 103
+        },
+        "average": 101.75,
+        "min": 99,
+        "max": 104,
+        "variance_pct": {
+          "A": 2.211302211302211,
+          "B": -0.7371007371007371,
+          "C": -2.7027027027027026,
+          "D": 1.2285012285012284
+        },
+        "within_20pct": true
+      },
+      "length_stats_after": {
+        "lengths": {
+          "A": 103,
+          "B": 104,
+          "C": 101,
+          "D": 99
+        },
+        "average": 101.75,
+        "min": 99,
+        "max": 104,
+        "variance_pct": {
+          "A": 1.2285012285012284,
+          "B": 2.211302211302211,
+          "C": -0.7371007371007371,
+          "D": -2.7027027027027026
+        },
+        "within_20pct": true
+      }
+    }
+  ],
+  "distribution_balanced": false
+}

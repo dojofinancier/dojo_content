@@ -1,0 +1,374 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marc Lewis et Carl Maier, un couple retraité avec d'importants portefeuilles enregistrés et non enregistrés, souhaitent générer un revenu après impôts substantiel tout en préservant leur capital pour leurs héritiers. Leur conseiller considère l'utilisation de produits gérés. Parmi les affirmations suivantes concernant les produits gérés, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les produits gérés comportent des frais de gestion généralement supérieurs aux fonds négociés en bourse (FNB).",
+        "B": "Les produits gérés nécessitent une gestion active continue par l'investisseur pour maintenir l'allocation d'actifs désirée.",
+        "C": "Les produits gérés offrent une diversification automatique mais génèrent toujours des gains en capital imposables annuellement.",
+        "D": "Les produits gérés conviennent uniquement aux personnes fortunées et ne sont pas accessibles aux petits investisseurs."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. L'affirmation selon laquelle les produits gérés conviennent uniquement aux personnes fortunées est INCORRECTE, ce qui en fait la bonne réponse à cette question. Les produits gérés, historiquement réservés aux investisseurs fortunés, sont maintenant accessibles à la plupart des investisseurs grâce à des minimums d'investissement réduits. Cette démocratisation permet aux petits investisseurs de bénéficier de la gestion professionnelle et de la diversification qu'offrent ces produits.",
+      "concept_tested": "Accessibilité et caractéristiques des produits gérés",
+      "difficulty_notes": "Le candidat doit reconnaître l'évolution historique de l'accessibilité des produits gérés et distinguer cette affirmation incorrecte des caractéristiques actuelles du marché.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les caractéristiques fiscales des produits gérés avec celles des fonds communs qui distribuent obligatoirement les gains en capital, sans reconnaître que certains produits gérés permettent un report d'impôt."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que tous les produits d'investissement exigent une gestion active de la part de l'investisseur, sans comprendre que les produits gérés offrent justement une gestion professionnelle déléguée."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait connaître les structures de frais comparatives mais appliquer incorrectement cette connaissance en pensant que cela rend l'affirmation incorrecte, alors que c'est généralement vrai et ne répond pas à la question sur l'accessibilité."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:48:47.188066",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.324216",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Qu'est-ce qu'un produit géré selon sa définition fondamentale?",
+      "options": {
+        "A": "Un regroupement de plusieurs investisseurs qui confient leur capital à une société de gestion, laquelle investit dans divers actifs financiers en fonction des opportunités du marché et de l'expertise de son équipe de gestionnaires professionnels.",
+        "B": "Un bloc de capitaux regroupés et investis dans un portefeuille de titres individuels, conformément à un mandat bien précis, exécuté et surveillé par un gestionnaire professionnel moyennant des frais de gestion.",
+        "C": "Un véhicule d'investissement collectif où les investisseurs détiennent des parts proportionnelles, géré par une institution financière qui prend les décisions d'achat et de vente selon les conditions du marché et ses propres objectifs de rendement.",
+        "D": "Un compte de placement où un conseiller financier effectue des transactions pour le compte d'un client, en sélectionnant des titres individuels selon le profil de risque et les objectifs financiers, avec rémunération basée sur les commissions de transaction."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Un produit géré repose sur trois piliers essentiels qui le distinguent des autres véhicules d'investissement: premièrement, le regroupement de capitaux provenant de multiples investisseurs; deuxièmement, l'existence d'un mandat d'investissement bien défini qui établit les paramètres et objectifs; troisièmement, la supervision continue par un gestionnaire professionnel qui est rémunéré par des frais de gestion plutôt que par commissions. Cette structure assure une gestion cohérente et transparente conforme aux attentes des investisseurs.",
+      "concept_tested": "Définition d'un produit géré",
+      "difficulty_notes": "Question de définition qui requiert la compréhension des trois composantes essentielles d'un produit géré.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette définition décrit certains aspects d'un produit géré (regroupement, gestion professionnelle) mais omet l'élément essentiel du mandat d'investissement précis qui guide les décisions du gestionnaire et les frais de gestion explicites."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette description correspond davantage à un compte de courtage discrétionnaire qu'à un produit géré, car elle met l'accent sur les transactions individuelles et la rémunération par commissions plutôt que sur les frais de gestion d'un portefeuille collectif."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette définition capture l'idée de regroupement de capitaux et de gestion professionnelle, mais ne mentionne pas le mandat d'investissement précis ni la structure de frais de gestion, éléments fondamentaux qui encadrent la relation contractuelle."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:48:49.472206",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.324216",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Une conseillère évalue si elle devrait recommander des produits gérés plutôt que des titres individuels à un client disposant d'un capital modeste. Quel facteur justifie le MIEUX l'utilisation de produits gérés dans ce contexte?",
+      "options": {
+        "A": "Les frais de gestion des produits gérés sont proportionnellement moins élevés que les commissions multiples liées à l'achat de titres individuels.",
+        "B": "Les produits gérés offrent des conseils personnalisés et un suivi régulier que le client ne pourrait obtenir en gérant lui-même des titres individuels.",
+        "C": "Le client ne dispose pas d'un capital suffisant pour acheter assez de titres individuels afin de réaliser une diversification adéquate.",
+        "D": "Le client bénéficiera d'une meilleure liquidité avec les produits gérés qu'avec un portefeuille composé de plusieurs titres individuels différents."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Un client disposant d'un capital modeste ne peut pas acquérir suffisamment de titres individuels différents pour constituer un portefeuille bien diversifié, ce qui l'exposerait à un risque de concentration important. Les produits gérés (fonds communs, FNB) permettent d'accéder à une diversification instantanée même avec des montants investis relativement faibles, en regroupant les capitaux de multiples investisseurs. Cette diversification immédiate représente le principal avantage des produits gérés pour les petits portefeuilles.",
+      "concept_tested": "Rôle des produits gérés pour la diversification des petits portefeuilles",
+      "difficulty_notes": "Le candidat doit identifier parmi plusieurs facteurs potentiels celui qui est le plus directement lié à la taille limitée du portefeuille.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les avantages de la gestion professionnelle (expertise, suivi) avec l'enjeu principal de diversification pour un petit capital."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Bien que les coûts de transaction soient une considération valide, ce n'est pas la justification principale pour un client à capital modeste, où la diversification est l'enjeu central."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que la liquidité est un avantage clé des produits gérés, mais ce n'est pas la raison fondamentale pour recommander ces produits à un client avec un capital limité."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:48:47.013915",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.325216",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Parmi les affirmations suivantes concernant les fonds négociés sur plateforme (FNP), laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les FNP sont évalués à leur valeur liquidative calculée une seule fois par jour de bourse.",
+        "B": "Les FNP offrent une diversification instantanée en détenant un panier de titres sous-jacents.",
+        "C": "Les FNP peuvent être achetés et vendus sans frais de transaction dans certains comptes.",
+        "D": "Les FNP sont négociés en temps réel tout au long de la journée de bourse, comme les actions ordinaires."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les FNP (fonds négociés sur plateforme) sont effectivement négociés à la valeur liquidative établie à la clôture du marché chaque jour, et NON en temps réel. Cette affirmation est donc INCORRECTE, ce qui en fait la bonne réponse à la question posée. Cette caractéristique distingue fondamentalement les FNP des FNB (fonds négociés en bourse), qui eux se négocient en continu durant les heures de bourse comme des actions ordinaires.",
+      "concept_tested": "Caractéristiques distinctives des fonds négociés sur plateforme (FNP)",
+      "difficulty_notes": "Confusion fréquente entre FNP et FNB en raison de leur cotation en bourse; les candidats doivent comprendre que le mécanisme de tarification diffère fondamentalement.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette affirmation décrit correctement les FNB (fonds négociés en bourse), que les candidats peuvent confondre avec les FNP. Les deux acronymes similaires créent une confusion fréquente."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette caractéristique s'applique davantage aux fonds communs de placement sans frais d'acquisition. Les candidats peuvent confondre les structures de frais des différents véhicules de placement."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette affirmation est en fait VRAIE pour les FNP, ce qui rend ce distracteur piégeux. Les candidats qui connaissent cette caractéristique distinctive pourraient la sélectionner en cherchant une affirmation incorrecte."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:49:14.716865",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.325216",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0005",
+      "question": "Quelle est la principale distinction entre un fonds de fonds et un compte intégré en gestion distincte?",
+      "options": {
+        "A": "Le fonds de fonds exige des frais de gestion moins élevés grâce aux économies d'échelle, alors que le compte intégré en gestion distincte impose des frais multiples en raison de la gestion personnalisée et du choix de gestionnaires.",
+        "B": "Le fonds de fonds offre une diversification supérieure en combinant plusieurs styles de gestion sous une seule structure, alors que le compte intégré en gestion distincte se limite à un seul gestionnaire et une seule stratégie d'investissement.",
+        "C": "Le compte intégré en gestion distincte regroupe plusieurs fonds communs de placement dans un seul compte, tandis que le fonds de fonds permet au client de sélectionner directement les titres individuels selon ses préférences personnelles.",
+        "D": "Le compte intégré en gestion distincte permet au client de détenir des titres individuels et de choisir son gestionnaire de portefeuille, alors que le fonds de fonds détient uniquement d'autres produits gérés sans personnalisation."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le compte intégré en gestion distincte se caractérise par la détention directe de titres individuels au nom du client et la possibilité pour ce dernier de choisir son gestionnaire de portefeuille, offrant ainsi une personnalisation maximale. En revanche, le fonds de fonds investit dans d'autres produits gérés (fonds communs, fonds distincts) sans que l'investisseur ne détienne directement les titres sous-jacents ni ne puisse personnaliser les choix de gestion. Cette distinction fondamentale reflète deux niveaux différents de personnalisation et de contrôle pour l'investisseur.",
+      "concept_tested": "Distinction entre les types de produits intégrés",
+      "difficulty_notes": "Requiert de comprendre les différences structurelles et le niveau de personnalisation offert par chaque type de produit intégré.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'avantage de diversification du fonds de fonds avec une limitation du compte intégré, alors que ce dernier peut aussi combiner plusieurs gestionnaires"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait inverser les caractéristiques des deux produits, confondant lequel offre la détention directe de titres versus l'investissement dans des produits gérés"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait appliquer le principe des économies d'échelle au mauvais produit, alors que le fonds de fonds implique généralement des frais superposés plus élevés"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:49:18.038121",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.326216",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Un client disposant de 50 000 $ souhaite investir dans des obligations internationales, mais son courtier ne peut pas exécuter d'ordres sur les marchés étrangers. Quelle solution parmi les produits gérés répond le mieux à son besoin d'accès aux titres étrangers tout en minimisant les coûts d'opération?",
+      "options": {
+        "A": "Un fonds commun de placement constitué de titres étrangers, car il offre accès aux marchés internationaux, permet des investissements réguliers à faible coût et résout le problème d'exécution d'ordres à l'étranger.",
+        "B": "Un contrat de fonds distincts investis dans des obligations étrangères, car il combine l'accès aux marchés internationaux avec une garantie du capital, justifiant ainsi les frais de gestion plus élevés.",
+        "C": "Un fonds négocié en bourse (FNB) d'obligations internationales, car bien qu'il offre accès aux marchés étrangers, les frais de courtage à chaque transaction augmentent les coûts d'opération pour des investissements réguliers.",
+        "D": "Un compte géré distinctement avec mandat d'investissement international, car il offre une gestion personnalisée des titres étrangers et permet au gestionnaire d'exécuter directement les ordres sur les marchés internationaux."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les fonds communs de placement permettent aux investisseurs d'accéder aux marchés internationaux sans que leur courtier n'ait à exécuter des ordres à l'étranger, puisque le gestionnaire du fonds s'en charge. De plus, ils permettent des investissements réguliers sans frais de courtage à chaque transaction, minimisant ainsi les coûts d'opération. Avec 50 000 $, le fonds commun est également accessible, contrairement aux comptes gérés qui exigent généralement des montants minimaux beaucoup plus élevés.",
+      "concept_tested": "Avantages des produits gérés pour l'accès aux marchés étrangers",
+      "difficulty_notes": "Le candidat doit intégrer plusieurs facteurs: taille du capital, accès aux marchés étrangers, et frais d'opérations pour identifier la solution optimale.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire qu'un compte géré résout le problème d'accès aux marchés étrangers, sans considérer que le montant de 50 000 $ est insuffisant pour ce type de produit et que les coûts seraient prohibitifs."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait reconnaître que les FNB donnent accès aux marchés internationaux, mais ne pas réaliser que pour des investissements réguliers, les frais de courtage répétés rendent cette solution moins avantageuse qu'un fonds commun."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que les garanties des fonds distincts justifient leurs frais plus élevés, sans considérer que l'objectif principal est de minimiser les coûts d'opération, pas d'obtenir des garanties."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:49:16.670603",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.326216",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0007",
+      "question": "Un conseiller explique à un client les caractéristiques des FNB synthétiques. Parmi les affirmations suivantes, laquelle décrit correctement une particularité distinctive des FNB synthétiques?",
+      "options": {
+        "A": "Les FNB synthétiques détiennent les mêmes titres que l'indice de référence, mais utilisent également des swaps pour améliorer les rendements et réduire l'erreur de suivi.",
+        "B": "Les FNB synthétiques ne détiennent pas les mêmes sous-jacents que l'indice suivi et utilisent des produits dérivés comme les swaps pour reproduire le rendement de l'indice.",
+        "C": "Les FNB synthétiques détiennent un panier de titres différents de l'indice mais corrélés, ce qui permet de réduire les coûts de transaction et d'améliorer la liquidité.",
+        "D": "Les FNB synthétiques utilisent la vente à découvert et l'effet de levier pour reproduire le rendement inverse de l'indice sans détenir les titres sous-jacents."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les FNB synthétiques se distinguent par leur méthode de réplication qui repose sur des produits dérivés, principalement des contrats de swap, plutôt que sur la détention physique des actifs composant l'indice. Cette structure implique que les avoirs sont notionnels et non réels, contrairement aux FNB classiques « en nature » qui détiennent physiquement les titres sous-jacents. Cette particularité crée également un risque de contrepartie spécifique aux FNB synthétiques.",
+      "concept_tested": "Caractéristiques distinctives des FNB synthétiques versus FNB classiques",
+      "difficulty_notes": "La difficulté réside dans la distinction entre les FNB synthétiques et classiques, et la compréhension du concept d'avoirs notionnels versus réels. Les candidats peuvent confondre avec d'autres types de FNB utilisant des dérivés.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les FNB synthétiques avec les FNB optimisés qui détiennent physiquement des titres tout en utilisant des produits dérivés pour améliorer la performance, alors que les FNB synthétiques ne détiennent pas les actifs sous-jacents."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les FNB synthétiques avec les FNB inversés ou à effet de levier qui utilisent des produits dérivés pour amplifier les rendements, alors que les FNB synthétiques visent simplement à répliquer l'indice."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait penser aux FNB à réplication par échantillonnage qui détiennent un sous-ensemble représentatif de titres physiques, mais les FNB synthétiques utilisent des swaps plutôt qu'un échantillonnage de titres réels."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:49:35.275349",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:49:35.327216",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 7,
+  "timestamp": "2026-01-09T12:49:35.327216",
+  "normalization_stats": {
+    "length_balanced": 7,
+    "distribution_balanced": false
+  }
+}

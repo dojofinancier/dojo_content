@@ -1,0 +1,160 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la distinction fondamentale entre les renseignements exigés par le processus d'ouverture de compte standard et ceux nécessaires à une gestion de patrimoine complète?",
+      "options": {
+        "A": "Les renseignements d'ouverture de compte servent à établir l'identité du client et à respecter les obligations en matière de lutte contre le blanchiment d'argent, tandis que la gestion de patrimoine se concentre sur l'analyse des objectifs de placement à court terme et la tolérance au risque déclarée par le client.",
+        "B": "Les renseignements d'ouverture de compte visent à documenter la situation financière actuelle pour établir un profil d'investisseur conforme, tandis que la gestion de patrimoine exige une analyse détaillée des états financiers, des déclarations fiscales et des documents juridiques pour proposer des stratégies fiscalement avantageuses.",
+        "C": "Les renseignements d'ouverture de compte constituent un minimum réglementaire pour évaluer la convenance des transactions, tandis que la gestion de patrimoine exige une compréhension exhaustive de la situation financière globale du client, incluant ses buts profonds et ses préoccupations non exprimées.",
+        "D": "Les renseignements d'ouverture de compte permettent de satisfaire aux obligations de connaissance du client prescrites par les autorités réglementaires, tandis que la gestion de patrimoine nécessite des informations complémentaires sur les produits financiers déjà détenus et les rendements historiques des placements antérieurs du client."
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les renseignements d'ouverture de compte représentent le seuil minimal imposé par la réglementation pour évaluer la convenance des opérations proposées au client. En revanche, la gestion de patrimoine va bien au-delà de ces exigences minimales en nécessitant une compréhension holistique et approfondie de la situation financière globale du client. Le conseiller doit découvrir les motivations profondes, les préoccupations non verbalisées et les objectifs réels du client qui ne sont pas toujours exprimés lors du processus standard d'ouverture de compte.",
+      "concept_tested": "Distinction entre exigences réglementaires minimales et processus de connaissance approfondie du client",
+      "difficulty_notes": "La question teste la compréhension que la conformité réglementaire minimale diffère des exigences d'un conseil en gestion de patrimoine de qualité.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette option confond les exigences réglementaires d'identification avec l'évaluation de convenance, et réduit incorrectement la gestion de patrimoine à une analyse superficielle des objectifs de placement sans reconnaître la dimension exhaustive et exploratoire de la connaissance approfondie du client."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette option reconnaît correctement la dimension réglementaire de l'ouverture de compte, mais confond la connaissance approfondie requise pour la gestion de patrimoine avec une simple collecte d'informations sur les produits détenus, négligeant l'aspect psychologique et holistique de la compréhension du client."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette option inverse partiellement la logique en suggérant que l'ouverture de compte requiert une documentation complète, et réduit la gestion de patrimoine à une optimisation fiscale et administrative, omettant la dimension relationnelle et la compréhension profonde des besoins non exprimés du client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:07:58.750733",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:08:20.578850",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente plusieurs problèmes importants qui compromettent sa qualité pour un examen de finance réglementaire canadienne:\n\n**Alignement du contenu (0.6):** La distinction entre les exigences d'ouverture de compte et la gestion de patrimoine est conceptuellement valide, mais la question manque de précision réglementaire. En finance réglementaire canadienne (ACVM, CIRO), les termes spécifiques comme \"connaissance du client\", \"profil d'investisseur\" et \"convenance\" ne sont pas utilisés de manière suffisamment rigoureuse. La bonne réponse (C) introduit le concept de \"préoccupations non exprimées\" qui est subjectif et non réglementairement défini.\n\n**Calibration de la difficulté (0.65):** La question demande une distinction conceptuelle, mais elle repose davantage sur l'interprétation et l'opinion que sur l'application de règles claires. Le temps requis est acceptable (≈70 secondes), mais le raisonnement n'est pas suffisamment rigoureux pour un examen réglementaire.\n\n**Compétences cognitives (0.7):** La question demande une analyse comparative, ce qui est approprié. Cependant, elle ne teste pas vraiment l'application réglementaire ou le calcul, seulement la compréhension conceptuelle.\n\n**Qualité des distracteurs (0.55):** Les distracteurs A, B et D sont problématiques:\n- A confond \"gestion de patrimoine\" avec \"objectifs à court terme\", ce qui est factuellement erroné plutôt que basé sur une erreur courante\n- B est partiellement correct (la gestion de patrimoine exige effectivement l'analyse des états financiers), mais présente une fausse dichotomie\n- D est également partiellement correct et pourrait être une réponse valide selon certains cadres réglementaires canadiens\nLes distracteurs ne reflètent pas des erreurs typiques de candidats mais plutôt des formulations incorrectes.\n\n**Réalisme du scénario (0.65):** La distinction entre \"minimum réglementaire\" et \"compréhension holistique\" est valide professionnellement, mais l'exemple des \"préoccupations non verbalisées\" et des \"buts profonds\" est vague et non réglementairement défini. Cette formulation relève davantage de la psychologie du conseil que de la réglementation financière.\n\n**Détection des anti-motifs (0.5):** La bonne réponse (C) est notablement plus longue et plus détaillée que les autres options, ce qui crée un anti-motif perceptible. De plus, elle utilise un langage plus nuancé (\"préoccupations non exprimées\", \"buts profonds\") qui pourrait aider à l'identification même sans comprendre le contenu.\n\n**Qualité de l'explication (0.6):** L'explication explique pourquoi C est correcte, mais elle repose sur des concepts non réglementairement définis (\"motivations profondes\", \"préoccupations non verbalisées\", \"objectifs réels\"). L'explication ne fait pas référence aux normes réglementaires canadiennes spécifiques (ACVM, CIRO) et reste vague. Elle ne résout pas non plus les raisons pour lesquelles les autres options sont incorrectes.\n\n**Clarté (0.7):** La question est compréhensible mais utilise une terminologie imprécise. L'absence de contexte réglementaire spécifique rend le français correct mais manque de rigueur professionnelle.",
+        "scores": {
+          "content_alignment": 0.6,
+          "difficulty_calibration": 0.65,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.65,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.6,
+          "clarity": 0.7,
+          "overall": 0.64,
+          "_token_usage": {
+            "input_tokens": 3005,
+            "output_tokens": 1636
+          }
+        },
+        "timestamp": "2026-01-09T12:08:35.154271",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Parmi les affirmations suivantes concernant les obligations des conseillers en vertu de la LRPCFAT, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les conseillers doivent vérifier l'identité de leurs clients avant d'ouvrir un compte.",
+        "B": "Les courtiers en placement doivent déclarer les opérations douteuses à CANAFE.",
+        "C": "Les entités réglementées doivent tenir des registres pendant au moins cinq ans.",
+        "D": "Les courtiers exécutants doivent évaluer la convenance de chaque transaction pour tous leurs clients."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Les courtiers exécutants bénéficient d'une exemption aux obligations de convenance car ils ne fournissent que des services d'exécution d'ordres sans formuler de recommandations. Cette exemption est logique puisque l'évaluation de la convenance s'applique lorsqu'un conseiller recommande un produit, ce qui n'est pas le cas d'un courtier exécutant. Les autres affirmations représentent de véritables obligations sous la LRPCFAT.",
+      "concept_tested": "Exemptions des courtiers exécutants aux obligations de convenance",
+      "difficulty_notes": "Question piège qui teste la connaissance d'une exception importante aux règles de convenance, souvent confondue avec les obligations générales de vérification d'identité qui s'appliquent à tous.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les obligations de la LRPCFAT (lutte contre le blanchiment d'argent et le financement du terrorisme) avec les obligations générales de connaissance du client en valeurs mobilières."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est correcte et représente une véritable obligation de la LRPCFAT, mais la question cherche l'affirmation INCORRECTE, ce qui peut piéger les candidats qui ne lisent pas attentivement."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette obligation de conservation des documents est réelle sous la LRPCFAT, mais comme elle est correcte, un candidat pourrait ne pas réaliser que la question demande l'affirmation INCORRECTE."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:07:55.334294",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:08:20.578850",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente plusieurs faiblesses qui compromettent sa qualité pour un examen de finance réglementaire canadienne:\n\n1. **Alignement au contenu (0.7):** La question fait référence à la LRPCFAT (Loi sur le recyclage des produits de la criminalité et du financement des activités terroristes) et utilise une terminologie appropriée. Cependant, l'absence de contexte de chapitre source rend difficile la vérification complète de l'alignement avec un programme d'études spécifique.\n\n2. **Calibration de la difficulté (0.6):** La question nécessite une connaissance factuelle des exemptions réglementaires, mais manque de complexité pour un examen professionnel. Elle ne teste pas l'application multifacette ou le raisonnement analytique profond. Un candidat bien préparé peut répondre rapidement en identifiant l'exception connue sans processus élaboré.\n\n3. **Compétences cognitives (0.65):** Bien que le format \"trouver l'incorrect\" force une logique d'élimination, la question teste principalement la mémorisation factuelle plutôt que l'application ou l'analyse. L'option D est une exception réglementaire qui doit être simplement connue; elle ne demande pas d'interpréter une situation complexe.\n\n4. **Qualité des distracteurs (0.55):** C'est le point faible majeur. Les options A, B et C sont toutes correctes et présentent des obligations réelles de la LRPCFAT. Cependant:\n   - L'option A (vérification d'identité) est très basique et générale\n   - L'option B (déclaration des opérations douteuses) est spécifique et juste\n   - L'option C (conservation des registres pendant 5 ans) est spécifique et juste\n   - L'option D énonce une affirmation général (tous les clients) qui crée l'incorrect\n   Les distracteurs ne reflètent pas suffisamment les erreurs courantes des candidats; ils sont simplement des obligations correctes énumérées.\n\n5. **Précision numérique (1.0):** S'applique partiellement - pas de données numériques requises. La référence aux \"cinq ans\" est précise.\n\n6. **Réalisme du scénario (0.65):** La question utilise un format conceptuel valide (\"trouver l'incorrect\"), mais les affirmations manquent de profondeur professionnelle. Elles sont énumérées plutôt que présentées dans un contexte professionnel réaliste. Un scénario impliquant des décisions ou des situations concrètes serait plus pertinent.\n\n7. **Détection des anti-modèles (0.7):** Les longueurs des options sont relativement cohérentes. L'option D n'est pas notablement plus longue. Aucun pattern de réponse détecté. Cependant, l'utilisation du mot absolu \"tous\" dans l'option D (\"tous leurs clients\") crée une faiblesse stylistique mineure.\n\n8. **Qualité de l'explication (0.75):** L'explication clarifie correctement pourquoi D est incorrect en mentionnant l'exemption des courtiers exécutants et en expliquant la logique (services d'exécution seulement sans recommandations). Elle aide à comprendre le concept. Cependant, elle ne fournit pas une validation pédagogique des distracteurs, ce qui affaiblit légèrement la valeur d'apprentissage.\n\n9. **Clarté (0.8):** La question et les options sont claires et bien formulées en français. Aucune référence problématique au \"texte source\" détectée. La langue est professionnelle et appropriée.\n\n**Problème principal:** La question teste surtout une exemption réglementaire spécifique qu'un candidat doit mémoriser, plutôt que d'appliquer des principes ou d'analyser des situations. Pour un examen professionnel en finance réglementaire, on attend davantage de raisonnement analitique et d'application pratique.",
+        "scores": {
+          "content_alignment": 0.7,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.65,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.65,
+          "anti_pattern_detection": 0.7,
+          "explanation_quality": 0.75,
+          "clarity": 0.8,
+          "overall": 0.69,
+          "_token_usage": {
+            "input_tokens": 2745,
+            "output_tokens": 1797
+          }
+        },
+        "timestamp": "2026-01-09T12:08:38.889955",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 2,
+  "timestamp": "2026-01-09T12:08:38.889955",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

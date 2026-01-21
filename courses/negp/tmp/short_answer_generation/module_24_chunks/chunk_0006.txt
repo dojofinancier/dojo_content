@@ -1,0 +1,86 @@
+rement dit, il s’agit de deviner le taux de rendement exact du portefeuille et d’entrer cette valeur dans
+la partie gauche de l’équation pour arriver au résultat. Si la valeur à la fin de la période est inférieure à la valeur du
+portefeuille à la fin de la période de mesure (599 500 $ dans l’exemple qui précède), l’estimation était trop basse. Si
+la valeur à la fin de la période est supérieure au résultat, c’est que l’approximation était trop élevée. En augmentant
+ou en diminuant la valeur estimée, on finit par obtenir le bon rendement de portefeuille. Dans l’exemple précédent,
+la valeur à entrer est 13,05 %. Au lieu de deviner le taux de rendement, on peut utiliser une calculatrice financière ou
+recourir à un programme sur tableur qui emploie le même processus, mais l’exécute beaucoup plus rapidement.
+Le rendement pondéré en fonction de la valeur est fortement tributaire des apports et des retraits que le client
+effectue dans son portefeuille.
+EXEMPLE
+Comme le portefeuille A dans l’exemple précédent, le portefeuille B vaut 500 000 $ au 31 mars. Chaque mois,
+le portefeuille B renferme les mêmes titres, selon des pondérations identiques à celle du portefeuille A. Les
+rendements mensuels sont donc de 8 %, de −5 % et de 10 %. Dans cet exemple toutefois, l’épargnant effectue
+un apport de 22 500 $ le 30 avril et de 10 000 $ le 31 mai, soit une situation exactement à l’inverse de celle
+de l’exemple précédent. Le tableau 24.2 présente un résumé de la valeur du portefeuille et des mouvements de
+fonds pour le portefeuille B.
+Tableau 24.2 | Valeur et mouvements de fonds du portefeuille B
+Valeur du portefeuille avant Valeur du portefeuille après
+Date apports Apports apports
+31 mars − – 500 000 $
+30 avril 540 000 $ 22 500 $ 562 500 $
+31 mai 534 375 $ 10 000 $ 544 375 $
+30 juin 598 813 $ − −
+Bien que le portefeuille B soit composé de la même manière que le portefeuille A de l’exemple précédent, la
+valeur à la fin de la période est inférieure de près de 700 $. Cette différence est entièrement attribuable au
+fait que le deuxième épargnant a effectué l’apport le plus important juste avant mai, mois au cours duquel le
+portefeuille a connu un rendement négatif. L’apport du montant le plus faible a été effectué juste avant juin, mois
+au cours duquel le rendement a été le plus élevé. Le moment auquel les opérations ont été réalisées fait en sorte
+que le deuxième épargnant a moins bien réussi que le premier, et ce, d’un montant d’environ 700 $.
+Le rendement pondéré en fonction de la valeur (RPV) de ce portefeuille correspond à la valeur qui permet de
+résoudre l’équation suivante :
+é ê500000$´(1+ RPV)1 ú ù + ê é 22500$´(1+ RPV)0.66 ú ù + ê é 10000$´(1+ RPV)0.33 ú ù = 598813$
+ë û ë û ë û
+© CSI
+
+--- Page 12 ---
+24 • 12 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+EXEMPLE
+(suite)
+En utilisant une calculatrice financière (Sharp EL-738), suivez les étapes suivantes pour calculer le rendement
+pondéré en fonction de la valeur :
+1. D’abord, effacez toutes données antérieures en appuyant sur la touche CFi, puis sur 2ndF et CA.
+2. Ensuite, saisissez les données de mouvements de fonds suivantes :
+−500 000, puis appuyez sur DATA.
+−22 500, puis appuyez sur DATA.
+−10 000, puis appuyez sur DATA.
+598 813, puis appuyez sur DATA.
+3. Appuyez ensuite sur 2ndF CASH, puis sur 2ndF et CA.
+4. Appuyez sur COMP (pour calculer le TRI).
+Réponse : 4,0979 %
+Pour trouver la réponse à l’aide du résultat de cette période produit par la calculatrice, multipliez le résultat à la
+puissance 3, ce qui représente une période de trois mois.
+= (1 + r)n − 1
+= (1 + 0,040979)3 − 1
+= (1,040979)3 − 1
+= 1,1280 − 1
+= 0,1280 ou 12,80 %
+Le rendement pondéré en fonction de la valeur du portefeuille B est donc de 12,80 %.
+La dernière chose à mentionner à propos du rendement pondéré en fonction de la valeur est la suivante : il pose
+comme hypothèse qu’un rendement uniforme (c.-à-d., correspondant au rendement pondéré en fonction de la
+valeur) est gagné au cours de chaque période.
+RENDEMENT PONDÉRÉ DANS LE TEMPS
+Contrairement au rendement pondéré en fonction de la valeur, le rendement pondéré dans le temps élimine
+l’incidence des mouvements de fonds du portefeuille. Il ne mesure que le rendement cumulatif des placements
+composant le portefeuille. Si vous avez recommandé tous les titres du portefeuille d’un client, le rendement
+pondéré dans le temps mesure le rendement découlant de vos recommandations. Comme le moment auquel le
+client effectue un dépôt ou un retrait est indépendant de votre volonté, il ne convient pas d’employer le rendement
+pondéré en fonction de la valeur pour mesurer le rendement attribuable à vos recommandations.
+Le rendement pondéré dans le temps se calcule comme suit :
+1. À l’aide de l’équation 24.1, calculer le rendement total du portefeuille pour la période allant du début de la
+période jusqu’au moment où survient le premier mouvement de fonds. La VMD correspond à la valeur du
+portefeuille au début de la période. La VMF est égale à la valeur marchande du portefeuille immédiatement
+avant la réception du montant ajouté au compte (apport).
+2. Toujours à l’aide de l’équation 24.1, calculer le rendement total du portefeuille pour la période s’étendant du
+moment immédiatement après l’encaissement du premier apport jusqu’au moment immédiatement avant la
+© CSI
+
+--- Page 13 ---
+CHAPITRE 24 SUIVI ET ÉVALUATION DE LA PERFORMANCE DU PORTEFEUILLE 24 • 13
+réception de l’apport suivant. Dans ce cas, la VMD correspond à la valeur du portefeuille immédiatement après
+la réception de l’apport, tandis que la VMF est égale à la valeur marchande du portefeuille immédiatement
+avant la réception de l’apport suivant.
+3. Répéter ce processus jusqu’à la fin de la période de mesure du rendement. À cette étape, utiliser l’équation 24.1
+pour calculer le rendement total pour la période allant du moment immédiatement après l’encaissement du
+dernier montant retiré jusqu’à la fin de la période de mesure du rendement.
+4. Calculer le rendement pondéré dans le

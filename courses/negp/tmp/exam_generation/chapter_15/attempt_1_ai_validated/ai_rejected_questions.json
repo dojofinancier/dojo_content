@@ -1,0 +1,221 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller rencontre Michel, propriétaire d'une petite entreprise, qui lui explique avoir téléchargé un modèle de testament sur Internet qu'il a personnalisé, imprimé et signé lui-même avant son mariage. Michel croit que ce document remplace son ancien testament rédigé avant son divorce. Quelle préoccupation principale le conseiller devrait-il soulever concernant la validité de ce testament?",
+      "options": {
+        "A": "Le divorce de Michel a automatiquement révoqué son ancien testament, donc le nouveau testament téléchargé devient valide par défaut même sans formalités, puisqu'il manifeste clairement sa volonté testamentaire.",
+        "B": "Le mariage de Michel peut avoir révoqué automatiquement son testament précédent, et le nouveau testament téléchargé pourrait être invalide s'il ne respecte pas les exigences formelles requises par la loi applicable.",
+        "C": "Le testament téléchargé pourrait être invalide car Michel aurait dû le faire authentifier par notaire avant son mariage, mais son ancien testament demeure valide puisque le mariage ne révoque pas automatiquement les testaments.",
+        "D": "Michel devrait actualiser son testament après le mariage car les lois fiscales changent pour les couples mariés, et un testament rédigé avant le mariage ne reflète pas les nouvelles déductions fiscales disponibles."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Dans les provinces de common law, le mariage révoque automatiquement tout testament antérieur, sauf exceptions spécifiques. L'ancien testament de Michel est donc probablement invalide. De plus, un testament doit respecter des exigences formelles strictes (signature du testateur, présence de témoins qualifiés, etc.) pour être valide. Un testament téléchargé sur Internet et personnalisé sans supervision juridique risque de ne pas satisfaire ces exigences légales, laissant potentiellement Michel sans testament valide (intestat). Le conseiller doit recommander une consultation juridique urgente.",
+      "concept_tested": "Révocation du testament par mariage et exigences de validité d'un testament",
+      "difficulty_notes": "Requiert de comprendre l'effet juridique du mariage sur un testament existant et les risques liés aux testaments non professionnels.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'effet du divorce (qui révoque certaines dispositions en faveur de l'ex-conjoint) avec l'effet du mariage (qui révoque le testament entier), et croire qu'un nouveau testament est automatiquement valide s'il exprime une intention claire."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait correctement identifier un problème de validité formelle du nouveau testament, mais ignorer l'effet révocatoire du mariage sur l'ancien testament en common law, confondant peut-être avec les règles du droit civil québécois."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait se concentrer sur les implications fiscales du mariage plutôt que sur les exigences juridiques de validité testamentaire, appliquant des préoccupations de planification fiscale dans un contexte de validité formelle."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:30:45.742866",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:31:08.667255",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs problèmes significatifs qui la rendent inadéquate pour un examen de finance réglementaire canadienne :\n\n1. **PROBLÈME CRITIQUE - Alignement avec le contenu (0.3):** La question porte entièrement sur le droit successoral (testaments, mariage, révocation automatique, exigences formelles de rédaction de testaments). Ceci n'est PAS un sujet de finance réglementaire canadienne. Les examens de finance réglementaire (CSI, IIROC, MFDA) portent sur la réglementation des valeurs mobilières, les règles de conformité, la protection des investisseurs, les produits de placement, etc. Le droit successoral relève du droit civil/provincial et n'est pas couvert dans les programmes de certification en finance réglementaire.\n\n2. **Problème d'expertise:** Bien que la question soit bien formulée, elle teste des connaissances juridiques spécialisées (droit des successions) plutôt que des connaissances en finance réglementaire. Un conseiller en placement n'a pas besoin de maîtriser les détails techniques de la validité des testaments - il devrait recommander au client de consulter un avocat/notaire.\n\n3. **Qualité des distracteurs (0.5):** \n   - L'option A est manifestement fausse (contradiction logique : \"testament devient valide par défaut\" tout en reconnaissant le manque de formalités).\n   - L'option C mélange faux et vrai (mariage ne révoque pas dans certaines provinces, mais le conseil sur l'authentification notariale n'est pas pertinent à la question de validité).\n   - L'option D, bien que fausse, détourne la question vers des considérations fiscales qui, bien qu'indirectement liées à la finance, ne sont pas la vraie préoccupation juridique.\n   - Les distracteurs manquent de la qualité pédagogique requise : ils ne reflètent pas des erreurs de raisonnement courantes chez les candidats en finance réglementaire.\n\n4. **Explication (0.4):** L'explication, bien que techniquement exacte, ne justifie pas pourquoi les distracteurs sont incorrects. Elle ne commente pas pourquoi cette question relève de la compétence du conseiller ou comment elle s'intègre à sa responsabilité professionnelle en finance réglementaire.\n\n5. **Scénario réaliste (0.8):** Le scénario est bien construit et réaliste, mais c'est un scénario de CONSEIL JURIDIQUE, pas de finance réglementaire.\n\n6. **Difficulté calibrée (0.6):** La question demande du raisonnement multiétagé (reconnaître la révocation automatique + vérifier les exigences formelles), ce qui est approprié pour un examen. Cependant, les candidats en finance réglementaire n'auraient pas l'expertise nécessaire pour répondre sans formation juridique spécialisée.\n\nLa question test une compétence importante pour les conseillers (reconnaître les limites de leur expertise et recommander une consultation juridique), mais ce n'est pas un contenu de finance réglementaire.",
+        "scores": {
+          "content_alignment": 0.3,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.7,
+          "distractor_quality": 0.5,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.8,
+          "anti_pattern_detection": 0.6,
+          "explanation_quality": 0.4,
+          "clarity": 0.7,
+          "overall": 0.59,
+          "_token_usage": {
+            "input_tokens": 2946,
+            "output_tokens": 1341
+          }
+        },
+        "timestamp": "2026-01-09T12:31:22.774343",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Sonia vit avec une maladie débilitante et son conseiller lui recommande de préparer certains documents juridiques en urgence. Parmi les documents suivants relatifs à la planification successorale et à l'incapacité, lequel permet de désigner un substitut pour la prise de décisions concernant ses soins personnels en cas d'incapacité?",
+      "options": {
+        "A": "Une procuration relative aux soins de la personne (ou testament biologique / directives préalables en matière de soins de santé).",
+        "B": "Un mandat de protection (mandat en cas d'inaptitude) qui couvre exclusivement la gestion des affaires financières.",
+        "C": "Une procuration perpétuelle (ou procuration continue) pour gérer les finances et les biens patrimoniaux.",
+        "D": "Un testament notarié qui désigne les bénéficiaires et le liquidateur de la succession après le décès."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La procuration relative aux soins de la personne (aussi appelée testament biologique ou directives préalables en matière de soins de santé selon la juridiction) permet spécifiquement de désigner un mandataire qui prendra les décisions concernant les soins personnels et médicaux si Sonia devient incapable de les prendre elle-même. Ce document est distinct de la procuration pour les biens qui concerne uniquement les décisions financières et patrimoniales. Étant donné la maladie débilitante de Sonia, ce document est prioritaire pour assurer que ses volontés en matière de soins seront respectées.",
+      "concept_tested": "Procuration relative aux soins de la personne et planification en cas d'incapacité",
+      "difficulty_notes": "Requiert de distinguer entre la procuration pour les affaires financières et celle relative aux soins de la personne.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les candidats peuvent confondre les deux types de procuration - celle pour les biens/finances et celle pour les soins personnels, car elles sont souvent préparées ensemble dans la planification en cas d'incapacité."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le testament fait partie de la planification successorale et est souvent préparé en même temps, mais il ne prend effet qu'au décès, pas en cas d'incapacité du vivant de la personne."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un mandat de protection peut effectivement être utilisé en cas d'incapacité, mais s'il est limité aux affaires financières, il ne couvre pas les décisions relatives aux soins personnels et médicaux."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:30:42.999195",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:31:08.668287",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Validation error: JSON parse failed",
+        "scores": {},
+        "timestamp": "2026-01-09T12:32:09.668309",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Michel a rédigé un testament avant son divorce il y a trois ans, puis a téléchargé et signé un nouveau modèle de testament sur Internet juste avant son mariage avec Sonia. Quel problème juridique majeur ce nouveau testament pourrait-il poser lors de la succession?",
+      "options": {
+        "A": "Le testament en ligne pourrait être contesté pour défaut de capacité testamentaire, car Michel l'a signé juste avant son mariage, période où il pourrait être considéré sous influence indue de sa nouvelle conjointe Sonia.",
+        "B": "Le testament téléchargé sur Internet pourrait être invalide car il ne respecte pas nécessairement les exigences formelles de validité d'un testament (témoins, forme notariée selon la province), ce qui pourrait entraîner une succession ab intestat.",
+        "C": "Le divorce d'il y a trois ans a automatiquement révoqué toutes les dispositions du premier testament en faveur de l'ex-conjoint, mais le nouveau testament téléchargé pourrait créer des conflits d'interprétation entre les deux documents.",
+        "D": "Le testament est automatiquement révoqué par le mariage avec Sonia, ce qui signifie que Michel est décédé sans testament valide et que sa succession sera régie par les règles de dévolution légale de la province."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Un testament doit respecter des exigences formelles strictes pour être valide : présence de témoins qualifiés, signatures appropriées, et respect des formes légales spécifiques à chaque province (testament olographe, devant témoins, ou notarié). Un modèle téléchargé sur Internet et simplement signé sans ces formalités risque fortement d'être déclaré invalide par les tribunaux. Si le testament est invalide, la succession sera régie par les règles de dévolution ab intestat (sans testament), ce qui peut ne pas correspondre aux volontés de Michel.",
+      "concept_tested": "Validité formelle des testaments et formes requises",
+      "difficulty_notes": "Le candidat doit comprendre que la forme du testament est aussi importante que son contenu, et qu'un document informel peut mener à une distribution ab intestat contraire aux volontés du défunt.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat confond la règle de révocation automatique par mariage (qui existe dans certaines juridictions mais ne s'applique pas uniformément) avec le problème principal de validité formelle du testament"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat identifie correctement l'effet du divorce sur un testament (révocation des legs à l'ex-conjoint) mais ne reconnaît pas que le problème principal concerne la validité formelle du nouveau testament lui-même"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat confond les motifs de contestation d'un testament (capacité, influence indue) avec les exigences formelles de validité, bien que l'influence indue soit un motif valide mais non le problème principal ici"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:31:08.616057",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:31:08.669294",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente plusieurs problèmes critiques qui la rendent inappropriée pour un examen de finance réglementaire canadienne:\n\n1. **Désalignement Content (0.3):** La question porte principalement sur le droit successoral et testamentaire, qui n'est généralement pas un sujet central des examens de finance réglementaire canadienne (CSI, IIROC, etc.). Le contenu est davantage juridique que financier réglementaire. L'examen de finance réglementaire ne couvre pas typiquement les exigences formelles des testaments ou la dévolution successorale.\n\n2. **Calibration Difficile (0.5):** Bien que la question demande du raisonnement multiniveaux, elle ne teste pas les compétences spécifiques à la finance réglementaire. Pour un candidat sans formation juridique en droit civil/common law provincial, cette question est difficile mais potentiellement impossible à résoudre sans connaissances externes au programme d'examen.\n\n3. **Réalisme du Scénario (0.5):** Bien que le scénario soit réaliste, il ne reflète pas les contextes professionnels typiques d'un conseiller en finance réglementaire. Un tel professionnel n'aurait pas à conseiller sur la validité formelle des testaments personnels de clients.\n\n4. **Qualité des Distracteurs (0.4):** \n   - L'option A mentionne l'« influence indue » qui est un concept juridique valide mais elle est faible car le timing du mariage et de la signature est peu probant pour prouver l'influence.\n   - L'option C introduit une confusion entre l'effet du divorce et celui du mariage - elle est partiellement correcte (le divorce révoque certaines dispositions) mais mélange deux concepts différents.\n   - L'option D contient une affirmation partiellement correcte (le mariage peut révoquer un testament antérieur dans plusieurs provinces) mais la formulation est catégorique. Certaines provinces ont des règles différentes. Les distracteurs manquent de clarté sur les variations provinciales.\n\n5. **Explication de la Bonne Réponse (0.5):** L'explication dit que B est correcte car les modèles téléchargés « risquent fortement d'être déclarés invalides », mais cela dépend de la province et du respect des formalités minimales. L'explication ne reconnaît pas que certains modèles en ligne POURRAIENT respecter les exigences légales si correctement remplis. La réponse est trop absolue et ne tient pas compte des variations interprovinciales essentielles au droit canadien.\n\n6. **Variation Provinciale Non Adressée:** Le droit successoral varie significativement entre les provinces (Québec vs autres provinces, régimes de common law). La question et la réponse ne tiennent pas compte de ces différences critiques, ce qui est une lacune majeure pour un examen canadien.\n\n7. **Français Correct:** La question est rédigée en français correct.\n\n8. **Absence de Références au Texte Source:** La question ne mentionne pas le texte source, ce qui satisfait ce critère.",
+        "scores": {
+          "content_alignment": 0.3,
+          "difficulty_calibration": 0.5,
+          "cognitive_skill": 0.6,
+          "distractor_quality": 0.4,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.5,
+          "anti_pattern_detection": 0.6,
+          "explanation_quality": 0.5,
+          "clarity": 0.7,
+          "overall": 0.55,
+          "_token_usage": {
+            "input_tokens": 2937,
+            "output_tokens": 1410
+          }
+        },
+        "timestamp": "2026-01-09T12:31:23.472742",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 3,
+  "timestamp": "2026-01-09T12:32:09.668309",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

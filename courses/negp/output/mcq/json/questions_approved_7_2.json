@@ -1,0 +1,1662 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Marc et Carl prennent une retraite anticip\u00e9e et vous demandent s\u2019ils devraient investir la totalit\u00e9 de leurs avoirs dans des titres \u00e0 revenu fixe pour \u00e9viter toute perte de capital. Quelle recommandation professionnelle convient le mieux ?",
+      "options": {
+        "A": "Privil\u00e9gier majoritairement des obligations de haute qualit\u00e9, en combinant nominales et index\u00e9es sur l'inflation, puis convertir une part en rente viag\u00e8re pour stabiliser le capital et limiter l'exposition aux actions.",
+        "B": "Immuniser le portefeuille en alignant la dur\u00e9e des obligations sur l'horizon de retraite pour neutraliser le risque de taux \u00e0 \u00e9ch\u00e9ance, puis maintenir une forte allocation obligataire en supposant que cela prot\u00e8ge le pouvoir d'achat et la long\u00e9vit\u00e9.",
+        "C": "Construire une \u00e9chelle d'obligations correspondant aux dates de retrait et utiliser le rendement courant de la ladder pour projeter les flux n\u00e9cessaires, en supposant que ces taux se maintiendront pour financer leurs d\u00e9penses sans exposition actions.",
+        "D": "Non\u00a0: investir uniquement en titres \u00e0 revenu fixe r\u00e9duit la volatilit\u00e9 nominale mais augmente le risque d\u2019inflation, de long\u00e9vit\u00e9 et de rendement r\u00e9el insuffisant; une allocation diversifi\u00e9e ax\u00e9e sur leurs objectifs et horizon est pr\u00e9f\u00e9rable."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Trade\u2011off entre r\u00e9duction de la volatilit\u00e9 nominale et risques r\u00e9els (inflation, long\u00e9vit\u00e9, risque de manque \u00e0 gagner); gestion du risque selon le cycle de vie",
+      "difficulty_notes": "N\u00e9cessite d\u2019\u00e9quilibrer aversion au risque et besoins de revenu r\u00e9el; pi\u00e8ge courant : confondre faible volatilit\u00e9 nominale et absence de risque objectif (p. ex. inflation ou long\u00e9vit\u00e9).",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Combine des solutions r\u00e9elles (obligations index\u00e9es, rentes) et semble couvrir inflation et revenu, ce qui peut convaincre qu'une forte poche obligataire suffit."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Le raisonnement repose sur un calcul logique (cash\u2011flow matching) et les taux observ\u00e9s, ce qui para\u00eet prudent et chiffr\u00e9, mais suppose des rendements futurs constants."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "L'immunisation est une technique connue pour r\u00e9duire le risque de taux \u00e0 une \u00e9ch\u00e9ance donn\u00e9e, donc un candidat peut la consid\u00e9rer suffisante pour s\u00e9curiser la retraite."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:00:01.979471",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Investir uniquement en titres \u00e0 revenu fixe r\u00e9duit la volatilit\u00e9 nominale mais expose le couple aux risques d'inflation, de long\u00e9vit\u00e9 et de rendement r\u00e9el insuffisant sur une retraite prolong\u00e9e; une allocation diversifi\u00e9e align\u00e9e sur leurs objectifs, besoins de d\u00e9caissement et horizon est donc pr\u00e9f\u00e9rable. Le concept test\u00e9 est le compromis entre r\u00e9duction de la volatilit\u00e9 nominale et exposition aux risques r\u00e9els et de cycle de vie, d'o\u00f9 l'importance d'une strat\u00e9gie \u00e9quilibr\u00e9e plut\u00f4t que d'un positionnement 100% obligataire.\n\nPourquoi A est incorrecte: Proposer majoritairement des obligations et une conversion partielle en rente suppose que la qualit\u00e9 du cr\u00e9dit et la rente r\u00e9soudront l'inflation et la long\u00e9vit\u00e9, ce qui n\u00e9glige le besoin de rendement r\u00e9el et de flexibilit\u00e9. \nPourquoi C est incorrecte: Construire une ladder et projeter les flux sur le rendement courant suppose que ces taux se maintiendront, ignorant le risque de r\u00e9investissement, l'inflation et l'absence de croissance pour de longues retraites. \nPourquoi B est incorrecte: L'immunisation par dur\u00e9e neutralise le risque de taux \u00e0 un horizon donn\u00e9 mais n'assure pas la protection du pouvoir d'achat ni la couverture du risque de long\u00e9vit\u00e9 ni les besoins de rendement r\u00e9el.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.850428",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral\nLa question est bien con\u00e7ue pour un examen de finance de retraite : elle pr\u00e9sente un cas client simple (Marc et Carl en retraite anticip\u00e9e) et force le candidat \u00e0 \u00e9valuer des compromis entre protection du capital nominal, risque d'inflation, risque de long\u00e9vit\u00e9 et besoin de rendement r\u00e9el. La bonne r\u00e9ponse D est justifi\u00e9e et l'explication fournie est pertinente et p\u00e9dagogique.\nD\u00e9tail par crit\u00e8re\n1) Alignement avec le contenu et le programme (0.90)\n- Points forts : utilisation d'une terminologie appropri\u00e9e (rente viag\u00e8re, immunisation, ladder, inflation, long\u00e9vit\u00e9), port\u00e9e directement reli\u00e9e aux th\u00e8mes courants de gestion de retraite. Pas de r\u00e9f\u00e9rence \u00e0 un texte source interdit.\n- Am\u00e9lioration possible : si le programme cible un chapitre pr\u00e9cis, la question pourrait pr\u00e9ciser des concepts sp\u00e9cifiques (p. ex. obligations index\u00e9es, rentes, immunisation) mais ce n'est pas n\u00e9cessairement requis.\n2) Calibration de la difficult\u00e9 (0.90)\n- Points forts : demande du raisonnement multi-crit\u00e8res (inflation, long\u00e9vit\u00e9, rendement r\u00e9el, flexibilit\u00e9). Niveau adapt\u00e9 \u00e0 un examen r\u00e9glementaire (\u224860\u201390 s).\n3) Ciblage des comp\u00e9tences cognitives (0.95)\n- Points forts : test d'analyse et d'\u00e9valuation \u2014 le candidat doit peser avantages/inconv\u00e9nients et \u00e9liminer des options plausibles. Pas de mot-cl\u00e9 \u00e9vident unique.\n4) Qualit\u00e9 des distracteurs (0.90)\n- Points forts : A, B et C sont plausibles et repr\u00e9sentent des strat\u00e9gies r\u00e9alistes en revenu fixe (obligations de qualit\u00e9 + annuitisation, immunisation, laddering). Ils refl\u00e8tent erreurs ou hypoth\u00e8ses communes (surestimer la protection offerte par les obligations, pr\u00e9sumer stabilit\u00e9 des taux).\n- Remarque : l\u00e9g\u00e8res diff\u00e9rences de formulation/longueur entre options (B un peu technique/long), mais pas au point de cr\u00e9er un indice \u00e9vident.\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.00)\n- Points forts : question conceptuelle \u2014 pas de nombres requis, donc pas d'ambigu\u00eft\u00e9s num\u00e9riques ni d'hypoth\u00e8ses cach\u00e9es. C'est appropri\u00e9 pour le type de concept test\u00e9.\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (0.95)\n- Points forts : sc\u00e9nario r\u00e9aliste et professionnel. On retrouve des clients typiques et des pr\u00e9occupations cr\u00e9dibles pour une retraite anticip\u00e9e.\n- Remarque : l'absence d'informations sur tol\u00e9rance au risque, horizon exact, besoins de d\u00e9caissement ou actifs totaux n'affecte pas n\u00e9gativement la question ici (question vise \u00e0 tester un principe g\u00e9n\u00e9ral), mais pourrait \u00eatre pr\u00e9cis\u00e9e si on cherchait une recommandation tr\u00e8s cibl\u00e9e.\n7) D\u00e9tection des anti-mod\u00e8les (0.90)\n- Points forts : pas d'absolus trompeurs (\u00ab toujours \u00bb, \u00ab jamais \u00bb). Les options sont distinctes conceptuellement, pas seulement des reformulations. La longueur de D n'est pas excessivement sup\u00e9rieure.\n8) Qualit\u00e9 de l'explication (0.90)\n- Points forts : l'explication explique pourquoi D est correcte et donne br\u00e8ves raisons pour le rejet des autres options. Elle est p\u00e9dagogique et non circulaire.\n- Am\u00e9lioration possible : on pourrait \u00e9toffer l'explication pour inclure la notion d'options partielles (ex. annuitisation partielle comme compl\u00e9ment) et expliquer pourquoi A pourrait \u00eatre une strat\u00e9gie partiellement acceptable selon le profil.\n9) Clart\u00e9 et lisibilit\u00e9 (0.90)\n- Points forts : formulation en fran\u00e7ais correct, compr\u00e9hensible et professionnelle.\n- Remarque : la densit\u00e9 d'informations dans certaines options (B, C) est \u00e9lev\u00e9e; une simplification l\u00e9g\u00e8re am\u00e9liorerait la lisibilit\u00e9 sans perdre le contenu.\nConclusion\nLa question r\u00e9pond aux normes de qualit\u00e9 pour un examen de finance r\u00e9glementaire : elle cible une comp\u00e9tence d'\u00e9valuation, pr\u00e9sente des distracteurs plausibles, est r\u00e9aliste et p\u00e9dagogiquement utile. Elle peut \u00eatre approuv\u00e9e telle quelle, mais quelques am\u00e9liorations mineures rendraient la question encore meilleure.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.95,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2499,
+            "completion_tokens": 2286,
+            "total_tokens": 4785
+          }
+        },
+        "timestamp": "2026-01-07T15:17:50.125962"
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un client veut conna\u00eetre la probabilit\u00e9 que son portefeuille n\u2019assure pas le revenu de retraite souhait\u00e9 sur 30 ans. Quelle m\u00e9thode fournit la meilleure estimation de cette probabilit\u00e9 ?",
+      "options": {
+        "A": "Employer une analyse de sc\u00e9narios historiques stress\u00e9s pour estimer la probabilit\u00e9 d'\u00e9chec sur 30 ans",
+        "B": "Calculer la probabilit\u00e9 de ne pas atteindre l'objectif en supposant rendements normaux",
+        "C": "La simulation de Monte\u2011Carlo pour estimer le risque de manque \u00e0 gagner (probabilit\u00e9 de shortfall).",
+        "D": "Utiliser la VaR historique pour estimer la probabilit\u00e9 de shortfall sur 30 ans"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Mesure du risque de manque \u00e0 gagner et utilisation de la simulation de Monte\u2011Carlo pour \u00e9valuer la probabilit\u00e9 d\u2019\u00e9chec par rapport \u00e0 un objectif financier",
+      "difficulty_notes": "Exige compr\u00e9hension des hypoth\u00e8ses d\u2019entr\u00e9e (rendements, volatilit\u00e9, corr\u00e9lations) et interpr\u00e9tation probabiliste; les r\u00e9sultats d\u00e9pendent fortement des sc\u00e9narios utilis\u00e9s.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La VaR est une m\u00e9trique de risque courante; un candidat peut la croire suffisante pour quantifier le risque de ne pas atteindre l\u2019objectif."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "L'approche moyenne/\u00e9cart-type est famili\u00e8re et intuitive, mais elle repose sur une hypoth\u00e8se de normalit\u00e9 qui minimise la variabilit\u00e9 r\u00e9elle et la s\u00e9quence des rendements."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Les sc\u00e9narios stress\u00e9s sont utiles pour tester la robustesse; un candidat peut penser qu'une s\u00e9lection de sc\u00e9narios donne une probabilit\u00e9 repr\u00e9sentative sans simuler de nombreuses trajectoires."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:00:01.979471",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. La simulation de Monte\u2011Carlo g\u00e9n\u00e8re de nombreuses trajectoires possibles en int\u00e9grant la volatilit\u00e9, la s\u00e9quence des retraits et les distributions non normales, ce qui permet d'estimer directement la probabilit\u00e9 que le portefeuille ne fournisse pas le revenu souhait\u00e9 sur 30 ans. C'est la m\u00e9thode adapt\u00e9e pour mesurer le risque de manque \u00e0 gagner (shortfall) car elle donne une distribution d'issues et la proportion d'\u00e9checs, pas seulement un quantile ou une hypoth\u00e8se restrictive. Pourquoi D est incorrecte: La VaR historique fournit un quantile de perte bas\u00e9 sur le pass\u00e9 et ne calcule pas la probabilit\u00e9 d'\u00e9chec sur un horizon de d\u00e9caissement avec retraits. Pourquoi B est incorrecte: Supposer des rendements normaux ignore les queues \u00e9paisses et la s\u00e9quence des rendements, sous\u2011estimant le risque de shortfall. Pourquoi A est incorrecte: Les sc\u00e9narios historiques stress\u00e9s montrent des cas extr\u00eames ponctuels mais ne fournissent pas une estimation probabiliste compl\u00e8te sur toutes les trajectoires possibles.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "C": "B",
+        "A": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.850428",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Question pertinente et bien formul\u00e9e pour un examen de finance r\u00e9glementaire. Elle demande au candidat d'\u00e9valuer des m\u00e9thodes de mesure du risque (Monte Carlo, VaR historique, sc\u00e9narios historiques stress\u00e9s, hypoth\u00e8se de rendements normaux) et de choisir la meilleure approche pour estimer la probabilit\u00e9 de ne pas atteindre un revenu de retraite sur 30 ans. La bonne r\u00e9ponse (C) est clairement justifi\u00e9e et les distracteurs sont plausibles et fond\u00e9s sur des erreurs conceptuelles courantes.\n\nPoints forts :\n- Alignement au programme : la question porte sur des m\u00e9thodes d'\u00e9valuation du risque pertinentes pour la gestion de portefeuille et la planification de d\u00e9caissement.\n- Niveau de difficult\u00e9 : exigence d'analyse et de comparaison entre m\u00e9thodes. Bonne ad\u00e9quation pour un MCQ d'examen (\u2248 60\u201390 s).\n- Comp\u00e9tences cognitives : demande d'\u00e9valuation et de jugement, pas de simple rep\u00e9rage de mot\u2011cl\u00e9.\n- Distracteurs : cr\u00e9dibles et bas\u00e9s sur erreurs fr\u00e9quentes (surconfiance dans la normalit\u00e9, interpr\u00e9tation abusive de la VaR, sc\u00e9narios stress\u00e9s insuffisants pour une probabilit\u00e9 globale).\n- R\u00e9alisme : sc\u00e9nario client r\u00e9aliste (horizon 30 ans, question sur probabilit\u00e9 d'\u00e9chec du portefeuille).\n- Explication fournie : explique correctement pourquoi Monte Carlo est appropri\u00e9e et pourquoi les autres sont moins adapt\u00e9es.\n\nPoints \u00e0 surveiller / limites mineures :\n- Le terme anglais \"shortfall\" appara\u00eet dans l'explication ; pour coh\u00e9rence en fran\u00e7ais, privil\u00e9gier \u00ab manque \u00e0 gagner \u00bb ou \u00ab probabilit\u00e9 de d\u00e9faut du plan de revenu \u00bb. Cela n'affecte pas la validit\u00e9 mais am\u00e9liore la clart\u00e9 pour un public francophone.\n- L'\u00e9nonc\u00e9 et l'explication pr\u00e9sument que la simulation de Monte\u2011Carlo est bien mod\u00e9lis\u00e9e ; il serait p\u00e9dagogique de noter (bri\u00e8vement) que la qualit\u00e9 de l'estimation d\u00e9pend des hypoth\u00e8ses de distribution et d'entr\u00e9e (calibration des param\u00e8tres, mod\u00e9lisation des corr\u00e9lations, dynamique des retraits).\n- Bien que les distracteurs soient de bonne qualit\u00e9, on peut envisager d'homog\u00e9n\u00e9iser l\u00e9g\u00e8rement la longueur/formulation des options pour \u00e9viter tout biais subtil de forme.\n\nConclusion : La question r\u00e9pond aux normes de qualit\u00e9 exig\u00e9es et peut \u00eatre approuv\u00e9e pour un examen de finance r\u00e9glementaire canadienne, apr\u00e8s petites am\u00e9liorations de vocabulaire et pr\u00e9cision p\u00e9dagogique si d\u00e9sir\u00e9.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2249,
+            "completion_tokens": 1874,
+            "total_tokens": 4123
+          }
+        },
+        "timestamp": "2026-01-07T15:17:42.577921"
+      }
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Expliquez bri\u00e8vement ce qu\u2019est le risque non diversifiable dans le contexte d\u2019un portefeuille d\u2019investissement.",
+      "options": {
+        "A": "Le risque non diversifiable est le risque r\u00e9siduel apr\u00e8s diversification des titres et ne peut \u00eatre r\u00e9duit que par des op\u00e9rations de couverture actives; il ne se g\u00e8re pas par une simple r\u00e9allocation d\u2019actifs.",
+        "B": "Le risque non diversifiable (risque syst\u00e9matique) est le risque li\u00e9 \u00e0 des facteurs macro\u00e9conomiques affectant l\u2019ensemble du march\u00e9 et qui ne peut pas \u00eatre \u00e9limin\u00e9 par diversification des titres individuels.",
+        "C": "Le risque non diversifiable correspond au risque sp\u00e9cifique \u00e0 chaque entreprise, li\u00e9 \u00e0 sa gouvernance ou son mod\u00e8le d\u2019affaires, qui peut \u00eatre r\u00e9duit significativement en diversifiant les titres individuels du portefeuille.",
+        "D": "Le risque non diversifiable provient de chocs propres \u00e0 certains secteurs et peut \u00eatre att\u00e9nu\u00e9 en diversifiant entre industries plut\u00f4t qu\u2019en diversifiant seulement les titres individuels."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Distinction entre risque diversifiable (idiosyncratique) et risque non diversifiable (syst\u00e9matique)",
+      "difficulty_notes": "Les candidats doivent \u00e9viter de confondre volatilit\u00e9 g\u00e9n\u00e9rale et risque diversifiable; certains ajustements (couverture, allocation strat\u00e9gique) peuvent att\u00e9nuer mais pas \u00e9liminer ce risque.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond risque idiosyncratique et syst\u00e9matique; l\u2019accent sur la gouvernance et la r\u00e9duction par diversification para\u00eet logique pour un candidat press\u00e9."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Semble plausible car les candidats associent souvent chocs sectoriels et risques de march\u00e9, et la diversification sectorielle para\u00eet une solution \u00e9vidente."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Met l\u2019accent sur les couvertures, un concept connu, mais ignore que l\u2019allocation d\u2019actifs ou d\u2019autres instruments peuvent aussi att\u00e9nuer le risque syst\u00e9matique."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:00:01.979471",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Le risque non diversifiable (risque syst\u00e9matique) provient de facteurs macro\u00e9conomiques et de march\u00e9 qui affectent la majorit\u00e9 des actifs et ne peut pas \u00eatre \u00e9limin\u00e9 en ajoutant des titres individuels au portefeuille. Il se distingue du risque idiosyncratique propre \u00e0 une entreprise, qui peut, lui, \u00eatre r\u00e9duit par diversification. Pourquoi C est incorrecte: C d\u00e9crit le risque sp\u00e9cifique d'entreprise (idiosyncratique), qui est diversifiable, et non le risque syst\u00e9matique. Pourquoi D est incorrecte : D confond chocs sectoriels partiels avec risque syst\u00e9matique et sugg\u00e8re \u00e0 tort qu'une diversification sectorielle \u00e9limine le risque non diversifiable. Pourquoi A est incorrecte: D surestime la capacit\u00e9 de la couverture \u00e0 supprimer le risque syst\u00e9matique alors que ce risque est intrins\u00e8que au march\u00e9 et ne dispara\u00eet pas par simple diversification de titres.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.850428",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire : elle couvre un concept fondamental (risque non diversifiable/risque syst\u00e9matique), utilise une terminologie appropri\u00e9e en fran\u00e7ais et propose des distracteurs plausibles bas\u00e9s sur des erreurs courantes. Points forts :\n- Alignement au contenu : le libell\u00e9 et les options utilisent la terminologie correcte (risque syst\u00e9matique vs idiosyncratique) et restent dans le champ attendu pour ce type d'examen (score \u00e9lev\u00e9).\n- Distracteurs : les trois distracteurs sont cr\u00e9dibles et repr\u00e9sentent des confusions typiques des candidats (confusion entre risque sectoriel/entreprise, r\u00f4le de la couverture, etc.), ce qui oblige \u00e0 un raisonnement d'\u00e9limination.\n- R\u00e9alisme : le format conceptuel est appropri\u00e9 et professionnel pour des questions de cours/\u00e9valuation r\u00e9glementaire.\n- Explication fournie : l'explication identifie correctement la bonne r\u00e9ponse (B) et explique les diff\u00e9rences conceptuelles avec les autres options.\nPoints \u00e0 corriger / remarques :\n- Formulation de la consigne : \u00ab Expliquez bri\u00e8vement ce qu\u2019est le risque non diversifiable \u00bb est formul\u00e9e comme une consigne ouverte plut\u00f4t que comme une consigne adapt\u00e9e aux QCM. Pour un QCM, il vaudrait mieux une formulation du type \u00ab Lequel des \u00e9nonc\u00e9s d\u00e9crit le mieux le risque non diversifiable ? \u00bb. Cela am\u00e9liore la pr\u00e9cision et la conformit\u00e9 au format.\n- Petite erreur dans l'explication : la ligne \u00ab Pourquoi A est incorrecte: D surestime... \u00bb contient une confusion de lettres (on mentionne D alors qu'on parle d'A). Cette coquille peut semer le doute chez les candidats et doit \u00eatre corrig\u00e9e.\n- Nuance possible sur la couverture : l'option A sugg\u00e8re que le risque syst\u00e9matique \u00ab ne peut \u00eatre r\u00e9duit que par des op\u00e9rations de couverture actives \u00bb. Techniquement, la diversification n'\u00e9limine pas le risque syst\u00e9matique mais certaines strat\u00e9gies de couverture (d\u00e9riv\u00e9s, position de march\u00e9) peuvent r\u00e9duire l'exposition ; formuler A de fa\u00e7on trop cat\u00e9gorique risque d'introduire une ambigu\u00eft\u00e9. Toutefois, en l'\u00e9tat A reste un distracteur plausible pour les candidats peu s\u00fbrs.\n- Apparence technique : dans la version fournie, quelques \u00e9l\u00e9ments apparaissent sous forme d'\u00e9chappements Unicode (par ex. \"r\u0000e9\"), s'assurer que le rendu final affiche correctement les accents.\nConclusion : La question est approuvable pour un examen r\u00e9glementaire apr\u00e8s correction mineure de la consigne et de la coquille dans l'explication.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2370,
+            "completion_tokens": 2443,
+            "total_tokens": 4813
+          }
+        },
+        "timestamp": "2026-01-07T15:17:54.731448"
+      }
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Yvan et Anya, fin cinquantaine, ont vendu leur entreprise et veulent prot\u00e9ger l\u2019h\u00e9ritage tout en ayant assez pour profiter de la retraite. Ils sont prudents mais acceptent un peu d\u2019\u00e9quit\u00e9 pour la croissance \u00e0 long terme. Quelle strat\u00e9gie d\u2019allocation convient le mieux \u00e0 leur situation?",
+      "options": {
+        "A": "\u00c9laborer un plan int\u00e9gr\u00e9 privil\u00e9giant la pr\u00e9servation du capital (liquidit\u00e9s et titres \u00e0 faible volatilit\u00e9 pour besoins \u00e0 court terme) tout en conservant une allocation mod\u00e9r\u00e9e en actions pour la croissance \u00e0 long terme et pr\u00e9voir une strat\u00e9gie d\u2019achat progressif lors de baisses de march\u00e9.",
+        "B": "Convertir une large portion en rentes viag\u00e8res index\u00e9es et actions \u00e0 dividendes \u00e9lev\u00e9es pour garantir revenu et prot\u00e9ger capital, tout en conservant peu de liquidit\u00e9s pour opportunit\u00e9s; cela favorise revenu s\u00e9curis\u00e9 mais limite flexibilit\u00e9 et h\u00e9ritage.",
+        "C": "Allouer la moiti\u00e9 du capital \u00e0 des obligations index\u00e9es \u00e0 l\u2019inflation \u00e0 longue duration et l\u2019autre moiti\u00e9 en actions de croissance agressives: la duration longue est pr\u00e9sent\u00e9e comme protection contre l\u2019inflation pendant que les actions cherchent rendement, en supposant une faible sensibilit\u00e9 aux taux.",
+        "D": "Placer la majeure partie du produit de la vente dans des comptes enregistr\u00e9s (REER/CELI) puis convertir progressivement en rentes et obligations \u00e0 faible volatilit\u00e9 pour r\u00e9duire l\u2019imp\u00f4t et garantir un revenu, tout en conservant une petite poche d\u2019actions pour croissance."
+      },
+      "correct_answer": "A",
+      "concept_tested": "Gestion de patrimoine selon le cycle de vie et convenance de l\u2019allocation d\u2019actifs",
+      "difficulty_notes": "N\u00e9cessite de concilier objectifs contradictoires (pr\u00e9servation vs croissance) et d\u2019appliquer le principe du cycle de vie; erreurs courantes: soit trop conservateur (perte de pouvoir d\u2019achat), soit trop agressif (risque de s\u00e9quence de rendement).",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Associe des mesures fiscales et des rentes protectrices connues; un candidat pourrait croire que prioriser comptes enregistr\u00e9s et rentes r\u00e9sout \u00e0 la fois l\u2019imp\u00f4t et la s\u00e9curit\u00e9, sans consid\u00e9rer la liquidit\u00e9 et la transmission du capital."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Combine protection inflation et recherche de rendement, logique pour compenser l\u2019\u00e9rosion du pouvoir d\u2019achat; un candidat peut \u00eatre s\u00e9duit par l\u2019id\u00e9e de double protection sans r\u00e9aliser le risque de duration et la volatilit\u00e9 associ\u00e9e aux obligations longues."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Pr\u00e9sente une solution de revenu s\u00fbre via rentes et dividendes, coh\u00e9rente pour des clients prudents; un candidat pourrait consid\u00e9rer la s\u00e9curisation du revenu comme prioritaire sans tenir compte des besoins de liquidit\u00e9 et des implications pour l\u2019h\u00e9ritage."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:01:33.497814",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Elle priorise la pr\u00e9servation du capital en couvrant les besoins \u00e0 court terme avec liquidit\u00e9s et titres peu volatils, tout en conservant une exposition mod\u00e9r\u00e9e aux actions pour la croissance \u00e0 long terme et en pr\u00e9voyant des achats progressifs pour lisser le risque de march\u00e9. Cette approche refl\u00e8te la gestion patrimoniale selon le cycle de vie et la convenance, en \u00e9quilibrant protection de l\u2019h\u00e9ritage, revenu de retraite et tol\u00e9rance au risque.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.850428",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral: La question est bien con\u00e7ue pour un examen de finance de d\u00e9tail/patrimoniale. Le sc\u00e9nario client est r\u00e9aliste (couple fin cinquantaine, vente d'entreprise, objectifs de protection d'h\u00e9ritage et revenu retraite) et la bonne r\u00e9ponse (A) refl\u00e8te une approche prudente mais \u00e9quilibr\u00e9e adapt\u00e9e au profil d\u00e9crit. La question exige une interpr\u00e9tation et un jugement (allocation d'actifs adapt\u00e9e aux objectifs et \u00e0 la tol\u00e9rance), ce qui correspond \u00e0 des comp\u00e9tences d'application/\u00e9valuation attendues \u00e0 l'examen.\n\nD\u00e9taill\u00e9 par crit\u00e8re:\n- Alignement du contenu (0.90): Le vocabulaire et les concepts (pr\u00e9servation du capital, allocation mod\u00e9r\u00e9e en actions, achats progressifs) sont pertinents et en ligne avec la gestion patrimoniale. La question ne r\u00e9f\u00e9rence aucune source externe et est en fran\u00e7ais correct.\n- Calibration de la difficult\u00e9 (0.90): Niveau appropri\u00e9 pour un examen \u2014 demande une synth\u00e8se des objectifs, du profil de risque et des compromis. Peut \u00eatre r\u00e9pondu en temps raisonnable (60\u201390 s) mais n\u00e9cessite raisonnement.\n- Ciblage des comp\u00e9tences cognitives (0.90): Teste l\u2019application et l\u2019\u00e9valuation plut\u00f4t que la simple m\u00e9morisation. N\u00e9cessite \u00e9limination des options incompatibles avec les objectifs du client.\n- Qualit\u00e9 des distracteurs (0.80): Les distracteurs sont en grande partie plausibles et ciblent des erreurs de raisonnement courantes (sur-vente en rentes, mauvaise prise en compte de liquidit\u00e9s, mauvaise dur\u00e9e de titres). Toutefois, certaines propositions contiennent des inexactitudes techniques (voir ci\u2011dessous) qui les rendent soit trop manifestement erron\u00e9es, soit potentiellement trompeuses.\n- Pr\u00e9cision num\u00e9rique et computationnelle (0.80): La question n\u2019exige pas de calculs; c\u2019est acceptable. Attention toutefois aux suppositions implicites (p.ex. limites de cotisation REER/CELI \u00e9voqu\u00e9es dans D) \u2014 cela peut g\u00e9n\u00e9rer une ambigu\u00eft\u00e9 si les candidats attendent des contraintes fiscales pr\u00e9cises.\n- R\u00e9alisme du sc\u00e9nario (0.95): Profil cr\u00e9dible, informations ni excessives ni insuffisantes pour trancher \u00e0 un niveau conceptuel. Le compromis entre h\u00e9ritage, revenu et tol\u00e9rance au risque est r\u00e9aliste.\n- D\u00e9tection des anti\u2011mod\u00e8les (0.90): Pas d\u2019absolus probl\u00e9matiques ni d\u2019options manifestement hors norme. Les longueurs des options sont comparables et il n\u2019y a pas de pattern \u00e9vident favorisant toujours une option donn\u00e9e.\n- Qualit\u00e9 de l\u2019explication (0.85): L\u2019explication fournie justifie correctement pourquoi A est la meilleure option et relie la solution aux objectifs du client. Elle pourrait \u00eatre am\u00e9lior\u00e9e en explicitant pourquoi chaque distracteur est inappropri\u00e9 (p\u00e9dagogie renforc\u00e9e).\n- Clart\u00e9 et lisibilit\u00e9 (0.90): Formulation en fran\u00e7ais correcte et compr\u00e9hensible. Quelques formulations (p.ex. D: \u00abPlacer la majeure partie... dans des comptes enregistr\u00e9s\u00bb) peuvent pr\u00eater \u00e0 confusion sans mentionner les limites de cotisation; ceci rel\u00e8ve plus d\u2019un besoin de pr\u00e9cision que d\u2019un probl\u00e8me de lisibilit\u00e9.\n\nPoints techniques \u00e0 corriger ou clarifier: \n- Option C: l\u2019\u00e9nonc\u00e9 propose \u00abobligations index\u00e9es \u00e0 l\u2019inflation \u00e0 longue duration\u00bb comme protection contre l\u2019inflation \u2014 en fait, les obligations index\u00e9es (obligations index\u00e9es \u00e0 l\u2019inflation r\u00e9elles) prot\u00e8gent contre l\u2019inflation, mais une longue duration augmente la sensibilit\u00e9 aux variations de taux d\u2019int\u00e9r\u00eat; la phrase \u00aben supposant une faible sensibilit\u00e9 aux taux\u00bb est contradictoire et techniquement incorrecte. Cela rend C soit trop maladroite, soit trompeuse.\n- Option D: sugg\u00e8re de \u00abplacer la majeure partie du produit de la vente dans des comptes enregistr\u00e9s (REER/CELI)\u00bb, mais les cotisations sont limit\u00e9es par des plafonds annuels; si la question voulait signifier utiliser des enveloppes fiscales existantes, il faut le pr\u00e9ciser. Tel que r\u00e9dig\u00e9, D peut induire en erreur sur la faisabilit\u00e9 fiscale.\n- Option B: est plausible (rentes viag\u00e8res index\u00e9es pour s\u00e9curit\u00e9 du revenu) mais affirme qu\u2019elle \u00ablimite h\u00e9ri tage\u00bb sans nuance; c\u2019est une bonne distracteur mais l\u2019option pourrait \u00eatre reformul\u00e9e pour mieux \u00e9quilibrer avantages/inconv\u00e9nients.\n\nConclusion: La question est globalement de bonne qualit\u00e9 et peut \u00eatre approuv\u00e9e pour usage en examen. Quelques petites am\u00e9liorations techniques rendraient les distracteurs plus convaincants et r\u00e9duiraient les risques d\u2019interpr\u00e9tations erron\u00e9es par les candidats.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 0.8,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.85,
+          "clarity": 0.9,
+          "overall": 0.88,
+          "_token_usage": {
+            "prompt_tokens": 2462,
+            "completion_tokens": 2768,
+            "total_tokens": 5230
+          }
+        },
+        "timestamp": "2026-01-07T15:18:02.734636"
+      }
+    },
+    {
+      "question_id": "q_0006",
+      "question": "Dans l\u2019\u00e9valuation des \u00e9l\u00e9ments expos\u00e9s au risque dans l\u2019actif net familial d\u2019un couple, lequel des \u00e9l\u00e9ments suivants est g\u00e9n\u00e9ralement le moins expos\u00e9 au risque de march\u00e9 pour le client : la r\u00e9sidence principale, des REER investis en actions, une entreprise priv\u00e9e ou une pension \u00e0 prestations d\u00e9termin\u00e9es?",
+      "options": {
+        "A": "Une entreprise priv\u00e9e, car elle peut g\u00e9n\u00e9rer des flux stables et \u00eatre \u00e9valu\u00e9e plut\u00f4t sur les revenus que sur la volatilit\u00e9 du march\u00e9.",
+        "B": "La r\u00e9sidence principale, sa valeur est souvent per\u00e7ue comme moins volatile et b\u00e9n\u00e9ficiera d'exon\u00e9ration fiscale sur gains.",
+        "C": "Une pension \u00e0 prestations d\u00e9termin\u00e9es (DB) est g\u00e9n\u00e9ralement la moins expos\u00e9e au risque de march\u00e9 pour le client.",
+        "D": "Des REER investis en actions, car la diversification au sein du compte peut att\u00e9nuer le risque de march\u00e9 \u00e0 l'\u00e9chelle du portefeuille."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Identification des \u00e9l\u00e9ments expos\u00e9s au risque dans le bilan familial (actifs vs risques transf\u00e9r\u00e9s)",
+      "difficulty_notes": "N\u00e9cessite de distinguer les types de r\u00e9gimes de retraite (DB vs DC) et de comprendre le transfert de risque; pi\u00e8ge fr\u00e9quent : consid\u00e9rer toutes les pensions comme \u00e9galement s\u00fbres.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confond la protection fiscale et la perception de stabilit\u00e9 avec une r\u00e9duction r\u00e9elle du risque de march\u00e9."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "S'appuie sur le r\u00f4le de la diversification pour r\u00e9duire le risque, sans reconna\u00eetre que l'exposition aux actions reste pr\u00e9sente."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond stabilit\u00e9 des flux de tr\u00e9sorerie et faible exposition au risque de march\u00e9, n\u00e9gligeant risques op\u00e9rationnels et de march\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:01:33.497814",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Une pension \u00e0 prestations d\u00e9termin\u00e9es transf\u00e8re le risque de march\u00e9 et de long\u00e9vit\u00e9 \u00e0 l'employeur ou au r\u00e9gime/assureur en garantissant une prestation d\u00e9finie, donc le b\u00e9n\u00e9ficiaire n'est pas directement expos\u00e9 aux fluctuations des march\u00e9s financiers. Dans l'analyse du bilan familial, cela repr\u00e9sente un \u00e9l\u00e9ment o\u00f9 le risque est transf\u00e9r\u00e9 plut\u00f4t qu'un actif soumis \u00e0 la volatilit\u00e9 du march\u00e9. Pourquoi B est incorrecte: La r\u00e9sidence principale est soumise au risque du march\u00e9 immobilier, \u00e0 la variation de prix locale et \u00e0 la liquidit\u00e9, donc sa valeur n'est pas garantie. Pourquoi D est incorrecte: Les REER investis en actions sont directement expos\u00e9s aux variations de march\u00e9 des actions. Pourquoi A est incorrecte: Une entreprise priv\u00e9e pr\u00e9sente un risque concentr\u00e9, op\u00e9rationnel et de march\u00e9 \u00e9lev\u00e9 et est souvent illiquide, ce qui la rend plus risqu\u00e9e pour le m\u00e9nage.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.850428",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement du contenu (0.9) :\nLa question est bien ancr\u00e9e dans le champ de l\u2019\u00e9valuation du risque patrimonial d\u2019un m\u00e9nage, ce qui est pertinent pour la finance r\u00e9glementaire canadienne. La terminologie est appropri\u00e9e et la formulation en fran\u00e7ais est correcte. Un l\u00e9ger point : l\u2019expression \u00ab \u00e9l\u00e9ment expos\u00e9 au risque de march\u00e9 pour le client \u00bb est claire mais pourrait pr\u00e9ciser la perspective (exposition directe du titulaire vs risque transf\u00e9r\u00e9 au sponsor) pour lever toute ambigu\u00eft\u00e9 mineure.\n\n2) Calibration de la difficult\u00e9 (0.8) :\nLa question demande un raisonnement comparatif et n\u2019est pas du simple trivia, mais elle reste relativement directe et rapide \u00e0 r\u00e9soudre pour un candidat pr\u00e9par\u00e9 (r\u00e9ponse attendue en <60\u201390 s). Pour un examen de niveau sup\u00e9rieur, on pourrait envisager d\u2019ajouter une condition contextuelle ou une contrainte (liquidit\u00e9, horizon temporel, nature du r\u00e9gime DB) afin d\u2019augmenter la complexit\u00e9.\n\n3) Comp\u00e9tences cognitives test\u00e9es (0.8) :\nLa question \u00e9value l\u2019analyse et l\u2019application conceptuelle (comparer diff\u00e9rentes sources d\u2019actifs selon leur exposition au risque de march\u00e9). Elle force l\u2019\u00e9limination logique des distracteurs. Elle ne demande pas de calcul, ce qui est acceptable pour le concept vis\u00e9.\n\n4) Qualit\u00e9 des distracteurs (0.9) :\nLes trois distracteurs sont plausibles et repr\u00e9sentent des erreurs de raisonnement courantes : confondre volatilit\u00e9 des march\u00e9s et stabilit\u00e9 per\u00e7ue de la r\u00e9sidence, surestimer la diversification au sein d\u2019un REER d\u2019actions, ou supposer qu\u2019une entreprise priv\u00e9e est stable. Aucun distracteur n\u2019est absurde ni grammaticalement incoh\u00e9rent. Ils sont bien construits p\u00e9dagogiquement.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) :\nAucune donn\u00e9e num\u00e9rique n\u2019est requise ici et il n\u2019y a pas d\u2019ambigu\u00eft\u00e9 li\u00e9e aux nombres ou aux unit\u00e9s. Crit\u00e8re pleinement satisfait.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) :\nLe format conceptuel est r\u00e9aliste et professionnel pour des examens sur l\u2019analyse de patrimoine. Les items choisis (r\u00e9sidence principale, REER en actions, entreprise priv\u00e9e, pension DB) sont pertinents et courants dans la pratique.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) :\nIl n\u2019y a pas d\u2019anti-mod\u00e8le notable : pas de mots absolus, pas de doublons trompeurs, et les longueurs des options sont raisonnablement homog\u00e8nes. La bonne r\u00e9ponse n\u2019est pas manifestement plus longue.\n\n8) Qualit\u00e9 de l\u2019explication (0.9) :\nL\u2019explication fournie justifie clairement pourquoi la pension \u00e0 prestations d\u00e9termin\u00e9es est la moins expos\u00e9e au risque de march\u00e9 (transfert du risque au sponsor/r\u00e9gime/assureur). Les justifications des distracteurs sont succinctes et correctes. Pour plus de rigueur p\u00e9dagogique, il serait utile de mentionner l\u2019exception pratique (risque de solvabilit\u00e9 du sponsor ou du r\u00e9gime, indexation li\u00e9e \u00e0 l\u2019inflation, restrictions \u00e0 la transf\u00e9rabilit\u00e9) afin de nuancer l\u2019affirmation \u00ab g\u00e9n\u00e9ralement \u00bb. \n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) :\nLa question et les options sont bien r\u00e9dig\u00e9es en fran\u00e7ais, claires et compr\u00e9hensibles. Aucune r\u00e9f\u00e9rence interdite au \u00ab texte \u00bb ou au \u00ab mat\u00e9riel \u00bb n\u2019appara\u00eet.\n\nConclusion globale : la question est de bonne qualit\u00e9 et appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne. Elle \u00e9value correctement un concept cl\u00e9 (transfert du risque via une pension DB) avec des distracteurs plausibles et une explication p\u00e9dagogique. Quelques l\u00e9g\u00e8res am\u00e9liorations sont possibles pour renforcer la pr\u00e9cision et la difficult\u00e9 si souhait\u00e9.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2338,
+            "completion_tokens": 2105,
+            "total_tokens": 4443
+          }
+        },
+        "timestamp": "2026-01-07T15:18:14.492045"
+      }
+    },
+    {
+      "question_id": "q_0007",
+      "question": "Un client vous dit : \u00ab Je veux prendre ma retraite t\u00f4t et avoir un bon revenu. \u00bb Quelles informations essentielles manque-t-il pour que cet objectif soit r\u00e9alisable et puisse servir de base \u00e0 la gestion du risque ?",
+      "options": {
+        "A": "D\u00e9finir le patrimoine cible et le rendement attendu pour financer la retraite, sans pr\u00e9ciser la date ou l'\u00e2ge de d\u00e9part.",
+        "B": "Un montant chiffr\u00e9 (revenu ou niveau de vie souhait\u00e9) et un d\u00e9lai pr\u00e9cis (date ou \u00e2ge de d\u00e9part \u00e0 la retraite).",
+        "C": "Estimer le revenu en pourcentage du dernier salaire et fixer un \u00e2ge approximatif sans indiquer un montant chiffr\u00e9 exact.",
+        "D": "Pr\u00e9ciser l'horizon et la tol\u00e9rance au risque pour construire un plan, sans chiffrer le revenu souhait\u00e9."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Formulation d'objectifs financiers r\u00e9alisables (montant et \u00e9ch\u00e9ance) pour mesurer le risque",
+      "difficulty_notes": "Difficile si le conseiller confond objectifs qualitatifs (bien\u2011\u00eatre) avec param\u00e8tres mesurables; n\u00e9cessite reconna\u00eetre l'importance de convertir des souhaits vagues en cibles chiffr\u00e9es et dat\u00e9es.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Met l'accent sur horizon et risque, \u00e9l\u00e9ments vrais pour la planification, mais omet le montant n\u00e9cessaire pour mesurer l'objectif."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Les r\u00e8gles empiriques (% du salaire) sont courantes; l'approximation para\u00eet pratique mais ne remplace pas un montant et une date pr\u00e9cis."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cibler un capital et un rendement est logique, mais confond accumulation d'actifs avec l'objectif chiffr\u00e9 de revenu et l'\u00e9ch\u00e9ance temporelle."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:03:09.490103",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Un objectif de retraite doit pr\u00e9ciser un montant cible (revenu ou niveau de vie chiffr\u00e9) et une \u00e9ch\u00e9ance (date ou \u00e2ge) pour permettre de calculer l'\u00e9pargne requise, le taux de d\u00e9caissement et le niveau de risque acceptable. Sans ces deux \u00e9l\u00e9ments, on ne peut pas mesurer la faisabilit\u00e9 ni \u00e9laborer une strat\u00e9gie d'investissement et de gestion du risque. Pourquoi D est incorrecte: Indiquer seulement l'horizon et la tol\u00e9rance au risque sans montant emp\u00eache de d\u00e9terminer le cash-flow et la taille du portefeuille n\u00e9cessaires. Pourquoi C est incorrecte: Estimer le revenu en pourcentage du dernier salaire et fixer un \u00e2ge approximatif manque de pr\u00e9cision chiffr\u00e9e pour calculer l'effort d'\u00e9pargne et la faisabilit\u00e9. Pourquoi A est incorrecte: D\u00e9finir un patrimoine cible et un rendement attendu sans date emp\u00eache de convertir ces cibles en contributions p\u00e9riodiques ou en plan de d\u00e9caissement temporel.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.850428",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nPoints forts\n- Alignement contenu : La question porte sur un \u00e9l\u00e9ment fondamental de la planification de la retraite (d\u00e9finition d'objectifs mesurables) et utilise une terminologie appropri\u00e9e (montant cible, \u00e9ch\u00e9ance, tol\u00e9rance au risque). Cela la rend pertinente pour un examen de finance r\u00e9glementaire.\n- Difficult\u00e9 et comp\u00e9tence cognitive : La question exige un raisonnement pratique \u2014 reconna\u00eetre quelles informations sont essentielles pour rendre un objectif exploitable et mesurable \u2014 plut\u00f4t que du simple par c\u0153ur. Elle est r\u00e9alisable dans le temps allou\u00e9 (\u224860\u201390 s) mais demande une synth\u00e8se logique.\n- Distracteurs : Les trois distracteurs sont plausibles et repr\u00e9sentent des omissions communes (manque de date, manque de montant chiffr\u00e9, informations sur le risque sans revenu). Ils permettent une \u00e9limination logique.\n- R\u00e9alisme : Le sc\u00e9nario client est r\u00e9aliste et typique d'une situation rencontr\u00e9e par un conseiller financier.\n- Explication : L'explication fournie justifie correctement pourquoi B est la meilleure r\u00e9ponse et r\u00e9sume bri\u00e8vement pourquoi les autres options sont inad\u00e9quates.\n\nPoints \u00e0 am\u00e9liorer / remarques mineures\n- Option C pourrait pr\u00eater \u00e0 confusion : indiquer un pourcentage du dernier salaire est parfois utilis\u00e9 comme approximation, donc certains candidats pourraient estimer qu'il s'agit d'un \u00ab montant chiffr\u00e9 \u00bb si le pourcentage est explicite. La formulation \u00ab manque de pr\u00e9cision chiffr\u00e9e \u00bb est correcte ici, mais il convient de s'assurer que les \u00e9tudiants comprennent pourquoi un % du dernier salaire est insuffisant si aucun montant cible n'est fourni.\n- Pr\u00e9sentation technique : Le texte d'origine contient des s\u00e9quences d'\u00e9chappement unicode (par ex. \"D\\u00e9finir\"). Dans un QCM final, il faut s'assurer que les accents et ponctuations s'affichent proprement.\n- Niveau d'exigence : La question est conceptuelle et ne n\u00e9cessite pas de calculs ; le crit\u00e8re \u00ab pr\u00e9cision num\u00e9rique \u00bb est donc pleinement satisfait (aucune donn\u00e9e num\u00e9rique manquante), mais si on souhaite tester davantage d'habilet\u00e9s quantitatives, on pourrait ajouter un item chiffr\u00e9 ult\u00e9rieurement.\n\nConclusion\nLa question est de bonne qualit\u00e9, claire, r\u00e9aliste et p\u00e9dagogique. Elle peut \u00eatre utilis\u00e9e telle quelle dans un examen de finance r\u00e9glementaire canadienne apr\u00e8s corrections mineures d'affichage/formatage.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2296,
+            "completion_tokens": 1625,
+            "total_tokens": 3921
+          }
+        },
+        "timestamp": "2026-01-07T15:18:13.785461"
+      }
+    },
+    {
+      "question_id": "q_0008",
+      "question": "H\u00e9l\u00e8ne et G\u00e9rard ont deux propri\u00e9t\u00e9s dans une r\u00e9gion mono\u2011industrielle, des revenus variables et un endettement \u00e9lev\u00e9. Quelle approche le conseiller doit\u2011il privil\u00e9gier pour g\u00e9rer leur risque patrimonial ?",
+      "options": {
+        "A": "Ren\u00e9gocier les emprunts pour all\u00e9ger l'endettement et am\u00e9liorer les ratios de solvabilit\u00e9, tout en conservant la r\u00e9partition d'actifs et l'exposition r\u00e9gionale existantes.",
+        "B": "Privil\u00e9gier la diversification du portefeuille financier, par exemple vendre une propri\u00e9t\u00e9 pour r\u00e9duire l'exposition g\u00e9ographique, en traitant dettes et revenus s\u00e9par\u00e9ment.",
+        "C": "Une analyse et un plan de gestion du risque global et int\u00e9gr\u00e9 tenant compte des actifs, du passif, du capital humain et de la corr\u00e9lation entre ces \u00e9l\u00e9ments.",
+        "D": "Mettre l'accent sur des assurances revenus (perte d'emploi) pour stabiliser les revenus et prot\u00e9ger les biens, en les consid\u00e9rant comme substitut \u00e0 la diversification g\u00e9ographique."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Approche strat\u00e9gique et globale de la gestion du patrimoine (prise en compte des interd\u00e9pendances et corr\u00e9lations)",
+      "difficulty_notes": "Complexit\u00e9 li\u00e9e \u00e0 l'identification des corr\u00e9lations et \u00e0 la priorisation des mesures (p.ex. r\u00e9duction de dette vs diversification d'actifs), exige jugement professionnel.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La diversification financi\u00e8re et la cession d'actifs semblent une r\u00e9ponse directe \u00e0 un risque r\u00e9gional, ce qui para\u00eet logique et imm\u00e9diat."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La r\u00e9duction du levier para\u00eet prioritaire pour diminuer le risque financier; on peut penser qu'am\u00e9liorer la dette suffit."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Assurer les revenus est une mesure concr\u00e8te face \u00e0 l'incertitude salariale; il est plausible de croire que cela compense l'exposition locale."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:03:09.490103",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Cette option impose une analyse holistique qui int\u00e8gre les actifs, le passif et le capital humain, et qui \u00e9value leurs interactions et corr\u00e9lations (par exemple exposition g\u00e9ographique, revenus variables et endettement \u00e9lev\u00e9) afin de prioriser des mesures coordonn\u00e9es. C'est l'application du principe strat\u00e9gique et int\u00e9gr\u00e9 de gestion du patrimoine : identifier les vuln\u00e9rabilit\u00e9s syst\u00e9miques et combiner r\u00e9\u00e9quilibrage d'actifs, gestion de la dette et protections adapt\u00e9es plut\u00f4t que de traiter les \u00e9l\u00e9ments isol\u00e9ment.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.850428",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Question de bonne qualit\u00e9, pertinente pour un examen de gestion patrimoniale/finance r\u00e9glementaire. Elle demande une appr\u00e9ciation int\u00e9gr\u00e9e des risques patrimoniaux et les distracteurs repr\u00e9sentent des erreurs de raisonnement plausibles. D\u00e9tails par crit\u00e8re :\n\n1) Alignement avec le contenu et le programme (0.90) : Le th\u00e8me (gestion int\u00e9gr\u00e9e des risques patrimoniaux : actifs, passifs, capital humain, exposition r\u00e9gionale) est central aux programmes de gestion de patrimoine et conformit\u00e9. La formulation est en fran\u00e7ais correct. La question s'inscrit bien dans le champ attendu.\n\n2) Calibration de la difficult\u00e9 (0.90) : Exige un raisonnement en plusieurs \u00e9tapes (identifier vuln\u00e9rabilit\u00e9s, peser options, choisir approche strat\u00e9gique). Niveau adapt\u00e9 \u00e0 un examen (dur\u00e9e de r\u00e9solution raisonnable). Ce n'est pas du trivia.\n\n3) Ciblage des comp\u00e9tences cognitives (0.90) : Teste application/\u00e9valuation (analyse holistique vs actions ponctuelles). Il n'y a pas de calcul num\u00e9rique, mais le raisonnement requis est substantiel.\n\n4) Qualit\u00e9 des distracteurs (0.88) : Les distracteurs sont cr\u00e9dibles et bas\u00e9s sur erreurs communes (traiter \u00e9l\u00e9ments s\u00e9par\u00e9ment, substitution d'une protection par une autre). Ils ne sont pas absurdes. L\u00e9g\u00e8re r\u00e9serve : D pourrait \u00eatre per\u00e7ue comme plus faible car propose une substitution assez extr\u00eame (assurance revenus au lieu de diversification), mais cela refl\u00e8te une erreur plausible.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (0.90) : Question conceptuelle \u2014 l'absence de chiffres est acceptable et ne nuit pas \u00e0 la validit\u00e9. Il n'y a pas d'ambigu\u00eft\u00e9 de calcul.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Profil client cr\u00e9dible (r\u00e9gion mono\u2011industrielle, deux propri\u00e9t\u00e9s, revenus variables, endettement \u00e9lev\u00e9). Sc\u00e9nario professionnel et pertinent.\n\n7) D\u00e9tection des anti\u2011mod\u00e8les (0.90) : Pas d'absolus probl\u00e9matiques, pas de r\u00e9p\u00e9tition de formulation trompeuse. Les options diff\u00e8rent par orientation strat\u00e9gique, pas seulement stylistiquement.\n\n8) Qualit\u00e9 de l'explication (0.90) : L'explication fournie pour la bonne r\u00e9ponse est claire, p\u00e9dagogique et montre pourquoi une approche int\u00e9gr\u00e9e est pr\u00e9f\u00e9rable. Elle aurait pu \u00eatre enrichie par une br\u00e8ve r\u00e9futation des distracteurs mais ce n'est pas indispensable.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.95) : Libell\u00e9 professionnel et clair. Seule remarque mineure : les options contiennent des s\u00e9quences d'\u00e9chappement d'Unicode (par ex. \"Ren\\u00e9gocier\") dans l'exemple initial ; en condition d'examen, veiller \u00e0 afficher correctement les accents.\n\nConclusion : La question est appropri\u00e9e pour la pr\u00e9paration aux examens de finance r\u00e9glementaire canadiens et peut \u00eatre utilis\u00e9e telle quelle, apr\u00e8s correction d'encodage si n\u00e9cessaire.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.88,
+          "numerical_accuracy": 0.9,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2267,
+            "completion_tokens": 1936,
+            "total_tokens": 4203
+          }
+        },
+        "timestamp": "2026-01-07T15:18:25.969786"
+      }
+    },
+    {
+      "question_id": "q_0010",
+      "question": "William, 45 ans, refuse d'investir en actions car il refuse toute baisse nominale du capital, mais veut voyager beaucoup \u00e0 la retraite \u00e0 65 ans. Quelle d\u00e9marche professionnelle votre conseiller doit-il prioriser ?",
+      "options": {
+        "A": "Calculer un plan d'\u00e9pargne plus \u00e9lev\u00e9 en supposant qu'en augmentant les cotisations le client atteindra son objectif en privil\u00e9giant des actifs \u00e0 revenu fixe plut\u00f4t que des actions, en estimant des rendements obligataires historiques pour valider la trajectoire.",
+        "B": "Informer et \u00e9duquer le client sur l'impact de l'inflation et des rendements attendus, proposer un portefeuille diversifi\u00e9 align\u00e9 sur son horizon (incluant des actions) et documenter la recommandation et la d\u00e9cision finale du client.",
+        "C": "Respecter la pr\u00e9f\u00e9rence exprim\u00e9e en construisant un portefeuille ax\u00e9 sur placements \u00e0 capital garanti et liquidit\u00e9s, en expliquant bri\u00e8vement les cons\u00e9quences et en consignant la recommandation et le refus d'investir en actions.",
+        "D": "Proposer des placements \u00e0 capital prot\u00e9g\u00e9 et un mandat \u00abgaranti\u00bb pour \u00e9viter toute baisse nominale, tout en planifiant des retraits programm\u00e9s pour financer les voyages \u00e0 la retraite, en s'appuyant sur la garantie du produit."
+      },
+      "correct_answer": "B",
+      "concept_tested": "Conformit\u00e9 / convenance : \u00e9valuation de la tol\u00e9rance au risque et obligation d'informer le client",
+      "difficulty_notes": "Exige de concilier la pr\u00e9f\u00e9rence subjective du client avec l'objectif financier r\u00e9aliste; exceptions si le client maintient explicitement une d\u00e9cision inform\u00e9e.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Appuie la conformit\u00e9 envers la pr\u00e9f\u00e9rence du client et la documentation, ce qui para\u00eet professionnel; omet toutefois l'analyse de l'inflation et de l'horizon qui rendent cette approche incompl\u00e8te."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les garanties de capital semblent r\u00e9pondre \u00e0 l'aversion pour les pertes nominales et la planification de retraits para\u00eet pratique; confond toutefois s\u00e9curit\u00e9 nominale et ad\u00e9quation face \u00e0 l'inflation et aux co\u00fbts."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Augmenter l'\u00e9pargne est une solution logique pour compenser un profil prudent; cependant la m\u00e9thode repose sur hypoth\u00e8ses de rendement obligataire historiques et peut n\u00e9gliger l'impact de l'inflation et de l'horizon."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:04:54.623776",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. Le conseiller doit informer et \u00e9duquer William sur l'impact de l'inflation et des rendements attendus, proposer un portefeuille diversifi\u00e9 adapt\u00e9 \u00e0 son horizon de 20 ans (incluant des actions pour prot\u00e9ger le pouvoir d'achat) et documenter la recommandation ainsi que la d\u00e9cision finale du client. Cette d\u00e9marche applique le principe de convenance en \u00e9valuant la tol\u00e9rance au risque, en expliquant les compromis risque/rendement et en consignant la justification professionnelle.\n\nPourquoi C est incorrecte: Respecter passivement la pr\u00e9f\u00e9rence pour des placements \u00e0 capital garanti sans \u00e9duquer sur les cons\u00e9quences d'inflation et de rendement manque \u00e0 l'obligation de convenance et peut compromettre l'objectif voyage \u00e0 long terme.\nPourquoi D est incorrecte: Miser sur des produits \u00abgarantis\u00bb n\u00e9glige souvent leurs co\u00fbts, limites et exposition \u00e0 l'inflation et ne remplace pas l'\u00e9ducation et l'\u00e9valuation de la tol\u00e9rance au risque. \nPourquoi A est incorrecte: Augmenter l'\u00e9pargne sans d'abord expliquer les compromis et sans consid\u00e9rer l'inclusion d'actions suppose que le client peut/veut \u00e9pargner davantage et s'appuie sur des hypoth\u00e8ses historiques qui ne traitent pas la question de convenance.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "B": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.850428",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : Cette question est bien con\u00e7ue pour tester la comp\u00e9tence professionnelle attendue d'un conseiller dans un contexte canadien de finance r\u00e9glementaire (devoir de convenance, \u00e9valuation de la tol\u00e9rance au risque, documentation). Le sc\u00e9nario est r\u00e9aliste et la formulation est en bon fran\u00e7ais. La bonne r\u00e9ponse (B) est p\u00e9dagogique et les explications fournies justifient correctement le choix. D\u00e9tails par crit\u00e8re :\n\n1) Alignement au contenu (0.90) : La question porte clairement sur la convenance/suitabilit\u00e9 et le r\u00f4le du conseiller \u2014 th\u00e8me central des examens r\u00e9glementaires. La terminologie est appropri\u00e9e et la question reste dans le champ attendu. Score \u00e9lev\u00e9 car elle s'aligne bien avec le programme attendu.\n\n2) Calibration de la difficult\u00e9 (0.90) : Exige un raisonnement professionnel (compromis rendement/inflation, horizon, documentation), pas de simple rep\u00e9rage d'un mot-cl\u00e9. Niveau adapt\u00e9 \u00e0 l'examen (temps de r\u00e9solution raisonnable).\n\n3) Ciblage des comp\u00e9tences cognitives (0.90) : Teste l'application et l'\u00e9valuation \u2014 le candidat doit analyser le profil client et choisir la d\u00e9marche professionnelle prioritaire. Bonne exigence de raisonnement qualitatif.\n\n4) Qualit\u00e9 des distracteurs (0.80) : Les distracteurs sont plausibles et repr\u00e9sentent erreurs courantes (respect passif des pr\u00e9f\u00e9rences, d\u00e9pendance aux produits \u00abgarantis\u00bb, augmenter simplement l'\u00e9pargne). Toutefois C et D se recoupent (garantie/capital prot\u00e9g\u00e9), r\u00e9duisant l\u00e9g\u00e8rement la discrimination. Quelques formulations pourraient \u00eatre resserr\u00e9es pour mieux diff\u00e9rencier les choix.\n\n5) Pr\u00e9cision num\u00e9rique / computationnelle (1.00) : La question est conceptuelle ; les donn\u00e9es chiffr\u00e9es (45 ans, retrait \u00e0 65 ans \u2192 horizon 20 ans) sont claires et suffisantes. Aucune hypoth\u00e8se cach\u00e9e ni ambigu\u00eft\u00e9 d'unit\u00e9s.\n\n6) R\u00e9alisme du sc\u00e9nario (1.00) : Profil client, horizon, objectif (voyages) et pr\u00e9f\u00e9rence irrationnelle pour z\u00e9ro perte nominale sont r\u00e9alistes et fr\u00e9quents en pratique; information incompl\u00e8te refl\u00e8te bien la r\u00e9alit\u00e9 professionnelle.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.90) : Pas d'utilisation probl\u00e9matique d'absolus, pas de pattern \u00e9vident favorisant syst\u00e9matiquement une lettre, longueur des options comparable. L\u00e9g\u00e8re similarit\u00e9 conceptuelle entre C et D mais pas r\u00e9dhibitoire.\n\n8) Qualit\u00e9 de l'explication (0.95) : L'explication indique clairement pourquoi B est correcte et pourquoi les autres options sont inappropri\u00e9es. P\u00e9dagogique et non circulaire; mention utile de documentation et d'\u00e9ducation du client.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.90) : Langage professionnel et compr\u00e9hensible. Les options sont un peu longues mais restent claires. Aucun terme ambigu ni r\u00e9f\u00e9rence interdite \u00e0 un \u00abtexte source\u00bb. \n\nConclusion : la question est apte \u00e0 figurer dans une banque d'examen pour la pr\u00e9paration aux certifications de finance r\u00e9glementaire canadienne. Elle teste des comp\u00e9tences pertinentes et le bon comportement professionnel attendu.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.9,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2486,
+            "completion_tokens": 2119,
+            "total_tokens": 4605
+          }
+        },
+        "timestamp": "2026-01-07T15:18:30.149252"
+      }
+    },
+    {
+      "question_id": "q_0011",
+      "question": "Quelle est la principale faiblesse de l'\u00e9cart type lorsqu'il est utilis\u00e9 comme mesure du risque d'un placement ?",
+      "options": {
+        "A": "Il d\u00e9pend de la moyenne de r\u00e9f\u00e9rence: utiliser l'\u00e9cart type sur rendements arithm\u00e9tiques peut donner une image diff\u00e9rente que sur rendements g\u00e9om\u00e9triques.",
+        "B": "Il suppose une distribution normale des rendements, ce qui peut sous-estimer le risque li\u00e9 aux queues \u00e9paisses et aux \u00e9v\u00e9nements extr\u00eames.",
+        "C": "Il ne prend pas explicitement en compte l'horizon de placement, de sorte que la volatilit\u00e9 annuelle et la courte dur\u00e9e peuvent \u00eatre mal compar\u00e9es.",
+        "D": "Il traite de la m\u00eame mani\u00e8re les fluctuations \u00e0 la hausse et \u00e0 la baisse, sans distinguer le risque r\u00e9el de perte (downside risk)."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Mesures du risque \u2014 \u00e9cart type (variance)",
+      "difficulty_notes": "N\u00e9cessite de comprendre la diff\u00e9rence entre volatilit\u00e9 sym\u00e9trique et risque orient\u00e9 \u00e0 la baisse; certains contextes justifient malgr\u00e9 tout l'usage de l'\u00e9cart type.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Confond l'hypoth\u00e8se de normalit\u00e9 avec une limite de l'\u00e9cart type; semblerait logique face aux \u00e9v\u00e9nements rares."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Pense que la volatilit\u00e9 mesur\u00e9e est universelle dans le temps, ce qui para\u00eet plausible lors de comparaisons sur diff\u00e9rentes p\u00e9riodes."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond moyenne arithm\u00e9tique et g\u00e9om\u00e9trique; raisonnable pour un candidat qui sait que le choix de moyenne influence les mesures de dispersion."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:04:54.623776",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. L'\u00e9cart-type mesure la dispersion des rendements autour de la moyenne en traitant sym\u00e9triquement les \u00e9carts positifs et n\u00e9gatifs, donc il ne distingue pas les gains des pertes et n'isole pas le risque de perte (downside risk). Dans la pratique, les investisseurs s'int\u00e9ressent surtout aux pertes potentielles, d'o\u00f9 l'utilisation compl\u00e9mentaire de mesures orient\u00e9es \u00e0 la baisse comme la semi-variance ou le Value at Risk.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.850428",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement du contenu (1.0) : La question porte sur une notion centrale de la gestion des risques en finance (limites de l'\u00e9cart-type), ce qui est clairement pertinent pour un examen de finance r\u00e9glementaire. Le vocabulaire est appropri\u00e9 et la question est en fran\u00e7ais correct.\n\n2) Calibration de la difficult\u00e9 (0.80) : La question exige une connaissance conceptuelle courante mais importante \u2014 elle n'est pas triviale pour un candidat qui ne ma\u00eetrise pas les limites des mesures de risque. Elle est adapt\u00e9e \u00e0 un QCM d'examen (dur\u00e9e de 60\u201390 s) mais ne demande pas de raisonnement multi-\u00e9tapes approfondi, d'o\u00f9 un score l\u00e9g\u00e8rement inf\u00e9rieur \u00e0 1.\n\n3) Comp\u00e9tences cognitives test\u00e9es (0.80) : Le QCM v\u00e9rifie la compr\u00e9hension et l'application conceptuelle (distinction entre dispersion sym\u00e9trique et risque orient\u00e9 \u00e0 la baisse). Ce n'est pas un calcul complexe mais exige un raisonnement analytique pour \u00e9liminer des distracteurs plausibles.\n\n4) Qualit\u00e9 des distracteurs (0.90) : Les trois distracteurs (A, B, C) sont cr\u00e9dibles et reposent sur erreurs ou confusions communes : A \u00e9voque la diff\u00e9rence entre rendements arithm\u00e9tiques et g\u00e9om\u00e9triques (pertinent mais accessoire), B indique la pr\u00e9somption de normalit\u00e9 (critique fr\u00e9quente bien que l'\u00e9cart-type lui-m\u00eame soit une statistique neutre), C \u00e9voque l'horizon (argument parfois avanc\u00e9). Aucun distracteur n'est absurde et tous sont grammaticalement corrects. Ils sont donc de bonne qualit\u00e9.\n\n5) Pr\u00e9cision num\u00e9rique (1.0) : Non applicable ici (pas de calculs num\u00e9riques requis) \u2014 n\u00e9anmoins, la question n'introduit aucune ambigu\u00eft\u00e9 num\u00e9rique et respecte les attentes.\n\n6) R\u00e9alisme / contexte professionnel (1.0) : Le sujet est professionnel et r\u00e9aliste pour des candidats en finance; la formulation conceptuelle est appropri\u00e9e.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.90) : Pas d'utilisation d'absolus probl\u00e9matiques, les longueurs des options sont comparables, et aucune option ne se distingue de fa\u00e7on inutilement \u00e9vidente. L'ensemble est bien con\u00e7u.\n\n8) Qualit\u00e9 de l'explication fournie (0.95) : L'explication identifie correctement la faiblesse principale (traitement sym\u00e9trique des \u00e9carts) et mentionne des mesures alternatives (semi-variance, VaR) \u2014 p\u00e9dagogique et utile. Elle pourrait \u00eatre encore am\u00e9lior\u00e9e en expliquant bri\u00e8vement pourquoi les autres options sont moins bonnes.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.90) : La question est claire et compr\u00e9hensible. Remarque mineure : le texte d'origine contient des s\u00e9quences d'encodage Unicode (par ex. \"\\u00e9\") ; dans la version finale pour l'examen il faut s'assurer que les caract\u00e8res accentu\u00e9s sont correctement affich\u00e9s.\n\nConclusion : La question est globalement de bonne qualit\u00e9 et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle identifie correctement la faiblesse principale de l'\u00e9cart-type et propose des distracteurs p\u00e9dagogiquement utiles. Elle peut \u00eatre approuv\u00e9e telle quelle, avec de petites am\u00e9liorations de forme et d'explication p\u00e9dagogique.\n",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.9,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2212,
+            "completion_tokens": 2353,
+            "total_tokens": 4565
+          }
+        },
+        "timestamp": "2026-01-07T15:18:45.193390"
+      }
+    },
+    {
+      "question_id": "q_0014",
+      "question": "Julie, 60 ans, a 100 $ d'\u00e9pargne et veut 2 millions $ \u00e0 la retraite. Son conseiller lui pr\u00e9sente deux options : (A) placements ordinaires bien diversifi\u00e9s (probabilit\u00e9 de r\u00e9ussite \u2248 0 %) ou (B) investissements extr\u00eamement risqu\u00e9s offrant une minuscule mais positive probabilit\u00e9 d'atteindre 2 M$. Quel crit\u00e8re de risque justifie rationnellement la s\u00e9lection de l'option B dans ce cas ?",
+      "options": {
+        "A": "L'esp\u00e9rance de rendement \u2014 optimiser l'esp\u00e9rance math\u00e9matique du portefeuille : si l'investissement risqu\u00e9 offre une esp\u00e9rance positive suffisante pour rapprocher l'objectif moyen de 2 M$, cela peut justifier de privil\u00e9gier une allocation \u00e0 forte variance.",
+        "B": "La mesure de la valeur \u00e0 risque (VaR) \u2014 elle quantifie la perte maximale attendue \u00e0 un niveau de confiance donn\u00e9 et peut \u00eatre utilis\u00e9e pour justifier un pari \u00e9lev\u00e9 si la VaR indique une perte limit\u00e9e malgr\u00e9 une probabilit\u00e9 non nulle d'atteindre l'objectif.",
+        "C": "La mesure du risque de manque \u00e0 gagner (risque de shortfall) \u2014 elle \u00e9value la probabilit\u00e9 de ne pas atteindre un objectif sp\u00e9cifique et peut rendre rationnel un placement \u00e0 tr\u00e8s forte variance s'il offre une probabilit\u00e9 positive d'atteindre l'objectif.",
+        "D": "Le ratio de Sharpe \u2014 maximiser le rendement exc\u00e9dentaire par unit\u00e9 de volatilit\u00e9 : si l'investissement extr\u00eame affiche un Sharpe attractif, on pourrait le pr\u00e9f\u00e9rer malgr\u00e9 la dispersion, supposant que le rendement ajust\u00e9 au risque am\u00e9liore la probabilit\u00e9 d'atteindre l'objectif."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Risque de manque \u00e0 gagner (shortfall) et gestion fond\u00e9e sur les objectifs",
+      "difficulty_notes": "Contre\u2011intuitif parce qu'une strat\u00e9gie avec variance \u00e9lev\u00e9e peut \u00eatre pr\u00e9f\u00e9r\u00e9e si l'objectif cible justifie de maximiser la probabilit\u00e9 d'atteindre un seuil pr\u00e9cis.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "VaR est une notion famili\u00e8re de mesure du risque ; un candidat peut penser qu'une VaR \u00ab limit\u00e9e \u00bb rendrais un pari extr\u00eame acceptable, confondant perte maximale attendue et probabilit\u00e9 de succ\u00e8s par rapport \u00e0 un objectif."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Les \u00e9tudiants savent utiliser l'esp\u00e9rance pour comparer strat\u00e9gies ; ils peuvent croire qu'un meilleur rendement attendu justifie le risque, sans r\u00e9aliser que l'esp\u00e9rance ne capture pas la probabilit\u00e9 d'atteindre un seuil sp\u00e9cifique."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le ratio de Sharpe est un crit\u00e8re de performance courant ; un candidat peut raisonnablement penser qu'un bon Sharpe valide une option risqu\u00e9e, oubliant que ce ratio n'\u00e9value pas la probabilit\u00e9 d'atteindre un objectif cible."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:07:02.420155",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le risque de manque \u00e0 gagner (shortfall) mesure la probabilit\u00e9 de ne pas atteindre un objectif cible \u2014 ici 2 M$ \u2014 et une d\u00e9cision fond\u00e9e sur cet objectif privil\u00e9giera une option qui offre une probabilit\u00e9 positive d'atteindre le seuil m\u00eame si la variance est tr\u00e8s \u00e9lev\u00e9e. Si les placements diversifi\u00e9s donnent essentiellement 0 % de chance d'atteindre 2 M$ alors qu'un pari extr\u00eame offre une petite probabilit\u00e9 positive, minimiser le shortfall rend rationnel le choix de l'option risqu\u00e9e; c'est la logique de la gestion fond\u00e9e sur les objectifs, qui se concentre sur la distribution par rapport \u00e0 un seuil critique plut\u00f4t que sur la variance seule. Pourquoi B est incorrecte: la VaR quantifie une perte \u00e0 un niveau de confiance mais n'\u00e9value pas la probabilit\u00e9 d'atteindre un gros objectif \u00e0 droite de la distribution. Pourquoi A est incorrecte: l'esp\u00e9rance moyenne ignore la concentration de probabilit\u00e9 n\u00e9cessaire pour franchir un seuil \u00e9lev\u00e9 et peut masquer une probabilit\u00e9 quasi nulle d'atteindre 2 M$. Pourquoi D est incorrecte: le ratio de Sharpe compare rendement exc\u00e9dentaire et volatilit\u00e9 mais ne cible pas la probabilit\u00e9 d'atteindre un objectif fixe et peut p\u00e9naliser ou ignorer une queue droite utile pour le shortfall.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.850428",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral\nLa question teste correctement la connaissance des mesures de risque pertinentes pour une approche d'investissement orient\u00e9e objectif (shortfall/risque de manque \u00e0 gagner). Elle est bien formul\u00e9e en fran\u00e7ais, utilise la terminologie appropri\u00e9e (VaR, esp\u00e9rance, Sharpe, shortfall) et demande au candidat d'appliquer un raisonnement qualitatif plut\u00f4t que de reconna\u00eetre un mot-cl\u00e9 banal. L'explication fournie pour la bonne r\u00e9ponse est claire et p\u00e9dagogique et justifie aussi pourquoi les distracteurs sont incorrects.\nPoints forts\n- Alignement conceptuel fort avec le contenu de gestion des risques et gestion fond\u00e9e sur les objectifs : la bonne r\u00e9ponse (C) est bien motiv\u00e9e.\n- Niveau de difficult\u00e9 adapt\u00e9 pour un QCM d'examen r\u00e9glementaire : demande une r\u00e9flexion sur quelle mesure de risque cible un objectif (probabilit\u00e9 de franchir un seuil) plut\u00f4t qu'une simple lecture de mots-cl\u00e9s.\n- Distracteurs cr\u00e9dibles et plausibles : A, B et D correspondent \u00e0 des mesures/rationnels utilis\u00e9s en pratique, ce qui force le candidat \u00e0 raisonner.\n- Explication p\u00e9dagogique : elle explique ad\u00e9quatement pourquoi le shortfall est la mesure pertinente et pourquoi les autres mesures \u00e9chouent \u00e0 capturer l'objectif cible.\nAspects \u00e0 am\u00e9liorer / r\u00e9serves\n- R\u00e9alisme du sc\u00e9nario : le fait que Julie ait \u00ab 100 $ \u00bb d'\u00e9pargne et vise 2 M$ est manifestement extr\u00eame et peu r\u00e9aliste ; bien que le sc\u00e9nario serve \u00e0 illustrer un point conceptuel, il pourrait d\u00e9concerter ou distraire certains candidats. Une valeur plus vraisemblable (ex. 100 000 $) ou une mention explicite que les nombres sont illustratifs aiderait.\n- Pr\u00e9cision des options : l'option A (esp\u00e9rance) et l'option D (Sharpe) sont formul\u00e9es de fa\u00e7on g\u00e9n\u00e9rale et correctes dans d'autres contextes ; on pourrait clarifier davantage pourquoi elles ne s'appliquent pas sp\u00e9cifiquement ici (par exemple, pr\u00e9ciser que l'esp\u00e9rance ne renseigne pas sur la probabilit\u00e9 de franchir un seuil, et que le Sharpe peut \u00eatre \u00e9lev\u00e9 m\u00eame sans probabilit\u00e9 significative de gros gains absolus).\n- Donn\u00e9es chiffr\u00e9es : la question est essentiellement qualitative, donc elle n'exige pas de nombres additionnels, mais pour certains candidats, indiquer l'horizon temporel jusqu'\u00e0 la retraite (p.ex. 5\u201310 ans) et pr\u00e9ciser si les montants sont r\u00e9els ou nominaux renforcerait le r\u00e9alisme.\nConclusion\nLa question est globalement de bonne qualit\u00e9 et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadienne apr\u00e8s des petites am\u00e9liorations de formulation et de r\u00e9alisme. Elle peut \u00eatre approuv\u00e9e telle quelle pour un usage p\u00e9dagogique, mais je recommande des retouches mineures (voir suggestions).",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 0.85,
+          "scenario_realism": 0.75,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2629,
+            "completion_tokens": 2229,
+            "total_tokens": 4858
+          }
+        },
+        "timestamp": "2026-01-07T15:19:06.046894"
+      }
+    },
+    {
+      "question_id": "q_0015",
+      "question": "Un conseiller envisage d'am\u00e9liorer la diversification d'un portefeuille plut\u00f4t que d'ajouter seulement plus d'actions canadiennes. Il propose d'inclure des obligations, de l'immobilier, des fonds de couverture et des FNB internationaux. Quel impact attendu cette diversification multi\u2011classe aura-t\u2011elle sur la fronti\u00e8re efficiente du portefeuille ?",
+      "options": {
+        "A": "Inclure uniquement des actions internationales am\u00e9liorera la diversification de fa\u00e7on \u00e9quivalente, car l'exposition g\u00e9ographique r\u00e9duit la corr\u00e9lation; par cons\u00e9quent, remplacer des actions canadiennes par des titres \u00e9trangers d\u00e9placera la fronti\u00e8re efficiente de la m\u00eame mani\u00e8re que d'ajouter d'autres classes d'actifs.",
+        "B": "Int\u00e9grer des alternatives \u2014 immobilier et fonds de couverture \u2014 abaissera directement la volatilit\u00e9 du portefeuille car ces actifs ont des rendements moins corr\u00e9l\u00e9s et des profils moins volatils; par cons\u00e9quent la fronti\u00e8re efficiente se d\u00e9placera vers un niveau de risque inf\u00e9rieur pour un rendement cibl\u00e9.",
+        "C": "La diversification am\u00e9liorera la fronti\u00e8re en proportion du nombre d'actifs distincts : r\u00e9duire le risque idiosyncratique suit la loi des grands nombres, donc multiplier les positions (obligations, immobilier, FNB internationaux) r\u00e9duira proportionnellement le risque non syst\u00e9matique et d\u00e9placera la fronti\u00e8re selon le m\u00eame ratio.",
+        "D": "L'inclusion de classes d'actifs et d'expositions internationales r\u00e9duira les corr\u00e9lations au sein du portefeuille et d\u00e9placera la fronti\u00e8re efficiente vers de meilleures combinaisons risque\u2011rendement, offrant une am\u00e9lioration plus marqu\u00e9e que l'ajout de nombreuses actions domestiques seules."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Allocation d'actifs et diversification par classes d'actifs pour am\u00e9liorer la fronti\u00e8re efficiente",
+      "difficulty_notes": "Demande de distinguer diversification par nombre d'actions et diversification par classes d'actifs et de saisir l'impact des corr\u00e9lations sur la fronti\u00e8re efficiente.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les candidats peuvent confondre diversification g\u00e9ographique et diversification par classes d'actifs, raisonnant que l'ajout d'actions \u00e9trang\u00e8res suffit \u00e0 r\u00e9duire la corr\u00e9lation comme le ferait un m\u00e9lange multi\u2011classe."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "L'id\u00e9e que les alternatives r\u00e9duisent le risque est fond\u00e9e, mais ce distracteur omet les impacts des frais, de l'effet de levier, de la liquidit\u00e9 et des corr\u00e9lations en p\u00e9riode de stress, rendant l'application incompl\u00e8te."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Des candidats peuvent appliquer la r\u00e8gle statistique de r\u00e9duction du risque idiosyncratique au nombre d'actifs, en supposant \u00e0 tort une proportionnalit\u00e9 simple sans tenir compte des corr\u00e9lations et des diff\u00e9rences de classes."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:07:02.420155",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. L'ajout d'obligations, d'immobilier, de fonds de couverture et de FNB internationaux apporte des sources de rendement moins corr\u00e9l\u00e9es entre elles qu'un ajout massif d'actions canadiennes, ce qui r\u00e9duit la variance du portefeuille pour un rendement donn\u00e9. Cela d\u00e9place la fronti\u00e8re efficiente vers de meilleures combinaisons risque\u2011rendement (meilleur rendement pour un m\u00eame risque ou moins de risque pour un rendement cibl\u00e9), effet g\u00e9n\u00e9ralement plus marqu\u00e9 qu'en augmentant seulement le nombre d'actions domestiques. \n\nPourquoi A est incorrecte: Remplacer des actions canadiennes par des actions internationales r\u00e9duit la corr\u00e9lation g\u00e9ographique mais n'offre pas la m\u00eame diversification de facteurs et profils rendement\u2011risque qu'une vraie diversification multi\u2011classe. \nPourquoi B est incorrecte: Les alternatives peuvent avoir des corr\u00e9lations plus faibles mais n'ont pas syst\u00e9matiquement une volatilit\u00e9 plus faible et comportent parfois des risques sp\u00e9cifiques (liquidit\u00e9, levier) qui n'entra\u00eenent pas automatiquement une baisse de la volatilit\u00e9 du portefeuille. \nPourquoi C est incorrecte: La r\u00e9duction du risque d\u00e9pend des corr\u00e9lations et des caract\u00e9ristiques des classes d'actifs, pas simplement du nombre d'actifs; multiplier les positions r\u00e9duit surtout le risque idiosyncratique au sein d'une classe, pas le risque syst\u00e9matique.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.850428",
+        "issues_found": 0,
+        "warnings": 1,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (en fran\u00e7ais):\n\nPoints forts:\n- La question est directement li\u00e9e \u00e0 la th\u00e9orie moderne du portefeuille et \u00e0 la notion de fronti\u00e8re efficiente : elle utilise la terminologie correcte (\u00ab fronti\u00e8re efficiente \u00bb, \u00ab diversification \u00bb, \u00ab corr\u00e9lations \u00bb) et est pertinente pour la formation en finance r\u00e9glementaire.\n- Le niveau de difficult\u00e9 est appropri\u00e9 pour un examen professionnel : il demande une compr\u00e9hension conceptuelle et une \u00e9valuation (application du concept de corr\u00e9lation et d'effets multi\u2011classe), pas une simple recherche de mot\u2011cl\u00e9.\n- Les distracteurs sont bien construits : chacun refl\u00e8te une erreur de raisonnement plausible (confiance excessive en la diversification g\u00e9ographique, croyance en la baisse automatique de volatilit\u00e9 via alternatives, application na\u00efve de la loi des grands nombres). Ils sont cr\u00e9dibles et exploitent des confusions courantes.\n- L'explication fournie pour la bonne r\u00e9ponse est correcte, p\u00e9dagogique et montre pourquoi les autres options sont erron\u00e9es en indiquant la d\u00e9pendance \u00e0 la corr\u00e9lation et aux caract\u00e9ristiques propres des classes d'actifs.\n- Aucun \u00e9l\u00e9ment ne fait r\u00e9f\u00e9rence \u00e0 un \u00ab texte \u00bb externe; la formulation est en fran\u00e7ais correct et professionnelle.\n\nPoints \u00e0 am\u00e9liorer / limites:\n- L'option C utilise un \u00e9nonc\u00e9 un peu trop cat\u00e9gorique (\u00ab en proportion du nombre d'actifs distincts \u00bb) ; c'est volontairement une erreur p\u00e9dagogique, mais la pr\u00e9sence d'une assertion tr\u00e8s absolue peut \u00eatre per\u00e7ue comme caricaturale. Cela reste acceptable toutefois car c'est une erreur courante.\n- L'option B pourrait \u00eatre pr\u00e9cis\u00e9e pour \u00e9viter l'ambigu\u00eft\u00e9 : elle affirme que les alternatives \u00ab abaisseront directement la volatilit\u00e9 \u00bb \u2014 certains candidats pourraient objecter que certaines alternatives peuvent \u00eatre volatiles; comme distracteur, c'est utile, mais la formulation pourrait \u00eatre l\u00e9g\u00e8rement nuanc\u00e9e pour \u00eatre plus r\u00e9aliste tout en restant incorrecte.\n- L'explication pourrait gagner en qualit\u00e9 p\u00e9dagogique si elle explicitait bri\u00e8vement la direction du d\u00e9placement de la fronti\u00e8re (vers l'ext\u00e9rieur / vers de meilleures combinaisons risque\u2011rendement) et rappelait le r\u00f4le de la matrice de corr\u00e9lation et du risque syst\u00e9matique vs non syst\u00e9matique.\n\nConclusion:\nLa question est bien con\u00e7ue pour un examen de finance r\u00e9glementaire canadienne : elle teste la compr\u00e9hension conceptuelle, les distracteurs sont pertinents et l'explication est utile. Elle peut \u00eatre approuv\u00e9e telle quelle, avec quelques petites am\u00e9liorations possibles pour renforcer la pr\u00e9cision didactique.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2638,
+            "completion_tokens": 1684,
+            "total_tokens": 4322
+          }
+        },
+        "timestamp": "2026-01-07T15:19:12.159483"
+      }
+    },
+    {
+      "question_id": "q_0018",
+      "question": "Vous \u00e9valuez le patrimoine d\u2019un m\u00e9nage de 45 ans dont la majeure partie de la valeur nette provient du revenu d\u2019emploi et de la r\u00e9sidence principale. Quelle priorit\u00e9 de gestion du risque devriez-vous recommander en premier lieu ?",
+      "options": {
+        "A": "Augmenter d'abord les cotisations REER pour maximiser la d\u00e9duction fiscale et accro\u00eetre l'actif financier, en traitant la protection du revenu et du logement comme un ajustement ult\u00e9rieur.",
+        "B": "Renforcer d'abord la liquidit\u00e9 du m\u00e9nage et rembourser une part significative de l'hypoth\u00e8que pour r\u00e9duire le risque financier, en consid\u00e9rant assurances ensuite dans une phase suivante.",
+        "C": "Prioriser la gestion des risques purs affectant le capital humain et le domicile (assurance vie/invalidit\u00e9, assurance habitation) et int\u00e9grer la planification du patrimoine au niveau du foyer.",
+        "D": "Corriger d'abord la concentration du portefeuille (diversifier hors actions li\u00e9es \u00e0 l'emploi et immobilier local) pour prot\u00e9ger la valeur nette, puis consid\u00e9rer les assurances comme compl\u00e9ment."
+      },
+      "correct_answer": "C",
+      "concept_tested": "D\u00e9termination du risque dans la valeur nette d\u2019un client (importance du capital humain et du domicile)",
+      "difficulty_notes": "Exige d\u2019identifier la nature non liquide de la richesse familiale et de prioriser la protection (risque pur) plut\u00f4t que les seules strat\u00e9gies d\u2019investissement.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La liquidit\u00e9 et le d\u00e9sendettement r\u00e9duisent le risque financier imm\u00e9diat; un candidat peut penser qu'ils doivent pr\u00e9c\u00e9der l'assurance."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Les avantages fiscaux des REER sont bien connus; un candidat peut privil\u00e9gier l'accumulation d'actifs avant d'\u00e9valuer la couverture des risques non financiers."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La diversification est une r\u00e9ponse logique au risque de concentration; un candidat peut confondre la mitigation de risque financier avec la n\u00e9cessit\u00e9 de couvrir les pertes irr\u00e9versibles du capital humain et du domicile."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:09:33.375204",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le m\u00e9nage d\u00e9pend principalement du capital humain (revenus futurs) et de la r\u00e9sidence principale ; il faut d\u2019abord prot\u00e9ger ces composantes non diversifiables par des assurances ad\u00e9quates (vie, invalidit\u00e9, habitation) et int\u00e9grer la planification du patrimoine au niveau du foyer pour pr\u00e9server la valeur nette. C'est l'application du principe de prioriser la protection des risques qui menacent les plus gros actifs du m\u00e9nage. Pourquoi B est incorrecte: Renforcer d'abord la liquidit\u00e9 et rembourser l'hypoth\u00e8que n\u00e9glige le risque de perte de revenu ou de sinistre immobilier qui peut an\u00e9antir la capacit\u00e9 financi\u00e8re, donc l'assurance vient avant l'optimisation de dette. Pourquoi A est incorrecte: Augmenter d'abord les cotisations REER privil\u00e9gie l'optimisation fiscale au d\u00e9triment de la protection du revenu et du logement, qui couvre les risques majeurs. Pourquoi D est incorrecte: Diversifier le portefeuille financier est utile, mais moins prioritaire que de couvrir les risques li\u00e9s au capital humain et \u00e0 la r\u00e9sidence qui peuvent d\u00e9truire la valeur nette du m\u00e9nage.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.863183",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\nPoints forts\n- Pertinence : La question est bien ancr\u00e9e dans le domaine de la gestion du patrimoine familial et utilise une terminologie appropri\u00e9e (capital humain, r\u00e9sidence principale, REER, liquidit\u00e9, hypoth\u00e8que). Elle est directement pertinente pour un examen de finance r\u00e9glementaire/planification patrimoniale.\n- Niveau cognitif : La question exige une priorisation et un raisonnement clinique (\u00e9valuer quel risque menace le plus la valeur nette) plut\u00f4t qu'un simple rep\u00e9rage de mot-cl\u00e9. C'est un bon item d'analyse/\u00e9valuation.\n- Distracteurs : Les trois distracteurs sont plausibles et repr\u00e9sentent des erreurs de priorisation courantes (optimisation fiscale, r\u00e9duction de dette, diversification). Ils sont r\u00e9alistes et non absurdes.\n- R\u00e9alisme : Le sc\u00e9nario (m\u00e9nage 45 ans d\u00e9pendant principalement du revenu d'emploi et de la r\u00e9sidence principale) est cr\u00e9dible et typique des cas rencontr\u00e9s en pratique.\n- Explication : L'explication fournie justifie correctement pourquoi C est la meilleure r\u00e9ponse et pourquoi les autres sont moins prioritaires.\n\nPoints \u00e0 am\u00e9liorer / nuances\n- Hypoth\u00e8ses implicites : La question suppose l'absence d'autres informations (ex. niveau d'endettement, fonds d'urgence, assurances d\u00e9j\u00e0 en place, nombre de personnes \u00e0 charge, s\u00e9curit\u00e9 des prestations d'employeur). Dans certains cas pratiques ces \u00e9l\u00e9ments changeraient la priorit\u00e9. Il conviendrait de pr\u00e9ciser ou d'indiquer que l'\u00e9valuation se fait en l'absence d'autres protections.\n- Pr\u00e9cision sur les types d'assurance : L'explication pourrait \u00eatre plus p\u00e9dagogique en pr\u00e9cisant quelle assurance prioriser en premier (p.ex. assurance invalidit\u00e9 de courte/longue dur\u00e9e si disponible via l'employeur, puis assurance vie temporaire si personnes \u00e0 charge), et en rappelant l'importance d'un fonds d'urgence minimal.\n- Longueur et style : Les options sont globalement \u00e9quilibr\u00e9es, mais veiller \u00e0 l'uniformit\u00e9 des formulations et \u00e0 corriger les s\u00e9quences d'\u00e9chappement Unicode dans les fichiers sources (pr\u00e9sent ici sous forme de \u0000) pour la version finale.\n\nConclusion : L'item est de bonne qualit\u00e9 et appropri\u00e9 pour un examen de niveau professionnel. Il teste l'analyse et la priorisation des risques patrimoniaux et comporte des distracteurs p\u00e9dagogiquement valides.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.9,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2369,
+            "completion_tokens": 1568,
+            "total_tokens": 3937
+          }
+        },
+        "timestamp": "2026-01-07T15:19:30.792228"
+      }
+    },
+    {
+      "question_id": "q_0019",
+      "question": "Marc, 48 ans, est le seul soutien de famille. Son employeur offre un r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es; Marc n\u2019a ni assurance invalidit\u00e9 ni assurance vie personnelle. Quelle recommandation prioritaire permettrait le mieux de prot\u00e9ger son capital humain et ses droits futurs \u00e0 la retraite ?",
+      "options": {
+        "A": "Prioriser le remboursement acc\u00e9l\u00e9r\u00e9 de l'hypoth\u00e8que et la constitution d'un fonds d'urgence personnel afin de r\u00e9duire les d\u00e9penses futures, en supposant que r\u00e9duire la dette compense le besoin d'assurance invalidit\u00e9 et l'\u00e9pargne retraite suppl\u00e9mentaire.",
+        "B": "S'appuyer sur la cotisation de l'employeur et souscrire seulement une assurance vie suffisante pour couvrir le capital familial, en supposant que l'\u00e9pargne collective et les prestations planifi\u00e9es compenseront le risque de placement du r\u00e9gime.",
+        "C": "Prioriser la constitution d'un CELI g\u00e9n\u00e9reux pour la flexibilit\u00e9 et les retraits non imposables, en comptant sur le r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es pour la retraite et sans souscrire d\u2019assurance invalidit\u00e9 personnelle.",
+        "D": "Souscrire une assurance invalidit\u00e9 et une assurance vie suffisantes pour prot\u00e9ger le revenu, et constituer des \u00e9pargnes enregistr\u00e9es personnelles (ex. REER) afin de diversifier et compl\u00e9ter le risque de placement associ\u00e9 au r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Protection du capital humain et risques li\u00e9s aux r\u00e9gimes \u00e0 cotisations d\u00e9termin\u00e9es",
+      "difficulty_notes": "N\u00e9cessite de pond\u00e9rer protection du revenu vs accumulation d\u2019\u00e9pargne; implique compr\u00e9hension du risque de placement dans les r\u00e9gimes \u00e0 cotisations d\u00e9termin\u00e9es.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat peut estimer que la contribution employeur et l'assurance vie prot\u00e8gent la famille, et que le r\u00e9gime collectif couvrira la retraite, mais cette approche n\u00e9glige l'assurance invalidit\u00e9 et l'\u00e9pargne personnelle pour le risque de placement."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le CELI est attractif pour la flexibilit\u00e9 et l'exon\u00e9ration fiscale; un candidat peut croire qu'il suffit \u00e0 la retraite et que l'employeur couvre le reste, mais cela confond l'avantage fiscal du REER et n\u00e9glige la protection du revenu en cas d'invalidit\u00e9."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "R\u00e9duire la dette et constituer un fonds d'urgence est prudent; un candidat pourrait penser que cela prot\u00e8ge la famille et remplace l'assurance et l'\u00e9pargne retraite, mais cette logique applique une r\u00e8gle de gestion du passif au d\u00e9triment de la protection du revenu futur."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:11:29.991785",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Souscrire une assurance invalidit\u00e9 et une assurance vie prot\u00e8ge le capital humain de Marc (remplacement du revenu et s\u00e9curit\u00e9 des proches) tandis que des \u00e9pargnes enregistr\u00e9es personnelles (ex. REER) compl\u00e8tent et diversifient le risque de placement et l'incertitude li\u00e9s au r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es. Cette combinaison prot\u00e8ge \u00e0 la fois les revenus actuels en cas d'incapacit\u00e9 et les droits futurs \u00e0 la retraite en r\u00e9duisant la d\u00e9pendance \u00e0 un r\u00e9gime o\u00f9 le risque d'investissement et de long\u00e9vit\u00e9 est transf\u00e9r\u00e9 au participant.\nPourquoi B est incorrecte: S'appuyer uniquement sur la cotisation de l'employeur et prendre seulement une assurance vie ignore le risque d'invalidit\u00e9 (perte de revenu) et le risque de placement inh\u00e9rent au r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es.\nPourquoi C est incorrecte: Prioriser le CELI n\u00e9glige la protection du revenu en cas d'invalidit\u00e9 et ne compense pas le besoin d'\u00e9pargne retraite compl\u00e9mentaire dans un r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es.\nPourquoi A est incorrecte: Rembourser l'hypoth\u00e8que et constituer un fonds d'urgence aide la liquidit\u00e9, mais ne remplace pas l'assurance invalidit\u00e9 ni l'\u00e9pargne-retraite n\u00e9cessaire pour prot\u00e9ger le capital humain et les droits \u00e0 la retraite.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.863183",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : la question est bien formul\u00e9e, r\u00e9aliste et teste des comp\u00e9tences d'application et d'\u00e9valuation pertinentes pour la pr\u00e9paration aux examens de finance r\u00e9glementaire. Le sc\u00e9nario (Marc, 48 ans, seul soutien de famille, employeur offrant un r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es, absence d'assurances personnelles) est professionnel et cr\u00e9dible. La bonne r\u00e9ponse (D) est correctement justifi\u00e9e et l'explication p\u00e9dagogique clarifie pourquoi la combinaison d'assurances revenu/vie et d'\u00e9pargne enregistr\u00e9e est la priorit\u00e9 pour prot\u00e9ger le capital humain et compl\u00e9ter un r\u00e9gime DC.\n\nPoints forts :\n- Alignement au contenu professionnel : utilise la terminologie appropri\u00e9e (r\u00e9gime \u00e0 cotisations d\u00e9termin\u00e9es, capital humain, REER, CELI, assurance invalidit\u00e9/assurance vie).\n- Niveau de difficult\u00e9 adapt\u00e9 : demande d'\u00e9valuer des compromis (protection du revenu vs \u00e9pargne, risque de placement du r\u00e9gime DC) plut\u00f4t que d'identifier un terme.\n- Distracteurs plausibles : A, B et C repr\u00e9sentent des r\u00e9ponses que des candidats pourraient raisonnablement s\u00e9lectionner sous influence de biais ou d'omissions (priorit\u00e9 \u00e0 la dette, confiance excessive au r\u00e9gime collectif, pr\u00e9f\u00e9rence pour le CELI), ce qui soutient la validit\u00e9 diagnostique.\n- Explication : claire, non circulaire, p\u00e9dagogique et utile pour l'apprentissage (explique pourquoi D prot\u00e8ge capital humain et droits \u00e0 la retraite, et pourquoi les autres options sont insuffisantes).\n\nPoints mineurs \u00e0 am\u00e9liorer :\n- L'\u00e9nonc\u00e9 ne pr\u00e9cise pas si l'employeur offre une assurance collective (invalidit\u00e9 ou vie). Cette omission peut laisser une petite ambigu\u00eft\u00e9 \u2014 l'option B suppose implicitement s'appuyer sur l'employeur, mais l'\u00e9nonc\u00e9 ne le confirme pas.\n- L'option D est l\u00e9g\u00e8rement plus longue que les autres (mais pas de mani\u00e8re r\u00e9dhibitoire).\n- L'option A mentionne l'hypoth\u00e8que et un fonds d'urgence alors que l'\u00e9nonc\u00e9 initial ne dit rien sur l'existence d'une dette hypoth\u00e9caire ; l'option reste plausible, mais ce d\u00e9tail contextual aurait pu \u00eatre inclus dans le vignette pour plus de coh\u00e9rence.\n\nConclusion : la question est approuv\u00e9e. Elle satisfait aux exigences de qualit\u00e9, teste des comp\u00e9tences de niveau examen et fournit une explication p\u00e9dagogique utile.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2552,
+            "completion_tokens": 1819,
+            "total_tokens": 4371
+          }
+        },
+        "timestamp": "2026-01-07T15:19:36.876514"
+      }
+    },
+    {
+      "question_id": "q_0020",
+      "question": "En examinant la situation de Lionel Levy (forte d\u00e9tention immobili\u00e8re, forte dette, revenu provenant du secteur immobilier, projet de pr\u00eat hypoth\u00e9caire \u00e0 taux variable), quel est le risque principal qui menace sa situation financi\u00e8re ?",
+      "options": {
+        "A": "Risque de liquidit\u00e9 \u00e9lev\u00e9 li\u00e9 \u00e0 la forte d\u00e9tention immobili\u00e8re : en cas de besoin de tr\u00e9sorerie ou de refinancement, la difficult\u00e9 \u00e0 vendre rapidement des actifs illiquides peut forcer des cessions \u00e0 prix r\u00e9duit et aggraver le surendettement familial.",
+        "B": "Exposition pr\u00e9dominante au risque de taux d\u2019int\u00e9r\u00eat du pr\u00eat hypoth\u00e9caire variable : une hausse des taux augmente les charges d\u2019int\u00e9r\u00eat et peut compromettre le service de la dette, provoquant des d\u00e9fauts m\u00eame avant une baisse significative des prix immobiliers.",
+        "C": "Concentration \u00e9lev\u00e9e en immobilier combin\u00e9e \u00e0 un fort effet de levier et \u00e0 une corr\u00e9lation positive entre ses revenus et la valeur des immeubles, exposant la famille \u00e0 des pertes importantes si le march\u00e9 immobilier chute ou si les taux d\u2019int\u00e9r\u00eat augmentent.",
+        "D": "La d\u00e9ductibilit\u00e9 fiscale des int\u00e9r\u00eats et la revalorisation pr\u00e9vue des loyers r\u00e9duisent le risque : l\u2019effet de levier serait compens\u00e9 par des \u00e9conomies d\u2019imp\u00f4t et une hausse des revenus locatifs, diminuant la probabilit\u00e9 d\u2019insolvabilit\u00e9 en cas de choc."
+      },
+      "correct_answer": "C",
+      "concept_tested": "Impact de la corr\u00e9lation et de l\u2019effet de levier sur le risque global du patrimoine",
+      "difficulty_notes": "Exige d\u2019int\u00e9grer corr\u00e9lation actif/revenu, risque de taux et cons\u00e9quences de l\u2019endettement plut\u00f4t que d\u2019isoler un seul facteur.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Met l'accent sur le risque de taux, r\u00e9el pour un pr\u00eat variable; un candidat peut croire qu'une hausse des int\u00e9r\u00eats suffit \u00e0 expliquer la vuln\u00e9rabilit\u00e9 sans int\u00e9grer la corr\u00e9lation actif/revenu et l'effet de levier."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Utilise le concept r\u00e9el d'illiquidit\u00e9 des immeubles ; un candidat peut penser que l'impossibilit\u00e9 de c\u00e9der rapidement est le principal danger, en n\u00e9gligeant l'amplification par la corr\u00e9lation revenu/valeur et le levier."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "S'appuie sur une logique fiscale et de revenus plausible ; un candidat peut estimer que l'effet fiscal et la hausse des loyers neutralisent le levier, en sous-estimant la corr\u00e9lation et la sensibilit\u00e9 aux taux."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:11:29.991785",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Lionel pr\u00e9sente une forte concentration d'actifs immobiliers financ\u00e9s par un levier \u00e9lev\u00e9 et ses revenus proviennent eux aussi de l'immobilier, donc une chute des prix ou une hausse des taux peut simultan\u00e9ment r\u00e9duire la valeur du patrimoine et augmenter le co\u00fbt du service de la dette. Cette corr\u00e9lation positive entre actifs et revenus, coupl\u00e9e \u00e0 l'effet de levier, amplifie le risque de pertes importantes et d'insolvabilit\u00e9. C'est l'illustration classique de l'impact combin\u00e9 de la corr\u00e9lation et du levier sur le risque global du patrimoine.\n\nPourquoi B est incorrecte: B surestime le risque de taux isol\u00e9 en n\u00e9gligeant l'effet aggravant de la perte de valeur des actifs li\u00e9e \u00e0 la concentration. \nPourquoi A est incorrecte: C signale un risque de liquidit\u00e9 r\u00e9el mais secondaire par rapport au risque syst\u00e9mique cr\u00e9\u00e9 par corr\u00e9lation + levier. \nPourquoi D est incorrecte: D suppose que d\u00e9ductibilit\u00e9 fiscale et loyers compenseront le levier, ce qui peut \u00eatre insuffisant face \u00e0 une baisse de march\u00e9 ou une hausse de taux.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.864183",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien construite, en bon fran\u00e7ais, r\u00e9aliste pour un contexte de finance personnelle / risque et adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire. Elle exige une analyse qualitative (concentration d'actifs, levier, corr\u00e9lation revenus/actifs, risque de taux, risque de liquidit\u00e9) et distingue correctement le risque principal (option C) des risques secondaires ou trop \u00e9troits (A, B, D). D\u00e9tails par crit\u00e8re :\n\n- Alignement du contenu : La th\u00e9matique (concentration immobili\u00e8re, levier, corr\u00e9lation, risque de taux/liquidit\u00e9) correspond clairement aux notions enseign\u00e9es en gestion des risques patrimoniaux et conformit\u00e9. La formulation est professionnelle et en fran\u00e7ais correct.\n\n- Calibration de la difficult\u00e9 : Niveau adapt\u00e9 \u00e0 un examen (requiert synth\u00e8se et hi\u00e9rarchisation des risques), et non une simple recherche de mot-cl\u00e9. Le temps requis pour r\u00e9pondre est raisonnable (\u2248 60\u201390 s).\n\n- Comp\u00e9tences cognitives : La question teste l'analyse et l'\u00e9valuation (comparer diff\u00e9rentes sources de risque et identifier le canal d'impact le plus grave). Elle n'est pas purement factuelle.\n\n- Qualit\u00e9 des distracteurs : A, B et D sont plausibles : A (liquidit\u00e9) et B (risque de taux) sont des pr\u00e9occupations r\u00e9elles ; D repr\u00e9sente une hypoth\u00e8se optimiste fond\u00e9e (d\u00e9ductibilit\u00e9 fiscale, hausse des loyers). Ils refl\u00e8tent des erreurs de priorisation ou des biais cognitifs courants. Cependant, D est l\u00e9g\u00e8rement plus optimiste et aurait pu \u00eatre formul\u00e9 plus nuanc\u00e9.\n\n- Pr\u00e9cision num\u00e9rique : Pas d'ambigu\u00eft\u00e9 li\u00e9e aux nombres car la question est qualitative. Ainsi l'absence de chiffres n'affecte pas la validit\u00e9.\n\n- R\u00e9alisme du sc\u00e9nario : Profil cr\u00e9dible (forte d\u00e9tention immobili\u00e8re, forte dette, revenus immobiliers, pr\u00eat hypoth\u00e9caire variable). Informations incompl\u00e8tes comme dans la pratique \u2014 ce qui est souhaitable.\n\n- Anti-mod\u00e8les : Les options sont distinctes conceptuellement et ne diff\u00e8rent pas seulement par formulation. Pas d'usage probl\u00e9matique d'absolus. Les longueurs des options sont raisonnablement similaires.\n\n- Qualit\u00e9 de l'explication : L'explication fournie justifie clairement pourquoi C est la meilleure r\u00e9ponse et \u00e9voque bri\u00e8vement pourquoi les autres options sont moins ad\u00e9quates. Elle est p\u00e9dagogique et non circulaire.\n\n- Clart\u00e9 : Question et options sont claires, lisibles et professionnelles. Aucune r\u00e9f\u00e9rence interdite \u00e0 un \u00ab texte source \u00bb.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.85,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.93,
+          "_token_usage": {
+            "prompt_tokens": 2568,
+            "completion_tokens": 1707,
+            "total_tokens": 4275
+          }
+        },
+        "timestamp": "2026-01-07T15:20:02.684109"
+      }
+    },
+    {
+      "question_id": "q_0021",
+      "question": "Quelle est, d\u2019un point de vue financier, la d\u00e9finition du \u00ab capital humain \u00bb et quelles vuln\u00e9rabilit\u00e9s y sont g\u00e9n\u00e9ralement associ\u00e9es ?",
+      "options": {
+        "A": "Le capital humain repr\u00e9sente la valeur actualis\u00e9e des revenus mon\u00e9taires et non mon\u00e9taires futurs (salaires et services domestiques); il est expos\u00e9 au ch\u00f4mage, aux incapacit\u00e9s, aux maladies graves et au d\u00e9c\u00e8s pr\u00e9matur\u00e9.",
+        "B": "Le capital humain est la valeur actualis\u00e9e des salaires futurs nets d\u2019imp\u00f4ts; il est vuln\u00e9rable au ch\u00f4mage, \u00e0 l\u2019obsolescence des comp\u00e9tences, \u00e0 l\u2019invalidit\u00e9, aux maladies graves et au d\u00e9c\u00e8s pr\u00e9matur\u00e9.",
+        "C": "Le capital humain se d\u00e9finit comme la somme des co\u00fbts investis en \u00e9ducation et formation pour un individu; il est vuln\u00e9rable \u00e0 la d\u00e9pr\u00e9ciation des comp\u00e9tences, aux changements technologiques et aux interruptions de carri\u00e8re.",
+        "D": "Le capital humain correspond \u00e0 la valeur actualis\u00e9e des salaires futurs avant imp\u00f4ts; il est expos\u00e9 au ch\u00f4mage, \u00e0 l'obsolescence des comp\u00e9tences, \u00e0 l'invalidit\u00e9, aux maladies graves et au d\u00e9c\u00e8s pr\u00e9matur\u00e9."
+      },
+      "correct_answer": "B",
+      "concept_tested": "D\u00e9finition et risques associ\u00e9s au capital humain",
+      "difficulty_notes": "La question demande de reconna\u00eetre le capital humain comme un actif non financier et d\u2019\u00e9num\u00e9rer ses principaux risques plut\u00f4t que de le confondre avec des actifs d\u00e9tenus.",
+      "distractor_metadata": [
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Utilise la m\u00e9thode d'actualisation correcte mais suppose \u00e0 tort que l'\u00e9valuation se fait avant imp\u00f4ts, une nuance fiscale plausible pour un candidat attentif aux flux bruts."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond valorisation par co\u00fbt (investissement en formation) et valorisation par revenus futurs; raisonnement fr\u00e9quent chez ceux qui pensent en termes d'investissement en capital."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "\u00c9largit la d\u00e9finition \u00e0 revenus non marchands, ce qui est intuitif et partiellement vrai pour l'\u00e9valuation sociale, mais diverge de la d\u00e9finition financi\u00e8re centr\u00e9e sur salaires nets."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:11:29.991785",
+        "stage3_complete": true
+      },
+      "explanation": "B est correcte. D'un point de vue financier, le capital humain est la valeur actualis\u00e9e des salaires futurs nets d\u2019imp\u00f4ts parce qu'il repr\u00e9sente les flux de revenus futurs qu'un individu est susceptible de percevoir, ramen\u00e9s \u00e0 aujourd'hui. Il est vuln\u00e9rable aux \u00e9v\u00e9nements qui r\u00e9duisent ou interrompent ces flux \u2014 ch\u00f4mage, obsolescence des comp\u00e9tences, invalidit\u00e9, maladies graves et d\u00e9c\u00e8s pr\u00e9matur\u00e9 \u2014 car chacun diminue la quantit\u00e9 ou la dur\u00e9e des revenus futurs et donc leur valeur actualis\u00e9e.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.865183",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement de bonne qualit\u00e9 pour un examen de finance r\u00e9glementaire. Elle teste une d\u00e9finition conceptuelle importante (capital humain) et demande d'identifier les vuln\u00e9rabilit\u00e9s associ\u00e9es, ce qui est pertinent pour la gestion des risques et la planification financi\u00e8re. Les distracteurs sont plausibles et fond\u00e9s sur erreurs courantes, l'explication fournie pour la bonne r\u00e9ponse est claire et p\u00e9dagogique, et la formulation en fran\u00e7ais est correcte.\n\nCommentaires d\u00e9taill\u00e9s par crit\u00e8re :\n1) content_alignment (0.80) : La question est directement pertinente au programme (concept fondamental de finance personnelle/actif humain). Elle n'est pas li\u00e9e explicitement \u00e0 un chapitre pr\u00e9cis du mat\u00e9riel, mais la terminologie employ\u00e9e est standard et appropri\u00e9e pour le domaine. Score r\u00e9duit l\u00e9g\u00e8rement car l'item n'indique pas un niveau ou un contexte d'application (p. ex. cadre fiscal canadien) qui permettrait un alignement encore plus explicite.\n\n2) difficulty_calibration (0.75) : Niveau appropri\u00e9 pour un examen de base/introductif en finance r\u00e9glementaire \u2014 demande compr\u00e9hension et discrimination entre d\u00e9finitions proches plut\u00f4t qu'un simple mot-cl\u00e9. Ce n'est pas une question \u00e0 plusieurs \u00e9tapes ni fortement calculatoire, donc elle est plut\u00f4t de difficult\u00e9 fondationnelle. Le temps de r\u00e9solution estim\u00e9 est r\u00e9aliste (\u2248 60\u201390 s).\n\n3) cognitive_skill (0.75) : L'item exige davantage que de la m\u00e9morisation pure : il faut reconna\u00eetre la d\u00e9finition financi\u00e8re (valeur actualis\u00e9e des revenus futurs nets) et relier cela aux vuln\u00e9rabilit\u00e9s qui affectent ces flux. Ce n'est pas un test de calcul, mais il engage analyse et application conceptuelle.\n\n4) distractor_quality (0.90) : Les distracteurs sont plausibles et reposent sur erreurs courantes : confondre valeur avec co\u00fbts d'investissement (C), inclure services domestiques/non mon\u00e9taires (A), ou omettre l'effet des imp\u00f4ts (D). Aucun distracteur n'est absurde ; ils sont grammaticalement coh\u00e9rents et bien formul\u00e9s.\n\n5) numerical_accuracy (1.00) : Comme question conceptuelle, aucune donn\u00e9e num\u00e9rique n'est requise. Il n'y a pas d'ambigu\u00eft\u00e9 de calcul. Score maximal.\n\n6) scenario_realism (0.90) : Le concept est pr\u00e9sent\u00e9 de fa\u00e7on professionnelle et r\u00e9aliste pour la pratique (\u00e9valuation du risque sur les flux de revenus futurs). La question est pertinente pour des d\u00e9cisions de conseil financier et d'assurance.\n\n7) anti_pattern_detection (0.75) : On note une l\u00e9g\u00e8re similarit\u00e9 entre certaines options (B et D diff\u00e8rent surtout par \u00ab nets d'imp\u00f4ts \u00bb vs \u00ab avant imp\u00f4ts \u00bb), ce qui est intentionnel comme pi\u00e8ge conceptuel. Les longueurs des options sont l\u00e9g\u00e8rement variables (A plus longue), mais pas au point de d\u00e9voiler la bonne r\u00e9ponse. Ce pattern est acceptable mais m\u00e9rite attention.\n\n8) explanation_quality (0.90) : L'explication fournie justifie clairement pourquoi B est correcte (capital humain = valeur actualis\u00e9e des salaires futurs nets d'imp\u00f4ts) et \u00e9num\u00e8re les vuln\u00e9rabilit\u00e9s pertinentes. L'explication pourrait gagner en p\u00e9dagogie en commentant bri\u00e8vement pourquoi les autres options sont incorrectes, mais elle remplit bien son r\u00f4le.\n\n9) clarity (0.95) : La formulation est claire, professionnelle et en bon fran\u00e7ais. Pas de r\u00e9f\u00e9rences interdites au \u00ab texte \u00bb ou mat\u00e9riel source. Le libell\u00e9 de la question est compr\u00e9hensible.\n\nConclusion : La question satisfait les exigences essentielles et peut \u00eatre utilis\u00e9e en examen apr\u00e8s de l\u00e9g\u00e8res am\u00e9liorations \u00e9ventuelles (voir suggestions).",
+        "scores": {
+          "content_alignment": 0.8,
+          "difficulty_calibration": 0.75,
+          "cognitive_skill": 0.75,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.75,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.86,
+          "_token_usage": {
+            "prompt_tokens": 2405,
+            "completion_tokens": 2437,
+            "total_tokens": 4842
+          }
+        },
+        "timestamp": "2026-01-07T15:20:12.546111"
+      }
+    },
+    {
+      "question_id": "q_0022",
+      "question": "Un couple avec enfants \u00e0 charge (\u00e9tape 3 du cycle de vie) consulte pour \u00e9tablir ses priorit\u00e9s financi\u00e8res : quelles devraient \u00eatre les priorit\u00e9s de grande importance ?",
+      "options": {
+        "A": "Prioriser les cotisations REER, protection familiale et r\u00e9duction des dettes.",
+        "B": "Insister sur l'allocation d'actifs et la planification successorale familiale.",
+        "C": "Constituer un fonds d'urgence de 12 mois, assurer les biens et rembourser les cr\u00e9dits.",
+        "D": "\u00c9tablissement d\u2019un budget, protection du capital humain et gestion des dettes."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Th\u00e9orie du cycle de vie appliqu\u00e9e \u00e0 la planification financi\u00e8re (priorit\u00e9s par \u00e9tape familiale).",
+      "difficulty_notes": "N\u00e9cessite d\u2019int\u00e9grer plusieurs \u00e9l\u00e9ments du tableau simultan\u00e9ment; pi\u00e8ge possible si l\u2019on se focalise uniquement sur placements ou retraite.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La d\u00e9duction REER est une r\u00e8gle r\u00e9elle; un candidat peut juger la retraite prioritaire m\u00eame si le stade exige davantage de budget et protection du revenu."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un fonds d'urgence et le remboursement de cr\u00e9dits sont pertinents; la sp\u00e9cification de 12 mois ou l'accent sur l'assurance des biens applique trop strictement une r\u00e8gle g\u00e9n\u00e9rale."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Allocation d'actifs et succession sont des concepts valides; un candidat peut les consid\u00e9rer comme prioritaires par confusion avec la protection du revenu et la gestion des liquidit\u00e9s."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:13:22.565215",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Les familles avec enfants \u00e0 charge doivent d'abord stabiliser le budget pour g\u00e9rer les flux de tr\u00e9sorerie, prot\u00e9ger le capital humain (assurance revenu/vie) afin de pr\u00e9server le revenu familial, et contr\u00f4ler les dettes pour r\u00e9duire le risque financier imm\u00e9diat; ces actions prot\u00e8gent la capacit\u00e9 \u00e0 subvenir aux besoins des enfants. C'est l'application de la th\u00e9orie du cycle de vie qui privil\u00e9gie la s\u00e9curit\u00e9 du revenu et la liquidit\u00e9 pendant la phase de charge familiale. Pourquoi A est incorrecte: Prioriser les cotisations REER avant le budget et la protection n\u00e9glige la liquidit\u00e9 et la protection du revenu n\u00e9cessaires. Pourquoi C est incorrecte: Un fonds d'urgence de 12 mois est souvent excessif \u00e0 ce stade et l'assurance des biens ne remplace pas la protection du capital humain. Pourquoi B est incorrecte: L'allocation d'actifs et la planification successorale sont importantes mais g\u00e9n\u00e9ralement secondaires tant que budget, protection et dettes ne sont pas r\u00e9gl\u00e9s.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.865183",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement avec le contenu (0.9) : La question est clairement li\u00e9e aux principes de la planification financi\u00e8re (th\u00e9orie du cycle de vie) et emploie une terminologie pertinente (REER, fonds d'urgence, allocation d'actifs, capital humain). Le niveau d'abstraction est adapt\u00e9 \u00e0 la mati\u00e8re d'examen r\u00e9glementaire canadien. La formulation est globalement en bon fran\u00e7ais.\n\n2) Calibration de la difficult\u00e9 (0.8) : La question exige une application du concept de cycle de vie et un jugement sur les priorit\u00e9s relatives \u2014 ce n'est pas du simple rep\u00e9rage de mot-cl\u00e9. Elle est r\u00e9aliste pour un QCM de certification (60\u201390 s). Elle pourrait toutefois \u00eatre un peu trop guid\u00e9e par l'id\u00e9e \u00abfamille avec enfants = s\u00e9curit\u00e9 d'abord\u00bb, ce qui rend la bonne r\u00e9ponse quelque peu saillante pour des candidats familiers du concept.\n\n3) Ciblage des comp\u00e9tences cognitives (0.85) : Le QCM \u00e9value l'application et l'\u00e9valuation (priorisation) plut\u00f4t que la simple m\u00e9morisation. Il n'exige pas de calcul, mais force \u00e0 peser des compromis et \u00e0 \u00e9liminer des options. C'est appropri\u00e9 pour tester le jugement professionnel.\n\n4) Qualit\u00e9 des distracteurs (0.75) : Les distracteurs sont g\u00e9n\u00e9ralement plausibles \u2014 A et B repr\u00e9sentent des choix raisonnables dans d'autres contextes, et C contient un \u00e9l\u00e9ment (\u00ab12 mois\u00bb) qui est une erreur plausible mais trop extr\u00eame. Toutefois :\n   - C est un distracteur un peu faible parce que \u00ab12 mois\u00bb est typiquement per\u00e7u comme excessif, ce qui le rend facile \u00e0 \u00e9liminer.\n   - Les formulations varient (verbales/nominatives) et pourraient introduire un biais subtil. Dans l'ensemble, les distracteurs sont acceptables mais perfectibles.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : Aucun calcul n'est requis ; l'unique valeur chiffr\u00e9e (\u00ab12 mois\u00bb) est explicite et ne cr\u00e9e pas d'ambigu\u00eft\u00e9. Il n'y a pas d'hypoth\u00e8ses cach\u00e9es num\u00e9riques.\n\n6) R\u00e9alisme du sc\u00e9nario (0.95) : Le profil \u00abcouple avec enfants \u00e0 charge (\u00e9tape 3 du cycle de vie)\u00bb est r\u00e9aliste et professionnel. L'\u00e9nonc\u00e9 fournit juste assez de contexte pour prendre une d\u00e9cision sans \u00eatre surcharg\u00e9 d'informations inutiles.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.9) : Il n'y a pas d'Usage inappropri\u00e9 de mots absolus, pas de duplications proches parmi les options, et la bonne r\u00e9ponse n'est pas nettement plus longue. L\u00e9g\u00e8re incoh\u00e9rence de style entre options (infinitif vs substantif) mais rien de disqualifiant.\n\n8) Qualit\u00e9 de l'explication (0.9) : L'explication fournie justifie de fa\u00e7on p\u00e9dagogique pourquoi D est correcte et pourquoi A, B, C sont moins appropri\u00e9es. Elle pourrait \u00eatre enrichie par un bref commentaire sur le pourquoi \u00ab12 mois\u00bb est excessif et par une d\u00e9finition courte de \u00abcapital humain\u00bb pour assurer la clart\u00e9 p\u00e9dagogique.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.85) : La question et les options sont compr\u00e9hensibles et professionnelles. Quelques petites am\u00e9liorations stylistiques (uniformiser la forme grammaticale des options) renforceraient l'apparence et r\u00e9duiraient tout biais de forme.\n\nConclusion g\u00e9n\u00e9rale : La question est globalement de bonne qualit\u00e9 et appropri\u00e9e pour un examen de finance r\u00e9glementaire canadien. Elle teste le jugement professionnel, les distracteurs sont pour la plupart plausibles, et l'explication est utile. Les am\u00e9liorations recommand\u00e9es (voir ci\u2011dessous) visent \u00e0 renforcer l'\u00e9quit\u00e9 et la qualit\u00e9 p\u00e9dagogique plut\u00f4t qu'\u00e0 corriger des erreurs majeures.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.85,
+          "distractor_quality": 0.75,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.95,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.85,
+          "overall": 0.8778,
+          "_token_usage": {
+            "prompt_tokens": 2200,
+            "completion_tokens": 2420,
+            "total_tokens": 4620
+          }
+        },
+        "timestamp": "2026-01-07T15:20:11.776257"
+      }
+    },
+    {
+      "question_id": "q_0023",
+      "question": "Un particulier envisage d\u2019emprunter pour acheter des placements plut\u00f4t que pour des d\u00e9penses personnelles : quel est l\u2019avantage fiscal principal d\u2019emprunter pour investir ?",
+      "options": {
+        "A": "Les int\u00e9r\u00eats d\u2019un emprunt contract\u00e9 pour l\u2019acquisition de placements sont d\u00e9ductibles d\u2019imp\u00f4t, r\u00e9duisant le co\u00fbt net du financement.",
+        "B": "Les int\u00e9r\u00eats peuvent \u00eatre d\u00e9ductibles si le pr\u00eat est clairement attribu\u00e9 et les fonds affect\u00e9s \u00e0 des placements g\u00e9n\u00e9rant un revenu imposable.",
+        "C": "Les int\u00e9r\u00eats d\u2019emprunt seraient d\u00e9ductibles surtout lorsqu\u2019ils financent des actifs g\u00e9n\u00e9rant des gains en capital plut\u00f4t que des placements \u00e0 dividendes.",
+        "D": "D\u00e9duire les int\u00e9r\u00eats d\u2019un emprunt si les fonds servent \u00e0 alimenter des comptes enregistr\u00e9s, r\u00e9put\u00e9s reporter l\u2019imposition."
+      },
+      "correct_answer": "A",
+      "concept_tested": "D\u00e9ductibilit\u00e9 fiscale des int\u00e9r\u00eats sur emprunts affect\u00e9s \u00e0 l\u2019acquisition de placements (optimisation fiscale).",
+      "difficulty_notes": "Exige de distinguer emprunt pour consommation (non d\u00e9ductible) et emprunt pour placements (d\u00e9ductible); attention aux conditions d\u2019admissibilit\u00e9 et au risque de levier.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Confond la r\u00e8gle de d\u00e9ductibilit\u00e9 applicable aux placements productifs avec les r\u00e8gles sp\u00e9cifiques aux comptes enregistr\u00e9s (REER/CELI)."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Sugg\u00e8re une distinction entre types de revenus imposables (gains en capital vs dividendes) qui n\u2019exclut pas la d\u00e9ductibilit\u00e9 par principe."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Reprend l\u2019exigence d\u2019affectation mais omet les r\u00e8gles de proportionnalit\u00e9 et de preuve (tracing) qui modulent la d\u00e9ductibilit\u00e9."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:13:22.565215",
+        "stage3_complete": true
+      },
+      "explanation": "A est correcte. Lorsque l'emprunt est contract\u00e9 pour acqu\u00e9rir des placements destin\u00e9s \u00e0 produire un revenu imposable, les int\u00e9r\u00eats peuvent \u00eatre d\u00e9ductibles d'imp\u00f4t, ce qui r\u00e9duit le revenu imposable et abaisse le co\u00fbt net du financement. C'est le principe cl\u00e9 de l'optimisation fiscale pour le financement d'investissements : la d\u00e9duction des int\u00e9r\u00eats compense partiellement le co\u00fbt du cr\u00e9dit en diminuant l'imp\u00f4t \u00e0 payer sur les revenus g\u00e9n\u00e9r\u00e9s. Pourquoi D est incorrecte: Le fait d'alimenter des comptes enregistr\u00e9s ne rend pas automatiquement les int\u00e9r\u00eats d\u00e9ductibles, car les comptes enregistr\u00e9s modifient le calendrier d'imposition des revenus mais pas la nature de la d\u00e9ductibilit\u00e9. Pourquoi C est incorrecte: La d\u00e9ductibilit\u00e9 d\u00e9pend de l'usage des fonds pour g\u00e9n\u00e9rer un revenu imposable, et non principalement du fait que le rendement prenne la forme de gains en capital plut\u00f4t que de dividendes. Pourquoi B est incorrecte: Bien que l'affectation claire du pr\u00eat soit utile pour justifier une d\u00e9duction, la condition essentielle reste que les fonds servent \u00e0 produire un revenu imposable; D pr\u00e9sente la n\u00e9cessit\u00e9 d'une affectation comme si c'\u00e9tait la seule condition.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "D": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.866183",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\n1) Alignement avec le contenu (1.0) : La question porte directement sur un principe fiscal fondamental pertinent \u00e0 la pratique financi\u00e8re au Canada (d\u00e9ductibilit\u00e9 des int\u00e9r\u00eats li\u00e9s \u00e0 l'investissement). La terminologie est appropri\u00e9e et la formulation est en bon fran\u00e7ais.\n\n2) Calibration de la difficult\u00e9 (0.8) : La question \u00e9value une compr\u00e9hension conceptuelle utile pour un examen r\u00e9glementaire. Elle est plut\u00f4t de difficult\u00e9 moyenne \u2014 exigence d'application d'un principe plut\u00f4t que de simple m\u00e9morisation, mais elle n'implique pas de raisonnement en plusieurs \u00e9tapes ni de calculs. Le niveau est acceptable pour un QCM d'examen, bien que l\u00e9g\u00e8rement simple.\n\n3) Ciblage des comp\u00e9tences cognitives (0.8) : Le candidat doit appliquer la r\u00e8gle fiscale et \u00e9liminer des distracteurs plausibles. La question teste l'application conceptuelle plut\u00f4t que l'analyse approfondie ou le calcul, ce qui est coh\u00e9rent pour ce type de th\u00e8me.\n\n4) Qualit\u00e9 des distracteurs (0.9) : Les distracteurs sont cr\u00e9dibles et exploitent des erreurs de compr\u00e9hension fr\u00e9quentes (attribution des fonds, confusion gains en capital vs dividendes, comptes enregistr\u00e9s). Aucun choix n'est manifestement absurde et les formulations sont comparables en longueur et style.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.0) : Pas de donn\u00e9es num\u00e9riques requises ; il n'y a donc pas d'erreur li\u00e9e aux nombres ou aux unit\u00e9s.\n\n6) R\u00e9alisme du sc\u00e9nario (1.0) : Sc\u00e9nario conceptuel r\u00e9aliste et professionnel \u2014 il repr\u00e9sente une situation courante (emprunter pour investir) et les options refl\u00e8tent des croyances et erreurs pratiques.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.8) : Aucune faille majeure d'anti-mod\u00e8le. On note que l'\u00e9nonc\u00e9 de A est formul\u00e9 de mani\u00e8re g\u00e9n\u00e9rale (\u00ab sont d\u00e9ductibles \u00bb) \u2014 en pratique la d\u00e9ductibilit\u00e9 d\u00e9pend de l'usage des fonds (g\u00e9n\u00e9rer des revenus imposables) ; cependant l'option est acceptable car la question la place comme l'avantage fiscal principal. Les longueurs des options sont \u00e9quilibr\u00e9es et il n'y a pas de formulations absolues probl\u00e9matiques au point de fausser la r\u00e9ponse.\n\n8) Qualit\u00e9 de l'explication (1.0) : L'explication fournie est claire, p\u00e9dagogique et justifie correctement A tout en expliquant pourquoi D et C sont incorrectes. Elle corrige aussi la lecture possible de B. Elle n'argumente pas seulement par r\u00e9f\u00e9rence \u00e0 une autorit\u00e9 et n'utilise pas de formulations circulaires.\n\n9) Clart\u00e9 et lisibilit\u00e9 (1.0) : Formulation claire, professionnellement r\u00e9dig\u00e9e et sans r\u00e9f\u00e9rence illicite \u00e0 un \u00ab texte source \u00bb. Le fran\u00e7ais est correct.\n\nConclusion : la question est globalement de bonne qualit\u00e9 et adapt\u00e9e \u00e0 la pr\u00e9paration aux examens de finance r\u00e9glementaire canadienne. Elle est approuv\u00e9e.",
+        "scores": {
+          "content_alignment": 1.0,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.8,
+          "explanation_quality": 1.0,
+          "clarity": 1.0,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2424,
+            "completion_tokens": 2217,
+            "total_tokens": 4641
+          }
+        },
+        "timestamp": "2026-01-07T15:20:42.656695"
+      }
+    },
+    {
+      "question_id": "q_0024",
+      "question": "Un couple non mari\u00e9 souhaite prot\u00e9ger leurs droits sur les biens acquis ensemble en cas de s\u00e9paration : quelle mesure juridique devriez\u2011vous recommander ?",
+      "options": {
+        "A": "R\u00e9diger un testament crois\u00e9 attribuant les parts des biens \u00e0 l'autre en cas de s\u00e9paration",
+        "B": "Enregistrer une d\u00e9claration de propri\u00e9t\u00e9 conjointe au registre foncier pour garantir la r\u00e9partition des biens",
+        "C": "Demander une ordonnance de partage fond\u00e9e sur la contribution financi\u00e8re de chacun \u00e0 la s\u00e9paration",
+        "D": "Signer un contrat familial (convention de cohabitation) pr\u00e9cisant la r\u00e9partition des biens."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Incidence du droit provincial de la famille sur les couples non mari\u00e9s et recours par contrat familial.",
+      "difficulty_notes": "Requiert connaissance des lacunes du droit familial pour les non mari\u00e9s et de l\u2019utilit\u00e9 d\u2019un contrat; complexit\u00e9 suppl\u00e9mentaire si biens professionnels ou fiducies sont impliqu\u00e9s.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Semble prot\u00e9ger la propri\u00e9t\u00e9 via l'enregistrement des titres, confond formalit\u00e9s cadastrales et contrat de partage entre cohabitants"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Utilise un outil juridique r\u00e9el (testament) mais transpose ses effets au moment de la s\u00e9paration plut\u00f4t qu'au d\u00e9c\u00e8s"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Rappelle les recours judiciaires bas\u00e9s sur la contribution, mais surestime l'acc\u00e8s ou l'automaticit\u00e9 d'un partage pour les non mari\u00e9s"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:13:22.565215",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Un contrat familial (convention de cohabitation) permet \u00e0 des partenaires non mari\u00e9s de d\u00e9finir contractuellement la propri\u00e9t\u00e9 et la r\u00e9partition des biens en cas de s\u00e9paration, rendant leurs droits clairs et ex\u00e9cutoires. Il offre une s\u00e9curit\u00e9 pr\u00e9ventive en consignant les intentions des parties et \u00e9vite l'incertitude que cr\u00e9e l'application par d\u00e9faut du droit provincial de la famille aux couples non mari\u00e9s. C'est directement li\u00e9 au concept test\u00e9 : utiliser un recours contractuel pour r\u00e9gler les cons\u00e9quences patrimoniales entre cohabitants.\n\nPourquoi B est incorrecte: L'enregistrement au registre foncier concerne la titularit\u00e9 d'un immeuble mais ne r\u00e8gle pas la r\u00e9partition contractuelle g\u00e9n\u00e9rale des biens ni les arrangements pour une s\u00e9paration. \nPourquoi A est incorrecte: Un testament crois\u00e9 ne produit d'effet qu'au d\u00e9c\u00e8s et ne prot\u00e8ge pas les droits en cas de s\u00e9paration entre personnes vivantes. \nPourquoi C est incorrecte: Une ordonnance de partage post-s\u00e9paration d\u00e9pend d'une action judiciaire et de preuves de contribution, et n'offre pas la s\u00e9curit\u00e9 contractuelle pr\u00e9ventive d'une convention de cohabitation.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.867183",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s :\n\nG\u00e9n\u00e9ral : La question est bien formul\u00e9e en fran\u00e7ais, claire et r\u00e9aliste. Elle teste une comp\u00e9tence pratique utile pour la finance et le conseil client (choix de l'instrument juridique ad\u00e9quat pour prot\u00e9ger les droits patrimoniaux d'un couple non mari\u00e9). La bonne r\u00e9ponse (D) est correcte et l'explication fournie est p\u00e9dagogique, donnant aussi des raisons succinctes pour lesquelles les autres options sont inappropri\u00e9es.\n\n1) Alignement avec le contenu : La question est pertinente pour des modules traitant du conseil patrimonial, de la planification successorale ou des aspects juridiques de la relation client. Elle utilise une terminologie adapt\u00e9e (testament crois\u00e9, registre foncier, ordonnance de partage, convention de cohabitation). Score mod\u00e9r\u00e9-\u00e9lev\u00e9 car l'ad\u00e9quation exacte au \u00ab chapitre \u00bb d\u00e9pend du programme, mais elle est raisonnablement align\u00e9e.\n\n2) Calibration de la difficult\u00e9 : Niveau d'examen appropri\u00e9 \u2014 demande une compr\u00e9hension appliqu\u00e9e des instruments juridiques, mais r\u00e9soluble en 60\u201390 s par un candidat pr\u00e9par\u00e9.\n\n3) Ciblage des comp\u00e9tences cognitives : Teste l'application/\u00e9valuation plut\u00f4t que la simple m\u00e9morisation. Le candidat doit distinguer instruments selon leur port\u00e9e (s\u00e9paration vs d\u00e9c\u00e8s, biens immobiliers vs patrimoine global, voie judiciaire vs contrat pr\u00e9ventif).\n\n4) Qualit\u00e9 des distracteurs : Les trois distracteurs sont plausibles et repr\u00e9sentent des erreurs courantes (confondre testament et protection en vie, penser que l'enregistrement foncier r\u00e8gle tous les litiges patrimoniaux, compter sur une ordonnance judiciaire plut\u00f4t que sur une solution contractuelle pr\u00e9ventive). Ils sont bien formul\u00e9s et \u00e9quilibr\u00e9s.\n\n5) Pr\u00e9cision num\u00e9rique : Non applicable (pas de calculs) \u2014 aucun probl\u00e8me identifi\u00e9.\n\n6) R\u00e9alisme du sc\u00e9nario : Tr\u00e8s bon. Sc\u00e9nario client simple mais r\u00e9aliste et pertinent pour la pratique.\n\n7) D\u00e9tection des anti-mod\u00e8les : Pas d'anti-mod\u00e8les significatifs (pas d'absolus, options de longueur comparable, formulation distincte).\n\n8) Qualit\u00e9 de l'explication : L'explication explique correctement pourquoi D est la meilleure option et pourquoi les autres options sont inappropri\u00e9es. Elle aurait toutefois pu pr\u00e9ciser certains \u00e9l\u00e9ments d'ex\u00e9cution (ex. n\u00e9cessit\u00e9 de conseils juridiques ind\u00e9pendants, validit\u00e9 selon la forme et les signatures).\n\n9) Clart\u00e9 et lisibilit\u00e9 : Tr\u00e8s bonne. Pas de r\u00e9f\u00e9rence inappropri\u00e9e au \u00ab texte \u00bb ou \u00ab mat\u00e9riel source \u00bb.\n\nPoints mineurs \u00e0 noter :\n- L'\u00e9nonc\u00e9 et l'explication auraient pu mentionner que la validit\u00e9 et l'ex\u00e9cution d'une convention de cohabitation peuvent varier selon la province et qu'il est recommand\u00e9 d'obtenir des conseils juridiques ind\u00e9pendants. Cela am\u00e9liorerait la pr\u00e9cision p\u00e9dagogique sans changer la bonne r\u00e9ponse.\n- Si le programme cible strictement le droit des valeurs mobili\u00e8res ou la r\u00e9glementation financi\u00e8re pure, la question peut \u00eatre per\u00e7ue comme p\u00e9riph\u00e9rique ; toutefois elle reste tr\u00e8s utile dans un contexte de conseil client et planification patrimoniale int\u00e9gr\u00e9e.\n\nConclusion : Question approuv\u00e9e pour utilisation dans un examen de finance r\u00e9glementaire canadienne (surtout dans des volets portant sur conseil patrimonial/planification).",
+        "scores": {
+          "content_alignment": 0.8,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.9,
+          "clarity": 0.95,
+          "overall": 0.89,
+          "_token_usage": {
+            "prompt_tokens": 2271,
+            "completion_tokens": 2151,
+            "total_tokens": 4422
+          }
+        },
+        "timestamp": "2026-01-07T15:20:26.184846"
+      }
+    },
+    {
+      "question_id": "q_0025",
+      "question": "Un entrepreneur de 55 ans poss\u00e8de plusieurs immeubles locatifs, dirige une PME, est mari\u00e9 \u00e0 une conjointe sans revenu et a des enfants issus d\u2019un pr\u00e9c\u00e9dent mariage. Qu\u2019elle est la priorit\u00e9 de planification \u00e0 traiter imm\u00e9diatement ?",
+      "options": {
+        "A": "Accro\u00eetre d'abord les assurances vie pour assurer la conjointe et pr\u00e9voir le paiement des obligations alimentaires, en consid\u00e9rant que cela remplacera une planification successorale d\u00e9taill\u00e9e.",
+        "B": "R\u00e9organiser imm\u00e9diatement la structure corporative pour consolider les immeubles et diminuer l'imp\u00f4t sur les gains en capital avant d'aborder la r\u00e9partition successorale entre conjointe et enfants.",
+        "C": "N\u00e9gocier en priorit\u00e9 une convention matrimoniale pour prot\u00e9ger la conjointe et pr\u00e9ciser la titularit\u00e9 des immeubles, afin de pr\u00e9venir des conflits entre conjointe et enfants lors du d\u00e9c\u00e8s.",
+        "D": "\u00c9laborer un plan de transfert de patrimoine (planification successorale) pour clarifier la r\u00e9partition des legs et les obligations alimentaires entre les diff\u00e9rents b\u00e9n\u00e9ficiaires."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Planification successorale en pr\u00e9sence de familles recompos\u00e9es et d\u2019actifs importants",
+      "difficulty_notes": "Difficile parce que plusieurs besoins (protection du capital humain, fiscalit\u00e9, dette) rivalisent; il faut reconna\u00eetre que la succession guide la r\u00e9partition interg\u00e9n\u00e9rationnelle et \u00e9vite cons\u00e9quences juridiques.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La r\u00e9organisation fiscale est un levier r\u00e9el pour r\u00e9duire l'imp\u00f4t; un candidat peut penser qu'optimiser la fiscalit\u00e9 prend la priorit\u00e9 sur les aspects successoraux formels."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les assurances vie sont souvent pr\u00e9sent\u00e9es comme une solution de protection rapide; un candidat peut confondre couverture financi\u00e8re et \u00e9tablissement d'une r\u00e9partition successorale claire."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "La convention matrimoniale est un outil pertinent pour la protection des actifs; un candidat peut la consid\u00e9rer comme suffisante sans adresser la n\u00e9cessit\u00e9 de dispositions successorales d\u00e9taill\u00e9es et obligations alimentaires."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:15:26.792321",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Prioriser la planification successorale est essentiel ici parce qu'une conjointe sans revenu et des enfants d'un premier mariage cr\u00e9ent des risques de conflit, d'obligations alimentaires et d'incertitude sur la transmission des immeubles et de l'entreprise. Un plan successoral clair (testament, fiducies, procurations et dispositions de financement) permet de pr\u00e9ciser les legs, financer les obligations et prot\u00e9ger la conjointe tout en organisant la succession de la PME, et doit donc \u00eatre trait\u00e9 avant les r\u00e9organisations fiscales ou les n\u00e9gociations matrimoniales.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.867183",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est globalement solide et appropri\u00e9e pour un examen de planification successorale/planification patrimoniale en contexte canadien. Elle met en sc\u00e8ne un client r\u00e9aliste (entrepreneur de 55 ans, biens locatifs, PME, conjointe sans revenu, enfants d'un pr\u00e9c\u00e9dent mariage) et demande au candidat d'\u00e9valuer la priorit\u00e9 de planification \u2014 ce qui exige jugement professionnel et raisonnement (bon niveau cognitif). Les distracteurs sont plausibles et repr\u00e9sentent erreurs de jugement courantes, ce qui renforce la valeur p\u00e9dagogique. L'explication fournie identifie correctement la r\u00e9ponse D et motive le choix.\n\nCommentaires par crit\u00e8re :\n- Alignement contenu (0.90) : La question est clairement dans le p\u00e9rim\u00e8tre de la planification successorale/entreprise familiale et utilise une terminologie pertinente. Elle ne requiert pas de connaissances hors sujet.\n- Calibration difficult\u00e9 (0.90) : Niveau appropri\u00e9 pour examen professionnel \u2014 demande une priorisation et un raisonnement en plusieurs \u00e9tapes plut\u00f4t qu'une simple recherche de mots-cl\u00e9s.\n- Comp\u00e9tences cognitives (0.90) : Teste l'\u00e9valuation/priorisation et la capacit\u00e9 \u00e0 peser risques l\u00e9gaux/familiaux et fiscaux \u2014 comp\u00e9tence de niveau sup\u00e9rieur.\n- Qualit\u00e9 des distracteurs (0.80) : Les trois distracteurs sont cr\u00e9dibles et repr\u00e9sentent des erreurs typiques (penser qu'une assurance remplace une planification, privil\u00e9gier imm\u00e9diatement la restructuration fiscale, ou privil\u00e9gier une convention matrimoniale comme priorit\u00e9 absolue). Ils pourraient \u00eatre l\u00e9g\u00e8rement reformul\u00e9s pour \u00eatre plus nets et \u00e9quilibr\u00e9s en longueur.\n- Pr\u00e9cision num\u00e9rique (1.00) : Pas de donn\u00e9es num\u00e9riques requises ; crit\u00e8re respect\u00e9.\n- R\u00e9alisme du sc\u00e9nario (0.90) : Profil client r\u00e9aliste et plausible. Quelques d\u00e9tails manquent mais cela refl\u00e8te la r\u00e9alit\u00e9 o\u00f9 l'on doit prioriser malgr\u00e9 l'information incompl\u00e8te.\n- D\u00e9tection anti-mod\u00e8les (0.90) : Pas d'anti-mod\u00e8les marquants (pas de \u00ab toujours/jamais \u00bb, pas de distracteur manifestement trop long ou \u00e9trange, pas de r\u00e9p\u00e9tition de patrons \u00e9vidents).\n- Qualit\u00e9 de l'explication (0.80) : L'explication justifie correctement la priorit\u00e9 donn\u00e9e \u00e0 la planification successorale. Elle pourrait \u00eatre enrichie en expliquant bri\u00e8vement pourquoi A, B et C sont moins prioritaires afin d'am\u00e9liorer l'apprentissage.\n- Clart\u00e9 (0.70) : Compr\u00e9hensible, mais quelques probl\u00e8mes de forme : faute dans la question (\u00ab Qu\u2019elle est \u00bb au lieu de \u00ab Quelle est \u00bb), usage d'encodage (s\u00e9quences Unicode comme \\u00eatre) dans l'extrait fourni, petites maladresses stylistiques (ex. \u00ab assurances vie \u00bb vs \u00ab assurances-vie \u00bb, \u00ab dispositions de financement \u00bb peu clair). Ces \u00e9l\u00e9ments nuisent l\u00e9g\u00e8rement \u00e0 la lisibilit\u00e9.\n\nConclusion : La question peut \u00eatre approuv\u00e9e telle quelle pour l'utilisation en examen, mais b\u00e9n\u00e9ficierait d'am\u00e9liorations \u00e9ditoriales mineures pour clart\u00e9 et p\u00e9dagogie.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.9,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.8,
+          "clarity": 0.7,
+          "overall": 0.88,
+          "_token_usage": {
+            "prompt_tokens": 2291,
+            "completion_tokens": 2302,
+            "total_tokens": 4593
+          }
+        },
+        "timestamp": "2026-01-07T15:20:43.767530"
+      }
+    },
+    {
+      "question_id": "q_0027",
+      "question": "Un conseiller identifie un risque important li\u00e9 au portefeuille d\u2019un client. Quelle action correspond \u00e0 l\u2019\u00e9tape de pr\u00e9vention dans le processus de gestion du risque personnel ?",
+      "options": {
+        "A": "Vendre rapidement les actifs les plus volatils pour augmenter la part de liquidit\u00e9s et prot\u00e9ger le capital avant d\u2019envisager d\u2019autres mesures.",
+        "B": "Contracter une assurance co\u00fbteuse pour garantir le portefeuille contre les pertes potentielles avant d'explorer des ajustements de composition.",
+        "C": "R\u00e9duire la volatilit\u00e9 en recentrant le portefeuille sur secteurs dits d\u00e9fensifs, en augmentant l'exposition sectorielle plut\u00f4t que la diversification large.",
+        "D": "Mettre en place une diversification appropri\u00e9e du portefeuille pour r\u00e9duire le risque avant d\u2019envisager des solutions d\u2019assurance co\u00fbteuses."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Pr\u00e9vention/ma\u00eetrise du risque (\u00e9tape 3 du processus de gestion du risque personnel)",
+      "difficulty_notes": "Niveau interm\u00e9diaire : n\u00e9cessite comprendre la hi\u00e9rarchie logique (pr\u00e9vention avant assurance) et \u00e9carter l\u2019option co\u00fbteuse d\u2019abord.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Semble logique car r\u00e9duire la volatilit\u00e9 par des liquidit\u00e9s prot\u00e8ge le capital; confond vente/\u00e9v\u00e9nementiel avec pr\u00e9vention structurelle."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "L'assurance est une r\u00e9ponse valide au risque, donc para\u00eet appropri\u00e9e; elle rel\u00e8ve toutefois du transfert, pas de la pr\u00e9vention proactive."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Limiter l'exposition \u00e0 secteurs d\u00e9fensifs para\u00eet prudent pour pr\u00e9venir le risque, mais augmente le risque de concentration et n\u00e9glige la diversification r\u00e9elle."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:15:26.792321",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Mettre en place une diversification appropri\u00e9e vise \u00e0 r\u00e9duire la probabilit\u00e9 et l'impact d'un risque en r\u00e9partissant l'exposition entre classes d'actifs et titres, et ce, avant de recourir \u00e0 des solutions co\u00fbteuses; c'est une mesure proactive de ma\u00eetrise du risque. Cela correspond \u00e0 l'\u00e9tape de pr\u00e9vention du processus de gestion du risque personnel, qui privil\u00e9gie d'abord des ajustements structurels du portefeuille pour att\u00e9nuer le risque identifi\u00e9.\n\nPourquoi A est incorrecte: Vendre rapidement des actifs volatils est une r\u00e9action qui peut cristalliser des pertes et n'est pas une mesure pr\u00e9ventive structur\u00e9e. Pourquoi A est incorrecte: Souscrire une assurance co\u00fbteuse transf\u00e8re le risque sans d'abord appliquer des moyens de pr\u00e9vention moins on\u00e9reux comme la diversification. Pourquoi A est incorrecte: Recentrer le portefeuille sur quelques secteurs dits d\u00e9fensifs augmente le risque de concentration et ne r\u00e9alise pas la diversification pr\u00e9ventive recommand\u00e9e.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.868183",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question porte sur un concept central et r\u00e9aliste de la gestion du risque (la pr\u00e9vention) et la bonne r\u00e9ponse (D) est correcte et bien justifi\u00e9e. La formulation est en fran\u00e7ais correct et adapt\u00e9e \u00e0 un examen de finance r\u00e9glementaire. Les distracteurs sont plausibles et reposent sur erreurs courantes (r\u00e9action/ cristallisation de pertes, transfert de risque via assurance, concentration sectorielle), ce qui force le candidat \u00e0 raisonner plut\u00f4t qu'\u00e0 rep\u00e9rer un mot-cl\u00e9 \u00e9vident.\n\nCommentaires par crit\u00e8re :\n- Alignement de contenu (0.9) : Le sujet (pr\u00e9vention dans la gestion du risque) est clairement en ligne avec le contenu attendu dans un cours ou un examen sur la gestion du risque de portefeuille. Terminologie appropri\u00e9e. Pas de contenu hors-champ.\n- Calibration de la difficult\u00e9 (0.8) : La question exige l'application d'un principe (pr\u00e9vention vs transfert/mitigation/r\u00e9action). Ce n'est pas une question purement factuelle mais elle reste r\u00e9soluble en 60\u201390 secondes par un candidat pr\u00e9par\u00e9. Niveau appropri\u00e9 pour un examen r\u00e9glementaire.\n- Ciblage cognitif (0.8) : Teste l'application et l'analyse (identification de la bonne mesure \u00e0 adopter dans un processus de gestion du risque). Pas de calcul requis, ce qui est acceptable ici.\n- Qualit\u00e9 des distracteurs (0.8) : Les distracteurs sont cr\u00e9dibles et correspondent \u00e0 des erreurs plausibles. Ils sont factuellement corrects dans d'autres contextes (p.ex. assurance = transfert). Aucun distracteur n'est absurde. L'\u00e9quilibre de longueur est raisonnable.\n- Pr\u00e9cision num\u00e9rique (1.0) : Pas de donn\u00e9es num\u00e9riques requises ; aucune ambigu\u00eft\u00e9 chiffr\u00e9e. Crit\u00e8re pleinement satisfait.\n- R\u00e9alisme du sc\u00e9nario (1.0) : Question conceptuelle r\u00e9aliste et professionnelle. Elle refl\u00e8te bien une d\u00e9cision qu'un conseiller doit prendre.\n- D\u00e9tection des anti-mod\u00e8les (0.65) : Points \u00e0 corriger : l'explication fournie contient une erreur d'\u00e9dition r\u00e9p\u00e9t\u00e9e (trois fois \"Pourquoi A est incorrecte\" au lieu de A, B, C), ce qui nuit \u00e0 la qualit\u00e9 per\u00e7ue. Il n'y a pas d'utilisation d'absolus probl\u00e9matiques ni d'autres anti-mod\u00e8les majeurs.\n- Qualit\u00e9 de l'explication (0.75) : L'explication de la bonne r\u00e9ponse est correcte et p\u00e9dagogique (diversification comme mesure pr\u00e9ventive avant des solutions co\u00fbteuses). Cependant l'explication comporte des fautes d'\u00e9tiquetage des raisons (voir anti-mod\u00e8les) et pourrait \u00eatre un peu plus d\u00e9velopp\u00e9e pour pr\u00e9ciser pourquoi chaque distracteur est inappropri\u00e9 dans le cadre de la pr\u00e9vention.\n- Clart\u00e9 et lisibilit\u00e9 (0.8) : \u00c9nonc\u00e9 et options clairs et en bon fran\u00e7ais. L\u00e9g\u00e8re am\u00e9lioration possible au niveau de la formulation et de la coh\u00e9rence de l'explication.\n\nConclusion : La question peut \u00eatre approuv\u00e9e telle quelle pour usage en pr\u00e9paration aux examens, mais elle b\u00e9n\u00e9ficierait de corrections \u00e9ditoriales et d'un enrichissement p\u00e9dagogique mineur.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.8,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.65,
+          "explanation_quality": 0.75,
+          "clarity": 0.8,
+          "overall": 0.82,
+          "_token_usage": {
+            "prompt_tokens": 2279,
+            "completion_tokens": 2638,
+            "total_tokens": 4917
+          }
+        },
+        "timestamp": "2026-01-07T15:21:02.236201"
+      }
+    },
+    {
+      "question_id": "q_0028",
+      "question": "Un couple retrait\u00e9 qui d\u00e9pend de revenus r\u00e9guliers a plac\u00e9 l\u2019essentiel de son patrimoine dans des obligations et des certificats de d\u00e9p\u00f4t. Quel risque majeur ont-ils probablement sous-estim\u00e9 pour leur plan de d\u00e9caissement?",
+      "options": {
+        "A": "Le risque fiscal : une hausse de l'imposition des int\u00e9r\u00eats diminuerait le revenu net disponible pour le d\u00e9caissement.",
+        "B": "Le risque de taux d'int\u00e9r\u00eat : une hausse des taux ferait baisser la valeur marchande des obligations.",
+        "C": "Le risque de liquidit\u00e9 : devoir vendre des obligations \u00e0 perte pour couvrir des besoins impr\u00e9vus de d\u00e9caissement.",
+        "D": "Le risque d\u2019inflation qui \u00e9rode le pouvoir d\u2019achat des revenus fixes et acc\u00e9l\u00e8re l\u2019\u00e9puisement du capital."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Risques associ\u00e9s \u00e0 un portefeuille compos\u00e9 uniquement d\u2019instruments \u00e0 revenu fixe (risque d\u2019inflation/risque de taux/risque de rendement r\u00e9el).",
+      "difficulty_notes": "Le candidat doit distinguer plusieurs risques li\u00e9s aux titres \u00e0 revenu fixe (inflation, taux, cr\u00e9dit) et choisir celui qui affecte le plus directement un plan de d\u00e9caissement \u00e0 long terme.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Les candidats confondent souvent l'impact des taux (variation de prix) avec la perte de pouvoir d'achat caus\u00e9e par l'inflation."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Il est cr\u00e9dible qu'un retrait\u00e9 craigne la liquidit\u00e9, mais beaucoup d'obligations et CD sont n\u00e9gociables ou d\u00e9tenus jusqu'\u00e0 \u00e9ch\u00e9ance, limitant ce risque."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La fiscalit\u00e9 des revenus est une pr\u00e9occupation r\u00e9elle, mais l'impact fiscal n'explique pas l'\u00e9rosion du pouvoir d'achat par l'inflation des revenus fixes."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:16:49.328662",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Un portefeuille majoritairement en obligations et certificats de d\u00e9p\u00f4t g\u00e9n\u00e8re des revenus nominaux fixes qui perdent du pouvoir d\u2019achat si l\u2019inflation augmente, r\u00e9duisant le rendement r\u00e9el du couple. Sur un horizon de d\u00e9caissement, cette \u00e9rosion des revenus r\u00e9els oblige souvent \u00e0 puiser davantage dans le capital, acc\u00e9l\u00e9rant son \u00e9puisement \u2014 c\u2019est le risque cl\u00e9 ici. Le concept test\u00e9 est la protection contre le risque d\u2019inflation et la n\u00e9cessit\u00e9 d\u2019obtenir des rendements r\u00e9els positifs pendant la retraite.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "B": "B",
+        "C": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.869183",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e, r\u00e9aliste et appropri\u00e9e pour un examen de finance portant sur la planification de d\u00e9caissement \u00e0 la retraite. Le bon choix (D \u2014 risque d'inflation) est p\u00e9dagogique et les distracteurs sont plausibles, ce qui exige une vraie r\u00e9flexion plut\u00f4t qu'une simple recherche de mot\u2011cl\u00e9.\n\nCommentaires d\u00e9taill\u00e9s par crit\u00e8re :\n1) content_alignment (0.80) : La question utilise la terminologie standard (obligations, certificats de d\u00e9p\u00f4t, d\u00e9caissement, pouvoir d'achat) et correspond clairement au th\u00e8me \u00ab risques en phase de d\u00e9caissement / retraite \u00bb. Elle n'est cependant pas explicitement rattach\u00e9e \u00e0 un chapitre pr\u00e9cis \u2014 ce qui est acceptable pour une banque de questions g\u00e9n\u00e9riques, mais lui enl\u00e8ve un peu de \u00ab tra\u00e7abilit\u00e9 \u00bb par rapport \u00e0 un objectif d'apprentissage pr\u00e9cis.\n\n2) difficulty_calibration (0.80) : Niveau adapt\u00e9 \u00e0 un examen professionnel : il faut interpr\u00e9ter le profil (revenus fixes, d\u00e9pendance aux revenus) et relier au risque macro\u00e9conomique appropri\u00e9. Le temps de r\u00e9solution est raisonnable (\u2248 60 s). La question n'est pas trivia; elle demande un raisonnement en une \u00e9tape logique.\n\n3) cognitive_skill (0.80) : Teste l'application et l'analyse qualitatives (comprendre l'impact de l'inflation sur revenus fixes et capital en d\u00e9caissement). Le raisonnement quantitatif n'est pas requis, ce qui est acceptable pour l'objectif vis\u00e9.\n\n4) distractor_quality (0.90) : Les distracteurs sont cr\u00e9dibles et refl\u00e8tent des erreurs de raisonnement courantes : risque fiscal (A), risque de taux d'int\u00e9r\u00eat (B) et risque de liquidit\u00e9 (C) sont tous plausibles dans d'autres contextes. B et C sont particuli\u00e8rement pertinents et offrent un vrai d\u00e9fi d'\u00e9limination. Seule r\u00e9serve : B (risque de taux d'int\u00e9r\u00eat) pourrait confondre certains candidats, car il est vrai que la valeur marchande des obligations baisse quand les taux montent \u2014 mais pour un retrait\u00e9 d\u00e9pendant de revenus, l'\u00e9rosion du pouvoir d'achat par l'inflation est plus directement critique dans ce contexte.\n\n5) numerical_accuracy (1.00) : Aucun calcul num\u00e9rique n\u00e9cessaire et aucune donn\u00e9e manquante. Pour une question conceptuelle, l'absence de chiffres est appropri\u00e9e.\n\n6) scenario_realism (1.00) : Le profil client est plausible et repr\u00e9sentatif (couple retrait\u00e9, d\u00e9pendant de revenus r\u00e9guliers, portefeuille majoritairement obligataire). Le sc\u00e9nario refl\u00e8te une situation courante en pratique professionnelle.\n\n7) anti_pattern_detection (1.00) : Pas d'anti\u2011mod\u00e8les notables : pas d'absolus probl\u00e9matiques, longueur des options homog\u00e8ne, pas de formulations proches redondantes. Le bon choix n'est pas trahissable par la longueur ou le style.\n\n8) explanation_quality (0.90) : L'explication fournie est claire, p\u00e9dagogique et non circulaire : elle relie correctement revenus nominaux fixes, perte de pouvoir d'achat et risque d'\u00e9puisement du capital. Pour une meilleure valeur p\u00e9dagogique, on pourrait ajouter une br\u00e8ve phrase expliquant pourquoi les autres options sont moins appropri\u00e9es dans ce sc\u00e9nario.\n\n9) clarity (1.00) : Fran\u00e7ais correct, formulation concise et compr\u00e9hensible. Aucun terme ambigu ou mal orthographi\u00e9.\n\nConclusion : La question satisfait les exigences pour \u00eatre utilis\u00e9e dans une pr\u00e9paration \u00e0 un examen de finance r\u00e9glementaire canadienne. Elle peut \u00eatre publi\u00e9e telle quelle, id\u00e9alement avec un enrichissement mineur de l'explication p\u00e9dagogique.",
+        "scores": {
+          "content_alignment": 0.8,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 1.0,
+          "explanation_quality": 0.9,
+          "clarity": 1.0,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2189,
+            "completion_tokens": 2096,
+            "total_tokens": 4285
+          }
+        },
+        "timestamp": "2026-01-07T15:21:02.211330"
+      }
+    },
+    {
+      "question_id": "q_0029",
+      "question": "Un client propose d\u2019acheter des fonds distincts \u00e0 capital prot\u00e9g\u00e9 pour \u00e9liminer le risque de march\u00e9 de son portefeuille. Quelle recommandation professionnelle est la plus appropri\u00e9e?",
+      "options": {
+        "A": "Remplacer une part d\u2019obligations et de liquidit\u00e9s par des fonds distincts \u00e0 capital prot\u00e9g\u00e9 pour r\u00e9duire l\u2019exposition, en supposant que la garantie compense l\u2019absence de r\u00e9\u00e9quilibrage r\u00e9gulier.",
+        "B": "Proposer une assurance de portefeuille calibr\u00e9e sur la perte maximale historique du portefeuille pour limiter le risque, en partant de l\u2019hypoth\u00e8se que les baisses futures seront proches des mouvements pass\u00e9s.",
+        "C": "Recommander des fonds distincts \u00e0 capital prot\u00e9g\u00e9 comme strat\u00e9gie principale de r\u00e9duction du risque de march\u00e9, en privil\u00e9giant l\u2019assurance plut\u00f4t que de revoir d\u2019abord la diversification et l\u2019allocation.",
+        "D": "Ma\u00eetriser le risque par diversification et allocation d\u2019actifs avant de recourir \u00e0 des solutions d\u2019assurance de portefeuille co\u00fbteuses; utiliser l\u2019assurance seulement pour le risque r\u00e9siduel."
+      },
+      "correct_answer": "D",
+      "concept_tested": "Ordre d\u2019intervention dans la gestion du risque : ma\u00eetrise/mitigation d\u2019abord, puis transfert (assurance) pour le risque r\u00e9siduel.",
+      "difficulty_notes": "N\u00e9cessite d\u2019\u00e9valuer le compromis co\u00fbt-efficacit\u00e9 entre solutions de ma\u00eetrise (diversification) et produits assurantiels, ainsi que d\u2019identifier quand l\u2019assurance devient pertinente.",
+      "distractor_metadata": [
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "La garantie du capital est un concept r\u00e9el; un candidat peut croire qu\u2019une garantie suffit comme premi\u00e8re mesure, n\u00e9gligeant que l\u2019allocation et la diversification r\u00e9duisent souvent mieux le risque."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La logique de substituer des actifs d\u00e9fensifs par un produit garanti para\u00eet sens\u00e9e; un candidat peut confondre protection ponctuelle et gestion active de l\u2019allocation et du r\u00e9\u00e9quilibrage."
+        },
+        {
+          "error_type": "calcul_mauvaise_hypoth\u00e8se",
+          "plausibility": "Calibrer une assurance sur des pertes historiques est une m\u00e9thode quantitative plausible; un candidat peut supposer \u00e0 tort que les pertes pass\u00e9es pr\u00e9disent les pertes futures et n\u00e9gliger le risque r\u00e9siduel."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:16:49.328662",
+        "stage3_complete": true
+      },
+      "explanation": "D est correcte. Ma\u00eetriser le risque par diversification et allocation d\u2019actifs s'attaque aux causes premi\u00e8res de l'exposition au march\u00e9 et est g\u00e9n\u00e9ralement moins co\u00fbteux et plus transparent que de recourir d'embl\u00e9e \u00e0 une assurance. L'assurance via des fonds distincts \u00e0 capital prot\u00e9g\u00e9 est pertinente pour transf\u00e9rer le risque r\u00e9siduel ou r\u00e9pondre \u00e0 des besoins sp\u00e9cifiques (p. ex. protection du capital), mais ne doit pas remplacer une allocation ad\u00e9quate et le r\u00e9\u00e9quilibrage r\u00e9gulier. Pourquoi C est incorrecte: Elle propose l'assurance comme strat\u00e9gie principale en contournant d'abord la diversification et l'allocation, ce qui inverse l'ordre d'intervention et est souvent inefficace ou on\u00e9reux. Pourquoi A est incorrecte: Remplacer obligations et liquidit\u00e9s par des fonds distincts suppose que la garantie compense l'absence de r\u00e9\u00e9quilibrage, alors que ces produits ont limites, frais et contraintes de liquidit\u00e9 qui ne remplacent pas la gestion d'actifs. Pourquoi B est incorrecte: Calibrer l'assurance sur la perte maximale historique suppose que le futur ressemblera au pass\u00e9 et peut conduire \u00e0 une couverture inad\u00e9quate ou excessivement co\u00fbteuse si les chocs futurs diff\u00e8rent.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "D": "B",
+        "B": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.869183",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "R\u00e9sum\u00e9 g\u00e9n\u00e9ral : La question est bien formul\u00e9e pour un examen de finance r\u00e9glementaire canadienne. Elle cible la comp\u00e9tence de jugement professionnel relative \u00e0 la gestion du risque et \u00e0 la recommandation de produits (fonds distincts \u00e0 capital prot\u00e9g\u00e9 vs. ma\u00eetrise du risque par allocation/diversification). Les options sont plausibles et refl\u00e8tent des erreurs courantes d'approche, et l'explication fournie est claire et p\u00e9dagogique.\n\nD\u00e9tail par crit\u00e8re :\n- Alignement contenu (0.9) : Le th\u00e8me correspond clairement aux sujets attendus (suitabilit\u00e9, gestion du risque, produits assurantiels). La terminologie est appropri\u00e9e. Le score n'est pas maximal seulement parce qu'on ne peut pas v\u00e9rifier l'appariement exact avec un chapitre donn\u00e9, mais la question est manifestement pertinente.\n- Calibration difficult\u00e9 (0.9) : La question exige un raisonnement et hi\u00e9rarchisation d'actions (diversification puis assurance r\u00e9siduelle), pas la simple reconnaissance d'un mot-cl\u00e9. Temps de r\u00e9ponse r\u00e9aliste.\n- Comp\u00e9tences cognitives (0.9) : Teste l'\u00e9valuation professionnelle et l'application de principes. N\u00e9cessite \u00e9limination logique; difficile \u00e0 deviner sans raisonnement.\n- Qualit\u00e9 des distracteurs (0.9) : A, B et C sont cr\u00e9dibles et repr\u00e9sentent des erreurs plausibles (mauvaise substitution d'actifs, extrapolation historique, assurance comme solution prioritaire). Ils sont grammaticalement coh\u00e9rents et de longueur comparable.\n- Exactitude num\u00e9rique (1.0) : Question conceptuelle : l'absence de chiffres n'est pas un d\u00e9faut. Il n'y a pas d'ambigu\u00eft\u00e9 computationnelle.\n- R\u00e9alisme du sc\u00e9nario (0.85) : Le sc\u00e9nario (client propose d'acheter) est r\u00e9aliste. Il manque toutefois des pr\u00e9cisions sur le profil client (horizon, tol\u00e9rance au risque, besoins de liquidit\u00e9) qui seraient n\u00e9cessaires si l'on voulait \u00e9valuer la recommandation dans un cas concret. Pour une question conceptuelle, le niveau d'information est acceptable.\n- D\u00e9tection anti-mod\u00e8les (0.95) : Pas d'anti-mod\u00e8le notable. Pas d'absolu injustifi\u00e9, pas de pattern ou longueur \u00e9vidente qui trahirait la bonne r\u00e9ponse.\n- Qualit\u00e9 de l'explication (0.95) : L'explication justifie clairement pourquoi D est correcte et explique bri\u00e8vement pourquoi A, B et C sont incorrectes. Elle est p\u00e9dagogique et non circulaire.\n- Clart\u00e9 (0.95) : R\u00e9daction en bon fran\u00e7ais, facile \u00e0 comprendre. Seule remarque mineure : l'\u00e9nonc\u00e9 JSON original contenait des \u00e9chappements d'Unicode (\\u2019 etc.) \u2014 cela n'affecte pas le sens mais il faut veiller \u00e0 la pr\u00e9sentation finale.\n\nConclusion : La question r\u00e9pond aux normes de qualit\u00e9 pour un MCQ d'examen r\u00e9glementaire et peut \u00eatre approuv\u00e9e. Elle teste un jugement professionnel crucial (prioriser allocation/diversification avant assurance co\u00fbteuse) et les distracteurs refl\u00e8tent des erreurs plausibles.",
+        "scores": {
+          "content_alignment": 0.9,
+          "difficulty_calibration": 0.9,
+          "cognitive_skill": 0.9,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.85,
+          "anti_pattern_detection": 0.95,
+          "explanation_quality": 0.95,
+          "clarity": 0.95,
+          "overall": 0.92,
+          "_token_usage": {
+            "prompt_tokens": 2452,
+            "completion_tokens": 2061,
+            "total_tokens": 4513
+          }
+        },
+        "timestamp": "2026-01-07T15:21:13.649282"
+      }
+    },
+    {
+      "question_id": "q_0030",
+      "question": "Dans l\u2019\u00e9tablissement d\u2019un bilan familial pour la gestion du risque, quel \u00e9l\u00e9ment est souvent le plus vital mais n\u00e9glig\u00e9 par les clients?",
+      "options": {
+        "A": "La valeur marchande des biens immobiliers familiaux",
+        "B": "Le flux de tr\u00e9sorerie actuel des placements liquides",
+        "C": "Le capital humain (la capacit\u00e9 future de g\u00e9n\u00e9rer des revenus).",
+        "D": "Les contrats d'assurance-vie existants comme protection imm\u00e9diate"
+      },
+      "correct_answer": "C",
+      "concept_tested": "Inclusion du capital humain dans l\u2019analyse du patrimoine et de la gestion du risque.",
+      "difficulty_notes": "Peut surprendre les candidats qui se concentrent sur les actifs financiers et immobiliers; n\u00e9cessite compr\u00e9hension de l\u2019impact du capital humain sur la vuln\u00e9rabilit\u00e9 financi\u00e8re.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Met l'accent sur l'actif tangible et la valeur nette, concept r\u00e9el souvent prioris\u00e9 par les clients."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Se focalise sur la liquidit\u00e9 et les revenus imm\u00e9diats sans int\u00e9grer la capacit\u00e9 future de gain."
+        },
+        {
+          "error_type": "r\u00e8gle_mauvais_contexte",
+          "plausibility": "Consid\u00e8re la couverture vie comme substitut direct au risque li\u00e9 aux revenus futurs, r\u00e8gle d'usage mal appliqu\u00e9e."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_complete": true,
+        "timestamp": "2026-01-07T15:16:49.328662",
+        "stage3_complete": true
+      },
+      "explanation": "C est correcte. Le capital humain repr\u00e9sente la capacit\u00e9 future de g\u00e9n\u00e9rer des revenus et constitue souvent l'actif le plus important pour couvrir les besoins courants, rembourser les dettes et atteindre les objectifs financiers; l'omettre sous-estime l'exposition du foyer au risque de perte de revenus (maladie, d\u00e9c\u00e8s, ch\u00f4mage). L'int\u00e9grer dans le bilan familial permet d'\u00e9valuer correctement les besoins de protection (assurance, liquidit\u00e9s) et d'ajuster la planification patrimoniale de fa\u00e7on r\u00e9aliste.\nPourquoi A est incorrecte: La valeur marchande des biens immobiliers est importante mais souvent illiquide et ne remplace pas l'analyse de la capacit\u00e9 future de revenu.\nPourquoi B est incorrecte: Le flux de tr\u00e9sorerie des placements liquides montre la situation actuelle mais ne capture pas le risque de perte de revenus futurs.\nPourquoi D est incorrecte: Les contrats d'assurance-vie existants fournissent une protection imm\u00e9diate, mais sans \u00e9valuer s'ils couvrent la perte du capital humain, ils peuvent \u00eatre insuffisants ou mal calibr\u00e9s.",
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "A": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-07T15:17:08.870183",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "approved",
+      "ai_validation": {
+        "approved": true,
+        "feedback": "Commentaires d\u00e9taill\u00e9s (par crit\u00e8re)\n\n1) Alignement avec le contenu et le programme (0.95)\n- La question porte directement sur un concept central de la planification financi\u00e8re (bilan familial, capital humain) et utilise une terminologie appropri\u00e9e. Elle est bien cibl\u00e9e pour la formation en gestion du risque patrimonial.\n- Petite r\u00e9serve : aucune r\u00e9f\u00e9rence explicite \u00e0 un chapitre n'est fournie dans l'\u00e9nonc\u00e9 (ce n'est pas requis), mais le contenu est clairement pertinent.\n\n2) Calibration de la difficult\u00e9 (0.80)\n- La question est de niveau conceptuel et convient pour un examen r\u00e9glementaire ; elle demande une compr\u00e9hension appliqu\u00e9e plut\u00f4t qu'une simple d\u00e9finition. Cependant, elle est relativement directe et peut \u00eatre r\u00e9pondue rapidement par un candidat familier du sujet (donc pas tr\u00e8s difficile). Le niveau est acceptable pour un MCQ \u00e0 dur\u00e9e limit\u00e9e.\n\n3) Ciblage des comp\u00e9tences cognitives (0.80)\n- Le candidat doit analyser les \u00e9l\u00e9ments d'un bilan familial et \u00e9valuer lequel est le plus critique mais souvent omis \u2014 c'est de l'analyse/\u00e9valuation plut\u00f4t que du simple rappel. La question n'exige pas de calculs, mais sollicite un raisonnement professionnel.\n\n4) Qualit\u00e9 des distracteurs (0.90)\n- Les distracteurs A, B et D sont plausibles et repr\u00e9sentent des \u00e9l\u00e9ments l\u00e9gitimes d'un bilan familial, ce qui en fait de bons pi\u00e8ges. Ils correspondent \u00e0 erreurs courantes (surpond\u00e9ration de l'immobilier, focalisation sur la liquidit\u00e9 actuelle, confiance aveugle dans les polices existantes).\n- Petit b\u00e9mol : une l\u00e9g\u00e8re variation de style/ponctuation entre les options (voir remarque en clart\u00e9) mais cela n'affecte pas trop la qualit\u00e9.\n\n5) Pr\u00e9cision num\u00e9rique et computationnelle (1.00)\n- Crit\u00e8re non applicable pour une question conceptuelle sans chiffres; la question n'introduit aucune ambigu\u00eft\u00e9 num\u00e9rique ni hypoth\u00e8se cach\u00e9e.\n\n6) R\u00e9alisme du sc\u00e9nario et contexte professionnel (1.00)\n- Le sc\u00e9nario (bilan familial pour gestion du risque) est r\u00e9aliste et refl\u00e8te une situation professionnelle courante. Le format conceptuel est appropri\u00e9.\n\n7) D\u00e9tection des anti-mod\u00e8les (0.90)\n- Il n'y a pas d'utilisation d'absolus trompeurs ni de formulations presque identiques entre options. La bonne r\u00e9ponse n'est pas manifestement plus longue ou plus d\u00e9taill\u00e9e que les autres (bien qu'elle contienne une parenth\u00e8se). Aucun pattern suspect d\u00e9tect\u00e9.\n\n8) Qualit\u00e9 de l'explication (0.95)\n- L'explication fournie justifie clairement pourquoi le capital humain est la bonne r\u00e9ponse et explicite les cons\u00e9quences pratiques (besoins d'assurance, liquidit\u00e9s). Elle explique aussi pourquoi les autres options sont insuffisantes, ce qui est p\u00e9dagogique.\n\n9) Clart\u00e9 et lisibilit\u00e9 (0.90)\n- La formulation est correcte en fran\u00e7ais et claire. Quelques micro-am\u00e9liorations : uniformiser la ponctuation et la mise en forme des options (\u00e9viter le point final dans l'option C et l'utilisation de parenth\u00e8ses qui rompent la parall\u00e9lisme). L'encodage JSON du prompt montre des \u00e9chappements d'Unicode (\u0000) mais ceci rel\u00e8ve du formatage du prompt et non du contenu p\u00e9dagogique.\n\nConclusion g\u00e9n\u00e9rale\n- La question est bien con\u00e7ue, p\u00e9dagogique, r\u00e9aliste et adapt\u00e9e \u00e0 la pr\u00e9paration aux examens de finance r\u00e9glementaire. Elle peut \u00eatre approuv\u00e9e telle quelle apr\u00e8s quelques petites corrections de forme pour une pr\u00e9sentation uniforme.\n",
+        "scores": {
+          "content_alignment": 0.95,
+          "difficulty_calibration": 0.8,
+          "cognitive_skill": 0.8,
+          "distractor_quality": 0.9,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 1.0,
+          "anti_pattern_detection": 0.9,
+          "explanation_quality": 0.95,
+          "clarity": 0.9,
+          "overall": 0.91,
+          "_token_usage": {
+            "prompt_tokens": 2193,
+            "completion_tokens": 1930,
+            "total_tokens": 4123
+          }
+        },
+        "timestamp": "2026-01-07T15:22:18.725456"
+      }
+    }
+  ],
+  "total": 23,
+  "export_timestamp": "2026-01-07T15:23:40.388349"
+}

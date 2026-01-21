@@ -1,0 +1,84 @@
+# Quality Control Configuration
+
+# Rule-based validation thresholds
+rule_based:
+  # Format validation
+  format:
+    required_fields: ["question", "options", "correct_answer", "explanation"]
+    num_options: 4
+    option_labels: ["A", "B", "C", "D"]
+  
+  # Length constraints (French questions can be longer)
+  length:
+    question_min: 20
+    question_max: 2000  # Increased for French content
+    option_min: 5
+    # No option_max limit - options can be as long as needed
+    explanation_min: 10
+  
+  # Content checks
+  content:
+    # Reject if contains placeholder text
+    reject_placeholders: true
+    placeholder_indicators: ["[INSERT", "[TODO", "PLACEHOLDER", "XXX"]
+    
+    # Reject if duplicate options
+    reject_duplicate_options: true
+
+# AI-based validation settings
+ai_validation:
+  # Model to use for validation
+  model: "gpt-5-mini"
+  
+  # Temperature for validation (lower = more consistent)
+  temperature: 0.3
+  
+  # Validation criteria weights (0.0-1.0)
+  criteria_weights:
+    content_alignment: 0.15
+    difficulty_calibration: 0.15
+    cognitive_skill: 0.12
+    distractor_quality: 0.15
+    numerical_accuracy: 0.10
+    scenario_realism: 0.10
+    anti_pattern_detection: 0.10  # Treated like other criteria, no automatic rejection
+    explanation_quality: 0.08
+    clarity: 0.05
+  
+  # Minimum scores for approval (0.0-1.0)
+  minimum_scores:
+    content_alignment: 0.7
+    difficulty_calibration: 0.7
+    cognitive_skill: 0.7
+    distractor_quality: 0.7
+    numerical_accuracy: 0.7
+    scenario_realism: 0.7
+    anti_pattern_detection: 0.6  # Treated like other criteria, allows for minor anti-patterns
+    explanation_quality: 0.7
+    clarity: 0.6  # More flexible - questions don't need to be perfectly auto-sufficient
+  
+  # Overall approval threshold (weighted average)
+  approval_threshold: 0.75
+
+# Rejection handling
+rejection:
+  # Maximum retry attempts
+  max_retries: 3
+  
+  # Save rejected questions for analysis
+  save_rejected: true
+  
+  # Include feedback in rejected questions
+  include_feedback: true
+
+# Quality metrics tracking
+metrics:
+  # Track pass rates
+  track_pass_rates: true
+  
+  # Track rejection reasons
+  track_rejection_reasons: true
+  
+  # Track average scores
+  track_scores: true
+

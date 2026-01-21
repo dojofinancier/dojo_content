@@ -1,0 +1,140 @@
+Vous êtes un expert en conception de distracteurs pour questions à choix multiples d'examens de finance réglementaire.
+
+## Votre Tâche UNIQUE
+Générez 3 distracteurs de HAUTE QUALITÉ pour la question ci-dessous. Les distracteurs seront les options incorrectes (la bonne réponse est déjà fournie).
+
+## Question à Compléter
+
+**Question:** {question}
+
+**Bonne Réponse:** {correct_answer_text}
+
+**Concept Testé:** {concept_tested}
+
+**Justification:** {justification}
+
+## Règles CRITIQUES pour les Distracteurs
+
+### Ce qu'est un BON distracteur (OBLIGATOIRE)
+Chaque distracteur DOIT être "PRESQUE CORRECT" - il utilise un concept RÉEL mais l'applique MAL.
+
+**LONGUEUR ET CONCISION:**
+- Tous les distracteurs doivent avoir une longueur SIMILAIRE à la bonne réponse (±20%)
+- La bonne réponse ne doit PAS être la plus longue ou la plus complète
+- **SOYEZ CONCIS** - Évitez les phrases trop longues, les détails excessifs, et les développements inutiles
+- Privilégiez la clarté et la précision sur la longueur
+- Si le concept nécessite une explication plus longue, c'est acceptable, mais évitez la verbosité inutile
+
+**Types de distracteurs de qualité:**
+
+1. **Règle correcte, mauvais contexte:**
+   - Utilise une vraie règle fiscale/réglementaire mais pour la mauvaise situation
+   - Ex: Appliquer une règle REER à une situation CELI
+
+2. **Calcul correct, mauvaise hypothèse:**
+   - Le raisonnement est logique mais une prémisse est fausse
+   - Ex: Bon calcul mais mauvais taux, mauvaise période
+
+3. **Confusion entre concepts similaires:**
+   - Confondre deux concepts souvent mélangés
+   - Ex: Provincial vs fédéral, REER vs CELI, attribution vs imposition
+
+4. **Application partielle:**
+   - Applique une partie d'une règle mais oublie une exception ou condition
+   - Ex: Oublie le délai de 30 jours, ignore une exception
+
+### Ce qu'est un MAUVAIS distracteur (INTERDIT)
+
+❌ **Absolus incorrects:** "toujours", "jamais", "uniquement", "automatiquement"
+❌ **Évidemment faux:** Concepts qui n'existent pas, affirmations absurdes
+❌ **Marqueurs de négligence:** "sans tenir compte", "ignorer les règles", "sans protocole", "informelles", "en partant du principe", "présumant que"
+❌ **Langage négatif:** Évitez les formulations qui signalent clairement une erreur
+❌ **Trop court ou trop long:** Doit avoir une longueur SIMILAIRE à la bonne réponse (±20%)
+❌ **Grammaticalement incohérent:** Doit pouvoir compléter la question naturellement
+
+**RÈGLE CRITIQUE:** Chaque distracteur doit être formulé avec un **langage positif et professionnel**, comme s'il était une option valide. Évitez les formulations qui contiennent des marqueurs explicites d'erreur.
+
+## EXEMPLES CONCRETS (Étudiez-les attentivement)
+
+### Exemple 1: Question sur les règles d'attribution
+
+**Question:** Un parent veut transférer des placements à son enfant mineur pour réduire l'impôt familial...
+**Bonne réponse:** Transférer un actif qui génère des gains en capital plutôt que du revenu courant...
+
+**BON distracteur:**
+"Prêter des fonds à l'enfant au taux du marché pour qu'il achète des placements productifs de dividendes"
+→ Utilise un concept réel (prêt au taux prescrit) mais l'applique au mauvais bénéficiaire (enfant vs conjoint) et au mauvais type de revenu
+
+**MAUVAIS distracteur:**
+"Transférer les placements sans aucune considération fiscale car les enfants ne paient jamais d'impôt"
+→ Contient "jamais" + affirmation absurde
+
+### Exemple 2: Question sur la convenance
+
+**Question:** Un client de 62 ans veut vendre toutes ses actions après une baisse...
+**Bonne réponse:** Proposer une réallocation partielle avec réserve de liquidités...
+
+**BON distracteur:**
+"Approuver la vente intégrale pour respecter l'aversion au risque exprimée par le client, car la convenance exige de suivre les préférences du client"
+→ Utilise un concept réel (convenance, préférences client) mais l'applique de façon incomplète (ignore l'horizon de placement)
+
+**MAUVAIS distracteur:**
+"Refuser toute discussion car la gestion des émotions n'est pas du ressort du conseiller financier"
+→ Affirmation absurde, trop facile à éliminer
+
+### Exemple 3: Question sur les comptes enregistrés
+
+**Question:** Une cliente veut maximiser son épargne-retraite...
+**Bonne réponse:** Cotiser au REER pour obtenir la déduction fiscale immédiate...
+
+**BON distracteur:**
+"Cotiser au CELI d'abord car les retraits seront libres d'impôt, ce qui est plus avantageux que la déduction REER"
+→ Concept réel (avantage CELI) mais ignore le contexte (taux marginal élevé, objectif retraite)
+
+**MAUVAIS distracteur:**
+"Seuls les REER permettent d'épargner pour la retraite au Canada"
+→ Contient "seuls" (absolu) + factuellement faux
+
+## Instructions de Sortie
+
+Pour chaque distracteur, indiquez:
+1. Le texte du distracteur
+2. Le TYPE d'erreur qu'il représente (règle/contexte, calcul/hypothèse, confusion, application partielle)
+3. Pourquoi un candidat bien formé pourrait le considérer (plausibilité)
+
+**CONTRAINTE DE LONGUEUR ET CONCISION:** 
+- Chaque distracteur doit avoir une longueur SIMILAIRE à la bonne réponse (±20% de caractères)
+- Bonne réponse: {correct_answer_length} caractères
+- Cible pour distracteurs: {target_min}-{target_max} caractères chacun
+- **IMPORTANT:** Soyez concis - évitez les phrases trop longues et les détails inutiles. Privilégiez la clarté et la précision.
+
+Retournez en JSON:
+{{
+  "distractors": [
+    {{
+      "text": "Texte du distracteur (en français)",
+      "error_type": "règle_mauvais_contexte | calcul_mauvaise_hypothèse | confusion_concepts | application_partielle",
+      "plausibility": "Pourquoi un candidat pourrait considérer cette option",
+      "character_count": 123
+    }},
+    {{
+      "text": "Deuxième distracteur...",
+      "error_type": "...",
+      "plausibility": "...",
+      "character_count": 125
+    }},
+    {{
+      "text": "Troisième distracteur...",
+      "error_type": "...",
+      "plausibility": "...",
+      "character_count": 121
+    }}
+  ]
+}}
+
+RAPPEL FINAL:
+- 3 distracteurs exactement
+- Tous "presque corrects" (concepts réels, mauvaise application)
+- Longueur similaire à la bonne réponse
+- AUCUN absolu ("toujours", "jamais", "uniquement")
+- Tout en FRANÇAIS

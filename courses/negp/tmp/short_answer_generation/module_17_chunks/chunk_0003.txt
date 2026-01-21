@@ -1,0 +1,82 @@
+e les données soient transmises dans divers formats et aient diverses sources, ce qui
+pourrait affecter la façon dont elles sont analysées ainsi que, par conséquent, les résultats de
+cette analyse.
+Visualisation Une fois les données traitées, elles doivent être organisées dans un format clair et
+compréhensible pour qu’on puisse s’appuyer sur ces données pour prendre des décisions.
+© CSI
+
+--- Page 6 ---
+17 • 6 NOTIONS ESSENTIELLES SUR LA GESTION DE PATRIMOINE VOLUME 2
+LE SAVIEZ-VOUS?
+Un exaoctet est égal à trillion d’octets, soit un million de téraoctets. Un zettaoctet est égal à un billiard
+d’octets, soit mille téraoctets.
+Les firmes de gestion de placements peuvent recueillir divers types de données financières de différentes sources
+et s’en servir comme entrants dans les outils d’IA mentionnés rapidement plus haut. Les deux tableaux ci-dessous
+décrivent plusieurs sources et types de données financières1.
+Tableau 17.1 | Sources de données financières
+Source Description
+Documents que les entreprises Les documents déposés par les entreprises sont disponibles grâce aux exigences
+doivent déposer de déclaration d’agences gouvernementales nationales. Par exemple, la
+Commission des valeurs mobilières des États-Unis exige des entreprises qu’elles
+déposent certains documents.
+Bourses et plateformes de Les données sur la négociation et la cotation de produits financiers standardisés
+négociation sont recueillies et gérées par une bourse. La Bourse de New York aux États-Unis
+en est un exemple.
+Fournisseurs de données Des entreprises comme Reuters et S&P Global produisent et éditent des bases
+commerciales de données au moyen d’information provenant de diverses sources, comme des
+agences réglementaires et le site Web d’entreprises.
+Données alternatives Les données alternatives viennent de médias sociaux, de processus internes
+d’entreprises et de sites Web. Comme l’utilisation de médias sociaux et des
+services bancaires mobiles et en ligne est très répandue, une grande quantité de
+données est désormais générée et stockée en dehors du contexte traditionnel
+des institutions financières.
+Données générées Les données générées artificiellement proviennent de simulations créées par
+artificiellement des institutions et des scientifiques du secteur financier.
+Tableau 17.2 | Types de données financières
+Type Description
+Données Les données fondamentales sont publiées par les agences réglementaires sous forme de
+fondamentales dossiers officiels qui comportent de l’information sur le rendement de l’entreprise, ses
+activités et la structure de son actif et de son passif.
+Données sur les Il s’agit des données des marchés sur les activités de négociation et les opérations
+transactions sur titres. Par exemple, pour une action, on aura les cours à l’ouverture et à la clôture
+des marchés, ainsi que les cours extrêmes. Les données sur les transactions ont une
+fréquence élevée, étant donné le nombre de négociations et de cotes qui ont lieu au
+cours d’un jour de bourse.
+1 Khraisha, T. (2020). A Holistic Approach to Financial Data Science: Data, Technology, and Analytics. The Journal of Financial Data Science. 2 (2),
+pp. 64-84.
+© CSI
+
+--- Page 7 ---
+CHAPITRE 17 LA GESTION DES PLACEMENTS AUJOURD’HUI 17 • 7
+Tableau 17.2 | Types de données financières
+Type Description
+Données alternatives Les données alternatives peuvent être produites en dehors du contexte traditionnel
+des institutions financières (par exemple, les nouvelles, les fils d’actualités de médias
+sociaux, les données de recherche Web, les senseurs, les appareils mobiles, les satellites
+et les GPS) ou générées à l’interne par les entreprises (par exemple, les transactions des
+clients et leurs comportements).
+Données de réseaux Les marchés financiers sont des systèmes érigés en réseaux dont les nœuds
+financiers représentent les firmes, les instruments financiers et les individus. Il est possible que
+certaines portions de ces données ne soient pas disponibles ou seulement partiellement
+disponibles. Ainsi, on peut inférer des données pour aider à prédire le risque systémique
+ou une contagion financière.
+Dans l’étude présentée ci-dessous, on s’est penché sur un exemple de la façon dont les mégadonnées et les
+algorithmes sont testés dans le secteur de la gestion des placements pour tenter de déceler des occasions.
+Dans cette étude2, on a tenté d’améliorer le modèle de répartition stratégique des actifs (RSA) traditionnel en
+appliquant une analyse à long terme des sentiments véhiculés par les nouvelles. En effet, cette étude s’est écartée
+des négociations algorithmiques qui misent sur le court terme et utilisent les mégadonnées tirées de nouvelles
+sur les impressions; elle s’est plutôt penchée sur les données tirées des sentiments véhiculés par les nouvelles
+de janvier 2003 à août 2017 provenant de la base de données Refinitiv News Analytics et les a incorporés dans
+un modèle de répartition des actifs à long terme. Les données sur ces sentiments véhiculés par les nouvelles
+proviennent d’un algorithme de TLN. Une fois les données filtrées, on en a dérivé l’élan des sentiments véhiculés
+par les nouvelles. On a combiné la construction de la RSA et l’élan des sentiments véhiculés par les nouvelles et
+testé le tout sur des données historiques d’une période de 10 ans. On a alors comparé une RSA de référence et la
+RSA qui s’appuie sur les sentiments véhiculés par les nouvelles de cette période. Les résultats de l’étude ont montré
+que cette seconde RSA a connu un rendement supérieur à celui de la RSA de référence de 0,5 % par année tout en
+affichant un niveau de risque inférieur et un ratio de Sharpe 20 % plus élevé.
+Passons maintenant à une application de la fintech en gestion des placements, soit les services de robots-
+conseillers.
+SERVICE DE ROBOTS-CONSEILLERS
+2 |Décrire les services de robots-conseillers et les tendances qui sont à la source de leur création.
+L’avènement de l’ère numérique a entraîné l’émergence de modèles d’investissement en ligne qui offrent diverses
+for

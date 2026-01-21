@@ -1,0 +1,539 @@
+{
+  "course": "erci",
+  "test_run": true,
+  "total_failed_sources": 14,
+  "validated_sources": [
+    {
+      "element_id": "1.1",
+      "query_id": null,
+      "query": "OCRI guide PDF approbation prospectus procédures examen prospectus courtier en placement site:ocri.ca",
+      "url": "https://www.ocri.ca/media/9231/download?inline=",
+      "title": "Guide des catégories de l’OCRI (courtiers en placement)",
+      "snippet": "l’OCRI (courtiers en placement) \nVersion : 10 mai 2024 \nPage 1 de 21\n1.Sélection de la catégorie d’inscription .............................................................................................................. 2 \n2.Autres catégories d’inscription .........................................",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-20T10:46:24.969131",
+      "provider": "perplexity",
+      "element_ids": [
+        "1.1",
+        "1.2",
+        "9.1"
+      ],
+      "reliability_score": 79.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.175392",
+      "relevance_validation": {
+        "relevance_score": 70,
+        "is_relevant": true,
+        "reasoning": "AI validation failed: Expecting value: line 1 column 1 (char 0)",
+        "covered_sub_points": [],
+        "coverage_quality": "unknown",
+        "preview_title": "Guide des catégories de l’OCRI (courtiers en placement)",
+        "preview_snippet": "l’OCRI (courtiers en placement) \nVersion : 10 mai 2024 \nPage 1 de 21\n1.Sélection de la catégorie d’inscription .............................................................................................................. 2 \n2.Autres catégories d’inscription .........................................",
+        "validated_at": "2026-01-20T10:50:34.104320"
+      }
+    },
+    {
+      "element_id": "1.1",
+      "query_id": null,
+      "query": "site:ocri.ca Règlement 31-103 exigences de financement courtiers en placement",
+      "url": "https://www.ocri.ca/regles-et-affaires-disciplinaires/regles-visant-les-courtiers-en-placement-et-regles-partiellement-consolidees",
+      "title": "Règles visant les courtiers en placement et règles partiellement consolidées",
+      "snippet": "Règles visant les courtiers en placement et règles partiellement consolidées (PDF)\n\nFormulaire 1 fondé sur les Règles CPPC (PDF)\n\nCes règles, entrées en vigueur le 1\n\ner janvier 2023, remplacent les Règles de l’OCRCVM. Les Règles de l’OCRCVM n’ont plus effet.\n\nNotes d’orientation sur les Règles\n\nCes",
+      "rank": 4,
+      "priority": "high",
+      "found_at": "2026-01-20T10:45:34.453318",
+      "provider": "perplexity",
+      "element_ids": [
+        "1.1",
+        "1.2",
+        "9.1"
+      ],
+      "reliability_score": 76.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 3,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.175392",
+      "relevance_validation": {
+        "relevance_score": 70,
+        "is_relevant": true,
+        "reasoning": "The source contains consolidated rules for Canadian investment dealers (replacing the former OCRCVM rules) and therefore directly addresses dealer regulatory requirements such as capital/financing rules and client asset handling that relate to insolvency. However, it is an SRO rulebook (IIROC/OCRI) and does not primarily explain the mandate, jurisdiction or prospectus-approval role of the Autorités canadiennes en valeurs mobilières (ACVM) or provincial securities commissions, so it only partially covers the syllabus element.",
+        "covered_sub_points": [
+          "Rôle dans la faillite ou l’insolvabilité d’un courtier en placement, y compris la mise en commun des actifs des clients",
+          "Exigences en matière de financement imposées aux courtiers en placement"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Règles visant les courtiers en placement et règles partiellement consolidées",
+        "preview_snippet": "Règles visant les courtiers en placement et règles partiellement consolidées (PDF)\n\nFormulaire 1 fondé sur les Règles CPPC (PDF)\n\nCes règles, entrées en vigueur le 1\n\ner janvier 2023, remplacent les Règles de l’OCRCVM. Les Règles de l’OCRCVM n’ont plus effet.\n\nNotes d’orientation sur les Règles\n\nCes",
+        "validated_at": "2026-01-20T10:51:24.954396"
+      }
+    },
+    {
+      "element_id": "1.2",
+      "query_id": null,
+      "query": "Pouvoirs disciplinaires OCRI enquêtes sanctions suspension révocation mesures disciplinaires site:ocri.ca",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/locri-appuie-le-gouvernement-de-lontario-en-vue-de-lelargissement-des-pouvoirs-disciplinaires",
+      "title": "L’OCRI appuie le gouvernement de l’Ontario en vue de l’élargissement des pouvoirs disciplinaires",
+      "snippet": "## Personne(s)-ressource(s)\n\n*Si son projet de loi est adopté, l’Ontario se joindra à six autres provinces en octroyant à l’OCRI des pouvoirs disciplinaires complets.*\n\n**Toronto (Ontario), le 15 mai 2025.** – L’Organisme canadien de réglementation des investissements (OCRI) remercie le gouvernement",
+      "rank": 8,
+      "priority": "high",
+      "found_at": "2026-01-20T10:47:10.819872",
+      "provider": "perplexity",
+      "reliability_score": 86.0,
+      "tier": "A",
+      "status": "approved",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 5,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.177470",
+      "relevance_validation": {
+        "relevance_score": 72,
+        "is_relevant": true,
+        "reasoning": "The source is an OCRI press release about Ontario supporting expansion of OCRI disciplinary powers. It directly relates to the OCRI's disciplinary authority and touches on jurisdictional competence (provincial adoption). It does not address specific rule sets (RUIM, Règles CPPC), forms, or detailed mandate documentation, so coverage is limited.",
+        "covered_sub_points": [
+          "Pouvoirs disciplinaires",
+          "Compétence de l’OCRI",
+          "Mandat et objectifs de l’OCRI"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "L’OCRI appuie le gouvernement de l’Ontario en vue de l’élargissement des pouvoirs disciplinaires",
+        "preview_snippet": "## Personne(s)-ressource(s)\n\n*Si son projet de loi est adopté, l’Ontario se joindra à six autres provinces en octroyant à l’OCRI des pouvoirs disciplinaires complets.*\n\n**Toronto (Ontario), le 15 mai 2025.** – L’Organisme canadien de réglementation des investissements (OCRI) remercie le gouvernement",
+        "validated_at": "2026-01-20T10:52:00.196744"
+      }
+    },
+    {
+      "element_id": "1.2",
+      "query_id": null,
+      "query": "Notes d’orientation OCRI orientation normative conformité courtiers en placement PDF site:ocri.ca",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/rapport-sur-les-priorites-en-matiere-de-conformite-pour-2024-aider-les-courtiers-se-conformer-aux",
+      "title": "Rapport sur les priorités en matière de conformité pour 2024 : Aider les courtiers à se conformer aux règles",
+      "snippet": "## Personne(s)-ressource(s)\n## Sommaire\n\nNous avons le plaisir de présenter notre Rapport sur les priorités en matière de conformité :\n\n*Aider les courtiers à se conformer aux règles* pour 2024. Ce rapport résume les enjeux et les défis auxquels doivent s’attaquer les courtiers réglementés par l’OCR",
+      "rank": 10,
+      "priority": "high",
+      "found_at": "2026-01-20T10:47:13.834145",
+      "provider": "perplexity",
+      "reliability_score": 78.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 2,
+        "recency": 5,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.177470",
+      "relevance_validation": {
+        "relevance_score": 78,
+        "is_relevant": true,
+        "reasoning": "This OCRI report on 2024 compliance priorities is directly relevant: it explains the regulator's priorities, how it expects brokers to comply with rules, and the regulatory impact of OCRI guidance. It is useful for understanding the OCRI's mandate/objectives and the practical effect of its rules and guidance on dealers. It likely touches on dealer-focused rules (Règles CPPC) and enforcement priorities, but does not appear to be a comprehensive exposition of OCRI's full jurisdiction/competence, all forms/annexes, or the universal market-integrity framework (RUIM) in detail.",
+        "covered_sub_points": [
+          "Mandat et objectifs de l’OCRI",
+          "Objectifs et incidence des règles, des notes d’orientation, des formulaires et des annexes complémentaires",
+          "Règles visant les courtiers en placement et règles partiellement consolidées (Règles CPPC)",
+          "Pouvoirs disciplinaires",
+          "Compétence de l’OCRI (partial)"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Rapport sur les priorités en matière de conformité pour 2024 : Aider les courtiers à se conformer aux règles",
+        "preview_snippet": "## Personne(s)-ressource(s)\n## Sommaire\n\nNous avons le plaisir de présenter notre Rapport sur les priorités en matière de conformité :\n\n*Aider les courtiers à se conformer aux règles* pour 2024. Ce rapport résume les enjeux et les défis auxquels doivent s’attaquer les courtiers réglementés par l’OCR",
+        "validated_at": "2026-01-20T10:52:13.562142"
+      }
+    },
+    {
+      "element_id": "1.2",
+      "query_id": null,
+      "query": "site:ocri.ca mandat OCRI compétence pouvoirs rôle Organisme canadien de réglementation des investissements",
+      "url": "https://www.ocri.ca/media/31/download?inline=",
+      "title": "RÈGLEMENT N° 1 MODIFIÉ ET MIS À JOUR",
+      "snippet": "Règlement général \nORGANISME CANADIEN DE RÉGLEMENTATION DES INVESTISSEMENTS \n(l’« Organisation »)... 19  \nArticle 4.11 \nVote à main levée \n19  \nArticle 4.12 \nVote au scrutin secret\n19  \nArticle 4.13 \nAjournement \n19  \nCHAPITRE 5 CONSEIL \n19  \nArticle 5.1 \nNombre d’administrateurs et qualités requise",
+      "rank": 8,
+      "priority": "high",
+      "found_at": "2026-01-20T10:46:38.019099",
+      "provider": "perplexity",
+      "element_ids": [
+        "1.2",
+        "2.1"
+      ],
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.177470",
+      "relevance_validation": {
+        "relevance_score": 70,
+        "is_relevant": true,
+        "reasoning": "This is the OCRI's Règlement général (Règlement n°1) — an organizational by‑law document that defines the organization's governance, objects/mandate, and statutory powers. It is directly relevant to understanding OCRI's mandate, competence and institutional powers, but it is focused on internal governance and does not appear to contain the substantive consolidated dealer rules (Règles CPPC), the Universal Market Integrity Rules (RUIM), or detailed guidance/forms/disciplinary procedures at the level those topics are typically taught.",
+        "covered_sub_points": [
+          "Compétence de l’OCRI",
+          "Mandat et objectifs de l’OCRI",
+          "Pouvoirs disciplinaires",
+          "Objectifs et incidence des règles, des notes d’orientation, des formulaires et des annexes complémentaires (partial/organizational level)"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "RÈGLEMENT N° 1 MODIFIÉ ET MIS À JOUR",
+        "preview_snippet": "Règlement général \nORGANISME CANADIEN DE RÉGLEMENTATION DES INVESTISSEMENTS \n(l’« Organisation »)... 19  \nArticle 4.11 \nVote à main levée \n19  \nArticle 4.12 \nVote au scrutin secret\n19  \nArticle 4.13 \nAjournement \n19  \nCHAPITRE 5 CONSEIL \n19  \nArticle 5.1 \nNombre d’administrateurs et qualités requise",
+        "validated_at": "2026-01-20T10:52:27.459688"
+      }
+    },
+    {
+      "element_id": "1.2",
+      "query_id": null,
+      "query": "Règlement 31-103 obligations et exigences courtiers en placement compétence réglementation Canada",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/modification-concernant-les-competences-des-personnes-physiques-autorisees-abrogation-du-paragraphe",
+      "title": "Modification concernant les compétences des personnes physiques autorisées (abrogation du paragraphe 2603(2) des Règles CPPC)",
+      "snippet": "## Personne(s)-ressource(s)\n\n## Sommaire\n\nL’Organisme canadien de réglementation des investissements (... **OCRI**) abroge le paragraphe 2603(2) des Règles visant les courtiers en placement et règles partiellement consolidées ( **CPPC**) (la **modification**). Cette modification prend effet immédiat",
+      "rank": 4,
+      "priority": "high",
+      "found_at": "2026-01-20T10:46:45.774254",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.177470",
+      "relevance_validation": {
+        "relevance_score": 75,
+        "is_relevant": true,
+        "reasoning": "The source is an OCRI publication announcing an amendment (abrogation of paragraph 2603(2)) to the Règles visant les courtiers en placement et règles partiellement consolidées (Règles CPPC). It directly pertains to the CPPC rules and their impact, but does not address OCRI’s overall mandate, jurisdiction, RUIM, or disciplinary powers.",
+        "covered_sub_points": [
+          "Règles visant les courtiers en placement et règles partiellement consolidées (Règles CPPC)",
+          "Objectifs et incidence des règles, des notes d’orientation, des formulaires et des annexes complémentaires"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Modification concernant les compétences des personnes physiques autorisées (abrogation du paragraphe 2603(2) des Règles CPPC)",
+        "preview_snippet": "## Personne(s)-ressource(s)\n\n## Sommaire\n\nL’Organisme canadien de réglementation des investissements (... **OCRI**) abroge le paragraphe 2603(2) des Règles visant les courtiers en placement et règles partiellement consolidées ( **CPPC**) (la **modification**). Cette modification prend effet immédiat",
+        "validated_at": "2026-01-20T10:52:35.647214"
+      }
+    },
+    {
+      "element_id": "1.2",
+      "query_id": null,
+      "query": "RUIM Règles universelles d'intégrité du marché impact marché des capitaux OCRI guide",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/modifications-dordre-administratif-apportees-aux-ruim",
+      "title": "Modifications d’ordre administratif apportées aux RUIM",
+      "snippet": "## Personne(s)-ressource(s)\n\n## Sommaire\n\nL’Organisme canadien de réglementation des investissements (... **OCRI**) apporte des modifications aux Règles universelles d’intégrité du marché ( **RUIM**) pour corriger des renvois inexacts et des erreurs typographiques, et assurer la cohérence entre les ",
+      "rank": 2,
+      "priority": "high",
+      "found_at": "2026-01-20T10:46:47.510012",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.177470",
+      "relevance_validation": {
+        "relevance_score": 65,
+        "is_relevant": true,
+        "reasoning": "The source is a press release from the OCRI about administrative modifications to the Règles universelles d’intégrité du marché (RUIM). It directly pertains to one of the syllabus sub-points (RUIM) and references OCRI, but it is narrowly focused on typographical and reference corrections and does not address OCRI's mandate, jurisdiction, disciplinary powers, or CPPC rules.",
+        "covered_sub_points": [
+          "Règles universelles d’intégrité du marché (RUIM)"
+        ],
+        "coverage_quality": "low",
+        "preview_title": "Modifications d’ordre administratif apportées aux RUIM",
+        "preview_snippet": "## Personne(s)-ressource(s)\n\n## Sommaire\n\nL’Organisme canadien de réglementation des investissements (... **OCRI**) apporte des modifications aux Règles universelles d’intégrité du marché ( **RUIM**) pour corriger des renvois inexacts et des erreurs typographiques, et assurer la cohérence entre les ",
+        "validated_at": "2026-01-20T10:52:45.060759"
+      }
+    },
+    {
+      "element_id": "1.2",
+      "query_id": null,
+      "query": "exigences compétence courtiers en placement conformité Règles CPPC exigences courtier Canada",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/modifications-visant-clarifier-les-exigences-en-matiere-dinscription-et-de-competences",
+      "title": "Modifications visant à clarifier les exigences en matière d’inscription et de compétences",
+      "snippet": "## Personne(s)-ressource(s)\n## Sommaire\n\nLes Autorités canadiennes en valeurs mobilières (\n\n**ACVM**) ont approuvé les modifications visant à clarifier les exigences en matière d’inscription et de compétences (les **modifications**) dans les Règles visant les courtiers en placement et règles partiel",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-20T10:46:57.237834",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.177470",
+      "relevance_validation": {
+        "relevance_score": 75,
+        "is_relevant": true,
+        "reasoning": "The source is an OCRI/ACVM announcement about amendments that clarify registration and proficiency requirements in the Règles visant les courtiers en placement et règles partiellement consolidées (Règles CPPC). It directly pertains to OCRI rulemaking and the impact of specific rule changes, but does not appear to explain OCRI's overall mandate, jurisdiction, RUIM, or disciplinary powers.",
+        "covered_sub_points": [
+          "Règles visant les courtiers en placement et règles partiellement consolidées (Règles CPPC)",
+          "Objectifs et incidence des règles, des notes d’orientation, des formulaires et des annexes complémentaires (partiellement — impact of the specific amendments)"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Modifications visant à clarifier les exigences en matière d’inscription et de compétences",
+        "preview_snippet": "## Personne(s)-ressource(s)\n## Sommaire\n\nLes Autorités canadiennes en valeurs mobilières (\n\n**ACVM**) ont approuvé les modifications visant à clarifier les exigences en matière d’inscription et de compétences (les **modifications**) dans les Règles visant les courtiers en placement et règles partiel",
+        "validated_at": "2026-01-20T10:52:52.496148"
+      }
+    },
+    {
+      "element_id": "1.2",
+      "query_id": null,
+      "query": "exigences compétence courtiers en placement conformité Règles CPPC exigences courtier Canada",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/modele-dassurance-des-competences-de-locri-personnes-autorisees-en-vertu-des-regles-visant-les",
+      "title": "Modèle d’assurance des compétences de l’OCRI – Personnes autorisées en vertu des Règles visant les courtiers en placement et règles partiellement consolidées",
+      "snippet": "## Personne(s)-ressource(s)\n\n## Sommaire\n\nLes Autorités canadiennes en valeurs mobilières (\n\n**ACVM**) ont approuvé les modifications proposées pour les Règles 2500 et 2800 des Règles visant les courtiers en placement et règles partiellement consolidées ( **Règles CPPC**), qui établissent un modèle ",
+      "rank": 2,
+      "priority": "high",
+      "found_at": "2026-01-20T10:46:57.237834",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.177470",
+      "relevance_validation": {
+        "relevance_score": 70,
+        "is_relevant": true,
+        "reasoning": "The source is from the OCRI site and specifically addresses a competency assurance model tied to Rules 2500 and 2800 of the Règles visant les courtiers en placement et règles partiellement consolidées (Règles CPPC). It therefore directly relates to CPPC rules and to how OCRI implements guidance/forms. It does not appear to provide a broad treatment of OCRI's overall mandate, jurisdiction, universal market integrity rules (RUIM), or disciplinary powers.",
+        "covered_sub_points": [
+          "Règles visant les courtiers en placement et règles partiellement consolidées (Règles CPPC)",
+          "Objectifs et incidence des règles, des notes d’orientation, des formulaires et des annexes complémentaires"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Modèle d’assurance des compétences de l’OCRI – Personnes autorisées en vertu des Règles visant les courtiers en placement et règles partiellement consolidées",
+        "preview_snippet": "## Personne(s)-ressource(s)\n\n## Sommaire\n\nLes Autorités canadiennes en valeurs mobilières (\n\n**ACVM**) ont approuvé les modifications proposées pour les Règles 2500 et 2800 des Règles visant les courtiers en placement et règles partiellement consolidées ( **Règles CPPC**), qui établissent un modèle ",
+        "validated_at": "2026-01-20T10:53:05.290930"
+      }
+    },
+    {
+      "element_id": "2.1",
+      "query_id": null,
+      "query": "site:ciro.ca information sur la relation client exigences divulgation courtier document",
+      "url": "https://www.ciro.ca/media/6326/download",
+      "title": "Entente de règlement",
+      "snippet": "a) entre novembre 2018 et août 2020, l’intimé savait qu’il avait été ou serait désigné\ncomme bénéficiaire de legs dans les testaments des clients A et B, ce qui a entraîné\nun conflit d’intérêts réel ou potentiel qu’il a omis de déclarer au membre ou de... (maintenant les Règles 2.1.4, 2.1.1, 1.1.2 e",
+      "rank": 8,
+      "priority": "high",
+      "found_at": "2026-01-20T10:47:23.283170",
+      "provider": "perplexity",
+      "element_ids": [
+        "2.1",
+        "9.1"
+      ],
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.182483",
+      "relevance_validation": {
+        "relevance_score": 70,
+        "is_relevant": true,
+        "reasoning": "This CIRO settlement text documents an adviser being named as beneficiary of clients' wills and omitting to declare a real or potential conflict of interest. It directly concerns declaration/management of conflicts and touches on relationship information. It does not appear to address suitability assessments or account performance reporting.",
+        "covered_sub_points": [
+          "Information sur la relation",
+          "Gestion et déclaration des conflits d’intérêts"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Entente de règlement",
+        "preview_snippet": "a) entre novembre 2018 et août 2020, l’intimé savait qu’il avait été ou serait désigné\ncomme bénéficiaire de legs dans les testaments des clients A et B, ce qui a entraîné\nun conflit d’intérêts réel ou potentiel qu’il a omis de déclarer au membre ou de... (maintenant les Règles 2.1.4, 2.1.1, 1.1.2 e",
+        "validated_at": "2026-01-20T10:53:16.639377"
+      }
+    },
+    {
+      "element_id": "2.1",
+      "query_id": null,
+      "query": "Règlement 31-103 information sur la relation client divulgation obligations",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/modifications-aux-reformes-axees-sur-le-client-du-reglement-31-103-prolongation-des-periodes-de",
+      "title": "Modifications aux réformes axées sur le client du Règlement 31-103 – Prolongation des périodes de transition",
+      "snippet": "## Personne(s)-ressource(s)\n\nLe 3 octobre 2019, les Autorités canadiennes en valeurs mobilières (les « ACVM ») ont publié, dans leur version définitive, les modifications aux réformes axées sur le client du Règlement 31‑103 (voir le Bulletin n... o 0795-P). Selon les périodes de transition initiales",
+      "rank": 4,
+      "priority": "high",
+      "found_at": "2026-01-20T10:47:38.490303",
+      "provider": "perplexity",
+      "element_ids": [
+        "2.1",
+        "9.1"
+      ],
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.182483",
+      "relevance_validation": {
+        "relevance_score": 85,
+        "is_relevant": true,
+        "reasoning": "The source is a Canadian notice about amendments to the client-focused reforms of Regulation 31-103 published by the Canadian securities authorities. Those reforms explicitly address client relationship model elements (relationship information, conflicts of interest, suitability, and account performance reporting). As a regulatory announcement about those changes, it is directly relevant, though it is a high-level/transition announcement rather than detailed guidance.",
+        "covered_sub_points": [
+          "Information sur la relation",
+          "Gestion et déclaration des conflits d’intérêts",
+          "Évaluation de la convenance",
+          "Rapports sur le rendement du compte"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Modifications aux réformes axées sur le client du Règlement 31-103 – Prolongation des périodes de transition",
+        "preview_snippet": "## Personne(s)-ressource(s)\n\nLe 3 octobre 2019, les Autorités canadiennes en valeurs mobilières (les « ACVM ») ont publié, dans leur version définitive, les modifications aux réformes axées sur le client du Règlement 31‑103 (voir le Bulletin n... o 0795-P). Selon les périodes de transition initiales",
+        "validated_at": "2026-01-20T10:53:23.684195"
+      }
+    },
+    {
+      "element_id": "2.1",
+      "query_id": null,
+      "query": "site:ciro.ca information sur la relation client exigences divulgation courtier document",
+      "url": "https://www.ciro.ca/media/11946/download",
+      "title": "Microsoft Word - 2025-02-26 OCRI comptes sans conseils",
+      "snippet": "l’investissement autonome, accentuant ainsi la recherche d’information par les investisseurs. Les \nrègles actuelles limitent fortement les outils d’accompagnement que les courtiers peuvent dispenser \nà leurs investisseurs autonomes, lesquels se tournent fréquemment vers des sources d’information \nno",
+      "rank": 10,
+      "priority": "high",
+      "found_at": "2026-01-20T10:47:23.283170",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.182483",
+      "relevance_validation": {
+        "relevance_score": 72,
+        "is_relevant": true,
+        "reasoning": "The document (French, from a Canadian regulator/industry body) addresses \"comptes sans conseils\" and investor-directed account relationships, discussing the broker–client relationship and limits on assistance to self-directed investors. That aligns with the client-relationship model and touches on suitability considerations. It appears to be Canadian-regulation–focused. It likely does not comprehensively treat conflict disclosure/management or account performance reporting based on the available snippet.",
+        "covered_sub_points": [
+          "Information sur la relation",
+          "Évaluation de la convenance"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Microsoft Word - 2025-02-26 OCRI comptes sans conseils",
+        "preview_snippet": "l’investissement autonome, accentuant ainsi la recherche d’information par les investisseurs. Les \nrègles actuelles limitent fortement les outils d’accompagnement que les courtiers peuvent dispenser \nà leurs investisseurs autonomes, lesquels se tournent fréquemment vers des sources d’information \nno",
+        "validated_at": "2026-01-20T10:53:41.976720"
+      }
+    },
+    {
+      "element_id": "9.1",
+      "query_id": null,
+      "query": "OCRI guide PDF gestion des conflits d’intérêts protéger l’intérêt du client courtier en placement site:ocri.ca",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/gerer-les-conflits-au-mieux-des-interets-du-client-mise-jour",
+      "title": "Gérer les conflits au mieux des intérêts du client – mise à jour",
+      "snippet": "## Personne(s)-ressource(s)\n\nLes Autorités canadiennes en valeurs mobilières (\n\n**ACVM**) ont récemment publié l’Avis 33-318 du personnel des ACVM qui résume les résultats d’un sondage mené en 2014 sur les ententes de rémunération et les mesures incitatives prises par les sociétés ( **l’avis des ACV",
+      "rank": 6,
+      "priority": "high",
+      "found_at": "2026-01-20T10:49:20.117695",
+      "provider": "perplexity",
+      "reliability_score": 69.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 2,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.186723",
+      "relevance_validation": {
+        "relevance_score": 90,
+        "is_relevant": true,
+        "reasoning": "La source porte explicitement sur la gestion des conflits d’intérêts («Gérer les conflits au mieux des intérêts du client») et cite un avis des Autorités canadiennes en valeurs mobilières (Avis 33-318) traitant des ententes de rémunération et mesures incitatives — sujets directement liés à la protection des clients, aux obligations réglementaires et à l’intégrité du marché.",
+        "covered_sub_points": [
+          "Protection de l’intérêt du client",
+          "Préservation de l’intégrité du marché",
+          "Respect des obligations réglementaires et déontologiques"
+        ],
+        "coverage_quality": "high",
+        "preview_title": "Gérer les conflits au mieux des intérêts du client – mise à jour",
+        "preview_snippet": "## Personne(s)-ressource(s)\n\nLes Autorités canadiennes en valeurs mobilières (\n\n**ACVM**) ont récemment publié l’Avis 33-318 du personnel des ACVM qui résume les résultats d’un sondage mené en 2014 sur les ententes de rémunération et les mesures incitatives prises par les sociétés ( **l’avis des ACV",
+        "validated_at": "2026-01-20T10:55:16.913147"
+      }
+    },
+    {
+      "element_id": "9.1",
+      "query_id": null,
+      "query": "site:ocri.ca guide PDF conflits d'intérêts courtier en placement",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/recommandations-et-pratiques-exemplaires-pour-le-placement-de-produits-de-placement-dans-des",
+      "title": "Recommandations et pratiques exemplaires pour le placement de produits de placement dans des conditions de non-concurrence",
+      "snippet": "## Personne(s)-ressource(s)\n## Sommaire\n\n**Date d’entrée en vigueur : 31 décembre 2021**\n\nLe placement par un courtier membre de l’OCRCVM (un... **courtier**) auprès de ses clients de produits de placement d’un émetteur avec lequel il a un lien de dépendance est susceptible de soulever des préoccupa",
+      "rank": 5,
+      "priority": "high",
+      "found_at": "2026-01-20T10:48:54.291564",
+      "provider": "perplexity",
+      "reliability_score": 65.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 1,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T10:49:41.186723",
+      "relevance_validation": {
+        "relevance_score": 90,
+        "is_relevant": true,
+        "reasoning": "The OCRCVM guidance explicitly addresses placement of securities by a dealer with a dependent relationship to an issuer, highlighting conflict-of-interest concerns. As a Canadian regulator's recommendations on best practices, it discusses the need to manage such conflicts to protect clients, preserve market integrity, and comply with regulatory and ethical obligations.",
+        "covered_sub_points": [
+          "Protection de l’intérêt du client",
+          "Préservation de l’intégrité du marché",
+          "Respect des obligations réglementaires et déontologiques"
+        ],
+        "coverage_quality": "high",
+        "preview_title": "Recommandations et pratiques exemplaires pour le placement de produits de placement dans des conditions de non-concurrence",
+        "preview_snippet": "## Personne(s)-ressource(s)\n## Sommaire\n\n**Date d’entrée en vigueur : 31 décembre 2021**\n\nLe placement par un courtier membre de l’OCRCVM (un... **courtier**) auprès de ses clients de produits de placement d’un émetteur avec lequel il a un lien de dépendance est susceptible de soulever des préoccupa",
+        "validated_at": "2026-01-20T10:55:52.503698"
+      }
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "tokens": {
+    "gpt5_nano_input": 0,
+    "gpt5_nano_output": 0,
+    "gpt5_mini_input": 112805,
+    "gpt5_mini_output": 41206,
+    "embedding": 209,
+    "total": 154220
+  },
+  "costs": {
+    "gpt5_nano_input": 0.0,
+    "gpt5_nano_output": 0.0,
+    "gpt5_nano_total": 0.0,
+    "gpt5_mini_input": 0.02820125,
+    "gpt5_mini_output": 0.082412,
+    "gpt5_mini_total": 0.11061325,
+    "embedding": 4.180000000000001e-06,
+    "total": 0.11061743
+  },
+  "api_calls": [
+    {
+      "timestamp": "2026-01-14T19:09:31.289747",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 20,
+      "output_tokens": 0,
+      "total_tokens": 20,
+      "context": {
+        "article_index": 1,
+        "keyword": "Transition des régimes : prestations déterminées vs cotisations déterminées",
+        "course": "negp",
+        "module": 11
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:10:40.534286",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11539,
+      "output_tokens": 4147,
+      "total_tokens": 15686,
+      "context": {
+        "article_index": 1,
+        "keyword": "Transition des régimes : prestations déterminées vs cotisations déterminées",
+        "course": "negp",
+        "module": 11,
+        "title": "Comprendre Transition des régimes : prestations déterminées vs cotisations déterminées : Guide Complet pour Investisseurs",
+        "context_words": 6847
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:10:43.041467",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 19,
+      "output_tokens": 0,
+      "total_tokens": 19,
+      "context": {
+        "article_index": 2,
+        "keyword": "Conversion de comptes immobilisés et taux de retrait provinciaux",
+        "course": "negp",
+        "module": 11
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:11:50.835942",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11496,
+      "output_tokens": 4327,
+      "total_tokens": 15823,
+      "context": {
+        "article_index": 2,
+        "keyword": "Conversion de comptes immobilisés et taux de retrait provinciaux",
+        "course": "negp",
+        "module": 11,
+        "title": "Comprendre Conversion de comptes immobilisés et taux de retrait provinciaux : Guide Complet pour Investisseurs",
+        "context_words": 6829
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:11:52.750478",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 24,
+      "output_tokens": 0,
+      "total_tokens": 24,
+      "context": {
+        "article_index": 3,
+        "keyword": "Rente viagère différée à un âge avancé (RVDAA)",
+        "course": "negp",
+        "module": 11
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:13:16.464190",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11646,
+      "output_tokens": 5179,
+      "total_tokens": 16825,
+      "context": {
+        "article_index": 3,
+        "keyword": "Rente viagère différée à un âge avancé (RVDAA)",
+        "course": "negp",
+        "module": 11,
+        "title": "Comprendre Rente viagère différée à un âge avancé (RVDAA) : Guide Complet pour Investisseurs",
+        "context_words": 6869
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:13:18.428701",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 26,
+      "output_tokens": 0,
+      "total_tokens": 26,
+      "context": {
+        "article_index": 4,
+        "keyword": "Régime supplémentaire de retraite pour cadres supérieurs (non enregistré)",
+        "course": "negp",
+        "module": 11
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:14:28.434041",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11518,
+      "output_tokens": 4339,
+      "total_tokens": 15857,
+      "context": {
+        "article_index": 4,
+        "keyword": "Régime supplémentaire de retraite pour cadres supérieurs (non enregistré)",
+        "course": "negp",
+        "module": 11,
+        "title": "Comprendre Régime supplémentaire de retraite pour cadres supérieurs (non enregistré) : Guide Complet pour Investisseurs",
+        "context_words": 6760
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:14:30.437317",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 15,
+      "output_tokens": 0,
+      "total_tokens": 15,
+      "context": {
+        "article_index": 5,
+        "keyword": "Rentes nouvelles : RVDAA et RVPV",
+        "course": "negp",
+        "module": 11
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:15:17.585437",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11748,
+      "output_tokens": 3675,
+      "total_tokens": 15423,
+      "context": {
+        "article_index": 5,
+        "keyword": "Rentes nouvelles : RVDAA et RVPV",
+        "course": "negp",
+        "module": 11,
+        "title": "Comprendre Rentes nouvelles : RVDAA et RVPV : Guide Complet pour Investisseurs",
+        "context_words": 6930
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:15:19.363706",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 19,
+      "output_tokens": 0,
+      "total_tokens": 19,
+      "context": {
+        "article_index": 6,
+        "keyword": "Interaction REER/FERR avec la pension de la SV et le SRG",
+        "course": "negp",
+        "module": 12
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:16:17.027714",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10479,
+      "output_tokens": 3635,
+      "total_tokens": 14114,
+      "context": {
+        "article_index": 6,
+        "keyword": "Interaction REER/FERR avec la pension de la SV et le SRG",
+        "course": "negp",
+        "module": 12,
+        "title": "Comprendre Interaction REER/FERR avec la pension de la SV et le SRG : Guide Complet pour Investisseurs",
+        "context_words": 6323
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:16:18.937708",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 20,
+      "output_tokens": 0,
+      "total_tokens": 20,
+      "context": {
+        "article_index": 7,
+        "keyword": "Prestations de survivant, transférabilité et accords internationaux",
+        "course": "negp",
+        "module": 12
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:17:13.313275",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11789,
+      "output_tokens": 3175,
+      "total_tokens": 14964,
+      "context": {
+        "article_index": 7,
+        "keyword": "Prestations de survivant, transférabilité et accords internationaux",
+        "course": "negp",
+        "module": 12,
+        "title": "Comprendre Prestations de survivant, transférabilité et accords internationaux : Guide Complet pour Investisseurs",
+        "context_words": 7112
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:17:15.289513",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 23,
+      "output_tokens": 0,
+      "total_tokens": 23,
+      "context": {
+        "article_index": 8,
+        "keyword": "Sécurité de la vieillesse (SV/OAS), récupération et SRG",
+        "course": "negp",
+        "module": 12
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:18:16.328810",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10400,
+      "output_tokens": 4068,
+      "total_tokens": 14468,
+      "context": {
+        "article_index": 8,
+        "keyword": "Sécurité de la vieillesse (SV/OAS), récupération et SRG",
+        "course": "negp",
+        "module": 12,
+        "title": "Comprendre Sécurité de la vieillesse (SV/OAS), récupération et SRG : Guide Complet pour Investisseurs",
+        "context_words": 6306
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:18:18.148676",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 14,
+      "output_tokens": 0,
+      "total_tokens": 14,
+      "context": {
+        "article_index": 9,
+        "keyword": "Moment de demande des prestations RPC/RRQ",
+        "course": "negp",
+        "module": 12
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:19:28.580621",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 11654,
+      "output_tokens": 4826,
+      "total_tokens": 16480,
+      "context": {
+        "article_index": 9,
+        "keyword": "Moment de demande des prestations RPC/RRQ",
+        "course": "negp",
+        "module": 12,
+        "title": "Comprendre Moment de demande des prestations RPC/RRQ : Guide Complet pour Investisseurs",
+        "context_words": 7064
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:19:30.240136",
+      "model": "text-embedding-3-small",
+      "call_type": "embedding",
+      "input_tokens": 29,
+      "output_tokens": 0,
+      "total_tokens": 29,
+      "context": {
+        "article_index": 10,
+        "keyword": "Sécurité de la vieillesse (SV) et Supplément de revenu garanti (SRG)",
+        "course": "negp",
+        "module": 12
+      }
+    },
+    {
+      "timestamp": "2026-01-14T19:20:28.684173",
+      "model": "gpt-5-mini",
+      "call_type": "chat",
+      "input_tokens": 10536,
+      "output_tokens": 3835,
+      "total_tokens": 14371,
+      "context": {
+        "article_index": 10,
+        "keyword": "Sécurité de la vieillesse (SV) et Supplément de revenu garanti (SRG)",
+        "course": "negp",
+        "module": 12,
+        "title": "Comprendre Sécurité de la vieillesse (SV) et Supplément de revenu garanti (SRG) : Guide Complet pour Investisseurs",
+        "context_words": 6352
+      }
+    }
+  ],
+  "total_calls": 20
+}

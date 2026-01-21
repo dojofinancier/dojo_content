@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un gestionnaire de portefeuille utilise une approche o\u00f9 il place la majorit\u00e9 des actifs d'un client dans des fonds indiciels \u00e0 faible co\u00fbt, tout en allouant une portion plus petite \u00e0 des strat\u00e9gies actives visant \u00e0 g\u00e9n\u00e9rer un rendement sup\u00e9rieur. Quelle approche de construction de portefeuille ce gestionnaire applique-t-il?",
+      "options": {
+        "A": "L'approche barbell (halt\u00e8re), qui concentre les investissements aux deux extr\u00e9mit\u00e9s du spectre risque-rendement avec une exposition minimale au centre.",
+        "B": "La strat\u00e9gie de r\u00e9partition tactique de l'actif, qui ajuste dynamiquement les pond\u00e9rations entre gestion passive et active selon les conditions de march\u00e9.",
+        "C": "La diversification strat\u00e9gique par classes d'actifs, qui r\u00e9partit le capital entre diff\u00e9rentes cat\u00e9gories pour r\u00e9duire le risque de concentration du portefeuille.",
+        "D": "Le mod\u00e8le c\u0153ur-satellite, qui combine un noyau de placements passifs avec des positions satellites en gestion active pour optimiser le rapport co\u00fbt-rendement."
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. Le mod\u00e8le c\u0153ur-satellite est pr\u00e9cis\u00e9ment la strat\u00e9gie d\u00e9crite o\u00f9 la majorit\u00e9 des actifs (le c\u0153ur) est investie dans des fonds indiciels passifs \u00e0 faible co\u00fbt, tandis qu'une portion plus petite (les satellites) est allou\u00e9e \u00e0 des strat\u00e9gies de gestion active. Cette approche vise \u00e0 combiner l'efficience des co\u00fbts de la gestion passive avec le potentiel de surperformance de la gestion active, optimisant ainsi le rapport co\u00fbt-rendement global du portefeuille.",
+      "concept_tested": "Mod\u00e8le c\u0153ur-satellite dans la construction de portefeuilles de produits g\u00e9r\u00e9s",
+      "difficulty_notes": "Requiert la compr\u00e9hension de la distinction entre gestion passive et active, ainsi que l'application pratique du mod\u00e8le c\u0153ur-satellite mentionn\u00e9 dans les termes cl\u00e9s du chapitre sur les produits g\u00e9r\u00e9s.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre le mod\u00e8le c\u0153ur-satellite avec la r\u00e9partition tactique car les deux approches combinent diff\u00e9rentes strat\u00e9gies, mais la r\u00e9partition tactique implique des ajustements fr\u00e9quents plut\u00f4t qu'une structure fixe c\u0153ur-satellite."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La strat\u00e9gie barbell combine aussi deux approches distinctes dans un portefeuille, ce qui peut pr\u00eater \u00e0 confusion, mais elle se concentre sur les extr\u00eames de risque plut\u00f4t que sur la distinction passif-actif."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait identifier correctement que la diversification est pr\u00e9sente, mais ce concept g\u00e9n\u00e9ral ne capture pas la structure sp\u00e9cifique c\u0153ur passif-satellite actif d\u00e9crite dans la question."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:51:03.168025",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "B": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:51:03.234536",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 1,
+  "timestamp": "2026-01-09T12:51:03.234536"
+}

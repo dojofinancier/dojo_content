@@ -1,0 +1,165 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Un conseiller en placement utilise une plateforme qui g\u00e9n\u00e8re automatiquement des recommandations de portefeuille bas\u00e9es sur le profil de risque du client, sans intervention humaine directe dans le processus de s\u00e9lection des titres. Quel type de service cette plateforme repr\u00e9sente-t-elle?",
+      "options": {
+        "A": "Un service de gestion discr\u00e9tionnaire",
+        "B": "Un syst\u00e8me de n\u00e9gociation automatis\u00e9e",
+        "C": "Un service de robot-conseiller",
+        "D": "Un service de courtage en ligne"
+      },
+      "correct_answer": "C",
+      "explanation": "C est correcte. Les robots-conseillers sont des plateformes technologiques qui utilisent des algorithmes pour automatiser le processus de conseil en placement et la gestion de portefeuille. Contrairement \u00e0 la gestion discr\u00e9tionnaire traditionnelle o\u00f9 un gestionnaire humain prend les d\u00e9cisions, les robots-conseillers g\u00e9n\u00e8rent automatiquement des recommandations personnalis\u00e9es bas\u00e9es sur le profil de risque et les objectifs du client, sans intervention humaine directe dans la s\u00e9lection des titres. Cette automatisation distingue les robots-conseillers des autres services financiers num\u00e9riques.",
+      "concept_tested": "Services de robots-conseillers et technologie financi\u00e8re (fintech)",
+      "difficulty_notes": "Le candidat doit distinguer les robots-conseillers des autres formes de technologie financi\u00e8re comme l'intelligence artificielle g\u00e9n\u00e9rale ou les outils d'analyse de donn\u00e9es.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'automatisation algorithmique avec la gestion discr\u00e9tionnaire, car les deux impliquent des d\u00e9cisions de placement prises sans consultation pr\u00e9alable du client pour chaque transaction, mais la gestion discr\u00e9tionnaire requiert une intervention humaine directe."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait associer la plateforme num\u00e9rique \u00e0 un simple courtage en ligne, ne reconnaissant que l'aspect technologique sans identifier la composante d'automatisation des recommandations par algorithmes qui caract\u00e9rise les robots-conseillers."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'automatisation des recommandations de portefeuille avec les syst\u00e8mes de n\u00e9gociation automatis\u00e9e (algorithmic trading), qui ex\u00e9cutent automatiquement des ordres boursiers selon des param\u00e8tres pr\u00e9d\u00e9finis, mais ne fournissent pas de recommandations bas\u00e9es sur le profil client."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:37:15.104569",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "D": "B",
+        "A": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:37:15.589743",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Sophie, une investisseuse de 45 ans, souhaite investir dans un FNB qui s\u00e9lectionne ses titres en fonction de facteurs comme la volatilit\u00e9, le momentum et la valeur plut\u00f4t que simplement r\u00e9pliquer un indice pond\u00e9r\u00e9 par la capitalisation boursi\u00e8re. Quel type de FNB correspond \u00e0 cette approche?",
+      "options": {
+        "A": "Un FNB \u00e0 gestion active",
+        "B": "Un FNB \u00e0 b\u00eata intelligent",
+        "C": "Un FNB pond\u00e9r\u00e9 \u00e9quitablement",
+        "D": "Un FNB indiciel traditionnel"
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les FNB \u00e0 b\u00eata intelligent (smart beta) utilisent des r\u00e8gles syst\u00e9matiques bas\u00e9es sur des facteurs boursiers sp\u00e9cifiques comme la volatilit\u00e9, le momentum, la valeur ou la qualit\u00e9 pour s\u00e9lectionner et pond\u00e9rer les titres. Contrairement aux FNB indiciels traditionnels qui r\u00e9pliquent passivement un indice pond\u00e9r\u00e9 par la capitalisation boursi\u00e8re, les FNB \u00e0 b\u00eata intelligent cherchent \u00e0 capturer des primes de risque sp\u00e9cifiques tout en maintenant une approche r\u00e8gles-based. Cette strat\u00e9gie factorielle syst\u00e9matique se situe entre la gestion indicielle passive et la gestion active discr\u00e9tionnaire.",
+      "concept_tested": "FNB \u00e0 b\u00eata intelligent et facteurs boursiers",
+      "difficulty_notes": "La difficult\u00e9 r\u00e9side dans la distinction entre les FNB indiciels traditionnels, les FNB g\u00e9r\u00e9s activement et les FNB \u00e0 b\u00eata intelligent qui repr\u00e9sentent une approche hybride.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait confondre les deux types de FNB, sachant que les FNB indiciels sont les plus courants et qu'ils suivent \u00e9galement des indices boursiers, sans distinguer la m\u00e9thode de pond\u00e9ration utilis\u00e9e"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait penser qu'utiliser des facteurs pour s\u00e9lectionner des titres \u00e9quivaut \u00e0 une gestion active, car il y a une s\u00e9lection qui va au-del\u00e0 de la simple r\u00e9plication d'indice, sans reconna\u00eetre que le b\u00eata intelligent suit des r\u00e8gles syst\u00e9matiques"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait associer l'utilisation de facteurs alternatifs \u00e0 une pond\u00e9ration \u00e9quitable des titres, pensant qu'\u00e9viter la capitalisation boursi\u00e8re signifie donner un poids \u00e9gal \u00e0 chaque titre"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:37:15.081617",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:37:15.594774",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Marc envisage d'int\u00e9grer des crit\u00e8res d'investissement responsable dans son portefeuille. Quels sont les trois piliers principaux qu'il devrait consid\u00e9rer dans cette approche?",
+      "options": {
+        "A": "La rentabilit\u00e9, la liquidit\u00e9 et la solvabilit\u00e9 financi\u00e8re",
+        "B": "La diversification, l'horizon temporel et la tol\u00e9rance au risque",
+        "C": "Les actions, les obligations et les produits alternatifs",
+        "D": "Les questions environnementales, sociales et de gouvernance (ESG)"
+      },
+      "correct_answer": "D",
+      "explanation": "D est correcte. L'investissement responsable repose sur les trois piliers ESG : l'environnement (changements climatiques, gestion des ressources), le social (droits humains, conditions de travail, relations communautaires) et la gouvernance (\u00e9thique, r\u00e9mun\u00e9ration des dirigeants, structure du conseil). Ces crit\u00e8res permettent d'\u00e9valuer les pratiques durables des entreprises au-del\u00e0 des seuls indicateurs financiers. L'int\u00e9gration ESG vise \u00e0 identifier les risques et opportunit\u00e9s non financiers qui peuvent influencer la performance \u00e0 long terme.",
+      "concept_tested": "Investissement responsable et crit\u00e8res ESG",
+      "difficulty_notes": "Le candidat doit conna\u00eetre les trois composantes ESG et comprendre qu'elles forment un cadre int\u00e9gr\u00e9 pour l'investissement responsable, au-del\u00e0 de simples exclusions sectorielles.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les crit\u00e8res ESG de l'investissement responsable avec les crit\u00e8res traditionnels d'analyse financi\u00e8re fondamentale, qui sont effectivement importants mais ne constituent pas les piliers de l'approche responsable"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Ces trois \u00e9l\u00e9ments sont effectivement des piliers essentiels de la planification de portefeuille et de la politique de placement, mais ils rel\u00e8vent de la gestion traditionnelle plut\u00f4t que de l'approche d'investissement responsable sp\u00e9cifique"
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre les piliers conceptuels de l'investissement responsable avec les cat\u00e9gories d'actifs principales d'un portefeuille, bien que ces classes d'actifs soient importantes pour la construction de portefeuille"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:37:15.524431",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "C": "B",
+        "D": "C",
+        "A": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:37:15.594774",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "passed_rule_based"
+    }
+  ],
+  "total_passed": 3,
+  "timestamp": "2026-01-09T12:37:15.594774"
+}

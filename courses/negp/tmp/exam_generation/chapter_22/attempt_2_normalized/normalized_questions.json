@@ -1,0 +1,114 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Pourquoi les obligations émises par des entités autres que le gouvernement du Canada se négocient-elles toujours avec un écart de rendement positif par rapport aux émissions de référence du gouvernement du Canada?",
+      "options": {
+        "A": "Parce que les obligations du gouvernement du Canada bénéficient d'une notation AAA des agences de crédit, alors que les autres émetteurs obtiennent des notations inférieures qui nécessitent une prime de risque.",
+        "B": "Parce que le gouvernement du Canada peut lever des impôts et imprimer des billets, ses obligations sont réputées sans risque de crédit, ce qui signifie qu'aucun autre émetteur ne peut emprunter à un taux plus bas.",
+        "C": "Parce que la Banque du Canada agit comme prêteur en dernier ressort pour le gouvernement fédéral, garantissant le remboursement de ses obligations en cas de difficulté financière temporaire.",
+        "D": "Parce que le gouvernement du Canada émet des volumes d'obligations plus importants que les autres émetteurs, créant une liquidité supérieure sur le marché secondaire qui justifie des rendements plus bas."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Le gouvernement du Canada possède deux pouvoirs souverains fondamentaux : la capacité de lever des impôts auprès de ses citoyens et le contrôle sur l'émission de monnaie canadienne. Ces pouvoirs éliminent virtuellement le risque de défaut sur ses obligations libellées en dollars canadiens, établissant ainsi le taux sans risque de référence. Tout autre émetteur (sociétés, municipalités, provinces) présente un risque de crédit additionnel car il ne dispose pas de ces pouvoirs, ce qui nécessite une compensation sous forme d'écart de rendement positif.",
+      "concept_tested": "Écart de rendement et risque de crédit des titres d'emprunt",
+      "difficulty_notes": "La question exige de comprendre le lien entre le pouvoir souverain du gouvernement et l'absence de risque de crédit, concept fondamental mais souvent mal compris.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "La liquidité influence effectivement les écarts de rendement, et les obligations du gouvernement canadien sont très liquides, ce qui peut amener à confondre liquidité et absence de risque de crédit comme facteur principal."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Les notations de crédit sont effectivement liées aux écarts de rendement, mais cette réponse inverse la causalité : c'est le statut souverain unique du gouvernement qui justifie sa notation, pas l'inverse."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "La Banque du Canada joue un rôle dans le système financier et peut acheter des obligations gouvernementales, ce qui pourrait être confondu avec une garantie de remboursement, alors que le concept clé est le pouvoir souverain intrinsèque."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:47:55.539797",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "C": "A",
+        "A": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:55.586957",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un gestionnaire de portefeuille souhaite réduire la volatilité de son portefeuille de titres d'emprunt tout en maintenant une exposition au marché obligataire canadien. Quelle stratégie serait la plus appropriée pour atteindre cet objectif selon les principes de gestion des titres d'emprunt?",
+      "options": {
+        "A": "Une stratégie passive comme l'indexation ou l'échelonnement, qui vise à reproduire un indice de référence ou à répartir les échéances de façon régulière, permettant ainsi de réduire la volatilité par rapport à une gestion active.",
+        "B": "Une stratégie active de rotation sectorielle concentrée sur les obligations corporatives de qualité supérieure, permettant de capturer les écarts de rendement tout en maintenant un profil de risque contrôlé par une sélection rigoureuse des émetteurs.",
+        "C": "Une stratégie d'anticipation des taux d'intérêt combinée à des ajustements tactiques de la duration du portefeuille, exploitant les prévisions macroéconomiques pour positionner le portefeuille avant les mouvements de taux anticipés.",
+        "D": "Une stratégie de sélection de titres individuels basée sur l'analyse fondamentale approfondie des émetteurs, permettant d'identifier les obligations sous-évaluées et de générer de l'alpha tout en diversifiant le portefeuille."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. Les stratégies passives comme l'indexation et l'échelonnement visent à répliquer un indice de référence ou à répartir uniformément les échéances, ce qui réduit la volatilité associée aux décisions de gestion active. Ces approches éliminent le risque de mauvaises décisions tactiques et offrent une exposition stable et prévisible au marché obligataire canadien. Les stratégies actives (rotation sectorielle, anticipation de taux, sélection de titres) augmentent généralement la volatilité en introduisant des paris directionnels et des risques de mauvaise exécution.",
+      "concept_tested": "Distinction entre stratégies actives et passives de gestion des titres d'emprunt",
+      "difficulty_notes": "Le candidat doit distinguer les caractéristiques des stratégies passives (indexation, échelonnement) des stratégies actives et comprendre leur impact sur la volatilité du portefeuille.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait croire qu'une gestion active ciblant des titres de qualité réduit automatiquement la volatilité, confondant qualité de crédit et volatilité du portefeuille global."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait penser que prévoir correctement les taux réduit la volatilité, sans réaliser que cette approche active augmente en réalité le risque de volatilité en cas d'erreur de prévision."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait croire que la diversification par sélection de titres réduit la volatilité, négligeant que cette approche active introduit des risques de gestion et d'erreur de sélection."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:47:55.161073",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:47:55.586957",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 2,
+  "timestamp": "2026-01-09T12:47:55.586957",
+  "normalization_stats": {
+    "length_balanced": 2,
+    "distribution_balanced": false
+  }
+}

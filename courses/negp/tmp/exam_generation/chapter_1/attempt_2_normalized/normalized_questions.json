@@ -1,0 +1,114 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0001",
+      "question": "Dans le contexte du secteur canadien de la gestion de patrimoine, quelle caractéristique distingue le mieux une firme entièrement intégrée d'une firme semi-intégrée?",
+      "options": {
+        "A": "Une firme entièrement intégrée offre l'ensemble complet des services de gestion de patrimoine sous un même toit (planification financière, gestion de portefeuille, services fiduciaires, planification successorale), tandis qu'une firme semi-intégrée n'offre qu'une partie de ces services et doit référer les clients à des partenaires externes pour les autres.",
+        "B": "Une firme entièrement intégrée emploie directement tous ses conseillers et gestionnaires de portefeuille comme salariés, tandis qu'une firme semi-intégrée fonctionne avec un modèle mixte combinant des employés salariés pour certains services et des représentants à commission indépendants pour d'autres services de conseil.",
+        "C": "Une firme entièrement intégrée dispose de sa propre plateforme de produits propriétaires (fonds communs, fonds distincts, produits structurés), alors qu'une firme semi-intégrée offre exclusivement des produits de tiers et ne développe aucun produit maison, limitant ainsi sa gamme de solutions disponibles pour les clients.",
+        "D": "Une firme entièrement intégrée détient toutes ses licences réglementaires (courtier en placement, courtier en épargne collective, assurance) sous une seule entité juridique, tandis qu'une firme semi-intégrée opère avec des entités juridiques distinctes pour chaque licence mais partage la même infrastructure technologique et administrative."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La distinction fondamentale entre une firme entièrement intégrée et une firme semi-intégrée réside dans l'étendue des services de gestion de patrimoine offerts directement en interne. Une firme entièrement intégrée offre tous les services clés (planification financière, gestion de portefeuille, services fiduciaires, planification successorale) sans recours à des partenaires externes, permettant une approche holistique complète. Une firme semi-intégrée n'offre qu'une partie de ces services en interne et doit référer les clients à des partenaires externes pour compléter l'offre, ce qui fragmente l'expérience client.",
+      "concept_tested": "Distinction entre les modèles d'affaires de gestion de patrimoine (firme entièrement intégrée vs semi-intégrée)",
+      "difficulty_notes": "Requiert la compréhension des différences structurelles entre les modèles d'affaires et leurs implications pour le service client.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Un candidat pourrait confondre l'intégration des services avec la structure juridique et réglementaire de la firme, deux concepts distincts mais reliés dans l'organisation des firmes de gestion de patrimoine."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Un candidat pourrait associer l'intégration à la structure d'emploi des conseillers, confondant le modèle de rémunération avec l'étendue des services offerts par la firme."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Un candidat pourrait penser que l'intégration se définit par la propriété des produits offerts plutôt que par l'étendue complète des services de gestion de patrimoine disponibles en interne."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:55:01.625421",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "D": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:55:01.674594",
+        "issues_found": 0,
+        "warnings": 3,
+        "length_balanced": true
+      }
+    },
+    {
+      "question_id": "q_0002",
+      "question": "Un conseiller en gestion de patrimoine cherche à développer une approche holistique pour ses clients. Selon les compétences requises dans le secteur actuel, laquelle des responsabilités suivantes représente le mieux l'évolution du rôle de conseiller au-delà de la simple recommandation de titres?",
+      "options": {
+        "A": "Effectuer personnellement l'analyse fiscale, la planification successorale et les évaluations d'assurance pour offrir un service complet sans intermédiaires externes.",
+        "B": "Coordonner l'accès à une équipe de spécialistes (fiscalistes, planificateurs successoraux, spécialistes en assurance) pour répondre aux besoins financiers multidimensionnels du client.",
+        "C": "Élargir l'offre de produits en recommandant une diversification accrue incluant des titres internationaux, des produits dérivés et des fonds alternatifs.",
+        "D": "Automatiser la gestion de portefeuille via des algorithmes de robo-conseil pour réduire les coûts opérationnels et offrir un suivi en temps réel des placements du client."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. L'évolution du rôle de conseiller en gestion de patrimoine se caractérise par une transition d'une approche transactionnelle vers une méthode holistique. Le conseiller moderne agit comme coordonnateur d'une équipe multidisciplinaire, donnant accès à des spécialistes (fiscalistes, planificateurs successoraux, spécialistes en assurance) pour répondre aux besoins financiers complexes et interdépendants du client. Cette coordination de services intégrés répond aux attentes actuelles qui dépassent largement la simple recommandation et exécution d'opérations sur titres.",
+      "concept_tested": "Processus de gestion de patrimoine et mise sur pied d'une équipe de spécialistes",
+      "difficulty_notes": "Teste la compréhension de l'évolution du rôle du conseiller vers une approche intégrée plutôt que transactionnelle.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Le candidat pourrait confondre l'évolution technologique du secteur avec l'approche holistique centrée sur l'humain, alors que le robo-conseil ne remplace pas la coordination multidisciplinaire."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Le candidat pourrait penser qu'élargir la gamme de produits constitue une approche holistique, alors que cela reste limité aux recommandations de titres sans intégrer d'autres dimensions financières."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Le candidat pourrait croire que l'approche holistique signifie tout faire soi-même, mais l'évolution du rôle consiste plutôt à coordonner des spécialistes qualifiés dans chaque domaine."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T11:54:59.649646",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "D": "A",
+        "A": "B",
+        "C": "C",
+        "B": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T11:55:01.675594",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      }
+    }
+  ],
+  "total": 2,
+  "timestamp": "2026-01-09T11:55:01.675594",
+  "normalization_stats": {
+    "length_balanced": 2,
+    "distribution_balanced": false
+  }
+}

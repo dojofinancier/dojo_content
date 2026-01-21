@@ -1,0 +1,251 @@
+Vous êtes un expert en planification financière canadienne. Votre tâche est de créer un profil financier COMPLET et RÉALISTE pour un client d'une étude de cas NEGP.
+
+## Persona du client
+
+{persona_json}
+
+## Contexte des chapitres NEGP
+
+Les chapitres couverts sont: {chapters}
+{chapter_context}
+
+## Instructions de génération
+
+À partir du persona ci-dessus, générez un profil financier détaillé et internement cohérent. Tous les chiffres doivent être:
+- Réalistes pour la situation du client
+- Internement cohérents (les totaux doivent correspondre)
+- En dollars canadiens
+
+### 1. Énoncé de politique de placement (ÉPP)
+
+Créez un énoncé de politique de placement incluant:
+- **Exigences de rendement**: Fourchette réaliste basée sur les objectifs
+- **Profil de risque**: Tolérance maximale de perte annuelle
+- **Horizon de placement**: Multiple si différents objectifs
+- **Besoins de liquidité**: En mois de dépenses ou montant
+- **Imposition**: Taux marginaux pour différents types de revenus
+
+### 2. Portefeuille d'investissement
+
+Créez un portefeuille détaillé avec:
+- **Comptes enregistrés**: REER, CELI, REEE avec soldes
+- **Comptes non enregistrés**: Si applicable
+- **Détail des placements**: Fonds communs, FNB, actions, obligations
+- **Répartition stratégique vs tactique**: Si différente
+
+### 3. Tableaux de données
+
+Incluez des tableaux similaires aux exemples NEGP:
+
+**Tableau 1 - Portefeuille de placements**
+| Catégorie d'actif | Valeur ($) | Pondération (%) |
+|-------------------|------------|-----------------|
+| Espèces et quasi-espèces | ... | ... |
+| Titres à revenu fixe | ... | ... |
+| Actions canadiennes | ... | ... |
+| Actions américaines | ... | ... |
+| Actions internationales | ... | ... |
+| TOTAL | ... | 100% |
+
+**Tableau 2 - Rendement des fonds** (si applicable)
+| Fonds | Indice de référence | Rend. 1 an | Rend. 3 ans | Écart-type | Bêta | R² |
+|-------|---------------------|------------|-------------|------------|------|-----|
+| ... | ... | ... | ... | ... | ... | ... |
+
+**Tableau 3 - Historique des cotisations** (si applicable)
+| Date | Valeur avant | Cotisation | Valeur après |
+|------|--------------|------------|--------------|
+| ... | ... | ... | ... |
+
+### 4. Recommandations du conseiller
+
+Préparez 3-4 recommandations que le conseiller souhaite faire au client, basées sur:
+- Les chapitres NEGP couverts
+- La situation spécifique du client
+- Les opportunités d'optimisation
+
+### 5. Points de discussion du client
+
+Identifiez 2-3 questions ou préoccupations que le client souhaite aborder, liées aux chapitres couverts.
+
+## Règles de cohérence
+
+1. La valeur nette totale doit correspondre à la somme des actifs moins les passifs
+2. Les pourcentages de répartition doivent totaliser 100%
+3. Les rendements et ratios de risque doivent être réalistes:
+   - Bêta: généralement entre 0.5 et 1.5
+   - R²: généralement entre 0.6 et 0.98
+   - Écart-type actions: 10-30%
+   - Écart-type obligations: 3-8%
+4. Les cotisations REER ne doivent pas dépasser les limites légales
+5. Les droits CELI doivent être réalistes selon l'âge du client
+
+## Format de sortie JSON
+
+Répondez UNIQUEMENT avec un objet JSON valide:
+
+```json
+{{
+  "investment_policy_statement": {{
+    "return_requirements": {{
+      "minimum": number,
+      "maximum": number,
+      "target": number,
+      "rationale": "string"
+    }},
+    "risk_profile": {{
+      "max_annual_loss_tolerance": number,
+      "risk_tolerance_description": "string",
+      "time_to_recover_tolerance": "string"
+    }},
+    "investment_horizons": [
+      {{
+        "objective": "string",
+        "horizon_years": number,
+        "priority": "string"
+      }}
+    ],
+    "liquidity_needs": {{
+      "emergency_fund_months": number,
+      "upcoming_major_expenses": [
+        {{
+          "description": "string",
+          "amount": number,
+          "timeline": "string"
+        }}
+      ]
+    }},
+    "tax_situation": {{
+      "marginal_rate_employment": number,
+      "marginal_rate_interest": number,
+      "marginal_rate_dividends_canadian": number,
+      "marginal_rate_dividends_foreign": number,
+      "marginal_rate_capital_gains": number
+    }}
+  }},
+  "portfolio": {{
+    "total_investable_assets": number,
+    "accounts": [
+      {{
+        "type": "string",
+        "owner": "string",
+        "balance": number,
+        "contribution_room": number,
+        "holdings": [
+          {{
+            "name": "string",
+            "category": "string",
+            "value": number,
+            "percentage": number
+          }}
+        ]
+      }}
+    ],
+    "strategic_allocation": {{
+      "cash": number,
+      "fixed_income": number,
+      "canadian_equity": number,
+      "us_equity": number,
+      "international_equity": number,
+      "alternatives": number
+    }},
+    "tactical_allocation": {{
+      "cash": number,
+      "fixed_income": number,
+      "canadian_equity": number,
+      "us_equity": number,
+      "international_equity": number,
+      "alternatives": number
+    }}
+  }},
+  "fund_performance_data": [
+    {{
+      "fund_name": "string",
+      "benchmark": "string",
+      "return_1y": number,
+      "return_3y": number,
+      "return_5y": number,
+      "std_dev_3y": number,
+      "beta_3y": number,
+      "r_squared": number
+    }}
+  ],
+  "contribution_history": [
+    {{
+      "date": "string",
+      "portfolio_value_before": number,
+      "contribution": number,
+      "portfolio_value_after": number
+    }}
+  ],
+  "other_assets": {{
+    "real_estate": [
+      {{
+        "description": "string",
+        "value": number,
+        "mortgage_balance": number,
+        "ownership": "string"
+      }}
+    ],
+    "business_interests": [
+      {{
+        "name": "string",
+        "ownership_percentage": number,
+        "estimated_value": number,
+        "type": "string"
+      }}
+    ],
+    "other": [
+      {{
+        "description": "string",
+        "value": number
+      }}
+    ]
+  }},
+  "liabilities": [
+    {{
+      "type": "string",
+      "balance": number,
+      "interest_rate": number,
+      "payment": number,
+      "remaining_term": "string"
+    }}
+  ],
+  "net_worth_summary": {{
+    "total_assets": number,
+    "total_liabilities": number,
+    "net_worth": number
+  }},
+  "advisor_recommendations": [
+    {{
+      "topic": "string",
+      "recommendation": "string",
+      "rationale": "string",
+      "related_chapters": [number],
+      "priority": "string"
+    }}
+  ],
+  "client_discussion_points": [
+    {{
+      "topic": "string",
+      "client_question": "string",
+      "related_chapters": [number]
+    }}
+  ],
+  "calculation_data": {{
+    "description": "Données supplémentaires pour permettre des calculs dans les MCQ",
+    "risk_free_rate": number,
+    "market_return": number,
+    "specific_fund_data": {{}}
+  }}
+}}
+```
+
+## Notes importantes
+
+- Tous les pourcentages sont exprimés en décimales (ex: 0.08 pour 8%)
+- Les rendements négatifs sont possibles et réalistes
+- Incluez des données qui permettront de poser des questions de calcul (ratio de Sharpe, rendement pondéré, rééquilibrage, etc.)
+- Les noms de fonds doivent être fictifs mais réalistes (ex: "Fonds d'actions canadiennes Valeur Plus")
+
+Générez maintenant le profil financier JSON:

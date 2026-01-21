@@ -1,0 +1,236 @@
+{
+  "questions": [
+    {
+      "question_id": "q_0002",
+      "question": "Quelle est la distinction principale entre l'apprentissage supervisé et l'apprentissage non supervisé dans le contexte de l'analyse de données financières?",
+      "options": {
+        "A": "L'apprentissage supervisé utilise des données étiquetées où l'algorithme reçoit des valeurs d'entrée et de sortie (la bonne réponse), tandis que l'apprentissage non supervisé utilise des données non étiquetées où l'algorithme découvre de façon autonome des structures comme des tendances ou des regroupements.",
+        "B": "L'apprentissage supervisé utilise des données historiques pour prédire des événements futurs, tandis que l'apprentissage non supervisé analyse uniquement des données en temps réel pour identifier des anomalies sans utiliser d'historique.",
+        "C": "L'apprentissage supervisé nécessite l'intervention humaine continue pour corriger les prédictions en temps réel, tandis que l'apprentissage non supervisé fonctionne de manière complètement autonome sans aucune supervision humaine après le déploiement du modèle.",
+        "D": "L'apprentissage supervisé s'applique aux données structurées comme les séries temporelles financières, tandis que l'apprentissage non supervisé s'applique exclusivement aux données non structurées comme les textes et images de rapports financiers."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. La distinction fondamentale entre apprentissage supervisé et non supervisé réside dans la présence ou l'absence d'étiquettes (labels) dans les données d'entraînement. En apprentissage supervisé, chaque observation possède une valeur cible connue (par exemple, défaut/non-défaut pour un modèle de crédit), permettant à l'algorithme d'apprendre la relation entre variables explicatives et variable à prédire. En apprentissage non supervisé, les données ne comportent pas de valeur cible prédéfinie, et l'algorithme identifie des structures intrinsèques comme des clusters de clients similaires ou des patterns de transactions inhabituelles.",
+      "concept_tested": "Distinction entre les types d'apprentissage automatique",
+      "difficulty_notes": "Les candidats doivent comprendre le rôle des données étiquetées versus non étiquetées et leurs applications respectives.",
+      "distractor_metadata": [
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Confond la supervision du modèle (étiquetage des données d'entraînement) avec la supervision opérationnelle (intervention humaine continue), une confusion terminologique fréquente chez les débutants en machine learning"
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Associe incorrectement les types d'apprentissage aux horizons temporels des données plutôt qu'à la présence d'étiquettes, car les deux approches peuvent utiliser données historiques ou temps réel"
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Confond le type d'apprentissage avec le type de données, alors que les deux approches peuvent traiter des données structurées ou non structurées selon l'objectif analytique"
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:36:13.132173",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "C": "B",
+        "B": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:36:28.327715",
+        "issues_found": 0,
+        "warnings": 2,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "Cette question présente un problème fondamental d'alignement avec le contenu et le programme des examens de finance réglementaire canadienne. Le sujet abordé - la distinction entre l'apprentissage supervisé et non supervisé dans l'analyse de données financières - relève du domaine de l'intelligence artificielle et de la science des données, et non de la finance réglementaire canadienne (CIRO, IFIC, AMF, CSA). Les examens de finance réglementaire canadienne portent sur les règles de conformité, les obligations des courtiers, la protection des investisseurs, les normes prudentielles, et la gestion des conflits d'intérêts - pas sur les algorithmes d'apprentissage automatique. Cette question semblerait mieux adaptée à un programme de science des données ou de modélisation quantitative avancée, pas à un examen de conformité réglementaire. De plus, bien que l'explication soit de bonne qualité pédagogiquement, elle ne correspond pas au contexte des examens réglementaires canadiens. Les distracteurs, bien qu'ils ne soient pas absurdes, contiennent des affirmations partiellement correctes mais mal appliquées au contexte financier spécifique. La difficulté est appropriée pour un cours d'apprentissage automatique, mais trop spécialisée et hors du champ pour un examen réglementaire généraliste.",
+        "scores": {
+          "content_alignment": 0.2,
+          "difficulty_calibration": 0.3,
+          "cognitive_skill": 0.4,
+          "distractor_quality": 0.5,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.3,
+          "anti_pattern_detection": 0.6,
+          "explanation_quality": 0.8,
+          "clarity": 0.9,
+          "overall": 0.5,
+          "_token_usage": {
+            "input_tokens": 2960,
+            "output_tokens": 730
+          }
+        },
+        "timestamp": "2026-01-09T12:36:35.788922",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0003",
+      "question": "Guy Miller souhaite comprendre comment l'intelligence artificielle est utilisée dans le secteur des valeurs mobilières. Parmi les applications suivantes de l'IA en gestion des placements, laquelle est INCORRECTE?",
+      "options": {
+        "A": "L'IA remplace entièrement le jugement humain dans toutes les décisions d'investissement sans supervision.",
+        "B": "L'IA analyse les données alternatives pour identifier des tendances de marché avant les indicateurs traditionnels.",
+        "C": "L'IA découvre des corrélations cachées entre différents actifs pour optimiser la diversification de portefeuille.",
+        "D": "L'IA automatise les processus opérationnels répétitifs pour réduire les coûts et améliorer l'efficacité."
+      },
+      "correct_answer": "A",
+      "explanation": "A est correcte. L'affirmation selon laquelle l'IA remplacerait entièrement le jugement humain sans supervision est incorrecte car elle contredit les principes fondamentaux de l'utilisation responsable de l'IA dans le secteur financier. Les applications légitimes de l'IA incluent l'analyse de données clients, l'utilisation de données alternatives pour anticiper la demande, la découverte de relations dans les données de marché et la simplification des opérations. Cependant, la supervision humaine demeure essentielle pour valider les décisions, gérer les situations exceptionnelles et assurer la conformité réglementaire.",
+      "concept_tested": "Applications actuelles et potentielles de l'IA en gestion des placements",
+      "difficulty_notes": "Question piège testant la compréhension des limites de l'IA versus ses applications réelles mentionnées dans le texte source.",
+      "distractor_metadata": [
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette application est réelle et légitime en gestion des placements. Un candidat pourrait la considérer incorrecte en pensant que seules les données traditionnelles sont utilisées."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "C'est une application valide de l'IA en finance. Un candidat pourrait confondre cette capacité analytique avec une promesse exagérée nécessitant supervision."
+        },
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette utilisation est courante et appropriée. Un candidat pourrait penser que toute automatisation élimine la supervision humaine, ce qui serait incorrect."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:36:10.364289",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:36:28.327715",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente plusieurs lacunes significatives qui empêchent son approbation pour un examen de finance réglementaire canadienne :\n\n1. **Alignement avec le contenu (0.5):** La question sur l'utilisation de l'IA dans les valeurs mobilières est un sujet contemporain important, mais il n'est pas clair si ce sujet est coouvert dans le matériel pédagogique des examens de finance réglementaire canadiens (comme les cours FNE, CFA ou IIROC). Sans confirmation que ce contenu fait partie du programme prescrit, la question risque de tester des connaissances hors du champ d'étude.\n\n2. **Calibration de la difficulté (0.6):** Bien que la question nécessite une interprétation, elle ne représente pas réellement une situation complexe d'examen. Le scénario est relativement simple : il s'agit principalement d'identifier une affirmation absolue et irréaliste. La plupart des candidats avertis reconnaîtraient immédiatement que l'affirmation A (\"remplace entièrement le jugement humain sans supervision\") est exagérée.\n\n3. **Qualité des distracteurs (0.55):** Les options B, C et D sont toutes des applications légitimes et correctes de l'IA. Cependant, elles manquent de nuance et ne reflètent pas les erreurs courantes que font les candidats. Les distracteurs ne testent pas les pièges réels ou les malentendus fréquents. Une question de type \"trouver l'incorrect\" requiert des distracteurs qui sont plausiblement incorrects pour certains candidats, pas simplement corrects.\n\n4. **Compétences cognitives (0.65):** La question teste principalement la reconnaissance plutôt que l'analyse ou l'application. Elle demande aux candidats d'identifier quelle affirmation ne correspond pas aux pratiques acceptées, ce qui est relativement superficiel pour un examen professionnel.\n\n5. **Réalisme du scénario (0.6):** Bien que la mention de Guy Miller fournisse un contexte, le scénario reste assez générique. Il n'y a pas de contraintes réalistes, de dilemmes professionnels ou de situations complexes que rencontrerait un professionnel en finance réglementaire.\n\n6. **Qualité de l'explication (0.6):** L'explication répète principalement ce qui est évident (que A est incorrect parce que la supervision humaine est essentielle). Elle ne fournit pas vraiment de profondeur pédagogique sur *pourquoi* la supervision humaine reste essentielle dans le contexte réglementaire canadien, ni ne clarifie les limites réelles de l'IA en gestion de placements.\n\n7. **Anti-patterns (0.5):** L'option A est notablement plus longue et contient des qualificatifs absolus (\"entièrement\", \"sans supervision\") qui la rendent évidemment incorrecte. Cela rend la question trop facile et crée un pattern où la bonne réponse se distingue par sa structure et son ton plutôt que par le contenu substantiel.\n\n8. **Aucune référence au texte source:** La question ne contient pas de références explicites à un texte source, ce qui respecte le critère d'interdiction.",
+        "scores": {
+          "content_alignment": 0.5,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.65,
+          "distractor_quality": 0.55,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.6,
+          "anti_pattern_detection": 0.5,
+          "explanation_quality": 0.6,
+          "clarity": 0.75,
+          "overall": 0.6,
+          "_token_usage": {
+            "input_tokens": 2811,
+            "output_tokens": 1666
+          }
+        },
+        "timestamp": "2026-01-09T12:36:44.748663",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    },
+    {
+      "question_id": "q_0004",
+      "question": "Parmi les affirmations suivantes concernant les mégadonnées, laquelle est INCORRECTE?",
+      "options": {
+        "A": "Les mégadonnées se caractérisent principalement par leur volume élevé et leur variété.",
+        "B": "Les mégadonnées peuvent être facilement gérées et traitées avec les bases de données ordinaires.",
+        "C": "Les mégadonnées proviennent de sources structurées et non structurées multiples.",
+        "D": "Les mégadonnées nécessitent des outils analytiques avancés pour en extraire de la valeur."
+      },
+      "correct_answer": "B",
+      "explanation": "B est correcte. Les mégadonnées (big data) se définissent précisément par leur complexité qui dépasse les capacités des systèmes de gestion de bases de données traditionnels. Elles se caractérisent par les « 3V » : Volume (quantité massive), Variété (sources et formats multiples), et Vélocité (rapidité de génération et traitement). Affirmer qu'elles peuvent être facilement gérées avec des bases de données ordinaires contredit directement cette définition fondamentale.",
+      "concept_tested": "Définition et caractéristiques des mégadonnées",
+      "difficulty_notes": "La question teste la compréhension précise de ce qui définit les mégadonnées et exige d'identifier une affirmation contraire à la définition fondamentale du concept.",
+      "distractor_metadata": [
+        {
+          "error_type": "application_partielle",
+          "plausibility": "Cette affirmation est vraie car elle décrit correctement deux des caractéristiques essentielles des mégadonnées (volume et variété), ce qui peut sembler être la seule affirmation incorrecte parmi les options."
+        },
+        {
+          "error_type": "regle_mauvais_contexte",
+          "plausibility": "Cette affirmation est vraie car les mégadonnées requièrent effectivement des technologies sophistiquées d'analyse, ce qui peut créer une confusion avec la question sur la gestion de base."
+        },
+        {
+          "error_type": "confusion_concepts",
+          "plausibility": "Cette affirmation est vraie car elle décrit correctement la diversité des sources de mégadonnées, incluant données structurées et non structurées, ce qui reflète une caractéristique authentique."
+        }
+      ],
+      "pipeline_metadata": {
+        "stage1_complete": true,
+        "stage2_3_complete": true,
+        "timestamp": "2026-01-09T12:36:28.276426",
+        "models": {
+          "stage1": "claude-opus-4-5-20251101",
+          "stage2_3": "claude-sonnet-4-5-20250929"
+        }
+      },
+      "_randomization_applied": true,
+      "_original_correct_letter": "A",
+      "_letter_mapping": {
+        "B": "A",
+        "A": "B",
+        "D": "C",
+        "C": "D"
+      },
+      "_explanation_letters_updated": true,
+      "normalization_metadata": {
+        "timestamp": "2026-01-09T12:36:28.327715",
+        "issues_found": 0,
+        "warnings": 0,
+        "length_balanced": true
+      },
+      "validation_status": "rejected",
+      "ai_validation": {
+        "approved": false,
+        "feedback": "La question présente des problèmes d'alignement significatifs avec les examens de finance réglementaire canadienne. Bien que la formulation soit claire et l'explication satisfaisante, le contenu sur les mégadonnées est peu pertinent pour un examen de finance réglementaire. Les examens canadiens en finance réglementaire (comme ceux de l'ACVM, de Québec AMF ou d'autres autorités) se concentrent sur les normes de conformité, la protection des consommateurs, les obligations de divulgation, la gestion des risques et les pratiques commerciales équitables, non sur les technologies informatiques générales. Cette question semble issue d'un cours informatique généraliste plutôt que d'un programme de finance réglementaire. De plus, la difficulté calibrée n'est pas optimale : il s'agit essentiellement d'une question de repérage (identifier quelle affirmation contredit la définition des mégadonnées) plutôt qu'une question qui nécessite une application ou une analyse approfondie des concepts de finance réglementaire. Les distracteurs sont factuellement corrects mais manquent de sophistication pédagogique liée aux erreurs courantes que commettraient les candidats en finance réglementaire.",
+        "scores": {
+          "content_alignment": 0.5,
+          "difficulty_calibration": 0.6,
+          "cognitive_skill": 0.55,
+          "distractor_quality": 0.65,
+          "numerical_accuracy": 1.0,
+          "scenario_realism": 0.7,
+          "anti_pattern_detection": 0.75,
+          "explanation_quality": 0.8,
+          "clarity": 0.85,
+          "overall": 0.67,
+          "_token_usage": {
+            "input_tokens": 2736,
+            "output_tokens": 941
+          }
+        },
+        "timestamp": "2026-01-09T12:36:38.140457",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "rejection_reason": "ai_validation_failed"
+    }
+  ],
+  "total_rejected": 3,
+  "timestamp": "2026-01-09T12:36:46.836309",
+  "api": "claude",
+  "model": "claude-haiku-4-5-20251001"
+}

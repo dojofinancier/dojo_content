@@ -1,0 +1,23 @@
+t les caractéristiques de l’indice de référence. Le but de cette méthode est
+d’éliminer le risque spécifique ou non systématique associé à un titre en particulier.
+Deux méthodes d’établissement d’un portefeuille indexé sont couramment utilisées : la méthode de
+l’échantillonnage stratifié et la méthode de l’optimisation.
+MÉTHODE DE L’ÉCHANTILLONNAGE STRATIFIÉ
+La méthode de l’échantillonnage stratifié consiste à identifier un indice de marché et à le diviser en différentes
+parties appelées cellules. Chaque cellule représente différentes caractéristiques de portefeuille telles que la duration,
+le taux d’intérêt nominal, l’échéance, le secteur d’activité, la cote de crédit et les options de remboursement par
+anticipation.
+EXEMPLE
+Un investisseur souhaite reproduire un indice à partir de trois caractéristiques, soit l’échéance, le taux d’intérêt
+nominal et la duration. Chaque caractéristique se divise en différentes catégories, et la multiplication du nombre
+de catégories pour chacune donne le nombre total de cellules. L’échéance se divise en trois catégories (cinq ans
+ou moins, de cinq à 10 ans et plus de 10 ans). La duration comporte deux catégories (moins de 10 ans et plus de
+10 ans) et le taux du coupon en comporte trois. Par conséquent, le nombre total de cellules est de 18 (3 × 2 × 3).
+Le but de l’échantillonnage stratifié est de choisir les titres qui représentent le mieux les caractéristiques d’une
+cellule entière. La somme investie dans chaque cellule dépend du pourcentage d’espace que celle-ci occupe
+dans l’ensemble. Le nombre de cellules dans lequel se décompose l’indice est fonction de la valeur pécuniaire du
+portefeuille aligné sur l’indice. Plus la valeur du portefeuille est basse, moins on dispose d’un nombre de cellules
+élevé pour minimiser l’écart de suivi découlant des frais d’opération.
+MÉTHODE DE L’OPTIMISATION
+La méthode de l’optimisation s’appuie sur la méthode de l’échantillonnage stratifié, à laquelle on ajoute la
+programmation mathématique pour o
