@@ -1,0 +1,281 @@
+{
+  "course": "erci",
+  "validated_at": "2026-01-20T19:10:55.291834",
+  "total_sources_validated": 8,
+  "sources_approved": 3,
+  "sources_rejected": 5,
+  "min_relevance_score": 60,
+  "validated_sources": [
+    {
+      "element_id": "1.7",
+      "query_id": null,
+      "query": "site:ocri.ca organismes",
+      "url": "https://www.ocri.ca/pour-les-societes/epargne-collective-quebec",
+      "title": "Épargne collective – Québec",
+      "snippet": "**Information concernant les courtiers en épargne collective au Québec**\n\nLes courtiers en épargne collective inscrits au Québec doivent devenir membres de l’OCRI à compter du 1\n\ner janvier 2023. Les courtiers qui étaient inscrits en épargne collective en date du 31 décembre 2022 sont devenus membre",
+      "rank": 10,
+      "priority": "high",
+      "found_at": "2026-01-20T19:09:15.860319",
+      "provider": "perplexity",
+      "reliability_score": 76.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 3,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T19:09:35.019174",
+      "relevance_validation": {
+        "relevance_score": 65,
+        "is_relevant": true,
+        "reasoning": "The page addresses a regulatory requirement (membership in OCRI) for collective savings brokers in Québec, which is directly related to knowing other regulatory bodies and their impact on the investment sector. However, it is narrowly focused on OCRI and the membership change and does not describe the functions or objectives of the specific organizations listed in the syllabus (Banque du Canada, CANAFE, BSIF, privacy commissioners, OSBI, EIPMF) nor provide broader comparative or functional detail.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Épargne collective – Québec",
+        "preview_snippet": "**Information concernant les courtiers en épargne collective au Québec**\n\nLes courtiers en épargne collective inscrits au Québec doivent devenir membres de l’OCRI à compter du 1\n\ner janvier 2023. Les courtiers qui étaient inscrits en épargne collective en date du 31 décembre 2022 sont devenus membre",
+        "validated_at": "2026-01-20T19:10:20.117335"
+      }
+    },
+    {
+      "element_id": "1.7",
+      "query_id": null,
+      "query": "site:ocri.ca CANAFE",
+      "url": "https://www.ocri.ca/epargne-collective-quebec",
+      "title": "Épargne collective – Québec",
+      "snippet": "**Information concernant les courtiers en épargne collective au Québec **\n\nLes courtiers en épargne collective inscrits au Québec doivent devenir membres de l’OCRI à compter du 1\n\ner janvier 2023. Les courtiers qui étaient inscrits en épargne collective en date du 31 décembre 2022 sont devenus membr",
+      "rank": 6,
+      "priority": "high",
+      "found_at": "2026-01-20T19:09:18.740918",
+      "provider": "perplexity",
+      "reliability_score": 76.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 3,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T19:09:35.019174",
+      "relevance_validation": {
+        "relevance_score": 65,
+        "is_relevant": true,
+        "reasoning": "The page describes a regulatory requirement (membership in l'OCRCVM/OCRI for courtiers en épargne collective in Québec) and therefore relates to the functions/impact of a regulator in the investment sector. However, it is narrowly focused on a provincial/regulatory membership change and does not discuss the specific federal bodies named in the syllabus element (Banque du Canada, CANAFE, BSIF, commissaires à la protection de la vie privée, OSBI, EIPMF). Coverage of the broader set of organisations and their objectives/impacts is limited.",
+        "covered_sub_points": [
+          "OCRI / OCRCVM membership requirement for courtiers en épargne collective au Québec"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Épargne collective – Québec",
+        "preview_snippet": "**Information concernant les courtiers en épargne collective au Québec **\n\nLes courtiers en épargne collective inscrits au Québec doivent devenir membres de l’OCRI à compter du 1\n\ner janvier 2023. Les courtiers qui étaient inscrits en épargne collective en date du 31 décembre 2022 sont devenus membr",
+        "validated_at": "2026-01-20T19:10:32.850623"
+      }
+    },
+    {
+      "element_id": "1.7",
+      "query_id": null,
+      "query": "site:bankofcanada.ca Banque du Canada mandat stabilité financière et politique monétaire impact sur marchés des capitaux liquidité et financement entreprises rôle et orientation pour courtiers en placement",
+      "url": "https://www.bankofcanada.ca/wp-content/uploads/2011/02/hermes-f.pdf",
+      "title": "La transmission de la politique monétair e au Canada",
+      "snippet": "chaîne de réactions que la Banque déclenche en ajustant le niveau des encaisses\nde règlement qu’elle met à la disposition des institutions financières, réactions qui\nse font d’abord sentir sur les marchés financiers puis se répercutent sur la dépense,\nla production, l’emploi et les prix.  L’intérêt ",
+      "rank": 3,
+      "priority": "high",
+      "found_at": "2026-01-20T19:08:58.386962",
+      "provider": "perplexity",
+      "reliability_score": 75.0,
+      "tier": "B",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 4,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T19:09:35.019174",
+      "relevance_validation": {
+        "relevance_score": 70,
+        "is_relevant": true,
+        "reasoning": "The source is a Bank of Canada document describing the transmission of monetary policy, which directly addresses the function and objectives of the Banque du Canada. It does not cover the other named regulators (CANAFE, BSIF, privacy commissioners, OSBI, EIPMF), so it only partially satisfies the syllabus element.",
+        "covered_sub_points": [
+          "Banque du Canada — rôle et objectifs (politique monétaire, transmission via marchés financiers, effets sur dépense/production/emploi/prix)",
+          "Mécanismes de transmission de la politique monétaire (réserves de règlement, taux d'intérêt, impact sur marchés financiers)"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "La transmission de la politique monétair e au Canada",
+        "preview_snippet": "chaîne de réactions que la Banque déclenche en ajustant le niveau des encaisses\nde règlement qu’elle met à la disposition des institutions financières, réactions qui\nse font d’abord sentir sur les marchés financiers puis se répercutent sur la dépense,\nla production, l’emploi et les prix.  L’intérêt ",
+        "validated_at": "2026-01-20T19:10:48.184809"
+      }
+    }
+  ],
+  "rejected_sources": [
+    {
+      "element_id": "1.7",
+      "query_id": null,
+      "query": "site:ciro.ca organismes",
+      "url": "https://www.ciro.ca/media/11656/download?inline=",
+      "title": "Le 4 février 2025",
+      "snippet": "l’Organisme canadien de réglementation des investissements (ci-après l’« OCRI »), publié le 17 octobre \n2024. \n \nDepuis plus de 30 ans, le Groupe financier PEAK (ci-après « PEAK ») change réellement les choses dans \nla vie des Canadiens en améliorant leur qualité de vie grâce à une meilleure utilisa",
+      "rank": 3,
+      "priority": "high",
+      "found_at": "2026-01-20T19:09:11.443106",
+      "provider": "perplexity",
+      "reliability_score": 79.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T19:09:35.019174",
+      "relevance_validation": {
+        "relevance_score": 35,
+        "is_relevant": false,
+        "reasoning": "The source appears to be a corporate/press document that only briefly references the Organisme canadien de réglementation des investissements (OCRI/CIRO). It does not substantively describe the functions or objectives of the other listed regulators (Banque du Canada, CANAFE, BSIF, privacy commissioners, OSBI, EIPMF) nor cover the required syllabus sub-points.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Le 4 février 2025",
+        "preview_snippet": "l’Organisme canadien de réglementation des investissements (ci-après l’« OCRI »), publié le 17 octobre \n2024. \n \nDepuis plus de 30 ans, le Groupe financier PEAK (ci-après « PEAK ») change réellement les choses dans \nla vie des Canadiens en améliorant leur qualité de vie grâce à une meilleure utilisa",
+        "validated_at": "2026-01-20T19:09:53.931016"
+      }
+    },
+    {
+      "element_id": "1.7",
+      "query_id": null,
+      "query": "site:ciro.ca CANAFE",
+      "url": "https://www.ciro.ca/sites/default/files/legacy/2021-06/SS-RegDocs-MR-ListForeignIndicesAttach_fr.pdf",
+      "title": "Liste des indices de marchés étrangers dont les titres sont admissibles à la marge (couverture) aux termes du sous-alinéa 2(f)(ii) de la Règle 100 des courtiers membres – Titres cotés sur certaines au",
+      "snippet": "(couverture) aux termes du sous-alinéa 2(f)(ii) de la Règle 100 des courtiers \nmembres – Titres cotés sur certaines autres bourses et figurant dans l'indice \n[En date du 26 septembre 2012] \nIndice \nPays... 1.  \nAEX  \nLes Pays-Bas  \n2.  \nBEL 20  \nBelgique  \n3.  \nCAC 40  \nFrance  \n4.  \nDAX 30  \nAllema",
+      "rank": 9,
+      "priority": "high",
+      "found_at": "2026-01-20T19:09:14.435889",
+      "provider": "perplexity",
+      "reliability_score": 79.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T19:09:35.019174",
+      "relevance_validation": {
+        "relevance_score": 5,
+        "is_relevant": false,
+        "reasoning": "The source is a CIRO list of foreign market indices eligible for margin. It does not discuss the functions or objectives of regulatory bodies (Banque du Canada, CANAFE, BSIF, privacy commissioners, OSBI, EIPMF) nor any related sub-points. It is off-topic for syllabus element 1.7.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Liste des indices de marchés étrangers dont les titres sont admissibles à la marge (couverture) aux termes du sous-alinéa 2(f)(ii) de la Règle 100 des courtiers membres – Titres cotés sur certaines au",
+        "preview_snippet": "(couverture) aux termes du sous-alinéa 2(f)(ii) de la Règle 100 des courtiers \nmembres – Titres cotés sur certaines autres bourses et figurant dans l'indice \n[En date du 26 septembre 2012] \nIndice \nPays... 1.  \nAEX  \nLes Pays-Bas  \n2.  \nBEL 20  \nBelgique  \n3.  \nCAC 40  \nFrance  \n4.  \nDAX 30  \nAllema",
+        "validated_at": "2026-01-20T19:09:59.787207"
+      }
+    },
+    {
+      "element_id": "1.7",
+      "query_id": null,
+      "query": "site:ocri.ca Banque du Canada",
+      "url": "https://www.ocri.ca/marches/taux-des-acceptations-bancaires-canadiennes",
+      "title": "Taux des acceptations bancaires canadiennes",
+      "snippet": "L’OCRI ne publie plus les taux des acceptations bancaires depuis le 31 juillet 2024. Puisque le Canadian Dealer Offered Rate (CDOR) a cessé d’être publié, l’émission des acceptations bancaires a chuté, tout comme la négociation de ces titres sur le marché secondaire. Voici d’autres sources offrant d",
+      "rank": 4,
+      "priority": "high",
+      "found_at": "2026-01-20T19:09:17.268497",
+      "provider": "perplexity",
+      "reliability_score": 79.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T19:09:35.019174",
+      "relevance_validation": {
+        "relevance_score": 10,
+        "is_relevant": false,
+        "reasoning": "The source discusses Canadian bankers' acceptance rates and the cessation of CDOR publication—market data topics. It does not describe the functions or objectives of the listed regulatory bodies (Banque du Canada, CANAFE, BSIF, privacy commissioners, OSBI, EIPMF) and does not address the syllabus sub-points.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Taux des acceptations bancaires canadiennes",
+        "preview_snippet": "L’OCRI ne publie plus les taux des acceptations bancaires depuis le 31 juillet 2024. Puisque le Canadian Dealer Offered Rate (CDOR) a cessé d’être publié, l’émission des acceptations bancaires a chuté, tout comme la négociation de ces titres sur le marché secondaire. Voici d’autres sources offrant d",
+        "validated_at": "2026-01-20T19:10:04.654553"
+      }
+    },
+    {
+      "element_id": "1.7",
+      "query_id": null,
+      "query": "site:ocri.ca CANAFE",
+      "url": "https://www.ocri.ca/regles-et-affaires-disciplinaires/regles-visant-les-courtiers-en-epargne-collective",
+      "title": "Règles visant les courtiers en épargne collective",
+      "snippet": "Règles visant les courtiers en épargne collective (PDF)\n\nFormulaire 1 fondé sur les Règles visant les courtiers en épargne collective (PDF)\n\nCes règles, entrées en vigueur le 1\n\ner janvier 2023, remplacent les Règles et les Principes directeurs de l’ACFM. Les Règles de l’ACFM n’ont plus effet.\n\nLes ",
+      "rank": 10,
+      "priority": "high",
+      "found_at": "2026-01-20T19:09:18.740918",
+      "provider": "perplexity",
+      "reliability_score": 76.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 3,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T19:09:35.019174",
+      "relevance_validation": {
+        "relevance_score": 25,
+        "is_relevant": false,
+        "reasoning": "The source is a set of rules for mutual fund dealers (Règles visant les courtiers en épargne collective). While it is a Canadian regulatory document related to the investment sector, it does not appear to describe the functions or objectives of other regulatory bodies listed in the syllabus element (Banque du Canada, CANAFE/FINTRAC, BSIF/OSFI, privacy commissioners, OSBI, EIPMF). It is focused on dealer rules rather than explaining the roles or impacts of those external organizations.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Règles visant les courtiers en épargne collective",
+        "preview_snippet": "Règles visant les courtiers en épargne collective (PDF)\n\nFormulaire 1 fondé sur les Règles visant les courtiers en épargne collective (PDF)\n\nCes règles, entrées en vigueur le 1\n\ner janvier 2023, remplacent les Règles et les Principes directeurs de l’ACFM. Les Règles de l’ACFM n’ont plus effet.\n\nLes ",
+        "validated_at": "2026-01-20T19:10:40.556728"
+      }
+    },
+    {
+      "element_id": "1.7",
+      "query_id": null,
+      "query": "site:ciro.ca Banque du Canada",
+      "url": "https://www.ciro.ca/sites/default/files/legacy/2021-03/MR0359_fr.pdf",
+      "title": "RM0359 - Lignes directrices révisées concernant le programme de formation de 90 jours (7/13/2005)",
+      "snippet": "RM0359 \n \nLe 13 juillet 2005 \n \n  À L’ATTENTION DE : \nPersonnes désignées responsables \nChefs des finances \nGroupe des vérificateurs \n \nDestinataire(s) à l'interne : \n \n■ Affaires juridiques et \nconformité \n \n❏ Comptabilité réglementaire... ❏ Crédit \n \n■ Détail \n \n❏ Financement d'entreprise \n \n■ For",
+      "rank": 8,
+      "priority": "high",
+      "found_at": "2026-01-20T19:09:12.947024",
+      "provider": "perplexity",
+      "reliability_score": 75.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 2,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-20T19:09:35.019174",
+      "relevance_validation": {
+        "relevance_score": 40,
+        "is_relevant": false,
+        "reasoning": "The document is CIRO/IIROC training-program guidance. While it may reference internal compliance training, the title and sample do not indicate substantive coverage of the functions and objectives of external regulators listed in the syllabus (Banque du Canada, CANAFE, BSIF/OSFI, privacy commissioners, OSBI, EIPMF). Without clear sections addressing those specific bodies, it is not directly relevant to Element 1.7.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "RM0359 - Lignes directrices révisées concernant le programme de formation de 90 jours (7/13/2005)",
+        "preview_snippet": "RM0359 \n \nLe 13 juillet 2005 \n \n  À L’ATTENTION DE : \nPersonnes désignées responsables \nChefs des finances \nGroupe des vérificateurs \n \nDestinataire(s) à l'interne : \n \n■ Affaires juridiques et \nconformité \n \n❏ Comptabilité réglementaire... ❏ Crédit \n \n■ Détail \n \n❏ Financement d'entreprise \n \n■ For",
+        "validated_at": "2026-01-20T19:10:55.291834"
+      }
+    }
+  ]
+}

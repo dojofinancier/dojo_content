@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-01-20T18:15:15.272728",
+  "last_updated": "2026-01-20T19:13:07.943838",
   "totals": {
-    "perplexity_queries": 50,
-    "perplexity_cost": 0.2500000000000001,
-    "embedding_tokens": 12790,
-    "embedding_cost": 0.00025580000000000004,
-    "chat_input_tokens": 122288,
-    "chat_output_tokens": 112903,
-    "chat_cost": 0.256378,
-    "total_cost": 0.5066338000000001,
-    "element_count": 4
+    "perplexity_queries": 65,
+    "perplexity_cost": 0.3250000000000001,
+    "embedding_tokens": 14917,
+    "embedding_cost": 0.00029834,
+    "chat_input_tokens": 127292,
+    "chat_output_tokens": 118386,
+    "chat_cost": 0.268595,
+    "total_cost": 0.5938933400000002,
+    "element_count": 5
   },
   "elements": [
     {
@@ -132,6 +132,29 @@
         "section_embeddings": {
           "tokens": 1624,
           "cost": 3.248e-05
+        }
+      }
+    },
+    {
+      "element_id": "1.7",
+      "last_updated": "2026-01-20T19:13:06.392333",
+      "perplexity_queries": 15,
+      "perplexity_cost": 0.075,
+      "embedding_tokens": 2127,
+      "embedding_cost": 4.254e-05,
+      "chat_input_tokens": 5004,
+      "chat_output_tokens": 5483,
+      "chat_cost": 0.012217,
+      "total_cost": 0.08725954,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 5004,
+          "output_tokens": 5483,
+          "cost": 0.012217
+        },
+        "section_embeddings": {
+          "tokens": 2127,
+          "cost": 4.254e-05
         }
       }
     }

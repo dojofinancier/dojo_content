@@ -1,0 +1,43 @@
+{
+  "course": "erci",
+  "queried_at": "2026-01-20T19:08:41.901900",
+  "existing_courses_searched": [
+    "ccvm_2",
+    "negp"
+  ],
+  "similarity_threshold": 0.7,
+  "top_k": 20,
+  "total_elements": 1,
+  "elements_with_content": 1,
+  "results": [
+    {
+      "element_id": "1.7",
+      "element_title": "Connaître la fonction et les objectifs des autres organismes et organismes de réglementation du secteur des placements",
+      "query_text": "Connaître la fonction et les objectifs d’autres organismes et organismes de réglementation du secteur des placements et leur incidence sur le secteur. Tenir compte d’organismes comme la Banque du Canada, CANAFE, BSIF, les commissaires à la protection de la vie privée, l’OSBI et les équipes intégrées de la police des marchés financiers (EIPMF). organismes Banque du Canada CANAFE BSIF protection vie privée agencies Bank of Canada FINTRAC OSFI privacy commissioners",
+      "chunks_found": 1,
+      "chunks": [
+        {
+          "chunk_id": "d25e2f31-e415-42a7-8644-5d8dc7de1b6f",
+          "course": "negp",
+          "module_num": 1,
+          "chunk_index": 9,
+          "chunk_text": "lients accompagnant leurs parents et leurs grands-parents.\nComme le point de vue de ce jeune groupe diffère considérablement de celui de ses clients actuels, Élisabeth\nsavait qu’elle avait besoin d’une stratégie de communication distincte pour interpeller les jeunes invités. Elle\ncommuniquait avec les clients plus âgés par rendez-vous téléphoniques et lettres afin de les informer des\ndernières suggestions pour leur portefeuille. Plutôt que de compter sur les mêmes techniques, elle a décidé\nd’uti",
+          "similarity_score": 0.7117,
+          "metadata": {
+            "end_char": 52400,
+            "start_char": 46400,
+            "source_file": "NEGP volume 1-Ch 1.pdf"
+          }
+        }
+      ],
+      "summary": {
+        "avg_similarity": 0.7117,
+        "max_similarity": 0.7117,
+        "by_course": {
+          "ccvm_2": 0,
+          "negp": 1
+        }
+      }
+    }
+  ]
+}
