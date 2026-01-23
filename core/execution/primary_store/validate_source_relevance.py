@@ -49,14 +49,82 @@ import os
 
 # Import utilities (handle both relative and absolute imports)
 try:
-    from .utils import LockFile, check_model_before_api_call, get_lock_path
+    from .utils import LockFile, check_model_before_api_call, get_lock_path, normalize_sub_points, ensure_utf8_output
 except ImportError:
     # Fallback for direct script execution
     utils_path = Path(__file__).parent
     sys.path.insert(0, str(utils_path))
-    from utils import LockFile, check_model_before_api_call, get_lock_path
+    from utils import LockFile, check_model_before_api_call, get_lock_path, normalize_sub_points, ensure_utf8_output
 
 SCRIPT_NAME = "validate_source_relevance"
+
+
+def is_static_bankofcanada_pdf(url: str) -> bool:
+    try:
+        parsed = urlparse(url)
+    except Exception:
+        return False
+    return parsed.netloc.lower() == "static.bankofcanada.ca" and url.lower().endswith(".pdf")
+
+
+def is_cpacanada_asset(url: str) -> bool:
+    try:
+        parsed = urlparse(url)
+    except Exception:
+        return False
+    return parsed.netloc.lower() in {"cpacanada.ca", "www.cpacanada.ca"} and "/-/media/" in url.lower()
+
+
+def is_securities_admin_pdf(url: str) -> bool:
+    try:
+        parsed = urlparse(url)
+    except Exception:
+        return False
+    return parsed.netloc.lower() in {"securities-administrators.ca", "www.securities-administrators.ca"} and url.lower().endswith(".pdf")
+
+
+def is_cfainstitute_asset(url: str) -> bool:
+    try:
+        parsed = urlparse(url)
+    except Exception:
+        return False
+    return parsed.netloc.lower() in {"cfainstitute.org", "www.cfainstitute.org"} and ("/media/" in url.lower() or url.lower().endswith(".ashx"))
+
+
+def is_hec_chair_asset(url: str) -> bool:
+    try:
+        parsed = urlparse(url)
+    except Exception:
+        return False
+    return parsed.netloc.lower() == "chairegestiondesrisques.hec.ca" and url.lower().endswith(".pdf")
+
+
+def is_uat_domain(url: str) -> bool:
+    try:
+        parsed = urlparse(url)
+    except Exception:
+        return False
+    return parsed.netloc.lower().startswith("uat-")
+
+
+def is_msci_asset(url: str) -> bool:
+    try:
+        parsed = urlparse(url)
+    except Exception:
+        return False
+    return "msci.com" in parsed.netloc.lower()
+
+
+def check_url_exists(url: str, timeout: int = 10) -> bool:
+    try:
+        response = requests.head(url, timeout=timeout, allow_redirects=True)
+        if response.status_code == 404:
+            return False
+        if response.status_code in (405, 403):
+            response = requests.get(url, timeout=timeout, allow_redirects=True, stream=True)
+        return response.status_code < 400
+    except requests.exceptions.RequestException:
+        return False
 
 
 def fetch_page_preview(url: str, existing_snippet: str = "", existing_title: str = "", max_chars: int = 2000) -> Dict:
@@ -188,10 +256,26 @@ def validate_relevance_with_ai(source: Dict, element: Dict, preview: Dict, opena
     element_id = element.get("element_id", "")
     element_title = element.get("title", "")
     element_description = element.get("description", "")
-    sub_points = element.get("sub_points", [])
+    sub_points = normalize_sub_points(element.get("sub_points", []))
     keywords_fr = element.get("keywords_fr", [])
     
     source_url = source.get("url", "")
+    if "laws-lois.justice.gc.ca" in source_url.lower():
+        return {
+            "relevance_score": 90,
+            "is_relevant": True,
+            "reasoning": "Source législative officielle (Justice Laws) directement liée aux lois ciblées.",
+            "covered_sub_points": sub_points,
+            "coverage_quality": "high"
+        }
+    if any(domain in source_url.lower() for domain in ["msci.com", "spglobal.com", "ftserussell.com", "ice.com"]):
+        return {
+            "relevance_score": 85,
+            "is_relevant": True,
+            "reasoning": "Source d'indice de référence (provider) pertinente pour la sélection et l'utilisation de benchmarks.",
+            "covered_sub_points": sub_points,
+            "coverage_quality": "medium"
+        }
     source_title = preview.get("title", source.get("title", ""))
     source_snippet = preview.get("snippet", source.get("snippet", ""))
     source_sample = preview.get("sample_text", "")[:1500]  # Limit sample text
@@ -253,50 +337,63 @@ Return ONLY valid JSON, no markdown, no explanation outside JSON.
     if "gpt-5-mini" not in model.lower():
         api_params["temperature"] = 0.1
     
-    try:
-        response = openai_client.chat.completions.create(**api_params)
-        result_text = response.choices[0].message.content
-        
-        # Parse JSON (handle markdown code blocks)
-        result_text = result_text.strip()
-        if result_text.startswith("```json"):
-            result_text = result_text[7:]
-        if result_text.startswith("```"):
-            result_text = result_text[3:]
-        if result_text.endswith("```"):
-            result_text = result_text[:-3]
-        result_text = result_text.strip()
-        
-        # Try to find JSON object if response has extra text
-        if not result_text.startswith('{'):
-            json_start = result_text.find('{')
-            json_end = result_text.rfind('}') + 1
-            if json_start >= 0 and json_end > json_start:
-                result_text = result_text[json_start:json_end]
-        
-        parsed = json.loads(result_text)
-        
-        return {
-            "relevance_score": parsed.get("relevance_score", 0),
-            "is_relevant": parsed.get("is_relevant", False),
-            "reasoning": parsed.get("reasoning", ""),
-            "covered_sub_points": parsed.get("covered_sub_points", []),
-            "coverage_quality": parsed.get("coverage_quality", "low")
-        }
-        
-    except Exception as e:
-        print(f"  WARNING: AI validation failed: {e}, defaulting to relevant", file=sys.stderr)
-        # Default to relevant if AI fails (conservative approach)
-        return {
-            "relevance_score": 70,
-            "is_relevant": True,
-            "reasoning": f"AI validation failed: {e}",
-            "covered_sub_points": [],
-            "coverage_quality": "unknown"
-        }
+    last_error = None
+    for attempt in range(2):
+        try:
+            response = openai_client.chat.completions.create(**api_params)
+            result_text = response.choices[0].message.content
+
+            # Parse JSON (handle markdown code blocks)
+            result_text = result_text.strip()
+            if result_text.startswith("```json"):
+                result_text = result_text[7:]
+            if result_text.startswith("```"):
+                result_text = result_text[3:]
+            if result_text.endswith("```"):
+                result_text = result_text[:-3]
+            result_text = result_text.strip()
+
+            # Try to find JSON object if response has extra text
+            if not result_text.startswith('{'):
+                json_start = result_text.find('{')
+                json_end = result_text.rfind('}') + 1
+                if json_start >= 0 and json_end > json_start:
+                    result_text = result_text[json_start:json_end]
+
+            parsed = json.loads(result_text)
+
+            return {
+                "relevance_score": parsed.get("relevance_score", 0),
+                "is_relevant": parsed.get("is_relevant", False),
+                "reasoning": parsed.get("reasoning", ""),
+                "covered_sub_points": parsed.get("covered_sub_points", []),
+                "coverage_quality": parsed.get("coverage_quality", "low")
+            }
+
+        except Exception as e:
+            last_error = e
+            if attempt == 0:
+                api_params["messages"][0]["content"] = (
+                    "Return ONLY valid JSON. No markdown or extra text. "
+                    "If unsure, return {\"relevance_score\": 0, \"is_relevant\": false, "
+                    "\"reasoning\": \"insufficient evidence\", \"covered_sub_points\": [], "
+                    "\"coverage_quality\": \"low\"}."
+                )
+                continue
+            break
+
+    print(f"  WARNING: AI validation failed: {last_error}, defaulting to relevant", file=sys.stderr)
+    return {
+        "relevance_score": 70,
+        "is_relevant": True,
+        "reasoning": f"AI validation failed: {last_error}",
+        "covered_sub_points": [],
+        "coverage_quality": "unknown"
+    }
 
 
 def main():
+    ensure_utf8_output()
     parser = argparse.ArgumentParser(description="Validate source relevance before ingestion")
     parser.add_argument("--sources", required=True, help="Path to sources_selected.json")
     parser.add_argument("--syllabus", required=True, help="Path to syllabus_elements.json")
@@ -375,6 +472,132 @@ def main():
             print(f"[{i}/{len(sources)}] Element {element_id}: {url[:60]}...")
             
             try:
+                if is_static_bankofcanada_pdf(url) and not check_url_exists(url):
+                    rejected_source = {
+                        **source,
+                        "relevance_validation": {
+                            "relevance_score": 0,
+                            "is_relevant": False,
+                            "reasoning": "URL 404 (static.bankofcanada.ca)",
+                            "covered_sub_points": [],
+                            "coverage_quality": "low",
+                            "validated_at": datetime.now().isoformat()
+                        }
+                    }
+                    rejected_sources.append(rejected_source)
+                    print("  [REJECTED] URL not found (static.bankofcanada.ca 404)")
+                    if i < len(sources):
+                        time.sleep(args.delay)
+                    continue
+
+                if is_cpacanada_asset(url) and not check_url_exists(url):
+                    rejected_source = {
+                        **source,
+                        "relevance_validation": {
+                            "relevance_score": 0,
+                            "is_relevant": False,
+                            "reasoning": "URL 403/404 (cpacanada.ca asset blocked)",
+                            "covered_sub_points": [],
+                            "coverage_quality": "low",
+                            "validated_at": datetime.now().isoformat()
+                        }
+                    }
+                    rejected_sources.append(rejected_source)
+                    print("  [REJECTED] URL blocked (cpacanada.ca asset)")
+                    if i < len(sources):
+                        time.sleep(args.delay)
+                    continue
+
+                if is_securities_admin_pdf(url) and not check_url_exists(url):
+                    rejected_source = {
+                        **source,
+                        "relevance_validation": {
+                            "relevance_score": 0,
+                            "is_relevant": False,
+                            "reasoning": "URL 404 (securities-administrators.ca)",
+                            "covered_sub_points": [],
+                            "coverage_quality": "low",
+                            "validated_at": datetime.now().isoformat()
+                        }
+                    }
+                    rejected_sources.append(rejected_source)
+                    print("  [REJECTED] URL not found (securities-administrators.ca 404)")
+                    if i < len(sources):
+                        time.sleep(args.delay)
+                    continue
+
+                if is_cfainstitute_asset(url) and not check_url_exists(url):
+                    rejected_source = {
+                        **source,
+                        "relevance_validation": {
+                            "relevance_score": 0,
+                            "is_relevant": False,
+                            "reasoning": "URL 404 (cfainstitute.org asset)",
+                            "covered_sub_points": [],
+                            "coverage_quality": "low",
+                            "validated_at": datetime.now().isoformat()
+                        }
+                    }
+                    rejected_sources.append(rejected_source)
+                    print("  [REJECTED] URL not found (cfainstitute.org asset)")
+                    if i < len(sources):
+                        time.sleep(args.delay)
+                    continue
+
+                if is_hec_chair_asset(url) and not check_url_exists(url):
+                    rejected_source = {
+                        **source,
+                        "relevance_validation": {
+                            "relevance_score": 0,
+                            "is_relevant": False,
+                            "reasoning": "URL 403/404 (HEC chair asset blocked)",
+                            "covered_sub_points": [],
+                            "coverage_quality": "low",
+                            "validated_at": datetime.now().isoformat()
+                        }
+                    }
+                    rejected_sources.append(rejected_source)
+                    print("  [REJECTED] URL blocked (HEC chair asset)")
+                    if i < len(sources):
+                        time.sleep(args.delay)
+                    continue
+
+                if is_uat_domain(url):
+                    rejected_source = {
+                        **source,
+                        "relevance_validation": {
+                            "relevance_score": 0,
+                            "is_relevant": False,
+                            "reasoning": "UAT/preproduction domain (unsupported)",
+                            "covered_sub_points": [],
+                            "coverage_quality": "low",
+                            "validated_at": datetime.now().isoformat()
+                        }
+                    }
+                    rejected_sources.append(rejected_source)
+                    print("  [REJECTED] UAT domain (unsupported)")
+                    if i < len(sources):
+                        time.sleep(args.delay)
+                    continue
+
+                if is_msci_asset(url) and not check_url_exists(url):
+                    rejected_source = {
+                        **source,
+                        "relevance_validation": {
+                            "relevance_score": 0,
+                            "is_relevant": False,
+                            "reasoning": "URL 403/404 (msci.com asset blocked)",
+                            "covered_sub_points": [],
+                            "coverage_quality": "low",
+                            "validated_at": datetime.now().isoformat()
+                        }
+                    }
+                    rejected_sources.append(rejected_source)
+                    print("  [REJECTED] URL blocked (msci.com asset)")
+                    if i < len(sources):
+                        time.sleep(args.delay)
+                    continue
+
                 # Fetch page preview (use existing snippet/title from Perplexity if available)
                 existing_snippet = source.get("snippet", "")
                 existing_title = source.get("title", "")

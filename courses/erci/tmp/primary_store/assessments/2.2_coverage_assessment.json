@@ -1,0 +1,58 @@
+{
+  "element_id": "2.2",
+  "assessed_at": "2026-01-21T11:46:52.468064",
+  "assessment": {
+    "thoroughness_score": 92,
+    "thoroughness_feedback": "Les notes couvrent exhaustivement les sous‑points listés : contrepartie agréée, institution agréée, entité réglementée, personne inscrite (hors personne physique), critère quantitatif (>10 M$) pour gestion/admin, et opérateur en couverture. Elles présentent définitions, points clés, preuves usuelles, exemples pratiques et scénarios complexes, ainsi que conséquences transversales (documentation, KYC, impacts sur la suitability). La profondeur est appropriée au niveau 'connaître' et va même au‑delà (sections 'Appliquer' et 'Analyser' utiles). Le seul manque notable est l'absence de références réglementaires précises (numéros de règles, guides OCRI, formulaires types) et une clarification sur le caractère non universel du seuil de 10 M$ (quand/où il s'applique formellement).",
+    "clarity_score": 90,
+    "clarity_feedback": "La structure est logique et les concepts sont expliqués de façon claire et accessible pour le candidat visé. L'usage d'exemples concrets et de cas pratiques facilite la compréhension. Quelques formulations pourraient être précisées (p.ex. la dénomination exacte de l'autorité : l'acronyme 'OCRI' est utilisé sans citation normative ni renvoi, ce qui peut créer une légère ambiguïté). Globalement le langage est adapté au niveau 'connaître' et les distinctions entre catégories sont nettes.",
+    "succinctness_score": 70,
+    "succinctness_feedback": "Les notes sont riches et complètes mais relativement longues ; certaines redondances apparaissent (répétition des preuves usuelles et des conséquences transversales à plusieurs endroits). Pour un objectif 'connaître', la densité d'information est utile mais pourrait être condensée : un résumé synthétique en tête (tableau ou checklist) rendrait l'ensemble plus succinct tout en conservant la profondeur.",
+    "overall_score": 86,
+    "overall_feedback": "Texte très solide et pédagogique : coverage complet des catégories et critères, bonne balance entre théorie et application, exemples et scénarios pratiques pertinents. À améliorer par l'ajout de références réglementaires précises et une synthèse plus concise (checklist/tables) pour faciliter la révision et l'usage opérationnel.",
+    "improvements": [
+      {
+        "priority": "high",
+        "category": "thoroughness",
+        "recommendation": "Ajouter des références réglementaires et normatives précises (numéros de règles OCRI/OCRCVM/IIROC, guides, bulletins, formulaires types) et indiquer quand le seuil de 10 M$ s'applique formellement versus quand il est indicatif.",
+        "section": "Introduction / Contenu détaillé (sections 1 à 6)"
+      },
+      {
+        "priority": "high",
+        "category": "structure",
+        "recommendation": "Inclure en haut du document une synthèse très concise (une page) : un tableau ou checklist qui résume chaque catégorie, conditions essentielles, preuves requises, et conséquences réglementaires.",
+        "section": "Résumé de l'élément / Contenu détaillé"
+      },
+      {
+        "priority": "medium",
+        "category": "clarity",
+        "recommendation": "Clarifier l'acronyme 'OCRI' (écrire le nom officiel complet et préciser s'il s'agit d'OCRCVM/IIROC/autorité nationale) et, si besoin, faire un renvoi aux autorités compétentes selon le type d'entité (fédérale/provinciale).",
+        "section": "Résumé de l'élément / Notes introductives"
+      },
+      {
+        "priority": "medium",
+        "category": "succinctness",
+        "recommendation": "Réduire les répétitions en centralisant les informations transversales (documentation exigée, conséquences pratiques) dans une section unique 'Documentation & conséquences' plutôt que de les répéter sous chaque catégorie.",
+        "section": "Autres éléments transversaux / Contenu détaillé"
+      },
+      {
+        "priority": "low",
+        "category": "examples",
+        "recommendation": "Ajouter 2–3 exemples d'annexes ou formulaires types (modèle de déclaration signée acceptant le traitement institutionnel, checklist KYC pour institutionnel, exemple de preuve d'AUM) pour faciliter l'application pratique.",
+        "section": "Mettre en application — Exemples pratiques"
+      }
+    ],
+    "missing_sub_points": [
+      "Références réglementaires précises (numéros de règles, guides OCRI/IIROC/OCRCVM)",
+      "Modèles/formulaires types (ex. déclaration signée standardisée, checklist KYC institutionnel)"
+    ],
+    "strengths": [
+      "Couverture complète des catégories requises et des critères spécifiques",
+      "Exemples pratiques et scénarios d'analyse pertinents et opérationnels",
+      "Bonne explication des conséquences réglementaires et des preuves usuelles",
+      "Structure logique avec sections Définition / Application / Analyse qui répondent aux niveaux cognitifs"
+    ]
+  },
+  "element_title": "Connaître les règles et les exigences de l’OCRI pour que les clients puissent être considérés comme des clients institutionnels",
+  "note_version": 1
+}

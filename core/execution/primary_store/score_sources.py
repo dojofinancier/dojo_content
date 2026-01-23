@@ -29,12 +29,12 @@ import os
 
 # Import utilities (handle both relative and absolute imports)
 try:
-    from .utils import LockFile, get_lock_path
+    from .utils import LockFile, get_lock_path, ensure_utf8_output
 except ImportError:
     # Fallback for direct script execution
     utils_path = Path(__file__).parent
     sys.path.insert(0, str(utils_path))
-    from utils import LockFile, get_lock_path
+    from utils import LockFile, get_lock_path, ensure_utf8_output
 
 SCRIPT_NAME = "score_sources"
 
@@ -51,6 +51,8 @@ TIER_A_DOMAINS = {
     'lautorite.qc.ca', 'www.lautorite.qc.ca',
     'securities-administrators.ca', 'www.securities-administrators.ca',
     'laws-lois.justice.gc.ca', 'www.laws-lois.justice.gc.ca',
+    'sedi.ca', 'www.sedi.ca',
+    'justice.gov.nt.ca', 'www.justice.gov.nt.ca',
     'fintrac-canafe.gc.ca', 'www.fintrac-canafe.gc.ca',
     'canada.ca', 'www.canada.ca'
 }
@@ -61,7 +63,19 @@ TIER_B_DOMAINS = {
     'fcpi.ca', 'www.fcpi.ca',
     'osfi-bsif.gc.ca', 'www.osfi-bsif.gc.ca',
     'bankofcanada.ca', 'www.bankofcanada.ca',
-    'obsi.ca', 'www.obsi.ca'
+    'banqueducanada.ca', 'www.banqueducanada.ca',
+    'statcan.gc.ca', 'www.statcan.gc.ca', 'www150.statcan.gc.ca',
+    'cpacanada.ca', 'www.cpacanada.ca',
+    'ifrs.org', 'www.ifrs.org',
+    'iasplus.com', 'www.iasplus.com',
+    'obsi.ca', 'www.obsi.ca',
+    'cfa.ca', 'www.cfa.ca',
+    'cfainstitute.org', 'www.cfainstitute.org',
+    'cfaquebec.org', 'www.cfaquebec.org',
+    'msci.com', 'www.msci.com',
+    'spglobal.com', 'www.spglobal.com',
+    'ftserussell.com', 'www.ftserussell.com',
+    'ice.com', 'www.ice.com'
 }
 
 # Tier C domains (Supplemental)
@@ -81,13 +95,238 @@ def get_domain_tier(domain: str) -> str:
     
     if domain_lower in TIER_A_DOMAINS or any(tier_a in domain_lower for tier_a in ['ciro', 'ocri', 'lautorite', 'securities-administrators', 'laws-lois', 'fintrac']):
         return 'A'
-    elif domain_lower in TIER_B_DOMAINS or any(tier_b in domain_lower for tier_b in ['csi', 'fcpi', 'osfi', 'bankofcanada']):
+    elif domain_lower in TIER_B_DOMAINS or any(tier_b in domain_lower for tier_b in ['csi', 'fcpi', 'osfi', 'bankofcanada', 'banqueducanada', 'statcan']):
         return 'B'
     elif domain_lower in TIER_C_DOMAINS or any(tier_c in domain_lower for tier_c in ['hec', 'rotman', 'schulich', 'td', 'rbc', 'bmo']):
         return 'C'
     else:
         # Default to C for unknown domains
         return 'C'
+
+
+def is_regulatory_element(element: Dict) -> bool:
+    title = (element.get("title") or "").lower()
+    description = (element.get("description") or "").lower()
+    return any(keyword in title or keyword in description for keyword in [
+        'règle', 'règlement', 'délai', 'seuil', 'obligation', 'loi', 'regulation'
+    ])
+
+
+def is_econ_theory_element(element: Dict) -> bool:
+    title = (element.get("title") or "").lower()
+    description = (element.get("description") or "").lower()
+    sub_points = element.get("sub_points", [])
+    if isinstance(sub_points, str):
+        try:
+            sub_points = json.loads(sub_points)
+        except Exception:
+            sub_points = []
+    keywords_fr = element.get("keywords_fr", [])
+    keywords_en = element.get("keywords_en", [])
+    combined = " ".join([
+        title,
+        description,
+        " ".join([sp.lower() for sp in sub_points if isinstance(sp, str)]),
+        " ".join([kw.lower() for kw in keywords_fr if isinstance(kw, str)]),
+        " ".join([kw.lower() for kw in keywords_en if isinstance(kw, str)])
+    ])
+    terms = [
+        "théorie",
+        "keynés",
+        "monétar",
+        "offre et demande",
+        "politique monétaire",
+        "politique fiscale",
+        "taux d'intérêt",
+        "inflation",
+        "cycle économique",
+        "courbe des taux",
+        "macroéconom",
+        "indicateurs macro",
+        "équilibre du marché"
+    ]
+    return any(term in combined for term in terms)
+
+
+def is_benchmark_element(element: Dict) -> bool:
+    title = (element.get("title") or "").lower()
+    description = (element.get("description") or "").lower()
+    sub_points = element.get("sub_points", [])
+    if isinstance(sub_points, str):
+        try:
+            sub_points = json.loads(sub_points)
+        except Exception:
+            sub_points = []
+    keywords_fr = element.get("keywords_fr", [])
+    keywords_en = element.get("keywords_en", [])
+    combined = " ".join([
+        title,
+        description,
+        " ".join([sp.lower() for sp in sub_points if isinstance(sp, str)]),
+        " ".join([kw.lower() for kw in keywords_fr if isinstance(kw, str)]),
+        " ".join([kw.lower() for kw in keywords_en if isinstance(kw, str)])
+    ])
+    terms = [
+        "indice de référence",
+        "indice de reference",
+        "benchmark",
+        "indice boursier",
+        "indice obligataire",
+        "indice de marché",
+        "indice de marche",
+        "indice de rendement",
+        "index"
+    ]
+    return any(term in combined for term in terms)
+
+
+def is_financial_statement_element(element: Dict) -> bool:
+    title = (element.get("title") or "").lower()
+    description = (element.get("description") or "").lower()
+    sub_points = element.get("sub_points", [])
+    if isinstance(sub_points, str):
+        try:
+            sub_points = json.loads(sub_points)
+        except Exception:
+            sub_points = []
+    keywords_fr = element.get("keywords_fr", [])
+    keywords_en = element.get("keywords_en", [])
+    combined = " ".join([
+        title,
+        description,
+        " ".join([sp.lower() for sp in sub_points if isinstance(sp, str)]),
+        " ".join([kw.lower() for kw in keywords_fr if isinstance(kw, str)]),
+        " ".join([kw.lower() for kw in keywords_en if isinstance(kw, str)])
+    ])
+    terms = [
+        "états financiers",
+        "etats financiers",
+        "bilan",
+        "résultat net",
+        "resultat net",
+        "tableau des flux de trésorerie",
+        "notes annexes",
+        "ratios financiers",
+        "liquidité",
+        "solvabilité",
+        "rentabilité",
+        "audit",
+        "rapport de l'auditeur",
+        "financial statements",
+        "balance sheet",
+        "income statement",
+        "cash flow"
+    ]
+    return any(term in combined for term in terms)
+
+
+def is_takeover_disclosure_element(element: Dict) -> bool:
+    title = (element.get("title") or "").lower()
+    description = (element.get("description") or "").lower()
+    sub_points = element.get("sub_points", [])
+    if isinstance(sub_points, str):
+        try:
+            sub_points = json.loads(sub_points)
+        except Exception:
+            sub_points = []
+    keywords_fr = element.get("keywords_fr", [])
+    keywords_en = element.get("keywords_en", [])
+    combined = " ".join([
+        title,
+        description,
+        " ".join([sp.lower() for sp in sub_points if isinstance(sp, str)]),
+        " ".join([kw.lower() for kw in keywords_fr if isinstance(kw, str)]),
+        " ".join([kw.lower() for kw in keywords_en if isinstance(kw, str)])
+    ])
+    terms = [
+        "offre publique d'achat",
+        "offres publiques",
+        "opa",
+        "prise de contrôle",
+        "prise de controle",
+        "rachat d'actions",
+        "rachats",
+        "buyback",
+        "issuer bid",
+        "take-over bid",
+        "divulgation continue",
+        "information continue",
+        "obligations d'information",
+        "droits des actionnaires",
+        "actionnaires minoritaires"
+    ]
+    return any(term in combined for term in terms)
+
+
+def is_market_analysis_methods_element(element: Dict) -> bool:
+    title = (element.get("title") or "").lower()
+    description = (element.get("description") or "").lower()
+    sub_points = element.get("sub_points", [])
+    if isinstance(sub_points, str):
+        try:
+            sub_points = json.loads(sub_points)
+        except Exception:
+            sub_points = []
+    keywords_fr = element.get("keywords_fr", [])
+    keywords_en = element.get("keywords_en", [])
+    combined = " ".join([
+        title,
+        description,
+        " ".join([sp.lower() for sp in sub_points if isinstance(sp, str)]),
+        " ".join([kw.lower() for kw in keywords_fr if isinstance(kw, str)]),
+        " ".join([kw.lower() for kw in keywords_en if isinstance(kw, str)])
+    ])
+    terms = [
+        "analyse fondamentale",
+        "analyse quantitative",
+        "analyse technique",
+        "microstructure",
+        "efficience des marchés",
+        "efficience des marches",
+        "fama",
+        "french",
+        "capm",
+        "modèle multifactoriel",
+        "modele multifactoriel",
+        "series temporelles",
+        "indicateurs techniques"
+    ]
+    return any(term in combined for term in terms)
+
+
+def is_cfa_or_csi_source(url: str) -> bool:
+    url_lower = (url or "").lower()
+    return "cfainstitute.org" in url_lower or "csi.ca" in url_lower or "cfa" in url_lower
+
+
+def is_academic_source(url: str) -> bool:
+    url_lower = (url or "").lower()
+    return any(domain in url_lower for domain in [
+        "hec.ca",
+        "rotman.utoronto.ca",
+        "schulich.yorku.ca",
+        "utoronto.ca"
+    ])
+
+
+def is_academic_or_courseware_source(url: str) -> bool:
+    url_lower = (url or "").lower()
+    return any(token in url_lower for token in [
+        "universite",
+        "university",
+        ".edu",
+        "luniversitenumerique",
+        "mcours.net",
+        "hec.ca",
+        "rotman.utoronto.ca",
+        "schulich.yorku.ca",
+        "utoronto.ca"
+    ])
+
+
+def is_bankofcanada_source(url: str) -> bool:
+    url_lower = (url or "").lower()
+    return "bankofcanada.ca" in url_lower or "banqueducanada.ca" in url_lower
 
 
 def score_authority(domain: str, tier: str) -> int:
@@ -241,6 +480,42 @@ def calculate_reliability_score(candidate: Dict, element: Dict, all_candidates: 
         stability_score * 0.15 +
         consistency_score * 0.10
     ) * 20  # Scale to 0-100
+
+    url_lower = (url or "").lower()
+    if "uat-" in url_lower:
+        reliability_score = max(0, reliability_score - 40)
+
+    if is_market_analysis_methods_element(element) and is_cfa_or_csi_source(url):
+        reliability_score = min(100, reliability_score + 10)
+        url_lower = (url or "").lower()
+        if "csi.ca" in url_lower and (
+            "/learning/courses" in url_lower
+            or "study-tools" in url_lower
+            or "certificate-pathways" in url_lower
+        ):
+            reliability_score = max(0, reliability_score - 20)
+        if "csi.ca" in url_lower and not url_lower.endswith(".pdf"):
+            reliability_score = max(0, reliability_score - 20)
+        if "study-tools" in url_lower:
+            reliability_score = max(0, reliability_score - 20)
+    if "csi.ca" in (url or "").lower() and "/learning/courses" in (url or "").lower():
+        reliability_score = max(0, reliability_score - 40)
+    if is_market_analysis_methods_element(element) and is_academic_source(url):
+        reliability_score = min(100, reliability_score + 8)
+    if is_market_analysis_methods_element(element) and is_academic_or_courseware_source(url):
+        url_lower = (url or "").lower()
+        if url_lower.endswith(".pdf") and any(token in url_lower for token in [
+            "microstructure",
+            "analyse",
+            "analysis",
+            "technical",
+            "quant",
+            "capm",
+            "fama"
+        ]):
+            reliability_score = min(100, reliability_score + 15)
+    if is_market_analysis_methods_element(element) and "study-tools" in (url or "").lower():
+        reliability_score = max(0, reliability_score - 20)
     
     # Automatic decision
     if reliability_score >= 80:
@@ -283,39 +558,236 @@ def select_sources_for_element(candidates: List[Dict], element: Dict, max_source
         }
         scored_candidates.append(scored_candidate)
     
-    # Check if element requires Tier A source
     title = element.get("title", "").lower()
     description = element.get("description", "").lower()
-    requires_tier_a = any(keyword in title or keyword in description for keyword in [
-        'règle', 'règlement', 'délai', 'seuil', 'obligation', 'loi', 'regulation'
-    ])
-    
-    # Separate by tier and status
-    approved_tier_a = [c for c in scored_candidates if c["tier"] == "A" and c["status"] == "approved"]
-    approved_other = [c for c in scored_candidates if c["status"] == "approved" and c["tier"] != "A"]
-    needs_review = [c for c in scored_candidates if c["status"] == "needs_review"]
-    
-    # Select sources
+
+    # Check if element requires Tier A source
+    requires_tier_a = is_regulatory_element(element)
+    is_financial_statement = is_financial_statement_element(element)
+    is_market_analysis = is_market_analysis_methods_element(element)
+    prefer_pedagogy = (is_econ_theory_element(element) or is_financial_statement or is_market_analysis) and not requires_tier_a
+
+    tier_preference = ["A", "B", "C"]
+    if prefer_pedagogy:
+        tier_preference = ["B", "C", "A"]
+
     selected = []
+    if prefer_pedagogy:
+        non_a_candidates = [
+            c for c in scored_candidates
+            if c.get("tier") != "A" and c.get("status") in ["approved", "needs_review"]
+        ]
+        if is_financial_statement or is_market_analysis:
+            non_a_candidates = sorted(
+                non_a_candidates,
+                key=lambda x: (
+                    0 if x.get("status") == "approved" else 1,
+                    0 if is_cfa_or_csi_source(x.get("url", "")) else 1,
+                    1 if is_bankofcanada_source(x.get("url", "")) else 0,
+                    -x["reliability_score"]
+                )
+            )
+        else:
+            non_a_candidates = sorted(
+                non_a_candidates,
+                key=lambda x: (0 if x.get("status") == "approved" else 1, -x["reliability_score"])
+            )
+        selected.extend(non_a_candidates[:max_sources])
+
+        if len(selected) < max_sources:
+            tier_a_candidates = [
+                c for c in scored_candidates
+                if c.get("tier") == "A" and c.get("status") in ["approved", "needs_review"]
+            ]
+            tier_a_candidates = sorted(tier_a_candidates, key=lambda x: x["reliability_score"], reverse=True)
+            remaining_slots = max_sources - len(selected)
+            selected.extend(tier_a_candidates[:remaining_slots])
+    else:
+        status_order = ["approved", "needs_review"]
+        for status in status_order:
+            for tier in tier_preference:
+                tier_candidates = [
+                    c for c in scored_candidates
+                    if c.get("status") == status and c.get("tier") == tier
+                ]
+                tier_candidates = sorted(tier_candidates, key=lambda x: x["reliability_score"], reverse=True)
+                for candidate in tier_candidates:
+                    if len(selected) >= max_sources:
+                        break
+                    selected.append(candidate)
+                if len(selected) >= max_sources:
+                    break
+            if len(selected) >= max_sources:
+                break
+
+    if requires_tier_a:
+        tier_a_candidates = [
+            c for c in scored_candidates
+            if c.get("tier") == "A" and c.get("status") in ["approved", "needs_review"]
+        ]
+        if tier_a_candidates and not any(s.get("tier") == "A" for s in selected):
+            best_tier_a = sorted(tier_a_candidates, key=lambda x: x["reliability_score"], reverse=True)[0]
+            if len(selected) < max_sources:
+                selected.append(best_tier_a)
+            else:
+                selected[-1] = best_tier_a
     
-    # Priority 1: Tier A approved (required for regulatory elements)
-    if requires_tier_a and approved_tier_a:
-        selected.extend(sorted(approved_tier_a, key=lambda x: x["reliability_score"], reverse=True)[:2])
-    
-    # Priority 2: Other approved sources
-    remaining_slots = max_sources - len(selected)
-    if remaining_slots > 0:
-        selected.extend(sorted(approved_other, key=lambda x: x["reliability_score"], reverse=True)[:remaining_slots])
-    
-    # Priority 3: Needs review (if we don't have enough)
-    remaining_slots = max_sources - len(selected)
-    if remaining_slots > 0 and needs_review:
-        selected.extend(sorted(needs_review, key=lambda x: x["reliability_score"], reverse=True)[:remaining_slots])
-    
+    # Ensure official statute sources are included for legal elements
+    legal_element = any(keyword in title or keyword in description for keyword in [
+        'loi', 'code', 'criminal', 'act', 'règlement'
+    ])
+    if legal_element:
+        statute_sources = [
+            c for c in scored_candidates
+            if 'laws-lois.justice.gc.ca' in (c.get('url', '').lower())
+        ]
+        statute_sources = sorted(statute_sources, key=lambda x: x["reliability_score"], reverse=True)
+        if statute_sources:
+            best_statute = statute_sources[0]
+            non_statute = [s for s in selected if s.get("url") != best_statute.get("url")]
+            non_statute = sorted(non_statute, key=lambda x: x["reliability_score"], reverse=True)
+            non_statute_cap = 3
+            if is_takeover_disclosure_element(element):
+                non_statute_cap = 6
+            non_statute = non_statute[:non_statute_cap]
+            selected = non_statute + [best_statute]
+
+    # Ensure CFA/CSI pedagogical source for strategy elements
+    strategy_element = any(keyword in title or keyword in description for keyword in [
+        'gestion active', 'gestion passive', 'stratégies', 'strategies', 'active management', 'passive management'
+    ])
+    if strategy_element:
+        pedagogy_sources = [
+            c for c in scored_candidates
+            if any(domain in (c.get('url', '').lower()) for domain in ['csi.ca', 'cfa.ca', 'cfainstitute.org', 'cfaquebec.org'])
+        ]
+        pedagogy_sources = sorted(pedagogy_sources, key=lambda x: x["reliability_score"], reverse=True)
+        if pedagogy_sources:
+            best_pedagogy = pedagogy_sources[0]
+            if best_pedagogy not in selected:
+                if len(selected) < max_sources:
+                    selected.append(best_pedagogy)
+                else:
+                    selected[-1] = best_pedagogy
+
+    benchmark_element = is_benchmark_element(element)
+    if benchmark_element:
+        domain_priority = ['ftserussell.com', 'msci.com', 'ice.com', 'spglobal.com']
+        benchmark_sources = [
+            c for c in scored_candidates
+            if any(domain in (c.get('url', '').lower()) for domain in domain_priority)
+            and c.get("status") in ["approved", "needs_review"]
+        ]
+        if benchmark_sources:
+            def domain_rank(url: str) -> int:
+                url_lower = (url or "").lower()
+                for idx, domain in enumerate(domain_priority):
+                    if domain in url_lower:
+                        return idx
+                return len(domain_priority)
+
+            benchmark_sources = sorted(
+                benchmark_sources,
+                key=lambda x: (domain_rank(x.get("url", "")), -x.get("reliability_score", 0))
+            )
+            best_benchmark = benchmark_sources[0]
+            if best_benchmark not in selected:
+                if len(selected) < max_sources:
+                    selected.append(best_benchmark)
+                else:
+                    selected[-1] = best_benchmark
+
+    if is_takeover_disclosure_element(element):
+        instrument_sources = [
+            c for c in scored_candidates
+            if any(token in (c.get("url", "").lower()) for token in ["51-102", "62-104", "62-103", "51-102cp"])
+            and c.get("status") in ["approved", "needs_review"]
+        ]
+        best_instrument = None
+        if instrument_sources:
+            best_instrument = sorted(instrument_sources, key=lambda x: x["reliability_score"], reverse=True)[0]
+            if best_instrument not in selected:
+                if len(selected) < max_sources:
+                    selected.append(best_instrument)
+                else:
+                    non_statute = [
+                        s for s in selected
+                        if "laws-lois.justice.gc.ca" not in (s.get("url", "").lower())
+                    ]
+                    if non_statute:
+                        weakest = sorted(non_statute, key=lambda x: x["reliability_score"])[0]
+                        selected = [s for s in selected if s != weakest]
+                        selected.append(best_instrument)
+
+        csa_sources = [
+            c for c in scored_candidates
+            if "securities-administrators.ca" in (c.get("url", "").lower())
+            and c.get("status") in ["approved", "needs_review"]
+        ]
+        if csa_sources:
+            best_csa = best_instrument or sorted(csa_sources, key=lambda x: x["reliability_score"], reverse=True)[0]
+            if best_csa and best_csa not in selected:
+                if len(selected) < max_sources:
+                    selected.append(best_csa)
+                else:
+                    non_statute = [
+                        s for s in selected
+                        if "laws-lois.justice.gc.ca" not in (s.get("url", "").lower())
+                    ]
+                    if non_statute:
+                        weakest = sorted(non_statute, key=lambda x: x["reliability_score"])[0]
+                        selected = [s for s in selected if s != weakest]
+                        selected.append(best_csa)
+
+    if is_market_analysis_methods_element(element):
+        courseware_sources = [
+            c for c in scored_candidates
+            if is_academic_or_courseware_source(c.get("url", ""))
+            and (c.get("url", "").lower().endswith(".pdf"))
+            and c.get("status") in ["approved", "needs_review"]
+        ]
+        if courseware_sources:
+            best_courseware = sorted(courseware_sources, key=lambda x: x["reliability_score"], reverse=True)[0]
+            if best_courseware not in selected:
+                if len(selected) < max_sources:
+                    selected.append(best_courseware)
+                else:
+                    non_statute = [
+                        s for s in selected
+                        if "laws-lois.justice.gc.ca" not in (s.get("url", "").lower())
+                    ]
+                    if non_statute:
+                        weakest = sorted(non_statute, key=lambda x: x["reliability_score"])[0]
+                        selected = [s for s in selected if s != weakest]
+                        selected.append(best_courseware)
+
+        microstructure_sources = [
+            c for c in scored_candidates
+            if is_academic_or_courseware_source(c.get("url", ""))
+            and (c.get("url", "").lower().endswith(".pdf"))
+            and "microstructure" in (c.get("url", "").lower())
+            and c.get("status") in ["approved", "needs_review"]
+        ]
+        if microstructure_sources:
+            best_micro = sorted(microstructure_sources, key=lambda x: x["reliability_score"], reverse=True)[0]
+            if best_micro not in selected:
+                if len(selected) < max_sources:
+                    selected.append(best_micro)
+                else:
+                    non_statute = [
+                        s for s in selected
+                        if "laws-lois.justice.gc.ca" not in (s.get("url", "").lower())
+                    ]
+                    if non_statute:
+                        weakest = sorted(non_statute, key=lambda x: x["reliability_score"])[0]
+                        selected = [s for s in selected if s != weakest]
+                        selected.append(best_micro)
+
     return selected[:max_sources]
 
 
 def main():
+    ensure_utf8_output()
     parser = argparse.ArgumentParser(description="Score source reliability and select sources")
     parser.add_argument("--candidates", required=True, help="Path to source_candidates.json")
     parser.add_argument("--syllabus", required=True, help="Path to syllabus_elements.json")
@@ -472,11 +944,19 @@ def main():
                             "scored_at": candidate.get("scored_at", datetime.now().isoformat())
                         }
                         
-                        # Upsert (update if exists, insert if not)
-                        supabase.table("source_candidates").upsert(
-                            db_candidate,
-                            on_conflict="url,element_id"
-                        ).execute()
+                        try:
+                            supabase.table("source_candidates").upsert(
+                                db_candidate,
+                                on_conflict="url,element_id"
+                            ).execute()
+                        except Exception as upsert_error:
+                            if "42P10" in str(upsert_error):
+                                try:
+                                    supabase.table("source_candidates").insert(db_candidate).execute()
+                                except Exception as insert_error:
+                                    print(f"  Warning: Could not store candidate: {insert_error}", file=sys.stderr)
+                            else:
+                                raise
                     
                     print(f"\n[OK] Stored {len(all_candidates_scored)} scored candidates in database")
             except Exception as e:

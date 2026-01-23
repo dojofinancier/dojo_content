@@ -1,0 +1,278 @@
+{
+  "course": "erci",
+  "validated_at": "2026-01-21T15:02:56.107908",
+  "total_sources_validated": 8,
+  "sources_approved": 1,
+  "sources_rejected": 7,
+  "min_relevance_score": 60,
+  "validated_sources": [
+    {
+      "element_id": "3.15",
+      "query_id": null,
+      "query": "Types de gestion active et passive des placements obligataires courtier en placement Canada Règlement 31-103 exigences de diligence et gestion du risque",
+      "url": "https://cfaquebec.org/content/uploads/2019/10/CFA_FeuilletAdvisor-3C_FR_QC.pdf",
+      "title": "PRINCIPES D’INVESTISSEMENT",
+      "snippet": "financier :\n· Courtiers en placement\n· Courtiers en épargne collective\n· Courtiers en régimes de bourses d’études\n· Courtiers sur les marchés dispensés\n· Gestionnaires de portefeuille\n· Gestionnaires de fonds d’investissement\n· Représentants en assurance de personnes\n· Planificateurs financiers (Pl.",
+      "rank": 4,
+      "priority": "normal",
+      "found_at": "2026-01-21T14:55:24.008282",
+      "provider": "perplexity",
+      "reliability_score": 63.0,
+      "tier": "B",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 4,
+        "traceability": 1,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:01:20.103696",
+      "relevance_validation": {
+        "relevance_score": 65,
+        "is_relevant": true,
+        "reasoning": "The source is an investment principles brochure likely covering high-level portfolio management approaches (active vs passive, diversification, allocation). The provided snippet is generic, so while it probably addresses systematic portfolio methodologies and basic active/passive concepts, it does not appear to provide detailed coverage of specific types of active/passive bond and equity management.",
+        "covered_sub_points": [
+          "Approches systématiques et méthodologies de gestion de portefeuille"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "PRINCIPES D’INVESTISSEMENT",
+        "preview_snippet": "financier :\n· Courtiers en placement\n· Courtiers en épargne collective\n· Courtiers en régimes de bourses d’études\n· Courtiers sur les marchés dispensés\n· Gestionnaires de portefeuille\n· Gestionnaires de fonds d’investissement\n· Représentants en assurance de personnes\n· Planificateurs financiers (Pl.",
+        "validated_at": "2026-01-21T15:02:56.107908"
+      }
+    }
+  ],
+  "rejected_sources": [
+    {
+      "element_id": "3.15",
+      "query_id": null,
+      "query": "Guide OCRI CIRO gestion passive et active obligations/actions procédures internes, conformité et RUIM 'gestion systématique' PDF",
+      "url": "https://www.securities-administrators.ca/wp-content/uploads/2024/03/2023-CSA-Oversight-Review-Report-of-CIRO-Final-French.pdf",
+      "title": "Rapport d'inspection de l'Organisme canadien de ...",
+      "snippet": "inspection fondée sur le risque (l’inspection) visant certains processus au sein \ndes secteurs fonctionnels ci-dessous : \n \n• Gouvernance; \n• Examen et analyse des opérations; \n• Conformité des finances et des opérations et conformité des finances2, 3. \n \nHormis les constatations mentionnées ci-aprè",
+      "rank": 4,
+      "priority": "high",
+      "found_at": "2026-01-21T14:55:36.616938",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 1,
+        "recency": 4,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:01:20.103696",
+      "relevance_validation": {
+        "relevance_score": 10,
+        "is_relevant": false,
+        "reasoning": "Le document est un rapport d'inspection/veille réglementaire (gouvernance, conformité, opérations) et ne traite pas des approches systématiques de gestion de placements ni des gestions actives/passives d'obligations ou d'actions. Bien qu'il soit lié à la réglementation canadienne, il est hors sujet pour cet élément de syllabus.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Rapport d'inspection de l'Organisme canadien de ...",
+        "preview_snippet": "inspection fondée sur le risque (l’inspection) visant certains processus au sein \ndes secteurs fonctionnels ci-dessous : \n \n• Gouvernance; \n• Examen et analyse des opérations; \n• Conformité des finances et des opérations et conformité des finances2, 3. \n \nHormis les constatations mentionnées ci-aprè",
+        "validated_at": "2026-01-21T15:01:55.710671"
+      }
+    },
+    {
+      "element_id": "3.15",
+      "query_id": null,
+      "query": "Guide OCRI CIRO gestion passive et active obligations/actions procédures internes, conformité et RUIM 'gestion systématique' PDF",
+      "url": "https://www.ocri.ca/media/11861/download?inline=",
+      "title": "Tableaux de référence des règles relatives aux politiques de contrôle interne – 1er janvier 2023",
+      "snippet": "importantes, l’OCRI a confié cette responsabilité au Membre de la haute direction mentionné dans les \nexigences de l’OCRI. \n \n(2) Le courtier membre doit dresser et maintenir une liste des Membres de la haute direction précisant les \ncatégories de risque importantes dont chaque Membre de la haute di",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-21T14:55:36.616938",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:01:20.103696",
+      "relevance_validation": {
+        "relevance_score": 10,
+        "is_relevant": false,
+        "reasoning": "The document is an internal control policy reference (governance, senior management responsibilities, risk categories). It does not discuss portfolio management approaches, active/passive bond or equity strategies, or systematic portfolio methodologies.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Tableaux de référence des règles relatives aux politiques de contrôle interne – 1er janvier 2023",
+        "preview_snippet": "importantes, l’OCRI a confié cette responsabilité au Membre de la haute direction mentionné dans les \nexigences de l’OCRI. \n \n(2) Le courtier membre doit dresser et maintenir une liste des Membres de la haute direction précisant les \ncatégories de risque importantes dont chaque Membre de la haute di",
+        "validated_at": "2026-01-21T15:02:04.472688"
+      }
+    },
+    {
+      "element_id": "3.15",
+      "query_id": null,
+      "query": "Types de gestion active et passive des placements obligataires courtier en placement Canada site:ciro.ca",
+      "url": "https://www.ciro.ca/media/11631/download?inline=",
+      "title": "PAR COURRIEL",
+      "snippet": "(le bulletin sur la phase 4). \n \nInvestia est un courtier en épargne collective et un courtier sur le marché dispensé inscrit auprès de \nl’Autorité des marchés financiers (AMF) et un courtier membre (le « courtier membre ») de l’OCRI inscrit \nà titre de courtier en épargne collective. iAGPP est un c",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-21T14:58:33.309403",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:01:20.103696",
+      "relevance_validation": {
+        "relevance_score": 10,
+        "is_relevant": false,
+        "reasoning": "The provided document snippet appears to be an administrative/brokerage bulletin mentioning Investia and regulator registrations; it does not discuss portfolio management approaches, active/passive strategies for bonds or equities, or systematic management methodologies. Therefore it does not cover the syllabus element.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "PAR COURRIEL",
+        "preview_snippet": "(le bulletin sur la phase 4). \n \nInvestia est un courtier en épargne collective et un courtier sur le marché dispensé inscrit auprès de \nl’Autorité des marchés financiers (AMF) et un courtier membre (le « courtier membre ») de l’OCRI inscrit \nà titre de courtier en épargne collective. iAGPP est un c",
+        "validated_at": "2026-01-21T15:02:09.111549"
+      }
+    },
+    {
+      "element_id": "3.15",
+      "query_id": null,
+      "query": "Types de gestion active et passive des placements obligataires courtier en placement Canada site:ciro.ca",
+      "url": "https://www.ciro.ca/media/11621/download?inline=",
+      "title": "Microsoft Word - 2025-01-31 OCRI Phase 4",
+      "snippet": "consolidation des règles proposé par l’Organisme canadien de réglementation des investissements                  \n(« l’OCRI »).  \nÉtant le premier groupe financier coopératif en Amérique du Nord avec plus de 465 G$ d’actifs et \n7,7 millions de membres et clients1, le Mouvement Desjardins (le « Mouve",
+      "rank": 7,
+      "priority": "high",
+      "found_at": "2026-01-21T14:58:33.309403",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:01:20.103696",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The document appears to be a regulatory consolidation proposal by the Organisme canadien de réglementation des investissements (OCRI) with corporate/regulatory context (Desjardins excerpt). There is no indication in the snippet or title that it discusses systematic portfolio management approaches, active/passive bond or equity management, or portfolio management methodologies required by the syllabus element.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Microsoft Word - 2025-01-31 OCRI Phase 4",
+        "preview_snippet": "consolidation des règles proposé par l’Organisme canadien de réglementation des investissements                  \n(« l’OCRI »).  \nÉtant le premier groupe financier coopératif en Amérique du Nord avec plus de 465 G$ d’actifs et \n7,7 millions de membres et clients1, le Mouvement Desjardins (le « Mouve",
+        "validated_at": "2026-01-21T15:02:15.236804"
+      }
+    },
+    {
+      "element_id": "3.15",
+      "query_id": null,
+      "query": "Types de gestion active et passive des placements obligataires courtier en placement Canada site:ciro.ca",
+      "url": "https://www.ciro.ca/media/6486/download?inline=",
+      "title": "Le 19 décembre 2023",
+      "snippet": "visant les courtiers et règles consolidées de l’OCRI – Le Groupe financier PEAK \nMonsieur, \nMadame, \nPar la présente, nous avons le plaisir de vous faire part de nos commentaires relatifs au Bulletin \nsur les règles 23-0147 – Appel à commentaires, concernant la phase 1 du projet de consolidation... ",
+      "rank": 8,
+      "priority": "high",
+      "found_at": "2026-01-21T14:58:33.309403",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:01:20.103696",
+      "relevance_validation": {
+        "relevance_score": 10,
+        "is_relevant": false,
+        "reasoning": "The document appears to be a comment letter regarding consolidated broker rules (règles de l’OCRI) and regulatory consultation (Bulletin sur les règles 23-0147). It does not discuss systematic portfolio management approaches, or active/passive bond or equity management strategies. Content is regulatory/administrative rather than covering investment management methodologies.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Le 19 décembre 2023",
+        "preview_snippet": "visant les courtiers et règles consolidées de l’OCRI – Le Groupe financier PEAK \nMonsieur, \nMadame, \nPar la présente, nous avons le plaisir de vous faire part de nos commentaires relatifs au Bulletin \nsur les règles 23-0147 – Appel à commentaires, concernant la phase 1 du projet de consolidation... ",
+        "validated_at": "2026-01-21T15:02:20.829292"
+      }
+    },
+    {
+      "element_id": "3.15",
+      "query_id": null,
+      "query": "Types de gestion active et passive des placements obligataires courtier en placement Canada site:ciro.ca",
+      "url": "https://www.ciro.ca/media/11196/download?inline=",
+      "title": "Les Règles Visant les Courtiers en Placement et Règles Partiellement Consolidées et les Règles des Courtiers Membres et Omar Gouda",
+      "snippet": "Formation d’instruction de l’Organisme canadien de Réglementation des investissements  \n \n(section du Québec) \n \nAudience tenue le 4 décembre 2024 \nDécision rendue le 4 décembre 2024 \nMotifs publiés le 18 décembre 2024 \n \nFormation d’instruction \nMichel Brunet, président, Sylvain Perreault et Daniel",
+      "rank": 9,
+      "priority": "high",
+      "found_at": "2026-01-21T14:58:33.309403",
+      "provider": "perplexity",
+      "reliability_score": 71.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 1,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:01:20.103696",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The document is a CIRO/disciplinary/regulatory materials for brokers (rules and a hearing) and does not discuss portfolio management approaches, active/passive strategies for bonds or equities, or systematic portfolio management methodologies.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Les Règles Visant les Courtiers en Placement et Règles Partiellement Consolidées et les Règles des Courtiers Membres et Omar Gouda",
+        "preview_snippet": "Formation d’instruction de l’Organisme canadien de Réglementation des investissements  \n \n(section du Québec) \n \nAudience tenue le 4 décembre 2024 \nDécision rendue le 4 décembre 2024 \nMotifs publiés le 18 décembre 2024 \n \nFormation d’instruction \nMichel Brunet, président, Sylvain Perreault et Daniel",
+        "validated_at": "2026-01-21T15:02:37.439665"
+      }
+    },
+    {
+      "element_id": "3.15",
+      "query_id": null,
+      "query": "ACVM/CSA orientation sur la gestion active des obligations risques de crédit, concentration et exigences de surveillance pour gestionnaires de portefeuille",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/avis-conjoint-31-363-du-personnel-des-autorites-canadiennes-en-valeurs-mobilieres-et-de-lorganisme",
+      "title": "Avis conjoint 31-363 du personnel des Autorités canadiennes en valeurs mobilières et de l’Organisme canadien de réglementation des investissements Réformes axées sur le client : examen des pratiques e",
+      "snippet": "## INTRODUCTION\n\nLe présent avis est publié conjointement par le personnel des Autorités canadiennes en valeurs mobilières (les\n\n**ACVM**) et de l’Organisme canadien de réglementation des investissements (l’ **OCRI**) (collectivement, le **personnel** ou **nous**).\n\nNous publions le présent avis con",
+      "rank": 9,
+      "priority": "high",
+      "found_at": "2026-01-21T14:55:38.348393",
+      "provider": "perplexity",
+      "reliability_score": 69.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 2,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:01:20.103696",
+      "relevance_validation": {
+        "relevance_score": 15,
+        "is_relevant": false,
+        "reasoning": "The document is a Canadian regulatory staff notice about client-focused reforms and supervisory practices. It addresses regulatory obligations and conduct rather than portfolio management techniques. It does not discuss types of active or passive bond/equity management nor systematic portfolio management methodologies, so it is not relevant to the syllabus element on systematic approaches to investment management.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Avis conjoint 31-363 du personnel des Autorités canadiennes en valeurs mobilières et de l’Organisme canadien de réglementation des investissements Réformes axées sur le client : examen des pratiques e",
+        "preview_snippet": "## INTRODUCTION\n\nLe présent avis est publié conjointement par le personnel des Autorités canadiennes en valeurs mobilières (les\n\n**ACVM**) et de l’Organisme canadien de réglementation des investissements (l’ **OCRI**) (collectivement, le **personnel** ou **nous**).\n\nNous publions le présent avis con",
+        "validated_at": "2026-01-21T15:02:43.737801"
+      }
+    }
+  ]
+}

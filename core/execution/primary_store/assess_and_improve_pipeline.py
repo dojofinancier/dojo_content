@@ -11,6 +11,7 @@ Part of Layer 3: Execution (deterministic scripts).
 import argparse
 import json
 import sys
+import time
 from pathlib import Path
 from typing import Dict, Optional
 from datetime import datetime
@@ -51,14 +52,14 @@ import os
 
 # Import utilities
 try:
-    from .utils import LockFile, check_model_before_api_call, get_lock_path
+    from .utils import LockFile, check_model_before_api_call, get_lock_path, ensure_utf8_output
 except ImportError:
     try:
-        from core.execution.primary_store.utils import LockFile, check_model_before_api_call, get_lock_path
+        from core.execution.primary_store.utils import LockFile, check_model_before_api_call, get_lock_path, ensure_utf8_output
     except ImportError:
         utils_path = Path(__file__).parent
         sys.path.insert(0, str(utils_path))
-        from utils import LockFile, check_model_before_api_call, get_lock_path
+        from utils import LockFile, check_model_before_api_call, get_lock_path, ensure_utf8_output
 
 SCRIPT_NAME = "assess_and_improve_pipeline"
 
@@ -97,11 +98,59 @@ def save_consolidated_assessments(assessments_dir: Path, section: str, data: Dic
         print(f"  WARNING: Failed to save consolidated assessments: {e}", file=sys.stderr)
 
 
+def run_smart_assessment_fallback(
+    element_id: str,
+    course: str,
+    assessments_dir: Path
+) -> Optional[Dict]:
+    """Run assess_coverage_smart.py and return its assessment payload."""
+    script_path = Path(__file__).parent / "assess_coverage_smart.py"
+    if not script_path.exists():
+        print("  WARNING: assess_coverage_smart.py not found", file=sys.stderr)
+        return None
+
+    cmd = [
+        sys.executable,
+        str(script_path),
+        "--element",
+        element_id,
+        "--course",
+        course,
+        "--output-dir",
+        str(assessments_dir)
+    ]
+
+    try:
+        result = subprocess.run(cmd, capture_output=True, text=True)
+        if result.returncode != 0:
+            print("  WARNING: Smart assessment failed", file=sys.stderr)
+            if result.stderr:
+                print(result.stderr.strip(), file=sys.stderr)
+            return None
+    except Exception as e:
+        print(f"  WARNING: Smart assessment subprocess error: {e}", file=sys.stderr)
+        return None
+
+    assessment_file = assessments_dir / f"{element_id}_coverage_assessment_smart.json"
+    if not assessment_file.exists():
+        print("  WARNING: Smart assessment file not found", file=sys.stderr)
+        return None
+
+    try:
+        with open(assessment_file, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data.get("assessment")
+    except Exception as e:
+        print(f"  WARNING: Failed to read smart assessment file: {e}", file=sys.stderr)
+        return None
+
+
 def run_assessment_and_improvement(
     element_id: str,
     course: str,
     assessments_dir: Path,
-    max_iterations: int = 1
+    max_iterations: int = 1,
+    time_budget_minutes: int = 20
 ) -> Dict:
     """
     Run assessment, apply high-priority improvements, and re-assess.
@@ -123,11 +172,16 @@ def run_assessment_and_improvement(
     print(f"ASSESSMENT & IMPROVEMENT PIPELINE FOR ELEMENT {element_id}")
     print(f"{'='*60}\n")
     print(f"Max iterations: {max_iterations} (will stop after {max_iterations} improvement cycle(s))\n")
+
+    start_time = time.time()
     
     iteration = 0
     final_assessment = None
     
     while iteration < max_iterations:
+        if (time.time() - start_time) > time_budget_minutes * 60:
+            print(f"\n  [OK] Time budget reached ({time_budget_minutes} min). Stopping.")
+            break
         iteration += 1
         print(f"\n--- Iteration {iteration}/{max_iterations} ---\n")
         
@@ -191,6 +245,10 @@ def run_assessment_and_improvement(
                 break
             
             assessment, usage_data = assess_func(openai_client, element, note_content)
+            if not assessment:
+                print("  WARNING: Standard assessment failed; trying smart assessment fallback...", file=sys.stderr)
+                assessment = run_smart_assessment_fallback(element_id, course, assessments_dir)
+                usage_data = None
             
             # Track cost if usage_data available
             try:
@@ -401,11 +459,28 @@ def run_assessment_and_improvement(
                 # Re-parse sections
                 print(f"\n[{iteration}.3] Re-parsing sections...")
                 try:
-                    from core.execution.notes.parse_and_store_note_sections import (
-                        parse_note_into_sections,
-                        generate_embeddings_for_sections,
-                        store_sections_in_database
-                    )
+                    try:
+                        from ..notes.parse_and_store_note_sections import (
+                            parse_note_into_sections,
+                            generate_embeddings_for_sections,
+                            store_sections_in_database
+                        )
+                    except ImportError:
+                        try:
+                            from core.execution.notes.parse_and_store_note_sections import (
+                                parse_note_into_sections,
+                                generate_embeddings_for_sections,
+                                store_sections_in_database
+                            )
+                        except ImportError:
+                            module_path = Path(__file__).parent.parent / "notes" / "parse_and_store_note_sections.py"
+                            import importlib.util
+                            spec = importlib.util.spec_from_file_location("parse_and_store_note_sections", module_path)
+                            module = importlib.util.module_from_spec(spec)
+                            spec.loader.exec_module(module)
+                            parse_note_into_sections = module.parse_note_into_sections
+                            generate_embeddings_for_sections = module.generate_embeddings_for_sections
+                            store_sections_in_database = module.store_sections_in_database
                     
                     sections = parse_note_into_sections(improved_note)
                     if sections:
@@ -566,11 +641,13 @@ def run_assessment_and_improvement(
 
 
 def main():
+    ensure_utf8_output()
     parser = argparse.ArgumentParser(description="Automated assessment and improvement pipeline")
     parser.add_argument("--element", required=True, help="Element ID (e.g., '1.3')")
     parser.add_argument("--course", default="erci", help="Course name")
     parser.add_argument("--output-dir", default="courses/erci/tmp/primary_store/assessments", help="Output directory for assessments")
     parser.add_argument("--max-iterations", type=int, default=1, help="Maximum improvement iterations (default: 1, stops after 1 improvement cycle)")
+    parser.add_argument("--time-budget-minutes", type=int, default=20, help="Time budget in minutes before stopping (default: 20)")
     
     args = parser.parse_args()
     
@@ -582,7 +659,8 @@ def main():
         element_id=args.element,
         course=args.course,
         assessments_dir=assessments_dir,
-        max_iterations=args.max_iterations
+        max_iterations=args.max_iterations,
+        time_budget_minutes=args.time_budget_minutes
     )
     
     if final_assessment:

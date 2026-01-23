@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html class="no-js" lang="fr" dir="ltr"
+      xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8">
+    <base href="https://www150.statcan.gc.ca/t1/tbl1/" />
+
+    <title>
+        Statistiques du marché financier, au dernier mercredi sauf indication contraire, Banque du Canada</title>
+    <link rel="schema.dcterms" href="http://purl.org/dc/terms/"/>
+    <meta name="description" content="Ce tableau contient 71 séries. Les données commencent en 1934 (il n'y a pas nécessairement de données pour toutes les années pour l'ensemble des combinaisons). Ce tableau contient des données telles que décrites par les dimensions suivantes (Les combinaisons ne sont pas toutes disponibles) : Géographie (1 élément : Canada), Taux (71 éléments : Taux officiel d'escompte, dernier mardi ou dernier jeudi; Taux officiel d'escompte; Taux d'intérêt administrés des banques à charte - taux de base prêts aux entreprises; Banques à charte - taux des prêts à la consommation; ...)." />
+        <meta name="keywords" content="" />
+    <meta name="dcterms.title" content="Statistiques du marché financier, au dernier mercredi sauf indication contraire, Banque du Canada"/>
+    <meta name="dcterms.language" title="ISO639-2/T" content="fra" />
+    <meta name="dcterms.issued" title="W3CDTF" content="2018-06-27" />
+        <meta name="dcterms.modified" title="W3CDTF" content="2026-01-08" />
+    <meta name="dcterms.subject" title="gcstc" content="nul" />
+    <meta name="dcterms.creator" content="Gouvernement du Canada, Statistique Canada" />
+    <meta name="robots" content="index,nofollow,noarchive" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta property="dcterms:service" content="StatCan"/>
+    <meta property="dcterms:accessRights" content="2"/>
+
+    <link rel="canonical" href="https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1010012201" />
+
+    <link href="/t1/wet-boew4b/assets/favicon.ico" rel="icon" type="image/x-icon">
+    <link rel="stylesheet" href="/t1/wet-boew4b/css/wet-boew.min.css">
+    <script src="/t1/wet-boew4b/js/jquery.min.js"></script>
+    <link rel="stylesheet" href="/t1/wet-boew4b/css/theme.min.css">
+    <link rel="stylesheet" href="/t1/wet-boew4b/css/statcan.css">
+
+    <!--[if lt IE 9]>
+    <link href="/t1/wet-boew4b/assets/favicon.ico" rel="shortcut icon" />
+    <link rel="stylesheet" href="/t1/wet-boew4b/css/ie8-wet-boew.min.css" />
+    <![endif]-->
+
+    <link rel="stylesheet" href="/t1/wet-boew4b/invitation-manager/Overlay.css">
+
+    <noscript><link rel="stylesheet" href="/t1/wet-boew4b/css/noscript.min.css" /></noscript>
+    <script src="https://assets.adobedtm.com/be5dfd287373/8f0ead8a37e7/launch-09394abc039d.min.js"></script>
+    <script>dataLayer1 = [];</script>
+    <script src="resources/js/support/lodash/lodash.min.js"></script>
+
+    <script src="resources/js/custom/jsDate.js"></script>
+    <script src="resources/js/applyButton23330b36b399e121d0388b1f7423bedfd0e8951e.js" type="text/javascript"></script>
+    <script src="resources/js/sharedJS23330b36b399e121d0388b1f7423bedfd0e8951e.js" type="text/javascript"></script>
+
+    <script src="resources/js/dataTable/jquery.dataTables.min.js"></script>
+    <script src="resources/js/dataTable/plugins/natural.sorting.js"></script>
+    <script src="resources/js/dataTable/plugins/formatted-numbers.js"></script>
+    <link href="resources/css/custom/tabs.css" rel="stylesheet" />
+    <link href="resources/css/custom/correction.css" rel="stylesheet" />
+    <link href="resources/css/pubs23330b36b399e121d0388b1f7423bedfd0e8951e.css" media="all" rel="stylesheet" type="text/css" />
+    <link href="resources/css/general.css"  rel="stylesheet" />
+    <link href="resources/font-awesome/css/font-awesome.min.css"  rel="stylesheet" />
+    <meta name="format-detection" content="telephone=no">
+</head>
+
+<body vocab="http://schema.org/" typeof="WebPage">
+<ul id="wb-tphp">
+<li class="wb-slc">
+<a class="wb-sl" href="#wb-cont">Passer au contenu principal</a>
+</li>
+<li class="wb-slc visible-sm visible-md visible-lg">
+<a class="wb-sl" href="#wb-info">Passer &#224; &#171;&#160;&#192; propos de ce site&#160;&#187;</a>
+</li>
+</ul>
+<header role="banner">
+<div id="wb-bnr" class="container">
+<section id="wb-lng" class="visible-md visible-lg text-right">
+<h2 class="wb-inv">S&#233;lection de la langue</h2>
+<div class="row">
+<div class="col-md-12">
+<ul class="list-inline margin-bottom-none">
+<li><a lang="en" href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1010012201&amp;request_locale=en">English</a></li>
+</ul>
+</div>
+</div>
+</section>
+<div class="row">
+<div class="brand col-xs-8 col-sm-9 col-md-6">
+<img src="/t1/wet-boew4b/assets/sig-blk-gov-fr.svg" alt="Gouvernement du Canada"><span class="wb-inv"> / <span lang="en">Government of Canada</span></span>
+</div>
+<section class="wb-mb-links col-xs-4 col-sm-3 visible-sm visible-xs" id="wb-glb-mn">
+<h2>Recherche et menus</h2>
+<ul class="list-inline text-right chvrn">
+<li><a href="#mb-pnl" title="Recherche et menus" aria-controls="mb-pnl" class="overlay-lnk" role="button"><span class="glyphicon glyphicon-search"><span class="glyphicon glyphicon-th-list"><span class="wb-inv">Recherche et menus</span></span></span></a></li>
+</ul>
+<div id="mb-pnl"></div>
+</section>
+
+<section id="wb-srch" class="col-xs-6 text-right visible-md visible-lg">
+<h2 class="wb-inv">Recherche</h2>
+<form action="https://www.statcan.gc.ca/recherche/resultats/site-recherche" method="get" name="cse-search-box" role="search" class="form-inline">
+<div class="form-group wb-srch-qry">
+<label for="wb-srch-q" class="wb-inv">Recherchez le site Web</label>
+<input type="hidden" name="fq" value="stclac:2" />
+<input id="wb-srch-q" list="wb-srch-q-ac" class="wb-srch-q form-control" name="q" type="search" value="" size="27" maxlength="150" placeholder="Rechercher dans le site Web">
+<datalist id="wb-srch-q-ac">
+</datalist>
+</div>
+<div class="form-group submit">
+<button type="submit" id="wb-srch-sub" class="btn btn-primary btn-small" name="wb-srch-sub"><span class="glyphicon-search glyphicon"></span><span class="wb-inv">Recherche</span></button>
+</div>
+</form>
+</section>
+</div>
+</div>
+
+<nav role="navigation" id="wb-sm" class="wb-menu visible-md visible-lg" data-trgt="mb-pnl" data-ajax-replace="/t1/wet-boew4b/ajax/sitemenu-fr.html" typeof="SiteNavigationElement">
+	<h2 class="wb-inv">Menus des sujets</h2>
+	<div class="container nvbar">
+		<div class="row">
+			<ul class="list-inline menu">
+				<li><a href="https://www150.statcan.gc.ca/n1/fr/sujets?MM=1">Sujets</a></li>
+				<li><a href="https://www150.statcan.gc.ca/n1/fr/type/donnees?MM=1">Donn&eacute;es</a></li>
+				<li><a href="https://www150.statcan.gc.ca/n1/fr/type/analyses?MM=1">Analyses</a></li>
+				<li><a href="https://www150.statcan.gc.ca/n1/fr/type/references?MM=1">R&eacute;f&eacute;rences</a></li>
+				<li><a href="https://www.statcan.gc.ca/fr/geographie?MM=1">G&eacute;ographie</a></li>
+				<li><a href="https://www.statcan.gc.ca/fr/recensement?MM=1">Recensement</a></li>
+				<li><a href="https://www.statcan.gc.ca/fr/enquetes?MM=1">Enqu&ecirc;tes et programmes statistiques</a></li>
+				<li><a href="https://www.statcan.gc.ca/fr/apercu/statcan?MM=1">&Agrave; propos de StatCan</a></li>
+				<li><a href="https://www.canada.ca/fr.html">Canada.ca</a></li>
+			</ul>
+		</div>
+	</div>
+</nav><nav role="navigation" id="wb-bc" class="" property="breadcrumb">
+	<div  class="branding-title">
+		<div class="breadcrumb container mrgn-bttm-0">
+			<p class="h4 mrgn-tp-0 none-bottom">Statistiques du gouvernement du Canada<br />
+				<span class="text-primary h2">Banque du Canada</span></p>
+		</div>
+	</div>
+	<div class="container">
+		<div class="row"><ol class="breadcrumb">
+        <li><a href="https://www150.statcan.gc.ca/n1/fr" rel='up'>Accueil</a></li>
+            <li><a href="https://www150.statcan.gc.ca/n1/fr/type/donnees?MM=1#tableaux" rel='up'>Donn&eacute;es</a></li>
+        </ol>
+</div>
+</div>
+</nav>
+</header>
+
+<main role="main" property="mainContentOfPage" class="container"><style type="text/css">
+    .tv-loader {
+        width		:	100%;
+        height		: 	100%;
+        position	:   absolute;
+        top			:	0px;
+        left		:	0px;
+
+    }
+
+    .tv-loader .tv-loader-image {
+        width		:	100%;
+        height		: 	100%;
+        margin		:	0;
+        padding		:	0;
+        background	: 	rgba(255,255,255,0.5) url('resources/css/BigLoader.gif') no-repeat center top;
+        /*background-size:  30px 30px;*/
+        position	:	absolute;
+        z-index		:	999;
+    }
+</style>
+
+<div id="tv-loader" class="tv-loader">
+    <div class="tv-loader-image" >
+    </div>
+</div>
+
+<script>
+    $(window).on('load', function(){
+        $('#tv-loader').fadeOut(1000);
+    })
+
+    $(document).ready(function () {
+        $(".tbl-loader").click(function (event) {
+            $('#tv-loader').show();
+        });
+    });
+</script>
+
+<script type="text/javascript">
+  $(document).ready(function () {
+    $('#close-alert-security-btn').click(function (e) {
+     var url = '/tbl1/fr/tv!closeSecurityBanner-nonTraduit.action';
+      $.ajax({
+        url: url,
+        type: 'GET',
+        async : false,
+        cache: false,
+        success: function (data, textStatus, jqXHR) {
+        },
+        error: function (jqXHR, textStatus, errorThrown) {
+          console.log("an error was occurred" + textStatus);
+        }
+      });
+//
+      e.preventDefault();
+      $('#securityBanner').remove();
+
+
+    })
+  });
+</script>
+<script>
+    let action = 'tv';
+    viewObjects = {};
+</script>
+
+<h1 id="wb-cont" style="margin-top: 0em;">
+    Statistiques du march&eacute; financier, au dernier mercredi sauf indication contraire, Banque du Canada<sup id='title-footnote-id'><a href="#Footnote1" aria-controls="centred-popup" class="wb-lbx" role="button" aria-label="Footnote 1">1</a>, <a href="#Footnote2" aria-controls="centred-popup" class="wb-lbx" role="button" aria-label="Footnote 2">2</a></sup></h1>
+<div class="clearfix">
+    <div class="row">
+        <div class="col-md-8 mrgn-btm-0 mrgn-lft-0 divLeft">
+            <div class="font-small color-medium line-height-medium pull-left">
+                <p class="viewSubtitle">
+                    Fréquence :&nbsp;Mensuelle</p>
+                <p class="viewSubtitle">
+                    Tableau&nbsp;:
+                    10-10-0122-01
+                        (anciennement CANSIM&nbsp;176-0043)
+                    </p>
+                <p class="viewSubtitle">
+                    Date de diffusion&nbsp;:
+                    2026-01-08</p>
+                <p class="viewSubtitle">
+    <em>G&eacute;ographie&nbsp;:</em>
+        Canada</p>
+<p class="viewSubtitle">
+    </p>
+<p class="viewSubtitle">
+    </p>
+
+</div>
+        </div>
+        <div class="col-md-4 mrgn-btm-0 mrgn-lft-0 divRight">
+            <div class="pull-right">
+                <div row class="font-small color-medium line-height-medium" style="text-align: right;">
+                    <p>
+                        <a href="https://www.statcan.gc.ca/fra/apercu/siteweb-aide">
+                            <span class="glyphicon glyphicon-question-sign"></span>
+                            Aide</a>
+                    </p>
+                </div>
+                    <p>
+    <button type="button" class="btn btn-default bookmarktooltip tooltipstered" id="bookmarktooltip">
+        <i class="fa fa-bookmark"></i>
+        Enregistrer mes personnalisations</button>
+</p>
+
+<!-- Add content to the popup -->
+<div style="">
+    <div id="bookmark-content" class="bookmark-content" style="display: none;">
+        <div class="input-group">
+            <input id="bookmarkUrl" type="text" style="margin-bottom: 0.5em;" class="form-control" value=""/>
+            <span class="input-group-btn">
+                <button class="btn bookmarkBtn" data-clipboard-action="copy" data-clipboard-target="#bookmarkUrl">
+                    <i class="fa fa-copy"></i>
+                </button>
+            </span>
+        </div>
+    </div>
+</div>
+
+<script type='text/javascript'>
+
+    $(document).ready(function () {
+
+        
+        $('#bookmarkUrl').val(document.URL);
+
+        $('.bookmarktooltip').tooltipster({
+            contentAsHTML: 'true',
+            theme: 'tooltipster-light',
+            trigger: 'click',
+            side: 'bottom',
+            interactive: true,
+            content: $( this ).find( '.bookmark-content' ).show(),
+            maxWidth: 500
+        });
+        new ClipboardJS('.bookmarkBtn');
+        $('#bookmarktooltip').click();
+        $('.bookmarktooltip').tooltipster('hide');
+
+    });
+
+    function reloadSaveMySelections(bookmarkUrl) {
+        // reload bookmark info.
+        $(".bookmarktooltip").tooltipster('destroy');
+        // remove duplicated characters.
+        let pathname = window.location.pathname.replace("cv!recreate.action", "");
+        pathname = pathname.replace("cv.action", "");
+        pathname = pathname.replace("cv", "");
+        let bookmarkUrlValue = window.location.origin + pathname + bookmarkUrl;
+        new ClipboardJS('.bookmarkBtn');
+        $(".bookmarktooltip").tooltipster({
+            contentAsHTML: 'true',
+            theme: 'tooltipster-light',
+            trigger: 'click',
+            side: 'bottom',
+            interactive: true,
+            maxWidth: 500,
+            content: '<div class="input-group"><input id="bookmarkUrl" type="text" style="margin-bottom: 0.5em;"'+
+                ' class="form-control" value="'+ bookmarkUrlValue + '"/>' +
+                '<span class="input-group-btn"><button class="btn bookmarkBtn" data-clipboard-action="copy" data-clipboard-target="#bookmarkUrl">' +
+                '<i class="fa fa-copy"></i></button></span></div>'
+        });
+        new ClipboardJS('.bookmarkBtn');
+        return bookmarkUrlValue;
+    }
+
+</script>
+<link rel="stylesheet" href="resources/js/support/tooltip/tooltipster.bundle.min.css" />
+<link rel="stylesheet" href="resources/js/support/tooltip/tooltipster-sideTip-light.min.css" />
+<script src="resources/js/support/tooltip/tooltipster.bundle.min.js"></script>
+<script src="resources/js/support/tooltip/clipboard.min.js"></script></div>
+        </div>
+    </div>
+</div>
+<form id="viewForm" name="simpleView" action="/t1/tbl1/fr/tv.action" method="get" class="form-horizontal background-light" style="margin-bottom: 1em;">
+<input aria-hidden="true" type="hidden" value='1010012201' name="pid" id="pid"/>
+    <div id="errorMsg" class="hide">
+        <div class="module-alert span-8">
+            <div class="errorMessage indent-medium margin-right-medium">
+                <ul>
+                    <li id="errorMsgText"></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <link rel="stylesheet" type="text/css" href="resources/css/simpleView/timeFrame23330b36b399e121d0388b1f7423bedfd0e8951e.css">
+<script src="resources/js/simpleView/timeFrame23330b36b399e121d0388b1f7423bedfd0e8951e.js"></script>
+<details open="open">
+    <summary class="forH3FontSize">
+        Personnaliser le tableau</summary>
+
+    <div class = "row">
+        <div class = "tv-sp-timeFrame-container" id="timeFrameContainer">
+                <div class="form-inline">
+                    <label for="timeFrame">
+                        P&eacute;riode de r&eacute;f&eacute;rence</label>
+                    <div id="timeFrame">
+                        <label for="startMonth">
+    de :</label>
+
+<select name="cubeTimeFrame.startMonth" id="startMonth" class="form-control" required="required">
+    <option value="01">Janvier</option>
+    <option value="02">Février</option>
+    <option value="03">Mars</option>
+    <option value="04">Avril</option>
+    <option value="05">Mai</option>
+    <option value="06">Juin</option>
+    <option value="07">Juillet</option>
+    <option value="08" selected="selected">Août</option>
+    <option value="09">Septembre</option>
+    <option value="10">Octobre</option>
+    <option value="11">Novembre</option>
+    <option value="12">Décembre</option>
+
+
+</select>
+
+<label for="startYear" class="wb-invisible">
+    ann&eacute;e de d&eacute;but</label>
+<select name="cubeTimeFrame.startYear" id="startYear" class="form-control" aria-label="">
+    <option value="1934">1934</option>
+    <option value="1935">1935</option>
+    <option value="1936">1936</option>
+    <option value="1937">1937</option>
+    <option value="1938">1938</option>
+    <option value="1939">1939</option>
+    <option value="1940">1940</option>
+    <option value="1941">1941</option>
+    <option value="1942">1942</option>
+    <option value="1943">1943</option>
+    <option value="1944">1944</option>
+    <option value="1945">1945</option>
+    <option value="1946">1946</option>
+    <option value="1947">1947</option>
+    <option value="1948">1948</option>
+    <option value="1949">1949</option>
+    <option value="1950">1950</option>
+    <option value="1951">1951</option>
+    <option value="1952">1952</option>
+    <option value="1953">1953</option>
+    <option value="1954">1954</option>
+    <option value="1955">1955</option>
+    <option value="1956">1956</option>
+    <option value="1957">1957</option>
+    <option value="1958">1958</option>
+    <option value="1959">1959</option>
+    <option value="1960">1960</option>
+    <option value="1961">1961</option>
+    <option value="1962">1962</option>
+    <option value="1963">1963</option>
+    <option value="1964">1964</option>
+    <option value="1965">1965</option>
+    <option value="1966">1966</option>
+    <option value="1967">1967</option>
+    <option value="1968">1968</option>
+    <option value="1969">1969</option>
+    <option value="1970">1970</option>
+    <option value="1971">1971</option>
+    <option value="1972">1972</option>
+    <option value="1973">1973</option>
+    <option value="1974">1974</option>
+    <option value="1975">1975</option>
+    <option value="1976">1976</option>
+    <option value="1977">1977</option>
+    <option value="1978">1978</option>
+    <option value="1979">1979</option>
+    <option value="1980">1980</option>
+    <option value="1981">1981</option>
+    <option value="1982">1982</option>
+    <option value="1983">1983</option>
+    <option value="1984">1984</option>
+    <option value="1985">1985</option>
+    <option value="1986">1986</option>
+    <option value="1987">1987</option>
+    <option value="1988">1988</option>
+    <option value="1989">1989</option>
+    <option value="1990">1990</option>
+    <option value="1991">1991</option>
+    <option value="1992">1992</option>
+    <option value="1993">1993</option>
+    <option value="1994">1994</option>
+    <option value="1995">1995</option>
+    <option value="1996">1996</option>
+    <option value="1997">1997</option>
+    <option value="1998">1998</option>
+    <option value="1999">1999</option>
+    <option value="2000">2000</option>
+    <option value="2001">2001</option>
+    <option value="2002">2002</option>
+    <option value="2003">2003</option>
+    <option value="2004">2004</option>
+    <option value="2005">2005</option>
+    <option value="2006">2006</option>
+    <option value="2007">2007</option>
+    <option value="2008">2008</option>
+    <option value="2009">2009</option>
+    <option value="2010">2010</option>
+    <option value="2011">2011</option>
+    <option value="2012">2012</option>
+    <option value="2013">2013</option>
+    <option value="2014">2014</option>
+    <option value="2015">2015</option>
+    <option value="2016">2016</option>
+    <option value="2017">2017</option>
+    <option value="2018">2018</option>
+    <option value="2019">2019</option>
+    <option value="2020">2020</option>
+    <option value="2021">2021</option>
+    <option value="2022">2022</option>
+    <option value="2023">2023</option>
+    <option value="2024">2024</option>
+    <option value="2025" selected="selected">2025</option>
+
+
+</select>
+
+<label for="endMonth">
+    &agrave; :</label>
+
+<label for="" class="wb-invisible">
+    </label>
+
+<select name="cubeTimeFrame.endMonth" id="endMonth" class="form-control" required="required">
+    <option value="01">Janvier</option>
+    <option value="02">Février</option>
+    <option value="03">Mars</option>
+    <option value="04">Avril</option>
+    <option value="05">Mai</option>
+    <option value="06">Juin</option>
+    <option value="07">Juillet</option>
+    <option value="08">Août</option>
+    <option value="09">Septembre</option>
+    <option value="10">Octobre</option>
+    <option value="11">Novembre</option>
+    <option value="12" selected="selected">Décembre</option>
+
+
+</select>
+
+<label for="endYear" class="wb-invisible">
+    ca.statcan.tableviewer.web.hiddenlabel.timeframeRange.endYear</label>
+<select name="cubeTimeFrame.endYear" id="endYear" class="form-control">
+    <option value="1934">1934</option>
+    <option value="1935">1935</option>
+    <option value="1936">1936</option>
+    <option value="1937">1937</option>
+    <option value="1938">1938</option>
+    <option value="1939">1939</option>
+    <option value="1940">1940</option>
+    <option value="1941">1941</option>
+    <option value="1942">1942</option>
+    <option value="1943">1943</option>
+    <option value="1944">1944</option>
+    <option value="1945">1945</option>
+    <option value="1946">1946</option>
+    <option value="1947">1947</option>
+    <option value="1948">1948</option>
+    <option value="1949">1949</option>
+    <option value="1950">1950</option>
+    <option value="1951">1951</option>
+    <option value="1952">1952</option>
+    <option value="1953">1953</option>
+    <option value="1954">1954</option>
+    <option value="1955">1955</option>
+    <option value="1956">1956</option>
+    <option value="1957">1957</option>
+    <option value="1958">1958</option>
+    <option value="1959">1959</option>
+    <option value="1960">1960</option>
+    <option value="1961">1961</option>
+    <option value="1962">1962</option>
+    <option value="1963">1963</option>
+    <option value="1964">1964</option>
+    <option value="1965">1965</option>
+    <option value="1966">1966</option>
+    <option value="1967">1967</option>
+    <option value="1968">1968</option>
+    <option value="1969">1969</option>
+    <option value="1970">1970</option>
+    <option value="1971">1971</option>
+    <option value="1972">1972</option>
+    <option value="1973">1973</option>
+    <option value="1974">1974</option>
+    <option value="1975">1975</option>
+    <option value="1976">1976</option>
+    <option value="1977">1977</option>
+    <option value="1978">1978</option>
+    <option value="1979">1979</option>
+    <option value="1980">1980</option>
+    <option value="1981">1981</option>
+    <option value="1982">1982</option>
+    <option value="1983">1983</option>
+    <option value="1984">1984</option>
+    <option value="1985">1985</option>
+    <option value="1986">1986</option>
+    <option value="1987">1987</option>
+    <option value="1988">1988</option>
+    <option value="1989">1989</option>
+    <option value="1990">1990</option>
+    <option value="1991">1991</option>
+    <option value="1992">1992</option>
+    <option value="1993">1993</option>
+    <option value="1994">1994</option>
+    <option value="1995">1995</option>
+    <option value="1996">1996</option>
+    <option value="1997">1997</option>
+    <option value="1998">1998</option>
+    <option value="1999">1999</option>
+    <option value="2000">2000</option>
+    <option value="2001">2001</option>
+    <option value="2002">2002</option>
+    <option value="2003">2003</option>
+    <option value="2004">2004</option>
+    <option value="2005">2005</option>
+    <option value="2006">2006</option>
+    <option value="2007">2007</option>
+    <option value="2008">2008</option>
+    <option value="2009">2009</option>
+    <option value="2010">2010</option>
+    <option value="2011">2011</option>
+    <option value="2012">2012</option>
+    <option value="2013">2013</option>
+    <option value="2014">2014</option>
+    <option value="2015">2015</option>
+    <option value="2016">2016</option>
+    <option value="2017">2017</option>
+    <option value="2018">2018</option>
+    <option value="2019">2019</option>
+    <option value="2020">2020</option>
+    <option value="2021">2021</option>
+    <option value="2022">2022</option>
+    <option value="2023">2023</option>
+    <option value="2024">2024</option>
+    <option value="2025" selected="selected">2025</option>
+
+
+</select>
+
+</div>
+                </div>
+            </div>
+            <input type="hidden" id= "refPeriods" name="referencePeriods" value=""/>
+        </div>
+
+    <div class = "row tv-sp-applyButton-container">
+        <div class="col-md-9  mrgn-lft-0 divLeft">
+            <button id="applyButton" type="button" class="btn btn-primary tbl-loader">
+                Appliquer</button>
+        </div>
+    </div>
+</details>
+<script src="resources/js/custom/vue.min.js"></script>
+
+    <div class="clear"></div>
+<div class="pull-right" hidden id="downloadButton" style="margin-bottom: 0.5em">
+    <a href="/t1/tbl1/fr/cv.action?pid=1010012201" class="btn btn-primary ui-link tbl-loader" title="Utiliser l'ensemble de données pour ajouter ou enlever des données" role="button"><i class="fa fa-pencil"></i>
+        Ajouter ou enlever des donn&eacute;es</a><a href="#centred-popup" style="text-decoration:none" aria-controls="centred-popup" class="wb-lbx"
+       role="button" aria-label="Aide pour ajouter ou enlever des données ">
+        <span style="margin-top:0.5em;color:gray;" class="glyphicon glyphicon-info-sign" aria-hidden="true">
+        </span>
+    </a>
+
+    <!-- i ball popup -->
+    <section id="centred-popup" class="mfp-hide modal-dialog modal-content overlay-def">
+        <header class="modal-header">
+            <h2 class="modal-title">
+                Aide pour ajouter ou enlever des donn&eacute;es </h2>
+        </header>
+        <div class="modal-body">
+            S&eacute;lectionner les &eacute;l&eacute;ments pour cr&eacute;er votre tableau personnalis&eacute;.</div>
+    </section>
+
+    <!--
+Download overlay:
+Must have ID called.
+Must be included to page its used on.
+
+Explanation:
+Displays an overlay with options regarding downloads of table viewer files.
+Also displays the Download button.
+-->
+
+<!-- Download button -->
+<a id="downloadOverlayLink" aria-controls="centred-popup" onclick="openDownloadOverlay();"
+   class="btn btn-default" style="margin-top: 0.25em; margin-left: 1em;"
+   role="button"
+   title="Options de t&eacute;l&eacute;chargement">
+    <span class="glyphicon glyphicon-save"></span>
+    Options de t&eacute;l&eacute;chargement</a>
+
+<section id="downloadButtonOverlay" class="mfp-hide modal-dialog modal-content overlay-def">
+    <header class="modal-header">
+        <h2 class="modal-title">
+            Options de téléchargement</h2>
+    </header>
+    <div class="modal-body">
+        <div class="row" style="padding-left: 15px">
+            <div class="btn-group-vertical col-xs-12" role="group">
+                <div class="row">
+                    <a id="downloadAsDisplay" href="#?pid=10100122&file=1010012201-fra.csv" class="btn btn-default col-xs-11" title="10100122 Télécharger les données telles qu'affichées" data-gc-analytics-download="statcan"><div class="row" style="display:inline-flex; width:105%">
+                            <div class="col-xs-2" style="margin-top: 4px; width:12.5%; padding-right: 45px">
+                                <span class="fa fa-file fa-4x" aria-hidden="true"></span>
+                            </div>
+                            <div class="col-xs-10" style="padding-top:5px; margin-left: 15px">
+                                <div class="row">
+                                    <h3 class="pull-left" style="margin-top: 9px; margin-bottom: 9px; margin-left:5px">
+                                            CSV</h3>
+                                </div>
+                                <div class="row" id = "csvSizeLabel">
+                                    <p class="pull-left" style="margin-bottom: 9px; margin-left:5px; text-align:left">
+                                            Télécharger les données telles qu'affichées&nbsp;{{ csvSize }}ko.
+                                    </p>
+                                </div>
+                            </div>
+                        </div></a></div>
+
+                <div class="row">
+                    <a id="downloadWithoutSymbols" href="#?pid=10100122&file=1010012201-sanssymbole.csv" class="btn btn-default col-xs-11" title="10100122 Télécharger les données telles qu'affichées (sauf les symboles qui les accompagnent)" data-gc-analytics-download="statcan"><div class="row" style="display:inline-flex; width:105%">
+                            <div class="col-xs-2" style="margin-top: 4px; width:12.5%; padding-right: 45px">
+                                <span class="fa fa-file fa-4x" aria-hidden="true"></span>
+                            </div>
+                            <div class="col-xs-10" style="padding-top:5px; margin-left: 15px">
+                                <div class="row">
+                                    <h3 class="pull-left" style="margin-top: 9px; margin-bottom: 9px; margin-left:5px">
+                                            CSV</h3>
+                                </div>
+                                <div class="row">
+                                    <p class="pull-left" style="margin-bottom: 9px; margin-left:5px; text-align:left">
+                                                Télécharger les données telles qu'affichées<br/>(sauf les symboles qui les accompagnent).
+                                        </p>
+                                    </div>
+                            </div>
+                        </div></a></div>
+
+                <div class="row">
+                    <a id="downloadSymbolsSeparate" href="#?pid=10100122&file=1010012201-symbolessepares.csv" class="btn btn-default col-xs-11" title="10100122 Télécharger les données telles qu'affichées (symboles séparés)" data-gc-analytics-download="statcan"><div class="row" style="display:inline-flex; width:105%">
+                            <div class="col-xs-2" style="margin-top: 4px; width:12.5%; padding-right: 45px">
+                                <span class="fa fa-file fa-4x" aria-hidden="true"></span>
+                            </div>
+                            <div class="col-xs-10" style="padding-top:5px; margin-left: 15px">
+                                <div class="row">
+                                    <h3 class="pull-left" style="margin-top: 9px; margin-bottom: 9px; margin-left:5px">
+                                            CSV</h3>
+                                </div>
+                                <div class="row">
+                                    <p class="pull-left" style="margin-bottom: 9px; margin-left:5px; text-align:left">
+                                                Télécharger les données telles qu'affichées<br/>(symboles séparés).
+                                        </p>
+                                    </div>
+                            </div>
+                        </div></a></div>
+
+                <div class="row" id="downloadSelectedData">
+                        <a id="downloadDbLoading" href="/t1/tbl1/fr/dtl!downloadDbLoadingData-nonTraduit.action?pid=1010012201&amp;latestN=5&amp;startDate=&amp;endDate=&amp;csvLocale=fr&amp;selectedMembers=%5B%5B1%5D%2C%5B1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10%2C11%2C12%2C15%2C16%2C17%2C18%2C19%2C20%2C21%2C22%2C23%2C24%2C25%2C26%2C31%2C32%2C33%2C34%2C35%2C36%2C37%2C38%2C39%2C40%2C47%2C48%2C49%2C50%2C51%2C52%2C53%2C54%2C55%2C56%2C57%2C58%2C59%2C60%2C61%2C62%2C63%2C69%2C70%2C71%2C72%2C73%2C76%2C77%2C78%5D%5D&amp;checkedLevels=" class="btn btn-default col-xs-11" title="10100122 Télécharger les données sélectionnées (pour le chargement de la base de données)" data-gc-analytics-download="statcan"><div class="row" style="display:inline-flex; width:105%">
+                            <div class="col-xs-2" style="margin-top: 4px; width:12.5%; padding-right: 45px">
+                                <span class="fa fa-file fa-4x" aria-hidden="true"></span>
+                            </div>
+                            <div class="col-xs-10" style="padding-top:5px; margin-left: 15px">
+                                <div class="row">
+                                    <h3 class="pull-left" style="margin-top: 9px; margin-bottom: 9px; margin-left:5px">
+                                            CSV</h3>
+                                </div>
+                                <div class="row">
+                                    <p id="dbLoadingDataTitle" class="pull-left" style="margin-bottom: 9px; margin-left:5px; text-align:left">
+                                            Télécharger les données sélectionnées&nbsp;(pour le chargement de la base de données).
+                                    </p>
+                                </div>
+                                <div class="row">
+                                    <p id="divErrorMessage"></p>
+                                </div>
+                            </div>
+                        </div></a></div>
+
+                <div class="row">
+                    <a href="/t1/tbl1/fr/dtl!downloadCubeMetaData-nonTraduit.action?pid=1010012201&amp;csvLocale=fr" class="btn btn-default col-xs-11" title="10100122 Télécharger les informations de métadonnées de cube" data-gc-analytics-download="statcan"><div class="row" style="display:inline-flex; width:105%">
+                            <div class="col-xs-2" style="margin-top: 4px; width:12.5%; padding-right: 45px">
+                                <span class="fa fa-file fa-4x" aria-hidden="true"></span>
+                            </div>
+                            <div class="col-xs-10" style="padding-top:5px; margin-left: 15px">
+                                <div class="row">
+                                    <h3 class="pull-left" style="margin-top: 9px; margin-bottom: 9px; margin-left:5px">
+                                            CSV</h3>
+                                </div>
+                                <div class="row">
+                                    <p class="pull-left" style="margin-bottom: 9px; margin-left:5px; text-align:left">
+                                            Télécharger les informations de métadonnées de cube, ~50ko.
+                                    </p>
+                                </div>
+                            </div>
+                        </div></a></div>
+
+                <div class="row">
+                        <a data-gc-analytics-download='statcan' href="https://www150.statcan.gc.ca/n1/tbl/csv/10100122-fra.zip"
+                           class="btn btn-default col-xs-11" title="10100122Télécharger le tableau au complet">
+                            <div class="row" style="display:inline-flex; width:105%">
+                                <div class="col-xs-2" style="margin-top: 4px; width:12.5%; padding-right: 45px">
+                                    <span class="fa fa-file fa-4x" aria-hidden="true"></span>
+                                </div>
+                                <div class="col-xs-10" style="padding-top:5px; margin-left: 15px">
+                                    <div class="row">
+                                        <h3 class="pull-left" style="margin-top: 9px; margin-bottom: 9px; margin-left:5px">
+                                                CSV</h3>
+                                    </div>
+                                    <div class="row">
+                                        <p class="pull-left" style="margin-bottom: 9px; margin-left:5px; text-align:left">
+                                            Télécharger le tableau au complet
+                                                « Statistiques du marché financier, au dernier mercredi sauf indication contraire, Banque du Canada ».
+                                            </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="row">
+                            <a data-gc-analytics-download='statcan' href="https://www150.statcan.gc.ca/n1/tbl/sdmx/10100122-SDMX.zip" class="btn btn-default col-xs-11"
+                               title="10100122Télécharger le tableau au complet">
+                                <div class="row" style="display:inline-flex; width:105%">
+                                    <div class="col-xs-2" style="margin-top: 4px; width:12.5%; padding-right: 45px">
+                                        <span class="fa fa-file fa-4x" aria-hidden="true"></span>
+                                    </div>
+                                    <div class="col-xs-10" style="padding-top:5px; margin-left: 15px">
+                                        <div class="row">
+                                            <h3 class="pull-left" style="margin-top: 9px; margin-bottom: 9px; margin-left:5px; text-align:left">
+                                                SDMX</h3>
+                                        </div>
+                                        <div class="row">
+                                            <p class="pull-left" style="margin-bottom: 9px; margin-left:5px; text-align:left">T&eacute;l&eacute;charger le tableau au complet.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+        </div>
+        <div class="row" style="padding-left:15px">
+            Autres options pour acc&eacute;der aux donn&eacute;es :&nbsp;
+            <a href="http://www.statcan.gc.ca/fra/developpeurs?HPA=1" title="Développeurs" target="blank">D&eacute;veloppeurs</a></div>
+    </div>
+</section>
+
+<script type='text/javascript'>
+    function calculateDbLoadingFileSize(selectedMembers, refPeriodObject) {
+        // Multiple each dimension's member length
+        var dimNum = selectedMembers.length;
+        var memMultiple = 1;
+        for (var i = 0; i < dimNum; i++) {
+            memMultiple *= selectedMembers[i].length;
+        }
+
+        var numRefPeriods;
+        if (refPeriodObject.latestN != 0) {
+            numRefPeriods = refPeriodObject.latestN;
+        }
+        else {
+            // Get the ref start and end
+            var startDate = new Date(refPeriodObject.startDate);
+            var endDate = new Date(refPeriodObject.endDate);
+            startDate.setTime( startDate.getTime() + startDate.getTimezoneOffset()*60*1000 );
+            endDate.setTime( endDate.getTime() + endDate.getTimezoneOffset()*60*1000 );
+
+            // get the right interval and divider for each type of frequency
+            var frequencyValue = 6;
+            numRefPeriods = numberOfReferencePeriods(startDate, endDate, frequencyValue)
+        }
+
+        // calcualte the size estimate for the db downloading CSV file
+        var sizeOfEstimate = memMultiple * numRefPeriods * 200 / 1000 ;
+        var sizeInKB = sizeOfEstimate.toFixed(2);
+
+        return sizeInKB;
+    }
+
+    // Setup Vue instance to set the CSV download as display file size
+    let csvSizeLine = new Vue({
+        el: "#csvSizeLabel",
+        data: {
+            csvSize: "0"
+        }
+    });
+
+
+    $(document).ready(function () {
+        // When the page is ready, show the download link
+        $("#downloadButton").show();
+
+        // Handle the hyperlink click event
+        $("#downloadAsDisplay").click(function (event) {
+            exportSimpleTableCSV.apply(this, [event, '1010012201-fra.csv', false, false]);
+        });
+
+        $("#downloadWithoutSymbols").click(function (event) {
+            exportSimpleTableCSV.apply(this, [event, '1010012201-sanssymbole.csv', true, false]);
+        });
+
+        $("#downloadSymbolsSeparate").click(function (event) {
+            exportSimpleTableCSV.apply(this, [event, '1010012201-symbolessepares.csv', false, true]);
+        });
+
+        $("#download").click(function (event) {
+            var selectedMember;
+            var refPeriodObject = {latestN: 0, startDate: "", endDate: ""};
+
+            if (typeof action !== 'undefined' && action === "cv") {
+                // console.log("Action Name is " + action);
+                refPeriodObject = getCvRefPeriodInISOformat();
+                selectedMember = JSON.parse(getJsTreeCheckedIds());
+            }
+            else
+            {
+                // Multiple each dimension's member length
+                selectedMember = [[1],[1,2,3,4,5,6,7,8,9,10,11,12,15,16,17,18,19,20,21,22,23,24,25,26,31,32,33,34,35,36,37,38,39,40,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,69,70,71,72,73,76,77,78]];
+                refPeriodObject.startDate = "2025-08-01";
+                refPeriodObject.endDate = "2025-12-01";
+            }
+            var sizeInKB = calculateDbLoadingFileSize(selectedMember, refPeriodObject);
+            // put the size in the anchor element
+            var loadingText = "Télécharger les données sélectionnées";
+            $("a#downloadDbLoading p").text(loadingText + ", " + sizeInKB + "kB.")
+        });
+
+        $("#downloadSelectedData").click(function (event) {
+
+            var isIE = false || !!document.documentMode;
+            var urlLength = 471
+
+            if (isIE && urlLength > 2083) {
+                $("#divErrorMessage").text('IE ne peut executer votre requete, SVP essayer un autre navigateur.');
+                $("#divErrorMessage").css('color', 'red');
+            }
+        });
+
+    });
+
+    function openDownloadOverlay() {
+        $(document).trigger("open.wb-lbx", [
+            [
+                {
+                    src: "#downloadButtonOverlay",
+                    type: "inline"
+                }
+            ],
+            false,
+            [
+                "Image 1"
+            ]
+        ]);
+    }
+
+</script>
+</div>
+<div class="clear"></div><link rel="stylesheet" href="resources/font-awesome/css/font-awesome.min.css" />
+<link rel="stylesheet" href="resources/css/custom/simpleTable.css" />
+
+<script src="resources/js/simpleTable/simpleTableUtil23330b36b399e121d0388b1f7423bedfd0e8951e.js"></script>
+
+<div class="span-8" id="viewHtml">
+
+    <div style="display: flex; flex-direction: row;">
+        <div style="padding: 15px;">
+            Affichage  <span id="simpleRowCount"></span> &eacute;l&eacute;ments</div>
+        <div style="display: flex; flex-direction: row;">
+            <div><input style="width: 250px;" type="text" id="simpleFilter" class="form-control"></div>
+            <div style="padding-top: 7px;">
+                <button id="simpleFilterButton" class="btn  btn-sm">
+                    Filtrer</button>
+            </div>
+            <div>
+                <button id="resetDataButton" class="btn btn-primary btn-sm" style="margin-left: 5px;">
+                    R&eacute;initialiser</button>
+            </div>
+            <div id="viewDataFilter" style="padding: 15px;" class="hidden">
+                <span class="fa fa-exclamation-triangle text-warning fa-lg"></span>
+                <span class="bg-warning">
+                    Aucun résultat trouvé.</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="tableContainer">
+        <div id="cubeSimpleTable" class="cubeSimpleTable">
+            <table class="pub-table simpleTable dataTable" id="simpleTable">
+                <thead id="simpleTableHeader" class="simpleTableHeader"></thead>
+                <tbody id="simpleTableBody" class="simpleTableBody"></tbody>
+            </table>
+        </div>
+    </div>
+    <div class="errorMessage indent-medium margin-right-medium module-alert span-8" id="error-message-no-data" hidden>
+        <span v-html="errorText"></span>
+    </div>
+    <div id="symbolLegend"></div>
+    <br>
+
+    <div id="abbreviationsLink"></div>
+    <br>
+
+    <br><strong style="visibility: hidden;height: 0px;">Notes : </strong><br>
+    <div id="simpleFootnotes" style="visibility: hidden;height: 0px;"></div>
+</div>
+
+<script>
+    // These variables are defined in simpleTableUtil.js
+    tableTitle = "Statistiques du marché financier, au dernier mercredi sauf indication contraire, Banque du Canada";
+    separatorText = ";";
+    footnoteLabel = "Renvois:";
+    tableCorrectionLabel = "Corrections de tableau";
+    correctionFootnoteLabel = "Corrections";
+    informationLabel = "Renseignements";
+    symbolColumnText = "Symbole";
+    sortIconsTitleAsc = "activer pour trier la colonne ascendante";
+    sortIconsTitleDesc = "activer pour trier la colonne décroissant";
+    symbolLabel = "Légende des symboles :";
+    abbreviationsLinkText = "Liste d'abréviations et d'acronymes retrouvés dans plusieurs produits du recensement.";
+    abbreviationsNotes = "Remarques sur les abréviations :";
+    footNoteTitle = "Note de bas de page ";
+    viewDisplayType = 1;
+    hideRefPeriod = false;
+    flowDataEmptyErrorMessage = "Il n'y a pas de données pour les membres qui ont été sélectionnés.";
+    percentageChangeUOMLabel = "Variation en pourcentage";
+
+    $(document).ready(function () {
+        tableContainerElement = $(".tableContainer").clone();
+        prepareTable({"headers":{"columnHeaders":[{"name":"Géographie","meta":{"hasUOM":false,"intraSort":[],"isGeoType":true,"memberId":0,"parentId":0,"isReferencePeriod":false},"values":[{"value":"Canada","meta":{"hasUOM":false,"intraSort":[],"scalarFactorDesc":"","mapLink":" <a href=\"https://www150.statcan.gc.ca/g1/datatomap/index.html?language=FR&action=wf_identify&value={'layers':[{'values':['2016A000011124'],'id':'A0000'}]}\"target=\"_blank\" title=\"La carte suivante s'ouvrira dans un nouvel onglet ou une nouvelle fenêtre\">(carte)</a>","memberId":1,"parentId":0}}]},{"name":"Période de référence","meta":{"hasUOM":false,"intraSort":[],"isGeoType":false,"memberId":0,"parentId":0,"isReferencePeriod":true},"values":[{"value":"août 2025","meta":{"hasUOM":false,"intraSort":[],"mapLink":" ","memberId":20250801,"parentId":0}},{"value":"septembre 2025","meta":{"hasUOM":false,"intraSort":[],"mapLink":" ","memberId":20250901,"parentId":0}},{"value":"octobre 2025","meta":{"hasUOM":false,"intraSort":[],"mapLink":" ","memberId":20251001,"parentId":0}},{"value":"novembre 2025","meta":{"hasUOM":false,"intraSort":[],"mapLink":" ","memberId":20251101,"parentId":0}},{"value":"décembre 2025","meta":{"hasUOM":false,"intraSort":[],"mapLink":" ","memberId":20251201,"parentId":0}}]}],"rowHeaders":[{"value":"Taux","meta":{"hasUOM":true,"intraSort":["Taux officiel d'escompte, dernier mardi ou dernier jeudi","Taux officiel d'escompte","Taux d’intérêt administrés des banques à charte - Taux préférentiel (Terminé)","Banques à charte - taux des prêts à la consommation (Terminé)","Report ou déport (-) sur le dollar États-Unis au Canada : à 1 mois (Terminé)","Report ou déport (-) sur le dollar États-Unis au Canada : à 3 mois (Terminé)","Taux du papier de premier choix des sociétés non financières : à 1 mois (Terminé)","Taux du papier de premier choix des sociétés non financières : à 2 mois (Terminé)","Taux du papier de premier choix des sociétés non financières : à 3 mois (Terminé)","Acceptations bancaires : à 1 mois (Terminé)","Acceptations bancaires : à 2 mois (Terminé)","Acceptations bancaires : à 3 mois (Terminé)","Taux des fonds à un jour, moyenne sur 7 jours","Taux des prêts au jour le jour (taux de clôture, moyenne hebdomaire) (Terminé)","Quelques rendements d'obligations types du gouvernement canadien : à 2 ans","Quelques rendements d'obligations types du gouvernement canadien : à 3 ans","Quelques rendements d'obligations types du gouvernement canadien : à 5 ans","Quelques rendements d'obligations types du gouvernement canadien : à 7 ans","Quelques rendements d'obligations types du gouvernement canadien : à 10 ans","Quelques rendements d'obligations types du gouvernement canadien : à long terme","Quelques rendements d'obligations types du gouvernement canadien : de 1 à 3 ans","Quelques rendements d'obligations types du gouvernement canadien : de 3 à 5 ans","Quelques rendements d'obligations types du gouvernement canadien : de 5 à 10 ans","Quelques rendements d'obligations types du gouvernement canadien : de plus de 10 ans","Banques à charte - dépôts à terme de 90 jours (Terminé)","Banques à charte - prêts hypothécaires ordinaires : à 1 an (Terminé)","Banques à charte - prêts hypothécaires ordinaires : à 3 ans (Terminé)","Banques à charte - prêts hypothécaires ordinaires : à 5 ans (Terminé)","Banques à charte - dépôts à 5 ans des particuliers (Terminé)","Banques à charte - comptes d'épargne à intérêt quotidien (soldes supérieurs à 100 000 $) (Terminé)","Banques à charte - dépôts d'épargne non transférables par chèque (Terminé)","Banques à charte - Certificats de placement garantis : à 1 an (Terminé)","Banques à charte - Certificats de placement garantis : à 3 an (Terminé)","Banques à charte - Certificats de placement garantis : à 5 ans (Terminé)","Adjudication de Bons du trésor - rendement moyen : à 1 mois","Adjudication de Bons du trésor - rendement moyen : à 3 mois","Adjudication de Bons du trésor - rendement moyen : à 3 mois, moyenne des valeurs","Adjudication de Bons du trésor - rendement moyen : à 6 mois","Adjudication de Bons du trésor - rendement moyen : à 1 an","Adjudication de Bons du trésor - montant adjugé : à 1 mois","Adjudication de Bons du trésor - montant adjugé : à 3 mois","Adjudication de Bons du trésor - montant adjugé : à 6 mois","Adjudication de Bons du trésor - montant adjugé : à 1 an","Adjudication de Bons du trésor - montant arrivant à échéance","Bons du trésor : à 1 mois","Bons du trésor : à 2 mois","Bons du trésor : à 3 mois","Bons du trésor : à 6 mois","Bons du trésor : à 1 an","Obligations à long terme à rendement réel","Rendements moyens des obligations négociables du gouvernement canadien, moyenne des mercredis : de 1 à 3 ans","Rendements moyens des obligations négociables du gouvernement canadien, moyenne des mercredis : de 3 à 5 ans","Rendements moyens des obligations négociables du gouvernement canadien, moyenne des mercredis : de 5 à 10 ans","Rendements moyens des obligations négociables du gouvernement canadien, moyenne des mercredis : de plus de 10 ans","Taux moyen des prêts hypothécaires à l'habitation : à 5 ans (Terminé)","Banque à charte - taux des dépôts d'épargne personnel transférables par chèque (Terminé)","Étart, change à terme compris : entre les Bons du trésor à 3 mois au Canada et aux États-Unis (Terminé)","Étart, change à terme compris : entre le papier à court terme à 3 mois au Canada et aux États-Unis (Terminé)","Premier coupon des obligations d'épargne du Canada (Terminé)"],"memberId":0,"parentId":0,"isReferencePeriod":false}}]},"rows":[{"values":[{"value":"Taux officiel d'escompte, dernier mardi ou dernier jeudi","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":1,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"3.0","meta":{"formattedValue":"3,00","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"2.75","meta":{"formattedValue":"2,75","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.5","meta":{"formattedValue":"2,50","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.5","meta":{"formattedValue":"2,50","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Taux officiel d'escompte","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":2,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"3.0","meta":{"formattedValue":"3,00","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.75","meta":{"formattedValue":"2,75","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.75","meta":{"formattedValue":"2,75","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.5","meta":{"formattedValue":"2,50","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.5","meta":{"formattedValue":"2,50","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Taux d’intérêt administrés des banques à charte - Taux préférentiel (Terminé)","meta":{"intraSort":[],"footnotes":["3","4"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":3,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Banques à charte - taux des prêts à la consommation (Terminé)","meta":{"intraSort":[],"footnotes":["3","4"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":4,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Report ou déport (-) sur le dollar États-Unis au Canada : à 1 mois (Terminé)","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":5,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Report ou déport (-) sur le dollar États-Unis au Canada : à 3 mois (Terminé)","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":6,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Taux du papier de premier choix des sociétés non financières : à 1 mois (Terminé)","meta":{"intraSort":[],"footnotes":["5","6"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":7,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Taux du papier de premier choix des sociétés non financières : à 2 mois (Terminé)","meta":{"intraSort":[],"footnotes":["5","6"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":8,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Taux du papier de premier choix des sociétés non financières : à 3 mois (Terminé)","meta":{"intraSort":[],"footnotes":["5","6"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":9,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Acceptations bancaires : à 1 mois (Terminé)","meta":{"intraSort":[],"footnotes":["6","7"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":10,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Acceptations bancaires : à 2 mois (Terminé)","meta":{"intraSort":[],"footnotes":["6","7"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":11,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Acceptations bancaires : à 3 mois (Terminé)","meta":{"intraSort":[],"footnotes":["6","7"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":12,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Taux des fonds à un jour, moyenne sur 7 jours","meta":{"intraSort":[],"footnotes":["8"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":15,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.7598","meta":{"formattedValue":"2,7598","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.479","meta":{"formattedValue":"2,4790","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.5001","meta":{"formattedValue":"2,5001","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.2339","meta":{"formattedValue":"2,2339","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.2711","meta":{"formattedValue":"2,2711","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Taux des prêts au jour le jour (taux de clôture, moyenne hebdomaire) (Terminé)","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":16,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Quelques rendements d'obligations types du gouvernement canadien : à 2 ans","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":17,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.69","meta":{"formattedValue":"2,69","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.45","meta":{"formattedValue":"2,45","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.43","meta":{"formattedValue":"2,43","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.4","meta":{"formattedValue":"2,40","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.58","meta":{"formattedValue":"2,58","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Quelques rendements d'obligations types du gouvernement canadien : à 3 ans","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":18,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.7","meta":{"formattedValue":"2,70","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.46","meta":{"formattedValue":"2,46","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.44","meta":{"formattedValue":"2,44","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.39","meta":{"formattedValue":"2,39","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.57","meta":{"formattedValue":"2,57","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Quelques rendements d'obligations types du gouvernement canadien : à 5 ans","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":19,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.95","meta":{"formattedValue":"2,95","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.73","meta":{"formattedValue":"2,73","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.73","meta":{"formattedValue":"2,73","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.72","meta":{"formattedValue":"2,72","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.96","meta":{"formattedValue":"2,96","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Quelques rendements d'obligations types du gouvernement canadien : à 7 ans","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":20,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"3.15","meta":{"formattedValue":"3,15","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.88","meta":{"formattedValue":"2,88","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.88","meta":{"formattedValue":"2,88","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.85","meta":{"formattedValue":"2,85","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.11","meta":{"formattedValue":"3,11","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Quelques rendements d'obligations types du gouvernement canadien : à 10 ans","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":21,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"3.45","meta":{"formattedValue":"3,45","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.2","meta":{"formattedValue":"3,20","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.15","meta":{"formattedValue":"3,15","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.13","meta":{"formattedValue":"3,13","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.42","meta":{"formattedValue":"3,42","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Quelques rendements d'obligations types du gouvernement canadien : à long terme","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":22,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"3.88","meta":{"formattedValue":"3,88","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.67","meta":{"formattedValue":"3,67","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.59","meta":{"formattedValue":"3,59","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.59","meta":{"formattedValue":"3,59","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.85","meta":{"formattedValue":"3,85","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Quelques rendements d'obligations types du gouvernement canadien : de 1 à 3 ans","meta":{"intraSort":[],"footnotes":["9"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":23,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.7","meta":{"formattedValue":"2,70","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.46","meta":{"formattedValue":"2,46","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.43","meta":{"formattedValue":"2,43","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.39","meta":{"formattedValue":"2,39","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.55","meta":{"formattedValue":"2,55","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Quelques rendements d'obligations types du gouvernement canadien : de 3 à 5 ans","meta":{"intraSort":[],"footnotes":["9"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":24,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.9","meta":{"formattedValue":"2,90","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.67","meta":{"formattedValue":"2,67","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.67","meta":{"formattedValue":"2,67","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.64","meta":{"formattedValue":"2,64","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.9","meta":{"formattedValue":"2,90","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Quelques rendements d'obligations types du gouvernement canadien : de 5 à 10 ans","meta":{"intraSort":[],"footnotes":["9"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":25,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"3.23","meta":{"formattedValue":"3,23","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.99","meta":{"formattedValue":"2,99","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.96","meta":{"formattedValue":"2,96","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.94","meta":{"formattedValue":"2,94","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.24","meta":{"formattedValue":"3,24","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Quelques rendements d'obligations types du gouvernement canadien : de plus de 10 ans","meta":{"intraSort":[],"footnotes":["9"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":26,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"3.82","meta":{"formattedValue":"3,82","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.59","meta":{"formattedValue":"3,59","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.51","meta":{"formattedValue":"3,51","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.49","meta":{"formattedValue":"3,49","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.8","meta":{"formattedValue":"3,80","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Banques à charte - dépôts à terme de 90 jours (Terminé)","meta":{"intraSort":[],"footnotes":["3","4"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":31,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Banques à charte - prêts hypothécaires ordinaires : à 1 an (Terminé)","meta":{"intraSort":[],"footnotes":["3","4"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":32,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Banques à charte - prêts hypothécaires ordinaires : à 3 ans (Terminé)","meta":{"intraSort":[],"footnotes":["3","4"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":33,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Banques à charte - prêts hypothécaires ordinaires : à 5 ans (Terminé)","meta":{"intraSort":[],"footnotes":["3","4"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":34,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Banques à charte - dépôts à 5 ans des particuliers (Terminé)","meta":{"intraSort":[],"footnotes":["3","4"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":35,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Banques à charte - comptes d'épargne à intérêt quotidien (soldes supérieurs à 100 000 $) (Terminé)","meta":{"intraSort":[],"footnotes":["3","4"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":36,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Banques à charte - dépôts d'épargne non transférables par chèque (Terminé)","meta":{"intraSort":[],"footnotes":["3","4"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":37,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Banques à charte - Certificats de placement garantis : à 1 an (Terminé)","meta":{"intraSort":[],"footnotes":["3","4"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":38,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Banques à charte - Certificats de placement garantis : à 3 an (Terminé)","meta":{"intraSort":[],"footnotes":["3","4"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":39,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Banques à charte - Certificats de placement garantis : à 5 ans (Terminé)","meta":{"intraSort":[],"footnotes":["3","4"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":40,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Adjudication de Bons du trésor - rendement moyen : à 1 mois","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":77,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Adjudication de Bons du trésor - rendement moyen : à 3 mois","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":47,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.661","meta":{"formattedValue":"2,661","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.433","meta":{"formattedValue":"2,433","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.328","meta":{"formattedValue":"2,328","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.218","meta":{"formattedValue":"2,218","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.192","meta":{"formattedValue":"2,192","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Adjudication de Bons du trésor - rendement moyen : à 3 mois, moyenne des valeurs","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":48,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.666","meta":{"formattedValue":"2,666","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.486","meta":{"formattedValue":"2,486","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.36","meta":{"formattedValue":"2,360","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.222","meta":{"formattedValue":"2,222","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.191","meta":{"formattedValue":"2,191","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Adjudication de Bons du trésor - rendement moyen : à 6 mois","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":49,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.674","meta":{"formattedValue":"2,674","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.438","meta":{"formattedValue":"2,438","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.347","meta":{"formattedValue":"2,347","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.269","meta":{"formattedValue":"2,269","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.283","meta":{"formattedValue":"2,283","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Adjudication de Bons du trésor - rendement moyen : à 1 an","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":50,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.683","meta":{"formattedValue":"2,683","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.436","meta":{"formattedValue":"2,436","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.361","meta":{"formattedValue":"2,361","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.359","meta":{"formattedValue":"2,359","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.432","meta":{"formattedValue":"2,432","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Adjudication de Bons du trésor - montant adjugé : à 1 mois","meta":{"intraSort":[],"uom":"1","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":78,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Adjudication de Bons du trésor - montant adjugé : à 3 mois","meta":{"intraSort":[],"uom":"1","indentLevel":"0","scalarFactorDesc":" (x 1 000 000)","mapLink":" ","memberId":51,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"17600.0","meta":{"formattedValue":"17 600","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"14600.0","meta":{"formattedValue":"14 600","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"14600.0","meta":{"formattedValue":"14 600","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"12800.0","meta":{"formattedValue":"12 800","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"9800.0","meta":{"formattedValue":"9 800","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}}]},{"values":[{"value":"Adjudication de Bons du trésor - montant adjugé : à 6 mois","meta":{"intraSort":[],"uom":"1","indentLevel":"0","scalarFactorDesc":" (x 1 000 000)","mapLink":" ","memberId":52,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"6200.0","meta":{"formattedValue":"6 200","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"5200.0","meta":{"formattedValue":"5 200","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"5200.0","meta":{"formattedValue":"5 200","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"4600.0","meta":{"formattedValue":"4 600","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"3600.0","meta":{"formattedValue":"3 600","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}}]},{"values":[{"value":"Adjudication de Bons du trésor - montant adjugé : à 1 an","meta":{"intraSort":[],"uom":"1","indentLevel":"0","scalarFactorDesc":" (x 1 000 000)","mapLink":" ","memberId":53,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"6200.0","meta":{"formattedValue":"6 200","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"5200.0","meta":{"formattedValue":"5 200","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"5200.0","meta":{"formattedValue":"5 200","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"4600.0","meta":{"formattedValue":"4 600","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"3600.0","meta":{"formattedValue":"3 600","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}}]},{"values":[{"value":"Adjudication de Bons du trésor - montant arrivant à échéance","meta":{"intraSort":[],"uom":"1","indentLevel":"0","scalarFactorDesc":" (x 1 000 000)","mapLink":" ","memberId":76,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"30100.0","meta":{"formattedValue":"30 100","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"23800.0","meta":{"formattedValue":"23 800","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"25400.0","meta":{"formattedValue":"25 400","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"28200.0","meta":{"formattedValue":"28 200","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}},{"value":"24000.0","meta":{"formattedValue":"24 000","intraSort":[],"uom":"1","reference":"","scalarFactorDesc":"6","memberId":0,"parentId":0}}]},{"values":[{"value":"Bons du trésor : à 1 mois","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":54,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.66","meta":{"formattedValue":"2,66","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.41","meta":{"formattedValue":"2,41","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.27","meta":{"formattedValue":"2,27","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.23","meta":{"formattedValue":"2,23","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.09","meta":{"formattedValue":"2,09","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Bons du trésor : à 2 mois","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":55,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.65","meta":{"formattedValue":"2,65","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.42","meta":{"formattedValue":"2,42","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.25","meta":{"formattedValue":"2,25","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.16","meta":{"formattedValue":"2,16","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.16","meta":{"formattedValue":"2,16","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Bons du trésor : à 3 mois","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":56,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.66","meta":{"formattedValue":"2,66","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.42","meta":{"formattedValue":"2,42","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.23","meta":{"formattedValue":"2,23","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.16","meta":{"formattedValue":"2,16","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.15","meta":{"formattedValue":"2,15","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Bons du trésor : à 6 mois","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":57,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.66","meta":{"formattedValue":"2,66","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.41","meta":{"formattedValue":"2,41","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.26","meta":{"formattedValue":"2,26","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.2","meta":{"formattedValue":"2,20","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.24","meta":{"formattedValue":"2,24","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Bons du trésor : à 1 an","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":58,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.67","meta":{"formattedValue":"2,67","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.42","meta":{"formattedValue":"2,42","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.32","meta":{"formattedValue":"2,32","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.29","meta":{"formattedValue":"2,29","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.38","meta":{"formattedValue":"2,38","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Obligations à long terme à rendement réel","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":59,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"1.84","meta":{"formattedValue":"1,84","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"1.71","meta":{"formattedValue":"1,71","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"1.64","meta":{"formattedValue":"1,64","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"1.62","meta":{"formattedValue":"1,62","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"1.87","meta":{"formattedValue":"1,87","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Rendements moyens des obligations négociables du gouvernement canadien, moyenne des mercredis : de 1 à 3 ans","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":60,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.7","meta":{"formattedValue":"2,70","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.53","meta":{"formattedValue":"2,53","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.44","meta":{"formattedValue":"2,44","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.43","meta":{"formattedValue":"2,43","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.54","meta":{"formattedValue":"2,54","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Rendements moyens des obligations négociables du gouvernement canadien, moyenne des mercredis : de 3 à 5 ans","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":61,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"2.9","meta":{"formattedValue":"2,90","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.73","meta":{"formattedValue":"2,73","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.64","meta":{"formattedValue":"2,64","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.68","meta":{"formattedValue":"2,68","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.87","meta":{"formattedValue":"2,87","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Rendements moyens des obligations négociables du gouvernement canadien, moyenne des mercredis : de 5 à 10 ans","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":62,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"3.21","meta":{"formattedValue":"3,21","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.04","meta":{"formattedValue":"3,04","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.94","meta":{"formattedValue":"2,94","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"2.98","meta":{"formattedValue":"2,98","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.21","meta":{"formattedValue":"3,21","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Rendements moyens des obligations négociables du gouvernement canadien, moyenne des mercredis : de plus de 10 ans","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":63,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"3.76","meta":{"formattedValue":"3,76","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.61","meta":{"formattedValue":"3,61","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.54","meta":{"formattedValue":"3,54","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.53","meta":{"formattedValue":"3,53","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}},{"value":"3.77","meta":{"formattedValue":"3,77","intraSort":[],"uom":"0","reference":"","scalarFactorDesc":"0","memberId":0,"parentId":0}}]},{"values":[{"value":"Taux moyen des prêts hypothécaires à l'habitation : à 5 ans (Terminé)","meta":{"intraSort":[],"footnotes":["10","11"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":69,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Banque à charte - taux des dépôts d'épargne personnel transférables par chèque (Terminé)","meta":{"intraSort":[],"footnotes":["4","12"],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":70,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Étart, change à terme compris : entre les Bons du trésor à 3 mois au Canada et aux États-Unis (Terminé)","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":71,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Étart, change à terme compris : entre le papier à court terme à 3 mois au Canada et aux États-Unis (Terminé)","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":72,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]},{"values":[{"value":"Premier coupon des obligations d'épargne du Canada (Terminé)","meta":{"intraSort":[],"uom":"0","indentLevel":"0","scalarFactorDesc":"","mapLink":" ","memberId":73,"parentId":0,"isHeader":true,"isReferencePeriod":false}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}},{"value":"0.0","meta":{"formattedValue":"..","intraSort":[],"uom":"0","reference":"t","scalarFactorDesc":"-1","memberId":0,"parentId":0}}]}],"footnotes":[{"id":"1","value":"La valeur \"-99999\" signifie qu'il n'y a pas de tranactions.","meta":{"intraSort":[],"memberId":0,"parentId":0}},{"id":"2","value":"Scotia Capital Inc. fournit sur demande la liste des obligations retenus pour le calcul des taux de rendement.","meta":{"intraSort":[],"memberId":0,"parentId":0}},{"id":"3","value":"Les taux les plus représentatifs offerts par les principales banque à charte.","meta":{"intraSort":[],"memberId":0,"parentId":0}},{"id":"4","value":"Terminé le 1er octobre 2019. Pour de plus amples renseignements, consulter le <a href=\"https://www.banqueducanada.ca/2019/08/changements-apportes-a-la-publication-aux-taux-dinteret/\">site Web</a> de la Banque du Canada.","meta":{"intraSort":[],"memberId":0,"parentId":0}},{"id":"5","value":"Jusqu'à avril 1973, les taux sont des moyennes des taux affichés par les principales companies financières présentes sur le marché. De juillet 1966 à mars 1973, il s'agit de moyennes pondérées par l'encours du papier de chacune des sociétés recensées; auparavant, les moyennes n'étaient pas pondérées. Entre mars 1973 et février 1979, les taux indiqués sont les meilleurs estimations, établies par la Banque du Canada, des taux pratiqués par les principales compagnies financières emprunteuses.","meta":{"intraSort":[],"memberId":0,"parentId":0}},{"id":"6","value":"À compter de janvier 2019, la Banque du Canada ne publiera plus les taux quotidiens, hebdomadaires et mensuels du papier commercial de premier choix et des acceptations bancaires. Les taux des acceptations bancaires à un mois et à trois mois, fondés sur les transactions, seront publiés, à des fins d’information seulement, dans le site de L’Organisme canadien de réglementation du commerce des valeurs mobilières (<a href=\"http://www.ocrcvm.ca/industry/marketmonitoringanalysis/Pages/BA-Rate.aspx\">OCRCVM</a>) avec un décalage. Les <a href=\"https://www.banqueducanada.ca/taux/taux-dinteret/\">données historiques sur ces taux</a> resteront accessibles dans le site Web de la Banque du Canada.","meta":{"intraSort":[],"memberId":0,"parentId":0}},{"id":"7","value":"La moyenne des taux acheteur et vendeur les plus représentatifs.","meta":{"intraSort":[],"memberId":0,"parentId":0}},{"id":"8","value":"Les taux sont une moyenne estimative pour la semaine se terminant à la date indiquée, calculée par la Banque du Canada, des taux auxquels les courtiers en valeur mobilières ont pu obtenir la plupart des avances à un jour nécessaires au financement de leurs stocks de titres à court terme. En sont exclus les prêts au jour le jour octroyés par les banques à charte et les prises en pension de la Banque du Canada.","meta":{"intraSort":[],"memberId":0,"parentId":0}},{"id":"9","value":"Les rendements sont ceux des titres libellés en dollars canadiens émis par le gouvernement. Les obligations d'épargne du Canada et les émissions à échéance prorogeable sont exclues du calcul. Cependant, certaines émissions à échéance prorogeable sont inclues avant 1975. Les rendements sont calculés à l'aide de la moyenne des cours acheteur et vendeur à la clôture du dernier mercredi du mois.","meta":{"intraSort":[],"memberId":0,"parentId":0}},{"id":"10","value":"Avant 1978, les taux représentent une moyenne mensuelle des taux d'intéret pratiqués par un certain nombre de prêteurs importants, y compris les banques à charte pour ce qui est des prêts hypothécaires à l'habitation. Ces taux sont calculés au milieu du mois. Pour les années allant de 1967 à 1970, les taux moyens indiqués comprennent les taux des prêts hypothécaires à 25 ans. Avant 1967, les taux moyens représentent exclusivement des taux de prêts hypothécaires à 25 ans.","meta":{"intraSort":[],"memberId":0,"parentId":0}},{"id":"11","value":"Depuis décembre 2017, la série v122497 a été terminée. Les données sont disponibles dans le tableau CANSIM 027-0015 « Société canadienne d'hypothèques et de logement, taux des prêts hypothécaires ordinaires, terme de 5 ans » de Statistique Canada.","meta":{"intraSort":[],"memberId":0,"parentId":0}},{"id":"12","value":"En fin de mois.","meta":{"intraSort":[],"memberId":0,"parentId":0}}],"correctionFootnotes":[],"legend":[{"id":"..","value":"indisponible pour une période de référence précise","meta":{"intraSort":[],"isReferenceType":true,"memberId":0,"parentId":0}}],"uomLabels":[{"id":"0","value":"Pourcent","meta":{"intraSort":[],"memberId":0,"parentId":0}},{"id":"1","value":"Dollars","meta":{"intraSort":[],"memberId":0,"parentId":0}}],"geoAttrIballs":[],"dimensionIndexForLockedLevel":null,"profileView":false,"viewSortable":false,"scrollable":false,"hasAbbreviationsLink":false,"abbreviationsLink":null,"footnoteRenewStartId":2,"rowMapForScalarFactor":{"22":"","23":"","24":"","47":"","25":"","48":"","26":"","49":"","50":"","51":" (x 1 000 000)","52":" (x 1 000 000)","53":" (x 1 000 000)","76":" (x 1 000 000)","54":"","55":"","56":"","57":"","58":"","59":"","15":"","17":"","18":"","19":"","1":"","2":"","60":"","61":"","62":"","63":"","20":"","21":""},"colMapForScalarFactor":{},"scalarFactorAtViewLevel":false});
+    });
+
+    window.addEventListener("resize", function() {
+        setContainerDimensions();
+    });
+
+    let errMsgNoData = new Vue({
+        el: "#error-message-no-data",
+        data: {
+            errorText: ""
+        }
+    });
+
+</script><div id="citeInfo">
+<strong>Comment citer le produit :</strong>
+
+
+
+Statistique Canada.
+<a href="/t1/tbl1/fr/tv.action?pid=1010012201"><span>Tableau</span>
+        10-10-0122-01&nbsp;
+        Statistiques du march&eacute; financier, au dernier mercredi sauf indication contraire, Banque du Canada</a></div>
+
+<div id="doiInfo">
+
+    <strong><span>DOI :</span></strong>
+        <a href="https://doi.org/10.25318/1010012201-fra"><span>https://doi.org/10.25318/1010012201-fra</span></a><script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.25318/1010012201-fra",
+        "name": "Statistiques du marché financier, au dernier mercredi sauf indication contraire, Banque du Canada",
+        "alternateName": "1010012201",
+        "description": "Ce tableau contient 71 séries. Les données commencent en 1934 (il n'y a pas nécessairement de données pour toutes les années pour l'ensemble des combinaisons). Ce tableau contient des données telles que décrites par les dimensions suivantes (Les combinaisons ne sont pas toutes disponibles) : Géographie (1 élément : Canada), Taux (71 éléments : Taux officiel d'escompte, dernier mardi ou dernier jeudi; Taux officiel d'escompte; Taux d'intérêt administrés des banques à charte - taux de base prêts aux entreprises; Banques à charte - taux des prêts à la consommation; ...).",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1010012201",
+        "mainEntityOfPage": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1010012201",
+        "inLanguage": "fr",
+        "sameAs": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1010012201",
+        "keywords": "",
+        "about": ["Autorités monétaires", "Marchés financiers"],
+        "isBasedOn": "http://www23.statcan.gc.ca/imdb/p2SV_f.pl?Function=getSurvey&SDDS=7502",
+        "datePublished": "2026-01-08",
+        "spatialCoverage": {
+          "@type": "Place",
+          "name": "Canada"
+        },
+        "distribution": [
+            {
+              "@type": "DataDownload",
+              "encodingFormat": "CSV",
+              "contentUrl": "https://www150.statcan.gc.ca/n1/tbl/csv/10100122-fra.zip"
+            },
+            {
+              "@type": "DataDownload",
+              "encodingFormat": "HTML",
+              "contentUrl": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1010012201"
+            }
+        ],
+        "license": "https://www.statcan.gc.ca/fr/avis/licence-ouverte",
+        "isAccessibleForFree": true,
+        "creator": {
+            "@type": "Organization",
+            "url": "https://www.statcan.gc.ca/fr/debut",
+            "name": "Gouvernement du Canada, Statistique Canada"
+        },
+       "publisher": {
+            "@type": "Organization",
+            "@id": "https://www.wikidata.org/entity/Q1155740",
+            "url": "https://www.statcan.gc.ca/fr/debut",
+            "name": "Gouvernement du Canada, Statistique Canada",
+            "sameAs":  [
+              "https://fr.wikipedia.org/wiki/Statistique_Canada",
+              "https://x.com/statcan_fra",
+              "https://www.facebook.com/statistiquecanada",
+              "https://www.youtube.com/StatistiqueCanada",
+              "https://www.instagram.com/statcan_fra",
+              "https://ca.linkedin.com/company/statcan",
+              "https://www.reddit.com/user/StatCanada"]
+        }
+    }
+</script>
+</div>
+
+<div class="clear"></div>
+<br/>
+<div class="panel-pane pane-ndm-crosswalk mrgn-bttm-lg"><div class="pane-content"><section class="block block-ndm-plugins clearfix block-ndm-crosswalk"><div class="form-group"><h2>Information connexe</h2><details><summary>Source (Enquêtes et programmes statistiques)</summary><ul><li><a href="http://www23.statcan.gc.ca/imdb/p2SV_f.pl?Function=getSurvey&SDDS=7502" title="Banque du Canada">Banque du Canada</a></li></ul></details><details><summary>Sujets et mots-clés</summary><h3>Sujets</h3><ul><li><a href="https://www.statcan.gc.ca/fr/sujets-debut/gouvernement" title="Gouvernement">Gouvernement</a><ul><a href="http://npndmnavp2.stcpaz.statcan.gc.ca/n1/fr/sujets/gouvernement/autorites_monetaires" title="Autorités monétaires">Autorités monétaires</a><ul></ul></li></ul></li><li><a href="https://www.statcan.gc.ca/fr/sujets-debut/rendement_des_entreprises_et_propriete" title="Rendement des entreprises et propriété">Rendement des entreprises et propriété</a><ul><a href="http://npndmnavp2.stcpaz.statcan.gc.ca/n1/fr/sujets/rendement_des_entreprises_et_propriete/etats_financiers_et_rendement" title="États financiers et rendement">États financiers et rendement</a><ul><li><a href="http://npndmnavp2.stcpaz.statcan.gc.ca/n1/fr/sujets/rendement_des_entreprises_et_propriete/etats_financiers_et_rendement/marches_financiers" title="Marchés financiers">Marchés financiers</a></li></ul></li></ul></li></ul></details></div>
+</section></div></div></form>
+
+
+<script type="text/javascript">
+    let contextPath = '/tbl1';
+</script>
+<div class="pagedetails">
+	<dl id="wb-dtmd">
+		<dt>Date de modification&#160;:&#32;</dt>
+		<dd><time property="dateModified">2026-01-22</time></dd>
+	</dl>
+</div>
+</main><footer id="wb-info">
+	<h2 class="wb-inv">À propos de ce site</h2>
+	<div class="gc-contextual">
+		<div class="container">
+			<nav>
+				<h3>Statistique Canada</h3>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://www.statcan.gc.ca/fr/reference/centreref/index">Contactez StatCan</a></li>
+					<li><a href="https://www.statcan.gc.ca/fr/confiance">Centre de confiance</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+	<div class="gc-main-footer">
+		<div class="container">
+			<nav>
+				<h3>Gouvernement du Canada</h3>
+			<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://www.canada.ca/fr/contact.html">Toutes les coordonnées</a></li>
+				<li><a href="https://www.canada.ca/fr/gouvernement/min.html">Ministères et organismes</a></li>
+					<li><a href="https://www.canada.ca/fr/gouvernement/systeme.html">À propos du gouvernement</a></li>
+				</ul>
+				<h4><span class="wb-inv">Thèmes et sujets</span></h4>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://www.canada.ca/fr/services/emplois.html">Emplois</a></li>
+					<li><a href="https://www.canada.ca/fr/services/immigration-citoyennete.html">Immigration et citoyenneté</a></li>
+					<li><a href="https://voyage.gc.ca/">Voyage et tourisme</a></li>
+					<li><a href="https://www.canada.ca/fr/services/entreprises.html">Entreprises</a></li>
+					<li><a href="https://www.canada.ca/fr/services/prestations.html">Prestations</a></li>
+					<li><a href="https://www.canada.ca/fr/services/sante.html">Santé</a></li>
+					<li><a href="https://www.canada.ca/fr/services/impots.html">Impôts</a></li>
+					<li><a href="https://www.canada.ca/fr/services/environnement.html">Environnement et ressources naturelles</a></li>
+					<li><a href="https://www.canada.ca/fr/services/defense.html">Sécurité nationale et défense</a></li>
+					<li><a href="https://www.canada.ca/fr/services/culture.html">Culture, histoire et sport</a></li>
+					<li><a href="https://www.canada.ca/fr/services/police.html">Services de police, justice et urgences</a></li>
+					<li><a href="https://www.canada.ca/fr/services/transport.html">Transport et infrastructure</a></li>
+					<li><a href="https://www.international.gc.ca/world-monde/index.aspx?lang=fra">Le Canada et le monde</a></li>
+					<li><a href="https://www.canada.ca/fr/services/finance.html">Argent et finance</a></li>
+					<li><a href="https://www.canada.ca/fr/services/science.html">Science et innovation</a></li>
+					<li><a href="https://www.canada.ca/fr/services/autochtones.html">Autochtones</a></li>
+					<li><a href="https://www.canada.ca/fr/services/veterans.html">Vétérans et militaires</a></li>
+					<li><a href="https://www.canada.ca/fr/services/jeunesse.html">Jeunesse</a></li>
+			</ul>
+		</nav>
+	</div>
+	</div>
+	<div class="gc-sub-footer">
+		<div class="container d-flex align-items-center">
+			<nav>
+				<h3 class="wb-inv">Organisation du gouvernement du Canada</h3>
+					<ul>
+						<li><a href="https://www.canada.ca/fr/sociaux.html">Médias sociaux</a></li>
+						<li><a href="https://www.canada.ca/fr/mobile.html">Applications mobiles</a></li>
+						<li><a href="https://www.canada.ca/fr/gouvernement/a-propos.html">À propos de Canada.ca</a></li>
+					<li><a href="https://www.statcan.gc.ca/fr/reference/avis">Avis</a></li>
+					<li><a href="https://www.statcan.gc.ca/fr/reference/privee">Confidentialité</a></li>
+					</ul>
+				</nav>
+			<div class="wtrmrk align-self-end">
+				<img src="/t1/wet-boew4b/assets/wmms-blk.svg" alt="Symbole du gouvernement du Canada" />
+			</div>
+		</div>
+	</div>
+</footer>
+
+<!--[if gte IE 9 | !IE ]><!-->
+<script src="/t1/wet-boew4b/js/wet-boew.min.js"></script>
+<script src="/t1/wet-boew4b/js/theme.min.js"></script>
+<!--<![endif]-->
+<!--[if lt IE 9]>
+<script src="/t1/wet-boew4b/js/ie8-wet-boew2.min.js"></script>
+<![endif]-->
+<!-- LiveZilla Script BEGIN -->
+<script type="text/javascript">
+	var lz_data = {overwrite:false,language:'fr'};
+</script>
+<script type="text/javascript" id="0671342afd1f122f4891265fc94236c1" src="https://www.statcan.gc.ca/livechat/script.php?id=0671342afd1f122f4891265fc94236c1" defer></script> 
+<!-- LiveZilla Script END --> 
+<!-- InvitationManager -->
+<script src="/t1/wet-boew4b/invitation-manager/Overlay.js"></script>
+<script src="/t1/wet-boew4b/invitation-manager/InvitationManager.js"></script>
+<!-- End InvitationManager -->
+<script type="text/javascript">_satellite.pageBottom();</script>
+</body>
+</html>

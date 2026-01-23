@@ -235,6 +235,7 @@ def main():
     parser.add_argument("--element", required=True, help="Element ID to parse (e.g., '1.1')")
     parser.add_argument("--course", default="erci", help="Course name")
     parser.add_argument("--all", action="store_true", help="Parse all notes with sections")
+    parser.add_argument("--force", action="store_true", help="Re-parse even if sections already exist")
     
     args = parser.parse_args()
     
@@ -289,6 +290,7 @@ def main():
             notes = note_result.data
         
         total_sections = 0
+        cost_tracker = None
         
         for note in notes:
             element_id = note.get("element_id", "")
@@ -301,6 +303,15 @@ def main():
             
             print(f"\nProcessing element {element_id}...")
             print(f"  Note length: {len(note_content)} characters")
+
+            if not args.force:
+                try:
+                    existing_sections = supabase.table("note_sections").select("section_id", count="exact").eq("element_id", element_id).execute()
+                    if getattr(existing_sections, "count", 0) and existing_sections.count > 0:
+                        print("  [OK] Sections already stored, skipping")
+                        continue
+                except Exception:
+                    pass
             
             # Parse into sections
             print("  Parsing note into sections...")

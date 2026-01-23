@@ -1,0 +1,50 @@
+{
+  "course": "erci",
+  "ingested_at": "2026-01-21T15:37:29.818560",
+  "total_sources": 1,
+  "successful": 0,
+  "failed": 1,
+  "documents": [],
+  "failed_sources": [
+    {
+      "source": {
+        "element_id": "3.16",
+        "query_id": null,
+        "query": "https://www.ftserussell.com/research-insights/index-research",
+        "url": "https://www.ftserussell.com/research-insights/index-research",
+        "title": "Seeded URL",
+        "snippet": "Seeded URL (direct statute/source)",
+        "rank": 1,
+        "priority": "high",
+        "found_at": "2026-01-21T15:23:03.136735",
+        "provider": "seed",
+        "reliability_score": 53.0,
+        "tier": "B",
+        "status": "rejected",
+        "component_scores": {
+          "authority": 4,
+          "traceability": 0,
+          "recency": 2,
+          "stability": 3,
+          "consistency": 3
+        },
+        "selected_at": "2026-01-21T15:36:30.290939",
+        "relevance_validation": {
+          "relevance_score": 85,
+          "is_relevant": true,
+          "reasoning": "Source d'indice de référence (provider) pertinente pour la sélection et l'utilisation de benchmarks.",
+          "covered_sub_points": [
+            "Sélection d’un indice de référence approprié",
+            "Usage des indices pour évaluer la performance",
+            "Limites et implications de l’utilisation d’indices"
+          ],
+          "coverage_quality": "medium",
+          "preview_title": "Seeded URL",
+          "preview_snippet": "Seeded URL (direct statute/source)",
+          "validated_at": "2026-01-21T15:37:27.711458"
+        }
+      },
+      "reason": "fetch_failed"
+    }
+  ]
+}

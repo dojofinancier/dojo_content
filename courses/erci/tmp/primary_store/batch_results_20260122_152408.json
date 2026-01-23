@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-01-22T15:24:08.937618",
+  "course": "erci",
+  "elements": [
+    "6.11",
+    "6.12"
+  ],
+  "results": [
+    {
+      "element_id": "6.11",
+      "started_at": "2026-01-22T15:14:13.025215",
+      "completed_at": "2026-01-22T15:19:22.645769",
+      "status": "completed",
+      "steps_completed": [
+        "export_element",
+        "generate_queries",
+        "discover_sources",
+        "score_sources",
+        "ingest_sources",
+        "embed_chunks",
+        "generate_note",
+        "assessment_improvement"
+      ],
+      "errors": [],
+      "duration_seconds": 309.620554
+    },
+    {
+      "element_id": "6.12",
+      "started_at": "2026-01-22T15:19:22.645769",
+      "completed_at": "2026-01-22T15:24:08.936618",
+      "status": "completed",
+      "steps_completed": [
+        "export_element",
+        "generate_queries",
+        "discover_sources",
+        "score_sources",
+        "ingest_sources",
+        "embed_chunks",
+        "generate_note",
+        "assessment_improvement"
+      ],
+      "errors": [],
+      "duration_seconds": 286.290849
+    }
+  ]
+}

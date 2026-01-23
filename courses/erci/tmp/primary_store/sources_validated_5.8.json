@@ -1,0 +1,287 @@
+{
+  "course": "erci",
+  "validated_at": "2026-01-22T12:30:21.489978",
+  "total_sources_validated": 8,
+  "sources_approved": 4,
+  "sources_rejected": 4,
+  "min_relevance_score": 60,
+  "validated_sources": [
+    {
+      "element_id": "5.8",
+      "query_id": null,
+      "query": "Statistique Canada données historiques rendements actions volatilité et séries temporelles pour études de comportement des marchés boursiers microdata catalogue",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1010012201",
+      "title": "Statistiques du marché financier, au dernier mercredi sauf ...",
+      "snippet": "Statistiques du marché financier, au dernier mercredi sauf indication contraire, Banque du Canada\n\n1, 2\n\nFréquence : Mensuelle\n\nTableau : 10-10-0122-01 (anciennement CANSIM 176-0043)\n\nDate de diffusion : 2025-10-03\n\n*Géographie :*\n\nCanada\n\n- Date de modification :",
+      "rank": 2,
+      "priority": "high",
+      "found_at": "2026-01-22T12:06:11.970282",
+      "provider": "perplexity",
+      "reliability_score": 66.0,
+      "tier": "B",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 4,
+        "traceability": 1,
+        "recency": 5,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:25:40.666954",
+      "relevance_validation": {
+        "relevance_score": 65,
+        "is_relevant": true,
+        "reasoning": "The Statistics Canada table provides Canadian financial market data (time series, aggregates) that can be used for quantitative and technical/statistical analyses of market behavior. It does not present or explain foundational market theories or fundamental analysis concepts, nor is it focused on securities regulation.",
+        "covered_sub_points": [
+          "Analyses quantitatives",
+          "Analyses techniques/statistiques"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Statistiques du marché financier, au dernier mercredi sauf ...",
+        "preview_snippet": "Statistiques du marché financier, au dernier mercredi sauf indication contraire, Banque du Canada\n\n1, 2\n\nFréquence : Mensuelle\n\nTableau : 10-10-0122-01 (anciennement CANSIM 176-0043)\n\nDate de diffusion : 2025-10-03\n\n*Géographie :*\n\nCanada\n\n- Date de modification :",
+        "validated_at": "2026-01-22T12:29:55.348758"
+      }
+    },
+    {
+      "element_id": "5.8",
+      "query_id": null,
+      "query": "analyse quantitative modèles factoriels Fama‑French VaR backtesting stress testing exigences conformité courtier en placement guide PDF csi.ca",
+      "url": "https://chairegestiondesrisques.hec.ca/en/wp-content/uploads/sites/2/2022/02/22-01.pdf",
+      "title": "Précisions importantes sur le backtesting comparatif de la VaR",
+      "snippet": "que Bâle garde l’essentiel du backtesting basé sur la VaR à 1%. Le backtesting \ncomparatif tel que pratiqué dans la littérature actuelle souffre d’un problème \nmajeur double. D’une part, les fonctions de score, bien que strictement \nconsistantes, peuvent attribuer de très bons scores, voire les meil",
+      "rank": 2,
+      "priority": "high",
+      "found_at": "2026-01-22T12:19:08.841683",
+      "provider": "perplexity",
+      "reliability_score": 63.0,
+      "tier": "C",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 3,
+        "traceability": 1,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:25:40.666954",
+      "relevance_validation": {
+        "relevance_score": 70,
+        "is_relevant": true,
+        "reasoning": "The paper focuses on backtesting of Value-at-Risk and discusses scoring rules and statistical properties of comparative backtesting — content squarely in quantitative and statistical analysis of market behavior. It does not cover fundamental analysis or technical/chart-based approaches, nor does it address Canadian securities regulation specifically. Thus it is partially relevant to the syllabus element (quantitative/statistical aspects) but does not provide comprehensive coverage of all sub-points.",
+        "covered_sub_points": [
+          "Analyses quantitatives",
+          "Analyses techniques/statistiques"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Précisions importantes sur le backtesting comparatif de la VaR",
+        "preview_snippet": "que Bâle garde l’essentiel du backtesting basé sur la VaR à 1%. Le backtesting \ncomparatif tel que pratiqué dans la littérature actuelle souffre d’un problème \nmajeur double. D’une part, les fonctions de score, bien que strictement \nconsistantes, peuvent attribuer de très bons scores, voire les meil",
+        "validated_at": "2026-01-22T12:30:04.226195"
+      }
+    },
+    {
+      "element_id": "5.8",
+      "query_id": null,
+      "query": "analyse quantitative modèles factoriels Fama‑French VaR backtesting stress testing exigences conformité courtier en placement guide PDF csi.ca",
+      "url": "https://chairegestiondesrisques.hec.ca/wp-content/uploads/2017/01/TP5_25mai2020.pdf",
+      "title": "TP5 - CVaR Calcul et backtesting",
+      "snippet": "VaR à 99 % pour effectuer le backtesting de la couverture (BCBS, 2016). L’objectif de ce travail \npratique est de toucher aux différents aspects importants de la gestion du risque de marché en \nvigueur qui devient basée à la fois sur la CVaR et la VaR à deux probabilités différentes p... habituelles",
+      "rank": 4,
+      "priority": "high",
+      "found_at": "2026-01-22T12:19:08.841683",
+      "provider": "perplexity",
+      "reliability_score": 63.0,
+      "tier": "C",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 3,
+        "traceability": 1,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:25:40.666954",
+      "relevance_validation": {
+        "relevance_score": 72,
+        "is_relevant": true,
+        "reasoning": "The document focuses on CVaR/VaR calculation and backtesting—quantitative and statistical risk-management techniques directly relevant to quantitative and technical/statistical analyses of market behavior. It does not address fundamental analysis and is not specific to Canadian securities regulation.",
+        "covered_sub_points": [
+          "Analyses quantitatives",
+          "Analyses techniques/statistiques"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "TP5 - CVaR Calcul et backtesting",
+        "preview_snippet": "VaR à 99 % pour effectuer le backtesting de la couverture (BCBS, 2016). L’objectif de ce travail \npratique est de toucher aux différents aspects importants de la gestion du risque de marché en \nvigueur qui devient basée à la fois sur la CVaR et la VaR à deux probabilités différentes p... habituelles",
+        "validated_at": "2026-01-22T12:30:11.598102"
+      }
+    },
+    {
+      "element_id": "5.8",
+      "query_id": null,
+      "query": "microstructure et comportement des marchés carnet d'ordres liquidité impact sur la meilleure exécution obligations réglementaires Règlement 31-103 CIRO OCRI",
+      "url": "https://moodle.luniversitenumerique.fr/pluginfile.php/3846/mod_resource/content/0/Le%C3%A7on%202%20-%20La%20microstructure%20des%20march%C3%A9s.pdf",
+      "title": "[PDF] LA MICROSTRUCTURE DES MARCHES REGLEMENTES :",
+      "snippet": "On appelle organisation d’un marché l’organisation qui permet la \nréunion des ordres d’achat et de vente, leur confrontation pour la \nrecherche d’un prix et l’exécution des ordres qui ont trouvé une \ncontrepartie. \nLe dispositif de recherche du prix est au centre de la microstructure. Chaque... - \nU",
+      "rank": 4,
+      "priority": "normal",
+      "found_at": "2026-01-22T12:06:07.151512",
+      "provider": "perplexity",
+      "reliability_score": 62.0,
+      "tier": "C",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 2,
+        "traceability": 1,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:25:40.666954",
+      "relevance_validation": {
+        "relevance_score": 65,
+        "is_relevant": true,
+        "reasoning": "The document focuses on market microstructure — order matching, price discovery, liquidity and informational aspects — which relates to theories of market behavior and includes material relevant to quantitative and statistical analysis of markets. It does not address fundamental analysis (valuation, financial statement analysis) and appears generic/non-Canada-specific.",
+        "covered_sub_points": [
+          "Analyses quantitatives",
+          "Analyses techniques/statistiques"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "[PDF] LA MICROSTRUCTURE DES MARCHES REGLEMENTES :",
+        "preview_snippet": "On appelle organisation d’un marché l’organisation qui permet la \nréunion des ordres d’achat et de vente, leur confrontation pour la \nrecherche d’un prix et l’exécution des ordres qui ont trouvé une \ncontrepartie. \nLe dispositif de recherche du prix est au centre de la microstructure. Chaque... - \nU",
+        "validated_at": "2026-01-22T12:30:21.489978"
+      }
+    }
+  ],
+  "rejected_sources": [
+    {
+      "element_id": "5.8",
+      "query_id": null,
+      "query": "https://www.cfainstitute.org/-/media/documents/support/programs/cfa/2024-cfa-level-i-curriculum-quant-methods.ashx",
+      "url": "https://www.cfainstitute.org/-/media/documents/support/programs/cfa/2024-cfa-level-i-curriculum-quant-methods.ashx",
+      "title": "Seeded URL",
+      "snippet": "Seeded URL (direct statute/source)",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-22T12:06:01.867358",
+      "provider": "seed",
+      "reliability_score": 69.0,
+      "tier": "B",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 4,
+        "traceability": 0,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:25:40.666954",
+      "relevance_validation": {
+        "relevance_score": 0,
+        "is_relevant": false,
+        "reasoning": "URL 404 (cfainstitute.org asset)",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "validated_at": "2026-01-22T12:29:31.895452"
+      }
+    },
+    {
+      "element_id": "5.8",
+      "query_id": null,
+      "query": "https://www.cfainstitute.org/-/media/documents/support/programs/cfa/2024-cfa-level-i-curriculum-fsa.ashx",
+      "url": "https://www.cfainstitute.org/-/media/documents/support/programs/cfa/2024-cfa-level-i-curriculum-fsa.ashx",
+      "title": "Seeded URL",
+      "snippet": "Seeded URL (direct statute/source)",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-22T12:06:01.867358",
+      "provider": "seed",
+      "reliability_score": 69.0,
+      "tier": "B",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 4,
+        "traceability": 0,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:25:40.666954",
+      "relevance_validation": {
+        "relevance_score": 0,
+        "is_relevant": false,
+        "reasoning": "URL 404 (cfainstitute.org asset)",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "validated_at": "2026-01-22T12:29:32.682215"
+      }
+    },
+    {
+      "element_id": "5.8",
+      "query_id": null,
+      "query": "Analyse quantitative backtesting, tests de robustesse et exigences de documentation selon Règlement 31-103 pour conseillers en placement",
+      "url": "https://www.autorites-valeurs-mobilieres.ca/wp-content/uploads/2025/12/csa-ciro_20251210_31-368_client-focused-reforms_FR.pdf",
+      "title": "Avis conjoint 31-368 du personnel",
+      "snippet": "Les examens se sont effectués à la lumière des dispositions et indications suivantes :  \n• les obligations imposées par le Règlement 31-103 et exigences prévues par les Règles \nvisant les courtiers en placement et règles partiellement consolidées (les Règles CPPC) \net les Règles visant les courtiers",
+      "rank": 3,
+      "priority": "high",
+      "found_at": "2026-01-22T12:10:53.647211",
+      "provider": "perplexity",
+      "reliability_score": 68.0,
+      "tier": "C",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 2,
+        "traceability": 4,
+        "recency": 5,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:25:40.666954",
+      "relevance_validation": {
+        "relevance_score": 10,
+        "is_relevant": false,
+        "reasoning": "The document is a regulatory/notice on client-focused reforms and obligations under Regulation 31-103 and related dealer rules. It does not discuss market behavior theories or analytical approaches (fundamental, quantitative, or technical/statistical analyses). While relevant to Canadian securities regulation generally, it is off-topic for the syllabus element on market analysis theories.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Avis conjoint 31-368 du personnel",
+        "preview_snippet": "Les examens se sont effectués à la lumière des dispositions et indications suivantes :  \n• les obligations imposées par le Règlement 31-103 et exigences prévues par les Règles \nvisant les courtiers en placement et règles partiellement consolidées (les Règles CPPC) \net les Règles visant les courtiers",
+        "validated_at": "2026-01-22T12:29:38.915806"
+      }
+    },
+    {
+      "element_id": "5.8",
+      "query_id": null,
+      "query": "Analyse technique/statistique volatilité, corrélation et tests de marché guide Banque du Canada comportement marchés boursiers PDF",
+      "url": "https://biblos.hec.ca/biblio/memoires/m2015no75.pdf",
+      "title": "de volatilité pour le marché des taux d'intérêt canadiens",
+      "snippet": "i \n \nSommaire \n \nCe projet de recherche construit un indice de volatilité des taux d’intérêt pour le \nmarché canadien grâce aux données historiques disponibles sur les caps, qui sont \ndes produits dérivés sur taux d’intérêt. Cet indice est implanté à l’aide de la \nméthodologie décrite dans l’étude d",
+      "rank": 7,
+      "priority": "high",
+      "found_at": "2026-01-22T12:10:55.261289",
+      "provider": "perplexity",
+      "reliability_score": 67.0,
+      "tier": "C",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 3,
+        "traceability": 2,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:25:40.666954",
+      "relevance_validation": {
+        "relevance_score": 45,
+        "is_relevant": false,
+        "reasoning": "The document builds a volatility index for the Canadian interest-rate market using caps and statistical methodology. It therefore contains quantitative/statistical analysis methods relevant to market-behaviour modelling, but it focuses on interest rates and derivatives rather than equity markets and does not address fundamental analysis or basic stock-market theories. It is not related to Canadian securities regulation for equities.",
+        "covered_sub_points": [
+          "Analyses quantitatives",
+          "Analyses techniques/statistiques"
+        ],
+        "coverage_quality": "low",
+        "preview_title": "de volatilité pour le marché des taux d'intérêt canadiens",
+        "preview_snippet": "i \n \nSommaire \n \nCe projet de recherche construit un indice de volatilité des taux d’intérêt pour le \nmarché canadien grâce aux données historiques disponibles sur les caps, qui sont \ndes produits dérivés sur taux d’intérêt. Cet indice est implanté à l’aide de la \nméthodologie décrite dans l’étude d",
+        "validated_at": "2026-01-22T12:29:46.165176"
+      }
+    }
+  ]
+}

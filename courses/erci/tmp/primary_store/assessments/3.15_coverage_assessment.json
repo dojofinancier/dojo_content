@@ -1,0 +1,55 @@
+{
+  "element_id": "3.15",
+  "assessed_at": "2026-01-21T15:11:01.597429",
+  "assessment": {
+    "thoroughness_score": 92,
+    "thoroughness_feedback": "Les notes couvrent de manière très complète les sous‑points exigés : distinctions gestion active vs passive pour obligations et actions, approches systémiques (quantitatif, factoriel, smart‑beta, risk parity, immunisation, core‑satellite, LDI), indicateurs clés (tracking error, information ratio, duration, convexité, active share), méthodes d’implémentation (ETF, fonds, dérivés), mesures de risque et exemples canadiens concrets. La profondeur est adaptée au niveau « connaître » tout en fournissant des éléments « comprendre » et « appliquer » utiles (ex. calculs de tracking error, DV01, active share). Quelques aspects mineurs pourraient être enrichis : formule explicite de la convexité et exemples chiffrés d’attribution de performance obligataire (séparation durée vs spread) ; plus de détails sur coûts implicites de transaction et slippage sur le marché obligataire canadien. Globalement, le contenu répond très bien aux exigences et aux sous‑points listés.",
+    "clarity_score": 90,
+    "clarity_feedback": "La présentation est claire, structurée par sections logiques (définitions, obligations, actions, approches systémiques, mise en œuvre), le vocabulaire est approprié au niveau du candidat et les concepts sont expliqués simplement avec des exemples concrets. Les indicateurs et calculs essentiels sont expliqués et illustrés. Quelques améliorations de clarté : définir ou expliciter dès la première occurrence certains sigles (SAA, TAA, LDI) et la différence entre certains termes proches (ex. smart‑beta vs factor investing) pour éviter toute ambiguïté pour un candidat moins familier. Par ailleurs, la note tronquée en fin de document devrait être complétée pour assurer intégrité.",
+    "succinctness_score": 70,
+    "succinctness_feedback": "Les notes sont riches et informatives mais assez longues ; certaines idées sont répétées (avantages/inconvénients de l’actif vs passif réapparaissent à plusieurs endroits) et plusieurs exemples similaires pourraient être condensés. Quelques sections très détaillées (méthodologies quantitatives, backtesting) dépassent ce qui est strictement nécessaire pour le niveau « connaître ». Recommandé d’ajouter un résumé exécutif en quelques puces, des encadrés « formules clés » et de réduire les redondances pour gagner en concision sans sacrifier l’exhaustivité.",
+    "overall_score": 86,
+    "overall_feedback": "Notes de haute qualité, très complètes et bien structurées, adaptées au référentiel. Le document combine théorie, métriques, méthodes pratiques et exemples canadiens pertinents. Pour atteindre l’excellence pédagogique : ajouter quelques formules/brevets chiffrés manquants (convexité, attribution crédit vs duration), clarifier quelques sigles/termes à leur première mention et condenser le texte par résumés et tableaux afin d’améliorer la concision et l’utilisabilité pour le candidat.",
+    "improvements": [
+      {
+        "priority": "high",
+        "category": "thoroughness",
+        "recommendation": "Ajouter formules et un court exemple chiffré pour la convexité et une décomposition d’attribution obligataire (séparer effet duration vs effet spread) afin de compléter les outils quantitatifs présentés.",
+        "section": "2) Types de gestion active et passive des placements obligataires / Calculs utiles"
+      },
+      {
+        "priority": "high",
+        "category": "clarity",
+        "recommendation": "Définir tous les sigles et acronymes à la première occurrence (ex. SAA, TAA, LDI, DV01) et ajouter un petit glossaire de termes clés pour éviter toute ambiguïté pour un candidat moins expérimenté.",
+        "section": "Résumé de l'élément / Décompositions des objectifs"
+      },
+      {
+        "priority": "medium",
+        "category": "succinctness",
+        "recommendation": "Condenser le document en ajoutant un résumé exécutif de 6–8 puces et un encadré « formules clés » (tracking error, information ratio, active share, duration, DV01, convexité) ; retirer redondances dans les sections avantages/inconvénients.",
+        "section": "Introduction / Contenu détaillé (global)"
+      },
+      {
+        "priority": "medium",
+        "category": "examples",
+        "recommendation": "Ajouter 2–3 courts exemples d’exercice type (ex. calculer tracking error annualisé, DV01 pour un portefeuille simple, calcul d’active share) pour permettre au candidat de pratiquer les calculs attendus au niveau 'connaître'/'appliquer'.",
+        "section": "Calculs et exemples simples / Mettre en application"
+      },
+      {
+        "priority": "low",
+        "category": "other",
+        "recommendation": "Compléter la note tronquée (fin du document) et, si possible, inclure une brève section sur implications fiscales selon type de compte canadien (RRSP/TFSA/non‑abrité) liée aux choix entre actif et passif.",
+        "section": "Notes finales / Liens avec d'autres éléments"
+      }
+    ],
+    "missing_sub_points": [],
+    "strengths": [
+      "Couverture très complète des approches actives, passives et systémiques demandées.",
+      "Bonne combinaison de théorie, métriques clés et exemples pratiques canadiens (ETF, stratégies, pensions).",
+      "Explications claires des concepts essentiels (duration, DV01, tracking error, active share) et méthodes d’implémentation.",
+      "Sections méthodologiques (factor models, optimisation, risk parity, immunisation) bien développées et pertinentes."
+    ]
+  },
+  "element_title": "Connaître les approches systématiques à l’égard de la gestion des placements et des stratégies de placement des clients",
+  "note_version": 1
+}

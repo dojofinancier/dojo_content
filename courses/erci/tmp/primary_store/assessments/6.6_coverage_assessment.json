@@ -1,0 +1,35 @@
+{
+  "element_id": "6.6",
+  "assessed_at": "2026-01-22T14:19:55.110879",
+  "assessment": {
+    "thoroughness_score": 92,
+    "thoroughness_feedback": "Couvre limit, marché, IOC, FOK, stop/stop-limit, iceberg, risques/usages et implications exécution/conformité.",
+    "clarity_score": 88,
+    "clarity_feedback": "Structure claire en puces; définitions nettes. Quelques termes pourraient être illustrés par cas simples.",
+    "succinctness_score": 85,
+    "succinctness_feedback": "Globalement concis, mais certaines sections annexes pourraient être condensées ou renvoyées en annexe.",
+    "overall_score": 90,
+    "overall_feedback": "Très bonne adéquation au niveau \"comprendre\" avec couverture complète et usages/risques bien explicités.",
+    "improvements": [
+      {
+        "priority": "medium",
+        "category": "examples",
+        "recommendation": "Ajouter 1–2 scénarios chiffrés (faible liquidité/volatilité) pour stop vs stop-limit, IOC vs FOK.",
+        "section": "Aide‑mémoire"
+      },
+      {
+        "priority": "low",
+        "category": "structure",
+        "recommendation": "Regrouper les points conformité (IIROC/meilleure exécution) dans un encadré dédié.",
+        "section": "Résumé"
+      }
+    ],
+    "missing_sub_points": [],
+    "strengths": [
+      "Couverture complète des principaux types d’ordres avec avantages/risques/usages.",
+      "Lien utile avec exécution, liquidité, impact marché et conformité."
+    ]
+  },
+  "element_title": "Comprendre les caractéristiques des différents types d’ordres",
+  "note_version": 3
+}

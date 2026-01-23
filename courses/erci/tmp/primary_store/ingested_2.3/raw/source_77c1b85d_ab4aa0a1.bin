@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html class="no-js" lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta property="dcterms:accessRights" content="2"/>
+<meta property="dcterms:service" content="JUS-Laws_Lois"/>
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<meta name="dcterms.language" title="ISO639-2" content="fra" />
+<link href="/canada/themes-dist/GCWeb/assets/favicon.ico" rel="icon" type="image/x-icon">
+<link rel="stylesheet" href="/canada/themes-dist/GCWeb/css/theme.min.css">
+<link rel="stylesheet" type="text/css" href="/css/browse.css">
+<link rel="stylesheet" type="text/css" href="/css/lawContent.css">
+<link rel="stylesheet" type="text/css" href="/css/commonView.css">
+<script src="//assets.adobedtm.com/be5dfd287373/bb72b7edd313/launch-e34f760eaec8.min.js"></script>
+<link rel="stylesheet" href="/js/jquery-ui.css" />
+<title>Loi sur les banques</title>
+<meta content="width=device-width, initial-scale=1" name="viewport" />
+<!-- Meta data -->
+<meta name="description" content="Les ressources en ligne des lois et reglements codifiés du Canada" />
+<meta name="dcterms.title" content="Lois codifiées, Loi sur les banques" />
+<meta name="dcterms.creator" title="Justice" content="Direction des services législatifs" />
+<meta name="dcterms.subject" title="scheme" content="Les ressources en ligne des lois et reglements codifiés, Loi sur les banques" />
+<meta name="dcterms.language" title="ISO639-2" content="fra" />
+<link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+</head>
+<body vocab="http://schema.org/" typeof="webPage">
+<nav>
+	<ul id="wb-tphp" class="wb-init wb-disable-inited">
+		<li class="wb-slc"><a class="wb-sl" href="#wb-cont">Passer au contenu principal</a></li>
+		<li class="wb-slc"><a class="wb-sl" href="#wb-info">Passer à « À propos de ce site</a></li>
+		<li class="wb-slc"><a class="wb-sl" rel="alternate" href="?wbdisable=true">Passer à la version HTML simplifiée</a></li>
+	</ul>
+</nav>
+
+<header>
+	<div id="wb-bnr" class="container">
+		<section id="wb-lng" class="text-right">
+			<h2 class="wb-inv">Language selection</h2>
+			<ul class="list-inline margin-bottom-none">
+				<li><a lang="en" href="/scripts/changelanguage.asp">English</a></li>
+			</ul>
+		</section>
+		<div class="row">
+			<div class="brand col-xs-5 col-md-4">
+				<a href="https://www.canada.ca/fr.html" rel="external"><img src="/canada/themes-dist/GCWeb/assets/sig-blk-fr.svg" alt="Gouvernement du Canada" property="logo"></a>
+			</div>
+			<section id="wb-srch" class="col-lg-8 text-right">
+				<h2>Recherche</h2>
+				<form action="https://www.canada.ca/fr/sr/srb.html" method="get" name="cse-search-box" role="search" class="form-inline ng-pristine ng-valid">
+					<div class="form-group">
+						<label for="wb-srch-q" class="wb-inv">Rechercher dans Canada.ca</label>
+						<input name="cdn" value="canada" type="hidden">
+						<input name="st" value="s" type="hidden">
+						<input name="num" value="10" type="hidden">
+						<input name="langs" value="fr" type="hidden">
+						<input name="st1rt" value="1" type="hidden">
+						<input name="s5bm3ts21rch" value="x" type="hidden">
+					  <input id="wb-srch-q" list="wb-srch-q-ac" class="wb-srch-q form-control" name="q" type="search" value="" size="34" maxlength="170" placeholder="Rechercher dans Canada.ca">
+						<input type="hidden" name="_charset_" value="UTF-8">
+						<datalist id="wb-srch-q-ac">
+					  </datalist>
+					</div>
+					<div class="form-group submit">
+					<button type="submit" id="wb-srch-sub" class="btn btn-primary btn-small" name="wb-srch-sub"><span class="glyphicon-search glyphicon"></span><span class="wb-inv">Recherche</span></button>
+					</div>
+				</form>
+			</section>
+		</div>
+	</div>
+<nav id="wb-cont-menu" class="gcweb-v2 gcweb-menu" typeof="SiteNavigationElement">
+	<div class="container">
+		<h2 class="wb-inv">Menu</h2>
+		<button type="button" aria-haspopup="true" aria-expanded="false">Menu <span class="wb-inv">principal</span> <span class="expicon glyphicon glyphicon-chevron-down"></span>
+	  </button>
+		<ul role="menu" aria-orientation="vertical" data-ajax-replace="https://www.canada.ca/content/dam/canada/sitemenu/sitemenu-v2-fr.html">
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/emplois.html">Emplois et milieu de travail</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/immigration-citoyennete.html">Immigration et citoyennet&eacute;</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://voyage.gc.ca/">Voyage et tourisme</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/entreprises.html">Entreprises et industrie</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/prestations.html">Prestations</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/sante.html">Sant&eacute;</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/impots.html">Impôts</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/environnement.html">Environnement et ressources naturelles</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/defense.html">S&eacute;curit&eacute; nationale et d&eacute;fense</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/culture.html">Culture, histoire et sport</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/police.html">Services de police, justice et urgences</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/transport.html">Transport et infrastructure</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://international.gc.ca/world-monde/index.aspx?lang=fra">Canada et le monde</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/finance.html">Argent et finances</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/science.html">Science et innovation</a></li>
+		</ul>
+	</div>
+</nav>
+<nav id="wb-bc" property="breadcrumb"><h2>You are here:</h2><div class="container"><ol class="breadcrumb"><li><a href="https://www.canada.ca/fr.html">Canada.ca</a></li><li><a href="https://www.justice.gc.ca/fra/index.html">Ministère de la Justice</a></li><li><a href="/fra">Site Web de la législation</a></li><li><a href="/fra/lois-index.html">Législation</a></li><li><a href="/fra/lois/">Lois codifiées</a></li><li><a href="/fra/lois/B-1.01/index.html"><abbr title='Lois du Canada'>L.C.</abbr> 1991, ch. 46 - &#x00A0;Table des matières</a></li></ol></div></nav>
+</header>
+<main property="mainContentOfPage" typeof="WebPageElement">
+<div class="container">
+<!-- MAIN CONT DIV START -->
+<div class='legisHeader'><header><h1 id='wb-cont' class='HeadTitle'>Loi sur les banques&#x00A0;(<abbr title='Lois du Canada'>L.C.</abbr> 1991, ch. 46)</h1><div id='printAll'><p id='FullDoc'>Texte complet : &nbsp;</p><ul><li><a href='TexteComplet.html'>HTML<span class='wb-invisible'>Texte complet : Loi sur les banques</span></a>&nbsp;(Boutons d’accessibilité disponibles) |&nbsp;</li><li><a href='/fra/XML/B-1.01.xml'>XML<span class='wb-invisible'>Texte complet : Loi sur les banques</span></a> <span class='fileSize'>[3205 KB]</span>&nbsp;|&nbsp;</li> <li><a href='/PDF/B-1.01.pdf'>PDF<span class='wb-invisible'>Texte complet : Loi sur les banques</span></a> <span class='fileSize'>[5119 KB]</span></li></ul></div><div class='info'><p id='assentedDate'>Loi &agrave; jour 2025-12-10; <a href='index.html#hist'>derni&egrave;re modification</a> 2025-03-08 <a href='PITIndex.html'>Versions antérieures</a></p></div></header><div class='lineSeparator goldLineTop'></div></div><div class='docContents' id='docCont'>
+<nav><div class="btn-group btn-group-justified"><a rel="prev" class="btn btn-default" role="button" href="page-69.html#docCont" >Page précédente</a><a id="right-panel-trigger" class="overlay-lnk btn btn-default" role="button" href="index.html" aria-controls="right-panel">Table des matières</a><a rel="next" class="btn btn-default" role="button" href="page-71.html#docCont" >Page suivante</a></div></nav><div class="wb-txthl">
+<section>
+<div class='continued'><h2 class="Part" id="h-1358063"><span class="HLabel1">PARTIE XII.2</span><span class="HTitleText1">Relations avec les clients et le public (suite)</span></h2><h3 class="Subheading" id="h-1358734"><span class="HLabel2">SECTION 3</span><span class="HTitleText2">Divulgation et transparence pour favoriser des décisions éclairées (suite)</span></h3><h4 class="Subheading" id="h-1358737"><span class="HTitleText3">Renseignements sur les produits clés (suite)</span></h4></div>
+<p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Publicité</p><p class="Section" id="1358810"><strong><a class="sectionLabel" id="s-627.63"><span class="sectionLabel">627.63</span></a></strong> L’institution tenue sous le régime de la présente section de communiquer des renseignements dans une publicité le fait en y présentant les renseignements bien en évidence de la façon précisée par les règlements.</p><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358813" class="wb-lbx" data-ajax-after="1027765-1358813.html">2018, ch. 27, art. 329</a></li></ul></div>
+<p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Comportements interdits</p><p class="Section" id="1358814"><strong><a class="sectionLabel" id="s-627.64"><span class="sectionLabel">627.64</span></a></strong> L’institution communique à ses clients et au public le fait qu’aux termes de l’article 627.04 il lui est interdit :</p><ul class="ProvisionList"><li><p class="Paragraph" id="1358816"><span class="lawlabel">a)</span> d’exercer des pressions indues sur une personne ou de la contraindre pour quelque fin que ce soit, notamment se procurer un produit ou un service auprès d’une personne donnée, pour que cette personne obtienne un autre de ses produits ou de ses services;</p></li><li><p class="Paragraph" id="1358817"><span class="lawlabel">b)</span> de profiter d’une personne.</p></li></ul><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358819" class="wb-lbx" data-ajax-after="1027765-1358819.html">2018, ch. 27, art. 329</a></li></ul></div>
+<p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Procédure relative aux plaintes</p><p class="Section" id="1358820"><strong><a class="sectionLabel" id="s-627.65"><span class="sectionLabel">627.65</span></a></strong> L’institution communique à ses clients et au public, à la fois :</p><ul class="ProvisionList"><li><p class="Paragraph" id="1358822"><span class="lawlabel">a)</span> la procédure d’examen des plaintes établie en application de l’alinéa 627.43(1)a);</p></li><li><p class="Paragraph" id="1403700"><span class="lawlabel">b)</span> le nom de l’organisme externe de traitement des plaintes et la manière dont on peut communiquer avec celui-ci;</p></li><li><p class="Paragraph" id="1358824"><span class="lawlabel">c)</span> l’adresse postale, l’adresse du site Web et le numéro de téléphone de l’Agence.</p></li></ul><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358826" class="wb-lbx" data-ajax-after="1027765-1358826.html">2018, ch. 27, art. 329</a></li><li class="HistoricalNoteSubItem"><a href="#1398364-1403699" class="wb-lbx" data-ajax-after="1398364-1403699.html">2023, ch. 26, art. 132</a></li></ul></div>
+<div class="PITLink"><a class="PITLink" href="section-627.65-20220630.html" title="Lien à la version précédente de article 627.65">Version précédente</a></div>
+<p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Codes de conduite volontaires et engagements publics</p><p class="Section" id="1358827"><strong><a class="sectionLabel" id="s-627.66"><span class="sectionLabel">627.66</span></a></strong> L’institution communique les codes de conduite volontaires qu’elle a adoptés en vue de protéger les intérêts de ses clients et qui sont accessibles au public ainsi que les engagements publics qu’elle a pris en vue de protéger ces intérêts :</p><ul class="ProvisionList"><li><p class="Paragraph" id="1358829"><span class="lawlabel">a)</span> d’une part, en les rendant accessibles, à la fois :</p><ul class="ProvisionList"><li><p class="Subparagraph" id="1358830"><span class="lawlabel">(i)</span> dans chacune de ses succursales au Canada où elle offre des produits ou des services et à chacun de ses points de service,</p></li><li><p class="Subparagraph" id="1358831"><span class="lawlabel">(ii)</span> sur chacun de ses sites Web où elle offre des produits ou des services au Canada;</p></li></ul></li><li><p class="Paragraph" id="1358832"><span class="lawlabel">b)</span> d’autre part, en les fournissant par écrit à toute personne qui lui en fait la demande.</p></li></ul><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358834" class="wb-lbx" data-ajax-after="1027765-1358834.html">2018, ch. 27, art. 329</a></li></ul></div>
+<h5 class="Subheading" id="h-1358835"><span class="HTitleText4">Comptes de dépôt, instruments financiers et billets</span></h5><h6 class="Subheading" id="h-1358836"><span class="HTitleText5">Comptes de dépôt</span></h6><p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Banques membres — clients et public</p><p class="Section" id="1358837"><strong><a class="sectionLabel" id="s-627.67"><span class="sectionLabel">627.67</span></a></strong> La banque membre communique à ses clients et au public, à la fois :</p><ul class="ProvisionList"><li><p class="Paragraph" id="1358839"><span class="lawlabel">a)</span> les conditions à remplir par une personne physique, en application des paragraphes 627.17(1) et (3), pour l’ouverture d’un compte de dépôt de détail;</p></li><li><p class="Paragraph" id="1358840"><span class="lawlabel">b)</span> les façons, prévues à l’alinéa 627.25(1)b), dont une personne physique est tenue de faire la preuve de son identité;</p></li><li><p class="Paragraph" id="1358841"><span class="lawlabel">c)</span> tout renseignement réglementaire.</p></li></ul><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358843" class="wb-lbx" data-ajax-after="1027765-1358843.html">2018, ch. 27, art. 329</a></li></ul></div>
+<p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Institutions — clients et public</p><p class="Section" id="1358844"><strong><a class="sectionLabel" id="s-627.68"><span class="sectionLabel">627.68</span></a></strong> L’institution communique à ses clients et au public, à la fois :</p><ul class="ProvisionList"><li><p class="Paragraph" id="1358846"><span class="lawlabel">a)</span> la liste des frais liés aux comptes de dépôt personnels au Canada et, le cas échéant, des frais habituels liés aux services qu’elle leur offre normalement au Canada;</p></li><li><p class="Paragraph" id="1358847"><span class="lawlabel">b)</span> relativement à un compte de dépôt au Canada, autre qu’un compte de dépôt personnel :</p><ul class="ProvisionList"><li><p class="Subparagraph" id="1358848"><span class="lawlabel">(i)</span> soit la liste des frais liés aux services réglementaires qu’elle fournit à l’égard de ce compte et le fait que cette liste énumère tous ces frais,</p></li><li><p class="Subparagraph" id="1358849"><span class="lawlabel">(ii)</span> soit une liste partielle de ces frais et la façon d’obtenir des renseignements sur les frais qui n’y figurent pas;</p></li></ul></li><li><p class="Paragraph" id="1358850"><span class="lawlabel">c)</span> les périodes maximales, en application de l’article 627.21, pendant lesquelles elle peut retenir les fonds déposés par chèque ou au moyen de tout autre effet avant d’en permettre le retrait;</p></li><li><p class="Paragraph" id="1358851"><span class="lawlabel">d)</span> sa politique concernant toute période maximale de retenue des fonds déposés par chèque ou au moyen de tout autre effet dans les cas où l’article 627.21 ne s’applique pas.</p></li></ul><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358853" class="wb-lbx" data-ajax-after="1027765-1358853.html">2018, ch. 27, art. 329</a></li></ul></div>
+<p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Ouverture d’un compte de dépôt</p><ul class="Section ProvisionList" id="1358854"><li><p class="Subsection" id="1358856"><strong><a class="sectionLabel" id="s-627.69"><span class="sectionLabel">627.69</span></a></strong> <span class="lawlabel">(1)</span> Avant la conclusion avec une personne d’un accord relatif à l’ouverture d’un compte de dépôt au Canada, l’institution lui communique :</p><ul class="ProvisionList"><li><p class="Paragraph" id="1358857"><span class="lawlabel">a)</span> sous réserve du paragraphe (2), la liste des frais liés au compte;</p></li><li><p class="Paragraph" id="1358858"><span class="lawlabel">b)</span> s’agissant d’un compte de dépôt personnel, les cas dans lesquels elle sera tenue de lui envoyer un avertissement conformément à l’article 627.13;</p></li><li><p class="Paragraph" id="1358859"><span class="lawlabel">c)</span> s’agissant d’un compte de dépôt de détail :</p><ul class="ProvisionList"><li><p class="Subparagraph" id="1358860"><span class="lawlabel">(i)</span> le taux d’intérêt et le mode de calcul de l’intérêt,</p></li><li><p class="Subparagraph" id="1358861"><span class="lawlabel">(ii)</span> les périodes maximales, en application de l’article 627.21, pendant lesquelles elle peut retenir les fonds déposés par chèque ou au moyen de tout autre effet avant d’en permettre le retrait,</p></li><li><p class="Subparagraph" id="1358862"><span class="lawlabel">(iii)</span> sa politique concernant toute période maximale de retenue des fonds déposés par chèque ou au moyen de tout autre effet dans les cas où l’article 627.21 ne s’applique pas;</p></li></ul></li><li><p class="Paragraph" id="1358863"><span class="lawlabel">d)</span> tout renseignement réglementaire.</p></li></ul></li><li><p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Montant des frais ne pouvant pas être déterminé</p><p class="Subsection" id="1358864"><span class="lawlabel">(2)</span> Si le montant des frais visés à l’alinéa (1)a) ne peut pas être déterminé avant la conclusion d’un accord relatif à l’ouverture d’un compte de dépôt, autre qu’un compte de dépôt personnel, l’institution le communique au titulaire du compte sans délai après qu’il a été déterminé.</p></li></ul><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358867" class="wb-lbx" data-ajax-after="1027765-1358867.html">2018, ch. 27, art. 329</a></li></ul></div>
+<p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Modification des périodes de retenue des fonds</p><ul class="Section ProvisionList" id="1358868"><li><p class="Subsection" id="1358870"><strong><a class="sectionLabel" id="s-627.7"><span class="sectionLabel">627.7</span></a></strong> <span class="lawlabel">(1)</span> L’institution communique toute modification apportée aux renseignements visés aux alinéas 627.68c) ou d) à ses clients et au public pendant une période d’au moins soixante jours se terminant à la date de prise d’effet de la modification et à ceux visés aux sous-alinéas 627.69(1)c)(ii) ou (iii) à chaque personne qui est titulaire d’un compte de dépôt de détail et à qui un état de compte est fourni — ou à la personne désignée par cette personne — au moins trente jours avant la date de prise d’effet de la modification.</p></li><li><p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Réduction de la période de retenue des fonds</p><p class="Subsection" id="1358871"><span class="lawlabel">(2)</span> Si la modification a pour effet de réduire la période pendant laquelle l’institution peut retenir les fonds déposés par chèque ou au moyen d’autres effets, l’institution peut s’acquitter des obligations prévues au paragraphe (1) après la prise d’effet de la modification.</p></li></ul><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358874" class="wb-lbx" data-ajax-after="1027765-1358874.html">2018, ch. 27, art. 329</a></li></ul></div>
+<p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Modification du taux d’intérêt ou du mode de calcul</p><p class="Section" id="1358875"><strong><a class="sectionLabel" id="s-627.71"><span class="sectionLabel">627.71</span></a></strong> En cas de modification du taux d’intérêt ou du mode de calcul de l’intérêt applicables à un compte de dépôt au Canada, l’institution communique sans délai la modification :</p><ul class="ProvisionList"><li><p class="Paragraph" id="1358877"><span class="lawlabel">a)</span> soit à la personne titulaire du compte ou à la personne désignée par cette personne;</p></li><li><p class="Paragraph" id="1358878"><span class="lawlabel">b)</span> soit au public en l’exposant bien en évidence :</p><ul class="ProvisionList"><li><p class="Subparagraph" id="1358879"><span class="lawlabel">(i)</span> dans chacune de ses succursales au Canada où elle offre des comptes de dépôt et à chacun de ses points de service,</p></li><li><p class="Subparagraph" id="1358880"><span class="lawlabel">(ii)</span> sur chacun de ses sites Web où elle offre des comptes de dépôt au Canada.</p></li></ul></li></ul><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358882" class="wb-lbx" data-ajax-after="1027765-1358882.html">2018, ch. 27, art. 329</a></li></ul></div>
+<p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Augmentation des frais ou nouveaux frais</p><ul class="Section ProvisionList" id="1358883"><li><p class="Subsection" id="1358885"><strong><a class="sectionLabel" id="s-627.72"><span class="sectionLabel">627.72</span></a></strong> <span class="lawlabel">(1)</span> L’institution communique toute augmentation des frais liés à un compte de dépôt personnel au Canada ou liés à un service réglementaire relatif à des comptes de dépôt au Canada, autres que les comptes de dépôt personnels, ou tous nouveaux frais liés aux comptes de dépôt personnels au Canada, à la personne à qui un état de compte est fourni — ou à la personne désignée par cette personne — au moins trente jours avant la date de prise d’effet de l’augmentation ou des nouveaux frais.</p></li><li><p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>État de compte non fourni</p><p class="Subsection" id="1358886"><span class="lawlabel">(2)</span> S’il y a un titulaire du compte à qui un état de compte n’est pas fourni, elle communique également à ses clients et au public toute augmentation ou nouveaux frais visées au paragraphe (1) pendant une période d’au moins soixante jours se terminant à la date de prise d’effet de l’augmentation ou des nouveaux frais et, s’agissant d’une augmentation des frais liés à un compte de dépôt personnel ou de nouveaux frais liés à un tel compte, elle les communique en exposant l’augmentation ou les nouveaux frais bien en évidence à tous les guichets automatiques sur lesquels figurent le nom de l’institution ou des renseignements associant le guichet à l’institution.</p></li><li><p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Façon d’obtenir de plus amples renseignements</p><p class="Subsection" id="1358888"><span class="lawlabel">(3)</span> Afin de s’acquitter de ses obligations prévues au paragraphe (2), l’institution communique également la façon d’obtenir de plus amples renseignements relativement à l’augmentation ou aux nouveaux frais.</p></li></ul><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358891" class="wb-lbx" data-ajax-after="1027765-1358891.html">2018, ch. 27, art. 329</a></li></ul></div>
+<h6 class="Subheading" id="h-1358892"><span class="HTitleText5">Assurance-dépôts</span></h6><p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Banques étrangères autorisées — clients et public</p><p class="Section" id="1358893"><strong><a class="sectionLabel" id="s-627.73"><span class="sectionLabel">627.73</span></a></strong> La banque étrangère autorisée qui ne fait pas l’objet des restrictions et exigences visées au paragraphe 524(2) et la banque visée aux alinéas 413(1)b) ou c) communiquent à leurs clients et au public le fait que les dépôts qu’elles détiennent ne sont pas assurés par la Société d’assurance-dépôts du Canada.</p><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358896" class="wb-lbx" data-ajax-after="1027765-1358896.html">2018, ch. 27, art. 329</a></li></ul></div>
+<p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Banques étrangères autorisées — clients et public</p><p class="Section" id="1358897"><strong><a class="sectionLabel" id="s-627.74"><span class="sectionLabel">627.74</span></a></strong> La banque étrangère autorisée qui est assujettie au présent article en application d’un arrêté visé au paragraphe 524(2) communique à ses clients et au public le fait qu’elle n’accepte pas de dépôts au Canada et qu’elle n’est pas une institution membre de la Société d’assurance-dépôts du Canada.</p><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358900" class="wb-lbx" data-ajax-after="1027765-1358900.html">2018, ch. 27, art. 329</a></li></ul></div>
+<p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Banques étrangères autorisées — comptes de dépôt et accords visant des produits réglementaires</p><p class="Section" id="1358901"><strong><a class="sectionLabel" id="s-627.75"><span class="sectionLabel">627.75</span></a></strong> Avant la conclusion avec une personne d’un accord relatif à l’ouverture d’un compte de dépôt au Canada ou d’un accord visant un produit réglementaire qui est relatif à un dépôt, la banque étrangère autorisée qui ne fait pas l’objet des restrictions et exigences visées au paragraphe 524(2) :</p><ul class="ProvisionList"><li><p class="Paragraph" id="1358903"><span class="lawlabel">a)</span> communique à cette personne le fait que les dépôts dans le compte de dépôt ou que les dépôts relatifs au produit réglementaire, selon le cas, ne sont pas assurés par la Société d’assurance-dépôts du Canada ainsi que tout renseignement réglementaire;</p></li><li><p class="Paragraph" id="1358904"><span class="lawlabel">b)</span> obtient la signature de cette personne à côté de cette communication.</p></li></ul><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358906" class="wb-lbx" data-ajax-after="1027765-1358906.html">2018, ch. 27, art. 329</a></li></ul></div>
+<p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Certaines banques — comptes de dépôt et accords visant des produits réglementaires</p><ul class="Section ProvisionList" id="1358907"><li><p class="Subsection" id="1358909"><strong><a class="sectionLabel" id="s-627.76"><span class="sectionLabel">627.76</span></a></strong> <span class="lawlabel">(1)</span> Avant la conclusion avec une personne d’un accord relatif à l’ouverture d’un compte de dépôt au Canada ou d’un accord visant un produit réglementaire qui est relatif à un dépôt, la banque visée aux alinéas 413(1)b) ou c) communique à cette personne le fait que les dépôts dans le compte de dépôt ou que les dépôts relatifs au produit réglementaire ne sont pas assurés par la Société d’assurance-dépôts du Canada.</p></li><li><p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Partage de locaux</p><p class="Subsection" id="1358910"><span class="lawlabel">(2)</span> Avant la conclusion avec une personne d’un accord relatif à l’ouverture d’un compte de dépôt au Canada ou d’un accord visant un produit réglementaire qui est relatif à un dépôt, la banque visée aux alinéas 413(1)b) ou c) qui partage des locaux avec une <span class="DefinitionRef"><dfn>institution membre</dfn></span>, au sens de l’article 2 de la <cite class="XRefExternalAct"><a href="/fra/lois/C-3">Loi sur la Société d’assurance-dépôts du Canada</a></cite> :</p><ul class="ProvisionList"><li><p class="Paragraph" id="1358912"><span class="lawlabel">a)</span> communique à cette personne :</p><ul class="ProvisionList"><li><p class="Subparagraph" id="1358913"><span class="lawlabel">(i)</span> le fait que ses activités sont distinctes de celles de l’institution membre,</p></li><li><p class="Subparagraph" id="1358914"><span class="lawlabel">(ii)</span> le fait que les dépôts dans le compte de dépôt ou que les dépôts relatifs au produit réglementaire ne sont pas assurés par la Société d’assurance-dépôts du Canada;</p></li></ul></li><li><p class="Paragraph" id="1358915"><span class="lawlabel">b)</span> lui explique oralement les renseignements à communiquer en application de l’alinéa a);</p></li><li><p class="Paragraph" id="1358916"><span class="lawlabel">c)</span> en obtient une déclaration signée confirmant les faits suivants :</p><ul class="ProvisionList"><li><p class="Subparagraph" id="1358917"><span class="lawlabel">(i)</span> elle a reçu les renseignements visés à l’alinéa a) et les a lus,</p></li><li><p class="Subparagraph" id="1358918"><span class="lawlabel">(ii)</span> la banque lui a expliqué oralement ces renseignements,</p></li><li><p class="Subparagraph" id="1358919"><span class="lawlabel">(iii)</span> la personne comprend tous ces renseignements.</p></li></ul></li></ul></li></ul><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358921" class="wb-lbx" data-ajax-after="1027765-1358921.html">2018, ch. 27, art. 329</a></li></ul></div>
+<h6 class="Subheading" id="h-1358922"><span class="HTitleText5">Instruments financiers et billets</span></h6><p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Accessibilité des renseignements</p><p class="Section" id="1358923"><strong><a class="sectionLabel" id="s-627.77"><span class="sectionLabel">627.77</span></a></strong> L’institution communique les renseignements réglementaires relatifs à un instrument de type dépôt, à un billet à capital protégé ou à un produit réglementaire :</p><ul class="ProvisionList"><li><p class="Paragraph" id="1358925"><span class="lawlabel">a)</span> d’une part, en les rendant accessibles à la fois :</p><ul class="ProvisionList"><li><p class="Subparagraph" id="1358926"><span class="lawlabel">(i)</span> dans chacune de ses succursales au Canada et à chacun de ses points de service où elle offre l’un de ces produits,</p></li><li><p class="Subparagraph" id="1358927"><span class="lawlabel">(ii)</span> sur chacun de ses sites Web où elle les offre au Canada;</p></li></ul></li><li><p class="Paragraph" id="1358928"><span class="lawlabel">b)</span> d’autre part, en les fournissant à toute personne qui lui en fait la demande.</p></li></ul><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358930" class="wb-lbx" data-ajax-after="1027765-1358930.html">2018, ch. 27, art. 329</a></li></ul></div>
+<p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Émission</p><ul class="Section ProvisionList" id="1358931"><li><p class="Subsection" id="1358933"><strong><a class="sectionLabel" id="s-627.78"><span class="sectionLabel">627.78</span></a></strong> <span class="lawlabel">(1)</span> Avant la conclusion avec une personne d’un accord visant l’émission d’un instrument de type dépôt, d’un billet à capital protégé ou d’un produit réglementaire, l’institution lui communique ce qui suit :</p><ul class="ProvisionList"><li><p class="Paragraph" id="1358934"><span class="lawlabel">a)</span> la durée du produit et les modalités de remboursement du capital et de paiement de l’intérêt, s’il y a lieu;</p></li><li><p class="Paragraph" id="1358935"><span class="lawlabel">b)</span> si le taux d’intérêt applicable au produit est fixe, le taux annuel et, s’il est variable :</p><ul class="ProvisionList"><li><p class="Subparagraph" id="1358936"><span class="lawlabel">(i)</span> son mode de calcul,</p></li><li><p class="Subparagraph" id="1468338"><span class="lawlabel">(ii)</span> le taux d’intérêt préférentiel ou le taux d’intérêt de référence utilisé pour le calculer,</p></li><li><p class="Subparagraph" id="1468339"><span class="lawlabel">(iii)</span> le taux d’intérêt préférentiel ou le taux d’intérêt de référence en vigueur au moment de la communication,</p></li><li><p class="Subparagraph" id="1358939"><span class="lawlabel">(iv)</span> la façon d’obtenir le taux d’intérêt de l’institution durant la période d’investissement;</p></li></ul></li><li><p class="Paragraph" id="1358940"><span class="lawlabel">c)</span> les frais liés au produit et leur incidence sur l’intérêt à payer;</p></li><li><p class="Paragraph" id="1358941"><span class="lawlabel">d)</span> le mode de calcul de l’intérêt et les limites applicables à l’égard de cet intérêt;</p></li><li><p class="Paragraph" id="1358942"><span class="lawlabel">e)</span> les risques associés au produit, notamment, le cas échéant, le risque qu’il ne produise aucun intérêt;</p></li><li><p class="Paragraph" id="1358943"><span class="lawlabel">f)</span> le cas échéant, le fait que le dépôt relatif au produit n’est pas assurable par la Société d’assurance-dépôts du Canada;</p></li><li><p class="Paragraph" id="1358944"><span class="lawlabel">g)</span> le cas échéant, le fait que l’achat du produit peut être résolu par la personne et, en pareil cas, les modalités de la résolution;</p></li><li><p class="Paragraph" id="1358945"><span class="lawlabel">h)</span> le cas échéant, le fait que l’accord proposé prévoit que l’institution est autorisée à modifier les modalités relatives au produit et, si elle l’est, dans quelles circonstances;</p></li><li><p class="Paragraph" id="1358946"><span class="lawlabel">i)</span> le cas échéant, le fait que la structure ou la gestion du produit peut avoir pour effet de placer l’institution en situation de conflit d’intérêts;</p></li><li><p class="Paragraph" id="1358947"><span class="lawlabel">j)</span> tout autre renseignement susceptible d’avoir une incidence sur sa décision de conclure l’accord;</p></li><li><p class="Paragraph" id="1358948"><span class="lawlabel">k)</span> tout renseignement réglementaire.</p></li></ul></li><li><p class="MarginalNote"><span class="wb-invisible">Note marginale :</span>Nouvel instrument émis sans nouvel accord</p><p class="Subsection" id="1358949"><span class="lawlabel">(2)</span> L’institution qui, à l’échéance d’un instrument de type dépôt émis aux termes d’un accord visé au paragraphe (1), en émet un nouveau aux termes de cet accord communique les renseignements réglementaires à la personne avec qui elle a conclu l’accord sans délai après l’émission du nouvel instrument.</p></li></ul><div class="HistoricalNote"><ul class="HistoricalNote"><li class="HistoricalNoteSubItem"><a href="#1027765-1358952" class="wb-lbx" data-ajax-after="1027765-1358952.html">2018, ch. 27, art. 329</a></li><li class="HistoricalNoteSubItem"><a href="#1456240-1468337" class="wb-lbx" data-ajax-after="1456240-1468337.html">2024, ch. 17, art. 229</a></li></ul></div>
+<div class="PITLink"><a class="PITLink" href="section-627.78-20220630.html" title="Lien à la version précédente de article 627.78">Version précédente</a></div>
+</section></div>
+</div> <!--END OF DocContents -->
+<section id="right-panel" class="wb-overlay modal-content overlay-def wb-panel-l"><header class="modal-header"><h2 class="modal-title">Table des matières</h2></header><div class="modal-body"><nav>
+<ul class="TocIndent">
+<li><a title="Page 1" href="page-1.html">
+Loi sur les banques</a><ul class="TocIndent"><li><span class='sectionRange'>1 - </span><a href="page-1.html#h-9796"><span class="HTitleText1">Titre abrégé</span></a>
+</li>
+<li><span class='sectionRange'>2 - </span><a href="page-1.html#h-9799"><span class="HLabel1">PARTIE I</span> - <span class="HTitleText1">Définitions et application</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>2 - </span><a href="page-1.html#h-9800"><span class="HTitleText2">Définitions</span></a>
+</li>
+<li><span class='sectionRange'>2.1 - </span><a href="page-2.html#h-9937"><span class="HTitleText2">Interprétation</span></a>
+</li>
+<li><span class='sectionRange'>13 - </span><a href="page-3.html#h-10158"><span class="HTitleText2">Application</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>15 - </span><a href="page-4.html#h-10207"><span class="HLabel1">PARTIE II</span> - <span class="HTitleText1">Pouvoirs</span></a>
+</li>
+<li><span class='sectionRange'>22 - </span><a href="page-4.html#h-10257"><span class="HLabel1">PARTIE III</span> - <span class="HTitleText1">Constitution et prorogation</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>22 - </span><a href="page-4.html#h-10258"><span class="HTitleText2">Formalités constitutives</span></a>
+</li>
+<li><span class='sectionRange'>33 - </span><a href="page-5.html#h-10352"><span class="HTitleText2">Prorogation</span></a>
+</li>
+<li><span class='sectionRange'>39.1 - </span><a href="page-6.html#h-10470"><span class="HTitleText2">Cessation</span></a>
+</li>
+<li><span class='sectionRange'>40 - </span><a href="page-6.html#h-10510"><span class="HTitleText2">Dénomination sociale</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>45 - </span><a href="page-6.html#h-10552"><span class="HLabel1">PARTIE IV</span> - <span class="HTitleText1">Organisation et fonctionnement</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>45 - </span><a href="page-6.html#h-10553"><span class="HTitleText2">Réunions</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>45 - </span><a href="page-6.html#h-10554"><span class="HTitleText3">Banque autre qu’une coopérative de crédit fédérale</span></a>
+</li>
+<li><span class='sectionRange'>47.01 - </span><a href="page-6.html#h-10583"><span class="HTitleText3">Coopérative de crédit fédérale</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>47.01 - </span><a href="page-6.html#h-10584"><span class="HTitleText4">Réunion des premiers administrateurs</span></a>
+</li>
+<li><span class='sectionRange'>47.02 - </span><a href="page-7.html#h-10599"><span class="HTitleText4">Première assemblée des membres</span></a>
+</li></ul>
+</li></ul>
+</li><li><span class='sectionRange'>47.03 - </span><a href="page-7.html#h-10612"><span class="HTitleText2">Membres d’une coopérative de crédit fédérale</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>47.03 - </span><a href="page-7.html#h-10613"><span class="HTitleText3">Droits des membres</span></a>
+</li>
+<li><span class='sectionRange'>47.05 - </span><a href="page-7.html#h-10632"><span class="HTitleText3">Retrait et exclusions</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>47.11 - </span><a href="page-7.html#h-10673"><span class="HTitleText2">Dispositions générales — coopérative de crédit fédérale</span></a>
+</li>
+<li><span class='sectionRange'>48 - </span><a href="page-7.html#h-10716"><span class="HTitleText2">Fonctionnement initial</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>59 - </span><a href="page-8.html#h-10818"><span class="HLabel1">PARTIE V</span> - <span class="HTitleText1">Structure du capital</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>59 - </span><a href="page-8.html#h-10819"><span class="HTitleText2">Capital-actions</span></a>
+</li>
+<li><span class='sectionRange'>79.1 - </span><a href="page-10.html#h-11081"><span class="HTitleText2">Capital de parts sociales</span></a>
+</li>
+<li><span class='sectionRange'>80 - </span><a href="page-10.html#h-11127"><span class="HTitleText2">Titres secondaires</span></a>
+</li>
+<li><span class='sectionRange'>81 - </span><a href="page-10.html#h-11137"><span class="HTitleText2">Certificats de valeurs mobilières et transferts</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>136 - </span><a href="page-14.html#h-11532"><span class="HLabel1">PARTIE VI</span> - <span class="HTitleText1">Administration de la banque</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>136 - </span><a href="page-14.html#h-11533"><span class="HTitleText2">Actionnaires et membres</span></a>
+</li>
+<li><span class='sectionRange'>156.01 - </span><a href="page-16.html#h-11842"><span class="HTitleText2">Procurations</span></a>
+</li>
+<li><span class='sectionRange'>156.09 - </span><a href="page-17.html#h-11959"><span class="HTitleText2">Restriction du droit de vote</span></a>
+</li>
+<li><span class='sectionRange'>157 - </span><a href="page-17.html#h-11989"><span class="HTitleText2">Administrateurs et dirigeants</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>157 - </span><a href="page-17.html#h-11990"><span class="HTitleText3">Obligations</span></a>
+</li>
+<li><span class='sectionRange'>159 - </span><a href="page-17.html#h-12018"><span class="HTitleText3">Administrateurs — Nombre et qualités requises</span></a>
+</li>
+<li><span class='sectionRange'>165 - </span><a href="page-18.html#h-12070"><span class="HTitleText3">Administrateurs — Élections et fonctions</span></a>
+</li>
+<li><span class='sectionRange'>170 - </span><a href="page-18.html#h-12142"><span class="HTitleText3">Élections incomplètes et vacances d’administrateurs</span></a>
+</li>
+<li><span class='sectionRange'>180 - </span><a href="page-19.html#h-12247"><span class="HTitleText3">Réunions du conseil d’administration</span></a>
+</li>
+<li><span class='sectionRange'>188 - </span><a href="page-20.html#h-12339"><span class="HTitleText3">Règlements administratifs</span></a>
+</li>
+<li><span class='sectionRange'>193 - </span><a href="page-20.html#h-12465"><span class="HTitleText3">Comités du conseil d’administration</span></a>
+</li>
+<li><span class='sectionRange'>196 - </span><a href="page-21.html#h-12512"><span class="HTitleText3">Mandat des administrateurs et dirigeants</span></a>
+</li>
+<li><span class='sectionRange'>202 - </span><a href="page-21.html#h-12570"><span class="HTitleText3">Conflits d’intérêts</span></a>
+</li>
+<li><span class='sectionRange'>207 - </span><a href="page-22.html#h-12630"><span class="HTitleText3">Responsabilité, exonération et indemnisation</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>215 - </span><a href="page-22.html#h-12720"><span class="HTitleText2">Modifications de structure</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>215 - </span><a href="page-22.html#h-12721"><span class="HTitleText3">Modifications — lettres patentes</span></a>
+</li>
+<li><span class='sectionRange'>216.01 - </span><a href="page-22.html#h-12733"><span class="HTitleText3">Transformation en coopérative de crédit fédérale</span></a>
+</li>
+<li><span class='sectionRange'>216.08 - </span><a href="page-23.html#h-12795"><span class="HTitleText3">Transformation en banque ayant des actions ordinaires</span></a>
+</li>
+<li><span class='sectionRange'>217 - </span><a href="page-23.html#h-12861"><span class="HTitleText3">Modifications — règlements administratifs</span></a>
+</li>
+<li><span class='sectionRange'>223 - </span><a href="page-24.html#h-12917"><span class="HTitleText3">Fusion</span></a>
+</li>
+<li><span class='sectionRange'>232 - </span><a href="page-25.html#h-13080"><span class="HTitleText3">Ventes d’éléments d’actif</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>237 - </span><a href="page-25.html#h-13120"><span class="HTitleText2">Livres et registres</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>237 - </span><a href="page-25.html#h-13121"><span class="HTitleText3">Siège et livres</span></a>
+</li>
+<li><span class='sectionRange'>248 - </span><a href="page-26.html#h-13242"><span class="HTitleText3">Registres des valeurs mobilières</span></a>
+</li>
+<li><span class='sectionRange'>254.1 - </span><a href="page-27.html#h-13289"><span class="HTitleText3">Registre des membres</span></a>
+</li>
+<li><span class='sectionRange'>255 - </span><a href="page-27.html#h-13341"><span class="HTitleText3">Dénomination sociale et sceau</span></a>
+</li>
+<li><span class='sectionRange'>265 - </span><a href="page-27.html#h-13352"><span class="HTitleText3">Initiés</span></a>
+</li>
+<li><span class='sectionRange'>266 - </span><a href="page-27.html#h-13374"><span class="HTitleText3">Rapport d’initié</span></a>
+</li>
+<li><span class='sectionRange'>270 - </span><a href="page-27.html#h-13392"><span class="HTitleText3">Opérations d’initiés</span></a>
+</li>
+<li><span class='sectionRange'>271 - </span><a href="page-27.html#h-13410"><span class="HTitleText3">Recours</span></a>
+</li>
+<li><span class='sectionRange'>273 - </span><a href="page-28.html#h-13473"><span class="HTitleText3">Prospectus</span></a>
+</li>
+<li><span class='sectionRange'>275 - </span><a href="page-28.html#h-13501"><span class="HTitleText3">Transactions de fermeture et transactions d’éviction</span></a>
+</li>
+<li><span class='sectionRange'>283 - </span><a href="page-29.html#h-13583"><span class="HTitleText3">Offres publiques d’achat</span></a>
+</li>
+<li><span class='sectionRange'>294 - </span><a href="page-30.html#h-13707"><span class="HTitleText3">Acte de fiducie</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>307 - </span><a href="page-30.html#h-13787"><span class="HTitleText2">États financiers et vérificateurs</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>307 - </span><a href="page-30.html#h-13788"><span class="HTitleText3">Rapport financier annuel</span></a>
+</li>
+<li><span class='sectionRange'>313 - </span><a href="page-31.html#h-13864"><span class="HTitleText3">Vérificateurs</span></a>
+</li>
+<li><span class='sectionRange'>334 - </span><a href="page-32.html#h-14054"><span class="HTitleText3">Recours judiciaires</span></a>
+</li>
+<li><span class='sectionRange'>339 - </span><a href="page-33.html#h-14107"><span class="HTitleText3">Liquidation et dissolution</span></a>
+</li>
+<li><span class='sectionRange'>342 - </span><a href="page-33.html#h-14119"><span class="HTitleText3">Liquidation simple</span></a>
+</li>
+<li><span class='sectionRange'>347 - </span><a href="page-33.html#h-14167"><span class="HTitleText3">Surveillance judiciaire</span></a>
+</li>
+<li><span class='sectionRange'>361 - </span><a href="page-34.html#h-14303"><span class="HTitleText3">Dispositions générales</span></a>
+</li></ul>
+</li></ul>
+</li><li><span class='sectionRange'>370 - </span><a href="page-35.html#h-14370"><span class="HLabel1">PARTIE VII</span> - <span class="HTitleText1">Propriété</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>370 - </span><a href="page-35.html#h-14371"><span class="HLabel2">SECTION I</span> - <span class="HTitleText2">Définitions et champ d’application</span></a>
+</li>
+<li><span class='sectionRange'>372 - </span><a href="page-35.html#h-14429"><span class="HLabel2">SECTION II</span> - <span class="HTitleText2">Propriété des banques</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>372 - </span><a href="page-35.html#h-14430"><span class="HTitleText3">Restrictions à la propriété</span></a>
+</li>
+<li><span class='sectionRange'>395 - </span><a href="page-38.html#h-14775"><span class="HTitleText3">Procédure d’agrément</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>402 - </span><a href="page-39.html#h-14898"><span class="HLabel2">SECTION V</span> - <span class="HTitleText2">Arrêtés et ordonnances</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>404 - </span><a href="page-39.html#h-14925"><span class="HTitleText3">Dispositions d’ordre général</span></a>
+</li></ul>
+</li></ul>
+</li><li><span class='sectionRange'>409 - </span><a href="page-40.html#h-14949"><span class="HLabel1">PARTIE VIII</span> - <span class="HTitleText1">Activité et pouvoirs</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>409 - </span><a href="page-40.html#h-14950"><span class="HTitleText2">Activités générales</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>425 - </span><a href="page-41.html#h-15198"><span class="HTitleText3">Sûreté particulière</span></a>
+</li>
+<li><span class='sectionRange'>437 - </span><a href="page-44.html#h-15516"><span class="HTitleText3">Dépôts</span></a>
+</li>
+<li><span class='sectionRange'>438 - </span><a href="page-44.html#h-15531"><span class="HTitleText3">Soldes non réclamés</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>439.1 - </span><a href="page-44.html#h-15578"><span class="HTitleText2">Divers</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>464 - </span><a href="page-45.html#h-16004"><span class="HLabel1">PARTIE IX</span> - <span class="HTitleText1">Placements</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>464 - </span><a href="page-45.html#h-16005"><span class="HTitleText2">Définitions et champ d’application</span></a>
+</li>
+<li><span class='sectionRange'>465 - </span><a href="page-45.html#h-16049"><span class="HTitleText2">Restrictions générales relatives aux placements</span></a>
+</li>
+<li><span class='sectionRange'>468 - </span><a href="page-46.html#h-16112"><span class="HTitleText2">Filiales et placements</span></a>
+</li>
+<li><span class='sectionRange'>471 - </span><a href="page-47.html#h-16257"><span class="HTitleText2">Exceptions et exclusions</span></a>
+</li>
+<li><span class='sectionRange'>475 - </span><a href="page-47.html#h-16319"><span class="HTitleText2">Limites relatives aux placements</span></a>
+</li>
+<li><span class='sectionRange'>476 - </span><a href="page-47.html#h-16333"><span class="HTitleText2">Placements immobiliers</span></a>
+</li>
+<li><span class='sectionRange'>477 - </span><a href="page-47.html#h-16338"><span class="HTitleText2">Capitaux propres</span></a>
+</li>
+<li><span class='sectionRange'>478 - </span><a href="page-48.html#h-16345"><span class="HTitleText2">Limite globale</span></a>
+</li>
+<li><span class='sectionRange'>479 - </span><a href="page-48.html#h-16355"><span class="HTitleText2">Divers</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>484.1 - </span><a href="page-48.html#h-16439"><span class="HLabel1">PARTIE X</span> - <span class="HTitleText1">Capital, liquidités et capacité à absorber des pertes</span></a>
+</li>
+<li><span class='sectionRange'>485.1 - </span><a href="page-49.html#h-16492"><span class="HLabel1">PARTIE XI</span> - <span class="HTitleText1">Opérations avec apparentés</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>485.1 - </span><a href="page-49.html#h-16493"><span class="HTitleText2">Interprétation et application</span></a>
+</li>
+<li><span class='sectionRange'>489 - </span><a href="page-49.html#h-16574"><span class="HTitleText2">Opérations interdites</span></a>
+</li>
+<li><span class='sectionRange'>490 - </span><a href="page-49.html#h-16584"><span class="HTitleText2">Opérations permises</span></a>
+</li>
+<li><span class='sectionRange'>501 - </span><a href="page-50.html#h-16735"><span class="HTitleText2">Restrictions applicables aux opérations permises</span></a>
+</li>
+<li><span class='sectionRange'>504 - </span><a href="page-50.html#h-16748"><span class="HTitleText2">Obligation d’information</span></a>
+</li>
+<li><span class='sectionRange'>506 - </span><a href="page-51.html#h-16758"><span class="HTitleText2">Recours</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>507 - </span><a href="page-51.html#h-16768"><span class="HLabel1">PARTIE XII</span> - <span class="HTitleText1">Banques étrangères</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>507 - </span><a href="page-51.html#h-16769"><span class="HLabel2">SECTION 1</span> - <span class="HTitleText2">Définitions et champ d’application</span></a>
+</li>
+<li><span class='sectionRange'>510 - </span><a href="page-52.html#h-16937"><span class="HLabel2">SECTION 2</span> - <span class="HTitleText2">Interdictions générales et exceptions</span></a>
+</li>
+<li><span class='sectionRange'>522.04 - </span><a href="page-54.html#h-17176"><span class="HLabel2">SECTION 3</span> - <span class="HTitleText2">Absence d’établissement financier au Canada</span></a>
+</li>
+<li><span class='sectionRange'>522.07 - </span><a href="page-54.html#h-17204"><span class="HLabel2">SECTION 4</span> - <span class="HTitleText2">Établissement financier au Canada</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>522.07 - </span><a href="page-54.html#h-17205"><span class="HTitleText3">Placements</span></a>
+</li>
+<li><span class='sectionRange'>522.16 - </span><a href="page-55.html#h-17330"><span class="HTitleText3">Succursales</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>522.2 - </span><a href="page-55.html#h-17363"><span class="HLabel2">SECTION 5</span> - <span class="HTitleText2">Agréments</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>522.2 - </span><a href="page-55.html#h-17364"><span class="HTitleText3">Application</span></a>
+</li>
+<li><span class='sectionRange'>522.21 - </span><a href="page-55.html#h-17369"><span class="HTitleText3">Agrément relatif aux établissements financiers au Canada</span></a>
+</li>
+<li><span class='sectionRange'>522.22 - </span><a href="page-55.html#h-17396"><span class="HTitleText3">Agréments relatifs aux placements et aux activités</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>522.23 - </span><a href="page-56.html#h-17422"><span class="HLabel2">SECTION 6</span> - <span class="HTitleText2">Application</span></a>
+</li>
+<li><span class='sectionRange'>522.28 - </span><a href="page-56.html#h-17458"><span class="HLabel2">SECTION 7</span> - <span class="HTitleText2">[Abrogée, 2007, ch. 6, art. 72]</span></a>
+</li>
+<li><span class='sectionRange'>522.29 - </span><a href="page-56.html#h-17460"><span class="HLabel2">SECTION 8</span> - <span class="HTitleText2">Dispositions transitoires</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>522.34 - </span><a href="page-56.html#h-17529"><span class="HLabel1">PARTIE XII.01</span> - <span class="HTitleText1">Non-application de la Loi sur investissement Canada</span></a>
+</li>
+<li><span class='sectionRange'>523 - </span><a href="page-57.html#h-17548"><span class="HLabel1">PARTIE XII.1</span> - <span class="HTitleText1">Banques étrangères autorisées</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>523 - </span><a href="page-57.html#h-17549"><span class="HTitleText2">Application</span></a>
+</li>
+<li><span class='sectionRange'>524 - </span><a href="page-57.html#h-17557"><span class="HTitleText2">Formalités de l’autorisation</span></a>
+</li>
+<li><span class='sectionRange'>534 - </span><a href="page-58.html#h-17696"><span class="HTitleText2">Ordonnance d’agrément</span></a>
+</li>
+<li><span class='sectionRange'>535 - </span><a href="page-58.html#h-17728"><span class="HTitleText2">Bureau principal et dirigeant principal</span></a>
+</li>
+<li><span class='sectionRange'>537 - </span><a href="page-58.html#h-17747"><span class="HTitleText2">Transfert des dettes</span></a>
+</li>
+<li><span class='sectionRange'>538 - </span><a href="page-58.html#h-17760"><span class="HTitleText2">Activités et pouvoirs</span></a>
+</li>
+<li><span class='sectionRange'>556 - </span><a href="page-60.html#h-17999"><span class="HTitleText2">Dépôts</span></a>
+</li>
+<li><span class='sectionRange'>557 - </span><a href="page-60.html#h-18014"><span class="HTitleText2">Soldes non réclamés</span></a>
+</li>
+<li><span class='sectionRange'>559 - </span><a href="page-60.html#h-18057"><span class="HTitleText2">Divers</span></a>
+</li>
+<li><span class='sectionRange'>582 - </span><a href="page-61.html#h-18390"><span class="HTitleText2">Dépôt obligatoire à titre de cautionnement</span></a>
+</li>
+<li><span class='sectionRange'>583 - </span><a href="page-61.html#h-18402"><span class="HTitleText2">Exercice</span></a>
+</li>
+<li><span class='sectionRange'>584 - </span><a href="page-61.html#h-18410"><span class="HTitleText2">Vérificateur</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>584 - </span><a href="page-61.html#h-18411"><span class="HTitleText3">Définitions</span></a>
+</li>
+<li><span class='sectionRange'>585 - </span><a href="page-61.html#h-18416"><span class="HTitleText3">Nomination</span></a>
+</li>
+<li><span class='sectionRange'>592 - </span><a href="page-62.html#h-18490"><span class="HTitleText3">Examens et rapports</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>597 - </span><a href="page-62.html#h-18540"><span class="HTitleText2">Documents</span></a>
+</li>
+<li><span class='sectionRange'>599 - </span><a href="page-62.html#h-18569"><span class="HTitleText2">Cessation des activités au Canada</span></a>
+</li>
+<li><span class='sectionRange'>600 - </span><a href="page-62.html#h-18585"><span class="HTitleText2">Surveillance</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>600 - </span><a href="page-62.html#h-18586"><span class="HTitleText3">Relevés</span></a>
+</li>
+<li><span class='sectionRange'>613 - </span><a href="page-63.html#h-18674"><span class="HTitleText3">Enquête sur les banques étrangères autorisées</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>614.1 - </span><a href="page-63.html#h-18688"><span class="HTitleText2">Réparation</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>614.1 - </span><a href="page-63.html#h-18689"><span class="HTitleText3">Accords prudentiels</span></a>
+</li>
+<li><span class='sectionRange'>615 - </span><a href="page-63.html#h-18694"><span class="HTitleText3">Décisions</span></a>
+</li>
+<li><span class='sectionRange'>617 - </span><a href="page-64.html#h-18715"><span class="HTitleText3">Maintien de l’actif</span></a>
+</li>
+<li><span class='sectionRange'>617.1 - </span><a href="page-64.html#h-18722"><span class="HTitleText3">Rejet des candidatures et destitution</span></a>
+</li>
+<li><span class='sectionRange'>618 - </span><a href="page-64.html#h-18770"><span class="HTitleText3">Surveillance et intervention</span></a>
+</li></ul>
+</li></ul>
+</li><li><span class='sectionRange'>627.01 - </span><a href="page-65.html#h-1358063"><span class="HLabel1">PARTIE XII.2</span> - <span class="HTitleText1">Relations avec les clients et le public</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>627.01 - </span><a href="page-65.html#h-1358106"><span class="HLabel2">SECTION 1</span> - <span class="HTitleText2">Définitions et interprétation</span></a>
+</li>
+<li><span class='sectionRange'>627.02 - </span><a href="page-65.html#h-1358187"><span class="HLabel2">SECTION 2</span> - <span class="HTitleText2">Relations justes et équitables</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>627.02 - </span><a href="page-65.html#h-1358188"><span class="HTitleText3">Comportement commercial responsable</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>627.02 - </span><a href="page-65.html#h-1358189"><span class="HTitleText4">Exigences générales</span></a>
+</li>
+<li><span class='sectionRange'>627.17 - </span><a href="page-66.html#h-1358303"><span class="HTitleText4">Accès aux services bancaires de base</span></a>
+</li></ul>
+</li></ul>
+</li></ul>
+</li></ul>
+</li><li><span class='sectionRange'>627.17 - </span><a href="page-66.html#h-1358304"><span class="HTitleText5">Comptes de dépôt de détail</span></a>
+</li>
+<li><span class='sectionRange'>627.2 - </span><a href="page-67.html#h-1358349"><span class="HTitleText5">Fonds</span></a>
+</li>
+<li><span class='sectionRange'>627.25 - </span><a href="page-67.html#h-1358398"><span class="HTitleText5">Encaissement de chèques du gouvernement ou d’autres effets</span></a>
+</li>
+<li><span class='sectionRange'>627.27 - </span><a href="page-67.html#h-1358432"><span class="HTitleText5">Documents</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>627.28 - </span><a href="page-67.html#h-1358471"><span class="HTitleText4">Crédit</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>627.38 - </span><a href="page-68.html#h-1358565"><span class="HTitleText4">Produits de paiement prépayés</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>627.41 - </span><a href="page-68.html#h-1358583"><span class="HTitleText4">Produits ou services optionnels</span></a>
+</li>
+<li><span class='sectionRange'>627.43 - </span><a href="page-68.html#h-1358597"><span class="HTitleText3">Processus de plainte</span></a>
+</li>
+<li><span class='sectionRange'>627.471 - </span><a href="page-68.html#h-1403649"><span class="HTitleText3">Organisme externe de traitement des plaintes</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>627.55 - </span><a href="page-69.html#h-1358734"><span class="HLabel2">SECTION 3</span> - <span class="HTitleText2">Divulgation et transparence pour favoriser des décisions éclairées</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>627.55 - </span><a href="page-69.html#h-1358737"><span class="HTitleText3">Renseignements sur les produits clés</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>627.55 - </span><a href="page-69.html#h-1358738"><span class="HTitleText4">Exigences générales</span></a>
+</li>
+<li><span class='sectionRange'>627.67 - </span><a href="page-70.html#h-1358835"><span class="HTitleText4">Comptes de dépôt, instruments financiers et billets</span></a>
+</li></ul>
+</li></ul>
+</li></ul>
+</li></ul>
+</li><li><span class='sectionRange'>627.67 - </span><a href="page-70.html#h-1358836"><span class="HTitleText5">Comptes de dépôt</span></a>
+</li>
+<li><span class='sectionRange'>627.73 - </span><a href="page-70.html#h-1358892"><span class="HTitleText5">Assurance-dépôts</span></a>
+</li>
+<li><span class='sectionRange'>627.77 - </span><a href="page-70.html#h-1358922"><span class="HTitleText5">Instruments financiers et billets</span></a>
+</li>
+<li><span class='sectionRange'>627.85 - </span><a href="page-71.html#h-1358989"><span class="HTitleText5">Publicités</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>627.88 - </span><a href="page-71.html#h-1359014"><span class="HTitleText4">Crédit</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>627.92 - </span><a href="page-71.html#h-1359059"><span class="HTitleText4">Produits de paiement prépayés</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>627.94 - </span><a href="page-71.html#h-1359113"><span class="HTitleText4">Produits ou services optionnels</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>627.98 - </span><a href="page-72.html#h-1359160"><span class="HTitleText4">Produits enregistrés</span></a>
+</li>
+<li><span class='sectionRange'>627.992 - </span><a href="page-72.html#h-1359180"><span class="HTitleText4">Assurance hypothécaire</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>627.993 - </span><a href="page-72.html#h-1359192"><span class="HTitleText3">Avis publics</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>627.993 - </span><a href="page-72.html#h-1359193"><span class="HTitleText4">Préavis de fermeture de succursale</span></a>
+</li>
+<li><span class='sectionRange'>627.996 - </span><a href="page-72.html#h-1359225"><span class="HTitleText4">Reddition de comptes publique</span></a>
+</li></ul>
+</li></ul>
+</li><li><span class='sectionRange'>627.997 - </span><a href="page-72.html#h-1359247"><span class="HLabel2">SECTION 4</span> - <span class="HTitleText2">Recours</span></a>
+</li>
+<li><span class='sectionRange'>627.998 - </span><a href="page-72.html#h-1359270"><span class="HLabel2">SECTION 5</span> - <span class="HTitleText2">Règlements</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>628 - </span><a href="page-73.html#h-18847"><span class="HLabel1">PARTIE XIII</span> - <span class="HTitleText1">Réglementation des banques : surintendant</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>628 - </span><a href="page-73.html#h-18848"><span class="HTitleText2">Surveillance</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>628 - </span><a href="page-73.html#h-18849"><span class="HTitleText3">Relevés</span></a>
+</li>
+<li><span class='sectionRange'>643 - </span><a href="page-73.html#h-18969"><span class="HTitleText3">Enquête sur les banques</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>644.1 - </span><a href="page-74.html#h-18983"><span class="HTitleText2">Réparation</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>644.1 - </span><a href="page-74.html#h-18984"><span class="HTitleText3">Accords prudentiels</span></a>
+</li>
+<li><span class='sectionRange'>645 - </span><a href="page-74.html#h-18989"><span class="HTitleText3">Décisions</span></a>
+</li>
+<li><span class='sectionRange'>646.1 - </span><a href="page-74.html#h-19010"><span class="HTitleText3">Rejet des candidatures et destitution</span></a>
+</li>
+<li><span class='sectionRange'>648 - </span><a href="page-74.html#h-19072"><span class="HTitleText3">Surveillance et intervention</span></a>
+</li></ul>
+</li></ul>
+</li><li><span class='sectionRange'>657 - </span><a href="page-75.html#h-19140"><span class="HLabel1">PARTIE XIV</span> - <span class="HTitleText1">Réglementation des banques et des organismes externes de traitement des plaintes : commissaire</span></a>
+</li>
+<li><span class='sectionRange'>662 - </span><a href="page-76.html#h-19173"><span class="HLabel1">PARTIE XV</span> - <span class="HTitleText1">Sociétés de portefeuille bancaires</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>662 - </span><a href="page-76.html#h-19174"><span class="HTitleText2">Objet</span></a>
+</li>
+<li><span class='sectionRange'>663 - </span><a href="page-76.html#h-19179"><span class="HLabel2">SECTION 1</span> - <span class="HTitleText2">Définitions</span></a>
+</li>
+<li><span class='sectionRange'>664 - </span><a href="page-76.html#h-19194"><span class="HLabel2">SECTION 2</span> - <span class="HTitleText2">Pouvoirs</span></a>
+</li>
+<li><span class='sectionRange'>671 - </span><a href="page-76.html#h-19245"><span class="HLabel2">SECTION 3</span> - <span class="HTitleText2">Constitution et prorogation</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>671 - </span><a href="page-76.html#h-19246"><span class="HTitleText3">Formalités constitutives</span></a>
+</li>
+<li><span class='sectionRange'>682 - </span><a href="page-77.html#h-19331"><span class="HTitleText3">Prorogation</span></a>
+</li>
+<li><span class='sectionRange'>689 - </span><a href="page-77.html#h-19398"><span class="HTitleText3">Cessation</span></a>
+</li>
+<li><span class='sectionRange'>693 - </span><a href="page-77.html#h-19423"><span class="HTitleText3">Dénomination sociale</span></a>
+</li>
+<li><span class='sectionRange'>699 - </span><a href="page-78.html#h-19469"><span class="HTitleText3">Publication de renseignements</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>700 - </span><a href="page-78.html#h-19476"><span class="HLabel2">SECTION 4</span> - <span class="HTitleText2">Organisation et fonctionnement</span></a>
+</li>
+<li><span class='sectionRange'>703 - </span><a href="page-78.html#h-19505"><span class="HLabel2">SECTION 5</span> - <span class="HTitleText2">Structure du capital</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>703 - </span><a href="page-78.html#h-19506"><span class="HTitleText3">Capital-actions</span></a>
+</li>
+<li><span class='sectionRange'>723 - </span><a href="page-80.html#h-19730"><span class="HTitleText3">Titres secondaires</span></a>
+</li>
+<li><span class='sectionRange'>724 - </span><a href="page-80.html#h-19740"><span class="HTitleText3">Certificats de valeurs mobilières et transferts</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>725 - </span><a href="page-80.html#h-19751"><span class="HLabel2">SECTION 6</span> - <span class="HTitleText2">Administration de la société de portefeuille bancaire</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>725 - </span><a href="page-80.html#h-19752"><span class="HTitleText3">Actionnaires</span></a>
+</li>
+<li><span class='sectionRange'>746 - </span><a href="page-81.html#h-19996"><span class="HTitleText3">Procurations et restrictions sur le droit de vote</span></a>
+</li>
+<li><span class='sectionRange'>747 - </span><a href="page-81.html#h-20006"><span class="HTitleText3">Administrateurs et dirigeants</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>747 - </span><a href="page-81.html#h-20007"><span class="HTitleText4">Obligations</span></a>
+</li>
+<li><span class='sectionRange'>749 - </span><a href="page-82.html#h-20034"><span class="HTitleText4">Administrateurs — nombre et qualités requises</span></a>
+</li>
+<li><span class='sectionRange'>753 - </span><a href="page-82.html#h-20064"><span class="HTitleText4">Administrateurs — élection et fonctions</span></a>
+</li>
+<li><span class='sectionRange'>758 - </span><a href="page-82.html#h-20132"><span class="HTitleText4">Élections incomplètes et vacances d’administrateurs</span></a>
+</li>
+<li><span class='sectionRange'>769 - </span><a href="page-83.html#h-20226"><span class="HTitleText4">Réunions du conseil d’administration</span></a>
+</li>
+<li><span class='sectionRange'>778 - </span><a href="page-83.html#h-20313"><span class="HTitleText4">Règlements administratifs</span></a>
+</li>
+<li><span class='sectionRange'>781 - </span><a href="page-84.html#h-20336"><span class="HTitleText4">Comités du conseil d’administration</span></a>
+</li>
+<li><span class='sectionRange'>783 - </span><a href="page-84.html#h-20361"><span class="HTitleText4">Mandat des administrateurs et dirigeants</span></a>
+</li>
+<li><span class='sectionRange'>789 - </span><a href="page-84.html#h-20406"><span class="HTitleText4">Conflits d’intérêts</span></a>
+</li>
+<li><span class='sectionRange'>794 - </span><a href="page-84.html#h-20464"><span class="HTitleText4">Responsabilité, exonération et indemnisation</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>802 - </span><a href="page-85.html#h-20555"><span class="HTitleText3">Modifications de structure</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>802 - </span><a href="page-85.html#h-20556"><span class="HTitleText4">Modifications</span></a>
+</li>
+<li><span class='sectionRange'>803 - </span><a href="page-85.html#h-20565"><span class="HTitleText4">Fusion</span></a>
+</li>
+<li><span class='sectionRange'>813 - </span><a href="page-86.html#h-20710"><span class="HTitleText4">Ventes d’éléments d’actif</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>814 - </span><a href="page-86.html#h-20728"><span class="HTitleText3">Livres et registres</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>814 - </span><a href="page-86.html#h-20729"><span class="HTitleText4">Siège et livres</span></a>
+</li>
+<li><span class='sectionRange'>825 - </span><a href="page-87.html#h-20843"><span class="HTitleText4">Registres des valeurs mobilières</span></a>
+</li>
+<li><span class='sectionRange'>832 - </span><a href="page-88.html#h-20902"><span class="HTitleText4">Dénomination sociale et sceau</span></a>
+</li>
+<li><span class='sectionRange'>834 - </span><a href="page-88.html#h-20914"><span class="HTitleText4">Initiés</span></a>
+</li>
+<li><span class='sectionRange'>835 - </span><a href="page-88.html#h-20919"><span class="HTitleText4">Prospectus</span></a>
+</li>
+<li><span class='sectionRange'>835.1 - </span><a href="page-88.html#h-20924"><span class="HTitleText4">Transactions de fermeture et transactions d’éviction</span></a>
+</li>
+<li><span class='sectionRange'>836 - </span><a href="page-88.html#h-20932"><span class="HTitleText4">Offres publiques d’achat</span></a>
+</li>
+<li><span class='sectionRange'>838 - </span><a href="page-88.html#h-20944"><span class="HTitleText4">Acte de fiducie</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>839 - </span><a href="page-88.html#h-20952"><span class="HTitleText3">États financiers et vérificateur</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>839 - </span><a href="page-88.html#h-20953"><span class="HTitleText4">Rapport financier annuel</span></a>
+</li>
+<li><span class='sectionRange'>845 - </span><a href="page-89.html#h-21022"><span class="HTitleText4">Vérificateurs</span></a>
+</li>
+<li><span class='sectionRange'>865 - </span><a href="page-90.html#h-21216"><span class="HTitleText4">Recours judiciaires</span></a>
+</li>
+<li><span class='sectionRange'>866 - </span><a href="page-90.html#h-21223"><span class="HTitleText4">Liquidation et dissolution</span></a>
+</li>
+<li><span class='sectionRange'>869 - </span><a href="page-90.html#h-21241"><span class="HTitleText4">Liquidation simple</span></a>
+</li>
+<li><span class='sectionRange'>870 - </span><a href="page-90.html#h-21248"><span class="HTitleText4">Surveillance judiciaire</span></a>
+</li>
+<li><span class='sectionRange'>871 - </span><a href="page-90.html#h-21256"><span class="HTitleText4">Dispositions générales</span></a>
+</li></ul>
+</li></ul>
+</li><li><span class='sectionRange'>873 - </span><a href="page-90.html#h-21275"><span class="HLabel2">SECTION 7</span> - <span class="HTitleText2">Propriété</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>873 - </span><a href="page-90.html#h-21276"><span class="HTitleText3">Restrictions à la propriété</span></a>
+</li>
+<li><span class='sectionRange'>905 - </span><a href="page-92.html#h-21554"><span class="HTitleText3">Procédure d’agrément</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>922 - </span><a href="page-94.html#h-21711"><span class="HLabel2">SECTION 8</span> - <span class="HTitleText2">Activité commerciale et pouvoirs</span></a>
+</li>
+<li><span class='sectionRange'>925 - </span><a href="page-94.html#h-21740"><span class="HLabel2">SECTION 9</span> - <span class="HTitleText2">Placements</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>925 - </span><a href="page-94.html#h-21741"><span class="HTitleText3">Interprétation</span></a>
+</li>
+<li><span class='sectionRange'>926 - </span><a href="page-94.html#h-21757"><span class="HTitleText3">Placements</span></a>
+</li>
+<li><span class='sectionRange'>927 - </span><a href="page-94.html#h-21762"><span class="HTitleText3">Restrictions générales relatives aux placements</span></a>
+</li>
+<li><span class='sectionRange'>930 - </span><a href="page-94.html#h-21823"><span class="HTitleText3">Filiales et placements</span></a>
+</li>
+<li><span class='sectionRange'>933 - </span><a href="page-95.html#h-21968"><span class="HTitleText3">Exceptions et exclusions</span></a>
+</li>
+<li><span class='sectionRange'>937 - </span><a href="page-95.html#h-22019"><span class="HTitleText3">Limites relatives aux placements</span></a>
+</li>
+<li><span class='sectionRange'>938 - </span><a href="page-95.html#h-22033"><span class="HTitleText3">Placements immobiliers</span></a>
+</li>
+<li><span class='sectionRange'>939 - </span><a href="page-95.html#h-22038"><span class="HTitleText3">Capitaux propres</span></a>
+</li>
+<li><span class='sectionRange'>940 - </span><a href="page-95.html#h-22045"><span class="HTitleText3">Limite globale</span></a>
+</li>
+<li><span class='sectionRange'>941 - </span><a href="page-96.html#h-22055"><span class="HTitleText3">Divers</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>949 - </span><a href="page-96.html#h-22176"><span class="HLabel2">SECTION 10</span> - <span class="HTitleText2">Capital et liquidités</span></a>
+</li>
+<li><span class='sectionRange'>950 - </span><a href="page-96.html#h-22188"><span class="HLabel2">SECTION 11</span> - <span class="HTitleText2">Réglementation des sociétés de portefeuille bancaires</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>950 - </span><a href="page-96.html#h-22189"><span class="HTitleText3">Surveillance</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>950 - </span><a href="page-96.html#h-22190"><span class="HTitleText4">Relevés</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>957 - </span><a href="page-97.html#h-22278"><span class="HTitleText3">Enquête sur les sociétés de portefeuille bancaires</span></a>
+</li>
+<li><span class='sectionRange'>959 - </span><a href="page-97.html#h-22292"><span class="HTitleText3">Réparation</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>959 - </span><a href="page-97.html#h-22293"><span class="HTitleText4">Accords prudentiels</span></a>
+</li>
+<li><span class='sectionRange'>960 - </span><a href="page-97.html#h-22298"><span class="HTitleText4">Décisions</span></a>
+</li>
+<li><span class='sectionRange'>962 - </span><a href="page-97.html#h-22321"><span class="HTitleText4">Rejet des candidatures et destitution</span></a>
+</li></ul>
+</li></ul>
+</li></ul>
+</li><li><span class='sectionRange'>964.1 - </span><a href="page-98.html#h-22382"><span class="HLabel1">PARTIE XVI</span> - <span class="HTitleText1">Application</span></a>
+<ul class="TocIndent"><li>
+<span class='sectionRange'>964.1 - </span><a href="page-98.html#h-22383"><span class="HTitleText2">Avis et autres documents</span></a>
+</li>
+<li><span class='sectionRange'>973 - </span><a href="page-98.html#h-22446"><span class="HTitleText2">Agréments</span></a>
+</li>
+<li><span class='sectionRange'>973.07 - </span><a href="page-99.html#h-22507"><span class="HTitleText2">Exception aux principes comptables généralement reconnus</span></a>
+</li>
+<li><span class='sectionRange'>973.1 - </span><a href="page-99.html#h-22517"><span class="HTitleText2">Arrêtés d’exemption temporaires</span></a>
+</li>
+<li><span class='sectionRange'>973.2 - </span><a href="page-99.html#h-22525"><span class="HTitleText2">Exemption ou adaptation par décret</span></a>
+</li>
+<li><span class='sectionRange'>974 - </span><a href="page-99.html#h-22571"><span class="HTitleText2">Arrêts, ordonnances et décisions</span></a>
+</li>
+<li><span class='sectionRange'>976 - </span><a href="page-99.html#h-22580"><span class="HTitleText2">Demandes au surintendant</span></a>
+</li>
+<li><span class='sectionRange'>976.1 - </span><a href="page-100.html#h-22600"><span class="HTitleText2">Demandes relatives à certains agréments</span></a>
+</li>
+<li><span class='sectionRange'>977 - </span><a href="page-100.html#h-22623"><span class="HTitleText2">Appels</span></a>
+</li>
+<li><span class='sectionRange'>978 - </span><a href="page-100.html#h-22636"><span class="HTitleText2">Règlements</span></a>
+</li>
+<li><span class='sectionRange'>979 - </span><a href="page-100.html#h-22658"><span class="HTitleText2">Délégation</span></a>
+</li></ul>
+</li><li><span class='sectionRange'>979.1 - </span><a href="page-100.html#h-1358070"><span class="HLabel1">PARTIE XVI.1</span> - <span class="HTitleText1">Dénonciation</span></a>
+</li>
+<li><span class='sectionRange'>980 - </span><a href="page-100.html#h-22663"><span class="HLabel1">PARTIE XVII</span> - <span class="HTitleText1">Peines</span></a>
+</li>
+<li><span class='sectionRange'>992 - </span><a href="page-101.html#h-22900"><span class="HLabel1">PARTIE XVIII</span> - <span class="HTitleText1">Documents sous forme électronique ou autre</span></a>
+</li>
+<li><a href="page-103.html#h-1511513"><span class="scheduleLabel">ANNEXE I</span> </a>
+</li>
+<li><a href="page-104.html#h-1511522"><span class="scheduleLabel">ANNEXE II</span> </a>
+</li>
+<li><a href="page-105.html#h-1511531"><span class="scheduleLabel">ANNEXE III</span> </a>
+</li>
+<li><a href="page-106.html#h-1299666"><span class="scheduleLabel">ANNEXE IV</span> </a>
+</li></ul>
+</li></ul>
+
+</nav>
+
+</div></section>
+<div class="lineSeparator">&nbsp;</div><nav><div class="btn-group btn-group-justified"><a rel="prev" class="btn btn-default" role="button" href="page-69.html#docCont" >Page précédente</a><a rel="next" class="btn btn-default" role="button" href="page-71.html#docCont" >Page suivante</a></div></nav><form class='form-inline goToSection' action='/scripts/gotopage.asp' method='post'><div class='nextPreviousBtnAlign selectTop'><label class='wb-invisible' for='pageSelect'>Choisissez la page</label><select id='pageSelect' title='Choisissez la page' name='selectPage' class='navSelect'><option value='index'>Table des matières</option><option value='page-1'>1 ... 2</option><option value='page-2'>2.1             ... 9.2</option><option value='page-3'>10       ... 14</option><option value='page-4'>14.1                 ... 28</option><option value='page-5'>29            ... 39</option><option value='page-6'>39.01              ... 47.01</option><option value='page-7'>47.02                       ... 53</option><option value='page-8'>54           ... 62</option><option value='page-9'>63             ... 75</option><option value='page-10'>76           ... 81</option><option value='page-11'>82                 ... 99</option><option value='page-12'>100                   ... 119</option><option value='page-13'>120             ... 133</option><option value='page-14'>134          ... 143</option><option value='page-15'>144          ... 152</option><option value='page-16'>153         ... 156.06</option><option value='page-17'>156.07            ... 162.1</option><option value='page-18'>163            ... 173</option><option value='page-19'>174                ... 186</option><option value='page-20'>187                 ... 194</option><option value='page-21'>195            ... 205</option><option value='page-22'>206               ... 216.05</option><option value='page-23'>216.06          ... 218</option><option value='page-24'>219           ... 229</option><option value='page-25'>229.1          ... 239</option><option value='page-26'>240              ... 254</option><option value='page-27'>254.1                ... 271</option><option value='page-28'>271.1           ... 281</option><option value='page-29'>282              ... 293</option><option value='page-30'>294              ... 308</option><option value='page-31'>309            ... 321</option><option value='page-32'>322             ... 335</option><option value='page-33'>336              ... 350</option><option value='page-34'>351               ... 366</option><option value='page-35'>367          ... 374</option><option value='page-36'>374.1             ... 380</option><option value='page-37'>380.1         ... 387</option><option value='page-38'>388             ... 399</option><option value='page-39'>400           ... 405</option><option value='page-40'>406              ... 415.2</option><option value='page-41'>415.3              ... 425</option><option value='page-42'>426 ... 427</option><option value='page-43'>428        ... 436</option><option value='page-44'>436.1                                        ... 460</option><option value='page-45'>461      ... 466</option><option value='page-46'>467 ... 468</option><option value='page-47'>469        ... 477</option><option value='page-48'>478        ... 485</option><option value='page-49'>485.01            ... 495</option><option value='page-50'>495.1          ... 504</option><option value='page-51'>505  ... 507</option><option value='page-52'>508         ... 513</option><option value='page-53'>514           ... 522</option><option value='page-54'>522.01          ... 522.1</option><option value='page-55'>522.11            ... 522.22</option><option value='page-56'>522.23           ... 522.34</option><option value='page-57'>523          ... 530</option><option value='page-58'>531            ... 540</option><option value='page-59'>541              ... 553</option><option value='page-60'>553.1                                  ... 577</option><option value='page-61'>578          ... 588</option><option value='page-62'>589           ... 600</option><option value='page-63'>601                 ... 616</option><option value='page-64'>617       ... 622</option><option value='page-65'>623         ... 627.05</option><option value='page-66'>627.06             ... 627.19</option><option value='page-67'>627.2             ... 627.33</option><option value='page-68'>627.34               ... 627.48</option><option value='page-69'>627.49             ... 627.62</option><option value='page-70' selected='selected'>627.63               ... 627.78</option><option value='page-71'>627.79               ... 627.94</option><option value='page-72'>627.95            ... 627.998</option><option value='page-73'>628                 ... 643</option><option value='page-74'>644       ... 648</option><option value='page-75'>649              ... 661.2</option><option value='page-76'>662                ... 677</option><option value='page-77'>678                 ... 695</option><option value='page-78'>696               ... 711</option><option value='page-79'>712           ... 722</option><option value='page-80'>723         ... 732</option><option value='page-81'>733              ... 747</option><option value='page-82'>748             ... 760</option><option value='page-83'>761                 ... 778</option><option value='page-84'>779               ... 794</option><option value='page-85'>795          ... 805</option><option value='page-86'>806        ... 814</option><option value='page-87'>815          ... 825</option><option value='page-88'>826                   ... 844</option><option value='page-89'>845            ... 857</option><option value='page-90'>858                  ... 876</option><option value='page-91'>877              ... 890</option><option value='page-92'>891               ... 906</option><option value='page-93'>907             ... 920</option><option value='page-94'>921          ... 930</option><option value='page-95'>931         ... 940</option><option value='page-96'>941          ... 951</option><option value='page-97'>952             ... 963</option><option value='page-98'>964             ... 973.03</option><option value='page-99'>973.031         ... 976</option><option value='page-100'>976.1            ... 983</option><option value='page-101'>984                ... 997</option><option value='page-102'>998       ... 1005</option><option value='page-103'>ANNEXE I</option><option value='page-104'>ANNEXE II</option><option value='page-105'>ANNEXE III</option><option value='page-106'>ANNEXE IV</option><option value='rpdc'>Dispositions connexes</option><option value='nifnev'>Modifications non en vigueur</option><option value='hist'>Modifications précédentes</option></select><input class="button-accent" type='submit' value='Aller &agrave; la page' /><input type='hidden' name='folder' value='B-1.01'/><input type='hidden' name='type' value='lois' /><input type='hidden' name='language' value='fra'/></div></form>
+<!-- MAIN CONT DIV END --></div>
+<section class="pagedetails container">
+    <h2 class="wb-inv">Détails de la page</h2>   
+        <dl id="wb-dtmd">
+    <dt>Date de modification : </dt>
+    <dd><time property="dateModified">﻿2026-01-12</time></dd>
+</dl>
+</section>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.js"></script>
+<script src="/canada/themes-dist/wet-boew/js/wet-boew.min.js"></script>
+<script src="/canada/themes-dist/GCWeb/js/theme.min.js"></script>
+</main>
+﻿<footer id="wb-info">
+	<div class="gc-contextual" style="background: #f5f5f5 !important; color: #222222ff">
+		<div class="container">
+			<nav class="wb-navcurr pb-4 pt-4">
+				<h3 class="mt-4">Site Web de la législation</h3>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a style="color: #222222ff" href="/fra/const-index.html">Textes constitutionnels</a></li>
+					<li><a style="color: #222222ff" href="/fra/res-index.html">Ressources connexes</a></li>
+					<li><a style="color: #222222ff" href="/fra/lois-index.html/">Lois et règlements codifiés</a></li>
+					<li><a style="color: #222222ff" href="/Recherche/Recherche.aspx">Recherche</a></li>
+					<li><a style="color: #222222ff" href="/fra/aide-index.html/">Aide</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+
+	<div class="gc-contextual">
+		<div class="container">
+			<nav class="wb-navcurr pb-4 pt-4">
+				<h3 class="mt-4">Ministère de la Justice Canada</h3>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://www.justice.gc.ca/fra/df-fl/index.html">Droit de la famille</a></li>
+					<li><a href="https://www.justice.gc.ca/fra/jp-cj/index.html">Justice pénale</a></li>
+					<li><a href="https://www.justice.gc.ca/fra/fina-fund/index.html">Financement</a></li>
+					<li><a href="https://www.justice.gc.ca/fra/sjc-csj/index.html">Le système de justice du Canada</a></li>
+					<li><a href="https://laws-lois.justice.gc.ca/fra/">Lois</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+
+	<div class="landscape">
+		<div class="container">
+			<nav class="wb-navcurr pb-3 pt-4">
+				<h3 class="mt-3">Gouvernement du Canada</h3>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://www.canada.ca/fr/contact.html" rel="external">Toutes les coordonnées</a></li>
+					<li><a href="https://www.canada.ca/fr/gouvernement/min.html" rel="external">Ministères et organismes</a></li>
+					<li><a href="https://www.canada.ca/fr/gouvernement/systeme.html" rel="external">À propos du gouvernement</a></li>
+				</ul>
+				
+				<h4><span class="wb-inv">Thèmes et sujets</span></h4>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://www.canada.ca/fr/services/emplois.html" rel="external">Emplois</a></li>
+					<li><a href="https://www.canada.ca/fr/services/immigration-citoyennete.html" rel="external">Immigration et citoyenneté</a></li>
+					<li><a href="https://voyage.gc.ca/" rel="external">Voyage et tourisme</a></li>
+					<li><a href="https://www.canada.ca/fr/services/entreprises.html" rel="external">Entreprises</a></li>
+					<li><a href="https://www.canada.ca/fr/services/prestations.html" rel="external">Prestations</a></li>
+					<li><a href="https://www.canada.ca/fr/services/sante.html" rel="external">Santé</a></li>
+					<li><a href="https://www.canada.ca/fr/services/impots.html" rel="external">Impôts</a></li>
+					<li><a href="https://www.canada.ca/fr/services/environnement.html" rel="external">Environnement et ressources naturelles</a></li>
+					<li><a href="https://www.canada.ca/fr/services/defense.html" rel="external">Sécurité nationale et défense</a></li>
+					<li><a href="https://www.canada.ca/fr/services/culture.html" rel="external">Culture, histoire et sport</a></li>
+					<li><a href="https://www.canada.ca/fr/services/police.html" rel="external">Services de police, justice et urgences</a></li>
+					<li><a href="https://www.canada.ca/fr/services/transport.html" rel="external">Transport et infrastructure</a></li>
+					<li><a href="https://www.international.gc.ca/world-monde/index.aspx?lang=fra" rel="external">Le Canada et le monde</a></li>
+					<li><a href="https://www.canada.ca/fr/services/finance.html" rel="external">Argent et finance</a></li>
+					<li><a href="https://www.canada.ca/fr/services/science.html" rel="external">Science et innovation</a></li>
+					<li><a href="https://www.canada.ca/fr/services/autochtones.html" rel="external">Autochtones</a></li>
+					<li><a href="https://www.canada.ca/fr/services/veterans.html" rel="external">Vétérans et militaires</a></li>
+					<li><a href="https://www.canada.ca/fr/services/jeunesse.html" rel="external">Jeunesse</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+	<div class="brand">
+		<div class="container">
+			<div class="row">
+				<nav class="col-md-9 col-lg-10 ftr-urlt-lnk pb-0">
+					<ul>
+						<li><a href="https://www.canada.ca/fr/sociaux.html" rel="external">Médias sociaux</a></li>
+						<li><a href="https://www.canada.ca/fr/mobile.html" rel="external">Applications mobiles</a></li>
+						<li><a href="https://www.canada.ca/fr/gouvernement/a-propos.html" rel="external">À propos de Canada.ca</a></li>
+						<li><a href="https://www.canada.ca/fr/transparence/avis.html" rel="external">Avis</a></li>
+						<li><a href="https://www.canada.ca/fr/transparence/confidentialite.html" rel="external">Confidentialité</a></li>
+					</ul>
+				</nav>
+				<div class="col-xs-6 visible-sm visible-xs tofpg">
+					<a href="#wb-cont">Haut de la page <span class="glyphicon glyphicon-chevron-up"></span></a>
+				</div>
+				<div class="col-xs-6 col-md-3 col-lg-2 text-right">
+					<img src="https://wet-boew.github.io/themes-dist/GCWeb/GCWeb/assets/wmms-blk.svg" alt="Symbole du gouvernement du Canada">
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+<!-- CURATE -->
+<!-- Do not remove - this Adobe Analytics tag - STARTS --> 	
+<script>_satellite.pageBottom();</script>
+<!-- Do not remove - this Adobe Analytics tag - STARTS --> 
+
+<script src="/js/tocCheckjs.js"></script>
+</body>
+</html>

@@ -1,0 +1,282 @@
+{
+  "course": "erci",
+  "validated_at": "2026-01-21T07:34:40.684475",
+  "total_sources_validated": 8,
+  "sources_approved": 2,
+  "sources_rejected": 6,
+  "min_relevance_score": 60,
+  "validated_sources": [
+    {
+      "element_id": "1.8",
+      "query_id": null,
+      "query": "\"securities broker bankruptcy\" Canada \"Part XII\" BIA",
+      "url": "https://laws-lois.justice.gc.ca/PDF/B-3.pdf",
+      "title": "Current to June 25, 2025",
+      "snippet": "Last amended on December 12, 2024\nÀ jour au 25 juin 2025\nDernière modification le 12 décembre 2024\nPublished by the Minister of Justice at the following address:\nhttp://laws-lois.justice.gc.ca\nPublié par le ministre de la Justice à l’adresse suivante :... http://lois-laws.justice.gc.ca\nCANADA\nCONSOL",
+      "rank": 2,
+      "priority": "high",
+      "found_at": "2026-01-21T07:33:00.146379",
+      "provider": "perplexity",
+      "reliability_score": 96.0,
+      "tier": "A",
+      "status": "approved",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 5,
+        "recency": 5,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T07:33:21.149625",
+      "relevance_validation": {
+        "relevance_score": 75,
+        "is_relevant": true,
+        "reasoning": "The PDF is the consolidated Bank Act (Loi sur les banques), authoritative and up-to-date, so it directly addresses the element's requirement to know the objectives and impact of the Bank Act on financial services. It does not, however, cover the Bankruptcy and Insolvency Act (part XII) referenced in the element, so it only partially fulfills the element.",
+        "covered_sub_points": [
+          "Loi sur les banques"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Current to June 25, 2025",
+        "preview_snippet": "Last amended on December 12, 2024\nÀ jour au 25 juin 2025\nDernière modification le 12 décembre 2024\nPublished by the Minister of Justice at the following address:\nhttp://laws-lois.justice.gc.ca\nPublié par le ministre de la Justice à l’adresse suivante :... http://lois-laws.justice.gc.ca\nCANADA\nCONSOL",
+        "validated_at": "2026-01-21T07:33:45.702056"
+      }
+    },
+    {
+      "element_id": "1.8",
+      "query_id": null,
+      "query": "\"Bank Act\" Canada impact \"financial services\" \"investment dealers\"",
+      "url": "https://laws-lois.justice.gc.ca/pdf/B-1.01.pdf",
+      "title": "Current to February 17, 2025",
+      "snippet": "Current to February 17, 2025\nLast amended on July 11, 2024\niii\nÀ jour au 17 février 2025\nDernière modification le 11 juillet 2024\nTABLE OF PROVISIONS\nTABLE ANALYTIQUE\nAn Act respecting banks and banking\nLoi sur les banques et les opérations bancaires... 2.1\nMentions relatives aux banques étrangères ",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-21T07:33:06.406925",
+      "provider": "perplexity",
+      "reliability_score": 96.0,
+      "tier": "A",
+      "status": "approved",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 5,
+        "recency": 5,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T07:33:21.149625",
+      "relevance_validation": {
+        "relevance_score": 85,
+        "is_relevant": true,
+        "reasoning": "This source is the consolidated Bank Act (Loi sur les banques), so it directly addresses the objectives and regulatory impact of the Bank Act on financial services and banking operations in Canada. It does not cover the Bankruptcy and Insolvency Act (part XII) or insolvency of investment dealers, so it only partially fulfils the full syllabus element which also requires BIA coverage.",
+        "covered_sub_points": [
+          "Loi sur les banques (Bank Act) — objectives and regulatory framework",
+          "Impact on financial services and banking operations",
+          "Provisions on foreign banks and banking powers/operations"
+        ],
+        "coverage_quality": "high",
+        "preview_title": "Current to February 17, 2025",
+        "preview_snippet": "Current to February 17, 2025\nLast amended on July 11, 2024\niii\nÀ jour au 17 février 2025\nDernière modification le 11 juillet 2024\nTABLE OF PROVISIONS\nTABLE ANALYTIQUE\nAn Act respecting banks and banking\nLoi sur les banques et les opérations bancaires... 2.1\nMentions relatives aux banques étrangères ",
+        "validated_at": "2026-01-21T07:33:57.285102"
+      }
+    }
+  ],
+  "rejected_sources": [
+    {
+      "element_id": "1.8",
+      "query_id": null,
+      "query": "site:ciro.ca Loi sur les banques",
+      "url": "https://www.ciro.ca/media/11546/download?inline=",
+      "title": "Le 31 janvier 2025",
+      "snippet": "octobre 2024 \n \n \nMadame, Monsieur, \n \niA Gestion privée de patrimoine inc. (iAGPP) et Investia Services financiers inc. (Investia) se réjouissent de cette occasion de \ncommenter les réformes proposées au programme d'arbitrage de l'Organisme canadien de réglementation des... investissements (OCRI). ",
+      "rank": 6,
+      "priority": "high",
+      "found_at": "2026-01-21T07:28:45.252675",
+      "provider": "perplexity",
+      "reliability_score": 79.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T07:33:21.149625",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The document appears to be a comment/submission regarding proposed arbitration program reforms by the Canadian investment regulator (CIRO/OCRI) and references industry participants. It does not discuss the Loi sur les banques (Bank Act), the Loi sur la faillite et l’insolvabilité (Bankruptcy and Insolvency Act) or their impact on financial services/securities dealer insolvency (Part XII). Therefore it does not address the syllabus element.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Le 31 janvier 2025",
+        "preview_snippet": "octobre 2024 \n \n \nMadame, Monsieur, \n \niA Gestion privée de patrimoine inc. (iAGPP) et Investia Services financiers inc. (Investia) se réjouissent de cette occasion de \ncommenter les réformes proposées au programme d'arbitrage de l'Organisme canadien de réglementation des... investissements (OCRI). ",
+        "validated_at": "2026-01-21T07:34:03.750210"
+      }
+    },
+    {
+      "element_id": "1.8",
+      "query_id": null,
+      "query": "site:ocri.ca Loi sur les banques",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/des-organismes-de-reglementation-annoncent-un-examen-coordonne-des-pratiques-de-vente-au-sein-des",
+      "title": "Des organismes de réglementation annoncent un examen coordonné des pratiques de vente au sein des succursales bancaires",
+      "snippet": "**Toronto, le 26 novembre 2024.** – La Commission des valeurs mobilières de l’Ontario (CVMO) et l’Organisme canadien de réglementation des investissements (OCRI) ont annoncé aujourd’hui un examen coordonné des pratiques de vente au sein des succursales des banques canadiennes.... L’examen fait suite",
+      "rank": 8,
+      "priority": "high",
+      "found_at": "2026-01-21T07:28:49.748795",
+      "provider": "perplexity",
+      "reliability_score": 79.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T07:33:21.149625",
+      "relevance_validation": {
+        "relevance_score": 55,
+        "is_relevant": false,
+        "reasoning": "The press release concerns a coordinated regulatory review of sales practices within bank branches and is related to banking regulation and investor protection, but it does not discuss the objectives or impacts of the Bank Act or the Bankruptcy and Insolvency Act (Part XII) nor does it address the specific sub-points required by the syllabus element.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Des organismes de réglementation annoncent un examen coordonné des pratiques de vente au sein des succursales bancaires",
+        "preview_snippet": "**Toronto, le 26 novembre 2024.** – La Commission des valeurs mobilières de l’Ontario (CVMO) et l’Organisme canadien de réglementation des investissements (OCRI) ont annoncé aujourd’hui un examen coordonné des pratiques de vente au sein des succursales des banques canadiennes.... L’examen fait suite",
+        "validated_at": "2026-01-21T07:34:11.333538"
+      }
+    },
+    {
+      "element_id": "1.8",
+      "query_id": null,
+      "query": "site:ciro.ca \"faillite\" courtier en valeurs mobilières liquidation",
+      "url": "https://www.ciro.ca/media/7836/download?inline=",
+      "title": "Mélanie Carrière",
+      "snippet": "Services financiers Mélanie Carrière inc. \n \nLundi 25 mars 2024 \n \nTransmis par courriel \n \nPoli�que de réglementa�on des membres \nOrganisme canadien de réglementa�on des inves�ssements \n121, rue King Ouest, bureau 2000 \nToronto (Ontario) M5H 3T9... Courriel : memberpolicymailbox@ciro.ca \n \nRéglemen",
+      "rank": 6,
+      "priority": "high",
+      "found_at": "2026-01-21T07:32:53.845858",
+      "provider": "perplexity",
+      "reliability_score": 79.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T07:33:21.149625",
+      "relevance_validation": {
+        "relevance_score": 30,
+        "is_relevant": false,
+        "reasoning": "The document appears to be a CIRO member regulatory communication/policy letter to a specific firm. The snippet and metadata do not indicate discussion of the Bank Act or the Bankruptcy and Insolvency Act (Part XII) or their impact on financial services. Without explicit reference to those laws or related insolvency/bankruptcy of dealers, it is unlikely to satisfy the syllabus element.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Mélanie Carrière",
+        "preview_snippet": "Services financiers Mélanie Carrière inc. \n \nLundi 25 mars 2024 \n \nTransmis par courriel \n \nPoli�que de réglementa�on des membres \nOrganisme canadien de réglementa�on des inves�ssements \n121, rue King Ouest, bureau 2000 \nToronto (Ontario) M5H 3T9... Courriel : memberpolicymailbox@ciro.ca \n \nRéglemen",
+        "validated_at": "2026-01-21T07:34:18.686128"
+      }
+    },
+    {
+      "element_id": "1.8",
+      "query_id": null,
+      "query": "site:ocri.ca Loi sur les banques",
+      "url": "https://www.ocri.ca/pour-les-personnes-inscrites/programmes-de-formation-continue/points-saillants-du-rapport-sur-la-mise-en-application-2024-2025-de-locri",
+      "title": "Points saillants du Rapport sur la mise en application 2024 – 2025 de l’OCRI",
+      "snippet": "## Détails :\n\nLa Mise en application joue un rôle de premier plan dans notre mission qui consiste à protéger les investisseurs, à assurer une réglementation efficace et uniforme, et à renforcer la confiance des Canadiens dans la réglementation financière et les personnes qui s’occupent de leurs plac",
+      "rank": 6,
+      "priority": "high",
+      "found_at": "2026-01-21T07:28:49.748795",
+      "provider": "perplexity",
+      "reliability_score": 78.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 2,
+        "recency": 5,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T07:33:21.149625",
+      "relevance_validation": {
+        "relevance_score": 30,
+        "is_relevant": false,
+        "reasoning": "The source is an enforcement highlights report summary focused on regulator enforcement activities and investor protection. It does not specifically discuss the Bank Act or the Bankruptcy and Insolvency Act (Part XII regarding broker bankruptcy) nor the objectives/impacts of those statutes on financial services and the investment sector. Content is generic about enforcement and regulation rather than covering the listed legislative items.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Points saillants du Rapport sur la mise en application 2024 – 2025 de l’OCRI",
+        "preview_snippet": "## Détails :\n\nLa Mise en application joue un rôle de premier plan dans notre mission qui consiste à protéger les investisseurs, à assurer une réglementation efficace et uniforme, et à renforcer la confiance des Canadiens dans la réglementation financière et les personnes qui s’occupent de leurs plac",
+        "validated_at": "2026-01-21T07:34:25.654213"
+      }
+    },
+    {
+      "element_id": "1.8",
+      "query_id": null,
+      "query": "site:ciro.ca faillite",
+      "url": "https://www.ciro.ca/media/5180/download",
+      "title": "Page 1 de 16",
+      "snippet": "l’ACFM concernant Funds Direct Canada Inc. (l’intimée). \n2. \nLe 22 novembre 2022, l’intimée et le personnel de l’ACFM (le personnel) ont conclu une \nentente de règlement par laquelle l’intimée a accepté le règlement proposé de questions pour... lesquelles le jury d’audience pouvait lui imposer des s",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-21T07:28:46.834273",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T07:33:21.149625",
+      "relevance_validation": {
+        "relevance_score": 15,
+        "is_relevant": false,
+        "reasoning": "The document appears to be an enforcement/settlement notice involving Funds Direct Canada Inc. and regulatory staff. It does not discuss the Loi sur les banques or the Loi sur la faillite et l’insolvabilité (partie XII) nor their objectives or impacts on financial services and the investment sector.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Page 1 de 16",
+        "preview_snippet": "l’ACFM concernant Funds Direct Canada Inc. (l’intimée). \n2. \nLe 22 novembre 2022, l’intimée et le personnel de l’ACFM (le personnel) ont conclu une \nentente de règlement par laquelle l’intimée a accepté le règlement proposé de questions pour... lesquelles le jury d’audience pouvait lui imposer des s",
+        "validated_at": "2026-01-21T07:34:33.547874"
+      }
+    },
+    {
+      "element_id": "1.8",
+      "query_id": null,
+      "query": "site:ciro.ca faillite",
+      "url": "https://www.ciro.ca/media/6326/download",
+      "title": "Entente de règlement",
+      "snippet": "1. \nL’Organisme canadien de réglementation des investissements (OCRI), issu de la \nfusion de l’OCRCVM et de l’ACFM, annoncera qu’il propose de tenir une audience \n(l’audience de règlement) pour déterminer si, en vertu de l’article 24.4 du Statut no 1 de... l’ACFM (maintenant la Règle 7.4.4 des Règle",
+      "rank": 5,
+      "priority": "high",
+      "found_at": "2026-01-21T07:28:46.834273",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T07:33:21.149625",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The document is a settlement agreement from the Canadian investment regulator (OCRI/CIRO) concerning regulatory enforcement and procedural rules. It does not discuss the Loi sur les banques (Bank Act) or the Loi sur la faillite et l’insolvabilité (Bankruptcy and Insolvency Act) Part XII or their objectives/impacts on financial services and the investment sector. Any relation to Canadian securities regulation is procedural/disciplinary rather than explanatory of the specified laws.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Entente de règlement",
+        "preview_snippet": "1. \nL’Organisme canadien de réglementation des investissements (OCRI), issu de la \nfusion de l’OCRCVM et de l’ACFM, annoncera qu’il propose de tenir une audience \n(l’audience de règlement) pour déterminer si, en vertu de l’article 24.4 du Statut no 1 de... l’ACFM (maintenant la Règle 7.4.4 des Règle",
+        "validated_at": "2026-01-21T07:34:40.684475"
+      }
+    }
+  ]
+}

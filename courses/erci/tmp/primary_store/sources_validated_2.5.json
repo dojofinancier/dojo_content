@@ -1,0 +1,294 @@
+{
+  "course": "erci",
+  "validated_at": "2026-01-21T12:08:38.579096",
+  "total_sources_validated": 8,
+  "sources_approved": 6,
+  "sources_rejected": 2,
+  "min_relevance_score": 60,
+  "validated_sources": [
+    {
+      "element_id": "2.5",
+      "query_id": null,
+      "query": "Document CIRO dérogations clients autorisés courtier en placement preuves justificatives seuils financiers dispense PDF site:ciro.ca",
+      "url": "https://www.ciro.ca/sites/default/files/2024-07/OCRI-Rapport-sur-la-mise-en-application-2024.pdf",
+      "title": "Rapport sur la mise en application de l'OCRI 2023-2024",
+      "snippet": "s’appliquaient aux courtiers en placement et aux \ncourtiers en épargne collective. Les Lignes directrices \nsur les sanctions établissent les principes généraux \net les facteurs clés dont il faut tenir compte pour \ndéterminer les sanctions appropriées qui s’appliquent \ndésormais à toutes les affaires",
+      "rank": 5,
+      "priority": "high",
+      "found_at": "2026-01-21T12:06:29.119011",
+      "provider": "perplexity",
+      "reliability_score": 92.0,
+      "tier": "A",
+      "status": "approved",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 5,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T12:06:53.361067",
+      "relevance_validation": {
+        "relevance_score": 70,
+        "is_relevant": true,
+        "reasoning": "This is an OCRI/CIRO enforcement report focused on application and enforcement matters for courtiers en placement. Such reports commonly discuss compliance with client onboarding requirements (KYC), sanctioning frameworks and misclassification issues involving permitted/authorized clients. While the provided snippet does not explicitly mention KYC, the document's scope (enforcement for brokers) makes it relevant to understanding how KYC rules are applied and how sanctions or exemptions are treated in practice.",
+        "covered_sub_points": [
+          "Application des règles 'Connaissance du client'",
+          "Dérogations et dispenses relatives aux 'clients autorisés'"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Rapport sur la mise en application de l'OCRI 2023-2024",
+        "preview_snippet": "s’appliquaient aux courtiers en placement et aux \ncourtiers en épargne collective. Les Lignes directrices \nsur les sanctions établissent les principes généraux \net les facteurs clés dont il faut tenir compte pour \ndéterminer les sanctions appropriées qui s’appliquent \ndésormais à toutes les affaires",
+        "validated_at": "2026-01-21T12:07:19.920569"
+      }
+    },
+    {
+      "element_id": "2.5",
+      "query_id": null,
+      "query": "Dispositions RUIM et NI 31-103 sur les dispenses « clients autorisés » seuils financiers critères « client accrédité/client expérimenté » procédures de demande de dispense courtier en placement",
+      "url": "https://www.securities-administrators.ca/wp-content/uploads/2023/12/CFRsFAQsDecember2023FR.pdf",
+      "title": "Réformes axées sur le client Questions et réponses",
+      "snippet": "prévues par les réformes sont entrées en vigueur le 30 juin 2021, alors que les autres obligations (soit celles concernant la connaissance du client, la connaissance du produit, la convenance et \nl’information sur la relation) sont entrées en vigueur le 31 décembre 2021. Ces modifications apportées ",
+      "rank": 3,
+      "priority": "high",
+      "found_at": "2026-01-21T12:06:37.037113",
+      "provider": "perplexity",
+      "reliability_score": 78.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 2,
+        "recency": 3,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T12:06:53.361067",
+      "relevance_validation": {
+        "relevance_score": 92,
+        "is_relevant": true,
+        "reasoning": "The source is the CSA's French Q&A on Client-Focused Reforms, explicitly discussing the timing and application of KYC ('connaissance du client'), suitability and relationship disclosure requirements. The CFR Q&A also addresses exemptions and special treatment for permitted clients and institutional relationships, so it directly maps to the syllabus element.",
+        "covered_sub_points": [
+          "Application des règles 'Connaissance du client'",
+          "Exceptions dans les relations avec les investisseurs institutionnels",
+          "Dérogations et dispenses relatives aux 'clients autorisés'"
+        ],
+        "coverage_quality": "high",
+        "preview_title": "Réformes axées sur le client Questions et réponses",
+        "preview_snippet": "prévues par les réformes sont entrées en vigueur le 30 juin 2021, alors que les autres obligations (soit celles concernant la connaissance du client, la connaissance du produit, la convenance et \nl’information sur la relation) sont entrées en vigueur le 31 décembre 2021. Ces modifications apportées ",
+        "validated_at": "2026-01-21T12:07:36.282172"
+      }
+    },
+    {
+      "element_id": "2.5",
+      "query_id": null,
+      "query": "Dérogations et dispenses relatives aux « clients autorisés » courtier en placement RUIM définition dispenses procédures documentation site:ocri.ca OR site:ciro.ca",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/dispenses-accordees-par-locri-en-2023",
+      "title": "Dispenses accordées par l’OCRI en 2023",
+      "snippet": "**conseil**) et le personnel de l’OCRI examinent les demandes de dispense et, dans les cas où cela est justifié, accordent des dispenses de certaines dispositions de certaines des Règles visant les courtiers en placement et règles partiellement consolidées (les **Règles CPPC**), des Règles visant le",
+      "rank": 6,
+      "priority": "high",
+      "found_at": "2026-01-21T12:06:26.052625",
+      "provider": "perplexity",
+      "reliability_score": 76.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 3,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T12:06:53.361067",
+      "relevance_validation": {
+        "relevance_score": 78,
+        "is_relevant": true,
+        "reasoning": "The source is a report of dispensations ('dispenses accordées') by the OCRI in 2023 concerning provisions of the Règles visant les courtiers en placement (CPPC). That directly addresses exemptions/dispenses applicable to dealers and thus is relevant to the syllabus element's focus on derogations/dispenses. The snippet and title do not clearly indicate discussion of KYC application or institutional-investor exceptions, so coverage of those sub-points appears limited or absent.",
+        "covered_sub_points": [
+          "Dérogations et dispenses relatives aux 'clients autorisés' (exemptions/dispenses des règles des courtiers en placement)"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Dispenses accordées par l’OCRI en 2023",
+        "preview_snippet": "**conseil**) et le personnel de l’OCRI examinent les demandes de dispense et, dans les cas où cela est justifié, accordent des dispenses de certaines dispositions de certaines des Règles visant les courtiers en placement et règles partiellement consolidées (les **Règles CPPC**), des Règles visant le",
+        "validated_at": "2026-01-21T12:08:05.836702"
+      }
+    },
+    {
+      "element_id": "2.5",
+      "query_id": null,
+      "query": "Dérogations et dispenses relatives aux « clients autorisés » courtier en placement RUIM définition dispenses procédures documentation site:ocri.ca OR site:ciro.ca",
+      "url": "https://www.ocri.ca/media/1081/download",
+      "title": "Ajout RÈGLES VISANT LES COURTIERS ET RÈGLES CONSOLIDÉES Fin de l'ajout",
+      "snippet": "SÉRIE 1000 | RÈGLES D’INTERPRÉTATION ET DE PRINCIPE... renvoi aux personnes réglementées lorsqu’une exigence s’applique à l’ensemb\npe des personnes réglementée Fin de l'ajout . \n(3 Ajout ) Fin de l'ajout \nLAjout Lorsqu’un courtier membre est inscrit conformément aux lois sur les v\naleurs mobilières ",
+      "rank": 8,
+      "priority": "high",
+      "found_at": "2026-01-21T12:06:26.052625",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T12:06:53.361067",
+      "relevance_validation": {
+        "relevance_score": 88,
+        "is_relevant": true,
+        "reasoning": "The document is the consolidated rules for dealers/brokers (RÈGLES VISANT LES COURTIERS) from a Canadian/regulatory source and is likely to include Know-Your-Client requirements, institutional investor exceptions and permitted-client exemptions. The title and snippet indicate it is directly about broker rules and interpretation, making it highly relevant to integration/KYC processes.",
+        "covered_sub_points": [
+          "Application des règles 'Connaissance du client'",
+          "Exceptions dans les relations avec les investisseurs institutionnels",
+          "Dérogations et dispenses relatives aux 'clients autorisés'"
+        ],
+        "coverage_quality": "high",
+        "preview_title": "Ajout RÈGLES VISANT LES COURTIERS ET RÈGLES CONSOLIDÉES Fin de l'ajout",
+        "preview_snippet": "SÉRIE 1000 | RÈGLES D’INTERPRÉTATION ET DE PRINCIPE... renvoi aux personnes réglementées lorsqu’une exigence s’applique à l’ensemb\npe des personnes réglementée Fin de l'ajout . \n(3 Ajout ) Fin de l'ajout \nLAjout Lorsqu’un courtier membre est inscrit conformément aux lois sur les v\naleurs mobilières ",
+        "validated_at": "2026-01-21T12:08:13.923106"
+      }
+    },
+    {
+      "element_id": "2.5",
+      "query_id": null,
+      "query": "Dérogations et dispenses relatives aux « clients autorisés » courtier en placement RUIM définition dispenses procédures documentation site:ocri.ca OR site:ciro.ca",
+      "url": "https://www.ocri.ca/media/9231/download?inline=",
+      "title": "Guide des catégories de l’OCRI (courtiers en placement)",
+      "snippet": "Toute mention des catégories d'autorisation de l'OCRI dans la BDNI renvoie aux catégories d’autorisation des \ncourtiers en placement en vertu des Règles visant les courtiers en placement et règles partiellement consolidées \n(les Règles CPPC). \nLe présent guide peut être téléchargé en français et en ",
+      "rank": 10,
+      "priority": "high",
+      "found_at": "2026-01-21T12:06:26.052625",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T12:06:53.361067",
+      "relevance_validation": {
+        "relevance_score": 65,
+        "is_relevant": true,
+        "reasoning": "The guide concerns categories d’autorisation des courtiers en placement under the CPPC rules and therefore likely addresses client category distinctions and related exemptions/dispenses (e.g., permitted/authorized clients and institutional client exceptions). However the provided sample and title do not indicate coverage of KYC/Know Your Client onboarding processes, so it only partially matches the element.",
+        "covered_sub_points": [
+          "Exceptions dans les relations avec les investisseurs institutionnels",
+          "Dérogations et dispenses relatives aux 'clients autorisés'"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Guide des catégories de l’OCRI (courtiers en placement)",
+        "preview_snippet": "Toute mention des catégories d'autorisation de l'OCRI dans la BDNI renvoie aux catégories d’autorisation des \ncourtiers en placement en vertu des Règles visant les courtiers en placement et règles partiellement consolidées \n(les Règles CPPC). \nLe présent guide peut être téléchargé en français et en ",
+        "validated_at": "2026-01-21T12:08:27.057675"
+      }
+    },
+    {
+      "element_id": "2.5",
+      "query_id": null,
+      "query": "Document CIRO dérogations clients autorisés courtier en placement preuves justificatives seuils financiers dispense PDF site:ciro.ca",
+      "url": "https://www.ciro.ca/media/11196/download?inline=",
+      "title": "Les Règles Visant les Courtiers en Placement et Règles Partiellement Consolidées et les Règles des Courtiers Membres et Omar Gouda",
+      "snippet": "Comparutions \nMe Francis Larin, avocat de la mise en application \nMe Fabrice Benoit, avocat de l’intimée \n \n \nDÉCISION RELATIVE À L’ACCEPTATION DE L’ENTENTE DE RÈGLEMENT  \n \nL’ENTENTE DE RÈGLEMENT \n¶ 1... L’audience de règlement par la formation d’instruction avait pour but de déterminer si, en \nver",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-21T12:06:29.119011",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T12:06:53.361067",
+      "relevance_validation": {
+        "relevance_score": 65,
+        "is_relevant": true,
+        "reasoning": "Le document provient de la CIRO et porte sur «Les Règles Visant les Courtiers en Placement», ce qui le rend pertinent pour le thème de l’intégration des courtiers et des obligations réglementaires (KYC, exceptions, dispenses). Toutefois, l’extrait fourni semble être une décision/entente de règlement et ne contient pas d’extraits explicites des règles KYC ou des dispenses pour investisseurs institutionnels/clients autorisés. La pertinence est donc probable mais non entièrement confirmée à partir du snippet fourni.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Les Règles Visant les Courtiers en Placement et Règles Partiellement Consolidées et les Règles des Courtiers Membres et Omar Gouda",
+        "preview_snippet": "Comparutions \nMe Francis Larin, avocat de la mise en application \nMe Fabrice Benoit, avocat de l’intimée \n \n \nDÉCISION RELATIVE À L’ACCEPTATION DE L’ENTENTE DE RÈGLEMENT  \n \nL’ENTENTE DE RÈGLEMENT \n¶ 1... L’audience de règlement par la formation d’instruction avait pour but de déterminer si, en \nver",
+        "validated_at": "2026-01-21T12:08:38.579096"
+      }
+    }
+  ],
+  "rejected_sources": [
+    {
+      "element_id": "2.5",
+      "query_id": null,
+      "query": "Document CIRO dérogations clients autorisés courtier en placement preuves justificatives seuils financiers dispense PDF site:ciro.ca",
+      "url": "https://www.ciro.ca/media/12136/download?inline=",
+      "title": "PAR COURRIEL",
+      "snippet": "18 mars 2025 \n \nInscription et Assurance des compétences \nOrganisme canadien de règlementation des investissements   \n40, rue Temperance, bureau 2600 \nToronto (Ontario) M5H 0B4  \nCourriel : proficiency@ciro.ca \n \nNégociation et marchés \nCommission des valeurs mobilières de l’Ontario... 20, rue Queen",
+      "rank": 3,
+      "priority": "high",
+      "found_at": "2026-01-21T12:06:29.119011",
+      "provider": "perplexity",
+      "reliability_score": 86.0,
+      "tier": "A",
+      "status": "approved",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 5,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T12:06:53.361067",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The provided snippet appears to be boilerplate header/contact information from CIRO (a letter/email) and contains no substantive content about client onboarding, KYC requirements, institutional exceptions, or authorized client exemptions. There is no evidence in the sample text that the document addresses the listed sub-points.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "PAR COURRIEL",
+        "preview_snippet": "18 mars 2025 \n \nInscription et Assurance des compétences \nOrganisme canadien de règlementation des investissements   \n40, rue Temperance, bureau 2600 \nToronto (Ontario) M5H 0B4  \nCourriel : proficiency@ciro.ca \n \nNégociation et marchés \nCommission des valeurs mobilières de l’Ontario... 20, rue Queen",
+        "validated_at": "2026-01-21T12:07:27.509086"
+      }
+    },
+    {
+      "element_id": "2.5",
+      "query_id": null,
+      "query": "Dérogations et dispenses relatives aux « clients autorisés » courtier en placement RUIM définition dispenses procédures documentation site:ocri.ca OR site:ciro.ca",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/note-dorientation-sur-le-nouveau-modele-dassurance-des-competences-de-locri-pour-les-personnes",
+      "title": "Note d’orientation sur le nouveau modèle d’assurance des compétences de l’OCRI pour les personnes autorisées des courtiers en placement – Dispenses, reconnaissance, transition et dispositions sur la v",
+      "snippet": "Dans la présente note d’orientation, nous examinons en particulier l’application des dispositions relatives aux éléments suivants :\n\n- les dispenses particulières prévues par les règles;\n\n- la reconnaissance des compétences qui s’appliqueront aux personnes autorisées à compter du 1\n\nerjanvier 2026;\n",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-21T12:06:26.052625",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T12:06:53.361067",
+      "relevance_validation": {
+        "relevance_score": 50,
+        "is_relevant": false,
+        "reasoning": "The source is a guidance note from the OCRI about a new proficiency assurance model for 'personnes autorisées' (registered/authorized individuals) and discusses rule-based dispensations and recognition of competencies. It does not address client onboarding/KYC processes or exceptions for institutional investors. While it references 'dispenses', those relate to authorized persons rather than to 'clients autorisés' or client onboarding rules, so it only partially overlaps the element.",
+        "covered_sub_points": [
+          "Dérogations et dispenses relatives aux 'clients autorisés' (partial — source discusses dispenses for personnes autorisées, not client-specific dispenses)"
+        ],
+        "coverage_quality": "low",
+        "preview_title": "Note d’orientation sur le nouveau modèle d’assurance des compétences de l’OCRI pour les personnes autorisées des courtiers en placement – Dispenses, reconnaissance, transition et dispositions sur la v",
+        "preview_snippet": "Dans la présente note d’orientation, nous examinons en particulier l’application des dispositions relatives aux éléments suivants :\n\n- les dispenses particulières prévues par les règles;\n\n- la reconnaissance des compétences qui s’appliqueront aux personnes autorisées à compter du 1\n\nerjanvier 2026;\n",
+        "validated_at": "2026-01-21T12:07:51.563428"
+      }
+    }
+  ]
+}

@@ -42,12 +42,12 @@ import os
 
 # Import utilities (handle both relative and absolute imports)
 try:
-    from .utils import LockFile, get_lock_path
+    from .utils import LockFile, get_lock_path, ensure_utf8_output
 except ImportError:
     # Fallback for direct script execution
     utils_path = Path(__file__).parent
     sys.path.insert(0, str(utils_path))
-    from utils import LockFile, get_lock_path
+    from utils import LockFile, get_lock_path, ensure_utf8_output
 
 SCRIPT_NAME = "discover_sources"
 
@@ -246,6 +246,7 @@ def pre_filter_candidates(candidates: List[Dict]) -> List[Dict]:
 
 
 def main():
+    ensure_utf8_output()
     parser = argparse.ArgumentParser(description="Discover source URLs using Perplexity Search API")
     parser.add_argument("--queries", required=True, help="Path to search_queries.json")
     parser.add_argument("--output", required=True, help="Output JSON file path")
@@ -333,7 +334,7 @@ def main():
                 if db_candidates.data:
                     for candidate in db_candidates.data:
                         elem_id = candidate.get("element_id", "")
-                        query_text = candidate.get("query", "").strip()
+                        query_text = (candidate.get("query") or "").strip()
                         if elem_id and query_text:
                             processed_queries.add((elem_id, query_text.lower()))
                     print(f"[INFO] Found {len(processed_queries)} processed queries in database")
@@ -341,6 +342,19 @@ def main():
                 print(f"[WARNING] Could not check database: {e}", file=sys.stderr)
     except ImportError:
         pass  # Supabase not available
+
+    # Load zero-result query cache (proactive skip)
+    zero_cache_path = output_path.parent / "perplexity_zero_queries.json"
+    zero_result_queries = set()
+    if zero_cache_path.exists():
+        try:
+            with open(zero_cache_path, "r", encoding="utf-8") as f:
+                cache_data = json.load(f)
+            for cached in cache_data.get("queries", []):
+                if isinstance(cached, str):
+                    zero_result_queries.add(cached.strip().lower())
+        except Exception:
+            zero_result_queries = set()
     
     # Filter out already-processed queries
     queries_to_process = []
@@ -349,7 +363,7 @@ def main():
         element_id = q.get("element_id", "")
         query_text = q.get("query", "").strip()
         key = (element_id, query_text.lower())
-        if key not in processed_queries:
+        if key not in processed_queries and query_text.lower() not in zero_result_queries:
             queries_to_process.append(q)
         else:
             skipped_count += 1
@@ -399,6 +413,10 @@ def main():
         print(f"\nDiscovering sources for {len(queries)} queries...")
         print(f"Max results per query: {args.max_results_per_query}")
         print(f"Delay between calls: {args.delay}s\n")
+
+        effective_max_results = args.max_results_per_query
+        if any((q.get("query", "").strip().lower().startswith("http") for q in queries)):
+            effective_max_results = min(args.max_results_per_query, 5)
         
         # SOLUTION 5: Batch queries by domain for efficiency
         # Group queries by domain to potentially batch them
@@ -423,6 +441,22 @@ def main():
             if element_id not in queries_by_element:
                 queries_by_element[element_id] = 0
             queries_by_element[element_id] += 1
+
+            if query.strip().lower().startswith("http"):
+                all_candidates.append({
+                    "element_id": element_id,
+                    "query_id": query_entry.get("query_id"),
+                    "query": query,
+                    "url": query.strip(),
+                    "title": "Seeded URL",
+                    "snippet": "Seeded URL (direct statute/source)",
+                    "rank": 1,
+                    "priority": "high",
+                    "found_at": datetime.now().isoformat(),
+                    "provider": "seed"
+                })
+                print(f"[{i}/{len(queries)}] Element {element_id}: Seeded URL")
+                continue
             
             # Handle Unicode in query text for Windows console
             query_display = query[:60].encode('ascii', 'ignore').decode('ascii') if query else ""
@@ -430,7 +464,7 @@ def main():
             
             try:
                 # Search Perplexity
-                candidates = search_perplexity(query, perplexity_key, args.max_results_per_query)
+                candidates = search_perplexity(query, perplexity_key, effective_max_results)
                 
                 # Pre-filter
                 filtered = pre_filter_candidates(candidates)
@@ -462,6 +496,9 @@ def main():
                     })
                 
                 print(f"  Found {len(filtered)} candidates (from {len(candidates)} results)")
+
+                if len(candidates) == 0:
+                    zero_result_queries.add(query.strip().lower())
                 
                 # Rate limiting
                 if i < len(queries):
@@ -540,13 +577,28 @@ def main():
                                     on_conflict="url,element_id"
                                 ).execute()
                             except Exception as e:
-                                print(f"  [WARNING] Could not store candidate in database: {e}", file=sys.stderr)
+                                error_text = str(e)
+                                if "42P10" in error_text:
+                                    try:
+                                        supabase.table("source_candidates").insert(db_entry).execute()
+                                    except Exception as insert_error:
+                                        print(f"  [WARNING] Could not store candidate in database: {insert_error}", file=sys.stderr)
+                                else:
+                                    print(f"  [WARNING] Could not store candidate in database: {e}", file=sys.stderr)
                     print(f"[OK] Stored {new_candidates_count} new candidates in database")
             except ImportError:
                 pass  # Supabase not available
             except Exception as e:
                 print(f"[WARNING] Database storage failed: {e}", file=sys.stderr)
         
+        # Persist zero-result query cache
+        try:
+            zero_cache_path.parent.mkdir(parents=True, exist_ok=True)
+            with open(zero_cache_path, "w", encoding="utf-8") as f:
+                json.dump({"queries": sorted(zero_result_queries)}, f, indent=2, ensure_ascii=False)
+        except Exception:
+            pass
+
         # Save cost tracker
         if cost_tracker and args.cost_log:
             cost_tracker.save(Path(args.cost_log))

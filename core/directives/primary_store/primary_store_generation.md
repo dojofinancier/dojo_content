@@ -27,10 +27,20 @@ This directive defines the complete workflow for producing **comprehensive, text
    SUPABASE_URL=https://your-project.supabase.co
    SUPABASE_KEY=your_service_role_key
    ```
+   - Optional (Windows): `PYTHONIOENCODING=utf-8` to prevent console mojibake
 
 2. **Database Setup**: Supabase database with tables created (see migrations in `core/execution/primary_store/migrations/`)
+   - Ensure `source_candidates` includes columns: `query` (TEXT, non-null recommended) and `component_scores` (JSONB)
+   - Recommended: unique constraint on (`url`, `element_id`) for safe upserts
 
 3. **Working Directory**: `C:\Users\User\Desktop\DF_Pro_Content` (or your project root)
+4. **Recommended Python packages**:
+   - `psutil` for PID-aware lock cleanup (prevents stale lock failures)
+   - `beautifulsoup4` for reliable HTML extraction during ingestion
+
+**Lock file behavior:**
+- Scripts use lock files to prevent concurrent runs
+- With `psutil` installed, stale locks are auto-cleared when the PID is no longer running
 
 ### Complete Pipeline: Element 1.X (Example)
 
@@ -49,6 +59,23 @@ python core/execution/primary_store/generate_queries.py \
   --course erci
 ```
 **Output:** `courses/erci/tmp/primary_store/search_queries_1.3.json` (15 queries)
+
+**Query quality rules (CRITICAL):**
+- Queries must contain concrete sub-point content or explicit law names
+- Avoid generic keyword-only queries
+- For law-heavy elements, include Justice Laws statute URLs (PDFs)
+- For economic theory / macro elements, prioritize Bank of Canada + StatCan + university sources; avoid CIRO/OCRI-only query sets
+- For financial statement analysis elements, prioritize CPA Canada / IFRS / CFA / CSI sources; avoid CIRO-only query sets
+- For takeover bid / continuous disclosure elements, seed CSA instruments (NI 62-104, NI 51-102) and AMF guidance before CIRO/OCRI
+- For market analysis methods elements (fundamental/quant/technical/microstructure), prioritize CFA/CSI/academic sources; avoid CIRO/OCRI-only query sets
+- For market analysis methods elements, prefer CFA/CSI sources ahead of Bank of Canada research papers when selecting sources
+- For market analysis methods elements, allow a small reliability boost for CFA/CSI sources to avoid over-rejecting core pedagogy
+- Avoid CSI course landing pages (study tools/curriculum) unless they contain substantive content; prioritize PDFs and academic sources
+- Strongly de-prioritize csi.ca/learning/courses pages; treat as non-authoritative unless PDF content exists
+- If CFA Institute assets 404, reject before AI validation and fall back to academic sources
+- For market analysis methods, allow vetted academic/courseware PDFs (microstructure/technical/quant) to pass the reliability gate
+- Ensure at least one academic/courseware PDF is included for market analysis methods when available
+- Include at least one microstructure-focused academic PDF when available
 
 #### Step 2: Discover Sources (Perplexity API)
 ```bash
@@ -349,6 +376,7 @@ These sources are pre-approved and should be searched first:
 - `fcpi.ca` — CIPF investor protection
 - `osfi-bsif.gc.ca` — OSFI guidelines
 - `bankofcanada.ca` — Monetary policy, economic indicators
+- `statcan.gc.ca` / `www150.statcan.gc.ca` — Official macroeconomic data
 
 **Tier C (Supplemental):**
 - Major bank education portals (TD, RBC, BMO learning centers)
@@ -357,7 +385,7 @@ These sources are pre-approved and should be searched first:
 
 ### 1.5 Search Query Generation
 
-For each `element_id`, generate **10-15 targeted queries** in French:
+For each `element_id`, generate **10-15 targeted queries** in French. Queries must be specific and include sub-point content or explicit law names. Avoid generic keyword lists.
 
 **Query Patterns:**
 ```
@@ -375,6 +403,11 @@ For each `element_id`, generate **10-15 targeted queries** in French:
 
 **Execution:** `core/execution/primary_store/generate_queries.py`
 
+**Built-in safeguards:**
+- `sub_points` are normalized if stored as JSON strings
+- Queries are filtered for specificity (minimum token count + anchor terms)
+- Fallback queries are law-specific (Justice Laws PDFs)
+
 ### 1.6 Query Existing CCVM/NEGP Content (Before Ingestion)
 
 **Purpose:** ERCI is the successor to CCVM, so many elements have similar content. This step searches existing CCVM/NEGP chunks in Supabase to:
@@ -386,7 +419,7 @@ For each `element_id`, generate **10-15 targeted queries** in French:
 **Process:**
 1. For each element, generate a semantic search query from element description + keywords
 2. Search existing `chunks` table for courses: `ccvm_2`, `negp`
-3. Use cosine similarity (threshold: 0.7) to find relevant chunks
+3. Use Supabase RPC `match_chunks` (server-side vector search) to find relevant chunks
 4. Return top 20 most similar chunks per element
 5. Store results with similarity scores and source course metadata
 
@@ -427,6 +460,21 @@ For each `element_id`, generate **10-15 targeted queries** in French:
 4. Collect top 10 URLs per query
 5. Deduplicate by canonical URL
 6. Store in `source_candidates` table
+
+**Quality enforcement:**
+- Queries must not be generic; they must embed sub-point language or explicit statutes
+- For law-heavy elements, include Justice Laws URLs directly to avoid discovery misses
+- Direct URL queries (starting with http) are auto-seeded as candidates without Perplexity calls
+- For AML elements, seed the PCMLTFA statute PDF (`P-24.501.pdf`)
+- For benchmark/index elements, include index provider sources (MSCI, S&P Dow Jones, FTSE Russell, ICE BofA)
+  - Seed URLs for index providers are acceptable (MSCI, S&P Dow Jones, FTSE Russell, ICE)
+- Do not seed index providers for macro indicators (CPI, unemployment, GDP) even if the word "indice" appears
+- For cross-border client elements, include FATCA/CRS and IRS forms (W-9/W-8BEN) with CRA/IRS/SEC sources
+  - Cross-border detection should match accented variants (étranger, transfrontalière, non-résident, États-Unis)
+
+**Efficiency safeguards:**
+- If statute URLs are seeded, reduce `max-results-per-query` to 5
+- Cache zero-result queries in `perplexity_zero_queries.json` and auto-skip in future runs
 
 **API Details:**
 - Endpoint: Perplexity Search API
@@ -470,6 +518,22 @@ For each `element_id`, generate **10-15 targeted queries** in French:
 - `60-79` → `needs_review` (ingest but flag)
 - `< 60` → `rejected` (skip)
 
+**Financial statement analysis rule:**
+- Prioritize CPA Canada / IFRS / CFA / CSI sources over Bank of Canada macro reports; only keep BoC sources if needed to fill gaps
+
+**Statute inclusion rule:**
+- For legal elements, ensure at least one Justice Laws statute source is selected when available
+- For legal elements, cap non-statute sources to 3 to avoid noise
+ - For takeover/continuous disclosure elements, allow up to 6 non-statute sources so CSA instruments (NI 51-102, NI 62-104) are included
+
+**Benchmark inclusion rule:**
+- For benchmark/index elements, only auto-include index provider sources if they are approved or needs_review (never force rejected sources)
+
+**Takeover/continuous disclosure inclusion rule:**
+- Ensure at least one CSA instrument source (securities-administrators.ca) is included when available
+- Prefer CSA instruments with explicit numbers (NI 51-102, NI 62-104, NI 62-103) over general CSA FAQs
+- If CSA PDFs 404, use official provincial/SEDI mirrors of the instruments as fallback
+
 **Per-Element Limits:**
 - Keep up to **30 candidates** (audit trail)
 - Promote up to **8 sources** into active evidence pack
@@ -483,11 +547,21 @@ For each `element_id`, generate **10-15 targeted queries** in French:
 **Process:**
 1. For each selected source, fetch a preview (title, snippet, sample text)
 2. Use AI to evaluate relevance to element's description and sub-points
+    - If AI response is not valid JSON, retry once with strict JSON instructions
+    - If the URL is a static Bank of Canada PDF and returns 404, reject before AI validation
+    - If a CPA Canada asset returns 403/404, reject before AI validation to avoid ingestion failures
+    - If a CSA PDF (securities-administrators.ca) returns 404, reject before AI validation
+    - If an HEC chair PDF returns 403/404, reject before AI validation
+    - Reject UAT/preproduction domains (e.g., uat-*.ciro.ca) before AI validation
+    - Reject MSCI assets that return 403/404 before AI validation
 3. Score relevance (0-100) based on:
    - Does source discuss topics related to this element?
    - Does it cover any of the sub-points?
    - Is it relevant to Canadian securities regulation for this topic?
 4. Filter sources: `relevance_score >= 60` → approved, `< 60` → rejected
+
+**Statute override (CRITICAL):**
+- Auto-approve sources from `laws-lois.justice.gc.ca` (official statutes)
 
 **Output:** `courses/erci/tmp/primary_store/sources_validated.json`
 
@@ -517,6 +591,18 @@ For each approved source:
 - If changed: create new `document.version++`, re-embed
 
 **Execution:** `core/execution/primary_store/ingest_sources.py`
+
+**Efficiency safeguard:**
+- Only launch Playwright/Chrome if at least one source is non-PDF and from a known bot-protected domain (CIRO/OCRI/AMF/Canada.ca)
+ - For bot-protected domains, PDFs also require the browser path
+- CPA Canada assets may require the browser path due to 403 blocks
+- HEC chair PDFs may require the browser path due to 403 blocks
+- Canada.ca content may require the browser path due to timeouts
+
+**PDF fallback safeguard:**
+- If PDF extraction returns empty text, attempt HTML extraction/cleanup as a fallback
+- If a `static.bankofcanada.ca` PDF returns 404, retry once with the same path on `www.bankofcanada.ca` before failing
+- Treat extractions under 200 characters as failed to avoid storing empty documents
 
 ### 2.3 Chunking Strategy
 
@@ -708,6 +794,11 @@ Notes are stored using a **dual-storage approach**:
 - `generate_note.py` automatically parses and stores sections when generating notes
 - `parse_and_store_note_sections.py` can parse existing notes or all notes (`--all` flag)
 
+**Reliability note:**
+- If section parsing fails, fix import paths and rerun rather than manually editing notes
+- If sections already exist, parsing is skipped automatically
+ - Use `--force` to re-parse sections when needed
+
 ### 3.2 Note Production Workflow
 
 **⚠️ IMPORTANT: Use the automated pipeline (`assess_and_improve_pipeline.py`) for Step 2. It handles assessment and improvement automatically.**
@@ -831,6 +922,10 @@ python core/execution/notes/improve_note_from_feedback.py \
 - **Cost Tracking:** Improvement tokens tracked in `api_usage.json`
 
 **Note:** The automated pipeline (`assess_and_improve_pipeline.py`) handles all of this automatically. Manual improvement is only needed if you want to apply specific improvements selectively.
+
+**Time-budget safeguard:**
+- Use `--time-budget-minutes` (default 20) to stop cleanly before long timeouts
+ - Coverage assessment auto-retries with shorter prompts if the API returns an empty response
 
 ```
 ┌─────────────────┐

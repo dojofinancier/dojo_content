@@ -55,10 +55,43 @@ except ImportError:
 
 import os
 
+# Import utilities (handle both relative and absolute imports)
+try:
+    from .utils import ensure_utf8_output
+except ImportError:
+    utils_path = Path(__file__).parent
+    sys.path.insert(0, str(utils_path))
+    from utils import ensure_utf8_output
+
 
 def calculate_hash(content: bytes) -> str:
     """Calculate SHA-256 hash of content."""
     return hashlib.sha256(content).hexdigest()
+
+
+BOT_PROTECTED_DOMAINS = {
+    "ciro.ca",
+    "www.ciro.ca",
+    "ocri.ca",
+    "www.ocri.ca",
+    "lautorite.qc.ca",
+    "www.lautorite.qc.ca",
+    "canada.ca",
+    "www.canada.ca",
+    "spglobal.com",
+    "www.spglobal.com",
+    "msci.com",
+    "www.msci.com",
+    "ftserussell.com",
+    "www.ftserussell.com",
+    "ice.com",
+    "www.ice.com",
+    "cpacanada.ca",
+    "www.cpacanada.ca",
+    "chairegestiondesrisques.hec.ca",
+    "canada.ca",
+    "www.canada.ca"
+}
 
 
 def get_browser_headers(url: str) -> Dict[str, str]:
@@ -178,6 +211,16 @@ def discover_alternative_url_from_page(url: str, session: Optional[requests.Sess
         return alt_url
     
     return None
+
+
+def get_bankofcanada_fallback_url(url: str) -> Optional[str]:
+    parsed = urlparse(url)
+    if parsed.netloc.lower() != "static.bankofcanada.ca":
+        return None
+    path = parsed.path.lstrip("/")
+    if not path:
+        return None
+    return f"https://www.bankofcanada.ca/{path}"
 
 
 def generate_alternative_urls(url: str, source: Optional[Dict] = None, session: Optional[requests.Session] = None, browser: Optional[Browser] = None) -> List[str]:
@@ -536,6 +579,23 @@ def fetch_url(url: str, timeout: int = 30, max_retries: int = 3, retry_delay: fl
                         print(f"    ERROR: Failed after {max_retries} attempts: {e}", file=sys.stderr)
                         return None
                 else:
+                    if e.response.status_code == 404:
+                        fallback_url = get_bankofcanada_fallback_url(url)
+                        if fallback_url:
+                            try:
+                                alt_response = use_session.get(fallback_url, headers=headers, timeout=timeout)
+                                if alt_response.status_code == 200:
+                                    print(f"    [ALTERNATIVE] Successfully fetched: {fallback_url[:60]}...")
+                                    return {
+                                        "content": alt_response.content,
+                                        "content_type": alt_response.headers.get("Content-Type", ""),
+                                        "http_status": alt_response.status_code,
+                                        "headers": dict(alt_response.headers),
+                                        "final_url": alt_response.url
+                                    }
+                            except Exception:
+                                pass
+
                     # Non-403 HTTP errors - don't retry
                     print(f"    ERROR: HTTP {e.response.status_code}: {e}", file=sys.stderr)
                     return None
@@ -694,6 +754,17 @@ def ingest_source(source: Dict, output_dir: Path, course: str, session: Optional
     if is_pdf:
         source_type = "pdf"
         extracted_text = extract_text_from_pdf(content)
+        if not extracted_text:
+            try:
+                text_guess = content.decode('utf-8', errors='ignore') if isinstance(content, bytes) else str(content)
+                if '<html' in text_guess.lower():
+                    extracted_text = extract_text_from_html(text_guess.encode('utf-8'), url)
+                else:
+                    import re
+                    stripped = re.sub(r'<[^>]+>', ' ', text_guess)
+                    extracted_text = stripped
+            except Exception:
+                extracted_text = ""
     elif 'html' in content_type.lower() or content_type == "" or not is_pdf:
         source_type = "html"
         # Ensure content is bytes for HTML extraction
@@ -714,6 +785,10 @@ def ingest_source(source: Dict, output_dir: Path, course: str, session: Optional
     
     # Normalize
     normalized_text = normalize_text(extracted_text)
+
+    if not normalized_text or len(normalized_text.strip()) < 200:
+        print("    ERROR: Extracted text too short; treating as failed")
+        return None
     
     # Save raw content (optional - can be large)
     raw_path = output_dir / "raw" / f"{source_id}_{content_hash[:8]}.bin"
@@ -756,6 +831,7 @@ def ingest_source(source: Dict, output_dir: Path, course: str, session: Optional
 
 
 def main():
+    ensure_utf8_output()
     parser = argparse.ArgumentParser(description="Ingest approved sources")
     parser.add_argument("--sources", required=True, help="Path to sources_selected.json")
     parser.add_argument("--output", required=True, help="Output directory")
@@ -768,6 +844,7 @@ def main():
     
     sources_path = Path(args.sources)
     output_dir = Path(args.output)
+    output_dir.mkdir(parents=True, exist_ok=True)
     
     if not sources_path.exists():
         print(f"Error: Sources file not found: {sources_path}", file=sys.stderr)
@@ -805,16 +882,24 @@ def main():
     # Create a session for cookie persistence (helps with some sites)
     session = requests.Session()
     
-    # Initialize browser if Playwright is available (for bypassing bot protection)
+    # Initialize browser only when needed (avoid overhead for direct PDFs)
     browser = None
     playwright = None
-    if HAS_PLAYWRIGHT:
+    def should_use_browser(source_list: List[Dict]) -> bool:
+        for source in source_list:
+            url = (source.get("url") or "").lower()
+            domain = urlparse(url).netloc.lower()
+            if domain in BOT_PROTECTED_DOMAINS:
+                return True
+        return False
+
+    if HAS_PLAYWRIGHT and should_use_browser(sources):
         try:
             print("Initializing Chrome browser for bot-protected sites...")
             playwright = sync_playwright().start()
             browser = playwright.chromium.launch(
-                headless=True,  # Run in background
-                args=['--disable-blink-features=AutomationControlled']  # Hide automation flags
+                headless=True,
+                args=['--disable-blink-features=AutomationControlled']
             )
             print("Browser ready\n")
         except Exception as e:

@@ -1,0 +1,282 @@
+{
+  "course": "erci",
+  "validated_at": "2026-01-21T10:19:29.839902",
+  "total_sources_validated": 8,
+  "sources_approved": 3,
+  "sources_rejected": 5,
+  "min_relevance_score": 60,
+  "validated_sources": [
+    {
+      "element_id": "1.9",
+      "query_id": null,
+      "query": "Guide OCRI application du Code criminel aux infractions financières délit d'initié PDF site:ocri.ca",
+      "url": "https://www.ocri.ca/pour-les-personnes-inscrites/programmes-de-formation-continue/points-saillants-du-rapport-sur-la-mise-en-application-2024-2025-de-locri",
+      "title": "Points saillants du Rapport sur la mise en application 2024 – 2025 de l’OCRI",
+      "snippet": "## Détails :\n\nLa Mise en application joue un rôle de premier plan dans notre mission qui consiste à protéger les investisseurs, à assurer une réglementation efficace et uniforme, et à renforcer la confiance des Canadiens dans la réglementation financière et les personnes qui s’occupent de leurs plac",
+      "rank": 10,
+      "priority": "high",
+      "found_at": "2026-01-21T10:13:52.986274",
+      "provider": "perplexity",
+      "reliability_score": 78.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 2,
+        "recency": 5,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T10:18:03.604782",
+      "relevance_validation": {
+        "relevance_score": 70,
+        "is_relevant": true,
+        "reasoning": "AI validation failed: Expecting value: line 1 column 1 (char 0)",
+        "covered_sub_points": [],
+        "coverage_quality": "unknown",
+        "preview_title": "Points saillants du Rapport sur la mise en application 2024 – 2025 de l’OCRI",
+        "preview_snippet": "## Détails :\n\nLa Mise en application joue un rôle de premier plan dans notre mission qui consiste à protéger les investisseurs, à assurer une réglementation efficace et uniforme, et à renforcer la confiance des Canadiens dans la réglementation financière et les personnes qui s’occupent de leurs plac",
+        "validated_at": "2026-01-21T10:18:35.949159"
+      }
+    },
+    {
+      "element_id": "1.9",
+      "query_id": null,
+      "query": "Guide OCRI application du Code criminel aux infractions financières délit d'initié PDF site:ocri.ca",
+      "url": "https://www.ocri.ca/pour-les-personnes-inscrites/programmes-de-formation-continue/points-saillants-du-rapport-sur-la-mise-en-application-2023-2024-de-locri",
+      "title": "Points saillants du Rapport sur la mise en application 2023 – 2024 de l’OCRI",
+      "snippet": "## Détails :\n\nLa Mise en application joue un rôle de premier plan dans notre mission qui consiste à protéger les investisseurs, à assurer une réglementation efficace et uniforme, et à renforcer la confiance des Canadiens dans la réglementation financière et les personnes qui s’occupent de leurs plac",
+      "rank": 8,
+      "priority": "high",
+      "found_at": "2026-01-21T10:13:52.986274",
+      "provider": "perplexity",
+      "reliability_score": 75.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 2,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T10:18:03.604782",
+      "relevance_validation": {
+        "relevance_score": 65,
+        "is_relevant": true,
+        "reasoning": "The source is an enforcement highlights report from a Canadian regulator and likely discusses enforcement activity, investor protection, and coordination of enforcement — which is relevant to criminal enforcement of securities matters. However, the snippet and title are high-level; there is no clear indication it provides detailed analysis of the application of the Criminal Code to financial crimes or specific criminal penalties for insider trading, so coverage appears partial and general rather than comprehensive.",
+        "covered_sub_points": [
+          "Lien entre le Code criminel et la réglementation du marché"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Points saillants du Rapport sur la mise en application 2023 – 2024 de l’OCRI",
+        "preview_snippet": "## Détails :\n\nLa Mise en application joue un rôle de premier plan dans notre mission qui consiste à protéger les investisseurs, à assurer une réglementation efficace et uniforme, et à renforcer la confiance des Canadiens dans la réglementation financière et les personnes qui s’occupent de leurs plac",
+        "validated_at": "2026-01-21T10:19:03.488212"
+      }
+    },
+    {
+      "element_id": "1.9",
+      "query_id": null,
+      "query": "https://laws-lois.justice.gc.ca/PDF/C-46.pdf",
+      "url": "https://laws-lois.justice.gc.ca/PDF/C-46.pdf",
+      "title": "Seeded URL",
+      "snippet": "Seeded URL (direct statute/source)",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-21T10:16:53.096199",
+      "provider": "seed",
+      "reliability_score": 71.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 1,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T10:18:03.604782",
+      "relevance_validation": {
+        "relevance_score": 90,
+        "is_relevant": true,
+        "reasoning": "Source législative officielle (Justice Laws) directement liée aux lois ciblées.",
+        "covered_sub_points": [
+          "Application du Code criminel aux crimes financiers",
+          "Lien entre le Code criminel et la réglementation du marché",
+          "Conséquences pénales pour les délits d’initié et autres infractions"
+        ],
+        "coverage_quality": "high",
+        "preview_title": "Seeded URL",
+        "preview_snippet": "Seeded URL (direct statute/source)",
+        "validated_at": "2026-01-21T10:19:29.839902"
+      }
+    }
+  ],
+  "rejected_sources": [
+    {
+      "element_id": "1.9",
+      "query_id": null,
+      "query": "CIRO document conformité lutte contre crimes financiers délit d'initié exigences pour courtiers PDF site:ciro.ca",
+      "url": "https://www.ciro.ca/media/5180/download",
+      "title": "Page 1 de 16",
+      "snippet": "a) \ndu 1er octobre 2019 au 30 septembre 2020, l’intimée a manqué à son obligation \nd’effectuer une surveillance des opérations de premier niveau ou de conserver la \npreuve d’une telle surveillance, en contravention à l’alinéa 2.2.1 c) et à la Règle 2.5... aux modifications du Règlement 31-103 liées ",
+      "rank": 9,
+      "priority": "high",
+      "found_at": "2026-01-21T10:09:56.190316",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T10:18:03.604782",
+      "relevance_validation": {
+        "relevance_score": 25,
+        "is_relevant": false,
+        "reasoning": "The document excerpt refers to compliance with Règlement 31-103 and surveillance obligations (regulatory breaches), not the Criminal Code, criminal sanctions or insider trading as criminal offences. It addresses regulatory enforcement rather than criminal law application, so it does not meet the element's focus on the Criminal Code and criminal consequences.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Page 1 de 16",
+        "preview_snippet": "a) \ndu 1er octobre 2019 au 30 septembre 2020, l’intimée a manqué à son obligation \nd’effectuer une surveillance des opérations de premier niveau ou de conserver la \npreuve d’une telle surveillance, en contravention à l’alinéa 2.2.1 c) et à la Règle 2.5... aux modifications du Règlement 31-103 liées ",
+        "validated_at": "2026-01-21T10:18:44.243607"
+      }
+    },
+    {
+      "element_id": "1.9",
+      "query_id": null,
+      "query": "Exigences de conformité des courtiers pour prévenir les crimes financiers « exigences de signalement » Règlement 31-103 site:ciro.ca",
+      "url": "https://www.ciro.ca/media/6326/download",
+      "title": "Entente de règlement",
+      "snippet": "(maintenant les Règles 2.1.4, 2.1.1, 1.1.2 et 2.5.1 des Règles visant les courtiers en\népargne collective);\nb) \n entre le 29 juillet 2020 et le 6 août 2020, l’intimé a sollicité des fonds des clients A... à la Règle 2.5.1) de l’ACFM (maintenant les Règles 2.1.4, 2.1.1, 1.1.2 et 2.5.1 des\nRègles visa",
+      "rank": 10,
+      "priority": "high",
+      "found_at": "2026-01-21T10:13:49.546381",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T10:18:03.604782",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The source appears to be a regulatory settlement (Entente de règlement) addressing breaches of marketplace/regulatory rules (e.g., rules for mutual fund dealers) and soliciting funds. It does not discuss the Criminal Code, criminal offences (délits d’initié), criminal penalties, or the Criminal Code’s application to financial crime. Therefore it does not address the element's focus on Criminal Code objectives, application, or penal consequences.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Entente de règlement",
+        "preview_snippet": "(maintenant les Règles 2.1.4, 2.1.1, 1.1.2 et 2.5.1 des Règles visant les courtiers en\népargne collective);\nb) \n entre le 29 juillet 2020 et le 6 août 2020, l’intimé a sollicité des fonds des clients A... à la Règle 2.5.1) de l’ACFM (maintenant les Règles 2.1.4, 2.1.1, 1.1.2 et 2.5.1 des\nRègles visa",
+        "validated_at": "2026-01-21T10:18:51.227049"
+      }
+    },
+    {
+      "element_id": "1.9",
+      "query_id": null,
+      "query": "CIRO document conformité lutte contre crimes financiers délit d'initié exigences pour courtiers PDF site:ciro.ca",
+      "url": "https://www.ciro.ca/media/11196/download?inline=",
+      "title": "Les Règles Visant les Courtiers en Placement et Règles Partiellement Consolidées et les Règles des Courtiers Membres et Omar Gouda",
+      "snippet": "Comparutions \nMe Francis Larin, avocat de la mise en application \nMe Fabrice Benoit, avocat de l’intimée \n \n \nDÉCISION RELATIVE À L’ACCEPTATION DE L’ENTENTE DE RÈGLEMENT  \n \nL’ENTENTE DE RÈGLEMENT \n¶ 1... L’audience de règlement par la formation d’instruction avait pour but de déterminer si, en \nver",
+      "rank": 5,
+      "priority": "high",
+      "found_at": "2026-01-21T10:09:56.190316",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T10:18:03.604782",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The document appears to be a regulatory/disciplinary decision and consolidated dealer/broker rules (CIRO) concerning settlement and enforcement under securities/regulatory regimes. It does not address the Criminal Code, its objectives or application to financial crimes, nor criminal penalties for insider trading. Any enforcement content is regulatory rather than criminal.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Les Règles Visant les Courtiers en Placement et Règles Partiellement Consolidées et les Règles des Courtiers Membres et Omar Gouda",
+        "preview_snippet": "Comparutions \nMe Francis Larin, avocat de la mise en application \nMe Fabrice Benoit, avocat de l’intimée \n \n \nDÉCISION RELATIVE À L’ACCEPTATION DE L’ENTENTE DE RÈGLEMENT  \n \nL’ENTENTE DE RÈGLEMENT \n¶ 1... L’audience de règlement par la formation d’instruction avait pour but de déterminer si, en \nver",
+        "validated_at": "2026-01-21T10:19:13.384684"
+      }
+    },
+    {
+      "element_id": "1.9",
+      "query_id": null,
+      "query": "CIRO document conformité lutte contre crimes financiers délit d'initié exigences pour courtiers PDF site:ciro.ca",
+      "url": "https://www.ciro.ca/media/11621/download?inline=",
+      "title": "Microsoft Word - 2025-01-31 OCRI Phase 4",
+      "snippet": "et la clarté de celles-ci. Nous sommes aussi d’avis qu’il est souhaitable d’adopter des dispositions \nmoins normatives, davantage fondées sur des principes pour faciliter l’adoption de règles adaptables \net proportionnées aux divers types de courtiers membres, à leur taille et à leur modèle d’affair",
+      "rank": 8,
+      "priority": "high",
+      "found_at": "2026-01-21T10:09:56.190316",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T10:18:03.604782",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The document excerpt discusses regulatory principles and rule design for brokers (courtiers) and does not address the Criminal Code, financial crimes, insider trading, or criminal penalties. It appears focused on securities/regulatory policy design rather than criminal law application.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Microsoft Word - 2025-01-31 OCRI Phase 4",
+        "preview_snippet": "et la clarté de celles-ci. Nous sommes aussi d’avis qu’il est souhaitable d’adopter des dispositions \nmoins normatives, davantage fondées sur des principes pour faciliter l’adoption de règles adaptables \net proportionnées aux divers types de courtiers membres, à leur taille et à leur modèle d’affair",
+        "validated_at": "2026-01-21T10:19:20.409424"
+      }
+    },
+    {
+      "element_id": "1.9",
+      "query_id": null,
+      "query": "OCRI guide PDF Code criminel crimes financiers prévention signalement obligations intermédiaires site:ocri.ca",
+      "url": "https://www.ocri.ca/media/11861/download?inline=",
+      "title": "Tableaux de référence des règles relatives aux politiques de contrôle interne – 1er janvier 2023",
+      "snippet": "(1) Le courtier membre doit veiller à faire effectuer, au moins une fois par année, un examen de surveillance de \nses politiques et procédures sur les finances et l’exploitation et s’assurer que tout manquement est relevé et \ncorrigé. \n \nArticle 4222. Contrôles internes suffisants... (1) Au besoin, ",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-21T10:09:57.757372",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T10:18:03.604782",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The document is a reference table of internal control policy rules for broker members (compliance/operational procedures). It does not address the Criminal Code, criminal penalties, or the application of criminal law to insider trading or other financial crimes; at best it is tangentially related to regulatory compliance but not to the criminal-law topics required.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Tableaux de référence des règles relatives aux politiques de contrôle interne – 1er janvier 2023",
+        "preview_snippet": "(1) Le courtier membre doit veiller à faire effectuer, au moins une fois par année, un examen de surveillance de \nses politiques et procédures sur les finances et l’exploitation et s’assurer que tout manquement est relevé et \ncorrigé. \n \nArticle 4222. Contrôles internes suffisants... (1) Au besoin, ",
+        "validated_at": "2026-01-21T10:19:29.331259"
+      }
+    }
+  ]
+}

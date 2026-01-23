@@ -43,14 +43,14 @@ import os
 
 # Import utilities
 try:
-    from ..primary_store.utils import LockFile, check_model_before_api_call, get_lock_path
+    from ..primary_store.utils import LockFile, check_model_before_api_call, get_lock_path, ensure_utf8_output
 except ImportError:
     try:
-        from core.execution.primary_store.utils import LockFile, check_model_before_api_call, get_lock_path
+        from core.execution.primary_store.utils import LockFile, check_model_before_api_call, get_lock_path, ensure_utf8_output
     except ImportError:
         utils_path = Path(__file__).parent.parent / "primary_store"
         sys.path.insert(0, str(utils_path))
-        from utils import LockFile, check_model_before_api_call, get_lock_path
+        from utils import LockFile, check_model_before_api_call, get_lock_path, ensure_utf8_output
 
 SCRIPT_NAME = "generate_note"
 
@@ -350,6 +350,7 @@ Génère maintenant les notes complètes:"""
 
 
 def main():
+    ensure_utf8_output()
     parser = argparse.ArgumentParser(description="Generate comprehensive notes for a syllabus element")
     parser.add_argument("--syllabus", required=True, help="Path to syllabus_elements.json")
     parser.add_argument("--sources", required=True, help="Path to sources_validated.json or sources_selected.json")
@@ -565,21 +566,46 @@ def main():
             if result.data:
                 note_id = result.data[0].get("note_id")
             
-            # Parse and store note sections
+            # Parse and store note sections (skip if already stored)
             try:
+                try:
+                    existing_sections = supabase.table("note_sections").select("section_id", count="exact").eq("element_id", args.element).execute()
+                    if getattr(existing_sections, "count", 0) and existing_sections.count > 0:
+                        print("  [OK] Sections already stored, skipping parse")
+                        return
+                except Exception:
+                    pass
+
                 print("Parsing note into sections...")
-                from core.execution.notes.parse_and_store_note_sections import (
-                    parse_note_into_sections,
-                    generate_embeddings_for_sections,
-                    store_sections_in_database
-                )
+                try:
+                    from .parse_and_store_note_sections import (
+                        parse_note_into_sections,
+                        generate_embeddings_for_sections,
+                        store_sections_in_database
+                    )
+                except ImportError:
+                    try:
+                        from core.execution.notes.parse_and_store_note_sections import (
+                            parse_note_into_sections,
+                            generate_embeddings_for_sections,
+                            store_sections_in_database
+                        )
+                    except ImportError:
+                        module_path = Path(__file__).parent / "parse_and_store_note_sections.py"
+                        import importlib.util
+                        spec = importlib.util.spec_from_file_location("parse_and_store_note_sections", module_path)
+                        module = importlib.util.module_from_spec(spec)
+                        spec.loader.exec_module(module)
+                        parse_note_into_sections = module.parse_note_into_sections
+                        generate_embeddings_for_sections = module.generate_embeddings_for_sections
+                        store_sections_in_database = module.store_sections_in_database
                 
                 sections = parse_note_into_sections(note_content)
                 print(f"  Found {len(sections)} sections")
                 
                 if sections:
                     print("  Generating embeddings...")
-                    embeddings = generate_embeddings_for_sections(openai_client, sections)
+                    embeddings, _usage_data = generate_embeddings_for_sections(openai_client, sections)
                     
                     if embeddings and len(embeddings) == len(sections):
                         print("  Storing sections in database...")

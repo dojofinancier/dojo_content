@@ -1,0 +1,280 @@
+{
+  "course": "erci",
+  "validated_at": "2026-01-21T15:37:27.711458",
+  "total_sources_validated": 8,
+  "sources_approved": 1,
+  "sources_rejected": 7,
+  "min_relevance_score": 60,
+  "validated_sources": [
+    {
+      "element_id": "3.16",
+      "query_id": null,
+      "query": "https://www.ftserussell.com/research-insights/index-research",
+      "url": "https://www.ftserussell.com/research-insights/index-research",
+      "title": "Seeded URL",
+      "snippet": "Seeded URL (direct statute/source)",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-21T15:23:03.136735",
+      "provider": "seed",
+      "reliability_score": 53.0,
+      "tier": "B",
+      "status": "rejected",
+      "component_scores": {
+        "authority": 4,
+        "traceability": 0,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:36:30.290939",
+      "relevance_validation": {
+        "relevance_score": 85,
+        "is_relevant": true,
+        "reasoning": "Source d'indice de référence (provider) pertinente pour la sélection et l'utilisation de benchmarks.",
+        "covered_sub_points": [
+          "Sélection d’un indice de référence approprié",
+          "Usage des indices pour évaluer la performance",
+          "Limites et implications de l’utilisation d’indices"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Seeded URL",
+        "preview_snippet": "Seeded URL (direct statute/source)",
+        "validated_at": "2026-01-21T15:37:27.711458"
+      }
+    }
+  ],
+  "rejected_sources": [
+    {
+      "element_id": "3.16",
+      "query_id": null,
+      "query": "OCRI guide PDF indices de référence évaluation de performance sélection appropriée exigences pour courtiers site:ocri.ca",
+      "url": "https://www.ocri.ca/media/9231/download?inline=",
+      "title": "Guide des catégories de l’OCRI (courtiers en placement)",
+      "snippet": "l’OCRI (courtiers en placement) \nVersion : 10 mai 2024 \nPage 1 de 21\n1.Sélection de la catégorie d’inscription .............................................................................................................. 2 \n2.Autres catégories d’inscription .........................................",
+      "rank": 4,
+      "priority": "high",
+      "found_at": "2026-01-21T15:19:57.633787",
+      "provider": "perplexity",
+      "reliability_score": 79.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:36:30.290939",
+      "relevance_validation": {
+        "relevance_score": 10,
+        "is_relevant": false,
+        "reasoning": "The OCRI guide on categories of registration for dealers (courtiers en placement) appears to cover registration categories and related administrative matters. It does not discuss investment performance benchmarks, selection of indices, usage for performance evaluation, or limits/implications of using benchmarks.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Guide des catégories de l’OCRI (courtiers en placement)",
+        "preview_snippet": "l’OCRI (courtiers en placement) \nVersion : 10 mai 2024 \nPage 1 de 21\n1.Sélection de la catégorie d’inscription .............................................................................................................. 2 \n2.Autres catégories d’inscription .........................................",
+        "validated_at": "2026-01-21T15:36:56.273410"
+      }
+    },
+    {
+      "element_id": "3.16",
+      "query_id": null,
+      "query": "Limites et implications de l’utilisation d’indices divulgation conflits d’intérêts obligations du gestionnaire Règlement 31-103 site:ciro.ca",
+      "url": "https://www.ciro.ca/media/7836/download?inline=",
+      "title": "Mélanie Carrière",
+      "snippet": "Services financiers Mélanie Carrière inc. \n \nLundi 25 mars 2024 \n \nTransmis par courriel \n \nPoli�que de réglementa�on des membres \nOrganisme canadien de réglementa�on des inves�ssements \n121, rue King Ouest, bureau 2000 \nToronto (Ontario) M5H 3T9... Courriel : memberpolicymailbox@ciro.ca \n \nRéglemen",
+      "rank": 3,
+      "priority": "high",
+      "found_at": "2026-01-21T15:23:06.523661",
+      "provider": "perplexity",
+      "reliability_score": 79.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:36:30.290939",
+      "relevance_validation": {
+        "relevance_score": 15,
+        "is_relevant": false,
+        "reasoning": "The document appears to be a CIRO member regulatory communication or administrative policy/correspondence (per snippet). There is no indication in the sample text that it discusses benchmark indices, selection, performance evaluation, or limits/implications of indices. Therefore it does not address the syllabus element.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Mélanie Carrière",
+        "preview_snippet": "Services financiers Mélanie Carrière inc. \n \nLundi 25 mars 2024 \n \nTransmis par courriel \n \nPoli�que de réglementa�on des membres \nOrganisme canadien de réglementa�on des inves�ssements \n121, rue King Ouest, bureau 2000 \nToronto (Ontario) M5H 3T9... Courriel : memberpolicymailbox@ciro.ca \n \nRéglemen",
+        "validated_at": "2026-01-21T15:37:02.254318"
+      }
+    },
+    {
+      "element_id": "3.16",
+      "query_id": null,
+      "query": "Guide CIRO indices de référence sélection et évaluation de la performance 'indice de référence' PDF site:ciro.ca",
+      "url": "https://www.ciro.ca/media/7776/download?inline=",
+      "title": "PAR COURRIEL",
+      "snippet": "25 mars 2024 \nPolitique de réglementation des membres \nOrganisme canadien de réglementation des investissements \n121, rue King Ouest, bureau 2000 \nToronto (Ontario) M5H 3T9 \nCourriel : memberpolicymailbox@ciro.ca   \nRéglementation des marchés... Commission des valeurs mobilières de l'Ontario \n20, ru",
+      "rank": 5,
+      "priority": "high",
+      "found_at": "2026-01-21T15:23:10.669976",
+      "provider": "perplexity",
+      "reliability_score": 79.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:36:30.290939",
+      "relevance_validation": {
+        "relevance_score": 15,
+        "is_relevant": false,
+        "reasoning": "The provided document appears to be a CIRO member regulatory policy notice (header text shown) with no visible content discussing investment benchmarks, benchmark selection, performance evaluation, or limits/implications. Based on the sample and title, it does not appear to address the syllabus element on indices de référence.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "PAR COURRIEL",
+        "preview_snippet": "25 mars 2024 \nPolitique de réglementation des membres \nOrganisme canadien de réglementation des investissements \n121, rue King Ouest, bureau 2000 \nToronto (Ontario) M5H 3T9 \nCourriel : memberpolicymailbox@ciro.ca   \nRéglementation des marchés... Commission des valeurs mobilières de l'Ontario \n20, ru",
+        "validated_at": "2026-01-21T15:37:07.089416"
+      }
+    },
+    {
+      "element_id": "3.16",
+      "query_id": null,
+      "query": "Règlement 31-103 obligations de diligence et de divulgation liées à l’usage d’indices de référence par un courtier au Canada",
+      "url": "https://www.securities-administrators.ca/wp-content/uploads/2023/12/CFRsFAQsDecember2023FR.pdf",
+      "title": "Réformes axées sur le client Questions et réponses",
+      "snippet": "prévues par les réformes sont entrées en vigueur le 30 juin 2021, alors que les autres obligations (soit celles concernant la connaissance du client, la connaissance du produit, la convenance et \nl’information sur la relation) sont entrées en vigueur le 31 décembre 2021. Ces modifications apportées ",
+      "rank": 3,
+      "priority": "high",
+      "found_at": "2026-01-21T15:14:37.760419",
+      "provider": "perplexity",
+      "reliability_score": 78.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 2,
+        "recency": 3,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:36:30.290939",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The document is a Q&A on client-focused reforms (KYC, KYP, suitability, relationship disclosure) and does not address the selection, use, or limitations of performance benchmarks/indices. It therefore does not cover the element's topics.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Réformes axées sur le client Questions et réponses",
+        "preview_snippet": "prévues par les réformes sont entrées en vigueur le 30 juin 2021, alors que les autres obligations (soit celles concernant la connaissance du client, la connaissance du produit, la convenance et \nl’information sur la relation) sont entrées en vigueur le 31 décembre 2021. Ces modifications apportées ",
+        "validated_at": "2026-01-21T15:37:11.787051"
+      }
+    },
+    {
+      "element_id": "3.16",
+      "query_id": null,
+      "query": "Guide pratique OCRI/CIRO sélection et documentation d’indices de référence pour conseillers en placement exigences de conformité interne PDF",
+      "url": "https://www.securities-administrators.ca/wp-content/uploads/2024/03/2023-CSA-Oversight-Review-Report-of-CIRO-Final-French.pdf",
+      "title": "Rapport d'inspection de l'Organisme canadien de ...",
+      "snippet": "ANNEXE A ........................................................................................................................ 9 \n1. \nMéthodologie...................................................................................................... 9 \n2. \nForme du rapport ........................",
+      "rank": 6,
+      "priority": "high",
+      "found_at": "2026-01-21T15:14:50.076598",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 1,
+        "recency": 4,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:36:30.290939",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "Le document est un rapport d'inspection/contrôle (revue de surveillance) de l'Organisme canadien de réglementation; la table des matières montre des annexes méthodologiques. Il ne semble pas traiter spécifiquement des indices de référence, de leur sélection, de leur usage pour évaluer la performance des placements ni de leurs limites. Par conséquent il n'est pas adapté pour l'élément de syllabus ciblant les benchmarks.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Rapport d'inspection de l'Organisme canadien de ...",
+        "preview_snippet": "ANNEXE A ........................................................................................................................ 9 \n1. \nMéthodologie...................................................................................................... 9 \n2. \nForme du rapport ........................",
+        "validated_at": "2026-01-21T15:37:17.203460"
+      }
+    },
+    {
+      "element_id": "3.16",
+      "query_id": null,
+      "query": "OCRI guide PDF indices de référence évaluation de performance sélection appropriée exigences pour courtiers site:ocri.ca",
+      "url": "https://www.ocri.ca/salle-de-presse/publications/note-dorientation-sur-le-nouveau-modele-dassurance-des-competences-de-locri-pour-les-personnes",
+      "title": "Note d’orientation sur le nouveau modèle d’assurance des compétences de l’OCRI pour les personnes autorisées des courtiers en placement – Dispenses, reconnaissance, transition et dispositions sur la v",
+      "snippet": "## Personne(s)-ressource(s)\n## Sommaire\n\nLe 1\n\ner janvier 2026, l’Organisme canadien de réglementation des investissements ( **OCRI**) mettra en place de nouvelles règles pour établir un modèle d’assurance des compétences centré sur des évaluations et assorti de certaines exigences en matière de for",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-21T15:19:57.633787",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:36:30.290939",
+      "relevance_validation": {
+        "relevance_score": 10,
+        "is_relevant": false,
+        "reasoning": "The source is a guidance note on OCRI's new competency assurance model for registered persons (dispenses, recognition, transition) and does not discuss investment performance benchmarks, selection of indices, usage to evaluate portfolio performance, or limits/implications of benchmarks. While it is a Canadian securities regulator publication, its subject matter is regulatory/competency framework rather than benchmarks.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Note d’orientation sur le nouveau modèle d’assurance des compétences de l’OCRI pour les personnes autorisées des courtiers en placement – Dispenses, reconnaissance, transition et dispositions sur la v",
+        "preview_snippet": "## Personne(s)-ressource(s)\n## Sommaire\n\nLe 1\n\ner janvier 2026, l’Organisme canadien de réglementation des investissements ( **OCRI**) mettra en place de nouvelles règles pour établir un modèle d’assurance des compétences centré sur des évaluations et assorti de certaines exigences en matière de for",
+        "validated_at": "2026-01-21T15:37:21.767158"
+      }
+    },
+    {
+      "element_id": "3.16",
+      "query_id": null,
+      "query": "Limites et implications de l’utilisation d’indices divulgation conflits d’intérêts obligations du gestionnaire Règlement 31-103 site:ciro.ca",
+      "url": "https://www.ciro.ca/media/5180/download",
+      "title": "Page 1 de 16",
+      "snippet": "en ce sens. Voici les motifs pour lesquels le jury a accepté cette entente. \nII. \nCONTRAVENTIONS \n7. \nDans l’entente de règlement, l’intimée a reconnu avoir commis les contraventions \nsuivantes aux statuts, règles ou principes directeurs de l’ACFM :... a) \ndu 1er octobre 2019 au 30 septembre 2020, l",
+      "rank": 4,
+      "priority": "high",
+      "found_at": "2026-01-21T15:23:06.523661",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T15:36:30.290939",
+      "relevance_validation": {
+        "relevance_score": 5,
+        "is_relevant": false,
+        "reasoning": "The excerpt is from a French regulatory/disciplinary settlement (contraventions, entente de règlement, ACFM) and contains no material about investment benchmarks, index selection, performance evaluation, or limitations. It does not address any of the syllabus sub-points.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Page 1 de 16",
+        "preview_snippet": "en ce sens. Voici les motifs pour lesquels le jury a accepté cette entente. \nII. \nCONTRAVENTIONS \n7. \nDans l’entente de règlement, l’intimée a reconnu avoir commis les contraventions \nsuivantes aux statuts, règles ou principes directeurs de l’ACFM :... a) \ndu 1er octobre 2019 au 30 septembre 2020, l",
+        "validated_at": "2026-01-21T15:37:27.210308"
+      }
+    }
+  ]
+}

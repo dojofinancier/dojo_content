@@ -1,0 +1,281 @@
+{
+  "course": "erci",
+  "validated_at": "2026-01-21T11:07:35.402048",
+  "total_sources_validated": 8,
+  "sources_approved": 2,
+  "sources_rejected": 6,
+  "min_relevance_score": 60,
+  "validated_sources": [
+    {
+      "element_id": "1.11",
+      "query_id": null,
+      "query": "Ententes de confidentialité concernant les renseignements sur l’entreprise, les clients et les tiers courtier en placement exigences Règlement 31-103 site:ciro.ca PDF",
+      "url": "https://www.ciro.ca/media/6326/download",
+      "title": "Entente de règlement",
+      "snippet": "(maintenant les Règles 2.1.4, 2.1.1, 1.1.2 et 2.5.1 des Règles visant les courtiers en\népargne collective);\nb) \n entre le 29 juillet 2020 et le 6 août 2020, l’intimé a sollicité des fonds des clients A... c) \n  le 7 août 2020 ou vers cette date, l’intimé a divulgué des renseignements sur les\nactivit",
+      "rank": 4,
+      "priority": "high",
+      "found_at": "2026-01-21T11:05:31.958062",
+      "provider": "perplexity",
+      "reliability_score": 77.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T11:05:53.303840",
+      "relevance_validation": {
+        "relevance_score": 65,
+        "is_relevant": true,
+        "reasoning": "Document is a Canadian regulatory settlement that references improper disclosure of client information and applicable dealer rules, so it is relevant to confidentiality issues in the placements sector. However, the sample does not appear to address LPRPDE, anti‑pourriel legislation, or corporate disclosure/ shareholder rights, so coverage is partial.",
+        "covered_sub_points": [
+          "Ententes de confidentialité concernant les renseignements sur l’entreprise, les clients et les tiers"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Entente de règlement",
+        "preview_snippet": "(maintenant les Règles 2.1.4, 2.1.1, 1.1.2 et 2.5.1 des Règles visant les courtiers en\népargne collective);\nb) \n entre le 29 juillet 2020 et le 6 août 2020, l’intimé a sollicité des fonds des clients A... c) \n  le 7 août 2020 ou vers cette date, l’intimé a divulgué des renseignements sur les\nactivit",
+        "validated_at": "2026-01-21T11:06:36.574464"
+      }
+    },
+    {
+      "element_id": "1.11",
+      "query_id": null,
+      "query": "Ententes de confidentialité clauses types NDA non-divulgation renseignements clients tiers conformité LPRPDE courtier en placement guide site:ocri.ca",
+      "url": "https://www.ocri.ca/regles-et-affaires-disciplinaires/regles-visant-les-courtiers-en-placement-et-regles-partiellement-consolidees",
+      "title": "Règles visant les courtiers en placement et règles partiellement consolidées",
+      "snippet": "Règles visant les courtiers en placement et règles partiellement consolidées (PDF)\n\nFormulaire 1 fondé sur les Règles CPPC (PDF)\n\nCes règles, entrées en vigueur le 1\n\ner janvier 2023, remplacent les Règles de l’OCRCVM. Les Règles de l’OCRCVM n’ont plus effet.\n\nNotes d’orientation sur les Règles\n\nCes",
+      "rank": 8,
+      "priority": "high",
+      "found_at": "2026-01-21T11:05:39.991493",
+      "provider": "perplexity",
+      "reliability_score": 76.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 3,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T11:05:53.303840",
+      "relevance_validation": {
+        "relevance_score": 65,
+        "is_relevant": true,
+        "reasoning": "The source is a consolidated set of dealer rules for Canadian capital markets registrants and likely addresses confidentiality and disclosure obligations relevant to registrants. It is somewhat relevant to the element because these rules commonly cover handling of client and firm information and disclosure obligations. The snippet does not show explicit coverage of the LPRPDE (privacy statute) or the Loi canadienne anti-pourriel, so statutory privacy/anti‑spam content appears absent or not explicit in the provided text.",
+        "covered_sub_points": [
+          "Ententes de confidentialité concernant les renseignements sur l’entreprise, les clients et les tiers",
+          "Obligations d'information des sociétés et droits des actionnaires (partial)"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Règles visant les courtiers en placement et règles partiellement consolidées",
+        "preview_snippet": "Règles visant les courtiers en placement et règles partiellement consolidées (PDF)\n\nFormulaire 1 fondé sur les Règles CPPC (PDF)\n\nCes règles, entrées en vigueur le 1\n\ner janvier 2023, remplacent les Règles de l’OCRCVM. Les Règles de l’OCRCVM n’ont plus effet.\n\nNotes d’orientation sur les Règles\n\nCes",
+        "validated_at": "2026-01-21T11:06:50.682744"
+      }
+    }
+  ],
+  "rejected_sources": [
+    {
+      "element_id": "1.11",
+      "query_id": null,
+      "query": "Ententes de confidentialité concernant les renseignements sur l’entreprise, les clients et les tiers courtier en placement exigences Règlement 31-103 site:ciro.ca PDF",
+      "url": "https://www.ciro.ca/sites/default/files/2024-07/OCRI-Rapport-sur-la-mise-en-application-2024.pdf",
+      "title": "Rapport sur la mise en application de l'OCRI 2023-2024",
+      "snippet": "Plaintes \n22 \nEnquêtes \n23 \nProcédures \n24 \n04 \nProcédures \n26 \nCourtiers en placement \n27 \nCourtiers en épargne collective \n32 \n \n \n \n \n \n \n \n \n \n2 \nRapport sur la mise en application de l’OCRI 2023-2024 \nRapport sur la mise en application de l’OCRI 2023-2024 \n3... en application, ainsi que les pro",
+      "rank": 7,
+      "priority": "high",
+      "found_at": "2026-01-21T11:05:31.958062",
+      "provider": "perplexity",
+      "reliability_score": 89.0,
+      "tier": "A",
+      "status": "approved",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 4,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T11:05:53.303840",
+      "relevance_validation": {
+        "relevance_score": 35,
+        "is_relevant": false,
+        "reasoning": "This is an enforcement report from CIRO focused on complaints, investigations and disciplinary procedures for brokers and dealers. The provided title/snippet indicates regulatory enforcement content but does not specifically address privacy legislation (LPRPDE), anti‑spam law (CASL/Loi canadienne anti‑pourriel), confidentiality agreements, or corporate disclosure/shareholder rights. It therefore does not meaningfully cover the syllabus sub‑points.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Rapport sur la mise en application de l'OCRI 2023-2024",
+        "preview_snippet": "Plaintes \n22 \nEnquêtes \n23 \nProcédures \n24 \n04 \nProcédures \n26 \nCourtiers en placement \n27 \nCourtiers en épargne collective \n32 \n \n \n \n \n \n \n \n \n \n2 \nRapport sur la mise en application de l’OCRI 2023-2024 \nRapport sur la mise en application de l’OCRI 2023-2024 \n3... en application, ainsi que les pro",
+        "validated_at": "2026-01-21T11:06:15.743621"
+      }
+    },
+    {
+      "element_id": "1.11",
+      "query_id": null,
+      "query": "Ententes de confidentialité concernant les renseignements sur l’entreprise, les clients et les tiers courtier en placement exigences Règlement 31-103 site:ciro.ca PDF",
+      "url": "https://www.ciro.ca/media/12136/download?inline=",
+      "title": "PAR COURRIEL",
+      "snippet": "18 mars 2025 \n \nInscription et Assurance des compétences \nOrganisme canadien de règlementation des investissements   \n40, rue Temperance, bureau 2600 \nToronto (Ontario) M5H 0B4  \nCourriel : proficiency@ciro.ca \n \nNégociation et marchés \nCommission des valeurs mobilières de l’Ontario... 20, rue Queen",
+      "rank": 5,
+      "priority": "high",
+      "found_at": "2026-01-21T11:05:31.958062",
+      "provider": "perplexity",
+      "reliability_score": 86.0,
+      "tier": "A",
+      "status": "approved",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 4,
+        "recency": 5,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T11:05:53.303840",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The provided sample appears to be a CIRO email/notice header with contact information and does not show any content relating to confidentiality agreements, the LPRPDE, Canada's anti‑spam law, or corporate disclosure/shareholder rights. Based on the snippet, the document is likely administrative/notification in nature and does not cover the syllabus element topics.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "PAR COURRIEL",
+        "preview_snippet": "18 mars 2025 \n \nInscription et Assurance des compétences \nOrganisme canadien de règlementation des investissements   \n40, rue Temperance, bureau 2600 \nToronto (Ontario) M5H 0B4  \nCourriel : proficiency@ciro.ca \n \nNégociation et marchés \nCommission des valeurs mobilières de l’Ontario... 20, rue Queen",
+        "validated_at": "2026-01-21T11:06:23.763570"
+      }
+    },
+    {
+      "element_id": "1.11",
+      "query_id": null,
+      "query": "Ententes de confidentialité concernant les renseignements sur l’entreprise, les clients et les tiers courtier en placement exigences Règlement 31-103 site:ciro.ca PDF",
+      "url": "https://www.ciro.ca/media/13266/download?inline=",
+      "title": "1",
+      "snippet": "suffisante permettant à l’ensemble des courtiers d’élaborer et mettre en œuvre les politiques, \nles procédures, les technologies et la formation nécessaires à l’implantation de ces règles.  \nD’ailleurs, nous proposons que OCRI consulte sur la durée nécessaire pour cette période \ntransitoire afin de ",
+      "rank": 8,
+      "priority": "high",
+      "found_at": "2026-01-21T11:05:31.958062",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T11:05:53.303840",
+      "relevance_validation": {
+        "relevance_score": 30,
+        "is_relevant": false,
+        "reasoning": "The provided snippet discusses brokers implementing policies, procedures and training for rule implementation but does not specifically address confidentiality agreements, the LPRPDE, Canada’s anti‑spam law, or issuer disclosure/shareholder rights. The content appears generic/regulatory implementation focused and lacks explicit coverage of the listed sub‑points.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "1",
+        "preview_snippet": "suffisante permettant à l’ensemble des courtiers d’élaborer et mettre en œuvre les politiques, \nles procédures, les technologies et la formation nécessaires à l’implantation de ces règles.  \nD’ailleurs, nous proposons que OCRI consulte sur la durée nécessaire pour cette période \ntransitoire afin de ",
+        "validated_at": "2026-01-21T11:06:56.259599"
+      }
+    },
+    {
+      "element_id": "1.11",
+      "query_id": null,
+      "query": "Ententes de confidentialité clauses types NDA non-divulgation renseignements clients tiers conformité LPRPDE courtier en placement guide site:ocri.ca",
+      "url": "https://www.ocri.ca/media/1081/download",
+      "title": "Ajout RÈGLES VISANT LES COURTIERS ET RÈGLES CONSOLIDÉES Fin de l'ajout",
+      "snippet": "renvoi aux personnes réglementées lorsqu’une exigence s’applique à l’ensemb\npe des personnes réglementée Fin de l'ajout . \n(3 Ajout ) Fin de l'ajout \nLAjout Lorsqu’un courtier membre est inscrit conformément aux lois sur les v\naleurs mobilières à titre de courtier en épargne collective et de courtie",
+      "rank": 3,
+      "priority": "high",
+      "found_at": "2026-01-21T11:05:39.991493",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T11:05:53.303840",
+      "relevance_validation": {
+        "relevance_score": 40,
+        "is_relevant": false,
+        "reasoning": "The document appears to be consolidated rules for brokers, but the provided snippet does not show discussion of confidentiality agreements, the LPRPDE (PIPEDA), Canada’s anti‑spam law, or corporate disclosure/shareholder rights. While broker rules can touch on client confidentiality, there is no clear evidence in the sample that the four required sub‑points are covered.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Ajout RÈGLES VISANT LES COURTIERS ET RÈGLES CONSOLIDÉES Fin de l'ajout",
+        "preview_snippet": "renvoi aux personnes réglementées lorsqu’une exigence s’applique à l’ensemb\npe des personnes réglementée Fin de l'ajout . \n(3 Ajout ) Fin de l'ajout \nLAjout Lorsqu’un courtier membre est inscrit conformément aux lois sur les v\naleurs mobilières à titre de courtier en épargne collective et de courtie",
+        "validated_at": "2026-01-21T11:07:07.971779"
+      }
+    },
+    {
+      "element_id": "1.11",
+      "query_id": null,
+      "query": "Exigences Règlement 31-103 RUIM mesures de contrôle interne protection des renseignements clients et tiers pour courtiers en placement site:ciro.ca",
+      "url": "https://www.ciro.ca/media/11621/download?inline=",
+      "title": "Microsoft Word - 2025-01-31 OCRI Phase 4",
+      "snippet": "et la clarté de celles-ci. Nous sommes aussi d’avis qu’il est souhaitable d’adopter des dispositions \nmoins normatives, davantage fondées sur des principes pour faciliter l’adoption de règles adaptables \net proportionnées aux divers types de courtiers membres, à leur taille et à leur modèle d’affair",
+      "rank": 9,
+      "priority": "high",
+      "found_at": "2026-01-21T11:05:41.542738",
+      "provider": "perplexity",
+      "reliability_score": 73.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T11:05:53.303840",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The provided snippet discusses principle-based regulatory drafting for brokers and clarity of rules but contains no specific reference to confidentiality agreements, the LPRPDE (PIPEDA), anti‑spam law, or corporate disclosure/shareholder rights. Based on the available text, the document appears focused on regulatory form rather than the listed legal regimes, so it is not clearly relevant to Element 1.11.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "Microsoft Word - 2025-01-31 OCRI Phase 4",
+        "preview_snippet": "et la clarté de celles-ci. Nous sommes aussi d’avis qu’il est souhaitable d’adopter des dispositions \nmoins normatives, davantage fondées sur des principes pour faciliter l’adoption de règles adaptables \net proportionnées aux divers types de courtiers membres, à leur taille et à leur modèle d’affair",
+        "validated_at": "2026-01-21T11:07:28.548856"
+      }
+    },
+    {
+      "element_id": "1.11",
+      "query_id": null,
+      "query": "Exigences Règlement 31-103 RUIM mesures de contrôle interne protection des renseignements clients et tiers pour courtiers en placement site:ciro.ca",
+      "url": "https://uat-www.ciro.ca/sites/default/files/legacy/2021-06/19-0222_Appendix-D_(French).pdf",
+      "title": "[PDF] Annexe D – Autres activités reconnues",
+      "snippet": "Liste d’activités autres pouvant donner droit à des crédits en FC : \nActivité \nDonne droit à un crédit en formation continue \nOUI\n      NON \nRéunions du groupe consultatif de \nla conduite des affaires, de la \nconformité et des affaires \njuridiques \n*... Réunions du comité sur \nl’assurance des compé",
+      "rank": 10,
+      "priority": "high",
+      "found_at": "2026-01-21T11:05:41.542738",
+      "provider": "perplexity",
+      "reliability_score": 71.0,
+      "tier": "A",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 5,
+        "traceability": 1,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-21T11:05:53.303840",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The PDF is an appendix listing activities eligible for continuing education credits (Annexe D) and does not provide substantive discussion of privacy law (LPRPDE), anti‑spam law, confidentiality agreements, or corporate disclosure/shareholder rights. While it references compliance/legal meetings as eligible activities, it contains no detailed coverage of the listed legislative topics.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "[PDF] Annexe D – Autres activités reconnues",
+        "preview_snippet": "Liste d’activités autres pouvant donner droit à des crédits en FC : \nActivité \nDonne droit à un crédit en formation continue \nOUI\n      NON \nRéunions du groupe consultatif de \nla conduite des affaires, de la \nconformité et des affaires \njuridiques \n*... Réunions du comité sur \nl’assurance des compé",
+        "validated_at": "2026-01-21T11:07:35.402048"
+      }
+    }
+  ]
+}

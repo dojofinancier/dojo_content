@@ -14,6 +14,7 @@ import argparse
 import json
 import sys
 import subprocess
+import atexit
 from pathlib import Path
 from datetime import datetime
 from typing import List, Dict, Optional
@@ -26,6 +27,12 @@ try:
     from supabase import create_client
 except ImportError:
     print("Error: supabase-py not installed. Install with: pip install supabase", file=sys.stderr)
+    sys.exit(1)
+
+try:
+    import psutil
+except ImportError:
+    print("Error: psutil not installed. Install with: pip install psutil", file=sys.stderr)
     sys.exit(1)
 
 # Try to load dotenv
@@ -45,6 +52,35 @@ def safe_print(text: str):
     except UnicodeEncodeError:
         # Fallback: encode to ASCII, ignoring problematic characters
         print(text.encode('ascii', 'ignore').decode('ascii'))
+
+
+def acquire_lock(lock_path: Path):
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    if lock_path.exists():
+        try:
+            lock_data = json.loads(lock_path.read_text(encoding="utf-8"))
+            pid = lock_data.get("pid")
+        except Exception:
+            pid = None
+        if pid and psutil.pid_exists(pid):
+            safe_print(f"ERROR: Lock file exists and process {pid} is running: {lock_path}")
+            sys.exit(1)
+        try:
+            lock_path.unlink()
+        except Exception:
+            pass
+
+    lock_data = {"pid": os.getpid(), "timestamp": datetime.now().isoformat()}
+    lock_path.write_text(json.dumps(lock_data), encoding="utf-8")
+
+    def cleanup():
+        try:
+            if lock_path.exists():
+                lock_path.unlink()
+        except Exception:
+            pass
+
+    atexit.register(cleanup)
 
 
 def export_element_to_json(element_id: str, output_path: Path, supabase) -> bool:
@@ -105,7 +141,7 @@ def run_command(cmd: List[str], description: str, element_id: str) -> bool:
         return False
 
 
-def run_full_pipeline_for_element(element_id: str, course: str, base_dir: Path) -> Dict:
+def run_full_pipeline_for_element(element_id: str, course: str, base_dir: Path, max_iterations: int, assessment_time_budget: Optional[int]) -> Dict:
     """Run the complete pipeline for a single element."""
     safe_print(f"\n{'#'*80}")
     safe_print(f"# PROCESSING ELEMENT {element_id}")
@@ -266,20 +302,33 @@ def run_full_pipeline_for_element(element_id: str, course: str, base_dir: Path) 
     
     # Step 8: Assessment & Improvement Pipeline
     assessments_dir = tmp_dir / "assessments"
+    assessment_cmd = [
+        sys.executable,
+        "core/execution/primary_store/assess_and_improve_pipeline.py",
+        "--element", element_id,
+        "--course", course,
+        "--output-dir", str(assessments_dir.relative_to(base_dir)),
+        "--max-iterations", str(max_iterations)
+    ]
+    if assessment_time_budget:
+        assessment_cmd.extend(["--time-budget-minutes", str(assessment_time_budget)])
+
     if not run_command(
-        [
+        assessment_cmd,
+        "Assessment & Improvement",
+        element_id
+    ):
+        fallback_cmd = [
             sys.executable,
             "core/execution/primary_store/assess_and_improve_pipeline.py",
             "--element", element_id,
             "--course", course,
             "--output-dir", str(assessments_dir.relative_to(base_dir)),
-            "--max-iterations", "1"
-        ],
-        "Assessment & Improvement",
-        element_id
-    ):
+            "--max-iterations", "1",
+            "--time-budget-minutes", "10"
+        ]
+        run_command(fallback_cmd, "Assessment fallback", element_id)
         results["errors"].append("Failed assessment/improvement (non-critical)")
-        # Don't fail the whole pipeline if assessment fails
         results["steps_completed"].append("assessment_improvement")
     else:
         results["steps_completed"].append("assessment_improvement")
@@ -304,6 +353,8 @@ def main():
     parser.add_argument("--start", help="Start element ID (e.g., 1.6)")
     parser.add_argument("--end", help="End element ID (e.g., 1.11)")
     parser.add_argument("--course", default="erci", help="Course name")
+    parser.add_argument("--max-iterations", type=int, default=3, help="Max improvement iterations per element")
+    parser.add_argument("--assessment-time-budget-minutes", type=int, default=None, help="Time budget for assessment step")
     parser.add_argument("--base-dir", type=Path, default=None, help="Base directory (default: auto-detect from script location)")
     parser.add_argument("--stop-on-error", action="store_true", help="Stop pipeline if an element fails")
     
@@ -317,6 +368,9 @@ def main():
     
     # Ensure base_dir is absolute
     args.base_dir = args.base_dir.resolve()
+
+    lock_path = args.base_dir / "courses" / args.course / "tmp" / "primary_store" / ".batch_pipeline.lock"
+    acquire_lock(lock_path)
     
     # Determine element list
     elements = []
@@ -358,7 +412,13 @@ def main():
         safe_print(f"PROCESSING ELEMENT {i}/{len(elements)}: {element_id}")
         safe_print(f"{'='*80}\n")
         
-        result = run_full_pipeline_for_element(element_id, args.course, args.base_dir)
+        result = run_full_pipeline_for_element(
+            element_id,
+            args.course,
+            args.base_dir,
+            args.max_iterations,
+            args.assessment_time_budget_minutes
+        )
         all_results.append(result)
         
         # Check if we should stop on error

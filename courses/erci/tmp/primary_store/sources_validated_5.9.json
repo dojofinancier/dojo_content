@@ -1,0 +1,282 @@
+{
+  "course": "erci",
+  "validated_at": "2026-01-22T12:38:27.555492",
+  "total_sources_validated": 8,
+  "sources_approved": 2,
+  "sources_rejected": 6,
+  "min_relevance_score": 60,
+  "validated_sources": [
+    {
+      "element_id": "5.9",
+      "query_id": null,
+      "query": "Banque du Canada séries temporelles ARIMA GARCH guide méthodologique interprétation pour analyse technique site:bankofcanada.ca PDF",
+      "url": "https://www.bankofcanada.ca/wp-content/uploads/2013/03/dp2013-02.pdf",
+      "title": "Méthodologie de construction de séries de taux de défaut pour l’industrie canadienne",
+      "snippet": "2 \nDocument d’analyse 2013-2 de la Banque du Canada \nMars 2013 \nMéthodologie de construction de séries \nde taux de défaut pour l’industrie canadienne \npar \nRamdane Djoudad et Étienne Bordeleau \nDépartement de la Stabilité financière \nBanque du Canada... iii \nRésumé \nLes taux de défaut sont des série",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-22T12:35:35.377942",
+      "provider": "perplexity",
+      "reliability_score": 67.0,
+      "tier": "B",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 4,
+        "traceability": 2,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:37:07.573233",
+      "relevance_validation": {
+        "relevance_score": 88,
+        "is_relevant": true,
+        "reasoning": "This Bank of Canada methodological paper focuses on constructing series of default rates — a technical/statistical indicator — and describes objectives, data treatment and statistical methods for producing those series, as well as their use in financial stability and analysis. It directly matches the element's focus on tools, indicators/methods and practical use of technical reports.",
+        "covered_sub_points": [
+          "Objectifs des outils et rapports techniques",
+          "Principaux indicateurs et méthodes statistiques",
+          "Utilisation pratique des rapports techniques dans l’analyse"
+        ],
+        "coverage_quality": "high",
+        "preview_title": "Méthodologie de construction de séries de taux de défaut pour l’industrie canadienne",
+        "preview_snippet": "2 \nDocument d’analyse 2013-2 de la Banque du Canada \nMars 2013 \nMéthodologie de construction de séries \nde taux de défaut pour l’industrie canadienne \npar \nRamdane Djoudad et Étienne Bordeleau \nDépartement de la Stabilité financière \nBanque du Canada... iii \nRésumé \nLes taux de défaut sont des série",
+        "validated_at": "2026-01-22T12:38:00.541948"
+      }
+    },
+    {
+      "element_id": "5.9",
+      "query_id": null,
+      "query": "Banque du Canada séries temporelles ARIMA GARCH guide méthodologique interprétation pour analyse technique site:bankofcanada.ca PDF",
+      "url": "https://www.bankofcanada.ca/wp-content/uploads/2010/06/revue04-05.pdf",
+      "title": "Revue de la Banque du Canada - hiver04–05",
+      "snippet": "du Canada\nHiver 2004–2005\nArticles\nLa Banque du Canada, prêteur de dernier ressort  . . . . . . . . . . . . . . 3\nLa dynamique de la courbe de rendement des obligations\ndu gouvernement canadien de 1986 à 2003 . . . . . . . . . . . . . . . . 19... Publications de la Banque du Canada  . . . . . . . . ",
+      "rank": 4,
+      "priority": "high",
+      "found_at": "2026-01-22T12:35:35.377942",
+      "provider": "perplexity",
+      "reliability_score": 63.0,
+      "tier": "B",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 4,
+        "traceability": 1,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:37:07.573233",
+      "relevance_validation": {
+        "relevance_score": 65,
+        "is_relevant": true,
+        "reasoning": "The Bank of Canada review contains technical research (e.g., dynamics of the government yield curve) that uses statistical models and indicators relevant to technical/statistical analysis. It therefore supplies examples of methods/indicators, but it does not explicitly present a broad overview of objectives of tools/reports nor practical guidance on using technical reports. The focus is macro/monetary research rather than practical guidance for securities analysis.",
+        "covered_sub_points": [
+          "Principaux indicateurs et méthodes statistiques"
+        ],
+        "coverage_quality": "medium",
+        "preview_title": "Revue de la Banque du Canada - hiver04–05",
+        "preview_snippet": "du Canada\nHiver 2004–2005\nArticles\nLa Banque du Canada, prêteur de dernier ressort  . . . . . . . . . . . . . . 3\nLa dynamique de la courbe de rendement des obligations\ndu gouvernement canadien de 1986 à 2003 . . . . . . . . . . . . . . . . 19... Publications de la Banque du Canada  . . . . . . . . ",
+        "validated_at": "2026-01-22T12:38:27.555492"
+      }
+    }
+  ],
+  "rejected_sources": [
+    {
+      "element_id": "5.9",
+      "query_id": null,
+      "query": "https://www.cfainstitute.org/-/media/documents/support/programs/cfa/2024-cfa-level-i-curriculum-quant-methods.ashx",
+      "url": "https://www.cfainstitute.org/-/media/documents/support/programs/cfa/2024-cfa-level-i-curriculum-quant-methods.ashx",
+      "title": "Seeded URL",
+      "snippet": "Seeded URL (direct statute/source)",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-22T12:35:23.819770",
+      "provider": "seed",
+      "reliability_score": 69.0,
+      "tier": "B",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 4,
+        "traceability": 0,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:37:07.573233",
+      "relevance_validation": {
+        "relevance_score": 0,
+        "is_relevant": false,
+        "reasoning": "URL 404 (cfainstitute.org asset)",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "validated_at": "2026-01-22T12:37:32.338847"
+      }
+    },
+    {
+      "element_id": "5.9",
+      "query_id": null,
+      "query": "https://www.cfainstitute.org/-/media/documents/support/programs/cfa/2024-cfa-level-i-curriculum-fsa.ashx",
+      "url": "https://www.cfainstitute.org/-/media/documents/support/programs/cfa/2024-cfa-level-i-curriculum-fsa.ashx",
+      "title": "Seeded URL",
+      "snippet": "Seeded URL (direct statute/source)",
+      "rank": 1,
+      "priority": "high",
+      "found_at": "2026-01-22T12:35:23.819770",
+      "provider": "seed",
+      "reliability_score": 69.0,
+      "tier": "B",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 4,
+        "traceability": 0,
+        "recency": 4,
+        "stability": 3,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:37:07.573233",
+      "relevance_validation": {
+        "relevance_score": 0,
+        "is_relevant": false,
+        "reasoning": "URL 404 (cfainstitute.org asset)",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "validated_at": "2026-01-22T12:37:33.846677"
+      }
+    },
+    {
+      "element_id": "5.9",
+      "query_id": null,
+      "query": "site:cfainstitute.org technical analysis indicators",
+      "url": "https://rpc.cfainstitute.org/sites/default/files/-/media/documents/issue-brief/mifid-issue-brief-french.pdf",
+      "title": "La structure, la réglementation et la transparence des ...",
+      "snippet": "concentrant plus particulièrement sur la façon dont la structure, la réglementation et la transparence de ces marchés \nont été affectées. \n \nL’application en novembre 2007 de la Directive sur les Instruments financiers (MIF) a libéré la concurrence entre les \nplates-formes de négociation et d’exécut",
+      "rank": 3,
+      "priority": "normal",
+      "found_at": "2026-01-22T12:35:42.886979",
+      "provider": "perplexity",
+      "reliability_score": 65.0,
+      "tier": "C",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 2,
+        "traceability": 3,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:37:07.573233",
+      "relevance_validation": {
+        "relevance_score": 10,
+        "is_relevant": false,
+        "reasoning": "The document is about MiFID, market structure, regulation and transparency in EU markets. It does not discuss objectives of technical/statistical tools, key indicators or models, nor practical use of technical reports in analysis. It is regulatory rather than technical/analytical and not specific to Canadian securities regulation for this topic.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "La structure, la réglementation et la transparence des ...",
+        "preview_snippet": "concentrant plus particulièrement sur la façon dont la structure, la réglementation et la transparence de ces marchés \nont été affectées. \n \nL’application en novembre 2007 de la Directive sur les Instruments financiers (MIF) a libéré la concurrence entre les \nplates-formes de négociation et d’exécut",
+        "validated_at": "2026-01-22T12:37:40.469585"
+      }
+    },
+    {
+      "element_id": "5.9",
+      "query_id": null,
+      "query": "site:cfainstitute.org technical analysis indicators",
+      "url": "https://rpc.cfainstitute.org/-/media/documents/survey/rapport-sur-lutilisation-et-la-digitalisation-des-donnees-fournies-par-les-emetteurs.pdf",
+      "title": "Rapport sur l’utilisation et la digitalisation des données fournies par les émetteurs: Enquête auprès des membres CFA France",
+      "snippet": "et la digitalisation des \ndonnées fournies par les \németteurs: Enquête auprès \ndes membres CFA France\n© 2023 CFA Institute. Tous droits reservés.\nRAPPORT D’ENQUÊTE\nSeptembre 2023\nCapital Markets\nPour CFA Society France : Jean-François Bouilly, CFA, CIPM, and Alexandre Prat-Fourcade, CFA... Pour CFA ",
+      "rank": 4,
+      "priority": "normal",
+      "found_at": "2026-01-22T12:35:42.886979",
+      "provider": "perplexity",
+      "reliability_score": 64.0,
+      "tier": "C",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 2,
+        "traceability": 2,
+        "recency": 3,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:37:07.573233",
+      "relevance_validation": {
+        "relevance_score": 45,
+        "is_relevant": false,
+        "reasoning": "The CFA France report focuses on the digitalisation and provision of issuer data and how members use those data. It does not specifically discuss objectives of technical/statistical tools, principal indicators or statistical methods, nor detailed interpretation of models or technical reports. It only tangentially relates to practical use of issuer-provided reports/data in analysis.",
+        "covered_sub_points": [
+          "Utilisation pratique des rapports techniques dans l’analyse (tangential/limited)"
+        ],
+        "coverage_quality": "low",
+        "preview_title": "Rapport sur l’utilisation et la digitalisation des données fournies par les émetteurs: Enquête auprès des membres CFA France",
+        "preview_snippet": "et la digitalisation des \ndonnées fournies par les \németteurs: Enquête auprès \ndes membres CFA France\n© 2023 CFA Institute. Tous droits reservés.\nRAPPORT D’ENQUÊTE\nSeptembre 2023\nCapital Markets\nPour CFA Society France : Jean-François Bouilly, CFA, CIPM, and Alexandre Prat-Fourcade, CFA... Pour CFA ",
+        "validated_at": "2026-01-22T12:37:50.846272"
+      }
+    },
+    {
+      "element_id": "5.9",
+      "query_id": null,
+      "query": "Banque du Canada séries temporelles ARIMA GARCH guide méthodologique interprétation pour analyse technique site:bankofcanada.ca PDF",
+      "url": "https://www.bankofcanada.ca/wp-content/uploads/2017/06/wfs090617.pdf",
+      "title": "June 9 2017",
+      "snippet": "le 9 juin 2017\nPage \nPage\nTable1 \nTableau 1\n3\nB2\n*\n3\nB3\n*\n4\nB3\n*\n5, 6\nF1\n*\n7\nG4\n*\n7\n*\n8\n*\n9\n(1)... (2)\nCONTENTS\nTABLE DES MATIÈRES\nBank of Canada: assets and liabilities / Banque du Canada : actif et passif\nPositions of members of the Payments Canada with the Bank of Canada² / Positions\ndes membres ",
+      "rank": 2,
+      "priority": "high",
+      "found_at": "2026-01-22T12:35:35.377942",
+      "provider": "perplexity",
+      "reliability_score": 67.0,
+      "tier": "B",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 4,
+        "traceability": 2,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:37:07.573233",
+      "relevance_validation": {
+        "relevance_score": 20,
+        "is_relevant": false,
+        "reasoning": "The document appears to be a Bank of Canada statistical/operational table (assets, liabilities, positions) and does not discuss objectives of analytical tools, statistical indicators, models, or the use/interpretation of technical reports. It provides raw data/tables rather than guidance on methods or indicators required by the syllabus element.",
+        "covered_sub_points": [],
+        "coverage_quality": "low",
+        "preview_title": "June 9 2017",
+        "preview_snippet": "le 9 juin 2017\nPage \nPage\nTable1 \nTableau 1\n3\nB2\n*\n3\nB3\n*\n4\nB3\n*\n5, 6\nF1\n*\n7\nG4\n*\n7\n*\n8\n*\n9\n(1)... (2)\nCONTENTS\nTABLE DES MATIÈRES\nBank of Canada: assets and liabilities / Banque du Canada : actif et passif\nPositions of members of the Payments Canada with the Bank of Canada² / Positions\ndes membres ",
+        "validated_at": "2026-01-22T12:38:04.909402"
+      }
+    },
+    {
+      "element_id": "5.9",
+      "query_id": null,
+      "query": "Banque du Canada séries temporelles ARIMA GARCH guide méthodologique interprétation pour analyse technique site:bankofcanada.ca PDF",
+      "url": "https://www.bankofcanada.ca/wp-content/uploads/2010/08/abstracts.pdf",
+      "title": " Conference papers and proceedings - 2004",
+      "snippet": "The Expected Marginal Rate of Substitution\nin the United States and Canada\nAndrew K. Rose\nAbstract\nThe author applies a new methodology to estimate the expected (inter-\ntemporal) marginal rate of substitution (EMRS), using only data on asset\nprices and returns. A novel feature of the technique is th",
+      "rank": 3,
+      "priority": "high",
+      "found_at": "2026-01-22T12:35:35.377942",
+      "provider": "perplexity",
+      "reliability_score": 63.0,
+      "tier": "B",
+      "status": "needs_review",
+      "component_scores": {
+        "authority": 4,
+        "traceability": 1,
+        "recency": 2,
+        "stability": 5,
+        "consistency": 3
+      },
+      "selected_at": "2026-01-22T12:37:07.573233",
+      "relevance_validation": {
+        "relevance_score": 40,
+        "is_relevant": false,
+        "reasoning": "The source is a collection of conference papers and the cited abstract describes a specific econometric methodology to estimate an expected marginal rate of substitution using asset prices. While it touches on a statistical/econometric method (so marginally related to 'methods statistiques'), it does not address the broader syllabus element about the objectives of tools/reports, principal practical indicators used in technical analysis, or practical use of technical reports. It is narrowly academic and not focused on practical tools/technical reports or Canadian securities regulation applicability.",
+        "covered_sub_points": [
+          "Principaux indicateurs et méthodes statistiques"
+        ],
+        "coverage_quality": "low",
+        "preview_title": " Conference papers and proceedings - 2004",
+        "preview_snippet": "The Expected Marginal Rate of Substitution\nin the United States and Canada\nAndrew K. Rose\nAbstract\nThe author applies a new methodology to estimate the expected (inter-\ntemporal) marginal rate of substitution (EMRS), using only data on asset\nprices and returns. A novel feature of the technique is th",
+        "validated_at": "2026-01-22T12:38:15.768396"
+      }
+    }
+  ]
+}

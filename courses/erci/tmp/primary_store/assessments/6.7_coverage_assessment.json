@@ -1,0 +1,38 @@
+{
+  "element_id": "6.7",
+  "assessed_at": "2026-01-22T14:29:13.945143",
+  "assessment": {
+    "thoroughness_score": 90,
+    "thoroughness_feedback": "Couverture complète des modifications, annulations, corrections, impacts carnet, FIX et conformité. Détails archivage/notifications à préciser.",
+    "clarity_score": 85,
+    "clarity_feedback": "Structure claire et logique. Un tableau ou schéma des flux et effets sur priorité aiderait la lecture rapide.",
+    "succinctness_score": 70,
+    "succinctness_feedback": "Texte dense et long. Quelques résumés visuels et check-lists réduiraient la charge cognitive.",
+    "overall_score": 85,
+    "overall_feedback": "Très solide et conforme aux objectifs. Ajouter synthèses opérationnelles et précisions sur notifications/registre.",
+    "improvements": [
+      {
+        "priority": "high",
+        "category": "clarity",
+        "recommendation": "Ajouter un tableau récapitulatif: message, action, effet priorité, obligations de communication.",
+        "section": "Contenu détaillé"
+      },
+      {
+        "priority": "medium",
+        "category": "examples",
+        "recommendation": "Inclure exemples de notifications client (délais, contenu minimal) et journalisation requise.",
+        "section": "Exigences de communication"
+      }
+    ],
+    "missing_sub_points": [
+      "Processus détaillé de correction post-trade par bourse",
+      "Durées de conservation et champs obligatoires des registres"
+    ],
+    "strengths": [
+      "Couverture des messages FIX et impacts de priorité",
+      "Intégration des exigences OCRCVM/ACVM et rôles des acteurs"
+    ]
+  },
+  "element_title": "Comprendre les processus de traitement des modifications, des annulations et des corrections des ordres",
+  "note_version": 3
+}

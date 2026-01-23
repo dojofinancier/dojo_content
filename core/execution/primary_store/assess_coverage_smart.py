@@ -57,7 +57,7 @@ except ImportError:
 SCRIPT_NAME = "assess_coverage_smart"
 
 # Maximum characters per section when passing to AI
-MAX_SECTION_LENGTH = 8000
+MAX_SECTION_LENGTH = 2500
 MAX_TOTAL_LENGTH = 20000  # Total note length before we switch to chunked strategy
 
 
@@ -142,6 +142,8 @@ def assess_note_structure(
         f"{i+1}. {sec['header']} (niveau {sec['level']}, {len(sec['content'])} caractères)"
         for i, sec in enumerate(note_sections)
     ])
+    if len(section_outline) > 5000:
+        section_outline = section_outline[:5000] + "\n[... (structure tronquée) ...]"
 
     def build_structure_prompt(outline_text: str, concise: bool = False) -> str:
         concise_note = ""
@@ -186,42 +188,88 @@ RÉPONDS EN JSON:
   "recommended_focus": [<indices des sections à examiner en détail>]
 }}"""
 
-    model = "gpt-5-mini"
-    check_model_before_api_call(model, "assess_note_structure")
+    model = "gpt-5"
+    check_model_before_api_call(model, "assess_note_structure", allow_gpt5=True)
 
     def call_model(prompt_text: str, max_tokens: int) -> Optional[Dict]:
-        api_params = {
-            "model": model,
-            "messages": [
-                {"role": "system", "content": "Tu es un expert en évaluation pédagogique. Tu analyses la structure de notes de cours et réponds en JSON valide."},
-                {"role": "user", "content": prompt_text}
-            ],
-            "max_completion_tokens": max_tokens,
-            "response_format": {"type": "json_object"}
-        }
+        system_message = "Tu es un expert en évaluation pédagogique. Tu analyses la structure de notes de cours et réponds en JSON valide."
 
-        try:
-            response = openai_client.chat.completions.create(**api_params)
-        except Exception as e:
-            if "response_format" in str(e):
-                api_params.pop("response_format", None)
-                try:
-                    response = openai_client.chat.completions.create(**api_params)
-                except Exception as retry_error:
-                    print(f"  WARNING: Failed to assess structure: {retry_error}", file=sys.stderr)
-                    return None
-            else:
+        if model == "gpt-5":
+            try:
+                response = openai_client.responses.create(
+                    model=model,
+                    input=[
+                        {"role": "system", "content": system_message},
+                        {"role": "user", "content": prompt_text}
+                    ],
+                    max_output_tokens=max_tokens,
+                    reasoning={"effort": "low"}
+                )
+            except Exception as e:
                 print(f"  WARNING: Failed to assess structure: {e}", file=sys.stderr)
                 return None
 
-        if not response.choices:
-            print(f"  ERROR: No choices in API response", file=sys.stderr)
-            return None
+            result_text = ""
+            for item in getattr(response, "output", []) or []:
+                if getattr(item, "type", None) == "message":
+                    for part in getattr(item, "content", []) or []:
+                        if getattr(part, "type", None) == "output_text":
+                            result_text += part.text
+        else:
+            api_params = {
+                "model": model,
+                "messages": [
+                    {"role": "system", "content": system_message},
+                    {"role": "user", "content": prompt_text}
+                ],
+                "max_completion_tokens": max_tokens,
+                "response_format": {"type": "json_object"}
+            }
 
-        result_text = response.choices[0].message.content
+            try:
+                response = openai_client.chat.completions.create(**api_params)
+            except Exception as e:
+                if "response_format" in str(e):
+                    api_params.pop("response_format", None)
+                    try:
+                        response = openai_client.chat.completions.create(**api_params)
+                    except Exception as retry_error:
+                        print(f"  WARNING: Failed to assess structure: {retry_error}", file=sys.stderr)
+                        return None
+                else:
+                    print(f"  WARNING: Failed to assess structure: {e}", file=sys.stderr)
+                    return None
+
+            if not response.choices:
+                print(f"  ERROR: No choices in API response", file=sys.stderr)
+                return None
+
+            result_text = response.choices[0].message.content
         if not result_text:
-            print(f"  ERROR: Empty response from API", file=sys.stderr)
-            return None
+            if model == "gpt-5":
+                retry_params = {
+                    "model": model,
+                    "input": [
+                        {"role": "system", "content": "Reponds UNIQUEMENT en JSON valide. Reponse courte."},
+                        {"role": "user", "content": prompt_text}
+                    ],
+                    "max_output_tokens": min(400, max_tokens)
+                }
+                try:
+                    retry = openai_client.responses.create(**retry_params)
+                    retry_text = ""
+                    for item in getattr(retry, "output", []) or []:
+                        if getattr(item, "type", None) == "message":
+                            for part in getattr(item, "content", []) or []:
+                                if getattr(part, "type", None) == "output_text":
+                                    retry_text += part.text
+                    if retry_text:
+                        result_text = retry_text
+                except Exception:
+                    result_text = None
+            if not result_text:
+                print(f"  ERROR: Empty response from API", file=sys.stderr)
+                return None
 
         result_text = result_text.strip()
         if result_text.startswith("```json"):
@@ -352,42 +400,88 @@ RÉPONDS EN JSON:
   ]
 }}"""
 
-    model = "gpt-5-mini"
-    check_model_before_api_call(model, "assess_section_detail")
+    model = "gpt-5"
+    check_model_before_api_call(model, "assess_section_detail", allow_gpt5=True)
 
     def call_model(prompt_text: str, max_tokens: int) -> Optional[Dict]:
-        api_params = {
-            "model": model,
-            "messages": [
-                {"role": "system", "content": "Tu es un expert en évaluation pédagogique. Tu évalues des sections de notes de cours et réponds en JSON valide."},
-                {"role": "user", "content": prompt_text}
-            ],
-            "max_completion_tokens": max_tokens,
-            "response_format": {"type": "json_object"}
-        }
+        system_message = "Tu es un expert en évaluation pédagogique. Tu évalues des sections de notes de cours et réponds en JSON valide."
 
-        try:
-            response = openai_client.chat.completions.create(**api_params)
-        except Exception as e:
-            if "response_format" in str(e):
-                api_params.pop("response_format", None)
-                try:
-                    response = openai_client.chat.completions.create(**api_params)
-                except Exception as retry_error:
-                    print(f"  WARNING: Failed to assess section '{section['header']}': {retry_error}", file=sys.stderr)
-                    return None
-            else:
+        if model == "gpt-5":
+            try:
+                response = openai_client.responses.create(
+                    model=model,
+                    input=[
+                        {"role": "system", "content": system_message},
+                        {"role": "user", "content": prompt_text}
+                    ],
+                    max_output_tokens=max_tokens,
+                    reasoning={"effort": "low"}
+                )
+            except Exception as e:
                 print(f"  WARNING: Failed to assess section '{section['header']}': {e}", file=sys.stderr)
                 return None
 
-        if not response.choices:
-            print(f"  ERROR: No choices in API response for section '{section['header']}'", file=sys.stderr)
-            return None
+            result_text = ""
+            for item in getattr(response, "output", []) or []:
+                if getattr(item, "type", None) == "message":
+                    for part in getattr(item, "content", []) or []:
+                        if getattr(part, "type", None) == "output_text":
+                            result_text += part.text
+        else:
+            api_params = {
+                "model": model,
+                "messages": [
+                    {"role": "system", "content": system_message},
+                    {"role": "user", "content": prompt_text}
+                ],
+                "max_completion_tokens": max_tokens,
+                "response_format": {"type": "json_object"}
+            }
 
-        result_text = response.choices[0].message.content
+            try:
+                response = openai_client.chat.completions.create(**api_params)
+            except Exception as e:
+                if "response_format" in str(e):
+                    api_params.pop("response_format", None)
+                    try:
+                        response = openai_client.chat.completions.create(**api_params)
+                    except Exception as retry_error:
+                        print(f"  WARNING: Failed to assess section '{section['header']}': {retry_error}", file=sys.stderr)
+                        return None
+                else:
+                    print(f"  WARNING: Failed to assess section '{section['header']}': {e}", file=sys.stderr)
+                    return None
+
+            if not response.choices:
+                print(f"  ERROR: No choices in API response for section '{section['header']}'", file=sys.stderr)
+                return None
+
+            result_text = response.choices[0].message.content
         if not result_text:
-            print(f"  ERROR: Empty response from API for section '{section['header']}'", file=sys.stderr)
-            return None
+            if model == "gpt-5":
+                retry_params = {
+                    "model": model,
+                    "input": [
+                        {"role": "system", "content": "Reponds UNIQUEMENT en JSON valide. Reponse courte."},
+                        {"role": "user", "content": prompt_text}
+                    ],
+                    "max_output_tokens": min(400, max_tokens)
+                }
+                try:
+                    retry = openai_client.responses.create(**retry_params)
+                    retry_text = ""
+                    for item in getattr(retry, "output", []) or []:
+                        if getattr(item, "type", None) == "message":
+                            for part in getattr(item, "content", []) or []:
+                                if getattr(part, "type", None) == "output_text":
+                                    retry_text += part.text
+                    if retry_text:
+                        result_text = retry_text
+                except Exception:
+                    result_text = None
+            if not result_text:
+                print(f"  ERROR: Empty response from API for section '{section['header']}'", file=sys.stderr)
+                return None
 
         result_text = result_text.strip()
         if result_text.startswith("```json"):

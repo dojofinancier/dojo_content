@@ -1,0 +1,532 @@
+
+<!DOCTYPE html>
+<html class="no-js" lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta property="dcterms:accessRights" content="2"/>
+<meta property="dcterms:service" content="JUS-Laws_Lois"/>
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<meta name="dcterms.language" title="ISO639-2" content="fra" />
+<link href="/canada/themes-dist/GCWeb/assets/favicon.ico" rel="icon" type="image/x-icon">
+<link rel="stylesheet" href="/canada/themes-dist/GCWeb/css/theme.min.css">
+<link rel="stylesheet" type="text/css" href="/css/browse.css">
+<link rel="stylesheet" type="text/css" href="/css/lawContent.css">
+<link rel="stylesheet" type="text/css" href="/css/commonView.css">
+<script src="//assets.adobedtm.com/be5dfd287373/bb72b7edd313/launch-e34f760eaec8.min.js"></script>
+<link rel="stylesheet" href="/js/jquery-ui.css" />
+<link rel="stylesheet" type="text/css" href="/css/search.css" /> 
+<link rel="stylesheet" type="text/css" href="/css/categorizedSearch.css" /> 
+<link rel="stylesheet" type="text/css" href="/css/privlaw.css" />
+<link rel="stylesheet" type="text/css" href="/css/publaw.css" />
+<link rel="stylesheet" type="text/css" href="/css/charter.css" />
+<title>Recherche</title>
+<!-- Meta data -->
+<meta name="description" content="Lois codifi&eacute;es R&egrave;glements codifi&eacute;s Recherche">
+<meta name="dcterms.title" content="Lois codifi&eacute;es R&egrave;glements codifi&eacute;s Recherche">
+<meta name="dcterms.creator" content="Minist&egrave;re de la Justice">
+<meta name="dcterms.issued" title="W3CDTF" content="2015-11-30">
+<meta name="dcterms.modified" title="W3CDTF" content="2015-11-30">
+<meta name="dcterms.subject" title="scheme" content="Lois codifi&eacute;es R&egrave;glements codifi&eacute;s Recherche">
+<meta name="dcterms.language" title="ISO639-2" content="fra" />
+<!-- Meta data-->
+<link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+</head>
+<body vocab="http://schema.org/" typeof="webPage">
+<nav>
+	<ul id="wb-tphp" class="wb-init wb-disable-inited">
+		<li class="wb-slc"><a class="wb-sl" href="#wb-cont">Passer au contenu principal</a></li>
+		<li class="wb-slc"><a class="wb-sl" href="#wb-info">Passer Ã  Â« Ã€ propos de ce site</a></li>
+		<li class="wb-slc"><a class="wb-sl" rel="alternate" href="?wbdisable=true">Passer Ã  la version HTML simplifiÃ©e</a></li>
+	</ul>
+</nav>
+
+<header>
+	<div id="wb-bnr" class="container">
+		<section id="wb-lng" class="text-right">
+			<h2 class="wb-inv">Language selection</h2>
+			<ul class="list-inline margin-bottom-none">
+				<li><a lang="en" href="/scripts/changelanguage.asp">English</a></li>
+			</ul>
+		</section>
+		<div class="row">
+			<div class="brand col-xs-5 col-md-4">
+				<a href="https://www.canada.ca/fr.html" rel="external"><img src="/canada/themes-dist/GCWeb/assets/sig-blk-fr.svg" alt="Gouvernement du Canada" property="logo"></a>
+			</div>
+			<section id="wb-srch" class="col-lg-8 text-right">
+				<h2>Recherche</h2>
+				<form action="https://www.canada.ca/fr/sr/srb.html" method="get" name="cse-search-box" role="search" class="form-inline ng-pristine ng-valid">
+					<div class="form-group">
+						<label for="wb-srch-q" class="wb-inv">Rechercher dans Canada.ca</label>
+						<input name="cdn" value="canada" type="hidden">
+						<input name="st" value="s" type="hidden">
+						<input name="num" value="10" type="hidden">
+						<input name="langs" value="fr" type="hidden">
+						<input name="st1rt" value="1" type="hidden">
+						<input name="s5bm3ts21rch" value="x" type="hidden">
+					  <input id="wb-srch-q" list="wb-srch-q-ac" class="wb-srch-q form-control" name="q" type="search" value="" size="34" maxlength="170" placeholder="Rechercher dans Canada.ca">
+						<input type="hidden" name="_charset_" value="UTF-8">
+						<datalist id="wb-srch-q-ac">
+					  </datalist>
+					</div>
+					<div class="form-group submit">
+					<button type="submit" id="wb-srch-sub" class="btn btn-primary btn-small" name="wb-srch-sub"><span class="glyphicon-search glyphicon"></span><span class="wb-inv">Recherche</span></button>
+					</div>
+				</form>
+			</section>
+		</div>
+	</div><nav id="wb-cont-menu" class="gcweb-v2 gcweb-menu" typeof="SiteNavigationElement">
+	<div class="container">
+		<h2 class="wb-inv">Menu</h2>
+		<button type="button" aria-haspopup="true" aria-expanded="false">Menu <span class="wb-inv">principal</span> <span class="expicon glyphicon glyphicon-chevron-down"></span>
+	  </button>
+		<ul role="menu" aria-orientation="vertical" data-ajax-replace="https://www.canada.ca/content/dam/canada/sitemenu/sitemenu-v2-fr.html">
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/emplois.html">Emplois et milieu de travail</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/immigration-citoyennete.html">Immigration et citoyennet&eacute;</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://voyage.gc.ca/">Voyage et tourisme</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/entreprises.html">Entreprises et industrie</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/prestations.html">Prestations</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/sante.html">Sant&eacute;</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/impots.html">ImpÃ´ts</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/environnement.html">Environnement et ressources naturelles</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/defense.html">S&eacute;curit&eacute; nationale et d&eacute;fense</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/culture.html">Culture, histoire et sport</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/police.html">Services de police, justice et urgences</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/transport.html">Transport et infrastructure</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://international.gc.ca/world-monde/index.aspx?lang=fra">Canada et le monde</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/finance.html">Argent et finances</a></li>
+		  <li role="presentation"><a role="menuitem" href="https://www.canada.ca/fr/services/science.html">Science et innovation</a></li>
+		</ul>
+	</div>
+</nav><nav id="wb-bc" property="breadcrumb">
+<h2>Vous etes ici :</h2>
+<div class="container">
+<ol class="breadcrumb">
+<li><a href="https://www.canada.ca/fr.html">Canada.ca</a></li>
+<li><a href="https://www.justice.gc.ca/fra/index.html">Minist&egrave;re de la Justice</a></li>
+<li><a href="/fra">Site Web de la l&eacute;gislation</a></li>
+</ol>
+</div>
+</nav>
+</header>
+<main property="mainContentOfPage" typeof="WebPageElement">
+<div class="container">
+<!-- MAIN CONT DIV START -->
+<section>
+<h1 id="wb-cont" class="searchHeader">Recherche avanc&eacute;e</h1>
+<div>
+<form name="form1" method="post" action="./Avancee.aspx?ddC0nt3ntTyp3=R%u00e8glements&amp;txtS3arch3xact=valeurs+mobili%u00e8res&amp;h1dd3nPag3Num=1&amp;txtT1tl3=%22R%u00e8glement+sur+les+prospectus+(soci%u00e9t%u00e9s+de+fiducie+et+de+pr%u00eat)%22" id="form1" class="form-horizontal">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUJNDY4NjA4NTI4ZBgBBR5fX0NvbnRyb2xzUmVxdWlyZVBvc3RCYWNrS2V5X18WAQUNY2hrVGl0bGVzT25sebV/1WDtYrmtUXu1NA5EiYCguo8tj5Nt7AEt5tfnhgj3" />
+</div>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="9110C167" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdABhTdND0p8XkAC6DjQ4InKVzkLCybb5IkFCX7xx6MBykHGPj7N3p6qfXIe3yHVfGWUYHQz0xjNWS+ZvXhet+gxYcQsGzVwBqCnLqqd9AgGW6reYyCoJrcDnTuOYL4YX7T/qtZJuphtk3tfpsQF7xAc6csdrhSFpVokwdnO6YU3UXEk2yxreY5ofOabGRnQZLO7Cl1N8gZWSQOkHL46ec5yZhAcTAcpakx9lUq9iwJo1BU0/xz+T1kbr1YqSabEQdFFboygEmciMknM4ai2g35HMxbJioTlPJmnWWp9UzAAWZ1MDiPfMap9f08smT6VcN3la3d45+TVbXimJ44l7nhBjOq2OAB5SdyoOBkrpKQXnA84lzEDAftS6XVyvGkRF8FlMs3TpDFYuIGF4DobWrTgFKzfg78Z8BXhXifTCAVkevd3Xcdo0KYo9fC1Igwm+WnCpYR3PZMjOYuWthMrh4N/zsldulsBPe4BbnX+JkUSrlTmbgKlvH0Lfh3RFnB8OIlAR6DPu4tL7TyWpeinRUV/9bOgQ6hgzimhBhNlzTJuQnlA==" />
+</div>
+<details class="searchFormToggle" open="open">
+<summary>Formulaire de recherche</summary>
+
+
+<div id="advancedSearchPanel">
+	
+
+<div class="row">
+<div class="col-md-6"> <!-- first column of controls -->
+
+<div class="form-group">
+<label for="txtS3archA11" class="col-md-6 control-label">tous ces mots :</label> 
+
+<div class="col-md-6">
+<input name="txtS3archA11" type="text" id="txtS3archA11" class="width-90" />  
+</div></div>
+
+<div class="form-group">
+<label for="txtS3arch3xact" class="col-md-6 control-label">cette expression exacte :</label>
+
+<div class="col-md-6">
+<input name="txtS3arch3xact" type="text" value="valeurs mobilières" id="txtS3arch3xact" class="width-90" />    
+</div></div>
+
+<div class="form-group">
+<label for="txtS3arch0r" class="col-md-6 control-label">un ou plusieurs de ces mots :</label> 
+
+<div class="col-md-6">
+<input name="txtS3arch0r" type="text" id="txtS3arch0r" class="width-90" />  
+</div></div>
+
+
+<div class="form-group">
+<label for="txtS3archN0t" class="col-md-6 control-label">aucun de ces mots :</label>
+
+<div class="col-md-6">
+<input name="txtS3archN0t" type="text" id="txtS3archN0t" class="width-90" />  
+</div></div>
+
+
+<div class="form-group">
+<label for="ddC0nt3ntTyp3" class="col-md-6 control-label">Rechercher dans :</label>
+
+<div class="col-md-6">
+<select name="ddC0nt3ntTyp3" id="ddC0nt3ntTyp3" class="width-80">
+		<option value="ActsRegs">Lois et r&#232;glements</option>
+		<option value="Statutes">Lois</option>
+		<option selected="selected" value="Regulations">R&#232;glements</option>
+		<option value="Annuals">Lois annuelles</option>
+		<option value="Constitution">Textes constitutionnels</option>
+		<option value="TOPS">Tableau des lois d&#39;int&#233;r&#234;t public</option>
+		<option value="TOPA">Tableau des lois d&#39;int&#233;r&#234;t priv&#233;</option>
+		<option value="Help">Pages d&#39;aide</option>
+		<option value="All">Tout le site</option>
+
+	</select>
+</div></div>
+
+</div>
+<!-- start of second column of controls -->
+<div class="col-md-6">
+
+<div class="form-group">
+<label for="txtT1tl3" class="col-md-6 control-label">Titre :</label>
+
+<div class="col-md-6">
+<input name="txtT1tl3" type="text" value="&quot;Règlement sur les prospectus (sociétés de fiducie et de prêt)&quot;" id="txtT1tl3" class="width-90" />        
+</div></div>
+
+
+<div class="form-group">
+<label for="txt3nabl3dBy" class="col-md-6 control-label">Loi habilitante :</label>
+
+<div class="col-md-6">
+<input name="txt3nabl3dBy" type="text" id="txt3nabl3dBy" class="width-90" />      
+</div></div>
+
+<div class="form-group">
+<label for="txtAlpha" class="col-md-6 control-label">Chapitre/Num&eacute;ro d'enregistrement :</label>
+
+<div class="col-md-6">
+<input name="txtAlpha" type="text" id="txtAlpha" class="width-90" />
+</div> </div>
+
+<div class="form-group">
+<label for="inf0rc3Dat3" class="col-md-6 control-label">Date (AAAA-MM-JJ)</label> 						
+
+<div class="col-md-6">
+<input name="inf0rc3Dat3" id="inf0rc3Dat3" class="{validate:{dateISO:true}}" type="date" />
+<span class="HelpLink"><a href="/fra/FAQ/#g5">Aide &agrave; la recherche d'une version ant&eacute;rieure</a></span>		
+</div></div>
+
+<div class="form-group">				
+
+<div class="col-md-6">&nbsp;</div>
+<div class="col-md-6">
+<span class="form-checkbox form-label-inline"><input id="chkTitlesOnly" type="checkbox" name="chkTitlesOnly" /><label for="chkTitlesOnly">Afficher seulement les titres</label></span>
+</div></div>
+
+</div>
+</div>
+ 
+<div class="row">
+<div class="col-md-6">
+<div class="btn-group btn-group-justified">
+<div class="btn-group">
+<input type="submit" name="Button1" value="Recherche" id="Button1" class="btn btn-primary" />
+</div>
+<div class="btn-group">
+<input type="submit" name="btnClear" value="Effacer" id="btnClear" class="btn btn-default" />
+</div>
+</div>
+</div>
+<input type="hidden" name="h1dd3nPag3Num" id="h1dd3nPag3Num" value="1" />
+<input type="hidden" name="h1dd3nld" id="h1dd3nld" value="ELLMOO4KB0U5-2" />
+<input type="hidden" name="h1tNumb3r" id="h1tNumb3r" value="0" />
+<div class="col-md-6 text-right">
+<ul class="HorizontalList">
+<li><div class="searchButtonLinks">
+<a href="/Recherche/Recherche.aspx">Recherche de base</a> | </div></li>
+<li> <div class="searchButtonLinks">
+<a href="/fra/AideRecherche">Aide &agrave; la recherche</a></div></li>
+</ul> 
+</div>
+</div>
+
+
+</div>
+
+</details> <!-- end of div.toggle-content -->  
+    
+  <div id="bottomPanel">
+  
+  <a href="javascript:;" class="togglemenu">Afficher / Masquer cat&eacute;gories</a>
+    <div id="results" class="mainContent">
+    <span id="Label1" class="totalMatches">2 r&eacute;sultats</span>
+        <br />
+    <span id="Label2" class="totalMatches">Vous n’avez pas trouvé ce que vous cherchiez? <br /><a href='https://www.canada.ca/fr/sr/srb/sra.html?langs=fra&allq=#wb-land'>Effectuez une recherche dans tous les sites Web du gouvernement du Canada</a></span>
+    <div id="divPageNav" class="hidden"></div>
+    
+    <hr />
+	<ol class="wet-boew-zebra resultList">
+  
+	<li class="resultType1">
+       <a class="hitTitleLink" href="http://laws-lois.justice.gc.ca/fra/reglements/DORS-2006-321/section-sched715607.html?txthl=valeurs mobilières"> 
+       Règlement sur les prospectus (sociétés de fiducie et de prêt) - 
+      DORS/2006-321 (ANNEXE)
+      </a>
+       
+      
+        <div>
+           <div class="LongTitle">Règlement sur les prospectus (sociétés de fiducie et de prêt)</div>
+        </div>
+      
+                   
+      
+      <div id="result-container1">
+
+      <div class="results-panel">
+        <div id="result1">
+           <section><div class="Schedule"><header><p>[...]</p></header><figure><figcaption><p class="caption ">LOIS PROVINCIALES</p></figcaption><table class="tablePointsize7 topdouble topbot">
+        <col class="width16">
+        <col class="width37">
+        <col class="width48">
+        <thead>
+          <tr class="topdouble">
+            <th class="noBorderRight noBorderBottom"></th>
+            <th class="noBorderRight noBorderBottom">Colonne 1</th>
+            <th class="noBorderBottom">Colonne 2</th>
+          </tr>
+          <tr>
+            <th class="noBorderRight borderBottom bottom">Article</th>
+            <th class="noBorderRight borderBottom bottom">Autorité législative</th>
+            <th class="borderBottom bottom">Loi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="noBorderRight noBorderBottom">1</td>
+            <td class="noBorderRight noBorderBottom">Ontario</td>
+            <td class="noBorderBottom"><cite class="XRefExternalAct">Loi sur les <span class="hit">valeurs mobilières</span></cite>, L.R.O. 1990, ch. S.5, avec ses modifications successives</td>
+          </tr>
+          <tr>
+            <td class="noBorderRight noBorderBottom">2</td>
+            <td class="noBorderRight noBorderBottom">Québec</td>
+            <td class="noBorderBottom"><cite class="XRefExternalAct">Loi sur les <span class="hit">valeurs mobilières</span></cite>, L.R.Q., ch. V-1.1, avec ses modifications successives</td>
+          </tr>
+          <tr>
+            <td class="noBorderRight noBorderBottom">4</td>
+            <td class="noBorderRight noBorderBottom">Nouveau-Brunswick</td>
+            <td class="noBorderBottom"><cite class="XRefExternalAct">Loi sur les <span class="hit">valeurs mobilières</span></cite>, L.N.-B. 2004, ch. S-5.5, avec ses modifications successives</td>
+          </tr>
+          <tr>
+            <td class="noBorderRight noBorderBottom">5</td>
+            <td class="noBorderRight noBorderBottom">Manitoba</td>
+            <td class="noBorderBottom"><cite class="XRefExternalAct">Loi sur les <span class="hit">valeurs mobilières</span></cite>, C.P.L.M., ch. S50, avec ses modifications successives</td>
+          </tr>
+          <tr>
+            <td class="noBorderRight noBorderBottom">11</td>
+            <td class="noBorderRight noBorderBottom">Yukon</td>
+            <td class="noBorderBottom"><cite class="XRefExternalAct">Loi sur les <span class="hit">valeurs mobilières</span></cite>, L.R.Y. 2002, ch. 201, avec ses modifications successives</td>
+          </tr>
+          <tr>
+            <td class="noBorderRight noBorderBottom">12</td>
+            <td class="noBorderRight noBorderBottom">Territoires du Nord-Ouest</td>
+            <td class="noBorderBottom"><cite class="XRefExternalAct">Loi sur les <span class="hit">valeurs mobilières</span></cite>, L.R.T.N.-O. 1988, ch. S-5, avec ses modifications successives</td>
+          </tr>
+          <tr>
+            <td class="noBorderRight">13</td>
+            <td class="noBorderRight">Nunavut</td>
+            <td class=""><cite class="XRefExternalAct">Loi sur les <span class="hit">valeurs mobilières</span> (Nunavut)</cite>, L.R.T.N.-O. 1988, ch. S-5, avec ses modifications successives</td>
+          </tr>
+        </tbody>
+      </table></figure></div></section>
+        </div>
+
+      </div>
+      </div>
+      <br />
+
+	</li>
+  
+	<li class="resultType1">
+       <a class="hitTitleLink" href="http://laws-lois.justice.gc.ca/fra/reglements/DORS-2006-321/section-1.html?txthl=valeurs mobilières"> 
+       Règlement sur les prospectus (sociétés de fiducie et de prêt) - 
+      DORS/2006-321 (Article 1)
+      </a>
+       
+      
+        <div>
+           <div class="LongTitle">Règlement sur les prospectus (sociétés de fiducie et de prêt)</div>
+        </div>
+      
+                   
+      
+      <div id="result-container2">
+
+      <div class="results-panel">
+        <div id="result3">
+           <ul class="ProvisionList">
+  <li>
+    <p class="Subsection"><span class="sectionLabel"><strong>1</strong></span> <span class="lawlabel">(1)</span> Toute information à communiquer avant la mise en circulation de <span class="hit">valeurs mobilières</span> est présentée dans un prospectus et fait état du contenu requis pour un prospectus établi selon celle des lois mentionnées à la colonne 2 de l’annexe qui s’applique.</p>
+  </li>
+  <li>
+    <p class="Subsection"><span class="lawlabel">(2)</span> Toute communication d’information requise avant la mise en circulation de <span class="hit">valeurs mobilières</span> est établie en conformité avec celle des lois mentionnées à la colonne 2 de l’annexe qui s’applique.</p>
+  </li>
+  <li>
+    <p class="Subsection"><span class="lawlabel">(3)</span> Toute information à communiquer avant la mise en circulation de <span class="hit">valeurs mobilières</span> prend la forme prévue à celle des lois mentionnées à la colonne 2 de l’annexe qui s’applique.</p>
+  </li>
+</ul>
+        </div>
+
+      </div>
+      </div>
+      <br />
+
+	</li>
+  
+    </ol>
+  
+<hr />
+        <div id="divPageNav2" class="hidden"></div>
+    </div>
+    
+    <div class="rightMenu" id="rightMenu">
+          
+         <div id="categories">
+         
+        
+            
+            <h3 class="relatedTerms">Type :</h3>
+            <ul>
+            <li>
+                 <a href="Avancee.aspx?&amp;ddC0nt3ntTyp3=R%c3%a8glements&amp;txtS3arch3xact=valeurs+mobili%c3%a8res&amp;h1dd3nPag3Num=1&amp;txtT1tl3=%22R%c3%a8glement+sur+les+prospectus+(soci%c3%a9t%c3%a9s+de+fiducie+et+de+pr%c3%aat)%22#results">
+              Règlements 
+              (2)</a>
+                </li>
+                
+            </ul>
+             
+            
+             
+            <h3 class="relatedTerms">Titres :</h3>
+            <ul>
+             <li class='allCategoryLink'><a href='Avancee.aspx?&amp;ddC0nt3ntTyp3=Regulations&amp;txtS3arch3xact=valeurs+mobili%c3%a8res&amp;h1dd3nPag3Num=1#results'>Tous</a></li>
+            <li>
+              <a href="Avancee.aspx?&amp;ddC0nt3ntTyp3=Regulations&amp;txtS3arch3xact=valeurs+mobili%c3%a8res&amp;h1dd3nPag3Num=1&amp;txtT1tl3=%22R%c3%a8glement+sur+les+prospectus+(soci%c3%a9t%c3%a9s+de+fiducie+et+de+pr%c3%aat)%22#results">
+              Règlement sur les prospectus (sociétés de fiducie et de prêt) 
+              (2)</a>
+                </li>
+            </ul>
+            
+        </div>
+        </div> <!-- end of div.rightMenu -->
+        </div> <!-- end of bottomPanel -->
+    </form>
+    </div>
+	</section>
+<!-- MAIN CONT DIV END -->
+</div>
+<section class="pagedetails container">
+    <h2 class="wb-inv">DÃ©tails de la page</h2>   
+        <dl id="wb-dtmd">
+    <dt>Date de modification : </dt>
+    <dd><time property="dateModified">2026-01-12</time></dd>
+</dl>
+</section>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.js"></script>
+<script src="/canada/themes-dist/wet-boew/js/wet-boew.min.js"></script>
+<script src="/canada/themes-dist/GCWeb/js/theme.min.js"></script>
+</main>
+<footer id="wb-info">
+	<div class="gc-contextual" style="background: #f5f5f5 !important; color: #222222ff">
+		<div class="container">
+			<nav class="wb-navcurr pb-4 pt-4">
+				<h3 class="mt-4">Site Web de la législation</h3>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a style="color: #222222ff" href="/fra/const-index.html">Textes constitutionnels</a></li>
+					<li><a style="color: #222222ff" href="/fra/res-index.html">Ressources connexes</a></li>
+					<li><a style="color: #222222ff" href="/fra/lois-index.html/">Lois et règlements codifiés</a></li>
+					<li><a style="color: #222222ff" href="/Recherche/Recherche.aspx">Recherche</a></li>
+					<li><a style="color: #222222ff" href="/fra/aide-index.html/">Aide</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+
+	<div class="gc-contextual">
+		<div class="container">
+			<nav class="wb-navcurr pb-4 pt-4">
+				<h3 class="mt-4">Ministère de la Justice Canada</h3>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://www.justice.gc.ca/fra/df-fl/index.html">Droit de la famille</a></li>
+					<li><a href="https://www.justice.gc.ca/fra/jp-cj/index.html">Justice pénale</a></li>
+					<li><a href="https://www.justice.gc.ca/fra/fina-fund/index.html">Financement</a></li>
+					<li><a href="https://www.justice.gc.ca/fra/sjc-csj/index.html">Le système de justice du Canada</a></li>
+					<li><a href="https://laws-lois.justice.gc.ca/fra/">Lois</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+
+	<div class="landscape">
+		<div class="container">
+			<nav class="wb-navcurr pb-3 pt-4">
+				<h3 class="mt-3">Gouvernement du Canada</h3>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://www.canada.ca/fr/contact.html" rel="external">Toutes les coordonnées</a></li>
+					<li><a href="https://www.canada.ca/fr/gouvernement/min.html" rel="external">Ministères et organismes</a></li>
+					<li><a href="https://www.canada.ca/fr/gouvernement/systeme.html" rel="external">À propos du gouvernement</a></li>
+				</ul>
+				
+				<h4><span class="wb-inv">Thèmes et sujets</span></h4>
+				<ul class="list-unstyled colcount-sm-2 colcount-md-3">
+					<li><a href="https://www.canada.ca/fr/services/emplois.html" rel="external">Emplois</a></li>
+					<li><a href="https://www.canada.ca/fr/services/immigration-citoyennete.html" rel="external">Immigration et citoyenneté</a></li>
+					<li><a href="https://voyage.gc.ca/" rel="external">Voyage et tourisme</a></li>
+					<li><a href="https://www.canada.ca/fr/services/entreprises.html" rel="external">Entreprises</a></li>
+					<li><a href="https://www.canada.ca/fr/services/prestations.html" rel="external">Prestations</a></li>
+					<li><a href="https://www.canada.ca/fr/services/sante.html" rel="external">Santé</a></li>
+					<li><a href="https://www.canada.ca/fr/services/impots.html" rel="external">Impôts</a></li>
+					<li><a href="https://www.canada.ca/fr/services/environnement.html" rel="external">Environnement et ressources naturelles</a></li>
+					<li><a href="https://www.canada.ca/fr/services/defense.html" rel="external">Sécurité nationale et défense</a></li>
+					<li><a href="https://www.canada.ca/fr/services/culture.html" rel="external">Culture, histoire et sport</a></li>
+					<li><a href="https://www.canada.ca/fr/services/police.html" rel="external">Services de police, justice et urgences</a></li>
+					<li><a href="https://www.canada.ca/fr/services/transport.html" rel="external">Transport et infrastructure</a></li>
+					<li><a href="https://www.international.gc.ca/world-monde/index.aspx?lang=fra" rel="external">Le Canada et le monde</a></li>
+					<li><a href="https://www.canada.ca/fr/services/finance.html" rel="external">Argent et finance</a></li>
+					<li><a href="https://www.canada.ca/fr/services/science.html" rel="external">Science et innovation</a></li>
+					<li><a href="https://www.canada.ca/fr/services/autochtones.html" rel="external">Autochtones</a></li>
+					<li><a href="https://www.canada.ca/fr/services/veterans.html" rel="external">Vétérans et militaires</a></li>
+					<li><a href="https://www.canada.ca/fr/services/jeunesse.html" rel="external">Jeunesse</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+	<div class="brand">
+		<div class="container">
+			<div class="row">
+				<nav class="col-md-9 col-lg-10 ftr-urlt-lnk pb-0">
+					<ul>
+						<li><a href="https://www.canada.ca/fr/sociaux.html" rel="external">Médias sociaux</a></li>
+						<li><a href="https://www.canada.ca/fr/mobile.html" rel="external">Applications mobiles</a></li>
+						<li><a href="https://www.canada.ca/fr/gouvernement/a-propos.html" rel="external">À propos de Canada.ca</a></li>
+						<li><a href="https://www.canada.ca/fr/transparence/avis.html" rel="external">Avis</a></li>
+						<li><a href="https://www.canada.ca/fr/transparence/confidentialite.html" rel="external">Confidentialité</a></li>
+					</ul>
+				</nav>
+				<div class="col-xs-6 visible-sm visible-xs tofpg">
+					<a href="#wb-cont">Haut de la page <span class="glyphicon glyphicon-chevron-up"></span></a>
+				</div>
+				<div class="col-xs-6 col-md-3 col-lg-2 text-right">
+					<img src="https://wet-boew.github.io/themes-dist/GCWeb/GCWeb/assets/wmms-blk.svg" alt="Symbole du gouvernement du Canada">
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+<!-- ELAPSE -->
+<!-- Do not remove - this Adobe Analytics tag - STARTS --> 	
+<script>_satellite.pageBottom();</script>
+<!-- Do not remove - this Adobe Analytics tag - STARTS --> 
+
+<script src="/js/tocCheckjs.js"></script>
+</body>
+</html>

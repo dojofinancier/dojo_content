@@ -1,0 +1,62 @@
+{
+  "element_id": "3.14",
+  "assessed_at": "2026-01-21T14:53:11.707675",
+  "assessment": {
+    "thoroughness_score": 92,
+    "thoroughness_feedback": "Les notes couvrent de manière très complète l’ensemble des sous‑points demandés : produits particuliers (dérivés, capitaux propres complexes, produits structurés), situations opérationnelles complexes (prêt de titres, opérations sur marge, OTC, transfrontalières), types d’experts internes et externes, raisons réglementaires et d’entreprise pour formaliser les procédures, workflows d’escalade, documentation requise et exemples pratiques canadiens. La profondeur est appropriée au niveau cognitif « connaître » et va au‑delà (sections « appliquer » et « analyser » utiles pour la mise en contexte). Quelques aspects opérationnels détaillés (p. ex. seuils chiffrés, SLA de réponse, modèles de formulaires) ne sont pas fournis mais ces éléments relèvent plutôt d’un manuel interne que d’un résumé pédagogique — la note mentionne néanmoins l’existence de formulaires et registres. Globalement, l’exhaustivité est élevée et les exemples concrets renforcent la complétude.",
+    "clarity_score": 90,
+    "clarity_feedback": "La structure est logique et bien balisée (résumé, objectifs, décomposition, contenu détaillé, workflows, exemples, scénarios d’analyse). Le langage est adapté au public cible (professionnels/étudiants en réglementation des valeurs mobilières), les concepts clés sont expliqués clairement et illustrés par des exemples concrets pertinents pour le Canada. Quelques passages sont longs et parfois redondants, ce qui peut ralentir la lecture ; toutefois, la hiérarchisation par titres et listes réduit l’ambiguïté. Aucun concept majeur n’est confus ou mal défini pour le niveau attendu.",
+    "succinctness_score": 60,
+    "succinctness_feedback": "Les notes privilégient la richesse d’information sur la concision : le document est détaillé et parfois verbeux, avec répétitions entre sections (p. ex. procédures et workflows sont décrites à plusieurs reprises sous différentes rubriques). Pour un objectif « connaître » une version plus condensée (fiches synthétiques, checklists, résumés exécutifs) faciliterait la révision et l’assimilation. Les exemples et calculs sont utiles mais augmentent la longueur; il faudrait déplacer certains éléments (calculs, modèles) en annexes ou encadrés pour alléger le corps principal.",
+    "overall_score": 83,
+    "overall_feedback": "Notes de très haute qualité : exhaustives, bien structurées et pédagogiquement solides pour l’élément 3.14. Elles répondent aux exigences de contenu, fournissent des workflows et exemples canadiens pertinents et lient les pratiques aux obligations réglementaires. Principal point d’amélioration : améliorer la concision et fournir quelques éléments opérationnels standardisés (checklists, formulaires, SLA, références réglementaires précises) en annexe ou encadrés afin de rendre le document plus utilisable en formation et en consultation rapide.",
+    "improvements": [
+      {
+        "priority": "high",
+        "category": "succinctness",
+        "recommendation": "Ajouter en tête un résumé exécutif d’une page (ou une checklist de 6–8 items) reprenant les actions clés : critères d’escalade, types d’experts, documents minimaux à conserver, et étapes du workflow.",
+        "section": "Résumé de l'élément / Décomposition des objectifs"
+      },
+      {
+        "priority": "high",
+        "category": "examples",
+        "recommendation": "Inclure en annexe des modèles concrets : exemple de formulaire d’escalade rempli, fiche produit interne types, et modèle d’avis d’expert rédigé (templates réutilisables).",
+        "section": "Procédure de recours des experts et documentation / Workflow type"
+      },
+      {
+        "priority": "medium",
+        "category": "thoroughness",
+        "recommendation": "Préciser des paramètres opérationnels utiles : seuils d’escalade chiffrés (ex. montants, exposition équivalente), délais de réponse attendus (SLA) et durées minimales de conservation des documents pour conformité.",
+        "section": "Points clés / Documentation requise (minimum)"
+      },
+      {
+        "priority": "medium",
+        "category": "clarity",
+        "recommendation": "Ajouter citations réglementaires précises et renvois (articles/règles des ACVM ou FAQ pertinentes) pour permettre au lecteur d’accéder aux sources officielles sans chercher ; indiquer par exemple les règles ou réformes citées (« réformes axées sur le client ») avec références.",
+        "section": "Référence aux obligations réglementaires"
+      },
+      {
+        "priority": "low",
+        "category": "structure",
+        "recommendation": "Alléger les redondances entre sections en fusionnant les descriptions de workflow et de documentation, ou en utilisant des encadrés « résumé » vs « détails » pour distinguer l’essentiel du niveau approfondi.",
+        "section": "Contenu détaillé / Procédure de recours des experts et documentation"
+      }
+    ],
+    "missing_sub_points": [
+      "Seuils d'escalade chiffrés et exemples de critères quantitatifs",
+      "Exemples de formulaires normalisés et modèles d’avis d’expert",
+      "Délais de réponse (SLA) pour l’escalade et examen",
+      "Durées de conservation des documents et exigences de tenue de registre précises",
+      "Citations réglementaires précises (articles/règles ACVM/CSA) en appui des affirmations"
+    ],
+    "strengths": [
+      "Couverture très complète des types de produits et situations nécessitant recours à des experts (dérivés, capitaux propres complexes, prêts de titres, opérations transfrontalières).",
+      "Structure pédagogique claire avec objectifs, décomposition par niveaux cognitifs, workflows et exemples pratiques canadiens.",
+      "Exemples concrets et scénarios d’analyse qui illustrent l’application des procédures.",
+      "Bonne articulation entre raisons réglementaires, rôles des experts et documentation requise.",
+      "Recommandations opérationnelles (workflows, checklists, rôles) qui facilitent la mise en œuvre au sein d’une firme."
+    ]
+  },
+  "element_title": "Connaître les raisons pour lesquelles les procédures internes de recours à des experts peuvent être nécessaires",
+  "note_version": 1
+}

@@ -1,17 +1,83 @@
 {
-  "last_updated": "2026-01-20T19:13:07.943838",
+  "last_updated": "2026-01-22T19:04:50.702662",
   "totals": {
-    "perplexity_queries": 65,
-    "perplexity_cost": 0.3250000000000001,
-    "embedding_tokens": 14917,
-    "embedding_cost": 0.00029834,
-    "chat_input_tokens": 127292,
-    "chat_output_tokens": 118386,
-    "chat_cost": 0.268595,
-    "total_cost": 0.5938933400000002,
-    "element_count": 5
+    "perplexity_queries": 1376,
+    "perplexity_cost": 6.879999999999999,
+    "embedding_tokens": 302159,
+    "embedding_cost": 0.00604318,
+    "chat_input_tokens": 2088086,
+    "chat_output_tokens": 1686519,
+    "chat_cost": 3.895059500000001,
+    "total_cost": 10.78110268,
+    "element_count": 85
   },
   "elements": [
+    {
+      "element_id": "1.10",
+      "last_updated": "2026-01-21T11:02:22.228015",
+      "perplexity_queries": 23,
+      "perplexity_cost": 0.11500000000000003,
+      "embedding_tokens": 5175,
+      "embedding_cost": 0.00010350000000000001,
+      "chat_input_tokens": 20756,
+      "chat_output_tokens": 17903,
+      "chat_cost": 0.040995000000000004,
+      "total_cost": 0.15609850000000003,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4519,
+          "output_tokens": 5153,
+          "cost": 0.01143575
+        },
+        "section_embeddings": {
+          "tokens": 5175,
+          "cost": 0.00010350000000000001
+        },
+        "coverage_assessment": {
+          "input_tokens": 10190,
+          "output_tokens": 4471,
+          "cost": 0.0114895
+        },
+        "note_improvement": {
+          "input_tokens": 6047,
+          "output_tokens": 8279,
+          "cost": 0.01806975
+        }
+      }
+    },
+    {
+      "element_id": "1.11",
+      "last_updated": "2026-01-21T11:11:55.447505",
+      "perplexity_queries": 11,
+      "perplexity_cost": 0.05499999999999999,
+      "embedding_tokens": 3345,
+      "embedding_cost": 6.69e-05,
+      "chat_input_tokens": 21432,
+      "chat_output_tokens": 14596,
+      "chat_cost": 0.034550000000000004,
+      "total_cost": 0.0896169,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 5773,
+          "output_tokens": 5002,
+          "cost": 0.01144725
+        },
+        "section_embeddings": {
+          "tokens": 3345,
+          "cost": 6.69e-05
+        },
+        "coverage_assessment": {
+          "input_tokens": 10091,
+          "output_tokens": 4076,
+          "cost": 0.01067475
+        },
+        "note_improvement": {
+          "input_tokens": 5568,
+          "output_tokens": 5518,
+          "cost": 0.012428000000000002
+        }
+      }
+    },
     {
       "element_id": "1.3",
       "last_updated": "2026-01-20T14:54:47.636768",
@@ -157,6 +223,2512 @@
           "cost": 4.254e-05
         }
       }
+    },
+    {
+      "element_id": "1.8",
+      "last_updated": "2026-01-21T07:44:30.111472",
+      "perplexity_queries": 30,
+      "perplexity_cost": 0.15000000000000005,
+      "embedding_tokens": 1874,
+      "embedding_cost": 3.748e-05,
+      "chat_input_tokens": 35443,
+      "chat_output_tokens": 27631,
+      "chat_cost": 0.06412275,
+      "total_cost": 0.21416023000000006,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4261,
+          "output_tokens": 5677,
+          "cost": 0.01241925
+        },
+        "section_embeddings": {
+          "tokens": 1874,
+          "cost": 3.748e-05
+        },
+        "coverage_assessment": {
+          "input_tokens": 19351,
+          "output_tokens": 8624,
+          "cost": 0.02208575
+        },
+        "note_improvement": {
+          "input_tokens": 11831,
+          "output_tokens": 13330,
+          "cost": 0.029617749999999998
+        }
+      }
+    },
+    {
+      "element_id": "1.9",
+      "last_updated": "2026-01-21T10:32:25.984300",
+      "perplexity_queries": 34,
+      "perplexity_cost": 0.17000000000000007,
+      "embedding_tokens": 6062,
+      "embedding_cost": 0.00012124,
+      "chat_input_tokens": 39535,
+      "chat_output_tokens": 30696,
+      "chat_cost": 0.07127575000000001,
+      "total_cost": 0.2413969900000001,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4929,
+          "output_tokens": 5578,
+          "cost": 0.01238825
+        },
+        "section_embeddings": {
+          "tokens": 6062,
+          "cost": 0.00012124
+        },
+        "coverage_assessment": {
+          "input_tokens": 24321,
+          "output_tokens": 11196,
+          "cost": 0.028472249999999998
+        },
+        "note_improvement": {
+          "input_tokens": 10285,
+          "output_tokens": 13922,
+          "cost": 0.030415249999999998
+        }
+      }
+    },
+    {
+      "element_id": "2.1",
+      "last_updated": "2026-01-21T11:38:56.749170",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1377,
+      "embedding_cost": 2.754e-05,
+      "chat_input_tokens": 20182,
+      "chat_output_tokens": 16356,
+      "chat_cost": 0.037757500000000006,
+      "total_cost": 0.09778503999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4424,
+          "output_tokens": 5705,
+          "cost": 0.012516
+        },
+        "coverage_assessment": {
+          "input_tokens": 9946,
+          "output_tokens": 4431,
+          "cost": 0.011348500000000001
+        },
+        "note_improvement": {
+          "input_tokens": 5812,
+          "output_tokens": 6220,
+          "cost": 0.013892999999999999
+        },
+        "section_embeddings": {
+          "tokens": 1377,
+          "cost": 2.754e-05
+        }
+      }
+    },
+    {
+      "element_id": "2.10",
+      "last_updated": "2026-01-21T12:56:02.003989",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1421,
+      "embedding_cost": 2.842e-05,
+      "chat_input_tokens": 21207,
+      "chat_output_tokens": 14971,
+      "chat_cost": 0.03524375,
+      "total_cost": 0.09527216999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 5132,
+          "output_tokens": 5665,
+          "cost": 0.012613
+        },
+        "coverage_assessment": {
+          "input_tokens": 10236,
+          "output_tokens": 3835,
+          "cost": 0.010229
+        },
+        "note_improvement": {
+          "input_tokens": 5839,
+          "output_tokens": 5471,
+          "cost": 0.01240175
+        },
+        "section_embeddings": {
+          "tokens": 1421,
+          "cost": 2.842e-05
+        }
+      }
+    },
+    {
+      "element_id": "2.11",
+      "last_updated": "2026-01-21T13:03:00.375519",
+      "perplexity_queries": 11,
+      "perplexity_cost": 0.05499999999999999,
+      "embedding_tokens": 1502,
+      "embedding_cost": 3.0040000000000004e-05,
+      "chat_input_tokens": 18273,
+      "chat_output_tokens": 13704,
+      "chat_cost": 0.03197625,
+      "total_cost": 0.08700628999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4125,
+          "output_tokens": 4683,
+          "cost": 0.01039725
+        },
+        "coverage_assessment": {
+          "input_tokens": 9365,
+          "output_tokens": 3496,
+          "cost": 0.00933325
+        },
+        "note_improvement": {
+          "input_tokens": 4783,
+          "output_tokens": 5525,
+          "cost": 0.012245750000000001
+        },
+        "section_embeddings": {
+          "tokens": 1502,
+          "cost": 3.0040000000000004e-05
+        }
+      }
+    },
+    {
+      "element_id": "2.2",
+      "last_updated": "2026-01-21T11:48:42.986574",
+      "perplexity_queries": 10,
+      "perplexity_cost": 0.049999999999999996,
+      "embedding_tokens": 1540,
+      "embedding_cost": 3.0799999999999996e-05,
+      "chat_input_tokens": 21699,
+      "chat_output_tokens": 13837,
+      "chat_cost": 0.03309875,
+      "total_cost": 0.08312955,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 5170,
+          "output_tokens": 5388,
+          "cost": 0.012068500000000001
+        },
+        "coverage_assessment": {
+          "input_tokens": 10756,
+          "output_tokens": 3685,
+          "cost": 0.010058999999999998
+        },
+        "note_improvement": {
+          "input_tokens": 5773,
+          "output_tokens": 4764,
+          "cost": 0.01097125
+        },
+        "section_embeddings": {
+          "tokens": 1540,
+          "cost": 3.0799999999999996e-05
+        }
+      }
+    },
+    {
+      "element_id": "2.3",
+      "last_updated": "2026-01-21T11:58:12.473996",
+      "perplexity_queries": 10,
+      "perplexity_cost": 0.049999999999999996,
+      "embedding_tokens": 1847,
+      "embedding_cost": 3.694e-05,
+      "chat_input_tokens": 18567,
+      "chat_output_tokens": 15001,
+      "chat_cost": 0.03464375,
+      "total_cost": 0.08468069,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4428,
+          "output_tokens": 5084,
+          "cost": 0.011275
+        },
+        "coverage_assessment": {
+          "input_tokens": 8937,
+          "output_tokens": 4097,
+          "cost": 0.01042825
+        },
+        "note_improvement": {
+          "input_tokens": 5202,
+          "output_tokens": 5820,
+          "cost": 0.012940499999999999
+        },
+        "section_embeddings": {
+          "tokens": 1847,
+          "cost": 3.694e-05
+        }
+      }
+    },
+    {
+      "element_id": "2.4",
+      "last_updated": "2026-01-21T12:05:25.767425",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 2602,
+      "embedding_cost": 5.204e-05,
+      "chat_input_tokens": 17927,
+      "chat_output_tokens": 17813,
+      "chat_cost": 0.04010775,
+      "total_cost": 0.10015979,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 2292,
+          "output_tokens": 7616,
+          "cost": 0.015805
+        },
+        "coverage_assessment": {
+          "input_tokens": 9573,
+          "output_tokens": 4356,
+          "cost": 0.01110525
+        },
+        "note_improvement": {
+          "input_tokens": 6062,
+          "output_tokens": 5841,
+          "cost": 0.0131975
+        },
+        "section_embeddings": {
+          "tokens": 2602,
+          "cost": 5.204e-05
+        }
+      }
+    },
+    {
+      "element_id": "2.5",
+      "last_updated": "2026-01-21T12:13:28.148039",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 2197,
+      "embedding_cost": 4.394e-05,
+      "chat_input_tokens": 19119,
+      "chat_output_tokens": 16002,
+      "chat_cost": 0.03678375,
+      "total_cost": 0.09682769,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4387,
+          "output_tokens": 5344,
+          "cost": 0.01178475
+        },
+        "coverage_assessment": {
+          "input_tokens": 9466,
+          "output_tokens": 4393,
+          "cost": 0.0111525
+        },
+        "note_improvement": {
+          "input_tokens": 5266,
+          "output_tokens": 6265,
+          "cost": 0.0138465
+        },
+        "section_embeddings": {
+          "tokens": 2197,
+          "cost": 4.394e-05
+        }
+      }
+    },
+    {
+      "element_id": "2.6",
+      "last_updated": "2026-01-21T12:22:41.043726",
+      "perplexity_queries": 11,
+      "perplexity_cost": 0.05499999999999999,
+      "embedding_tokens": 1566,
+      "embedding_cost": 3.132e-05,
+      "chat_input_tokens": 20861,
+      "chat_output_tokens": 15243,
+      "chat_cost": 0.03570125,
+      "total_cost": 0.09073256999999998,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4890,
+          "output_tokens": 5105,
+          "cost": 0.0114325
+        },
+        "coverage_assessment": {
+          "input_tokens": 10253,
+          "output_tokens": 3982,
+          "cost": 0.01052725
+        },
+        "note_improvement": {
+          "input_tokens": 5718,
+          "output_tokens": 6156,
+          "cost": 0.0137415
+        },
+        "section_embeddings": {
+          "tokens": 1566,
+          "cost": 3.132e-05
+        }
+      }
+    },
+    {
+      "element_id": "2.7",
+      "last_updated": "2026-01-21T12:29:59.673642",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1474,
+      "embedding_cost": 2.9480000000000002e-05,
+      "chat_input_tokens": 19007,
+      "chat_output_tokens": 13488,
+      "chat_cost": 0.03172775,
+      "total_cost": 0.09175723,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4550,
+          "output_tokens": 4850,
+          "cost": 0.0108375
+        },
+        "coverage_assessment": {
+          "input_tokens": 9300,
+          "output_tokens": 3927,
+          "cost": 0.010179
+        },
+        "note_improvement": {
+          "input_tokens": 5157,
+          "output_tokens": 4711,
+          "cost": 0.01071125
+        },
+        "section_embeddings": {
+          "tokens": 1474,
+          "cost": 2.9480000000000002e-05
+        }
+      }
+    },
+    {
+      "element_id": "2.8",
+      "last_updated": "2026-01-21T12:39:03.271561",
+      "perplexity_queries": 11,
+      "perplexity_cost": 0.05499999999999999,
+      "embedding_tokens": 1936,
+      "embedding_cost": 3.872e-05,
+      "chat_input_tokens": 19956,
+      "chat_output_tokens": 16452,
+      "chat_cost": 0.037892999999999996,
+      "total_cost": 0.09293172,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4501,
+          "output_tokens": 5260,
+          "cost": 0.01164525
+        },
+        "coverage_assessment": {
+          "input_tokens": 10247,
+          "output_tokens": 4097,
+          "cost": 0.010755750000000001
+        },
+        "note_improvement": {
+          "input_tokens": 5208,
+          "output_tokens": 7095,
+          "cost": 0.015491999999999999
+        },
+        "section_embeddings": {
+          "tokens": 1936,
+          "cost": 3.872e-05
+        }
+      }
+    },
+    {
+      "element_id": "2.9",
+      "last_updated": "2026-01-21T12:47:12.137958",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1967,
+      "embedding_cost": 3.934e-05,
+      "chat_input_tokens": 20515,
+      "chat_output_tokens": 17744,
+      "chat_cost": 0.04061675,
+      "total_cost": 0.10065608999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4274,
+          "output_tokens": 6489,
+          "cost": 0.0140465
+        },
+        "coverage_assessment": {
+          "input_tokens": 10237,
+          "output_tokens": 4400,
+          "cost": 0.011359250000000001
+        },
+        "note_improvement": {
+          "input_tokens": 6004,
+          "output_tokens": 6855,
+          "cost": 0.015211
+        },
+        "section_embeddings": {
+          "tokens": 1967,
+          "cost": 3.934e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.1",
+      "last_updated": "2026-01-21T13:21:44.679819",
+      "perplexity_queries": 11,
+      "perplexity_cost": 0.05499999999999999,
+      "embedding_tokens": 1542,
+      "embedding_cost": 3.084e-05,
+      "chat_input_tokens": 19900,
+      "chat_output_tokens": 15454,
+      "chat_cost": 0.035883,
+      "total_cost": 0.09091384,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4489,
+          "output_tokens": 5530,
+          "cost": 0.01218225
+        },
+        "coverage_assessment": {
+          "input_tokens": 9719,
+          "output_tokens": 4050,
+          "cost": 0.01052975
+        },
+        "note_improvement": {
+          "input_tokens": 5692,
+          "output_tokens": 5874,
+          "cost": 0.013171
+        },
+        "section_embeddings": {
+          "tokens": 1542,
+          "cost": 3.084e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.10",
+      "last_updated": "2026-01-21T14:27:05.894850",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 2029,
+      "embedding_cost": 4.058e-05,
+      "chat_input_tokens": 18990,
+      "chat_output_tokens": 13501,
+      "chat_cost": 0.0317495,
+      "total_cost": 0.09179008,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4172,
+          "output_tokens": 4427,
+          "cost": 0.009897000000000001
+        },
+        "coverage_assessment": {
+          "input_tokens": 9621,
+          "output_tokens": 3860,
+          "cost": 0.01012525
+        },
+        "note_improvement": {
+          "input_tokens": 5197,
+          "output_tokens": 5214,
+          "cost": 0.01172725
+        },
+        "section_embeddings": {
+          "tokens": 2029,
+          "cost": 4.058e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.11",
+      "last_updated": "2026-01-21T14:33:16.268425",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 2259,
+      "embedding_cost": 4.5180000000000004e-05,
+      "chat_input_tokens": 19321,
+      "chat_output_tokens": 15295,
+      "chat_cost": 0.03542025,
+      "total_cost": 0.09546542999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4268,
+          "output_tokens": 5168,
+          "cost": 0.011403
+        },
+        "coverage_assessment": {
+          "input_tokens": 9415,
+          "output_tokens": 4253,
+          "cost": 0.010859750000000001
+        },
+        "note_improvement": {
+          "input_tokens": 5638,
+          "output_tokens": 5874,
+          "cost": 0.013157499999999999
+        },
+        "section_embeddings": {
+          "tokens": 2259,
+          "cost": 4.5180000000000004e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.12",
+      "last_updated": "2026-01-21T14:40:32.935087",
+      "perplexity_queries": 11,
+      "perplexity_cost": 0.05499999999999999,
+      "embedding_tokens": 2228,
+      "embedding_cost": 4.456e-05,
+      "chat_input_tokens": 18752,
+      "chat_output_tokens": 14540,
+      "chat_cost": 0.033768,
+      "total_cost": 0.08881255999999998,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4055,
+          "output_tokens": 5421,
+          "cost": 0.011855749999999998
+        },
+        "coverage_assessment": {
+          "input_tokens": 9369,
+          "output_tokens": 3873,
+          "cost": 0.01008825
+        },
+        "note_improvement": {
+          "input_tokens": 5328,
+          "output_tokens": 5246,
+          "cost": 0.011824
+        },
+        "section_embeddings": {
+          "tokens": 2228,
+          "cost": 4.456e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.13",
+      "last_updated": "2026-01-21T14:47:07.584696",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1682,
+      "embedding_cost": 3.3639999999999996e-05,
+      "chat_input_tokens": 17771,
+      "chat_output_tokens": 15141,
+      "chat_cost": 0.03472475,
+      "total_cost": 0.09475839,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 3762,
+          "output_tokens": 5506,
+          "cost": 0.0119525
+        },
+        "coverage_assessment": {
+          "input_tokens": 8904,
+          "output_tokens": 3867,
+          "cost": 0.00996
+        },
+        "note_improvement": {
+          "input_tokens": 5105,
+          "output_tokens": 5768,
+          "cost": 0.012812249999999999
+        },
+        "section_embeddings": {
+          "tokens": 1682,
+          "cost": 3.3639999999999996e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.14",
+      "last_updated": "2026-01-21T14:54:41.674518",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 2227,
+      "embedding_cost": 4.454e-05,
+      "chat_input_tokens": 20244,
+      "chat_output_tokens": 12855,
+      "chat_cost": 0.030771,
+      "total_cost": 0.09081554,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4834,
+          "output_tokens": 4644,
+          "cost": 0.010496499999999999
+        },
+        "coverage_assessment": {
+          "input_tokens": 9844,
+          "output_tokens": 3717,
+          "cost": 0.009895
+        },
+        "note_improvement": {
+          "input_tokens": 5566,
+          "output_tokens": 4494,
+          "cost": 0.0103795
+        },
+        "section_embeddings": {
+          "tokens": 2227,
+          "cost": 4.454e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.15",
+      "last_updated": "2026-01-21T15:13:16.791928",
+      "perplexity_queries": 20,
+      "perplexity_cost": 0.10000000000000002,
+      "embedding_tokens": 7140,
+      "embedding_cost": 0.0001428,
+      "chat_input_tokens": 34841,
+      "chat_output_tokens": 32678,
+      "chat_cost": 0.07406625,
+      "total_cost": 0.17420905000000003,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 2874,
+          "output_tokens": 11536,
+          "cost": 0.0237905
+        },
+        "coverage_assessment": {
+          "input_tokens": 20024,
+          "output_tokens": 8531,
+          "cost": 0.022067999999999997
+        },
+        "note_improvement": {
+          "input_tokens": 11943,
+          "output_tokens": 12611,
+          "cost": 0.02820775
+        },
+        "section_embeddings": {
+          "tokens": 7140,
+          "cost": 0.0001428
+        }
+      }
+    },
+    {
+      "element_id": "3.16",
+      "last_updated": "2026-01-21T15:40:22.434394",
+      "perplexity_queries": 33,
+      "perplexity_cost": 0.16500000000000006,
+      "embedding_tokens": 11939,
+      "embedding_cost": 0.00023878000000000001,
+      "chat_input_tokens": 49572,
+      "chat_output_tokens": 40992,
+      "chat_cost": 0.094377,
+      "total_cost": 0.2596157800000001,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 3924,
+          "output_tokens": 14966,
+          "cost": 0.030912999999999996
+        },
+        "section_embeddings": {
+          "tokens": 11939,
+          "cost": 0.00023878000000000001
+        },
+        "coverage_assessment": {
+          "input_tokens": 29368,
+          "output_tokens": 11268,
+          "cost": 0.029878
+        },
+        "note_improvement": {
+          "input_tokens": 16280,
+          "output_tokens": 14758,
+          "cost": 0.033586
+        }
+      }
+    },
+    {
+      "element_id": "3.17",
+      "last_updated": "2026-01-21T16:36:33.148596",
+      "perplexity_queries": 32,
+      "perplexity_cost": 0.16000000000000006,
+      "embedding_tokens": 4711,
+      "embedding_cost": 9.422e-05,
+      "chat_input_tokens": 34191,
+      "chat_output_tokens": 28257,
+      "chat_cost": 0.06506175,
+      "total_cost": 0.22515597000000007,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4124,
+          "output_tokens": 5342,
+          "cost": 0.011715000000000001
+        },
+        "coverage_assessment": {
+          "input_tokens": 18552,
+          "output_tokens": 8937,
+          "cost": 0.022512
+        },
+        "note_improvement": {
+          "input_tokens": 11515,
+          "output_tokens": 13978,
+          "cost": 0.03083475
+        },
+        "section_embeddings": {
+          "tokens": 4711,
+          "cost": 9.422e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.2",
+      "last_updated": "2026-01-21T13:28:48.883812",
+      "perplexity_queries": 11,
+      "perplexity_cost": 0.05499999999999999,
+      "embedding_tokens": 1467,
+      "embedding_cost": 2.934e-05,
+      "chat_input_tokens": 16753,
+      "chat_output_tokens": 14710,
+      "chat_cost": 0.03360825,
+      "total_cost": 0.08863758999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 2911,
+          "output_tokens": 4516,
+          "cost": 0.00975975
+        },
+        "coverage_assessment": {
+          "input_tokens": 9188,
+          "output_tokens": 4265,
+          "cost": 0.010827
+        },
+        "note_improvement": {
+          "input_tokens": 4654,
+          "output_tokens": 5929,
+          "cost": 0.0130215
+        },
+        "section_embeddings": {
+          "tokens": 1467,
+          "cost": 2.934e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.3",
+      "last_updated": "2026-01-21T13:35:17.741448",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 2002,
+      "embedding_cost": 4.0039999999999996e-05,
+      "chat_input_tokens": 18648,
+      "chat_output_tokens": 14785,
+      "chat_cost": 0.034232,
+      "total_cost": 0.09427203999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4086,
+          "output_tokens": 4860,
+          "cost": 0.0107415
+        },
+        "coverage_assessment": {
+          "input_tokens": 9426,
+          "output_tokens": 3968,
+          "cost": 0.0102925
+        },
+        "note_improvement": {
+          "input_tokens": 5136,
+          "output_tokens": 5957,
+          "cost": 0.013198
+        },
+        "section_embeddings": {
+          "tokens": 2002,
+          "cost": 4.0039999999999996e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.4",
+      "last_updated": "2026-01-21T13:42:01.292228",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 2522,
+      "embedding_cost": 5.044e-05,
+      "chat_input_tokens": 19603,
+      "chat_output_tokens": 14415,
+      "chat_cost": 0.03373075,
+      "total_cost": 0.09378118999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4440,
+          "output_tokens": 4785,
+          "cost": 0.01068
+        },
+        "coverage_assessment": {
+          "input_tokens": 10029,
+          "output_tokens": 4066,
+          "cost": 0.01063925
+        },
+        "note_improvement": {
+          "input_tokens": 5134,
+          "output_tokens": 5564,
+          "cost": 0.0124115
+        },
+        "section_embeddings": {
+          "tokens": 2522,
+          "cost": 5.044e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.5",
+      "last_updated": "2026-01-21T13:50:16.107900",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 2143,
+      "embedding_cost": 4.286e-05,
+      "chat_input_tokens": 18843,
+      "chat_output_tokens": 13775,
+      "chat_cost": 0.03226075,
+      "total_cost": 0.09230360999999998,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4286,
+          "output_tokens": 5186,
+          "cost": 0.011443499999999999
+        },
+        "coverage_assessment": {
+          "input_tokens": 9199,
+          "output_tokens": 4098,
+          "cost": 0.010495750000000002
+        },
+        "note_improvement": {
+          "input_tokens": 5358,
+          "output_tokens": 4491,
+          "cost": 0.0103215
+        },
+        "section_embeddings": {
+          "tokens": 2143,
+          "cost": 4.286e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.6",
+      "last_updated": "2026-01-21T13:57:12.484292",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1603,
+      "embedding_cost": 3.206e-05,
+      "chat_input_tokens": 18371,
+      "chat_output_tokens": 14358,
+      "chat_cost": 0.03330875,
+      "total_cost": 0.09334081,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 3061,
+          "output_tokens": 4993,
+          "cost": 0.01075125
+        },
+        "coverage_assessment": {
+          "input_tokens": 9831,
+          "output_tokens": 3727,
+          "cost": 0.00991175
+        },
+        "note_improvement": {
+          "input_tokens": 5479,
+          "output_tokens": 5638,
+          "cost": 0.012645749999999999
+        },
+        "section_embeddings": {
+          "tokens": 1603,
+          "cost": 3.206e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.7",
+      "last_updated": "2026-01-21T14:04:55.801643",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1402,
+      "embedding_cost": 2.8040000000000003e-05,
+      "chat_input_tokens": 18836,
+      "chat_output_tokens": 14850,
+      "chat_cost": 0.034409,
+      "total_cost": 0.09443704,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4312,
+          "output_tokens": 5349,
+          "cost": 0.011775999999999998
+        },
+        "coverage_assessment": {
+          "input_tokens": 9442,
+          "output_tokens": 3546,
+          "cost": 0.009452499999999999
+        },
+        "note_improvement": {
+          "input_tokens": 5082,
+          "output_tokens": 5955,
+          "cost": 0.013180500000000001
+        },
+        "section_embeddings": {
+          "tokens": 1402,
+          "cost": 2.8040000000000003e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.8",
+      "last_updated": "2026-01-21T14:12:34.113087",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1724,
+      "embedding_cost": 3.448e-05,
+      "chat_input_tokens": 19007,
+      "chat_output_tokens": 14662,
+      "chat_cost": 0.03407575,
+      "total_cost": 0.09411022999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4236,
+          "output_tokens": 4649,
+          "cost": 0.010357000000000002
+        },
+        "coverage_assessment": {
+          "input_tokens": 9606,
+          "output_tokens": 4219,
+          "cost": 0.010839499999999998
+        },
+        "note_improvement": {
+          "input_tokens": 5165,
+          "output_tokens": 5794,
+          "cost": 0.01287925
+        },
+        "section_embeddings": {
+          "tokens": 1724,
+          "cost": 3.448e-05
+        }
+      }
+    },
+    {
+      "element_id": "3.9",
+      "last_updated": "2026-01-21T14:19:53.750365",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 2307,
+      "embedding_cost": 4.614e-05,
+      "chat_input_tokens": 18643,
+      "chat_output_tokens": 13496,
+      "chat_cost": 0.03165275,
+      "total_cost": 0.09169888999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4166,
+          "output_tokens": 4628,
+          "cost": 0.010297500000000001
+        },
+        "coverage_assessment": {
+          "input_tokens": 9405,
+          "output_tokens": 3682,
+          "cost": 0.00971525
+        },
+        "note_improvement": {
+          "input_tokens": 5072,
+          "output_tokens": 5186,
+          "cost": 0.01164
+        },
+        "section_embeddings": {
+          "tokens": 2307,
+          "cost": 4.614e-05
+        }
+      }
+    },
+    {
+      "element_id": "4.1",
+      "last_updated": "2026-01-21T16:55:39.799754",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 4704,
+      "embedding_cost": 9.408e-05,
+      "chat_input_tokens": 36054,
+      "chat_output_tokens": 29537,
+      "chat_cost": 0.06808750000000001,
+      "total_cost": 0.12818158000000002,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4213,
+          "output_tokens": 5537,
+          "cost": 0.012127250000000001
+        },
+        "coverage_assessment": {
+          "input_tokens": 14256,
+          "output_tokens": 6147,
+          "cost": 0.015857999999999997
+        },
+        "note_improvement": {
+          "input_tokens": 17585,
+          "output_tokens": 17853,
+          "cost": 0.04010225
+        },
+        "section_embeddings": {
+          "tokens": 4704,
+          "cost": 9.408e-05
+        }
+      }
+    },
+    {
+      "element_id": "4.2",
+      "last_updated": "2026-01-21T17:14:19.818026",
+      "perplexity_queries": 11,
+      "perplexity_cost": 0.05499999999999999,
+      "embedding_tokens": 3121,
+      "embedding_cost": 6.242e-05,
+      "chat_input_tokens": 9929,
+      "chat_output_tokens": 11288,
+      "chat_cost": 0.02505825,
+      "total_cost": 0.08012066999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4035,
+          "output_tokens": 5590,
+          "cost": 0.012188750000000002
+        },
+        "note_improvement": {
+          "input_tokens": 5894,
+          "output_tokens": 5698,
+          "cost": 0.012869499999999999
+        },
+        "section_embeddings": {
+          "tokens": 3121,
+          "cost": 6.242e-05
+        }
+      }
+    },
+    {
+      "element_id": "4.3",
+      "last_updated": "2026-01-21T17:29:49.571438",
+      "perplexity_queries": 11,
+      "perplexity_cost": 0.05499999999999999,
+      "embedding_tokens": 1910,
+      "embedding_cost": 3.82e-05,
+      "chat_input_tokens": 10294,
+      "chat_output_tokens": 9906,
+      "chat_cost": 0.022385500000000003,
+      "total_cost": 0.0774237,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4139,
+          "output_tokens": 5318,
+          "cost": 0.01167075
+        },
+        "note_improvement": {
+          "input_tokens": 6155,
+          "output_tokens": 4588,
+          "cost": 0.01071475
+        },
+        "section_embeddings": {
+          "tokens": 1910,
+          "cost": 3.82e-05
+        }
+      }
+    },
+    {
+      "element_id": "4.4",
+      "last_updated": "2026-01-21T19:56:05.084278",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 2245,
+      "embedding_cost": 4.49e-05,
+      "chat_input_tokens": 10345,
+      "chat_output_tokens": 11721,
+      "chat_cost": 0.026028250000000003,
+      "total_cost": 0.08607314999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4793,
+          "output_tokens": 5714,
+          "cost": 0.01262625
+        },
+        "note_improvement": {
+          "input_tokens": 5552,
+          "output_tokens": 6007,
+          "cost": 0.013402
+        },
+        "section_embeddings": {
+          "tokens": 2245,
+          "cost": 4.49e-05
+        }
+      }
+    },
+    {
+      "element_id": "4.5",
+      "last_updated": "2026-01-21T19:57:48.282028",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 2020,
+      "embedding_cost": 4.04e-05,
+      "chat_input_tokens": 10309,
+      "chat_output_tokens": 10372,
+      "chat_cost": 0.02332125,
+      "total_cost": 0.08336165,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4423,
+          "output_tokens": 5646,
+          "cost": 0.012397749999999999
+        },
+        "note_improvement": {
+          "input_tokens": 5886,
+          "output_tokens": 4726,
+          "cost": 0.010923500000000001
+        },
+        "section_embeddings": {
+          "tokens": 2020,
+          "cost": 4.04e-05
+        }
+      }
+    },
+    {
+      "element_id": "4.6",
+      "last_updated": "2026-01-21T19:59:19.214261",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1754,
+      "embedding_cost": 3.5079999999999996e-05,
+      "chat_input_tokens": 8970,
+      "chat_output_tokens": 10184,
+      "chat_cost": 0.0226105,
+      "total_cost": 0.08264558,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 3998,
+          "output_tokens": 5130,
+          "cost": 0.0112595
+        },
+        "note_improvement": {
+          "input_tokens": 4972,
+          "output_tokens": 5054,
+          "cost": 0.011351
+        },
+        "section_embeddings": {
+          "tokens": 1754,
+          "cost": 3.5079999999999996e-05
+        }
+      }
+    },
+    {
+      "element_id": "4.7",
+      "last_updated": "2026-01-21T20:00:20.679999",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1411,
+      "embedding_cost": 2.8219999999999997e-05,
+      "chat_input_tokens": 9576,
+      "chat_output_tokens": 7818,
+      "chat_cost": 0.018029999999999997,
+      "total_cost": 0.07805821999999998,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4606,
+          "output_tokens": 4724,
+          "cost": 0.0105995
+        },
+        "note_improvement": {
+          "input_tokens": 4970,
+          "output_tokens": 3094,
+          "cost": 0.0074305
+        },
+        "section_embeddings": {
+          "tokens": 1411,
+          "cost": 2.8219999999999997e-05
+        }
+      }
+    },
+    {
+      "element_id": "5.1",
+      "last_updated": "2026-01-22T07:53:25.343099",
+      "perplexity_queries": 27,
+      "perplexity_cost": 0.13500000000000004,
+      "embedding_tokens": 4373,
+      "embedding_cost": 8.746e-05,
+      "chat_input_tokens": 36720,
+      "chat_output_tokens": 22892,
+      "chat_cost": 0.054964000000000006,
+      "total_cost": 0.19005146000000006,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4982,
+          "output_tokens": 5490,
+          "cost": 0.0122255
+        },
+        "coverage_assessment": {
+          "input_tokens": 16589,
+          "output_tokens": 5964,
+          "cost": 0.01607525
+        },
+        "note_improvement": {
+          "input_tokens": 15149,
+          "output_tokens": 11438,
+          "cost": 0.02666325
+        },
+        "section_embeddings": {
+          "tokens": 4373,
+          "cost": 8.746e-05
+        }
+      }
+    },
+    {
+      "element_id": "5.2",
+      "last_updated": "2026-01-22T08:08:19.448020",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 2191,
+      "embedding_cost": 4.382e-05,
+      "chat_input_tokens": 14403,
+      "chat_output_tokens": 11610,
+      "chat_cost": 0.02682075,
+      "total_cost": 0.08686456999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4316,
+          "output_tokens": 4923,
+          "cost": 0.010925
+        },
+        "coverage_assessment": {
+          "input_tokens": 4831,
+          "output_tokens": 2495,
+          "cost": 0.00619775
+        },
+        "note_improvement": {
+          "input_tokens": 5256,
+          "output_tokens": 4192,
+          "cost": 0.009698000000000002
+        },
+        "section_embeddings": {
+          "tokens": 2191,
+          "cost": 4.382e-05
+        }
+      }
+    },
+    {
+      "element_id": "5.3",
+      "last_updated": "2026-01-22T08:22:15.551538",
+      "perplexity_queries": 8,
+      "perplexity_cost": 0.04,
+      "embedding_tokens": 3555,
+      "embedding_cost": 7.11e-05,
+      "chat_input_tokens": 26986,
+      "chat_output_tokens": 21889,
+      "chat_cost": 0.0505245,
+      "total_cost": 0.0905956,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4887,
+          "output_tokens": 4956,
+          "cost": 0.011133750000000001
+        },
+        "coverage_assessment": {
+          "input_tokens": 8537,
+          "output_tokens": 3803,
+          "cost": 0.009740249999999999
+        },
+        "note_improvement": {
+          "input_tokens": 13562,
+          "output_tokens": 13130,
+          "cost": 0.0296505
+        },
+        "section_embeddings": {
+          "tokens": 3555,
+          "cost": 7.11e-05
+        }
+      }
+    },
+    {
+      "element_id": "5.4",
+      "last_updated": "2026-01-22T10:20:30.697732",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 6739,
+      "embedding_cost": 0.00013478,
+      "chat_input_tokens": 32937,
+      "chat_output_tokens": 22868,
+      "chat_cost": 0.053970249999999984,
+      "total_cost": 0.11410502999999997,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4574,
+          "output_tokens": 4663,
+          "cost": 0.0104695
+        },
+        "coverage_assessment": {
+          "input_tokens": 12256,
+          "output_tokens": 4978,
+          "cost": 0.01302
+        },
+        "note_improvement": {
+          "input_tokens": 16107,
+          "output_tokens": 13227,
+          "cost": 0.03048075
+        },
+        "section_embeddings": {
+          "tokens": 6739,
+          "cost": 0.00013478
+        }
+      }
+    },
+    {
+      "element_id": "5.5",
+      "last_updated": "2026-01-22T10:34:27.840455",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 3915,
+      "embedding_cost": 7.83e-05,
+      "chat_input_tokens": 28885,
+      "chat_output_tokens": 22436,
+      "chat_cost": 0.05209325,
+      "total_cost": 0.11217155,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4459,
+          "output_tokens": 5035,
+          "cost": 0.01118475
+        },
+        "coverage_assessment": {
+          "input_tokens": 10570,
+          "output_tokens": 4824,
+          "cost": 0.0122905
+        },
+        "note_improvement": {
+          "input_tokens": 13856,
+          "output_tokens": 12577,
+          "cost": 0.028617999999999998
+        },
+        "section_embeddings": {
+          "tokens": 3915,
+          "cost": 7.83e-05
+        }
+      }
+    },
+    {
+      "element_id": "5.6",
+      "last_updated": "2026-01-22T10:53:57.786727",
+      "perplexity_queries": 34,
+      "perplexity_cost": 0.17000000000000007,
+      "embedding_tokens": 3507,
+      "embedding_cost": 7.014e-05,
+      "chat_input_tokens": 23820,
+      "chat_output_tokens": 17866,
+      "chat_cost": 0.041687,
+      "total_cost": 0.21175714000000007,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4623,
+          "output_tokens": 4967,
+          "cost": 0.01108975
+        },
+        "coverage_assessment": {
+          "input_tokens": 8945,
+          "output_tokens": 3452,
+          "cost": 0.009140249999999999
+        },
+        "note_improvement": {
+          "input_tokens": 10252,
+          "output_tokens": 9447,
+          "cost": 0.021456999999999997
+        },
+        "section_embeddings": {
+          "tokens": 3507,
+          "cost": 7.014e-05
+        }
+      }
+    },
+    {
+      "element_id": "5.7",
+      "last_updated": "2026-01-22T11:20:38.223732",
+      "perplexity_queries": 24,
+      "perplexity_cost": 0.12000000000000004,
+      "embedding_tokens": 3884,
+      "embedding_cost": 7.768e-05,
+      "chat_input_tokens": 25247,
+      "chat_output_tokens": 20696,
+      "chat_cost": 0.04770375,
+      "total_cost": 0.16778143000000004,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4588,
+          "output_tokens": 5328,
+          "cost": 0.011803000000000001
+        },
+        "coverage_assessment": {
+          "input_tokens": 8523,
+          "output_tokens": 3672,
+          "cost": 0.00947475
+        },
+        "note_improvement": {
+          "input_tokens": 12136,
+          "output_tokens": 11696,
+          "cost": 0.026426
+        },
+        "section_embeddings": {
+          "tokens": 3884,
+          "cost": 7.768e-05
+        }
+      }
+    },
+    {
+      "element_id": "5.8",
+      "last_updated": "2026-01-22T12:34:30.939660",
+      "perplexity_queries": 42,
+      "perplexity_cost": 0.2100000000000001,
+      "embedding_tokens": 2060,
+      "embedding_cost": 4.1200000000000005e-05,
+      "chat_input_tokens": 11675,
+      "chat_output_tokens": 9959,
+      "chat_cost": 0.022836750000000003,
+      "total_cost": 0.2328779500000001,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 3471,
+          "output_tokens": 3866,
+          "cost": 0.00859975
+        },
+        "coverage_assessment": {
+          "input_tokens": 4034,
+          "output_tokens": 1824,
+          "cost": 0.0046565
+        },
+        "note_improvement": {
+          "input_tokens": 4170,
+          "output_tokens": 4269,
+          "cost": 0.0095805
+        },
+        "section_embeddings": {
+          "tokens": 2060,
+          "cost": 4.1200000000000005e-05
+        }
+      }
+    },
+    {
+      "element_id": "5.9",
+      "last_updated": "2026-01-22T12:46:19.550399",
+      "perplexity_queries": 13,
+      "perplexity_cost": 0.06499999999999999,
+      "embedding_tokens": 6140,
+      "embedding_cost": 0.0001228,
+      "chat_input_tokens": 27539,
+      "chat_output_tokens": 21470,
+      "chat_cost": 0.04982475,
+      "total_cost": 0.11494755,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4401,
+          "output_tokens": 4460,
+          "cost": 0.010020250000000001
+        },
+        "coverage_assessment": {
+          "input_tokens": 7946,
+          "output_tokens": 3097,
+          "cost": 0.0081805
+        },
+        "note_improvement": {
+          "input_tokens": 15192,
+          "output_tokens": 13913,
+          "cost": 0.031624
+        },
+        "section_embeddings": {
+          "tokens": 6140,
+          "cost": 0.0001228
+        }
+      }
+    },
+    {
+      "element_id": "6.1",
+      "last_updated": "2026-01-22T13:13:56.079036",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 5373,
+      "embedding_cost": 0.00010746,
+      "chat_input_tokens": 33838,
+      "chat_output_tokens": 24590,
+      "chat_cost": 0.0576395,
+      "total_cost": 0.11774695999999998,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4624,
+          "output_tokens": 6116,
+          "cost": 0.013388
+        },
+        "coverage_assessment": {
+          "input_tokens": 12637,
+          "output_tokens": 5040,
+          "cost": 0.013239250000000001
+        },
+        "note_improvement": {
+          "input_tokens": 16577,
+          "output_tokens": 13434,
+          "cost": 0.031012249999999998
+        },
+        "section_embeddings": {
+          "tokens": 5373,
+          "cost": 0.00010746
+        }
+      }
+    },
+    {
+      "element_id": "6.10",
+      "last_updated": "2026-01-22T15:14:03.123640",
+      "perplexity_queries": 23,
+      "perplexity_cost": 0.11500000000000003,
+      "embedding_tokens": 5723,
+      "embedding_cost": 0.00011446000000000001,
+      "chat_input_tokens": 27905,
+      "chat_output_tokens": 23665,
+      "chat_cost": 0.05430625,
+      "total_cost": 0.16942071000000003,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4279,
+          "output_tokens": 5602,
+          "cost": 0.01227375
+        },
+        "coverage_assessment": {
+          "input_tokens": 9409,
+          "output_tokens": 4557,
+          "cost": 0.01146625
+        },
+        "note_improvement": {
+          "input_tokens": 14217,
+          "output_tokens": 13506,
+          "cost": 0.03056625
+        },
+        "section_embeddings": {
+          "tokens": 5723,
+          "cost": 0.00011446000000000001
+        }
+      }
+    },
+    {
+      "element_id": "6.11",
+      "last_updated": "2026-01-22T15:19:22.204669",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1161,
+      "embedding_cost": 2.3219999999999998e-05,
+      "chat_input_tokens": 14747,
+      "chat_output_tokens": 10282,
+      "chat_cost": 0.02425075,
+      "total_cost": 0.08427396999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4622,
+          "output_tokens": 4469,
+          "cost": 0.0100935
+        },
+        "coverage_assessment": {
+          "input_tokens": 5214,
+          "output_tokens": 2004,
+          "cost": 0.0053115
+        },
+        "note_improvement": {
+          "input_tokens": 4911,
+          "output_tokens": 3809,
+          "cost": 0.00884575
+        },
+        "section_embeddings": {
+          "tokens": 1161,
+          "cost": 2.3219999999999998e-05
+        }
+      }
+    },
+    {
+      "element_id": "6.12",
+      "last_updated": "2026-01-22T15:24:08.449419",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1126,
+      "embedding_cost": 2.252e-05,
+      "chat_input_tokens": 13808,
+      "chat_output_tokens": 11032,
+      "chat_cost": 0.025516,
+      "total_cost": 0.08553851999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4565,
+          "output_tokens": 4837,
+          "cost": 0.01081525
+        },
+        "coverage_assessment": {
+          "input_tokens": 4436,
+          "output_tokens": 2020,
+          "cost": 0.005149
+        },
+        "note_improvement": {
+          "input_tokens": 4807,
+          "output_tokens": 4175,
+          "cost": 0.00955175
+        },
+        "section_embeddings": {
+          "tokens": 1126,
+          "cost": 2.252e-05
+        }
+      }
+    },
+    {
+      "element_id": "6.2",
+      "last_updated": "2026-01-22T13:36:39.913981",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 2238,
+      "embedding_cost": 4.476e-05,
+      "chat_input_tokens": 14021,
+      "chat_output_tokens": 12115,
+      "chat_cost": 0.02773525,
+      "total_cost": 0.08778000999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4313,
+          "output_tokens": 5596,
+          "cost": 0.01227025
+        },
+        "coverage_assessment": {
+          "input_tokens": 4332,
+          "output_tokens": 2398,
+          "cost": 0.0058790000000000005
+        },
+        "note_improvement": {
+          "input_tokens": 5376,
+          "output_tokens": 4121,
+          "cost": 0.009585999999999999
+        },
+        "section_embeddings": {
+          "tokens": 2238,
+          "cost": 4.476e-05
+        }
+      }
+    },
+    {
+      "element_id": "6.3",
+      "last_updated": "2026-01-22T13:46:30.652284",
+      "perplexity_queries": 11,
+      "perplexity_cost": 0.05499999999999999,
+      "embedding_tokens": 5940,
+      "embedding_cost": 0.0001188,
+      "chat_input_tokens": 32114,
+      "chat_output_tokens": 26461,
+      "chat_cost": 0.06095049999999999,
+      "total_cost": 0.11606929999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4886,
+          "output_tokens": 5455,
+          "cost": 0.0121315
+        },
+        "coverage_assessment": {
+          "input_tokens": 10907,
+          "output_tokens": 4484,
+          "cost": 0.01169475
+        },
+        "note_improvement": {
+          "input_tokens": 16321,
+          "output_tokens": 16522,
+          "cost": 0.03712425
+        },
+        "section_embeddings": {
+          "tokens": 5940,
+          "cost": 0.0001188
+        }
+      }
+    },
+    {
+      "element_id": "6.4",
+      "last_updated": "2026-01-22T13:59:21.744976",
+      "perplexity_queries": 22,
+      "perplexity_cost": 0.11000000000000003,
+      "embedding_tokens": 4638,
+      "embedding_cost": 9.276e-05,
+      "chat_input_tokens": 33715,
+      "chat_output_tokens": 27375,
+      "chat_cost": 0.06317875,
+      "total_cost": 0.17327151000000002,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 8927,
+          "output_tokens": 9643,
+          "cost": 0.021517750000000002
+        },
+        "coverage_assessment": {
+          "input_tokens": 10737,
+          "output_tokens": 4771,
+          "cost": 0.012226250000000001
+        },
+        "note_improvement": {
+          "input_tokens": 14051,
+          "output_tokens": 12961,
+          "cost": 0.02943475
+        },
+        "section_embeddings": {
+          "tokens": 4638,
+          "cost": 9.276e-05
+        }
+      }
+    },
+    {
+      "element_id": "6.5",
+      "last_updated": "2026-01-22T14:07:59.695774",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 4098,
+      "embedding_cost": 8.196000000000001e-05,
+      "chat_input_tokens": 23817,
+      "chat_output_tokens": 20495,
+      "chat_cost": 0.04694425,
+      "total_cost": 0.10702620999999998,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4526,
+          "output_tokens": 5804,
+          "cost": 0.0127395
+        },
+        "coverage_assessment": {
+          "input_tokens": 8265,
+          "output_tokens": 3872,
+          "cost": 0.00981025
+        },
+        "note_improvement": {
+          "input_tokens": 11026,
+          "output_tokens": 10819,
+          "cost": 0.0243945
+        },
+        "section_embeddings": {
+          "tokens": 4098,
+          "cost": 8.196000000000001e-05
+        }
+      }
+    },
+    {
+      "element_id": "6.6",
+      "last_updated": "2026-01-22T14:19:55.107196",
+      "perplexity_queries": 24,
+      "perplexity_cost": 0.12000000000000004,
+      "embedding_tokens": 3037,
+      "embedding_cost": 6.0740000000000005e-05,
+      "chat_input_tokens": 27869,
+      "chat_output_tokens": 22807,
+      "chat_cost": 0.052581249999999996,
+      "total_cost": 0.17264199000000002,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 9280,
+          "output_tokens": 10152,
+          "cost": 0.022624
+        },
+        "coverage_assessment": {
+          "input_tokens": 8730,
+          "output_tokens": 3338,
+          "cost": 0.0088585
+        },
+        "note_improvement": {
+          "input_tokens": 9859,
+          "output_tokens": 9317,
+          "cost": 0.02109875
+        },
+        "section_embeddings": {
+          "tokens": 3037,
+          "cost": 6.0740000000000005e-05
+        }
+      }
+    },
+    {
+      "element_id": "6.7",
+      "last_updated": "2026-01-22T14:30:59.269171",
+      "perplexity_queries": 15,
+      "perplexity_cost": 0.075,
+      "embedding_tokens": 6582,
+      "embedding_cost": 0.00013164,
+      "chat_input_tokens": 30037,
+      "chat_output_tokens": 25307,
+      "chat_cost": 0.05812325,
+      "total_cost": 0.13325489000000001,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4351,
+          "output_tokens": 5736,
+          "cost": 0.01255975
+        },
+        "coverage_assessment": {
+          "input_tokens": 8964,
+          "output_tokens": 4235,
+          "cost": 0.010710999999999998
+        },
+        "note_improvement": {
+          "input_tokens": 16722,
+          "output_tokens": 15336,
+          "cost": 0.0348525
+        },
+        "section_embeddings": {
+          "tokens": 6582,
+          "cost": 0.00013164
+        }
+      }
+    },
+    {
+      "element_id": "6.8",
+      "last_updated": "2026-01-22T14:45:10.407960",
+      "perplexity_queries": 24,
+      "perplexity_cost": 0.12000000000000004,
+      "embedding_tokens": 6464,
+      "embedding_cost": 0.00012928,
+      "chat_input_tokens": 28692,
+      "chat_output_tokens": 22245,
+      "chat_cost": 0.05166300000000001,
+      "total_cost": 0.17179228000000005,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4404,
+          "output_tokens": 5161,
+          "cost": 0.011422999999999999
+        },
+        "coverage_assessment": {
+          "input_tokens": 9230,
+          "output_tokens": 4223,
+          "cost": 0.0107535
+        },
+        "note_improvement": {
+          "input_tokens": 15058,
+          "output_tokens": 12861,
+          "cost": 0.0294865
+        },
+        "section_embeddings": {
+          "tokens": 6464,
+          "cost": 0.00012928
+        }
+      }
+    },
+    {
+      "element_id": "6.9",
+      "last_updated": "2026-01-22T15:05:42.352227",
+      "perplexity_queries": 23,
+      "perplexity_cost": 0.11500000000000003,
+      "embedding_tokens": 9115,
+      "embedding_cost": 0.0001823,
+      "chat_input_tokens": 56568,
+      "chat_output_tokens": 49051,
+      "chat_cost": 0.11224400000000001,
+      "total_cost": 0.22742630000000003,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 8224,
+          "output_tokens": 12534,
+          "cost": 0.027124000000000002
+        },
+        "coverage_assessment": {
+          "input_tokens": 16975,
+          "output_tokens": 7863,
+          "cost": 0.01996975
+        },
+        "note_improvement": {
+          "input_tokens": 31369,
+          "output_tokens": 28654,
+          "cost": 0.06515024999999999
+        },
+        "section_embeddings": {
+          "tokens": 9115,
+          "cost": 0.0001823
+        }
+      }
+    },
+    {
+      "element_id": "7.1",
+      "last_updated": "2026-01-22T15:46:53.372199",
+      "perplexity_queries": 24,
+      "perplexity_cost": 0.12000000000000004,
+      "embedding_tokens": 8074,
+      "embedding_cost": 0.00016148,
+      "chat_input_tokens": 50504,
+      "chat_output_tokens": 42209,
+      "chat_cost": 0.097044,
+      "total_cost": 0.21720548000000006,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 5917,
+          "output_tokens": 11305,
+          "cost": 0.02408925
+        },
+        "coverage_assessment": {
+          "input_tokens": 17123,
+          "output_tokens": 7171,
+          "cost": 0.01862275
+        },
+        "note_improvement": {
+          "input_tokens": 27464,
+          "output_tokens": 23733,
+          "cost": 0.054332
+        },
+        "section_embeddings": {
+          "tokens": 8074,
+          "cost": 0.00016148
+        }
+      }
+    },
+    {
+      "element_id": "7.10",
+      "last_updated": "2026-01-22T17:50:00.485864",
+      "perplexity_queries": 33,
+      "perplexity_cost": 0.16500000000000006,
+      "embedding_tokens": 4690,
+      "embedding_cost": 9.38e-05,
+      "chat_input_tokens": 40999,
+      "chat_output_tokens": 35270,
+      "chat_cost": 0.08078975000000001,
+      "total_cost": 0.24588355000000006,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 9484,
+          "output_tokens": 12100,
+          "cost": 0.026571
+        },
+        "coverage_assessment": {
+          "input_tokens": 12989,
+          "output_tokens": 5893,
+          "cost": 0.015033250000000001
+        },
+        "note_improvement": {
+          "input_tokens": 18526,
+          "output_tokens": 17277,
+          "cost": 0.039185500000000005
+        },
+        "section_embeddings": {
+          "tokens": 4690,
+          "cost": 9.38e-05
+        }
+      }
+    },
+    {
+      "element_id": "7.11",
+      "last_updated": "2026-01-22T17:55:56.381811",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1776,
+      "embedding_cost": 3.552e-05,
+      "chat_input_tokens": 17214,
+      "chat_output_tokens": 13208,
+      "chat_cost": 0.0307195,
+      "total_cost": 0.09075501999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4777,
+          "output_tokens": 6574,
+          "cost": 0.01434225
+        },
+        "coverage_assessment": {
+          "input_tokens": 5836,
+          "output_tokens": 2128,
+          "cost": 0.0057150000000000005
+        },
+        "note_improvement": {
+          "input_tokens": 6601,
+          "output_tokens": 4506,
+          "cost": 0.01066225
+        },
+        "section_embeddings": {
+          "tokens": 1776,
+          "cost": 3.552e-05
+        }
+      }
+    },
+    {
+      "element_id": "7.12",
+      "last_updated": "2026-01-22T18:12:29.586889",
+      "perplexity_queries": 22,
+      "perplexity_cost": 0.11000000000000003,
+      "embedding_tokens": 8941,
+      "embedding_cost": 0.00017882,
+      "chat_input_tokens": 45726,
+      "chat_output_tokens": 38971,
+      "chat_cost": 0.08937350000000001,
+      "total_cost": 0.19955232000000003,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 9438,
+          "output_tokens": 10774,
+          "cost": 0.023907499999999998
+        },
+        "coverage_assessment": {
+          "input_tokens": 11934,
+          "output_tokens": 4982,
+          "cost": 0.012947499999999999
+        },
+        "note_improvement": {
+          "input_tokens": 24354,
+          "output_tokens": 23215,
+          "cost": 0.0525185
+        },
+        "section_embeddings": {
+          "tokens": 8941,
+          "cost": 0.00017882
+        }
+      }
+    },
+    {
+      "element_id": "7.2",
+      "last_updated": "2026-01-22T16:06:23.388894",
+      "perplexity_queries": 24,
+      "perplexity_cost": 0.12000000000000004,
+      "embedding_tokens": 10272,
+      "embedding_cost": 0.00020544,
+      "chat_input_tokens": 52996,
+      "chat_output_tokens": 43522,
+      "chat_cost": 0.10029300000000001,
+      "total_cost": 0.22049844000000005,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 9173,
+          "output_tokens": 11357,
+          "cost": 0.02500725
+        },
+        "coverage_assessment": {
+          "input_tokens": 17514,
+          "output_tokens": 8283,
+          "cost": 0.0209445
+        },
+        "note_improvement": {
+          "input_tokens": 26309,
+          "output_tokens": 23882,
+          "cost": 0.05434125
+        },
+        "section_embeddings": {
+          "tokens": 10272,
+          "cost": 0.00020544
+        }
+      }
+    },
+    {
+      "element_id": "7.3",
+      "last_updated": "2026-01-22T16:15:29.519219",
+      "perplexity_queries": 24,
+      "perplexity_cost": 0.12000000000000004,
+      "embedding_tokens": 5263,
+      "embedding_cost": 0.00010526,
+      "chat_input_tokens": 32207,
+      "chat_output_tokens": 26693,
+      "chat_cost": 0.06143775,
+      "total_cost": 0.18154301000000003,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4652,
+          "output_tokens": 6364,
+          "cost": 0.013891
+        },
+        "coverage_assessment": {
+          "input_tokens": 10638,
+          "output_tokens": 4304,
+          "cost": 0.0112675
+        },
+        "note_improvement": {
+          "input_tokens": 16917,
+          "output_tokens": 16025,
+          "cost": 0.03627925
+        },
+        "section_embeddings": {
+          "tokens": 5263,
+          "cost": 0.00010526
+        }
+      }
+    },
+    {
+      "element_id": "7.4",
+      "last_updated": "2026-01-22T16:44:55.013525",
+      "perplexity_queries": 34,
+      "perplexity_cost": 0.17000000000000007,
+      "embedding_tokens": 15488,
+      "embedding_cost": 0.00030975999999999996,
+      "chat_input_tokens": 83516,
+      "chat_output_tokens": 65256,
+      "chat_cost": 0.15139099999999997,
+      "total_cost": 0.32170076000000003,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 13229,
+          "output_tokens": 17664,
+          "cost": 0.038635249999999996
+        },
+        "coverage_assessment": {
+          "input_tokens": 26323,
+          "output_tokens": 10549,
+          "cost": 0.027678750000000002
+        },
+        "note_improvement": {
+          "input_tokens": 43964,
+          "output_tokens": 37043,
+          "cost": 0.08507699999999999
+        },
+        "section_embeddings": {
+          "tokens": 15488,
+          "cost": 0.00030975999999999996
+        }
+      }
+    },
+    {
+      "element_id": "7.5",
+      "last_updated": "2026-01-22T16:55:04.256357",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 3417,
+      "embedding_cost": 6.834000000000001e-05,
+      "chat_input_tokens": 32860,
+      "chat_output_tokens": 25577,
+      "chat_cost": 0.05936899999999999,
+      "total_cost": 0.11943733999999998,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4538,
+          "output_tokens": 5853,
+          "cost": 0.0128405
+        },
+        "coverage_assessment": {
+          "input_tokens": 11247,
+          "output_tokens": 4567,
+          "cost": 0.01194575
+        },
+        "note_improvement": {
+          "input_tokens": 17075,
+          "output_tokens": 15157,
+          "cost": 0.034582749999999995
+        },
+        "section_embeddings": {
+          "tokens": 3417,
+          "cost": 6.834000000000001e-05
+        }
+      }
+    },
+    {
+      "element_id": "7.6",
+      "last_updated": "2026-01-22T17:02:37.743176",
+      "perplexity_queries": 11,
+      "perplexity_cost": 0.05499999999999999,
+      "embedding_tokens": 4647,
+      "embedding_cost": 9.294000000000001e-05,
+      "chat_input_tokens": 25516,
+      "chat_output_tokens": 17653,
+      "chat_cost": 0.041685,
+      "total_cost": 0.09677793999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4816,
+          "output_tokens": 5657,
+          "cost": 0.012518
+        },
+        "coverage_assessment": {
+          "input_tokens": 10202,
+          "output_tokens": 4291,
+          "cost": 0.0111325
+        },
+        "note_improvement": {
+          "input_tokens": 10498,
+          "output_tokens": 7705,
+          "cost": 0.0180345
+        },
+        "section_embeddings": {
+          "tokens": 4647,
+          "cost": 9.294000000000001e-05
+        }
+      }
+    },
+    {
+      "element_id": "7.7",
+      "last_updated": "2026-01-22T17:08:49.379629",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 0,
+      "embedding_cost": 0.0,
+      "chat_input_tokens": 5967,
+      "chat_output_tokens": 6371,
+      "chat_cost": 0.01423375,
+      "total_cost": 0.07423374999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4384,
+          "output_tokens": 5790,
+          "cost": 0.012676
+        },
+        "coverage_assessment": {
+          "input_tokens": 1583,
+          "output_tokens": 581,
+          "cost": 0.00155775
+        }
+      }
+    },
+    {
+      "element_id": "7.8",
+      "last_updated": "2026-01-22T17:18:09.305848",
+      "perplexity_queries": 24,
+      "perplexity_cost": 0.12000000000000004,
+      "embedding_tokens": 0,
+      "embedding_cost": 0.0,
+      "chat_input_tokens": 6485,
+      "chat_output_tokens": 6595,
+      "chat_cost": 0.01481125,
+      "total_cost": 0.13481125000000005,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4706,
+          "output_tokens": 5822,
+          "cost": 0.0128205
+        },
+        "coverage_assessment": {
+          "input_tokens": 1779,
+          "output_tokens": 773,
+          "cost": 0.00199075
+        }
+      }
+    },
+    {
+      "element_id": "7.9",
+      "last_updated": "2026-01-22T17:33:32.896230",
+      "perplexity_queries": 24,
+      "perplexity_cost": 0.12000000000000004,
+      "embedding_tokens": 7662,
+      "embedding_cost": 0.00015324,
+      "chat_input_tokens": 45782,
+      "chat_output_tokens": 37509,
+      "chat_cost": 0.0864635,
+      "total_cost": 0.20661674000000002,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 8648,
+          "output_tokens": 10795,
+          "cost": 0.023752
+        },
+        "coverage_assessment": {
+          "input_tokens": 13804,
+          "output_tokens": 5554,
+          "cost": 0.014558999999999999
+        },
+        "note_improvement": {
+          "input_tokens": 23330,
+          "output_tokens": 21160,
+          "cost": 0.0481525
+        },
+        "section_embeddings": {
+          "tokens": 7662,
+          "cost": 0.00015324
+        }
+      }
+    },
+    {
+      "element_id": "8.1",
+      "last_updated": "2026-01-22T18:19:23.274355",
+      "perplexity_queries": 11,
+      "perplexity_cost": 0.05499999999999999,
+      "embedding_tokens": 3518,
+      "embedding_cost": 7.036e-05,
+      "chat_input_tokens": 23909,
+      "chat_output_tokens": 18159,
+      "chat_cost": 0.04229524999999999,
+      "total_cost": 0.09736560999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4490,
+          "output_tokens": 5543,
+          "cost": 0.0122085
+        },
+        "coverage_assessment": {
+          "input_tokens": 8592,
+          "output_tokens": 3391,
+          "cost": 0.00893
+        },
+        "note_improvement": {
+          "input_tokens": 10827,
+          "output_tokens": 9225,
+          "cost": 0.021156750000000002
+        },
+        "section_embeddings": {
+          "tokens": 3518,
+          "cost": 7.036e-05
+        }
+      }
+    },
+    {
+      "element_id": "8.2",
+      "last_updated": "2026-01-22T18:24:49.489971",
+      "perplexity_queries": 11,
+      "perplexity_cost": 0.05499999999999999,
+      "embedding_tokens": 2258,
+      "embedding_cost": 4.516e-05,
+      "chat_input_tokens": 14296,
+      "chat_output_tokens": 11778,
+      "chat_cost": 0.02713,
+      "total_cost": 0.08217516,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4395,
+          "output_tokens": 5318,
+          "cost": 0.011734749999999999
+        },
+        "coverage_assessment": {
+          "input_tokens": 4618,
+          "output_tokens": 1991,
+          "cost": 0.0051365000000000004
+        },
+        "note_improvement": {
+          "input_tokens": 5283,
+          "output_tokens": 4469,
+          "cost": 0.01025875
+        },
+        "section_embeddings": {
+          "tokens": 2258,
+          "cost": 4.516e-05
+        }
+      }
+    },
+    {
+      "element_id": "8.3",
+      "last_updated": "2026-01-22T18:35:11.776377",
+      "perplexity_queries": 23,
+      "perplexity_cost": 0.11500000000000003,
+      "embedding_tokens": 1721,
+      "embedding_cost": 3.4420000000000006e-05,
+      "chat_input_tokens": 18622,
+      "chat_output_tokens": 15529,
+      "chat_cost": 0.0357135,
+      "total_cost": 0.15074792000000004,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 8798,
+          "output_tokens": 10123,
+          "cost": 0.0224455
+        },
+        "coverage_assessment": {
+          "input_tokens": 4425,
+          "output_tokens": 2148,
+          "cost": 0.005402250000000001
+        },
+        "note_improvement": {
+          "input_tokens": 5399,
+          "output_tokens": 3258,
+          "cost": 0.00786575
+        },
+        "section_embeddings": {
+          "tokens": 1721,
+          "cost": 3.4420000000000006e-05
+        }
+      }
+    },
+    {
+      "element_id": "8.4",
+      "last_updated": "2026-01-22T18:40:23.689612",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 1508,
+      "embedding_cost": 3.016e-05,
+      "chat_input_tokens": 15942,
+      "chat_output_tokens": 11881,
+      "chat_cost": 0.0277475,
+      "total_cost": 0.08777766,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4745,
+          "output_tokens": 6157,
+          "cost": 0.01350025
+        },
+        "coverage_assessment": {
+          "input_tokens": 5227,
+          "output_tokens": 2179,
+          "cost": 0.00566475
+        },
+        "note_improvement": {
+          "input_tokens": 5970,
+          "output_tokens": 3545,
+          "cost": 0.0085825
+        },
+        "section_embeddings": {
+          "tokens": 1508,
+          "cost": 3.016e-05
+        }
+      }
+    },
+    {
+      "element_id": "8.5",
+      "last_updated": "2026-01-22T18:48:27.563505",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 7450,
+      "embedding_cost": 0.000149,
+      "chat_input_tokens": 30663,
+      "chat_output_tokens": 21825,
+      "chat_cost": 0.05131575,
+      "total_cost": 0.11146475,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4724,
+          "output_tokens": 5220,
+          "cost": 0.011621
+        },
+        "coverage_assessment": {
+          "input_tokens": 10481,
+          "output_tokens": 3785,
+          "cost": 0.010190250000000001
+        },
+        "note_improvement": {
+          "input_tokens": 15458,
+          "output_tokens": 12820,
+          "cost": 0.029504500000000003
+        },
+        "section_embeddings": {
+          "tokens": 7450,
+          "cost": 0.000149
+        }
+      }
+    },
+    {
+      "element_id": "8.6",
+      "last_updated": "2026-01-22T18:57:05.907248",
+      "perplexity_queries": 21,
+      "perplexity_cost": 0.10500000000000002,
+      "embedding_tokens": 603,
+      "embedding_cost": 1.2060000000000001e-05,
+      "chat_input_tokens": 13889,
+      "chat_output_tokens": 10387,
+      "chat_cost": 0.024246249999999997,
+      "total_cost": 0.12925831000000002,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4766,
+          "output_tokens": 5258,
+          "cost": 0.0117075
+        },
+        "coverage_assessment": {
+          "input_tokens": 3598,
+          "output_tokens": 1418,
+          "cost": 0.0037355
+        },
+        "note_improvement": {
+          "input_tokens": 5525,
+          "output_tokens": 3711,
+          "cost": 0.00880325
+        },
+        "section_embeddings": {
+          "tokens": 603,
+          "cost": 1.2060000000000001e-05
+        }
+      }
+    },
+    {
+      "element_id": "8.7",
+      "last_updated": "2026-01-22T19:03:27.813789",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 4118,
+      "embedding_cost": 8.236e-05,
+      "chat_input_tokens": 26116,
+      "chat_output_tokens": 16602,
+      "chat_cost": 0.039733000000000004,
+      "total_cost": 0.09981535999999999,
+      "operations": {
+        "note_generation": {
+          "input_tokens": 4824,
+          "output_tokens": 4752,
+          "cost": 0.01071
+        },
+        "coverage_assessment": {
+          "input_tokens": 10323,
+          "output_tokens": 3279,
+          "cost": 0.009138750000000001
+        },
+        "note_improvement": {
+          "input_tokens": 10969,
+          "output_tokens": 8571,
+          "cost": 0.01988425
+        },
+        "section_embeddings": {
+          "tokens": 4118,
+          "cost": 8.236e-05
+        }
+      }
+    },
+    {
+      "element_id": "8.8",
+      "last_updated": "2026-01-22T19:04:37.163496",
+      "perplexity_queries": 12,
+      "perplexity_cost": 0.05999999999999999,
+      "embedding_tokens": 0,
+      "embedding_cost": 0.0,
+      "chat_input_tokens": 0,
+      "chat_output_tokens": 0,
+      "chat_cost": 0.0,
+      "total_cost": 0.05999999999999999,
+      "operations": {}
     }
   ]
 }

@@ -18,7 +18,6 @@ import sys
 from pathlib import Path
 from typing import Dict, List, Optional
 from datetime import datetime
-import numpy as np
 
 # Add core directory to path
 core_dir = Path(__file__).parent.parent.parent
@@ -47,26 +46,14 @@ import os
 
 # Import utilities (handle both relative and absolute imports)
 try:
-    from .utils import LockFile, check_model_before_api_call, get_lock_path
+    from .utils import LockFile, check_model_before_api_call, get_lock_path, ensure_utf8_output
 except ImportError:
     # Fallback for direct script execution
     utils_path = Path(__file__).parent
     sys.path.insert(0, str(utils_path))
-    from utils import LockFile, check_model_before_api_call, get_lock_path
+    from utils import LockFile, check_model_before_api_call, get_lock_path, ensure_utf8_output
 
 SCRIPT_NAME = "query_existing_content"
-
-
-def cosine_similarity(vec1: List[float], vec2: List[float]) -> float:
-    """Calculate cosine similarity between two vectors."""
-    vec1 = np.array(vec1, dtype=np.float32)
-    vec2 = np.array(vec2, dtype=np.float32)
-    dot_product = np.dot(vec1, vec2)
-    norm1 = np.linalg.norm(vec1)
-    norm2 = np.linalg.norm(vec2)
-    if norm1 == 0 or norm2 == 0:
-        return 0.0
-    return float(dot_product / (norm1 * norm2))
 
 
 def search_existing_chunks(
@@ -102,47 +89,30 @@ def search_existing_chunks(
         print(f"  ERROR: Failed to generate embedding: {e}", file=sys.stderr)
         return []
     
-    # Query chunks from specified courses
     all_relevant_chunks = []
-    
+
     for course in courses:
         try:
-            # Fetch all chunks for this course
-            # Note: We fetch all and compute similarity manually because:
-            # 1. RPC function may not support multiple courses
-            # 2. We want to filter by course and compute similarity
-            result = supabase.table("chunks").select("*").eq("course", course).execute()
-            
+            result = supabase.rpc(
+                "match_chunks",
+                {
+                    "query_embedding": query_embedding,
+                    "match_course": course,
+                    "match_module": None,
+                    "match_threshold": similarity_threshold,
+                    "match_count": top_k
+                }
+            ).execute()
+
             if not result.data:
                 continue
-            
-            # Compute similarity for each chunk
+
             for chunk in result.data:
-                chunk_embedding = chunk.get("embedding")
-                if not chunk_embedding:
-                    continue
-                
-                # Handle different embedding formats
-                if isinstance(chunk_embedding, str):
-                    try:
-                        # Try parsing as JSON array
-                        import json
-                        chunk_embedding = json.loads(chunk_embedding)
-                    except:
-                        # Try parsing as space-separated or comma-separated
-                        chunk_embedding = [float(x) for x in chunk_embedding.replace('[', '').replace(']', '').split(',')]
-                
-                # Calculate cosine similarity
-                similarity = cosine_similarity(query_embedding, chunk_embedding)
-                
-                if similarity >= similarity_threshold:
-                    chunk_with_similarity = {
-                        **chunk,
-                        "similarity_score": similarity,
-                        "source_course": course
-                    }
-                    all_relevant_chunks.append(chunk_with_similarity)
-        
+                chunk["source_course"] = course
+                if "similarity" in chunk and "similarity_score" not in chunk:
+                    chunk["similarity_score"] = chunk.get("similarity")
+                all_relevant_chunks.append(chunk)
+
         except Exception as e:
             print(f"  WARNING: Failed to query course {course}: {e}", file=sys.stderr)
             continue
@@ -154,6 +124,7 @@ def search_existing_chunks(
 
 
 def main():
+    ensure_utf8_output()
     parser = argparse.ArgumentParser(description="Query existing CCVM/NEGP content for ERCI elements")
     parser.add_argument("--syllabus", required=True, help="Path to syllabus_elements.json")
     parser.add_argument("--output", required=True, help="Output JSON file path")

@@ -1,0 +1,975 @@
+{
+  "section": "3",
+  "last_updated": "2026-01-21T16:35:55.519055",
+  "assessments": {
+    "3.1": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T13:21:44.680907",
+      "assessment": {
+        "thoroughness_score": 95,
+        "thoroughness_feedback": "Les notes couvrent de manière très complète chacun des sous‑points requis (formulation de recommandations, collecte KYC, prise et saisie d'ordres, production de rapports, différences détail/institutionnel). Le niveau de détail est adapté au niveau cognitif « comprendre » tout en proposant des niveaux « appliquer » et « analyser » utiles pour la mise en pratique et l'examen. De nombreux exemples pratiques, scénarios d'analyse et cas concrets renforcent la compréhension. Les seules lacunes mineures concernent l'absence de références réglementaires précises et chiffrées (ex. articles/règles ou durées de conservation explicites), et un développement plus explicite sur les obligations de signalement aux autorités (quand et comment rapporter des incidents ou opérations suspectes).",
+        "clarity_score": 92,
+        "clarity_feedback": "La structure est logique et les concepts sont expliqués clairement avec un vocabulaire adapté à un public de candidats professionnels (références KYC/KYP, meilleure exécution, IPS, mandat). Les sous‑sections, points clés et exemples facilitent la lecture et la rétention. Quelques paragraphes sont denses et pourraient être allégés pour éviter toute ambiguïté (par ex. parties longues sur la gestion des erreurs et scénarios), mais globalement il n'y a pas de confusion conceptuelle et les distinctions importantes sont bien mises en évidence.",
+        "succinctness_score": 75,
+        "succinctness_feedback": "Le document est détaillé et pédagogique mais plutôt volumineux pour un élément d'examen ciblé. Il y a des redondances occasionnelles (rappel de KYC/KYP à plusieurs endroits) et des sections très développées qui pourraient être résumées sans perte d'information (par ex. développer des encadrés ou annexes pour les calculs et exemples détaillés). Pour l'usage examen/formation, l'ajout d'un résumé synthétique (cheat‑sheet) par section améliorerait l'efficacité.",
+        "overall_score": 89,
+        "overall_feedback": "Notes de très haute qualité, exhaustives et bien structurées, qui couvrent l'ensemble des attentes pédagogiques de l'élément 3.1 avec des exemples et scénarios pertinents. Pour atteindre l'excellence et une utilisation optimale en contexte d'examen et de conformité, il convient d'ajouter des références réglementaires précises, des outils synthétiques (fiches résumées, modèles de KYC/recommandation) et de condenser légèrement le texte principal pour gagner en lisibilité et concision.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Ajouter références réglementaires précises (par ex. NI 31-103, règles IIROC ou autres règles provinciales applicables, exigences CRM2) et indiquer exigences chiffrées concrètes (p. ex. durées de conservation des dossiers, délais de remise des confirmations, obligations de signalement d'opérations suspectes).",
+            "section": "Références réglementaires / Points de conformité"
+          },
+          {
+            "priority": "high",
+            "category": "examples",
+            "recommendation": "Inclure modèles concrets : un formulaire KYC complété d'exemple et un modèle de recommandation documentée (avec justification KYC+KYP, calculs d'impact des frais, divulgations). Ces annexes faciliteront l'apprentissage « appliquer ». ",
+            "section": "Collecte de renseignements sur le client (KYC) / Formulation de recommandations"
+          },
+          {
+            "priority": "medium",
+            "category": "succinctness",
+            "recommendation": "Ajouter une page de synthèse (cheat‑sheet) par sous‑point avec les éléments essentiels (checklist KYC, types d'ordres et implications, contenu minimal des confirmations/relevés, différences clefs détail/institutionnel). Réduire les redondances en renvoyant aux annexes pour exemples détaillés.",
+            "section": "Résumé de l'élément / Contenu détaillé"
+          },
+          {
+            "priority": "medium",
+            "category": "clarity",
+            "recommendation": "Alléger les paragraphes les plus denses et transformer certains passages en listes à puces (par ex. actions à entreprendre en cas d'erreur d'ordre, étapes de vérification d'autorité). Ajouter encadrés ‘À retenir’ pour points critiques (meilleure exécution, vulnérabilité client).",
+            "section": "Prendre et saisir des ordres / Analyser — Scénarios"
+          },
+          {
+            "priority": "low",
+            "category": "other",
+            "recommendation": "Préciser davantage les différences réglementes et pratiques pour les « investisseurs qualifiés/éligibles » et fournir exemples chiffrés et seuils (le cas échéant), afin de clarifier les exceptions au traitement typique des clients institutionnels.",
+            "section": "Différences entre clients de détail et institutionnels"
+          }
+        ],
+        "missing_sub_points": [],
+        "strengths": [
+          "Couverture complète et structurée de tous les sous‑points demandés.",
+          "Riche en exemples pratiques et scénarios d'analyse facilitant l'assimilation et la mise en application.",
+          "Bonne articulation entre KYC, KYP, convenance, prise d'ordres et reporting — logique pédagogique cohérente.",
+          "Inclut des étapes opérationnelles claires (gestion des erreurs, documentation, escalade) utiles en contexte réel.",
+          "Lien explicite avec d'autres éléments et risques de conformité (conflits d'intérêts, clients vulnérables)."
+        ]
+      },
+      "note_version": 2
+    },
+    "3.2": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T13:28:48.885810",
+      "assessment": {
+        "thoroughness_score": 92,
+        "thoroughness_feedback": "Les notes couvrent de manière détaillée tous les sous‑points exigés : répondre aux demandes, donner des propositions de prix, informations pré‑ordre et correction des erreurs. Chaque sous‑point est explicité (définitions, frontières entre information factuelle et conseil, obligations de supervision, tenue de dossiers, procédures pratiques) et illustré par des exemples et scénarios d’analyse. Le niveau de détail est adapté au niveau cognitif « comprendre » et inclut des éléments d’application et d’analyse utiles. Quelques éléments mineurs manquent ou pourraient être précisés pour atteindre l’exhaustivité parfaite : mentions explicites des délais réglementaires et des seuils chiffrés pour la notification aux régulateurs (les notes évoquent des « seuils » mais sans exemples chiffrés ni renvoi direct à des dispositions temporelles précises), et des références disciplinaires concrètes (résumés de décisions) qui sont annoncées mais non développées dans l’extrait (la note semble tronquée en fin de document).",
+        "clarity_score": 90,
+        "clarity_feedback": "La structure est logique (résumé, objectifs, contenu par sous‑point, exemples, scénarios), le langage est professionnel et accessible pour le public visé. Les distinctions clés (indicatif vs ferme, information factuelle vs conseil, obligations de supervision) sont bien formulées. Quelques passages très denses pourraient être simplifiés pour éviter des ambiguïtés potentielles (p.ex. formulations longues dans la section correction d’erreurs) et certaines phrases gagneraient à être reformulées pour faciliter la lecture rapide (bullet points supplémentaires ou encadrés « À retenir »). Globalement, les explications sont claires et pédagogiques.",
+        "succinctness_score": 70,
+        "succinctness_feedback": "L’ensemble est riche et informatif mais relativement long et parfois redondant — qualité utile pour la référence mais moins adaptée pour une révision rapide. Plusieurs idées sont répétées (supervision, documentation, transfert au représentant inscrit) et certaines listes pourraient être condensées en checklists ou tableaux. La note tronquée en fin suggère aussi que l’ensemble pourrait être mieux structuré pour tenir en pages ciblées destinées à l’examen (résumé + approfondissements séparés).",
+        "overall_score": 86,
+        "overall_feedback": "Très bonnes notes : complètes, bien structurées et pédagogiques. Elles répondent clairement aux exigences de l’élément 3.2 et fournissent des exemples et scénarios pertinents qui facilitent la compréhension. Pour atteindre l’excellence, ajouter des précisions réglementaires chiffrées (délais et seuils), des modèles de communication/lettres et un format plus condensé pour révisions rapides amélioreraient l’utilité pratique et la concision.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Ajouter des références réglementaires précises et des exemples chiffrés de seuils et délais (p.ex. obligations de notification au régulateur : délais usuels, montants seuils) et insérer des renvois vers NI 31‑103 et décisions disciplinaires cités avec résumés brefs.",
+            "section": "Références / Corriger les erreurs"
+          },
+          {
+            "priority": "high",
+            "category": "examples",
+            "recommendation": "Fournir modèles concrets : scripts types pour répondre aux clients (phrases acceptables/non acceptables), fiche modèle pour communication d’une proposition de prix (indication « indicatif/ferme », source, horodatage) et modèle de lettre/mail de notification d’erreur au client.",
+            "section": "1) Répondre aux demandes des clients / 2) Donner des propositions de prix / 4) Corriger les erreurs"
+          },
+          {
+            "priority": "medium",
+            "category": "succinctness",
+            "recommendation": "Créer un résumé exécutif d’une page et des checklists (pré‑ordre, critères KYC, procédure d’escalade d’erreur) pour révision rapide, et déplacer les détails et scénarios dans des annexes.",
+            "section": "Résumé de l'élément / Mettre en application"
+          },
+          {
+            "priority": "medium",
+            "category": "clarity",
+            "recommendation": "Simplifier et aérer certaines sections très denses (ex. la procédure en 9 étapes pour la correction d’erreurs) : convertir ces étapes en bullets numérotés concis et ajouter encadrés « À retenir » pour les points critiques.",
+            "section": "4) Corriger les erreurs"
+          },
+          {
+            "priority": "low",
+            "category": "structure",
+            "recommendation": "Indiquer clairement la frontière entre ce qui relève du non‑inscrit et ce qui doit systématiquement être transféré à l’inscrit, idéalement sous forme de tableau « Autorisé / Interdit / Transférer ».",
+            "section": "Décomposition des objectifs / Points clés"
+          }
+        ],
+        "missing_sub_points": [],
+        "strengths": [
+          "Couverture complète et détaillée des quatre sous‑points demandés.",
+          "Bonne organisation pédagogique (objectifs, décomposition, explicatif, exemples, scénarios d’analyse).",
+          "Exemples pratiques et scénarios réalistes facilitant l’application des règles.",
+          "Procédure de correction d’erreurs bien développée et orientée vers la conformité et la remédiation.",
+          "Mise en évidence pertinente des distinctions critiques (information vs conseil, prix indicatif vs ferme, rôle du courtier)."
+        ]
+      },
+      "note_version": 2
+    },
+    "3.3": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T13:35:17.742448",
+      "assessment": {
+        "thoroughness_score": 90,
+        "thoroughness_feedback": "Les notes couvrent de manière approfondie les trois notions demandées (fiducie, mandat, devoir fiduciaire) : définitions, obligations juridiques et pratiques, critères jurisprudentiels, exemples concrets canadiens, procédures opérationnelles, checklists et scénarios d’analyse. La profondeur est adaptée au niveau « comprendre » et dépasse souvent ce niveau en fournissant des éléments d’application et d’analyse pertinents. Quelques points mineurs manquent pour une exhaustivité parfaite : la note est tronquée (scénarios incomplets), il manque des références réglementaires précises de l’ACVM/IIROC/CIRO et des modèles types de clauses de mandat/procuration utiles pour la mise en œuvre pratique.",
+        "clarity_score": 90,
+        "clarity_feedback": "La rédaction est claire, structurée et adaptée au public visé : définitions nettes, rubriques logiques, listes « À retenir » et checklists facilitant la mémorisation. Les concepts juridiques sont expliqués en termes compréhensibles et illustrés par des exemples concrets et des références jurisprudentielles pertinentes. Quelques améliorations possibles : simplifier ou expliciter brièvement certains termes juridiques pour un public moins expérimenté et ajouter un tableau de comparaison synthétique pour éviter toute confusion entre les notions.",
+        "succinctness_score": 75,
+        "succinctness_feedback": "Le document est riche et généralement bien condensé compte tenu de la complexité du sujet, mais certaines parties répètent des idées similaires (plusieurs « À retenir » et répétitions entre sections Définitions/Obligations/Quand pertinents). La longueur est globalement justifiée mais gagnerait à être allégée par une synthèse visuelle (tableau/comparatif) et par la consolidation des points redondants. La présence de scénarios détaillés est utile mais devrait être complétée et, pour la partie « comprendre », quelques éléments d’application pourraient être déplacés vers des annexes ou encadrés séparés.",
+        "overall_score": 86,
+        "overall_feedback": "Notes de haute qualité : complètes, bien structurées et pédagogiquement solides pour l’élément 3.3. Elles répondent clairement aux objectifs d’apprentissage et fournissent des outils pratiques (checklists, procédures, jurisprudence). Pour atteindre l’excellence, il faut compléter la partie tronquée (scénarios), ajouter références réglementaires plus précises et offrir modèles/templates concrets et une synthèse comparative pour plus d’efficacité et de concision.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Compléter et finaliser les scénarios tronqués (scénario B et suivants) en fournissant analyses modèles et conclusions claires (identification du devoir fiduciaire, manquements, mesures disciplinaires possibles).",
+            "section": "6) Analyser — Scénarios et analyses modèles"
+          },
+          {
+            "priority": "high",
+            "category": "examples",
+            "recommendation": "Ajouter des modèles concrets : exemples de libellés types pour mandat de gestion discrétionnaire, procuration (POA) et clauses clés d’un acte de fiducie, avec indications sur les éléments à vérifier (portée, durée, révocation).",
+            "section": "4) Mettre en application — procédures et bonnes pratiques"
+          },
+          {
+            "priority": "medium",
+            "category": "thoroughness",
+            "recommendation": "Intégrer références réglementaires et disciplinaires précises (articles/règles IIROC/CIRO/autorités provinciales, décisions disciplinaires récentes liées à devoir fiduciaire, KYC et comptes discrétionnaires) pour lier le contenu aux obligations réglementaires actuelles.",
+            "section": "1) Définitions et distinctions fondamentales; 3) Quand ces notions sont pertinentes"
+          },
+          {
+            "priority": "medium",
+            "category": "clarity",
+            "recommendation": "Ajouter un tableau comparatif synthétique (1‑page) mettant côte à côte fiducie / mandat / devoir fiduciaire : définition, source juridique, obligations clés, indicateurs factuels, exemples typiques et risques disciplinaires.",
+            "section": "Résumé de l'élément (synthèse) / 1) Définitions et distinctions fondamentales"
+          },
+          {
+            "priority": "low",
+            "category": "succinctness",
+            "recommendation": "Condenser les redondances « À retenir » en une seule « boîte de synthèse » par section et déplacer les détails d’application très opérationnels en annexes ou encadrés séparés pour alléger le corps principal.",
+            "section": "Toutes (notamment sections 1–4)"
+          }
+        ],
+        "missing_sub_points": [
+          "Scénarios incomplets (note tronquée) — analyses modèles non terminées",
+          "Références réglementaires détaillées (IIROC/CIRO/articles spécifiques, décisions disciplinaires précises)",
+          "Modèles types de mandat/procuration/clauses d’acte de fiducie (libellés pratiques)"
+        ],
+        "strengths": [
+          "Couverture complète et structurée des définitions, obligations et distinctions entre fiducie, mandat et devoir fiduciaire.",
+          "Lien clair avec obligations réglementaires (KYC, adéquation, divulgation des conflits) et risques disciplinaires.",
+          "Outils pratiques fournis : checklists, procédures avant/pendant/après, et références jurisprudentielles pertinentes.",
+          "Langage clair, nombreuses « À retenir » facilitant la mémorisation et l’application pratique."
+        ]
+      },
+      "note_version": 2
+    },
+    "3.4": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T13:42:01.293238",
+      "assessment": {
+        "thoroughness_score": 92,
+        "thoroughness_feedback": "Les notes couvrent de façon très complète l’ensemble des sous‑points demandés : produits et services, types et structures de comptes, limites et restrictions, frais et structure de rémunération, et fonctionnement opérationnel du compte. Le document fournit une checklist pratique, un modèle de fiche de divulgation, des exemples chiffrés (impact des frais, calcul marge), des procédures opérationnelles (vérification des transferts) et renvoie à la jurisprudence pertinente (Re Roland). La profondeur est adaptée au niveau \"comprendre\" et dépasse même ce niveau par des éléments \"appliquer/analyser\" (scénarios, scripts, calculs). Quelques précisions opérationnelles courantes manquent (voir section \"missing_sub_points\"), mais elles n’affectent pas la couverture principale.",
+        "clarity_score": 90,
+        "clarity_feedback": "Le contenu est bien structuré (synthèse, objectifs, contenu détaillé, modèles pratiques) et le langage est adapté au public visé (candidats ERCI / professionnels). Les idées sont exposées de façon logique et les points clés sont clairement identifiés. Quelques phrases longues et l’emploi occasionnel de jargon technique pourraient être simplifiés pour des lecteurs à faible littératie financière ; il serait utile de définir dès l’introduction certains acronymes et termes techniques ou d’ajouter des encadrés \"en termes simples\".",
+        "succinctness_score": 78,
+        "succinctness_feedback": "Les notes sont informatives et bien organisées mais assez longues — ce qui est acceptable vu l’étendue du sujet. On constate néanmoins des redondances (références répétées à Re Roland, répétition entre checklist et fiche de divulgation) et un chevauchement entre la synthèse et le contenu détaillé. Quelques éléments très détaillés (scripts, multipoints d’exemples) pourraient être placés en annexe pour alléger le corps principal sans perte d’information.",
+        "overall_score": 88,
+        "overall_feedback": "Document de haute qualité : très complet, clair et professionnel. Répond pleinement à l’élément 3.4 avec des outils pratiques (checklist, modèle de fiche, scripts). Pour atteindre l’excellence pédagogique, il conviendrait de condenser légèrement le texte principal, ajouter quelques précisions opérationnelles manquantes et prévoir des résumés simplifiés pour les clients ou candidats à faible littératie financière.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Ajouter une sous‑section explicite sur les mécanismes opérationnels quotidiens du compte : fonds de règlement / sweep accounts (placement des liquidités non investies), réinvestissement automatique des dividendes (DRIP), traitement des dividendes/intérêts et tenue d’un cash sweep.",
+            "section": "Contenu détaillé -> 4) Fonctionnement du compte"
+          },
+          {
+            "priority": "high",
+            "category": "clarity",
+            "recommendation": "Inclure un encadré «En termes simples» ou des résumés de 2–3 phrases au début de chaque grande section (produits, frais, fonctionnement) pour rendre l’information accessible aux clients ou candidats à faible littératie financière ; définir tous les acronymes à la première occurrence.",
+            "section": "Synthèse / Décomposition des objectifs"
+          },
+          {
+            "priority": "medium",
+            "category": "succinctness",
+            "recommendation": "Réduire les redondances en déplaçant les scripts détaillés, calculs longue durée et exemples chiffrés vers une annexe ou un appendice; conserver dans le corps principal un ou deux exemples synthétiques illustratifs.",
+            "section": "Mettre en application / Script de communication"
+          },
+          {
+            "priority": "medium",
+            "category": "examples",
+            "recommendation": "Ajouter 2–3 scénarios concrets préremplis illustrant l’impact des frais et de la structure (ex. jeune investisseur, épargnant revenu, client sur marge) pour aider à l’application pratique par les candidats.",
+            "section": "Mettre en application (exemples pratiques)"
+          },
+          {
+            "priority": "low",
+            "category": "other",
+            "recommendation": "Inclure une brève section listant les obligations de divulgation réglementaires précises (références d’articles ou de politiques IIROC/OSCRCVM applicables) pour faciliter la conformité et la révision réglementaire.",
+            "section": "Rôles et priorités de la divulgation / Points d’attention"
+          }
+        ],
+        "missing_sub_points": [
+          "Mécanismes de réinvestissement automatique (DRIP) et traitement des dividendes/intérêts",
+          "Fonctionnement des fonds en espèces / sweep accounts pour liquidités non investies",
+          "Séparation plus explicite des rôles et obligations du dépositaire/garde (segregation of assets) vs courtier",
+          "Exemples d’impact fiscal détaillés comparant comptes enregistrés vs non‑enregistrés (plus d’exemples chiffrés)"
+        ],
+        "strengths": [
+          "Couverture exhaustive des sous‑points demandés (produits, comptes, limites, frais, fonctionnement).",
+          "Documents pratiques inclus : checklist, fiche de divulgation modèle, scripts et procédures de vérification.",
+          "Exemples chiffrés pertinents montrant l’impact des frais et calculs de marge.",
+          "Structure logique et navigation aisée entre synthèse, détails et outils applicables.",
+          "Références à la jurisprudence et aux exigences réglementaires pertinentes (Re Roland, IIROC/OCRCVM) qui renforcent la crédibilité."
+        ]
+      },
+      "note_version": 2
+    },
+    "3.5": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T13:50:16.110095",
+      "assessment": {
+        "thoroughness_score": 92,
+        "thoroughness_feedback": "Les notes couvrent de manière très complète les sous‑points requis : gestion de portefeuille (mandats discrétionnaires), comptes sans conseils (exécution seule, accès électronique direct), comptes avec conseils (advisory non discrétionnaire), comptes gérés, et services de courtage et de rapports (confirmations, relevés, rapports de performance). Les obligations réglementaires, la documentation (KYC, mandat), la supervision (Règle 1404, 2303) et les risques clés sont traités. Les nombreux exemples pratiques et scénarios d’analyse renforcent la couverture et sont adaptés au niveau « connaître » et aux objectifs d’application/analyse indiqués. Points mineurs manquants ou peu développés : précisions normatives additionnelles (numéros d’instruments nationaux pertinents, définitions exactes si nécessaire), détails méthodologiques sur le calcul de la performance (p. ex. time‑weighted vs money‑weighted) et conditions précises dans lesquelles l’évaluation de la convenance est limitée pour l’accès électronique direct. Globalement, la profondeur est appropriée et excède les attentes pour le niveau cognitif.",
+        "clarity_score": 90,
+        "clarity_feedback": "Le texte est bien structuré (sommaire, objectifs, contenu détaillé, scénarios), les concepts sont expliqués clairement et le vocabulaire est adapté à un candidat visant la réglementation des valeurs mobilières. Les distinctions entre les types de comptes sont présentées de façon logique et les exemples illustrent bien les points clés. Quelques formulations pourraient être affinées pour éviter toute ambiguïté (par ex. préciser quand exactement la « requalification » opère — fréquence/type de communication — et expliciter certaines règles citées uniquement par numéro pour un lecteur qui ne connaît pas leur portée). L’usage occasionnel d’anglicismes (advisory, wrap account) est acceptable mais pourrait être systématiquement accompagné d’une définition en français pour la clarté.",
+        "succinctness_score": 75,
+        "succinctness_feedback": "Les notes sont complètes mais relativement volumineuses; plusieurs idées sont répétées (par ex. obligations de convenance et supervision revenant dans plusieurs sections). Pour un document de révision/examen, la densité d’information est bonne mais gagnerait à être condensée : un tableau synthétique récapitulant types de comptes, responsabilités du courtier, exigences documentaires et exemple d’action requise serait utile. Certaines sections détaillées (scénarios d’analyse) sont longues — utiles pour l’apprentissage mais peuvent nuire à la concision recherchée pour une fiche « connaître ».",
+        "overall_score": 87,
+        "overall_feedback": "Notes de haute qualité : exhaustives, bien organisées et pédagogiquement solides pour l’élément 3.5. Elles répondent aux exigences de contenu et fournissent des exemples et scénarios pertinents. Pour atteindre l’excellence, il faut renforcer la concision pour l’usage examen et ajouter quelques précisions normatives et méthodologiques ciblées.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Ajouter références réglementaires précises et pertinentes (numéros d'Instruments Nationaux, règles OCRCVM correspondantes et courts extraits/explications) pour chaque obligation citée afin que le candidat puisse retrouver la règle exacte et comprendre l'autorité normative.",
+            "section": "Sommaire exécutif / Références"
+          },
+          {
+            "priority": "high",
+            "category": "clarity",
+            "recommendation": "Inclure un tableau synthétique (1 page) résumant pour chaque type de compte : définition, responsabilités du courtier, obligations documentaires (KYC, mandat), exigence de convenance, exemples typiques et risque majeur, afin de faciliter mémorisation et révision.",
+            "section": "Sommaire exécutif"
+          },
+          {
+            "priority": "medium",
+            "category": "succinctness",
+            "recommendation": "Réduire les redondances en regroupant les obligations transversales (KYC, tenue de dossiers, conservation) dans une section unique « obligations communes » et en renvoyant depuis les sections spécifiques aux comptes.",
+            "section": "Contenu détaillé (sections 1–5)"
+          },
+          {
+            "priority": "medium",
+            "category": "examples",
+            "recommendation": "Ajouter un exemple chiffré de calcul de performance (au moins un time‑weighted et un money‑weighted) avec explication de quand chaque méthode est appropriée, et un exemple de divulgation de frais détaillé pour un compte géré.",
+            "section": "Services de courtage et rapports / Calculs"
+          },
+          {
+            "priority": "low",
+            "category": "structure",
+            "recommendation": "Terminer par une 'checklist examen' concise (5–10 points) reprenant définitions-clés, obligations obligatoires et pièges à éviter pour usage rapide lors de la préparation à l'examen.",
+            "section": "Points d'attention pour l'examen"
+          }
+        ],
+        "missing_sub_points": [],
+        "strengths": [
+          "Couverture complète de tous les types de comptes exigés (exécution seule, avec conseils, gérés, accès électronique, courtage/rapports).",
+          "Bon équilibre entre explication théorique, obligations réglementaires, contrôles et risques clients.",
+          "Multiples exemples pratiques et scénarios d’analyse qui aident à transférer la connaissance à des cas concrets.",
+          "Structure logique et pédagogique (sommaire, objectifs, contenu détaillé, application, scénarios).",
+          "Références aux règles de supervision et à la responsabilité du courtier, utile pour le contexte réglementaire."
+        ]
+      },
+      "note_version": 2
+    },
+    "3.6": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T13:57:12.486455",
+      "assessment": {
+        "thoroughness_score": 90,
+        "thoroughness_feedback": "Les notes couvrent de manière très complète les services listés : négociation/exécution, cotations/market making, prise ferme (underwriting), services M&A, recherche spécialisée, prêts de titres et autres services institutionnels (prime brokerage, clearing, transition, repo). Pour le niveau cognitif « connaître », la profondeur est appropriée : définitions, risques, modes de rémunération, exemples pratiques et calculs sont fournis. Elles ajoutent aussi des liens vers la réglementation pertinente. La seule limitation notable est que le document fourni est tronqué en fin de texte (la seconde partie du scénario 2 et la conclusion semblent manquantes), ce qui empêche d'évaluer l'intégralité des sections d'analyse. Par ailleurs, quelques développements mineurs (p. ex. précisions sur la ré-hypothèque dans le prime brokerage ou sur les mécanismes précis de règlement/compensation pour certains produits) pourraient compléter l'exhaustivité mais ne sont pas indispensables pour le niveau « connaître ». ",
+        "clarity_score": 90,
+        "clarity_feedback": "La structure est logique et lisible : résumé, fiche rapide, objectifs, contenu détaillé par sous‑point, liens réglementaires, points d'attention et exemples pratiques. Le langage est adapté au public institutionnel/candidat à l'examen (termes techniques définis et usage d'exemples chiffrés). Les sections principales sont bien distinctes et les notions clés (risques, rémunération, obligations réglementaires) sont mises en évidence. Quelques abréviations et anglicismes apparaissent (ex. VWAP, TWAP, bought deal) sans toujours être définis inline — ajouter un glossaire court éviterait toute ambiguïté pour certains candidats. La coupure du texte empêche la lecture complète de l'analyse finale, ce qui altère légèrement la clarté globale du document complet.",
+        "succinctness_score": 80,
+        "succinctness_feedback": "Le document équilibre bien détail et concision : il propose une fiche synthétique utile pour la révision rapide puis un développement plus complet. Toutefois, certaines redondances existent entre la fiche rapide et les sections développées (répétition des risques et rémunérations). Quelques paragraphes sont techniquement denses et pourraient être condensés en tableaux ou bullets pour gagner en lisibilité rapide. Globalement, la longueur est acceptable pour l'élément évalué, mais un résumé one‑page additionnel et un glossaire permettraient d'améliorer la concision perçue sans perdre de contenu.",
+        "overall_score": 88,
+        "overall_feedback": "Notes de haute qualité : complètes, bien structurées et adaptées au niveau « connaître ». Elles fournissent définitions, risques, modes de rémunération, exemples chiffrés et liens réglementaires pertinents. Points à corriger en priorité : reconstituer la partie tronquée du document, ajouter références réglementaires plus précises (articles/numéros) et un bref glossaire/one‑pager pour améliorer accessibilité et concision.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Restaurer/completer la portion tronquée du document (fin du scénario 2, conclusions et toute section manquante) afin d'assurer que l'analyse et les scénarios d'exercice sont complets.",
+            "section": "Analyse / Scénarios (fin du document)"
+          },
+          {
+            "priority": "high",
+            "category": "other",
+            "recommendation": "Ajouter références réglementaires précises (numéros d'articles, titres de notices CSA, décisions disciplinaires CIRO/IIROC avec dates) pour permettre une révision ciblée et des vérifications rapides.",
+            "section": "Liens avec d'autres éléments / Références réglementaires"
+          },
+          {
+            "priority": "medium",
+            "category": "clarity",
+            "recommendation": "Inclure un court glossaire des acronymes et termes clés (VWAP, TWAP, bought deal, soft dollars, rehypothecation) pour éviter toute ambiguïté pour les candidats moins familiers.",
+            "section": "Définitions / Fiche rapide"
+          },
+          {
+            "priority": "medium",
+            "category": "succinctness",
+            "recommendation": "Ajouter une one‑page summary (tableau ou encadré) récapitulant pour chaque service : définition, principaux risques, mode de rémunération et exemple chiffré. Réduire les redondances entre la fiche rapide et les sections détaillées.",
+            "section": "Résumé synthétique (fiche rapide) et Contenu détaillé"
+          },
+          {
+            "priority": "low",
+            "category": "examples",
+            "recommendation": "Compléter par 3-5 questions pratiques à l'examen (QCM ou cas courts) liées aux sous‑points afin d'entraîner l'application simple des connaissances acquises.",
+            "section": "Points d'attention / Mettre en application"
+          }
+        ],
+        "missing_sub_points": [
+          "Fin du document tronquée (suite du scénario 2 et conclusion manquantes)",
+          "Références réglementaires précises (numéros d'articles / décisions disciplinaires spécifiques) — uniquement des références générales fournies"
+        ],
+        "strengths": [
+          "Couverture large et détaillée des services institutionnels requis par l'élément 3.6",
+          "Bonne structuration : résumé, fiche rapide, objectifs, contenu détaillé, exemples et calculs",
+          "Exemples pratiques et calculs chiffrés utiles pour la compréhension et l'épreuve",
+          "Liens pertinents avec la réglementation canadienne et points d'attention orientés examen"
+        ]
+      },
+      "note_version": 2
+    },
+    "3.7": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T14:04:55.802809",
+      "assessment": {
+        "thoroughness_score": 92,
+        "thoroughness_feedback": "Les notes couvrent de manière très complète les sous‑points demandés. Elles fournissent une définition opérationnelle claire de la « pertinence du compte », distinguent les principaux types de comptes (conseil, discrétionnaire, exécution‑only, enregistrés, joints, mandataires, corporatifs, institutionnels), expliquent quand réaliser l’évaluation (ouverture, avant recommandation, périodiquement, événements déclencheurs), et présentent les implications pratiques et réglementaires (NI 31‑103, Companion Policy, consultations ACVM/CFR). Le contenu pratique (checklist, modèle de formulaire KYC, périodicité recommandée, scénarios, exemples chiffrés) permet l’application et l’analyse. Quelques points mineurs non traités en profondeur : traitement des comptes omnibus/introducing brokers et aspects transfrontaliers, et références d’articles/paragraphe précis dans NI 31‑103 et règles SRO. Globalement, la profondeur est appropriée pour le niveau « comprendre » tout en offrant des éléments d’application pertinents.",
+        "clarity_score": 90,
+        "clarity_feedback": "La structure est logique (résumé, objectifs, contenu détaillé, outils pratiques, scénarios), le langage est professionnel et adapté au public visé. Les concepts clés (KYC, périodicité, exécution‑only vs conseil, vulnérabilité) sont expliqués simplement et illustrés par des exemples concrets. Quelques paragraphes sont longs et pourraient être segmentés pour faciliter la lecture rapide; la note tronquée à la fin devrait être complétée pour éviter toute ambiguïté sur les références finales. Dans l’ensemble, clarté élevée et faible risque de confusion pour un candidat de niveau « comprendre ».",
+        "succinctness_score": 78,
+        "succinctness_feedback": "Le document est détaillé et pragmatique, mais relativement long. Certaines informations sont répétées (p. ex. éléments KYC et checklist se recoupent) et quelques sections pourraient être condensées sans perte d’information (exemples multiples présentant des variantes proches). La présence d’outils pratiques compense la longueur, mais pour un format pédagogique il serait utile d’avoir un résumé exécutif / fiche synthèse et une version « quick reference » pour révision avant examen.",
+        "overall_score": 88,
+        "overall_feedback": "Notes de grande qualité, bien alignées sur l’élément 3.7. Elles fournissent à la fois le cadre réglementaire, une définition opérationnelle, des étapes pratiques, des outils réutilisables et des scénarios d’analyse. Pour atteindre l’excellence, il conviendrait d’ajouter quelques précisions réglementaires pointues, de condenser certaines sections et d’inclure modèles/phrases types et schémas décisionnels facilitant l’usage sur le terrain.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Ajouter des références précises (articles/paragraphe) de NI 31‑103, du Companion Policy 31‑103CP et des règles pertinentes des SRO (IIROC, MFDA) ainsi que résumés des propositions clés du CFR pour permettre des vérifications juridiques rapides.",
+            "section": "Synthèse réglementaire / références"
+          },
+          {
+            "priority": "high",
+            "category": "clarity",
+            "recommendation": "Inclure un résumé exécutif d'une page (3–5 points clés) et une table de correspondance simple (quand agir / quel document / preuve requise) pour faciliter la révision et la compréhension rapide.",
+            "section": "Résumé de l'élément / Contenu détaillé"
+          },
+          {
+            "priority": "medium",
+            "category": "succinctness",
+            "recommendation": "Rationaliser les exemples en regroupant les scénarios proches et en conservant 2–3 cas illustratifs clés, puis déplacer les variantes en annexe afin de réduire la redondance en lecture principale.",
+            "section": "Exemples pratiques & D — Exemples pratiques conservés"
+          },
+          {
+            "priority": "medium",
+            "category": "examples",
+            "recommendation": "Fournir modèles concrets (texte d'attestation exécution‑only, phrase de refus standardisée, script de vérification pour clients vulnérables) et un exemple de fiche de justification écrite pour une recommandation risquée.",
+            "section": "Mettre en application — modèles, checklists et exemples pratiques"
+          },
+          {
+            "priority": "low",
+            "category": "other",
+            "recommendation": "Préciser le traitement des situations moins courantes : comptes omnibus/introducing brokers, comptes cross‑border et seuils quantitatifs standards pour ‘haut risque’ (par ex. définir clairement l’usage du seuil de volatilité >15%).",
+            "section": "1) Évaluation de la pertinence pour différents comptes / 2) Impacts réglementaires et pratiques"
+          }
+        ],
+        "missing_sub_points": [],
+        "strengths": [
+          "Définition opérationnelle claire et pragmatique de la « pertinence du compte »",
+          "Outils pratiques détaillés (checklist, modèle de formulaire, périodicité recommandée)",
+          "Nombreux exemples et scénarios concrets facilitant l’application",
+          "Lien explicite avec le cadre réglementaire canadien (NI 31‑103, Companion Policy, ACVM/CFR)",
+          "Orientation pratique pour la mise en œuvre en entreprise (politiques, automatisation, contrôles)"
+        ]
+      },
+      "note_version": 2
+    },
+    "3.8": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T14:12:34.114214",
+      "assessment": {
+        "thoroughness_score": 90,
+        "thoroughness_feedback": "Les notes couvrent largement les trois sous‑points requis : obligation de connaître les produits, évaluation des caractéristiques/risques/adéquation, et responsabilités respectives du courtier et de la personne autorisée. Elles fournissent définitions, checklists opérationnelles, exemples pratiques, procédure de mise en œuvre pour nouveaux produits, et règles de conservation documentaire — ce qui est adapté au niveau « comprendre » tout en offrant du contenu « appliquer » et « analyser ». Points à améliorer pour la complétude : la note fournie est tronquée (exemple de note de diligence interrompu) et il manque des précisions opérationnelles sur les critères d’admissibilité détaillés pour les comptes execution‑only, ainsi que des modèles/documents entièrement remplis et des mesures quantitatives standardisées pour l’évaluation du risque (ex. indicateurs, seuils, méthodologies de stress testing).",
+        "clarity_score": 92,
+        "clarity_feedback": "La structure est logique et les concepts sont expliqués clairement (définitions succinctes, segmentation Connaître/Comprendre/Appliquer/Analyser). Le langage est approprié pour des candidats ERIC/ERCI et les listes/checklists facilitent la compréhension et l’application. Quelques passages longs pourraient être résumés et certaines phrases très techniques gagneraient à être accompagnées d’exemples chiffrés supplémentaires (bien que des exemples existent). La mention ponctuelle d’articles (« Partie 11 », « NI 31‑103 ») est utile mais pourrait être complétée par références précises ou notes de bas de page pour lever toute ambiguïté réglementaire.",
+        "succinctness_score": 75,
+        "succinctness_feedback": "Le document est riche et dense — ce qui assure exhaustivité — mais il est relativement long et comporte des redondances mineures (p. ex. répétition des notions de convenance et connaissance du produit à plusieurs endroits). Certaines sections (procédure opérationnelle, conservation documentaire) sont détaillées et pourraient être déplacées en annexe avec un résumé exécutoire dans le corps principal pour améliorer la concision sans perte d’information. L’exemple de note de diligence est utile mais trop long dans le flux principal ; un résumé puis le modèle complet en annexe serait préférable.",
+        "overall_score": 87,
+        "overall_feedback": "Notes de très bonne qualité : complètes, bien structurées et adaptées au niveau « comprendre » tout en offrant des outils pratiques pour appliquer et analyser. Principales lacunes à corriger : compléter la note tronquée, fournir critères d’exécution‑only détaillés et quelques modèles/chiffres quantitatifs standardisés. En affinant la présentation (résumés exécutifs, annexes) et en ajoutant modèles opérationnels, le document atteindra l’excellence pédagogique pour la formation réglementaire.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Compléter la note tronquée et fournir le modèle de note de diligence produit intégralement rempli (finir la section 'Clients cibles / interdits' et inclure décisions finales, approbation comité, et métadonnées).",
+            "section": "Exemple de note de diligence produit — modèle rempli"
+          },
+          {
+            "priority": "high",
+            "category": "examples",
+            "recommendation": "Ajouter un encart opérationnel précisant des critères d’éligibilité et contrôle pour les comptes execution‑only (liste d’exigences KYC minimales, seuils de patrimoine/expérience, scripts de refus, et procédure de documentation déclarée).",
+            "section": "1) Obligation de connaître les produits offerts / Exécution-only"
+          },
+          {
+            "priority": "medium",
+            "category": "thoroughness",
+            "recommendation": "Inclure modèles/templates téléchargeables : (a) fiche de diligence produit standardisée, (b) grille d’évaluation de convenance reliée aux KPI (horizon, tolérance, perte maximale), et (c) template de compte rendu d’approbation comité.",
+            "section": "Mettre en application — checklist minimale / Procédure recommandée"
+          },
+          {
+            "priority": "medium",
+            "category": "clarity",
+            "recommendation": "Ajouter 2–3 exemples chiffrés supplémentaires de stress tests et métriques (p. ex. scénario de VaR simplifié, calcul de perte maximale sur différentes périodes pour FNB à levier) et indiquer la méthodologie utilisée pour les simulations.",
+            "section": "2) Évaluation des caractéristiques, risques et adéquation — Calculs d’exemple (stress simple)"
+          },
+          {
+            "priority": "low",
+            "category": "succinctness",
+            "recommendation": "Réorganiser le document en mettant un résumé exécutif (1 page) en tête et déplacer les contenus détaillés et modèles en annexes, réduire les redondances dans les définitions répétées.",
+            "section": "Résumé de l'élément / Contenu détaillé"
+          }
+        ],
+        "missing_sub_points": [
+          "Fin complète de l'exemple de note de diligence (document tronqué)",
+          "Critères opérationnels détaillés pour comptes execution-only (seuils, procédures et scripts)",
+          "Modèles/documents entièrement remplis (fiche de diligence standard, template d'approbation comité)",
+          "Méthodologies et métriques quantitatives normalisées pour évaluation du risque (ex. procédures de stress testing, VaR, seuils d'alerte)"
+        ],
+        "strengths": [
+          "Couverture exhaustive des trois sous‑points clés (connaissance du produit, évaluation risques/adéquation, responsabilités)",
+          "Structure claire Connaître/Comprendre/Appliquer/Analyser adaptée au niveau cognitif demandé",
+          "Listes de vérification pratiques et procédure opérationnelle concrète pour la mise en œuvre",
+          "Aspects documentaires et de conservation traités précisément (durées, formats, gouvernance)",
+          "Exemples pratiques (FNB à effet de levier) qui illustrent bien les risques et la logique d’évaluation"
+        ]
+      },
+      "note_version": 2
+    },
+    "3.9": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T14:19:53.752362",
+      "assessment": {
+        "thoroughness_score": 92,
+        "thoroughness_feedback": "Les notes couvrent de manière très complète les sous‑points exigés : portée (tous les placements, y compris positions externes pertinentes), caractéristiques et risques détaillés (marché, crédit, liquidité, levier, risque de modèle, juridique, fiscal), application pratique (checklists, documentation, procédures d’escalade), analyses comparatives et scénarios d’examen. Les références réglementaires et exigences de conservation des documents sont bien incluses. Les exemples pratiques et les scénarios d’analyse sont pertinents et suffisants pour le niveau « comprendre » et pour appuyer les niveaux « appliquer » et « analyser » évoqués. Points mineurs manquants ou perfectibles : modèles de documents/fiche de diligence types, exemples chiffrés supplémentaires sur tests de stress standardisés et méthodologie de rééquilibrage (bien que les concepts soient expliqués), et la fiche synthétique finale est tronquée/incomplète.",
+        "clarity_score": 90,
+        "clarity_feedback": "La structure est logique et les rubriques (résumé, objectifs, contenu détaillé, exemples, analyses, références) facilitent la lecture. Le vocabulaire est adapté au public visé (professionnels en réglementation/placement) et les concepts clés sont expliqués clairement avec exemples concrets. Quelques paragraphes sont denses et pourraient être simplifiés pour un candidat moins expérimenté ; certaines formulations techniques (p. ex. « risque de modèle », « swap de contrepartie ») gagneraient à être accompagnées d’une définition courte ou d’un glossaire pour éviter toute ambiguïté.",
+        "succinctness_score": 75,
+        "succinctness_feedback": "La note est riche en contenu pertinent mais globalement longue et parfois redondante — plusieurs points sont repris sous différentes rubriques (ex. devoir continu, documentation, checklists). Pour un objectif qui demande aussi la concision, un résumé exécutif d’une page et des fiches synthétiques complètes seraient souhaitables. La longueur est justifiée par la profondeur, mais l’organisation pourrait être optimisée pour permettre une consultation rapide (cheatsheet, flowchart, templates). De plus la fin est tronquée, ce qui nuit à la concision utile (lecture incomplète oblige le lecteur à chercher la suite).",
+        "overall_score": 87,
+        "overall_feedback": "Notes solides et bien structuréess répondant pleinement à l’élément 3.9. Très bonnes explications des concepts, procédures et obligations réglementaires avec exemples pratiques et références. Pour atteindre l’excellence pédagogique, il est recommandé de condenser l’essentiel en éléments synthétiques (1 page), d’ajouter modèles/templates concrets et d’améliorer la lisibilité pour les candidats moins techniques.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "succinctness",
+            "recommendation": "Ajouter une synthèse exécutive d’une page (ou une fiche « cheat‑sheet ») résumant la portée, les étapes obligatoires de due diligence et la checklist opérationnelle avant recommandation.",
+            "section": "Résumé / Fiches synthétiques"
+          },
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Fournir modèles concrets : template de fiche de due diligence produit (avec champs remplissables), exemple de note client signée et formulaire d’escalade. Inclure un exemple complet rempli pour un produit complexe (p. ex. FNB synthétique).",
+            "section": "Contenu détaillé / Application pratique"
+          },
+          {
+            "priority": "medium",
+            "category": "clarity",
+            "recommendation": "Introduire un glossaire des termes techniques et un mini‑flowchart décisionnel (quand escalader, quand refuser/reporter la recommandation) pour clarifier le processus décisionnel.",
+            "section": "Points clés / Application pratique"
+          },
+          {
+            "priority": "medium",
+            "category": "structure",
+            "recommendation": "Supprimer redondances et regrouper informations répétées (p. ex. obligations de tenue de dossiers et preuve documentaire) en une seule section claire, et finaliser la fiche synthétique tronquée.",
+            "section": "Points d'attention pour l'examen / Fiches synthétiques"
+          },
+          {
+            "priority": "low",
+            "category": "examples",
+            "recommendation": "Ajouter 2–3 exemples chiffrés de stress tests (avec hypothèses et résultats) et un court QCM d’auto‑évaluation pour préparer l’examen.",
+            "section": "Exemples pratiques / Analyser"
+          }
+        ],
+        "missing_sub_points": [],
+        "strengths": [
+          "Couverture très complète des sous‑points exigés (portée, caractéristiques, risques, application pratique).",
+          "Multiples exemples pratiques et scénarios d’analyse pertinents pour la mise en œuvre réelle.",
+          "Présence de checklists, procédures d’escalade et exigences de documentation utiles pour la conformité.",
+          "Références réglementaires concrètes (NI 31‑103, CFRs, guides provinciaux) et indications sur la conservation des dossiers.",
+          "Lien clair entre connaissance du produit et connaissance du client (convenance), avec pièges d’examen identifiés."
+        ]
+      },
+      "note_version": 2
+    },
+    "3.10": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T14:27:05.897978",
+      "assessment": {
+        "thoroughness_score": 92,
+        "thoroughness_feedback": "Les notes couvrent de manière très complète les sous‑points demandés : définitions et objectifs de l’évaluation de la pertinence et de la convenance, différences pratiques (temporalité, objet, documentation), implications pour la relation client et les contrôles internes, procédures recommandées, exemples concrets et scénarios d’analyse, et références réglementaires générales. La profondeur est appropriée au niveau « comprendre » et dépasse même ce niveau en fournissant des éléments « appliquer » et « analyser » utiles pour l’exercice professionnel. Seuls des détails fins manquent pour atteindre l’exhaustivité absolue : citations d’articles/paragraphes précis de NI 31‑103 ou de règles IIROC, et exemples de formulaires/modèles remplis qui faciliteraient l’application pratique.",
+        "clarity_score": 90,
+        "clarity_feedback": "La présentation est claire et logique : titres, sections et listes facilitent la lecture et la compréhension. Le vocabulaire est adapté au public visé (professionnels des valeurs mobilières) et les concepts clés (KYC, KYP, suitability, pertinence, convenance) sont définis et distingués. Quelques paragraphes longs pourraient être fragmentés pour accroître la lisibilité rapide ; certaines liaisons entre KYP et convenance pourraient être encore plus explicites (par ex. illustrer le processus KYC→KYP→décision de convenance par un schéma verbal simple).",
+        "succinctness_score": 75,
+        "succinctness_feedback": "Le contenu est dense et complet, mais relativement long pour un document devant être à la fois « clair » et « succinct ». Il existe des redondances (rappels fréquents de KYC/KYP et des obligations réglementaires) et plusieurs exemples évoquent la même idée sous différentes formes. Pour un objectif pédagogique ciblé (« comprendre »), un résumé exécutif très court ou une table synthétique comparant pertinence vs convenance aiderait à condenser l’information sans perte de qualité.",
+        "overall_score": 87,
+        "overall_feedback": "Notes de haute qualité, pédagogiquement solides et applicables. Elles atteignent l’objectif d’enseignement en distinguant clairement pertinence et convenance, en proposant procédures, exemples et scénarios d’analyse. Pour optimisation finale : ajouter citations réglementaires précises et gabarits pratiques, et condenser via un résumé/une table comparative pour améliorer l’efficacité d’apprentissage et la révision rapide.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "succinctness",
+            "recommendation": "Ajouter un résumé exécutif (1 paragraphe) et une table comparative 2‑3 lignes (Pertinence vs Convenance) en début de document pour permettre une mémorisation rapide des distinctions.",
+            "section": "Résumé de l'élément / Différences pratiques"
+          },
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Inclure références réglementaires précises (numéros d’articles/paragraphes) de NI 31‑103 et des règles IIROC pertinentes, ainsi que 2–3 décisions disciplinaires référencées (titre, date, URL) illustrant des manquements typiques.",
+            "section": "Références réglementaires et décisions"
+          },
+          {
+            "priority": "medium",
+            "category": "examples",
+            "recommendation": "Ajouter 2 modèles concrets : (a) checklist d’évaluation de la pertinence à remplir à l’ouverture de compte ; (b) modèle de note de recommandation montrant l’articulation KYC × KYP → justifications de convenance.",
+            "section": "Application pratique — procédures et documentation"
+          },
+          {
+            "priority": "medium",
+            "category": "clarity",
+            "recommendation": "Fragmenter les paragraphes les plus longs et insérer des encadrés « À retenir » ou listes à puces pour les points clés (moment à réaliser, preuves exigées, risques principaux).",
+            "section": "1) Définition et objectif de l’évaluation de la pertinence du compte / 2) Définition et objectif de l’évaluation de la convenance du compte"
+          },
+          {
+            "priority": "low",
+            "category": "structure",
+            "recommendation": "Déplacer certains développements très détaillés (longs scénarios et analyses) dans une annexe afin d’alléger le corps principal tout en conservant le matériel pour approfondissement.",
+            "section": "Analyses et scénarios pratiques"
+          }
+        ],
+        "missing_sub_points": [],
+        "strengths": [
+          "Couverture complète des définitions, objectifs, procédures et implications pratiques.",
+          "Multiples exemples concrets et scénarios d’analyse facilitant l’appropriation.",
+          "Bonne intégration des notions KYC et KYP et lien explicite avec la convenance.",
+          "Structure logique avec titres clairs et sections actionnables (étapes recommandées).",
+          "Références réglementaires identifiées et conseils pratiques pour audit/interrogation."
+        ]
+      },
+      "note_version": 2
+    },
+    "3.11": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T14:33:16.271423",
+      "assessment": {
+        "thoroughness_score": 92,
+        "thoroughness_feedback": "Les notes couvrent de manière très complète les sous‑points essentiels : application de la convenance aux clients de détail, informations KYC requises, actions attendues du représentant, comptes execution‑only, mesures correctives et de conformité. La profondeur est adaptée au niveau « comprendre » tout en proposant des éléments « appliquer » et « analyser » utiles (scénarios, calculs, procédures pas‑à‑pas). Les exemples sont variés et pertinents, avec calculs de pertes, concentration et scénarios de marge. Points mineurs manquants : citations réglementaires précises (numéros d'articles), seuils quantitatifs clairs pour déclencher une intervention en compte execution‑only, indications sur les durées de conservation des documents et modèles de formulaires KYC/notes de recommandation.",
+        "clarity_score": 88,
+        "clarity_feedback": "Le document est bien structuré (résumé, objectifs, sections numérotées, exemples, scénarios). Le langage est adapté au public visé et les concepts clés sont clairement expliqués (distinction KYC/KYP, responsabilité partagée, notion de jugement raisonnable). Quelques passages sont longs et pourraient prêter à des répétitions ; la section estive semble interrompue (note tronquée) ce qui crée une ambiguïté pour la fin de l'analyse du scénario 6. Globalement, la logique et le fil argumentatif sont faciles à suivre.",
+        "succinctness_score": 70,
+        "succinctness_feedback": "Le contenu est riche et détaillé mais relativement volumineux pour un objectif de niveau « comprendre ». Il y a des redondances entre l'explication générale, la procédure pas‑à‑pas et les scénarios (même messages reformulés plusieurs fois). Plusieurs sections gagneraient à être synthétisées (ex. résumer les obligations en une checklist 6–8 points) et à déplacer les calculs détaillés en annexes ou encadrés. La longueur est globalement justifiée par les exemples, mais la présentation pourrait être plus concise.",
+        "overall_score": 85,
+        "overall_feedback": "Notes de haute qualité : complètes, pédagogiques et pratiques. Excellente combinaison de principes réglementaires, d'actions pratiques et d'exemples chiffrés. Pour passer de très bien à excellent, il conviendrait d'ajouter quelques précisions réglementaires et outils opérationnels (checklists, modèles), de corriger la fin tronquée et de condenser certaines répétitions pour gagner en concision.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Ajouter les références réglementaires exactes et citations d'articles pertinents (par ex. sections précises de la NI 31‑103, règles IIROC applicables, décisions d'application avec références complètes) pour faciliter la vérification et l'étude.",
+            "section": "Remarque / Référence réglementaire"
+          },
+          {
+            "priority": "high",
+            "category": "structure",
+            "recommendation": "Compléter la section tronquée (fin de l'analyse du scénario 6) et vérifier l'intégralité du document afin d'éviter des coupures qui nuisent à la clarté et à la crédibilité.",
+            "section": "Scénarios pratiques / Scénario 6"
+          },
+          {
+            "priority": "medium",
+            "category": "succinctness",
+            "recommendation": "Ajouter en tête une checklist synthétique (6–10 points) « Vérifier avant toute recommandation » et déplacer les calculs détaillés et longs exemples en annexes ou encadrés pour alléger le corps principal.",
+            "section": "Résumé de l'élément / Procédure pas‑à‑pas"
+          },
+          {
+            "priority": "medium",
+            "category": "clarity",
+            "recommendation": "Clarifier les critères quantitatifs ou seuils pratiques (p. ex. % de portefeuille pour concentration, montants/positions déclenchant revue en execution‑only) et expliciter les délais/types d'escalade (qui escalade, délais de réponse attendus).",
+            "section": "4) Comptes sans conseils / Actions attendues"
+          },
+          {
+            "priority": "low",
+            "category": "other",
+            "recommendation": "Fournir modèles/templates (annexes) : formulaire KYC standard, modèle de note de recommandation documentée, template d'acceptation pour comptes execution‑only et grille d'évaluation KYP pour produits complexes.",
+            "section": "2) Informations requises / Preuve documentaire"
+          }
+        ],
+        "missing_sub_points": [
+          "références réglementaires précises (numéros d'articles de la NI 31‑103 et règles IIROC)",
+          "seuils/critères quantitatifs concrets pour intervention en compte execution‑only (p. ex. % portefeuille, montants)",
+          "périodes de conservation/document retention et format exigé des documents KYC/notes",
+          "modèles/templates pratiques (formulaire KYC, note de recommandation, justification d'acceptation execution‑only)",
+          "fin de l'analyse du scénario 6 (section tronquée) non fournie"
+        ],
+        "strengths": [
+          "Couverture très complète des thèmes clés : application, collecte d'informations, actions attendues, comptes execution‑only et mesures correctives.",
+          "Nombreux exemples pratiques et scénarios chiffrés qui illustrent l'application concrète des principes.",
+          "Procédure pas‑à‑pas claire pour la mise en œuvre (mise à jour KYC, analyse KYP, documentation, escalade).",
+          "Bon équilibre entre principes réglementaires et pratiques opérationnelles (KYC vs KYP, obligations de la firme et du représentant).",
+          "Mise en évidence des preuves documentaires attendues et du rôle de la documentation en cas d'enquête."
+        ]
+      },
+      "note_version": 2
+    },
+    "3.12": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T14:40:32.937516",
+      "assessment": {
+        "thoroughness_score": 90,
+        "thoroughness_feedback": "Les notes couvrent de manière approfondie les trois sous‑points requis : critères de qualification d’un client institutionnel comme « averti », dispenses/exemptions applicables et procédures/documentation. Le contenu fournit des critères objectifs et subjectifs, des exemples pratiques, des modèles (lettre de représentation, clause contractuelle, checklist) et une procédure interne recommandée. Les risques réglementaires et disciplinaires sont traités et des références réglementaires pertinentes (NI 31‑103, NI 45‑106, CIRO/IIROC/OSC) sont citées. Points à compléter pour une exhaustivité parfaite : inclusion de citations précises d’articles/paragraphes de NI 31‑103 et NI 45‑106, davantage de décisions disciplinaires récentes analysées (au‑delà de l’exemple Re Gouda) et la fin de l’exemple 3 qui est tronquée dans le texte fourni. Globalement, la profondeur correspond au niveau « comprendre » tout en proposant des éléments d’application et d’analyse utiles.",
+        "clarity_score": 88,
+        "clarity_feedback": "Le texte est bien structuré (résumé, objectifs, décomposition, contenu détaillé, modèles, checklists), le langage est approprié au public visé (professionnels du secteur) et les concepts clés sont expliqués clairement (distinction objectifs/subjectifs, limites des dispenses, procédures de preuve). Les enchaînements logiques facilitent la lecture. Quelques points à clarifier : définir succinctement, dès l’introduction, les termes techniques clés (ex. « permitted client », « accredited investor », « eligible counterparty ») pour éviter toute ambiguïté; expliciter plus nettement quand la convenance s’applique malgré le statut d’averti (scénarios concrets différenciant recommandation vs ordre non sollicité); compléter la partie tronquée pour éviter confusion. Un diagramme décisionnel ou une checklist synthétique améliorerait la clarté opérationnelle.",
+        "succinctness_score": 75,
+        "succinctness_feedback": "Le document est riche et pratique mais assez long : certaines idées sont répétées (importance de la documentation, rôle de compliance) et plusieurs sections pourraient être condensées. Les modèles et exemples sont utiles mais pourraient être placés en annexes pour alléger le corps principal. Une page résumé (one‑page checklist ou flowchart) aiderait les lecteurs à retenir l’essentiel rapidement. Pour le niveau cognitif « comprendre », le niveau de détail est acceptable, mais pour l’usage quotidien il conviendrait d’offrir une version abrégée destinée aux commerciaux/opérationnels.",
+        "overall_score": 86,
+        "overall_feedback": "Notes de très bonne qualité : complètes, pratiques et bien structurées. Elles répondent largement aux exigences de l’élément 3.12 en expliquant comment évaluer la sophistication d’un client institutionnel, quand et comment appliquer des dispenses, et comment documenter le statut « averti ». Pour atteindre l’excellence réglementaire et pédagogique, il faut ajouter des références juridiques précises, compléter la partie tronquée, condenser le corps principal avec un résumé opérationnel et enrichir la revue de décisions disciplinaires récentes.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Ajouter citations précises des dispositions pertinentes (articles ou sections) de NI 31‑103 et NI 45‑106 ainsi que des renvois aux règles provinciales applicables pour exemplifier exactement les critères légaux de « permitted client » et « accredited investor ». Inclure références datées et renvois URL/notes de bulletin pour faciliter la vérification.",
+            "section": "Lien avec la réglementation (contexte canadien) / Dispenses et exemptions applicables"
+          },
+          {
+            "priority": "high",
+            "category": "structure",
+            "recommendation": "Compléter et finaliser le passage tronqué (Exemple 3 — Client institutionnel étranger) et vérifier l’intégrité du document complet avant diffusion. S’assurer que tous les exemples sont complets et aboutis.",
+            "section": "Exemples pratiques (fin de l’exemple 3)"
+          },
+          {
+            "priority": "medium",
+            "category": "clarity",
+            "recommendation": "Ajouter en début de note un encadré de définitions courtes pour les termes clés (permitted client, accredited investor, eligible counterparty, convenance/suitability) et un diagramme décisionnel (flowchart) indiquant les étapes pour décider d’appliquer une dispense.",
+            "section": "Résumé de l'élément / Décomposition des objectifs"
+          },
+          {
+            "priority": "medium",
+            "category": "succinctness",
+            "recommendation": "Produire une version condensée (1‑2 pages) destinée aux équipes commerciales : une checklist opérationnelle et une checklist d’ouverture de dossier (items obligatoires), en plaçant les modèles et exemples détaillés en annexe.",
+            "section": "Procédures pour documenter le statut du client averti / Mettre en application"
+          },
+          {
+            "priority": "low",
+            "category": "examples",
+            "recommendation": "Enrichir la section 'cas disciplinaires' avec 2–3 décisions récentes et synthèses (CIRO/IIROC/OSC) illustrant erreurs typiques et sanctions, afin d’illustrer les sources de risque et les attentes des régulateurs.",
+            "section": "Dispenses et exemptions applicables / Cas disciplinaire illustratif"
+          }
+        ],
+        "missing_sub_points": [
+          "Citations précises (articles/sections) de NI 31‑103 et NI 45‑106 pour appuyer les affirmations réglementaires",
+          "Analyse et résumés supplémentaires de décisions disciplinaires récentes (au-delà de Re Gouda)",
+          "Fin de l’exemple 3 (client institutionnel étranger) — texte tronqué dans la note fournie"
+        ],
+        "strengths": [
+          "Très bonne structuration pédagogique (résumé, objectifs, décomposition cognitive, contenu, modèles, checklists).",
+          "Équilibre utile entre théorie réglementaire et application pratique (modèles, checklist, exemples concrets).",
+          "Attention claire portée à la documentation, aux procédures internes et au rôle de compliance — pragmatique pour une mise en œuvre opérationnelle.",
+          "Bonne couverture des risques (juridique, disciplinaire, réputationnel) et des limites des dispenses."
+        ]
+      },
+      "note_version": 2
+    },
+    "3.13": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T14:47:07.595323",
+      "assessment": {
+        "thoroughness_score": 92,
+        "thoroughness_feedback": "Les notes couvrent de manière très complète les sous-points demandés : comptes « carte blanche » (mandats discrétionnaires), comptes d’exécution only, clients institutionnels/qualifiés, types de services concernés, conditions et documentation attendues, risques et exemples jurisprudentiels. Le niveau de détail est adapté au niveau cognitif « connaître » tout en fournissant des éléments pour l’application et l’analyse utiles pour la compréhension. Quelques éléments factuels manquent toutefois pour atteindre l’exhaustivité parfaite : formules types d’attestation, seuils chiffrés (p.ex. critères précis d’« investisseur accrédité » selon NI 45‑106) et un arbre décisionnel synthétique indiquant les déclencheurs qui font perdre une dispense.",
+        "clarity_score": 90,
+        "clarity_feedback": "La présentation est claire et logique : définitions, catégories de comptes, conditions, documentation, risques et exemples pratiques. Le langage est approprié au public visé et les distinctions clés (dispense transactionnelle vs. évaluation au niveau du mandat) sont explicites. Quelques passages sont très détaillés et longs et pourraient gagner en lisibilité par des résumés rapides ou des encadrés de synthèse pour les points principaux (p.ex. conditions minimales requises pour une dispense).",
+        "succinctness_score": 75,
+        "succinctness_feedback": "Les notes sont informatives mais relativement longues pour un objectif principal « connaître ». Il y a des redondances mineures (rappels de la nécessité de documentation et des risques à plusieurs endroits). Pour l’usage d’apprentissage ciblé, une version condensée (checklist, résumés par type de compte) améliorerait l’efficacité sans perte d’information utile.",
+        "overall_score": 87,
+        "overall_feedback": "Très bonnes notes : complètes, bien structurées et pédagogiques. Elles répondent largement à l’élément 3.13 en donnant au candidat les connaissances nécessaires sur les dispenses, les comptes concernés, les conditions et la documentation. Pour atteindre l’excellence, ajouter quelques éléments factuels précis (seuils, formulations types), un sommaire synthétique et réduire les redondances faciliteraient la mémorisation et l’application pratique.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Ajouter les références normatives chiffrées et formulations types : inclure les seuils/critères exacts pour le statut d’investisseur accrédité selon NI 45‑106 et exemples d’attestations/clauses libératoires rédigées (texte type utilisable).",
+            "section": "Sources normatives et Conditions et documentation requises"
+          },
+          {
+            "priority": "high",
+            "category": "structure",
+            "recommendation": "Insérer une checklist synthétique et un arbre décisionnel (étapes à suivre) indiquant rapidement quand une dispense s’applique, quelles preuves/documentations collecter et quels événements/communications annulent la dispense.",
+            "section": "Contenu détaillé / Mettre en application"
+          },
+          {
+            "priority": "medium",
+            "category": "clarity",
+            "recommendation": "Générer des résumés « en une phrase » pour chaque type de compte (execution‑only, carte blanche, institutionnel) en début de chaque sous‑section pour faciliter la lecture et la révision.",
+            "section": "2) Comptes d’exécution seulement / 3) Comptes carte blanche / 4) Clients institutionnels"
+          },
+          {
+            "priority": "medium",
+            "category": "succinctness",
+            "recommendation": "Réduire les redondances en regroupant les mentions récurrentes sur la documentation et la tenue de dossiers dans une section unique « exigences documentaires minimales » et renvoyer vers elle depuis les autres sections.",
+            "section": "6) Conditions et documentation requises"
+          },
+          {
+            "priority": "low",
+            "category": "examples",
+            "recommendation": "Compléter les scénarios par une brève résolution pour chaque cas (ex. éléments de preuve à produire en défense, décisions disciplinaires pertinentes) afin d’illustrer les conséquences pratiques.",
+            "section": "Mettre en application — Exemples pratiques / Scénarios d’évaluation"
+          }
+        ],
+        "missing_sub_points": [
+          "Formulations types d’attestations/clauses d’exclusion de responsabilité (textes modèles)",
+          "Seuils/chiffres précis pour le statut d'« investisseur accrédité » selon NI 45‑106",
+          "Arbre décisionnel synthétique précisant les événements/communications qui entraînent la perte d'une dispense"
+        ],
+        "strengths": [
+          "Couverture large et détaillée des types de comptes et services concernés (execution‑only, carte blanche, clients institutionnels, robo/advisors).",
+          "Bonne intégration des exigences documentaires et des contrôles internes nécessaires pour soutenir une dispense.",
+          "Exemples pratiques et scénarios concrets qui facilitent la compréhension des risques et des implications disciplinaires.",
+          "Références aux instruments réglementaires pertinents et aux décisions disciplinaires (p.ex. Re Gouda) pour ancrer le contenu.",
+          "Structure logique et progressive (définitions → conditions → risques → mise en pratique)."
+        ]
+      },
+      "note_version": 2
+    },
+    "3.14": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T14:54:41.674518",
+      "assessment": {
+        "thoroughness_score": 95,
+        "thoroughness_feedback": "Les notes couvrent de façon très complète tous les sous‑points requis : produits particuliers (dérivés, produits structurés, capitaux propres complexes), situations opérationnelles complexes (prêts de titres, marge, opérations transfrontalières), critères et rôles pour l’escalade vers experts internes, et conditions nécessitant l’orientation vers experts externes (juridique, fiscal, succession). La partie « procédure de recours aux experts » est détaillée (workflow, formulaires, documentation minimale, SLA, rôle de conformité). Les exemples pratiques (notes structurées, prêt de titres, fiscalité internationale) et annexes appuient l’application. La profondeur est adaptée au niveau « connaitre » tout en offrant des éléments pour appliquer et analyser, ce qui est utile pour l’apprentissage et l’examen.",
+        "clarity_score": 90,
+        "clarity_feedback": "Le langage est clair, professionnel et adapté au public cible. La structure (résumé exécutif, objectifs, contenu détaillé, exemples, scénarios d’analyse) facilite la lecture et l’assimilation. Les concepts clés sont explicités et les responsabilités sont bien distinguées. Quelques sections contiennent beaucoup d’informations techniques (p. ex. calcul d’exposition delta) qui peuvent nécessiter relecture pour un candidat débutant, mais globalement la clarté est élevée.",
+        "succinctness_score": 85,
+        "succinctness_feedback": "Les notes sont bien organisées avec un résumé exécutif et un 'résumé en points' qui rendent le contenu accessible rapidement. Toutefois le document est long et comprend des redondances modérées entre les sections (p. ex. répétition des éléments de procédure dans le résumé exécutif, le contenu détaillé et le résumé). Pour un objectif 'connaître' et pour usage examen, le niveau de détail est pertinent mais pourrait être davantage condensé sans perte d'information essentielle.",
+        "overall_score": 91,
+        "overall_feedback": "Notes de très bonne qualité, couvrant exhaustivement l’élément 3.14. Structure logique, nombreux exemples pratiques et procédures applicables. Recommandations mineures pour améliorer la concision et ajouter quelques repères rapides (seuils standardisés, cartographie réglementaire) permettraient d’optimiser l’utilisabilité en contexte d’examen et en pratique quotidienne.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Ajouter une fiche synthétique à une page (flowchart) présentant l’enchaînement exact de l’escalade (critères déclencheurs, délais SLA type, destinataires) pour usage rapide par le front office.",
+            "section": "Résumé exécutif — checklist / Procédure de recours aux experts internes"
+          },
+          {
+            "priority": "high",
+            "category": "clarity",
+            "recommendation": "Inclure une rubrique 'Cas limites et exemples courts' (2–3 phrases chacun) pour clarifier rapidement les situations ambiguës (ex. produit hybride borderline, prêt de titres durant période de vote), afin de réduire l’incertitude décisionnelle du représentant.",
+            "section": "Mettre en application — Exemples pratiques détaillés / Scénarios à évaluer"
+          },
+          {
+            "priority": "medium",
+            "category": "succinctness",
+            "recommendation": "Éliminer les redondances en consolidant les descriptions de la procédure d’escalade : garder le checklist initial et renvoyer aux sections détaillées uniquement pour approfondissement.",
+            "section": "Résumé exécutif — checklist et Contenu détaillé (procédure)"
+          },
+          {
+            "priority": "medium",
+            "category": "structure",
+            "recommendation": "Ajouter une annexe listant les références réglementaires précises (articles/règles OAR/OCRCVM/ACVM) et les politiques internes types (ex. seuils recommandés) pour faciliter la justification réglementaire des procédures.",
+            "section": "Liens avec d'autres éléments du programme ERCI/CIRE / Annexes"
+          },
+          {
+            "priority": "low",
+            "category": "examples",
+            "recommendation": "Fournir 2–3 questions type examen (QCM ou court cas pratique) basées sur les scénarios présentés pour tester la compréhension au niveau 'connaître' et 'appliquer'.",
+            "section": "Points d'attention pour l'examen / Mettre en application"
+          }
+        ],
+        "missing_sub_points": [],
+        "strengths": [
+          "Couverture exhaustive des produits, situations opérationnelles et procédures d’escalade.",
+          "Présence d’un résumé exécutif et d’un résumé en points pour accès rapide.",
+          "Workflows, documentation minimale et SLA clairement définis.",
+          "Exemples pratiques concrets et applicables au contexte canadien.",
+          "Bonne intégration des rôles (front office, conformité, légal, risque, opérations) et des liens réglementaires."
+        ]
+      },
+      "note_version": 2
+    },
+    "3.15": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T15:13:16.791928",
+      "assessment": {
+        "thoroughness_score": 92,
+        "thoroughness_feedback": "Les notes couvrent de façon très large et détaillée les sous‑points requis : distinction gestion active vs passive pour obligations et actions, approches systématiques (quant, factoriel, smart‑beta, risk parity, immunisation, core‑satellite, SAA/TAA, LDI), métriques clés (tracking error, information ratio, duration, convexité, DV01, active share) et éléments opérationnels (véhicules, rééquilibrage, dérivés, due diligence). Les exemples canadiens et calculs chiffrés renforcent la complétude pour le niveau « connaître » et incluent des éléments d’application et d’analyse utiles. Points mineurs manquants ou à approfondir : 1) plus de détails sur limites pratiques des ETF obligataires (tracking dans marchés illiquides, securities lending, écart bid‑ask), 2) complément sur implications fiscales précises pour divers comptes (cas concrets chiffrés RRSP/TFSA/compte imposable), 3) développement succinct sur méthodologies de due diligence des stratégies quantitatives (sur‑fit, validation out‑of‑sample) et 4) la note se termine tronquée — la section finale risques est incomplète. Globalement, profondeur et étendue appropriées pour le niveau cognitif demandé.",
+        "clarity_score": 90,
+        "clarity_feedback": "La présentation est bien structurée (résumé, objectifs, sections thématiques), le langage est technique mais adapté au public visé, avec définitions et acronyms introduits. Les explications conceptuelles (active vs passive, duration/convexité, factor investing, risk parity, core‑satellite) sont claires et illustrées par exemples concrets. Quelques améliorations de clarté : définir brièvement certains termes au moment de leur première mention (par ex. « roll down », « spread duration »), uniformiser la notation des formules et expliciter hypothèses des exemples chiffrés (fréquence des rendements, conventions de duration), et corriger la fin tronquée qui crée une ambiguïté sur les risques résiduels. Dans l’ensemble, très lisible et pédagogique.",
+        "succinctness_score": 78,
+        "succinctness_feedback": "Le document est riche et informatif mais relativement long pour un niveau « connaître ». Certaines parties répètent des idées (coûts vs transparence, avantages/inconvénients de l’actif/passif) et des calculs similaires apparaissent à plusieurs endroits. Pour une prise en main plus rapide, des éléments détaillés (développements numériques, backtests, annexes méthodologiques) pourraient être déplacés en annexe, et les sections principales concentrées sur concepts clés et recommandations pratiques. Malgré cela, le degré de détail est utile pour l’apprentissage et l’application, mais la concision peut être améliorée.",
+        "overall_score": 88,
+        "overall_feedback": "Notes de haute qualité adaptées à l’élément 3.15 : complètes, bien structurées et pédagogiques, avec des exemples canadiens et calculs pertinents. Atténuations mineures : améliorer quelques clarifications techniques, compléter la section tronquée sur les risques, et alléger le texte principal en transférant certains développements chiffrés ou longuements redondants en annexes. Après ces ajustements, le document serait excellent pour préparer le candidat à connaître les approches systématiques de gestion des placements.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Compléter la section finale sur risques (document tronqué) et ajouter une sous‑section détaillée sur limites pratiques des ETF obligataires et des indices obligataires (liquidité, tracking error en marché illiquide, securities lending, biais d’échantillonnage), avec exemples chiffrés.",
+            "section": "8) Limites et risques / 2) Types de gestion obligataire"
+          },
+          {
+            "priority": "high",
+            "category": "clarity",
+            "recommendation": "Définir brièvement tous les termes techniques lors de leur première occurrence (ex. roll down, spread duration, carry, DV01 formule et convention) et uniformiser la notation des formules pour éviter toute ambiguïté.",
+            "section": "1) Définitions générales et 2) Types de gestion obligataire"
+          },
+          {
+            "priority": "medium",
+            "category": "succinctness",
+            "recommendation": "Alléger le corps principal en déplaçant calculs détaillés, backtests et exemples chiffrés étendus vers une annexe ou encadrés techniques ; garder dans le texte principal un ou deux exemples illustratifs par concept.",
+            "section": "Calculs et exemples (sections 2, 3 et 6)"
+          },
+          {
+            "priority": "medium",
+            "category": "examples",
+            "recommendation": "Ajouter 2–3 études de cas courtes et concrètes pour le contexte canadien (p.ex. client retraité avec besoins de revenus : chiffres et décision active vs passive ; petite institution souhaitant immuniser passif précis), incluant implications fiscales par type de compte.",
+            "section": "5) Avantages/désavantages et choix selon contexte client / 7) Méthodes opérationnelles"
+          },
+          {
+            "priority": "low",
+            "category": "other",
+            "recommendation": "Inclure une checklist de due diligence pour sélection de gestionnaires quantitatifs et actifs (processus d’investissement, gouvernance, tests out‑of‑sample, contrôle du risque) et un tableau récapitulatif synthétique des avantages/inconvénients par approche.",
+            "section": "7) Méthodes opérationnelles / 4) Approches systémiques"
+          }
+        ],
+        "missing_sub_points": [],
+        "strengths": [
+          "Couverture très large des approches (actives, passives, systématiques) avec terminologie et acronyms expliqués.",
+          "Calculs pratiques et exemples chiffrés (DV01, duration, convexité, decomposition obligataire, tracking error, active share) utiles pour compréhension appliquée.",
+          "Exemples et références canadiennes (ETF, stratégies de ladder, immunisation) pertinents pour le public visé.",
+          "Bonne structure pédagogique : résumé, objectifs d’apprentissage, décomposition des objectifs, sections détaillées.",
+          "Traitement opérationnel (véhicules, rééquilibrage, dérivés, due diligence) qui relie la théorie à la pratique."
+        ]
+      },
+      "note_version": 2
+    },
+    "3.16": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T15:40:22.435404",
+      "assessment": {
+        "thoroughness_score": 95,
+        "thoroughness_feedback": "Les notes couvrent de manière très complète les sujets attendus : définition et types d'indices, critères de sélection, mesures et formules (rendement actif, tracking error, Information Ratio), construction de benchmarks composites, limites méthodologiques, coût de réplication, gouvernance, obligations de documentation et exemples concrets (y compris cas canadiens). La profondeur est appropriée au niveau \"comprendre\" avec des éléments d'application et d'analyse utiles pour illustrer. Seuls des détails périphériques pourraient être ajoutés (références réglementaires précises canadiennes, exemples chiffrés supplémentaires net-of-fees), mais ces manques n'affectent pas la complétude globale de l'item.",
+        "clarity_score": 90,
+        "clarity_feedback": "La structure est logique et les concepts sont expliqués clairement avec un vocabulaire adapté au public visé. Les sections sont bien délimitées (définitions, critères de sélection, calculs, limites, obligations). Quelques passages sont denses et techniques (p. ex. méthodologie des fournisseurs, implications de réplication) mais restent compréhensibles pour un candidat au niveau demandé. L'usage d'exemples et d'illustrations numériques renforce la compréhension. Il est toutefois utile d'ajouter une phrase introductive brève dans certaines sous-sections pour orienter le lecteur avant les détails techniques.",
+        "succinctness_score": 75,
+        "succinctness_feedback": "Les notes sont riches et pédagogiques, mais assez longues et parfois redondantes (explications répétées sur total vs price return, devise, investissabilité). Pour un usage d'étude ou de révision, la longueur peut nuire à la rétention: certaines parties pourraient être condensées (par ex. regrouper les limitations et coûts de réplication, simplifier la section gouvernance). La présence d'un résumé synthétique (1 page) ou d'une checklist allégée aiderait la concision sans perte de contenu.",
+        "overall_score": 88,
+        "overall_feedback": "Notes de très bonne qualité : complètes, structurées et adaptées au niveau cognitif « comprendre ». Elles couvrent systématiquement la sélection, l'usage, les calculs et les limites des benchmarks, avec des exemples canadiens pertinents et des recommandations de gouvernance. Améliorations recommandées : mieux synthétiser certains passages pour gagner en concision, ajouter 1–2 exemples chiffrés nets de frais et une checklist réglementaire/ de divulgation pour rendre le document plus opérationnel en contexte canadien.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "succinctness",
+            "recommendation": "Ajouter en début de document un résumé synthétique (1 page) et une checklist visuelle (3–6 points) reprenant les critères essentiels de sélection d'un benchmark (univers investissable, total return, devise, investissabilité, gouvernance, coûts).",
+            "section": "Résumé exécutif / Checklist de sélection"
+          },
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Inclure 1–2 exemples numériques complets montrant le calcul du rendement actif, tracking error et Information Ratio NET-OF-FEES (intégrer frais de gestion et coûts de réplication) pour illustrer l'impact des coûts sur la comparaison.",
+            "section": "Mesures et calculs — exemples détaillés"
+          },
+          {
+            "priority": "medium",
+            "category": "clarity",
+            "recommendation": "Alléger les paragraphes techniques en ajoutant une phrase d'introduction à chaque sous-section qui résume en une ligne l'idée principale avant d'entrer dans les détails; utiliser des énoncés « takeaway » en fin de section.",
+            "section": "Contenu détaillé (toutes les sous-sections)"
+          },
+          {
+            "priority": "medium",
+            "category": "structure",
+            "recommendation": "Corriger la fin tronquée du document (section incomplète) et ajouter une rubrique 'Références réglementaires canadiennes et bonnes pratiques de divulgation' avec mentions concrètes (par ex. obligations de disclosure à inclure dans la communication client).",
+            "section": "Bonnes pratiques et obligations réglementaires"
+          },
+          {
+            "priority": "low",
+            "category": "examples",
+            "recommendation": "Fournir un court diagramme décisionnel (flowchart) ou tableau d'aide au choix d'indice selon le type de mandat (large cap, small cap, revenu, global hedged/unhedged).",
+            "section": "Critères de sélection d’un benchmark approprié / Exemples pratiques"
+          }
+        ],
+        "missing_sub_points": [],
+        "strengths": [
+          "Couverture exhaustive des thèmes requis (sélection, usage, limites, gouvernance, calculs)",
+          "Exemples pratiques et chiffrés illustrant les calculs et la construction de benchmarks composites",
+          "Contexte canadien bien intégré (indices canadiens cités, implications sectorielles locales)",
+          "Bon équilibre entre théorie (définitions, méthodologies) et application (cas, scénarios)",
+          "Recommandations opérationnelles (documentation, divulgation, tolérance au tracking error)"
+        ]
+      },
+      "note_version": 2
+    },
+    "3.17": {
+      "iteration": 1,
+      "assessed_at": "2026-01-21T16:35:55.519055",
+      "assessment": {
+        "thoroughness_score": 82,
+        "thoroughness_feedback": "Les notes couvrent largement les trois sous‑points attendus (exigences réglementaires pour clients US/étrangers, conformité transfrontalière, restrictions et documentation requises) et fournissent des éléments opérationnels détaillés (enregistrement US, exemptions, Rule 15a‑6, FATCA/CRS, formulaires W‑9/W‑8, KYC, obligations CFRs, références réglementaires canadiennes). Les checklists, étapes d’évaluation et exemples concrets renforcent la couverture pratique. Toutefois la note fournie est tronquée au niveau de la section FATCA/reporting (la phrase s’interrompt), ce qui laisse incomplète la description opérationnelle du reporting annuel et des implications pratiques. Manquent aussi des précisions explicites sur : (1) la définition opérationnelle et les tests pour « U.S. person » vs résidence fiscale (avec exemples jurisprudentiels ou cas limites), (2) exigences relatives à la protection/transfert transfrontalier des données personnelles et au consentement (vie privée), (3) durées de conservation documentaires et obligations de rétention précises par type de documents, (4) un sommaire des sanctions/types d’enforcement avec exemples de sanctions récentes. Pour le niveau cognitif 'connaître', la profondeur est globalement appropriée mais ces lacunes doivent être comblées pour être pleinement exhaustive.",
+        "clarity_score": 80,
+        "clarity_feedback": "La structure est globale logique (résumé, objectifs, sections 1–3, sous‑sections pratiques) et le langage est adapté à un public professionnel. Les concepts clés sont expliqués avec des exemples concrets et des termes techniques correctement employés (Form BD, Form ADV, Rule 15a‑6, FATCA, CRS). Quelques sources d'ambiguïté : usage fréquent d’anglicismes techniques (Form BD, W‑9, Rule 15a‑6) sans un petit glossaire pour les candidats moins familiers ; certaines phrases longues et denses qui pourraient nuire à la lisibilité ; la note tronquée crée une impression d’inachèvement et peut générer des confusions sur les obligations précises de reporting FATCA. Globalement compréhensible mais gagnerait à clarifier définitions opérationnelles et à ajouter une courte section « définitions » et « principes décisionnels ».",
+        "succinctness_score": 52,
+        "succinctness_feedback": "Les notes sont riches et détaillées, mais plutôt longues pour l’objectif 'connaître' : plusieurs parties sont très opératoires et pourraient être allégées en contenu non essentiel (par ex. certains détails de procédure FINRA/FINRA NMA) ou déplacées en annexe. Il existe des répétitions (KYC, convenance, exigences documentaires réapparaisent dans plusieurs sections) et des développements qui relèvent plutôt du niveau 'appliquer' ou 'analyser'. La troncature laisse aussi une section partiellement répétée/interruptive. Une version plus concise avec un sommaire exécutif et checklists synthétiques améliorerait l'efficacité pédagogique.",
+        "overall_score": 75,
+        "overall_feedback": "Notes globalement solides, pratiques et bien orientées opérationnellement : elles répondent en grande partie aux exigences de l’élément 3.17 en couvrant les obligations réglementaires, la conformité transfrontalière et la documentation requise. Pour obtenir un résultat pleinement satisfaisant, il convient de corriger la section FATCA tronquée, expliciter davantage les définitions opérationnelles (notamment 'U.S. person' vs résidence fiscale), et condenser les parties trop détaillées en faveur d’un sommaire et de checklists. Ces améliorations amélioreront à la fois la complétude et la clarté sans sacrifier l’utilité pratique.",
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "thoroughness",
+            "recommendation": "Compléter la section FATCA/reporting en explicitant le processus de reporting sous IGA Canada‑US, les obligations annuelles (qui reporte à qui), les paiements soumis à retenue, les cas de retenue effective et les conséquences pratiques pour les firmes canadiennes. Ajouter exemples chiffrés ou flux opératoires concrets.",
+            "section": "3A) Mise en œuvre opérationnelle de FATCA — mécanisme, obligations et exemples"
+          },
+          {
+            "priority": "high",
+            "category": "clarity",
+            "recommendation": "Ajouter une courte section « Définitions clés » (p.ex. définition opérationnelle de 'U.S. person', résidence fiscale, investisseur accrédité, QIB) et un glossaire des formulaires US/terminologie afin d'éliminer toute ambiguïté terminologique.",
+            "section": "Résumé de l'élément / Décomposition des objectifs"
+          },
+          {
+            "priority": "medium",
+            "category": "succinctness",
+            "recommendation": "Rédiger un sommaire exécutif d’une page avec les principaux enseignements/obligations et fournir les procédures détaillées en annexe. Remplacer redondances par références croisées et synthèses (checklists, tableaux récapitulatifs).",
+            "section": "Contenu détaillé (toutes sections)"
+          },
+          {
+            "priority": "medium",
+            "category": "structure",
+            "recommendation": "Corriger la troncature et revoir la fin du document pour assurer la continuité. Insérer une section 'Décision opérationnelle' (arbre décisionnel ou checklist) pour guider rapidement l'analyste sur l'obligation d'inscription vs exemption.",
+            "section": "2) Conformité transfrontalière / 2A) Sous‑section pratique"
+          },
+          {
+            "priority": "low",
+            "category": "other",
+            "recommendation": "Ajouter une brève section sur la protection/transfert des données transfrontaliers (exigences de consentement, lois provinciales, conséquences sur le KYC) et sur les durées de conservation recommandées/obligatoires pour chaque type de document.",
+            "section": "3) Restrictions et documentation requises"
+          }
+        ],
+        "missing_sub_points": [
+          "Fin complète de la section FATCA/reporting (reporting annuel et implications pratiques) — note tronquée",
+          "Définition opérationnelle et tests pour 'U.S. person' vs résidence fiscale avec exemples",
+          "Exigences relatives au transfert et à la protection des données personnelles transfrontalières (consentement, lois applicables)",
+          "Durées de conservation documentaires et obligations précises de rétention",
+          "Exemples concrets récents de sanctions/enforcement et leurs conséquences pratiques"
+        ],
+        "strengths": [
+          "Couverture large et pratique des obligations réglementaires (KYC, convenance, CFRs, Règlement 31‑103, OSFI)",
+          "Descriptions opérationnelles détaillées des options d’accès au marché US (enregistrement, Form BD/ADV, Rule 15a‑6, exemptions Reg S/Reg D/144A)",
+          "Checklists et étapes d’évaluation utiles pour la mise en œuvre (cartographie d’activités, documentation à préparer)",
+          "Exemples concrets illustrant des situations courantes (client déménage aux US, offre de fonds aux résidents étrangers)",
+          "Références réglementaires pertinentes citées (CFRs, FINRA, SEC, FATCA, CRS)"
+        ]
+      },
+      "note_version": 3
+    }
+  }
+}

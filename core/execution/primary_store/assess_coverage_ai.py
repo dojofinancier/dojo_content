@@ -162,76 +162,155 @@ RÉPONDS EN JSON avec cette structure exacte:
   "strengths": ["<points forts des notes>"]
 }}"""
 
-    prompt = build_prompt(note_content, limit=15000, concise=False)
+    def build_compact_prompt(note_text: str, limit: int) -> str:
+        note_preview = note_text[:limit] if len(note_text) > limit else note_text
+        if len(note_text) > limit:
+            note_preview += f"\n\n[... (note tronquee, {len(note_text)} caracteres au total) ...]"
+
+        return f"""Evalue ces notes par rapport a l'element ci-dessous.
+
+ELEMENT:
+{element_text}
+
+NOTES:
+{note_preview}
+
+Rends EXACTEMENT ce JSON (aucun texte en dehors):
+{{
+  "thoroughness_score": <0-100>,
+  "thoroughness_feedback": "<160 caracteres max>",
+  "clarity_score": <0-100>,
+  "clarity_feedback": "<160 caracteres max>",
+  "succinctness_score": <0-100>,
+  "succinctness_feedback": "<160 caracteres max>",
+  "overall_score": <0-100>,
+  "overall_feedback": "<160 caracteres max>",
+  "improvements": [
+    {{"priority": "<high|medium|low>", "category": "<thoroughness|clarity|succinctness|structure|examples|other>", "recommendation": "<160 caracteres max>", "section": "<court>"}}
+  ],
+  "missing_sub_points": ["<court>", "<court>"] ,
+  "strengths": ["<court>", "<court>"]
+}}
+
+Contraintes:
+- 2 ameliorations max.
+- 2 elements max par liste.
+- Si rien a ajouter, utiliser des listes vides.
+"""
 
     # Check model before API call
-    model = "gpt-5-mini"
-    check_model_before_api_call(model, "assess_coverage_ai")
+    model = "gpt-5"
+    check_model_before_api_call(model, "assess_coverage_ai", allow_gpt5=True)
+
+    if model == "gpt-5":
+        prompt = build_compact_prompt(note_content, limit=3000)
+        primary_max = 1200
+        fallback_max = 800
+        compact_max = 600
+    else:
+        prompt = build_prompt(note_content, limit=15000, concise=False)
+        primary_max = 2500
+        fallback_max = 1400
+        compact_max = 600
     
     # GPT-5 models only support default temperature (1.0)
     # Note: gpt-5-mini may not support response_format parameter
     def call_model(content: str, max_tokens: int) -> Optional[Dict]:
-        api_params = {
-            "model": model,
-            "messages": [
-                {"role": "system", "content": "Tu es un expert en évaluation pédagogique. Tu évalues des notes de cours en français et réponds UNIQUEMENT en JSON valide, sans texte supplémentaire."},
-                {"role": "user", "content": content}
-            ],
-            "max_completion_tokens": max_tokens,
-            "response_format": {"type": "json_object"}
-        }
+        system_message = "Tu es un expert en évaluation pédagogique. Tu évalues des notes de cours en français et réponds UNIQUEMENT en JSON valide, sans texte supplémentaire."
 
-        try:
-            response = openai_client.chat.completions.create(**api_params)
-        except Exception as e:
-            if "response_format" in str(e):
-                api_params.pop("response_format", None)
-                try:
-                    response = openai_client.chat.completions.create(**api_params)
-                except Exception as retry_error:
-                    print(f"  ERROR: Failed to assess coverage: {retry_error}", file=sys.stderr)
-                    import traceback
-                    traceback.print_exc()
-                    return None
-            else:
+        if model == "gpt-5":
+            try:
+                response = openai_client.responses.create(
+                    model=model,
+                    input=[
+                        {"role": "system", "content": system_message},
+                        {"role": "user", "content": content}
+                    ],
+                    max_output_tokens=max_tokens,
+                    reasoning={"effort": "low"}
+                )
+            except Exception as e:
                 print(f"  ERROR: Failed to assess coverage: {e}", file=sys.stderr)
                 import traceback
                 traceback.print_exc()
                 return None
 
-        if not response.choices:
-            print(f"  ERROR: No choices in API response", file=sys.stderr)
-            if hasattr(response, 'error'):
-                print(f"  API Error: {response.error}", file=sys.stderr)
-            return None
+            result_text = ""
+            for item in getattr(response, "output", []) or []:
+                if getattr(item, "type", None) == "message":
+                    for part in getattr(item, "content", []) or []:
+                        if getattr(part, "type", None) == "output_text":
+                            result_text += part.text
 
-        result_text = response.choices[0].message.content
-
-        if not result_text:
-            print(f"  ERROR: Empty response from API", file=sys.stderr)
-            print(f"  Response object: {response}", file=sys.stderr)
-            if hasattr(response, 'choices') and response.choices:
-                choice = response.choices[0]
-                print(f"  Finish reason: {choice.finish_reason}", file=sys.stderr)
-                print(f"  Message role: {choice.message.role if hasattr(choice.message, 'role') else 'N/A'}", file=sys.stderr)
-                print(f"  Message content length: {len(choice.message.content) if hasattr(choice.message, 'content') and choice.message.content else 0}", file=sys.stderr)
-                if hasattr(choice.message, 'content') and choice.message.content:
-                    print(f"  Message content preview: {choice.message.content[:200]}...", file=sys.stderr)
-            if hasattr(response, 'usage'):
-                print(f"  Token usage: {response.usage}", file=sys.stderr)
-            if hasattr(response, 'model'):
-                print(f"  Model: {response.model}", file=sys.stderr)
-            if hasattr(response, 'id'):
-                print(f"  Response ID: {response.id}", file=sys.stderr)
-            return None
-
-        usage_data = None
-        if hasattr(response, 'usage') and response.usage:
-            usage_data = {
-                "input_tokens": response.usage.prompt_tokens,
-                "output_tokens": response.usage.completion_tokens,
-                "total_tokens": response.usage.total_tokens
+            usage_data = None
+            if hasattr(response, "usage") and response.usage:
+                usage_data = {
+                    "input_tokens": response.usage.input_tokens,
+                    "output_tokens": response.usage.output_tokens,
+                    "total_tokens": response.usage.total_tokens
+                }
+        else:
+            api_params = {
+                "model": model,
+                "messages": [
+                    {"role": "system", "content": system_message},
+                    {"role": "user", "content": content}
+                ],
+                "max_completion_tokens": max_tokens,
+                "response_format": {"type": "json_object"}
             }
+
+            try:
+                response = openai_client.chat.completions.create(**api_params)
+            except Exception as e:
+                if "response_format" in str(e):
+                    api_params.pop("response_format", None)
+                    try:
+                        response = openai_client.chat.completions.create(**api_params)
+                    except Exception as retry_error:
+                        print(f"  ERROR: Failed to assess coverage: {retry_error}", file=sys.stderr)
+                        import traceback
+                        traceback.print_exc()
+                        return None
+                else:
+                    print(f"  ERROR: Failed to assess coverage: {e}", file=sys.stderr)
+                    import traceback
+                    traceback.print_exc()
+                    return None
+
+            if not response.choices:
+                print(f"  ERROR: No choices in API response", file=sys.stderr)
+                if hasattr(response, 'error'):
+                    print(f"  API Error: {response.error}", file=sys.stderr)
+                return None
+
+            result_text = response.choices[0].message.content
+
+            if not result_text:
+                print(f"  ERROR: Empty response from API", file=sys.stderr)
+                print(f"  Response object: {response}", file=sys.stderr)
+                if hasattr(response, 'choices') and response.choices:
+                    choice = response.choices[0]
+                    print(f"  Finish reason: {choice.finish_reason}", file=sys.stderr)
+                    print(f"  Message role: {choice.message.role if hasattr(choice.message, 'role') else 'N/A'}", file=sys.stderr)
+                    print(f"  Message content length: {len(choice.message.content) if hasattr(choice.message, 'content') and choice.message.content else 0}", file=sys.stderr)
+                    if hasattr(choice.message, 'content') and choice.message.content:
+                        print(f"  Message content preview: {choice.message.content[:200]}...", file=sys.stderr)
+                if hasattr(response, 'usage'):
+                    print(f"  Token usage: {response.usage}", file=sys.stderr)
+                if hasattr(response, 'model'):
+                    print(f"  Model: {response.model}", file=sys.stderr)
+                if hasattr(response, 'id'):
+                    print(f"  Response ID: {response.id}", file=sys.stderr)
+                return None
+
+            usage_data = None
+            if hasattr(response, 'usage') and response.usage:
+                usage_data = {
+                    "input_tokens": response.usage.prompt_tokens,
+                    "output_tokens": response.usage.completion_tokens,
+                    "total_tokens": response.usage.total_tokens
+                }
 
         result_text = result_text.strip()
         if result_text.startswith("```json"):
@@ -241,6 +320,53 @@ RÉPONDS EN JSON avec cette structure exacte:
         if result_text.endswith("```"):
             result_text = result_text[:-3]
         result_text = result_text.strip()
+
+        def repair_json(text: str) -> Optional[Dict]:
+            if model != "gpt-5":
+                return None
+            repair_prompt = f"""Transforme le texte suivant en JSON valide respectant EXACTEMENT ce schema.
+Rends uniquement le JSON, sans texte additionnel.
+
+Schema:
+{{
+  "thoroughness_score": 0,
+  "thoroughness_feedback": "",
+  "clarity_score": 0,
+  "clarity_feedback": "",
+  "succinctness_score": 0,
+  "succinctness_feedback": "",
+  "overall_score": 0,
+  "overall_feedback": "",
+  "improvements": [
+    {{"priority": "high", "category": "thoroughness", "recommendation": "", "section": ""}}
+  ],
+  "missing_sub_points": [""],
+  "strengths": [""]
+}}
+
+TEXTE:
+{text}
+"""
+            try:
+                repair_resp = openai_client.responses.create(
+                    model=model,
+                    input=repair_prompt,
+                    max_output_tokens=400,
+                    reasoning={"effort": "low"}
+                )
+            except Exception:
+                return None
+
+            repaired_text = ""
+            for item in getattr(repair_resp, "output", []) or []:
+                if getattr(item, "type", None) == "message":
+                    for part in getattr(item, "content", []) or []:
+                        if getattr(part, "type", None) == "output_text":
+                            repaired_text += part.text
+            try:
+                return json.loads(repaired_text)
+            except Exception:
+                return None
 
         try:
             assessment = json.loads(result_text)
@@ -256,10 +382,14 @@ RÉPONDS EN JSON avec cette structure exacte:
                     print("  Successfully extracted JSON from response", file=sys.stderr)
                 except json.JSONDecodeError as e2:
                     print(f"  ERROR: Failed to parse extracted JSON: {e2}", file=sys.stderr)
-                    return None
+                    assessment = repair_json(result_text)
+                    if not assessment:
+                        return None
             else:
                 print(f"  ERROR: No JSON object found in response", file=sys.stderr)
-                return None
+                assessment = repair_json(result_text)
+                if not assessment:
+                    return None
 
         required_fields = ["thoroughness_score", "clarity_score", "succinctness_score", "overall_score"]
         for field in required_fields:
@@ -273,14 +403,19 @@ RÉPONDS EN JSON avec cette structure exacte:
         }
 
     try:
-        primary = call_model(prompt, max_tokens=2500)
+        primary = call_model(prompt, max_tokens=primary_max)
         if primary and primary.get("assessment"):
             return primary["assessment"], primary.get("usage_data")
 
-        fallback_prompt = build_prompt(note_content, limit=10000, concise=True)
-        fallback = call_model(fallback_prompt, max_tokens=1400)
+        fallback_prompt = build_compact_prompt(note_content, limit=2000)
+        fallback = call_model(fallback_prompt, max_tokens=fallback_max)
         if fallback and fallback.get("assessment"):
             return fallback["assessment"], fallback.get("usage_data")
+
+        compact_prompt = build_compact_prompt(note_content, limit=1200)
+        compact = call_model(compact_prompt, max_tokens=compact_max)
+        if compact and compact.get("assessment"):
+            return compact["assessment"], compact.get("usage_data")
 
         return None, None
 

@@ -40,14 +40,415 @@ import os
 
 # Import utilities (handle both relative and absolute imports)
 try:
-    from .utils import LockFile, check_model_before_api_call, get_lock_path
+    from .utils import LockFile, check_model_before_api_call, get_lock_path, normalize_sub_points, ensure_utf8_output
 except ImportError:
     # Fallback for direct script execution
     utils_path = Path(__file__).parent
     sys.path.insert(0, str(utils_path))
-    from utils import LockFile, check_model_before_api_call, get_lock_path
+    from utils import LockFile, check_model_before_api_call, get_lock_path, normalize_sub_points, ensure_utf8_output
 
 SCRIPT_NAME = "generate_queries"
+
+CROSS_BORDER_TERMS = [
+    "client etranger",
+    "clients etrangers",
+    "client étranger",
+    "clients étrangers",
+    "client americain",
+    "clients americains",
+    "client américain",
+    "clients américains",
+    "transfrontalier",
+    "transfrontaliere",
+    "transfrontalière",
+    "non resident",
+    "non-resident",
+    "non-résident",
+    "non résid",
+    "etranger",
+    "étranger",
+    "etats-unis",
+    "états-unis",
+    "us client",
+    "international",
+    "fatca",
+    "crs",
+    "w-9",
+    "w-8ben"
+]
+
+
+def is_regulatory_element(element: Dict) -> bool:
+    title = (element.get("title") or "").lower()
+    description = (element.get("description") or "").lower()
+    return any(keyword in title or keyword in description for keyword in [
+        "règle", "règlement", "délai", "seuil", "obligation", "loi", "regulation"
+    ])
+
+
+def is_econ_theory_element(element: Dict) -> bool:
+    title = (element.get("title") or "").lower()
+    description = (element.get("description") or "").lower()
+    sub_points = normalize_sub_points(element.get("sub_points", []))
+    keywords_fr = element.get("keywords_fr", [])
+    keywords_en = element.get("keywords_en", [])
+    combined = " ".join([
+        title,
+        description,
+        " ".join([sp.lower() for sp in sub_points if isinstance(sp, str)]),
+        " ".join([kw.lower() for kw in keywords_fr if isinstance(kw, str)]),
+        " ".join([kw.lower() for kw in keywords_en if isinstance(kw, str)])
+    ])
+    terms = [
+        "théorie",
+        "keynés",
+        "monétar",
+        "offre et demande",
+        "politique monétaire",
+        "politique fiscale",
+        "taux d'intérêt",
+        "inflation",
+        "cycle économique",
+        "courbe des taux",
+        "macroéconom",
+        "indicateurs macro",
+        "équilibre du marché"
+    ]
+    return any(term in combined for term in terms)
+
+
+def is_benchmark_element(element: Dict) -> bool:
+    title = (element.get("title") or "").lower()
+    description = (element.get("description") or "").lower()
+    sub_points = normalize_sub_points(element.get("sub_points", []))
+    keywords_fr = element.get("keywords_fr", [])
+    keywords_en = element.get("keywords_en", [])
+    combined = " ".join([
+        title,
+        description,
+        " ".join([sp.lower() for sp in sub_points if isinstance(sp, str)]),
+        " ".join([kw.lower() for kw in keywords_fr if isinstance(kw, str)]),
+        " ".join([kw.lower() for kw in keywords_en if isinstance(kw, str)])
+    ])
+    terms = [
+        "indice de référence",
+        "indice de reference",
+        "benchmark",
+        "indice boursier",
+        "indice obligataire",
+        "indice de marché",
+        "indice de marche",
+        "indice de rendement",
+        "index"
+    ]
+    return any(term in combined for term in terms)
+
+
+def is_financial_statement_element(element: Dict) -> bool:
+    title = (element.get("title") or "").lower()
+    description = (element.get("description") or "").lower()
+    sub_points = normalize_sub_points(element.get("sub_points", []))
+    keywords_fr = element.get("keywords_fr", [])
+    keywords_en = element.get("keywords_en", [])
+    combined = " ".join([
+        title,
+        description,
+        " ".join([sp.lower() for sp in sub_points if isinstance(sp, str)]),
+        " ".join([kw.lower() for kw in keywords_fr if isinstance(kw, str)]),
+        " ".join([kw.lower() for kw in keywords_en if isinstance(kw, str)])
+    ])
+    terms = [
+        "états financiers",
+        "etats financiers",
+        "bilan",
+        "résultat net",
+        "resultat net",
+        "tableau des flux de trésorerie",
+        "notes annexes",
+        "ratios financiers",
+        "liquidité",
+        "solvabilité",
+        "rentabilité",
+        "audit",
+        "rapport de l'auditeur",
+        "financial statements",
+        "balance sheet",
+        "income statement",
+        "cash flow"
+    ]
+    return any(term in combined for term in terms)
+
+
+def is_takeover_disclosure_element(element: Dict) -> bool:
+    title = (element.get("title") or "").lower()
+    description = (element.get("description") or "").lower()
+    sub_points = normalize_sub_points(element.get("sub_points", []))
+    keywords_fr = element.get("keywords_fr", [])
+    keywords_en = element.get("keywords_en", [])
+    combined = " ".join([
+        title,
+        description,
+        " ".join([sp.lower() for sp in sub_points if isinstance(sp, str)]),
+        " ".join([kw.lower() for kw in keywords_fr if isinstance(kw, str)]),
+        " ".join([kw.lower() for kw in keywords_en if isinstance(kw, str)])
+    ])
+    terms = [
+        "offre publique d'achat",
+        "offres publiques",
+        "opa",
+        "prise de contrôle",
+        "prise de controle",
+        "rachat d'actions",
+        "rachats",
+        "buyback",
+        "issuer bid",
+        "take-over bid",
+        "divulgation continue",
+        "information continue",
+        "obligations d'information",
+        "droits des actionnaires",
+        "actionnaires minoritaires"
+    ]
+    return any(term in combined for term in terms)
+
+
+def is_market_analysis_methods_element(element: Dict) -> bool:
+    title = (element.get("title") or "").lower()
+    description = (element.get("description") or "").lower()
+    sub_points = normalize_sub_points(element.get("sub_points", []))
+    keywords_fr = element.get("keywords_fr", [])
+    keywords_en = element.get("keywords_en", [])
+    combined = " ".join([
+        title,
+        description,
+        " ".join([sp.lower() for sp in sub_points if isinstance(sp, str)]),
+        " ".join([kw.lower() for kw in keywords_fr if isinstance(kw, str)]),
+        " ".join([kw.lower() for kw in keywords_en if isinstance(kw, str)])
+    ])
+    terms = [
+        "analyse fondamentale",
+        "analyse quantitative",
+        "analyse technique",
+        "microstructure",
+        "efficience des marchés",
+        "efficience des marches",
+        "fama",
+        "french",
+        "capm",
+        "modèle multifactoriel",
+        "modèle multifactoriel",
+        "series temporelles",
+        "indicateurs techniques"
+    ]
+    return any(term in combined for term in terms)
+
+
+def is_specific_query(query: str, anchors: List[str]) -> bool:
+    query_lower = (query or "").lower()
+    token_count = len([t for t in query_lower.replace("'", " ").split() if t.strip()])
+    if token_count < 5:
+        return False
+    if "site:" in query_lower:
+        return True
+    for anchor in anchors:
+        anchor_lower = anchor.lower().strip()
+        if anchor_lower and anchor_lower in query_lower:
+            return True
+    return False
+
+
+def get_seed_urls(element: Dict) -> List[str]:
+    keywords_fr = element.get("keywords_fr", [])
+    keywords_en = element.get("keywords_en", [])
+    title = (element.get("title") or "").lower()
+    anchors = [kw.lower() for kw in keywords_fr if isinstance(kw, str)]
+    anchors.extend([kw.lower() for kw in keywords_en if isinstance(kw, str)])
+    anchors.append(title)
+
+    def has_term(term: str) -> bool:
+        term_lower = term.lower()
+        return any(term_lower in anchor for anchor in anchors)
+
+    seed_urls = []
+    if has_term("code criminel") or has_term("criminal code"):
+        seed_urls.append("https://laws-lois.justice.gc.ca/PDF/C-46.pdf")
+    if has_term("recyclage des produits de la criminalité") or has_term("financement des activités terroristes") or has_term("pcmltfa") or has_term("money laundering"):
+        seed_urls.append("https://laws-lois.justice.gc.ca/PDF/P-24.501.pdf")
+    if has_term("loi sur les banques") or has_term("bank act"):
+        seed_urls.append("https://laws-lois.justice.gc.ca/PDF/B-1.01.pdf")
+    if is_benchmark_element(element):
+        seed_urls.extend([
+            "https://www.msci.com/eqb/methodology/meth_docs/MSCI_IndexCalcMethodology.pdf",
+            "https://www.spglobal.com/spdji/en/documents/methodologies/methodology-sp-canada-bmi.pdf",
+            "https://www.ftserussell.com/research-insights/index-research",
+            "https://www.ice.com/indices"
+        ])
+    if any(has_term(term) for term in CROSS_BORDER_TERMS):
+        seed_urls.extend([
+            "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+            "https://www.irs.gov/pub/irs-pdf/fw8ben.pdf",
+            "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/fatca.html",
+            "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/common-reporting-standard.html",
+            "https://www.sec.gov/investment"
+        ])
+    if has_term("faillite") or has_term("insolvabilité") or has_term("bankruptcy") or has_term("insolvency"):
+        seed_urls.append("https://laws-lois.justice.gc.ca/PDF/B-3.pdf")
+    if is_econ_theory_element(element):
+        seed_urls.extend([
+            "https://www.bankofcanada.ca/core-functions/monetary-policy/",
+            "https://www.bankofcanada.ca/core-functions/monetary-policy/inflation/",
+            "https://www150.statcan.gc.ca/n1/fr/subjects/price_indexes/consumer_price_indexes"
+        ])
+    if is_financial_statement_element(element):
+        seed_urls.extend([
+            "https://www.cpacanada.ca/en/business-and-accounting-resources/financial-and-non-financial-reporting/financial-reporting",
+            "https://www.ifrs.org/issued-standards/list-of-standards/",
+            "https://www.iasplus.com/en/standards/ifrs"
+        ])
+    if is_takeover_disclosure_element(element):
+        seed_urls.extend([
+            "https://www.securities-administrators.ca/wp-content/uploads/2022/05/62-104_0.pdf",
+            "https://www.securities-administrators.ca/wp-content/uploads/2023/11/51-102_0.pdf",
+            "https://www.securities-administrators.ca/wp-content/uploads/2023/11/51-102cp_0.pdf"
+        ])
+    if is_market_analysis_methods_element(element):
+        seed_urls.extend([
+            "https://www.cfainstitute.org/-/media/documents/support/programs/cfa/2024-cfa-level-i-curriculum-fsa.ashx",
+            "https://www.cfainstitute.org/-/media/documents/support/programs/cfa/2024-cfa-level-i-curriculum-quant-methods.ashx"
+        ])
+    return seed_urls
+
+
+def build_specific_fallback_queries(element: Dict, priority_domains: List[str]) -> List[str]:
+    sub_points = normalize_sub_points(element.get("sub_points", []))
+    keywords_fr = element.get("keywords_fr", [])
+    keywords_en = element.get("keywords_en", [])
+    title = (element.get("title") or "").lower()
+
+    anchors_lower = [sp.lower() for sp in sub_points if isinstance(sp, str)]
+    anchors_lower.extend([kw.lower() for kw in keywords_fr if isinstance(kw, str)])
+    anchors_lower.extend([kw.lower() for kw in keywords_en if isinstance(kw, str)])
+    anchors_lower.append(title)
+
+    def has_term(term: str) -> bool:
+        term_lower = term.lower()
+        return any(term_lower in anchor for anchor in anchors_lower)
+
+    base_queries = []
+
+    if is_econ_theory_element(element):
+        base_queries.extend([
+            "Banque du Canada politique monétaire transmission des taux d'intérêt inflation",
+            "Banque du Canada courbe des taux d'intérêt détermination",
+            "Keynésianisme vs monétarisme politique budgétaire Canada",
+            "théorie de l'offre et de la demande équilibre du marché Canada",
+            "cycle économique indicateurs macroéconomiques Statistique Canada",
+            "site:bankofcanada.ca politique monétaire taux d'intérêt inflation",
+            "site:statcan.gc.ca cycle économique indicateurs macroéconomiques",
+            "site:www150.statcan.gc.ca inflation indice des prix à la consommation"
+        ])
+
+    if has_term("code criminel") or has_term("criminal code"):
+        base_queries.extend([
+            "https://laws-lois.justice.gc.ca/PDF/C-46.pdf",
+            "site:laws-lois.justice.gc.ca \"Code criminel\" texte intégral Canada",
+            "site:laws-lois.justice.gc.ca \"Criminal Code\" Canada full text",
+            "\"Code criminel\" \"délit d’initié\" sanctions pénales Canada",
+            "\"Criminal Code\" insider trading offence Canada penalties",
+            "\"Code criminel\" crimes financiers courtiers en valeurs mobilières",
+            "site:canlii.org \"Code criminel\" fraude 380 jurisprudence"
+        ])
+
+    if has_term("recyclage des produits de la criminalité") or has_term("financement des activités terroristes") or has_term("pcmltfa") or has_term("money laundering"):
+        base_queries.extend([
+            "https://laws-lois.justice.gc.ca/PDF/P-24.501.pdf",
+            "site:laws-lois.justice.gc.ca \"Loi sur le recyclage des produits de la criminalité\" texte intégral",
+            "site:laws-lois.justice.gc.ca \"Proceeds of Crime (Money Laundering) and Terrorist Financing Act\" full text",
+            "\"Loi sur le recyclage des produits de la criminalité\" obligations de conformité courtiers",
+            "\"FINTRAC\" obligations diligence raisonnable tenue de dossiers courtier en placement"
+        ])
+
+    if has_term("gestion active") or has_term("gestion passive") or has_term("active management") or has_term("passive management"):
+        base_queries.extend([
+            "site:cfa.org \"active management\" fixed income",
+            "site:cfa.org \"passive management\" equities index",
+            "site:csi.ca \"gestion active\" \"gestion passive\" obligations",
+            "site:csi.ca \"gestion active\" \"gestion passive\" actions",
+            "\"gestion active\" vs \"gestion passive\" obligations Canada"
+        ])
+
+    if any(has_term(term) for term in CROSS_BORDER_TERMS):
+        base_queries.extend([
+            "site:canada.ca FATCA obligations institutions financieres Canada",
+            "site:canada.ca CRS norme commune de declaration obligations",
+            "site:irs.gov \"Form W-9\" instructions",
+            "site:irs.gov \"Form W-8BEN\" instructions",
+            "site:sec.gov cross-border investment adviser obligations"
+        ])
+
+    if is_benchmark_element(element):
+        base_queries.extend([
+            "site:msci.com \"index methodology\" equity",
+            "site:spglobal.com \"S&P\" index methodology",
+            "site:ftserussell.com \"index methodology\"",
+            "site:ice.com \"BofA\" bond index methodology",
+            "\"indice de reference\" portefeuilles obligations Canada"
+        ])
+
+    if is_financial_statement_element(element):
+        base_queries.extend([
+            "analyse des états financiers ratios liquidité solvabilité rentabilité",
+            "lecture des notes annexes états financiers Canada",
+            "rapport de l'auditeur interprétation opinion et incidence",
+            "site:cpacanada.ca analyse états financiers ratios",
+            "site:cfainstitute.org financial statement analysis ratios",
+            "site:ifrs.org IFRS états financiers structure"
+        ])
+
+    if is_takeover_disclosure_element(element):
+        base_queries.extend([
+            "Règlement 62-104 offres publiques d'achat Canada exigences",
+            "Règlement 51-102 information continue obligations Canada",
+            "Règlement 62-103 déclaration d'initié et OPA",
+            "droits des actionnaires minoritaires Canada valeurs mobilières",
+            "rachat d'actions règles canadiennes émetteur"
+        ])
+
+    if is_market_analysis_methods_element(element):
+        base_queries.extend([
+            "analyse fondamentale vs analyse technique vs quantitative marchés financiers",
+            "modèles multifactoriels Fama French facteurs de rendement",
+            "CAPM beta rendement attendu explication",
+            "microstructure du marché carnet d'ordres et liquidité",
+            "analyse technique indicateurs (RSI, MACD, moyennes mobiles)"
+        ])
+
+    if has_term("loi sur les banques") or has_term("bank act"):
+        base_queries.extend([
+            "site:laws-lois.justice.gc.ca \"Loi sur les banques\" texte intégral Canada",
+            "site:laws-lois.justice.gc.ca \"Bank Act\" Canada full text",
+            "\"incidence de la Loi sur les banques\" services financiers Canada \"courtiers en valeurs mobilières\""
+        ])
+
+    if has_term("faillite") or has_term("insolvabilité") or has_term("bankruptcy") or has_term("insolvency"):
+        base_queries.extend([
+            "site:laws-lois.justice.gc.ca \"Loi sur la faillite et l'insolvabilité\" \"partie XII\" \"courtiers en valeurs mobilières\"",
+            "site:laws-lois.justice.gc.ca \"Bankruptcy and Insolvency Act\" \"Part XII\" \"securities broker\"",
+            "\"faillite des courtiers en valeurs mobilières\" \"partie XII\" Canada"
+        ])
+
+    for sp in sub_points[:6]:
+        base_queries.append(f"\"{sp}\" \"courtiers en valeurs mobilières\" Canada")
+
+    if keywords_fr:
+        base_queries.append(f"\"{keywords_fr[0]}\" objectifs et incidence sur les services financiers Canada")
+    if keywords_en:
+        base_queries.append(f"\"{keywords_en[0]}\" impact on financial services Canada investment dealers")
+
+    if priority_domains:
+        base_queries.append(f"site:{priority_domains[0]} \"{keywords_fr[0] if keywords_fr else 'Code criminel'}\"")
+
+    return base_queries[:15]
 
 
 def generate_queries_for_element(element: Dict, course_config: Dict) -> List[str]:
@@ -83,11 +484,13 @@ def generate_queries_for_element(element: Dict, course_config: Dict) -> List[str
     element_id = element.get("element_id", "")
     title = element.get("title", "")
     description = element.get("description", "")
-    sub_points = element.get("sub_points", [])
+    sub_points = normalize_sub_points(element.get("sub_points", []))
     keywords_fr = element.get("keywords_fr", [])
     keywords_en = element.get("keywords_en", [])
     cognitive_level = element.get("cognitive_level", "")
     
+    is_regulatory = is_regulatory_element(element)
+
     # Build sub_points text (limit to avoid token limits)
     sub_points_text = ""
     if sub_points:
@@ -96,9 +499,15 @@ def generate_queries_for_element(element: Dict, course_config: Dict) -> List[str
         if len(sub_points) > 15:
             sub_points_text += f"\n... (and {len(sub_points) - 15} more sub-points)"
     
-    prompt = f"""Generate 8-10 high-quality, targeted French search queries for finding authoritative sources about this ERCI syllabus element.
+    regulatory_instruction = (
+        "Target regulatory sources (CIRO, OCRI, AMF, ACVM/CSA) for authoritative content."
+        if is_regulatory else
+        "Target authoritative macro/education sources (Banque du Canada, Statistique Canada, OSFI, CSI/CFA, university finance departments)."
+    )
 
-IMPORTANT: Quality over quantity. Generate fewer but more specific queries that will yield better results.
+    prompt = f"""Generate 10-12 high-quality, targeted search queries for finding authoritative sources about this ERCI syllabus element.
+
+IMPORTANT: Quality over quantity. Avoid generic keyword lists. Every query must include concrete, specific concepts from the sub-points or explicit law names.
 
 Element ID: {element_id}
 Title: {title}
@@ -114,13 +523,14 @@ Keywords (EN): {', '.join(keywords_en[:10])}
 Priority domains to target (Tier A sources):
 {', '.join(priority_domains[:10])}
 
-IMPORTANT: Generate queries that will help find sources covering ALL the sub-points listed above. The queries should:
+IMPORTANT: Generate queries that will help find sources covering ALL the sub-points listed above. The queries must:
 1. Be SPECIFIC and ACTIONABLE - include actual sub-point content, not just keywords
-2. Target regulatory sources (CIRO, OCRI, AMF, ACVM/CSA) for authoritative content
+2. {regulatory_instruction}
 3. Cover each major sub-point or topic area with detailed queries
 4. Use French terminology appropriate for Canadian securities regulation
 5. Include specific regulatory references (Règlement 31-103, RUIM, etc.)
 6. Vary in specificity (broad concepts + specific regulations + exact requirements)
+7. Avoid single-term or keyword-only queries
 
 Query patterns to use (make them SPECIFIC):
 1. Specific sub-point queries: "[exact sub-point text] courtier en placement Canada"
@@ -166,11 +576,11 @@ Return ONLY valid JSON, no markdown, no explanation outside JSON.
         # Check if response is valid
         if not response or not response.choices:
             print(f"  WARNING: Invalid API response (no choices), using fallback", file=sys.stderr)
-            return generate_queries_fallback(element, priority_domains)
+            return build_specific_fallback_queries(element, priority_domains)
         
         if not response.choices[0].message:
             print(f"  WARNING: Invalid API response (no message), using fallback", file=sys.stderr)
-            return generate_queries_fallback(element, priority_domains)
+            return build_specific_fallback_queries(element, priority_domains)
         
         result_text = response.choices[0].message.content
         
@@ -184,7 +594,7 @@ Return ONLY valid JSON, no markdown, no explanation outside JSON.
             print(f"  WARNING: Empty API response (finish_reason={finish_reason}), using fallback", file=sys.stderr)
             if hasattr(response, 'usage'):
                 print(f"  Usage: {response.usage.completion_tokens} completion tokens, {response.usage.prompt_tokens} prompt tokens", file=sys.stderr)
-            return generate_queries_fallback(element, priority_domains)
+            return build_specific_fallback_queries(element, priority_domains)
         
         # Try to extract JSON from response (might have markdown code blocks)
         result_text = result_text.strip()
@@ -211,11 +621,11 @@ Return ONLY valid JSON, no markdown, no explanation outside JSON.
                 except:
                     print(f"  WARNING: Failed to parse AI response JSON: {e}", file=sys.stderr)
                     print(f"  Response preview: {result_text[:200]}", file=sys.stderr)
-                    return generate_queries_fallback(element, priority_domains)
+                    return build_specific_fallback_queries(element, priority_domains)
             else:
                 print(f"  WARNING: No valid JSON found in response: {e}", file=sys.stderr)
                 print(f"  Response preview: {result_text[:200]}", file=sys.stderr)
-                return generate_queries_fallback(element, priority_domains)
+                return build_specific_fallback_queries(element, priority_domains)
         
         # Extract queries from parsed JSON
         if isinstance(parsed, dict):
@@ -234,23 +644,80 @@ Return ONLY valid JSON, no markdown, no explanation outside JSON.
         
         # Ensure we have 10-15 queries
         if len(queries) < 10:
-            # Generate additional queries using patterns
             additional = generate_additional_queries(element, priority_domains)
-            # Avoid duplicates
             existing_lower = [q.lower().strip() for q in queries]
+            sub_points = normalize_sub_points(element.get("sub_points", []))
+            keywords_fr = element.get("keywords_fr", [])
+            keywords_en = element.get("keywords_en", [])
+            anchors = [sp for sp in sub_points if isinstance(sp, str)]
+            anchors.extend([kw for kw in keywords_fr if isinstance(kw, str)])
+            anchors.extend([kw for kw in keywords_en if isinstance(kw, str)])
+            anchors.extend(["Loi sur les banques", "Bank Act", "partie XII", "faillite", "insolvabilité", "courtiers en valeurs mobilières", "services financiers", "investment dealers"])
             for add_q in additional:
-                if add_q.lower().strip() not in existing_lower and len(queries) < 15:
+                if len(queries) >= 15:
+                    break
+                add_lower = add_q.lower().strip()
+                if add_lower not in existing_lower and is_specific_query(add_q, anchors):
                     queries.append(add_q)
+                    existing_lower.append(add_lower)
         elif len(queries) > 15:
             queries = queries[:15]
-        
+
+        seed_urls = get_seed_urls(element)
+        for seed in seed_urls:
+            if seed not in queries:
+                queries.insert(0, seed)
+
+        if is_financial_statement_element(element):
+            extra_queries = [
+                "site:ifrs.org IFRS états financiers structure et présentation",
+                "site:iasplus.com IFRS financial statements analysis",
+                "site:cfainstitute.org financial statement analysis ratios",
+                "site:csi.ca "
+                "analyse des états financiers ratios",
+                "site:cpacanada.ca analyse états financiers ratios"
+            ]
+            for extra in extra_queries:
+                if extra not in queries:
+                    queries.append(extra)
+        if is_takeover_disclosure_element(element):
+            extra_queries = [
+                "site:securities-administrators.ca 62-104 offres publiques d'achat",
+                "site:securities-administrators.ca 51-102 information continue",
+                "site:lautorite.qc.ca offre publique d'achat obligations",
+                "site:amf.gouv.qc.ca offre publique d'achat",
+                "site:ocri.ca information continue émetteurs"
+            ]
+            for extra in extra_queries:
+                if extra not in queries:
+                    queries.append(extra)
+        if is_market_analysis_methods_element(element):
+            extra_queries = [
+                "site:cfainstitute.org technical analysis indicators",
+                "site:cfainstitute.org quantitative methods time series",
+                "site:csi.ca analyse fondamentale analyse technique",
+                "site:bankofcanada.ca market microstructure",
+                "site:bankofcanada.ca market efficiency",
+                "site:hec.ca analyse financière méthodes",
+                "site:rotman.utoronto.ca market microstructure",
+                "site:schulich.yorku.ca financial markets analysis",
+                "notes de cours pdf microstructure du marché",
+                "notes de cours pdf analyse fondamentale",
+                "cours universitaire pdf analyse technique indicateurs",
+                "open textbook finance market analysis pdf",
+                "open courseware finance time series analysis pdf"
+            ]
+            for extra in extra_queries:
+                if extra not in queries:
+                    queries.append(extra)
+
         return queries[:15]  # Limit to 15
         
     except Exception as e:
         print(f"  WARNING: API call failed: {e}, using fallback", file=sys.stderr)
         import traceback
         traceback.print_exc()
-        return generate_queries_fallback(element, priority_domains)
+        return build_specific_fallback_queries(element, priority_domains)
 
 
 def validate_queries(queries: List[str], element: Dict, priority_domains: List[str]) -> List[str]:
@@ -263,6 +730,22 @@ def validate_queries(queries: List[str], element: Dict, priority_domains: List[s
     """
     validated = []
     seen = set()
+    sub_points = normalize_sub_points(element.get("sub_points", []))
+    keywords_fr = element.get("keywords_fr", [])
+    keywords_en = element.get("keywords_en", [])
+    anchors = [sp for sp in sub_points if isinstance(sp, str)]
+    anchors.extend([kw for kw in keywords_fr if isinstance(kw, str)])
+    anchors.extend([kw for kw in keywords_en if isinstance(kw, str)])
+    anchors.extend([
+        "Loi sur les banques",
+        "Bank Act",
+        "partie XII",
+        "faillite",
+        "insolvabilité",
+        "courtiers en valeurs mobilières",
+        "services financiers",
+        "investment dealers"
+    ])
     
     for query in queries:
         if not query or not isinstance(query, str):
@@ -276,6 +759,8 @@ def validate_queries(queries: List[str], element: Dict, priority_domains: List[s
         query_lower = query.lower()
         if query_lower in seen:
             continue
+        if not is_specific_query(query, anchors):
+            continue
         seen.add(query_lower)
         
         validated.append(query)
@@ -288,61 +773,111 @@ def generate_additional_queries(element: Dict, priority_domains: List[str]) -> L
     queries = []
     
     title = element.get("title", "")
+    sub_points = normalize_sub_points(element.get("sub_points", []))
     keywords_fr = element.get("keywords_fr", [])
     keywords_en = element.get("keywords_en", [])
+
+    title_lower = title.lower()
+    keywords_fr_lower = [kw.lower() for kw in keywords_fr if isinstance(kw, str)]
+    keywords_en_lower = [kw.lower() for kw in keywords_en if isinstance(kw, str)]
+
+    has_criminal_code = "code criminel" in title_lower or "criminal code" in title_lower or "code criminel" in " ".join(keywords_fr_lower) or "criminal code" in " ".join(keywords_en_lower)
+    has_active_passive = (
+        "gestion active" in title_lower
+        or "gestion passive" in title_lower
+        or "active management" in title_lower
+        or "passive management" in title_lower
+        or any("gestion active" in kw for kw in keywords_fr_lower)
+        or any("gestion passive" in kw for kw in keywords_fr_lower)
+    )
+
+    if is_econ_theory_element(element):
+        queries.extend([
+            "Banque du Canada politique monétaire transmission taux d'intérêt",
+            "Banque du Canada inflation cible et taux directeur explication",
+            "théorie keynésienne multiplicateur politique budgétaire",
+            "monétarisme masse monétaire inflation Canada",
+            "offre et demande équilibre du marché prix",
+            "courbe des taux d'intérêt détermination facteurs",
+            "site:bankofcanada.ca \"taux d'intérêt\" inflation",
+            "site:statcan.gc.ca indicateurs macroéconomiques cycle économique"
+        ])
+
+    if is_financial_statement_element(element):
+        queries.extend([
+            "ratios financiers clés liquidité solvabilité rentabilité analyse",
+            "analyse du bilan structure financière et risques",
+            "analyse du compte de résultat marges et levier opérationnel",
+            "analyse du tableau des flux de trésorerie cash flow libre",
+            "notes annexes éléments hors bilan et engagements",
+            "site:cpacanada.ca états financiers analyse ratios",
+            "site:cfainstitute.org financial statement analysis overview"
+        ])
     
-    # Pattern 1: Site-specific queries
-    for domain in priority_domains[:5]:  # Top 5 domains
-        for keyword in keywords_fr[:3]:  # Top 3 keywords
-            queries.append(f"site:{domain} {keyword}")
-    
-    # Pattern 2: Concept + regulation
-    for keyword in keywords_fr[:5]:
-        queries.append(f"{keyword} Canada réglementation")
-        queries.append(f"{keyword} courtier en placement")
-    
-    # Pattern 3: OCRI/CIRO specific
-    if keywords_fr:
-        queries.append(f"{keywords_fr[0]} OCRI guide PDF")
-        queries.append(f"Règlement 31-103 {keywords_fr[0]}")
+    # Pattern 1: Site-specific queries with explicit sub-point content
+    for domain in priority_domains[:5]:
+        for sp in sub_points[:3]:
+            queries.append(f"site:{domain} \"{sp}\" courtier en valeurs mobilières")
+
+    # Pattern 2: Law-specific queries
+    if has_criminal_code:
+        queries.extend([
+            "https://laws-lois.justice.gc.ca/PDF/C-46.pdf",
+            "site:laws-lois.justice.gc.ca \"Code criminel\" Canada",
+            "site:laws-lois.justice.gc.ca \"Criminal Code\" Canada",
+            "\"Code criminel\" \"délit d’initié\" sanctions Canada",
+            "\"Criminal Code\" insider trading penalties Canada"
+        ])
+    else:
+        queries.extend([
+            "site:laws-lois.justice.gc.ca \"Loi sur les banques\" objectifs",
+            "site:laws-lois.justice.gc.ca \"Loi sur la faillite et l'insolvabilité\" \"partie XII\"",
+            "\"incidence de la Loi sur les banques\" \"services financiers\" Canada",
+            "\"Partie XII\" \"courtiers en valeurs mobilières\" procédures de faillite"
+        ])
+
+    if has_active_passive:
+        queries.extend([
+            "site:cfa.org \"active management\" \"fixed income\"",
+            "site:cfa.org \"passive management\" \"equity\" index",
+            "site:csi.ca \"gestion active\" \"gestion passive\" portefeuille",
+            "\"gestion active\" et \"gestion passive\" obligations Canada"
+        ])
+
+    if is_benchmark_element(element):
+        queries.extend([
+            "site:msci.com \"index methodology\" equity",
+            "site:spglobal.com \"S&P\" index methodology",
+            "site:ftserussell.com \"index methodology\"",
+            "site:ice.com \"BofA\" bond index methodology"
+        ])
+
+    combined_text = " ".join([title_lower] + keywords_fr_lower + keywords_en_lower)
+    if any(term in combined_text for term in CROSS_BORDER_TERMS):
+        queries.extend([
+            "site:canada.ca FATCA obligations institutions financieres Canada",
+            "site:canada.ca CRS norme commune de declaration obligations",
+            "site:irs.gov \"Form W-9\" instructions",
+            "site:irs.gov \"Form W-8BEN\" instructions",
+            "site:sec.gov cross-border investment adviser obligations"
+        ])
+
+    # Pattern 3: Impact on dealers and financial services
+    for keyword in keywords_fr[:3]:
+        queries.append(f"\"{keyword}\" incidence sur les courtiers en valeurs mobilières Canada")
+    for keyword in keywords_en[:2]:
+        queries.append(f"\"{keyword}\" impact on investment dealers Canada")
     
     return queries
 
 
 def generate_queries_fallback(element: Dict, priority_domains: List[str]) -> List[str]:
     """Fallback query generation using simple patterns."""
-    queries = []
-    
-    element_id = element.get("element_id", "")
-    title = element.get("title", "")
-    keywords_fr = element.get("keywords_fr", [])
-    
-    # Basic queries
-    if keywords_fr:
-        main_keyword = keywords_fr[0]
-        queries.append(f"{main_keyword} Canada réglementation")
-        queries.append(f"{main_keyword} courtier en placement")
-        queries.append(f"{main_keyword} OCRI guide")
-        queries.append(f"Règlement 31-103 {main_keyword}")
-    
-    # Site-specific
-    for domain in priority_domains[:5]:
-        if keywords_fr:
-            queries.append(f"site:{domain} {keywords_fr[0]}")
-    
-    # Title-based
-    if title:
-        words = title.split()[:5]  # First 5 words
-        queries.append(f"{' '.join(words)} Canada")
-    
-    # Ensure we have at least 10
-    while len(queries) < 10:
-        queries.append(f"ERCI élément {element_id}")
-    
-    return queries[:15]
+    return build_specific_fallback_queries(element, priority_domains)
 
 
 def main():
+    ensure_utf8_output()
     parser = argparse.ArgumentParser(description="Generate search queries for syllabus elements")
     parser.add_argument("--input", required=True, help="Path to syllabus_elements.json")
     parser.add_argument("--output", required=True, help="Output JSON file path")
